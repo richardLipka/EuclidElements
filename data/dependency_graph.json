@@ -1,0 +1,1875 @@
+{
+  "meta": {
+    "total_nodes": 75,
+    "total_edges": 241,
+    "max_layer": 22
+  },
+  "nodes": [
+    {
+      "id": "I.C.N.1",
+      "short_id": "C.N.1",
+      "book": 1,
+      "number": 1,
+      "kind": "common_notion",
+      "title_cs": "Veličiny rovné téže veličině jsou si rovny navzájem (tranzitivita rovnosti).",
+      "title_en": "Things which are equal to the same thing are also equal to one another.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 15
+    },
+    {
+      "id": "I.Post.1",
+      "short_id": "Post.1",
+      "book": 1,
+      "number": 1,
+      "kind": "postulate",
+      "title_cs": "Každé dva body lze spojit právě jednou úsečkou (přímkou).",
+      "title_en": "Let the following be postulated: To draw a straight line from any point to any point.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 8
+    },
+    {
+      "id": "I.C.N.2",
+      "short_id": "C.N.2",
+      "book": 1,
+      "number": 2,
+      "kind": "common_notion",
+      "title_cs": "Přičteme-li k rovným veličinám rovné veličiny, jsou součty si rovny.",
+      "title_en": "If equals be added to equals, the wholes are equal.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 7
+    },
+    {
+      "id": "I.Post.2",
+      "short_id": "Post.2",
+      "book": 1,
+      "number": 2,
+      "kind": "postulate",
+      "title_cs": "Každou úsečku lze libovolně prodloužit v přímém směru na přímku.",
+      "title_en": "To produce a finite straight line continuously in a straight line.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 4
+    },
+    {
+      "id": "I.C.N.3",
+      "short_id": "C.N.3",
+      "book": 1,
+      "number": 3,
+      "kind": "common_notion",
+      "title_cs": "Odečteme-li od rovných veličin rovné veličiny, jsou rozdíly si rovny.",
+      "title_en": "If equals be subtracted from equals, the remainders are equal.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 5
+    },
+    {
+      "id": "I.Post.3",
+      "short_id": "Post.3",
+      "book": 1,
+      "number": 3,
+      "kind": "postulate",
+      "title_cs": "Se zadaným středem a daným poloměrem lze sestrojit kružnici.",
+      "title_en": "To describe a circle with any centre and distance.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 4
+    },
+    {
+      "id": "I.4",
+      "short_id": "I.4",
+      "book": 1,
+      "number": 4,
+      "kind": "theorem",
+      "title_cs": "Mají-li dva trojúhelníky dvě strany po řadě rovné dvěma stranám druhého trojúhelníku a úhly těmito stranami sevřené stejné, pak se rovnají i jejich základny, oba trojúhelníky jsou shodné a ostatní úhly proti rovným stranám jsou si po řadě rovny.",
+      "title_en": "If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 11
+    },
+    {
+      "id": "I.Post.4",
+      "short_id": "Post.4",
+      "book": 1,
+      "number": 4,
+      "kind": "postulate",
+      "title_cs": "Všechny pravé úhly jsou si navzájem rovny.",
+      "title_en": "That all right angles are equal to one another.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "I.Post.5",
+      "short_id": "Post.5",
+      "book": 1,
+      "number": 5,
+      "kind": "postulate",
+      "title_cs": "Protíná-li přímka dvě jiné přímky tak, že součet vnitřních úhlů na jedné straně je menší než dva pravé úhly (180°), pak se tyto dvě přímky při dostatečném prodloužení na téže straně protnou (5. postulát / postulát o rovnoběžkách).",
+      "title_en": "That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side on which are the angles less than the two right angles.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 3
+    },
+    {
+      "id": "I.C.N.7",
+      "short_id": "C.N.7",
+      "book": 1,
+      "number": 7,
+      "kind": "common_notion",
+      "title_cs": "Útvary, které lze na sebe přiložit tak, že se přesně kryjí, jsou shodné (mají stejnou velikost).",
+      "title_en": "[7] Things which coincide with one another are equal to one another.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 0
+    },
+    {
+      "id": "I.C.N.8",
+      "short_id": "C.N.8",
+      "book": 1,
+      "number": 8,
+      "kind": "common_notion",
+      "title_cs": "Celek je vždy větší než kterákoli jeho vlastní část.",
+      "title_en": "[8] The whole is greater than the part.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 0
+    },
+    {
+      "id": "I.Def.10",
+      "short_id": "Def.10",
+      "book": 1,
+      "number": 10,
+      "kind": "definition",
+      "title_cs": "Stojí-li jedna přímka na druhé tak, že tvoří dva stejné vedlejší úhly, je každý z nich pravý a stojící přímka se nazývá kolmice k druhé přímce.",
+      "title_en": "When a straight line set up on a straight line makes the adjacent angles equal to one another, each of the equal angles is right, and the straight line standing on the other is called a perpendicular to that on which it stands.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 3
+    },
+    {
+      "id": "I.Def.15",
+      "short_id": "Def.15",
+      "book": 1,
+      "number": 15,
+      "kind": "definition",
+      "title_cs": "Kruh (kružnice) je rovinný útvar ohraničený jednou čarou (obvodem) tak, že všechny úsečky vedené z jednoho vnitřního bodu k obvodu mají stejnou délku.",
+      "title_en": "A circle is a plane figure contained by one line such that all the straight lines falling upon it from one point among those lying within the figure are equal to one another;",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "I.Def.23",
+      "short_id": "Def.23",
+      "book": 1,
+      "number": 23,
+      "kind": "definition",
+      "title_cs": "Rovnoběžky jsou přímky ležící v téže rovině, které se ani při neomezeném prodloužení na obě strany nikde neprotínají.",
+      "title_en": "Parallel straight lines are straight lines which, being in the same plane and being produced indefinitely in both directions, do not meet one another in either direction.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "I.1",
+      "short_id": "I.1",
+      "book": 1,
+      "number": 1,
+      "kind": "construction",
+      "title_cs": "Na dané úsečce sestrojíme rovnostranný trojúhelník.",
+      "title_en": "On a given finite straight line to construct an equilateral triangle.",
+      "layer": 1,
+      "in_degree": 4,
+      "out_degree": 5
+    },
+    {
+      "id": "I.2",
+      "short_id": "I.2",
+      "book": 1,
+      "number": 2,
+      "kind": "construction",
+      "title_cs": "Z daného bodu sestrojme úsečku rovnou dané úsečce.",
+      "title_en": "To place at a given point (as an extremity) a straight line equal to a given straight line.",
+      "layer": 2,
+      "in_degree": 6,
+      "out_degree": 1
+    },
+    {
+      "id": "I.3",
+      "short_id": "I.3",
+      "book": 1,
+      "number": 3,
+      "kind": "construction",
+      "title_cs": "Dány dvě úsečky nestejné délky, odděl od té delší úsečku rovnou té kratší.",
+      "title_en": "Given two unequal straight lines, to cut off from the greater a straight line equal to the less.",
+      "layer": 3,
+      "in_degree": 5,
+      "out_degree": 14
+    },
+    {
+      "id": "I.5",
+      "short_id": "I.5",
+      "book": 1,
+      "number": 5,
+      "kind": "theorem",
+      "title_cs": "V rovnoramenných trojúhelnících jsou úhly při základně shodné a pokud se ramena prodlouží, budou úhly pod základnou také shodné.",
+      "title_en": "In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.",
+      "layer": 4,
+      "in_degree": 4,
+      "out_degree": 8
+    },
+    {
+      "id": "I.6",
+      "short_id": "I.6",
+      "book": 1,
+      "number": 6,
+      "kind": "theorem",
+      "title_cs": "Když jsou v trojúhelníku dva úhly rovny, pak budou rovny i strany proti těmto úhlům ležící.",
+      "title_en": "If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.",
+      "layer": 4,
+      "in_degree": 3,
+      "out_degree": 3
+    },
+    {
+      "id": "I.7",
+      "short_id": "I.7",
+      "book": 1,
+      "number": 7,
+      "kind": "theorem",
+      "title_cs": "Na téže úsečce nelze na téže straně ze dvou různých vrcholů sestrojit dvě jiné úsečky po řadě rovné dvěma původním úsečkám tak, aby měly stejné krajní body.",
+      "title_en": "Given two straight lines constructed on a straight line (from its extremities) and meeting in a point, there cannot be constructed on the same straight line (from its extremities), and on the same side of it, two other straight lines meeting in another point and equal to the former two respectively, namely each to that which has the same extremity with it.",
+      "layer": 5,
+      "in_degree": 2,
+      "out_degree": 1
+    },
+    {
+      "id": "I.8",
+      "short_id": "I.8",
+      "book": 1,
+      "number": 8,
+      "kind": "theorem",
+      "title_cs": "Jestliže mají dva trojúhelníky dvě a dvě strany shodné a také základnu shodnou se základnou, pak budou mít i úhly sevřené těmito shodnými stranami rovny.",
+      "title_en": "If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.",
+      "layer": 6,
+      "in_degree": 1,
+      "out_degree": 5
+    },
+    {
+      "id": "I.9",
+      "short_id": "I.9",
+      "book": 1,
+      "number": 9,
+      "kind": "construction",
+      "title_cs": "Rozpůlme daný úhel.",
+      "title_en": "To bisect a given rectilineal angle.",
+      "layer": 7,
+      "in_degree": 4,
+      "out_degree": 1
+    },
+    {
+      "id": "I.11",
+      "short_id": "I.11",
+      "book": 1,
+      "number": 11,
+      "kind": "construction",
+      "title_cs": "Na dané přímce vztyčme z daného bodu na ní ležícího kolmici.",
+      "title_en": "To draw a straight line at right angles to a given straight line from a given point on it.",
+      "layer": 7,
+      "in_degree": 4,
+      "out_degree": 6
+    },
+    {
+      "id": "I.10",
+      "short_id": "I.10",
+      "book": 1,
+      "number": 10,
+      "kind": "construction",
+      "title_cs": "Rozpůlme danou úsečku.",
+      "title_en": "To bisect a given finite straight line.",
+      "layer": 8,
+      "in_degree": 3,
+      "out_degree": 5
+    },
+    {
+      "id": "I.13",
+      "short_id": "I.13",
+      "book": 1,
+      "number": 13,
+      "kind": "theorem",
+      "title_cs": "Stojí-li přímka na jiné přímce a tvoří s ní úhly, vytvoří buď dva pravé úhly, nebo dva úhly, jejichž součet se rovná dvěma pravým úhlům.",
+      "title_en": "If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.",
+      "layer": 8,
+      "in_degree": 4,
+      "out_degree": 6
+    },
+    {
+      "id": "I.12",
+      "short_id": "I.12",
+      "book": 1,
+      "number": 12,
+      "kind": "construction",
+      "title_cs": "K dané neomezené přímce spusťme kolmici z daného bodu ležícího mimo ni.",
+      "title_en": "To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.",
+      "layer": 9,
+      "in_degree": 5,
+      "out_degree": 2
+    },
+    {
+      "id": "I.14",
+      "short_id": "I.14",
+      "book": 1,
+      "number": 14,
+      "kind": "theorem",
+      "title_cs": "Vycházejí-li z téhož bodu na přímce na opačné strany dvě polopřímky tak, že součet vedlejších úhlů je roven dvěma pravým úhlům, tvoří tyto dvě polopřímky jednu přímku.",
+      "title_en": "If with any straight line, and at a point on it, two straight lines not lying on the same side make the adjacent angles equal to two right angles, the two straight lines will be in a straight line with one another.",
+      "layer": 9,
+      "in_degree": 4,
+      "out_degree": 2
+    },
+    {
+      "id": "I.15",
+      "short_id": "I.15",
+      "book": 1,
+      "number": 15,
+      "kind": "theorem",
+      "title_cs": "Protínají-li se dvě přímky, jsou vrcholové úhly navzájem rovny.",
+      "title_en": "If two straight lines cut one another, they make the vertical angles equal to one another.",
+      "layer": 9,
+      "in_degree": 4,
+      "out_degree": 5
+    },
+    {
+      "id": "I.16",
+      "short_id": "I.16",
+      "book": 1,
+      "number": 16,
+      "kind": "theorem",
+      "title_cs": "V každém trojúhelníku je vnější úhel při prodloužení jedné strany větší než každý z obou protilehlých vnitřních úhlů.",
+      "title_en": "In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.",
+      "layer": 10,
+      "in_degree": 6,
+      "out_degree": 5
+    },
+    {
+      "id": "I.29",
+      "short_id": "I.29",
+      "book": 1,
+      "number": 29,
+      "kind": "theorem",
+      "title_cs": "Protíná-li přímka dvě rovnoběžky, jsou střídavé úhly rovny, souhlasné úhly jsou rovny a součet vnitřních přilehlých úhlů na téže straně se rovná dvěma pravým úhlům.",
+      "title_en": "A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior angles on the same side equal to two right angles.",
+      "layer": 10,
+      "in_degree": 5,
+      "out_degree": 11
+    },
+    {
+      "id": "I.17",
+      "short_id": "I.17",
+      "book": 1,
+      "number": 17,
+      "kind": "theorem",
+      "title_cs": "V každém trojúhelníku je součet kterýchkoli dvou vnitřních úhlů menší než dva pravé úhly.",
+      "title_en": "In any triangle two angles taken together in any manner are less than two right angles.",
+      "layer": 11,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "I.18",
+      "short_id": "I.18",
+      "book": 1,
+      "number": 18,
+      "kind": "theorem",
+      "title_cs": "V každém trojúhelníku leží proti delší straně větší úhel.",
+      "title_en": "In any triangle the greater side subtends the greater angle.",
+      "layer": 11,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "I.26",
+      "short_id": "I.26",
+      "book": 1,
+      "number": 26,
+      "kind": "theorem",
+      "title_cs": "Mají-li dva trojúhelníky dva úhly po řadě rovné dvěma úhlům druhého trojúhelníku a jednu stranu rovnou odpovídající straně — buď stranu přilehlou k těmto úhlům (věta usu), nebo stranu ležící proti jednomu z nich (věta uus) — pak se rovnají i zbývající strany a zbývající úhel.",
+      "title_en": "If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.",
+      "layer": 11,
+      "in_degree": 2,
+      "out_degree": 1
+    },
+    {
+      "id": "I.27",
+      "short_id": "I.27",
+      "book": 1,
+      "number": 27,
+      "kind": "theorem",
+      "title_cs": "Protíná-li přímka dvě přímky tak, že tvoří stejné střídavé úhly, jsou tyto dvě přímky rovnoběžné.",
+      "title_en": "If a straight line falling on two straight lines make the alternate angles equal to one another, the straight lines will be parallel to one another.",
+      "layer": 11,
+      "in_degree": 2,
+      "out_degree": 4
+    },
+    {
+      "id": "I.19",
+      "short_id": "I.19",
+      "book": 1,
+      "number": 19,
+      "kind": "theorem",
+      "title_cs": "V každém trojúhelníku leží proti většímu úhlu delší strana.",
+      "title_en": "In any triangle the greater angle is subtended by the greater side.",
+      "layer": 12,
+      "in_degree": 2,
+      "out_degree": 2
+    },
+    {
+      "id": "I.28",
+      "short_id": "I.28",
+      "book": 1,
+      "number": 28,
+      "kind": "theorem",
+      "title_cs": "Protíná-li přímka dvě přímky tak, že vnější úhel se rovná vnitřnímu protilehlému na téže straně (souhlasné úhly), nebo že součet dvou vnitřních úhlů na téže straně (přilehlých) se rovná dvěma pravým úhlům, jsou tyto dvě přímky rovnoběžné.",
+      "title_en": "If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite angle on the same side, or the interior angles on the same side equal to two right angles, the straight lines will be parallel to one another.",
+      "layer": 12,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "I.30",
+      "short_id": "I.30",
+      "book": 1,
+      "number": 30,
+      "kind": "theorem",
+      "title_cs": "Přímky rovnoběžné s touž přímkou jsou rovnoběžné i navzájem.",
+      "title_en": "Straight lines parallel to the same straight line are also parallel to one another.",
+      "layer": 12,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "I.33",
+      "short_id": "I.33",
+      "book": 1,
+      "number": 33,
+      "kind": "theorem",
+      "title_cs": "Úsečky spojující krajní body dvou stejně dlouhých a rovnoběžných úseček na téže straně jsou samy také stejně dlouhé a rovnoběžné.",
+      "title_en": "The straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are themselves also equal and parallel.",
+      "layer": 12,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "I.34",
+      "short_id": "I.34",
+      "book": 1,
+      "number": 34,
+      "kind": "theorem",
+      "title_cs": "V každém rovnoběžníku se protější strany i protější úhly navzájem rovnají a úhlopříčka dělí rovnoběžník na dvě shodné poloviny.",
+      "title_en": "In parallelogrammic areas the opposite sides and angles are equal to one another, and the diameter bisects the areas.",
+      "layer": 12,
+      "in_degree": 4,
+      "out_degree": 12
+    },
+    {
+      "id": "I.20",
+      "short_id": "I.20",
+      "book": 1,
+      "number": 20,
+      "kind": "theorem",
+      "title_cs": "V každém trojúhelníku je součet délek kterýchkoli dvou stran větší než délka třetí strany (trojúhelníková nerovnost).",
+      "title_en": "In any triangle two sides taken together in any manner are greater than the remaining one.",
+      "layer": 13,
+      "in_degree": 2,
+      "out_degree": 2
+    },
+    {
+      "id": "I.35",
+      "short_id": "I.35",
+      "book": 1,
+      "number": 35,
+      "kind": "theorem",
+      "title_cs": "Rovnoběžníky ležící na téže základně a mezi týmiž rovnoběžkami mají stejný obsah (jsou si rovny obsahem).",
+      "title_en": "Parallelograms which are on the same base and in the same parallels are equal to one another.",
+      "layer": 13,
+      "in_degree": 6,
+      "out_degree": 2
+    },
+    {
+      "id": "I.43",
+      "short_id": "I.43",
+      "book": 1,
+      "number": 43,
+      "kind": "theorem",
+      "title_cs": "V každém rovnoběžníku mají oba doplňky rovnoběžníků ležících kolem úhlopříčky stejný obsah.",
+      "title_en": "In any parallelogram the complements of the parallelograms about the diameter are equal to one another.",
+      "layer": 13,
+      "in_degree": 3,
+      "out_degree": 6
+    },
+    {
+      "id": "I.21",
+      "short_id": "I.21",
+      "book": 1,
+      "number": 21,
+      "kind": "theorem",
+      "title_cs": "Sestrojíme-li uvnitř trojúhelníku z krajních bodů jedné strany dvě úsečky sbíhající se ve vnitřním bodě, je součet jejich délek menší než součet zbývajících dvou stran trojúhelníku, avšak svírají větší úhel.",
+      "title_en": "If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.",
+      "layer": 14,
+      "in_degree": 2,
+      "out_degree": 0
+    },
+    {
+      "id": "I.22",
+      "short_id": "I.22",
+      "book": 1,
+      "number": 22,
+      "kind": "construction",
+      "title_cs": "Ze tří úseček rovných třem daným úsečkám sestrojme trojúhelník; přitom je nutné, aby součet délek kterýchkoli dvou daných úseček byl větší než délka třetí úsečky.",
+      "title_en": "Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one. [I. 20]",
+      "layer": 14,
+      "in_degree": 2,
+      "out_degree": 1
+    },
+    {
+      "id": "I.36",
+      "short_id": "I.36",
+      "book": 1,
+      "number": 36,
+      "kind": "theorem",
+      "title_cs": "Rovnoběžníky ležící na stejně dlouhých základnách a mezi týmiž rovnoběžkami mají stejný obsah.",
+      "title_en": "Parallelograms which are on equal bases and in the same parallels are equal to one another.",
+      "layer": 14,
+      "in_degree": 4,
+      "out_degree": 4
+    },
+    {
+      "id": "I.23",
+      "short_id": "I.23",
+      "book": 1,
+      "number": 23,
+      "kind": "construction",
+      "title_cs": "Na dané přímce a v daném bodě na ní sestrojme úhel rovný danému úhlu.",
+      "title_en": "On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.",
+      "layer": 15,
+      "in_degree": 2,
+      "out_degree": 3
+    },
+    {
+      "id": "I.24",
+      "short_id": "I.24",
+      "book": 1,
+      "number": 24,
+      "kind": "theorem",
+      "title_cs": "Mají-li dva trojúhelníky dvě strany po řadě rovné dvěma stranám druhého trojúhelníku, ale úhel sevřený těmito stranami je v jednom větší než ve druhém, má první trojúhelník také delší základnu.",
+      "title_en": "If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also have the base greater than the base.",
+      "layer": 16,
+      "in_degree": 4,
+      "out_degree": 1
+    },
+    {
+      "id": "I.31",
+      "short_id": "I.31",
+      "book": 1,
+      "number": 31,
+      "kind": "construction",
+      "title_cs": "Daným bodem veďme přímku rovnoběžnou s danou přímkou.",
+      "title_en": "Through a given point to draw a straight line parallel to a given straight line.",
+      "layer": 16,
+      "in_degree": 2,
+      "out_degree": 17
+    },
+    {
+      "id": "I.25",
+      "short_id": "I.25",
+      "book": 1,
+      "number": 25,
+      "kind": "theorem",
+      "title_cs": "Mají-li dva trojúhelníky dvě strany po řadě rovné dvěma stranám druhého trojúhelníku, ale základna prvního je delší než základna druhého, je i úhel sevřený těmito stranami v prvním trojúhelníku větší než ve druhém.",
+      "title_en": "If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal straight lines greater than the other.",
+      "layer": 17,
+      "in_degree": 2,
+      "out_degree": 0
+    },
+    {
+      "id": "I.32",
+      "short_id": "I.32",
+      "book": 1,
+      "number": 32,
+      "kind": "theorem",
+      "title_cs": "V každém trojúhelníku se vnější úhel při prodloužení jedné strany rovná součtu obou protilehlých vnitřních úhlů, a součet všech tří vnitřních úhlů trojúhelníku se rovná dvěma pravým úhlům.",
+      "title_en": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.",
+      "layer": 17,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "I.37",
+      "short_id": "I.37",
+      "book": 1,
+      "number": 37,
+      "kind": "theorem",
+      "title_cs": "Trojúhelníky ležící na téže základně a mezi týmiž rovnoběžkami mají stejný obsah.",
+      "title_en": "Triangles which are on the same base and in the same parallels are equal to one another.",
+      "layer": 17,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "I.38",
+      "short_id": "I.38",
+      "book": 1,
+      "number": 38,
+      "kind": "theorem",
+      "title_cs": "Trojúhelníky ležící na stejně dlouhých základnách a mezi týmiž rovnoběžkami mají stejný obsah.",
+      "title_en": "Triangles which are on equal bases and in the same parallels are equal to one another.",
+      "layer": 17,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "I.46",
+      "short_id": "I.46",
+      "book": 1,
+      "number": 46,
+      "kind": "construction",
+      "title_cs": "Na dané úsečce sestrojme čtverec.",
+      "title_en": "On a given straight line to describe a square.",
+      "layer": 17,
+      "in_degree": 5,
+      "out_degree": 9
+    },
+    {
+      "id": "II.1",
+      "short_id": "II.1",
+      "book": 2,
+      "number": 1,
+      "kind": "theorem",
+      "title_cs": "Jsou-li dány dvě úsečky a jedna z nich je rozdělena na libovolný počet částí, pak obdélník o stranách daných těmito dvěma úsečkami má stejný obsah jako součet obdélníků sestrojených z nerozdělené úsečky a každé jednotlivé části druhé úsečky.",
+      "title_en": "If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut straight line and each of the segments.",
+      "layer": 17,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "I.39",
+      "short_id": "I.39",
+      "book": 1,
+      "number": 39,
+      "kind": "theorem",
+      "title_cs": "Trojúhelníky se stejným obsahem ležící na téže základně a na téže její straně leží také mezi týmiž rovnoběžkami.",
+      "title_en": "Equal triangles which are on the same base and on the same side are also in the same parallels.",
+      "layer": 18,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "I.40",
+      "short_id": "I.40",
+      "book": 1,
+      "number": 40,
+      "kind": "theorem",
+      "title_cs": "Trojúhelníky se stejným obsahem ležící na stejně dlouhých základnách (na jedné přímce) a na téže její straně leží také mezi týmiž rovnoběžkami.",
+      "title_en": "Equal triangles which are on equal bases and on the same side are also in the same parallels.",
+      "layer": 18,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "I.41",
+      "short_id": "I.41",
+      "book": 1,
+      "number": 41,
+      "kind": "theorem",
+      "title_cs": "Má-li rovnoběžník s trojúhelníkem tutéž základnu a leží-li oba mezi týmiž rovnoběžkami, je obsah rovnoběžníku dvojnásobkem obsahu trojúhelníku.",
+      "title_en": "If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.",
+      "layer": 18,
+      "in_degree": 2,
+      "out_degree": 2
+    },
+    {
+      "id": "II.2",
+      "short_id": "II.2",
+      "book": 2,
+      "number": 2,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka libovolně rozdělena bodem na dvě části, má součet obdélníků sestrojených z celé úsečky a každé z obou jejích částí stejný obsah jako čtverec nad celou úsečkou.",
+      "title_en": "If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.",
+      "layer": 18,
+      "in_degree": 2,
+      "out_degree": 0
+    },
+    {
+      "id": "II.3",
+      "short_id": "II.3",
+      "book": 2,
+      "number": 3,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má obdélník o stranách tvořených celou úsečkou a jednou z částí stejný obsah jako součet obdélníku z obou částí a čtverce nad vybranou částí.",
+      "title_en": "If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.",
+      "layer": 18,
+      "in_degree": 2,
+      "out_degree": 0
+    },
+    {
+      "id": "II.4",
+      "short_id": "II.4",
+      "book": 2,
+      "number": 4,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má čtverec nad celou úsečkou stejný obsah jako součet čtverců nad oběma částmi a dvojnásobku obdélníku o stranách daných těmito částmi.",
+      "title_en": "If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.",
+      "layer": 18,
+      "in_degree": 7,
+      "out_degree": 5
+    },
+    {
+      "id": "I.42",
+      "short_id": "I.42",
+      "book": 1,
+      "number": 42,
+      "kind": "construction",
+      "title_cs": "Sestrojme rovnoběžník s daným vnitřním úhlem, který má stejný obsah jako daný trojúhelník.",
+      "title_en": "To construct, in a given rectilineal angle, a parallelogram equal to a given triangle.",
+      "layer": 19,
+      "in_degree": 5,
+      "out_degree": 2
+    },
+    {
+      "id": "I.47",
+      "short_id": "I.47",
+      "book": 1,
+      "number": 47,
+      "kind": "theorem",
+      "title_cs": "V každém pravoúhlém trojúhelníku se obsah čtverce sestrojeného nad stranou ležící proti pravému úhlu (nad přeponou) rovná součtu obsahů čtverců sestrojených nad stranami pravý úhel svírajícími (nad odvěsnami) — Pythagorova věta.",
+      "title_en": "In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.",
+      "layer": 19,
+      "in_degree": 6,
+      "out_degree": 7
+    },
+    {
+      "id": "II.5",
+      "short_id": "II.5",
+      "book": 2,
+      "number": 5,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena jednou na dvě stejné a podruhé na dvě nestejné části, pak součet obdélníku z nestejných částí a čtverce nad úsečkou mezi oběma body dělení má stejný obsah jako čtverec nad polovinou celé úsečky.",
+      "title_en": "If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.",
+      "layer": 19,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
+      "id": "II.6",
+      "short_id": "II.6",
+      "book": 2,
+      "number": 6,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má obdélník ze součtu celé úsečky s připojenou a z připojené úsečky spolu se čtvercem nad polovinou stejný obsah jako čtverec nad úsečkou složenou z poloviny a připojené úsečky.",
+      "title_en": "If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.",
+      "layer": 19,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
+      "id": "II.7",
+      "short_id": "II.7",
+      "book": 2,
+      "number": 7,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má součet čtverce nad celou úsečkou a čtverce nad jednou z částí stejný obsah jako součet dvojnásobku obdélníku z celé úsečky a této části a čtverce nad zbývající částí.",
+      "title_en": "If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.",
+      "layer": 19,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "II.8",
+      "short_id": "II.8",
+      "book": 2,
+      "number": 8,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má čtyřnásobek obdélníku z celé úsečky a jedné z částí spolu se čtvercem nad zbývající částí stejný obsah jako čtverec nad úsečkou složenou z celé úsečky a vybrané části.",
+      "title_en": "If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.",
+      "layer": 19,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "I.44",
+      "short_id": "I.44",
+      "book": 1,
+      "number": 44,
+      "kind": "construction",
+      "title_cs": "K dané úsečce přiložme rovnoběžník s daným vnitřním úhlem, který má stejný obsah jako daný trojúhelník.",
+      "title_en": "To a given straight line to apply, in a given rectilineal angle, a parallelogram equal to a given triangle.",
+      "layer": 20,
+      "in_degree": 7,
+      "out_degree": 1
+    },
+    {
+      "id": "I.48",
+      "short_id": "I.48",
+      "book": 1,
+      "number": 48,
+      "kind": "theorem",
+      "title_cs": "Rovná-li se v trojúhelníku obsah čtverce nad jednou stranou součtu obsahů čtverců nad zbývajícími dvěma stranami, je úhel sevřený těmito dvěma stranami pravý (obrácená Pythagorova věta).",
+      "title_en": "If in a triangle the square on one of the sides be equal to the squares on the remaining two sides of the triangle, the angle contained by the remaining two sides of the triangle is right.",
+      "layer": 20,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "II.9",
+      "short_id": "II.9",
+      "book": 2,
+      "number": 9,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena jednou na dvě stejné a podruhé na dvě nestejné části, má součet čtverců nad nestejnými částmi dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou mezi oběma body dělení.",
+      "title_en": "If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.",
+      "layer": 20,
+      "in_degree": 9,
+      "out_degree": 1
+    },
+    {
+      "id": "II.11",
+      "short_id": "II.11",
+      "book": 2,
+      "number": 11,
+      "kind": "construction",
+      "title_cs": "Rozdělme danou úsečku na dvě části tak, aby obdélník ze stran tvořených celou úsečkou a jednou z částí měl stejný obsah jako čtverec nad zbývající částí.",
+      "title_en": "To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",
+      "layer": 20,
+      "in_degree": 5,
+      "out_degree": 0
+    },
+    {
+      "id": "II.12",
+      "short_id": "II.12",
+      "book": 2,
+      "number": 12,
+      "kind": "theorem",
+      "title_cs": "V tupoúhlém trojúhelníku je obsah čtverce nad stranou ležící proti tupému úhlu větší než součet čtverců nad stranami svírajícími tupý úhel o dvojnásobek obdélníku ze strany, na jejíž prodloužení dopadá výška, a vnější úsečky odříznuté patou této výšky u tupého úhlu.",
+      "title_en": "In obtuse-angled triangles the square on the side subtending the obtuse angle is greater than the squares on the sides containing the obtuse angle by twice the rectangle contained by one of the sides about the obtuse angle, namely that on which the perpendicular falls, and the straight line cut off outside by the perpendicular towards the obtuse angle.",
+      "layer": 20,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "II.13",
+      "short_id": "II.13",
+      "book": 2,
+      "number": 13,
+      "kind": "theorem",
+      "title_cs": "V ostroúhlém trojúhelníku je obsah čtverce nad stranou ležící proti ostrému úhlu menší než součet čtverců nad stranami svírajícími tento ostrý úhel o dvojnásobek obdélníku ze strany, na niž dopadá výška, a vnitřní úsečky odříznuté patou výšky u tohoto ostrého úhlu.",
+      "title_en": "In acute-angled triangles the square on the side subtending the acute angle is less than the squares on the sides containing the acute angle by twice the rectangle contained by one of the sides about the acute angle, namely that on which the perpendicular falls, and the straight line cut off within by the perpendicular towards the acutc angle.",
+      "layer": 20,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "I.45",
+      "short_id": "I.45",
+      "book": 1,
+      "number": 45,
+      "kind": "construction",
+      "title_cs": "Sestrojme rovnoběžník s daným vnitřním úhlem, který má stejný obsah jako daný mnohoúhelník.",
+      "title_en": "To construct, in a given rectilineal angle, a parallelogram equal to a given rectilineal figure.",
+      "layer": 21,
+      "in_degree": 9,
+      "out_degree": 1
+    },
+    {
+      "id": "II.10",
+      "short_id": "II.10",
+      "book": 2,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má součet čtverce nad celou prodlouženou úsečkou a čtverce nad připojenou úsečkou dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou složenou z poloviny a připojené úsečky.",
+      "title_en": "If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.",
+      "layer": 21,
+      "in_degree": 13,
+      "out_degree": 0
+    },
+    {
+      "id": "II.14",
+      "short_id": "II.14",
+      "book": 2,
+      "number": 14,
+      "kind": "construction",
+      "title_cs": "K danému mnohoúhelníku sestrojme čtverec se stejným obsahem.",
+      "title_en": "To construct a square equal to a given rectilineal figure.",
+      "layer": 22,
+      "in_degree": 5,
+      "out_degree": 0
+    }
+  ],
+  "edges": [
+    {
+      "from": "I.C.N.1",
+      "to": "I.1"
+    },
+    {
+      "from": "I.Def.15",
+      "to": "I.1"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.1"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "I.1"
+    },
+    {
+      "from": "I.1",
+      "to": "I.2"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.2"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "I.2"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.2"
+    },
+    {
+      "from": "I.Post.2",
+      "to": "I.2"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "I.2"
+    },
+    {
+      "from": "I.1",
+      "to": "I.3"
+    },
+    {
+      "from": "I.2",
+      "to": "I.3"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.3"
+    },
+    {
+      "from": "I.Def.15",
+      "to": "I.3"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "I.3"
+    },
+    {
+      "from": "I.3",
+      "to": "I.5"
+    },
+    {
+      "from": "I.4",
+      "to": "I.5"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.5"
+    },
+    {
+      "from": "I.Post.2",
+      "to": "I.5"
+    },
+    {
+      "from": "I.3",
+      "to": "I.6"
+    },
+    {
+      "from": "I.4",
+      "to": "I.6"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.6"
+    },
+    {
+      "from": "I.5",
+      "to": "I.7"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.7"
+    },
+    {
+      "from": "I.7",
+      "to": "I.8"
+    },
+    {
+      "from": "I.1",
+      "to": "I.9"
+    },
+    {
+      "from": "I.3",
+      "to": "I.9"
+    },
+    {
+      "from": "I.8",
+      "to": "I.9"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.9"
+    },
+    {
+      "from": "I.1",
+      "to": "I.10"
+    },
+    {
+      "from": "I.4",
+      "to": "I.10"
+    },
+    {
+      "from": "I.9",
+      "to": "I.10"
+    },
+    {
+      "from": "I.1",
+      "to": "I.11"
+    },
+    {
+      "from": "I.3",
+      "to": "I.11"
+    },
+    {
+      "from": "I.8",
+      "to": "I.11"
+    },
+    {
+      "from": "I.Def.10",
+      "to": "I.11"
+    },
+    {
+      "from": "I.10",
+      "to": "I.12"
+    },
+    {
+      "from": "I.8",
+      "to": "I.12"
+    },
+    {
+      "from": "I.Def.10",
+      "to": "I.12"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.12"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "I.12"
+    },
+    {
+      "from": "I.11",
+      "to": "I.13"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.13"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "I.13"
+    },
+    {
+      "from": "I.Def.10",
+      "to": "I.13"
+    },
+    {
+      "from": "I.13",
+      "to": "I.14"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.14"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "I.14"
+    },
+    {
+      "from": "I.Post.4",
+      "to": "I.14"
+    },
+    {
+      "from": "I.13",
+      "to": "I.15"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.15"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "I.15"
+    },
+    {
+      "from": "I.Post.4",
+      "to": "I.15"
+    },
+    {
+      "from": "I.10",
+      "to": "I.16"
+    },
+    {
+      "from": "I.15",
+      "to": "I.16"
+    },
+    {
+      "from": "I.3",
+      "to": "I.16"
+    },
+    {
+      "from": "I.4",
+      "to": "I.16"
+    },
+    {
+      "from": "I.Post.1",
+      "to": "I.16"
+    },
+    {
+      "from": "I.Post.2",
+      "to": "I.16"
+    },
+    {
+      "from": "I.13",
+      "to": "I.17"
+    },
+    {
+      "from": "I.16",
+      "to": "I.17"
+    },
+    {
+      "from": "I.Post.2",
+      "to": "I.17"
+    },
+    {
+      "from": "I.16",
+      "to": "I.18"
+    },
+    {
+      "from": "I.3",
+      "to": "I.18"
+    },
+    {
+      "from": "I.5",
+      "to": "I.18"
+    },
+    {
+      "from": "I.18",
+      "to": "I.19"
+    },
+    {
+      "from": "I.5",
+      "to": "I.19"
+    },
+    {
+      "from": "I.19",
+      "to": "I.20"
+    },
+    {
+      "from": "I.5",
+      "to": "I.20"
+    },
+    {
+      "from": "I.16",
+      "to": "I.21"
+    },
+    {
+      "from": "I.20",
+      "to": "I.21"
+    },
+    {
+      "from": "I.20",
+      "to": "I.22"
+    },
+    {
+      "from": "I.3",
+      "to": "I.22"
+    },
+    {
+      "from": "I.22",
+      "to": "I.23"
+    },
+    {
+      "from": "I.8",
+      "to": "I.23"
+    },
+    {
+      "from": "I.19",
+      "to": "I.24"
+    },
+    {
+      "from": "I.23",
+      "to": "I.24"
+    },
+    {
+      "from": "I.4",
+      "to": "I.24"
+    },
+    {
+      "from": "I.5",
+      "to": "I.24"
+    },
+    {
+      "from": "I.24",
+      "to": "I.25"
+    },
+    {
+      "from": "I.4",
+      "to": "I.25"
+    },
+    {
+      "from": "I.16",
+      "to": "I.26"
+    },
+    {
+      "from": "I.4",
+      "to": "I.26"
+    },
+    {
+      "from": "I.16",
+      "to": "I.27"
+    },
+    {
+      "from": "I.Def.23",
+      "to": "I.27"
+    },
+    {
+      "from": "I.13",
+      "to": "I.28"
+    },
+    {
+      "from": "I.15",
+      "to": "I.28"
+    },
+    {
+      "from": "I.27",
+      "to": "I.28"
+    },
+    {
+      "from": "I.13",
+      "to": "I.29"
+    },
+    {
+      "from": "I.15",
+      "to": "I.29"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.29"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "I.29"
+    },
+    {
+      "from": "I.Post.5",
+      "to": "I.29"
+    },
+    {
+      "from": "I.27",
+      "to": "I.30"
+    },
+    {
+      "from": "I.29",
+      "to": "I.30"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.30"
+    },
+    {
+      "from": "I.23",
+      "to": "I.31"
+    },
+    {
+      "from": "I.27",
+      "to": "I.31"
+    },
+    {
+      "from": "I.13",
+      "to": "I.32"
+    },
+    {
+      "from": "I.29",
+      "to": "I.32"
+    },
+    {
+      "from": "I.31",
+      "to": "I.32"
+    },
+    {
+      "from": "I.27",
+      "to": "I.33"
+    },
+    {
+      "from": "I.29",
+      "to": "I.33"
+    },
+    {
+      "from": "I.4",
+      "to": "I.33"
+    },
+    {
+      "from": "I.26",
+      "to": "I.34"
+    },
+    {
+      "from": "I.29",
+      "to": "I.34"
+    },
+    {
+      "from": "I.4",
+      "to": "I.34"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "I.34"
+    },
+    {
+      "from": "I.29",
+      "to": "I.35"
+    },
+    {
+      "from": "I.34",
+      "to": "I.35"
+    },
+    {
+      "from": "I.4",
+      "to": "I.35"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.35"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "I.35"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "I.35"
+    },
+    {
+      "from": "I.33",
+      "to": "I.36"
+    },
+    {
+      "from": "I.34",
+      "to": "I.36"
+    },
+    {
+      "from": "I.35",
+      "to": "I.36"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.36"
+    },
+    {
+      "from": "I.31",
+      "to": "I.37"
+    },
+    {
+      "from": "I.34",
+      "to": "I.37"
+    },
+    {
+      "from": "I.35",
+      "to": "I.37"
+    },
+    {
+      "from": "I.31",
+      "to": "I.38"
+    },
+    {
+      "from": "I.34",
+      "to": "I.38"
+    },
+    {
+      "from": "I.36",
+      "to": "I.38"
+    },
+    {
+      "from": "I.31",
+      "to": "I.39"
+    },
+    {
+      "from": "I.37",
+      "to": "I.39"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.39"
+    },
+    {
+      "from": "I.31",
+      "to": "I.40"
+    },
+    {
+      "from": "I.38",
+      "to": "I.40"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.40"
+    },
+    {
+      "from": "I.34",
+      "to": "I.41"
+    },
+    {
+      "from": "I.37",
+      "to": "I.41"
+    },
+    {
+      "from": "I.10",
+      "to": "I.42"
+    },
+    {
+      "from": "I.23",
+      "to": "I.42"
+    },
+    {
+      "from": "I.31",
+      "to": "I.42"
+    },
+    {
+      "from": "I.38",
+      "to": "I.42"
+    },
+    {
+      "from": "I.41",
+      "to": "I.42"
+    },
+    {
+      "from": "I.34",
+      "to": "I.43"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "I.43"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "I.43"
+    },
+    {
+      "from": "I.15",
+      "to": "I.44"
+    },
+    {
+      "from": "I.29",
+      "to": "I.44"
+    },
+    {
+      "from": "I.31",
+      "to": "I.44"
+    },
+    {
+      "from": "I.42",
+      "to": "I.44"
+    },
+    {
+      "from": "I.43",
+      "to": "I.44"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.44"
+    },
+    {
+      "from": "I.Post.5",
+      "to": "I.44"
+    },
+    {
+      "from": "I.14",
+      "to": "I.45"
+    },
+    {
+      "from": "I.29",
+      "to": "I.45"
+    },
+    {
+      "from": "I.30",
+      "to": "I.45"
+    },
+    {
+      "from": "I.33",
+      "to": "I.45"
+    },
+    {
+      "from": "I.34",
+      "to": "I.45"
+    },
+    {
+      "from": "I.42",
+      "to": "I.45"
+    },
+    {
+      "from": "I.44",
+      "to": "I.45"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "I.45"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "I.45"
+    },
+    {
+      "from": "I.11",
+      "to": "I.46"
+    },
+    {
+      "from": "I.29",
+      "to": "I.46"
+    },
+    {
+      "from": "I.3",
+      "to": "I.46"
+    },
+    {
+      "from": "I.31",
+      "to": "I.46"
+    },
+    {
+      "from": "I.34",
+      "to": "I.46"
+    },
+    {
+      "from": "I.14",
+      "to": "I.47"
+    },
+    {
+      "from": "I.31",
+      "to": "I.47"
+    },
+    {
+      "from": "I.4",
+      "to": "I.47"
+    },
+    {
+      "from": "I.41",
+      "to": "I.47"
+    },
+    {
+      "from": "I.46",
+      "to": "I.47"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "I.47"
+    },
+    {
+      "from": "I.11",
+      "to": "I.48"
+    },
+    {
+      "from": "I.3",
+      "to": "I.48"
+    },
+    {
+      "from": "I.47",
+      "to": "I.48"
+    },
+    {
+      "from": "I.8",
+      "to": "I.48"
+    },
+    {
+      "from": "I.11",
+      "to": "II.1"
+    },
+    {
+      "from": "I.3",
+      "to": "II.1"
+    },
+    {
+      "from": "I.31",
+      "to": "II.1"
+    },
+    {
+      "from": "I.34",
+      "to": "II.1"
+    },
+    {
+      "from": "I.31",
+      "to": "II.2"
+    },
+    {
+      "from": "I.46",
+      "to": "II.2"
+    },
+    {
+      "from": "I.31",
+      "to": "II.3"
+    },
+    {
+      "from": "I.46",
+      "to": "II.3"
+    },
+    {
+      "from": "I.29",
+      "to": "II.4"
+    },
+    {
+      "from": "I.31",
+      "to": "II.4"
+    },
+    {
+      "from": "I.34",
+      "to": "II.4"
+    },
+    {
+      "from": "I.43",
+      "to": "II.4"
+    },
+    {
+      "from": "I.46",
+      "to": "II.4"
+    },
+    {
+      "from": "I.5",
+      "to": "II.4"
+    },
+    {
+      "from": "I.6",
+      "to": "II.4"
+    },
+    {
+      "from": "I.31",
+      "to": "II.5"
+    },
+    {
+      "from": "I.36",
+      "to": "II.5"
+    },
+    {
+      "from": "I.43",
+      "to": "II.5"
+    },
+    {
+      "from": "I.46",
+      "to": "II.5"
+    },
+    {
+      "from": "II.4",
+      "to": "II.5"
+    },
+    {
+      "from": "I.31",
+      "to": "II.6"
+    },
+    {
+      "from": "I.36",
+      "to": "II.6"
+    },
+    {
+      "from": "I.43",
+      "to": "II.6"
+    },
+    {
+      "from": "I.46",
+      "to": "II.6"
+    },
+    {
+      "from": "II.4",
+      "to": "II.6"
+    },
+    {
+      "from": "I.43",
+      "to": "II.7"
+    },
+    {
+      "from": "I.46",
+      "to": "II.7"
+    },
+    {
+      "from": "II.4",
+      "to": "II.7"
+    },
+    {
+      "from": "I.36",
+      "to": "II.8"
+    },
+    {
+      "from": "I.43",
+      "to": "II.8"
+    },
+    {
+      "from": "I.46",
+      "to": "II.8"
+    },
+    {
+      "from": "II.4",
+      "to": "II.8"
+    },
+    {
+      "from": "I.11",
+      "to": "II.9"
+    },
+    {
+      "from": "I.29",
+      "to": "II.9"
+    },
+    {
+      "from": "I.3",
+      "to": "II.9"
+    },
+    {
+      "from": "I.31",
+      "to": "II.9"
+    },
+    {
+      "from": "I.32",
+      "to": "II.9"
+    },
+    {
+      "from": "I.34",
+      "to": "II.9"
+    },
+    {
+      "from": "I.47",
+      "to": "II.9"
+    },
+    {
+      "from": "I.5",
+      "to": "II.9"
+    },
+    {
+      "from": "I.6",
+      "to": "II.9"
+    },
+    {
+      "from": "I.11",
+      "to": "II.10"
+    },
+    {
+      "from": "I.15",
+      "to": "II.10"
+    },
+    {
+      "from": "I.29",
+      "to": "II.10"
+    },
+    {
+      "from": "I.3",
+      "to": "II.10"
+    },
+    {
+      "from": "I.31",
+      "to": "II.10"
+    },
+    {
+      "from": "I.32",
+      "to": "II.10"
+    },
+    {
+      "from": "I.34",
+      "to": "II.10"
+    },
+    {
+      "from": "I.47",
+      "to": "II.10"
+    },
+    {
+      "from": "I.5",
+      "to": "II.10"
+    },
+    {
+      "from": "I.6",
+      "to": "II.10"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "II.10"
+    },
+    {
+      "from": "I.Post.5",
+      "to": "II.10"
+    },
+    {
+      "from": "II.9",
+      "to": "II.10"
+    },
+    {
+      "from": "I.10",
+      "to": "II.11"
+    },
+    {
+      "from": "I.3",
+      "to": "II.11"
+    },
+    {
+      "from": "I.46",
+      "to": "II.11"
+    },
+    {
+      "from": "I.47",
+      "to": "II.11"
+    },
+    {
+      "from": "II.6",
+      "to": "II.11"
+    },
+    {
+      "from": "I.12",
+      "to": "II.12"
+    },
+    {
+      "from": "I.47",
+      "to": "II.12"
+    },
+    {
+      "from": "II.4",
+      "to": "II.12"
+    },
+    {
+      "from": "I.12",
+      "to": "II.13"
+    },
+    {
+      "from": "I.47",
+      "to": "II.13"
+    },
+    {
+      "from": "II.7",
+      "to": "II.13"
+    },
+    {
+      "from": "I.10",
+      "to": "II.14"
+    },
+    {
+      "from": "I.3",
+      "to": "II.14"
+    },
+    {
+      "from": "I.45",
+      "to": "II.14"
+    },
+    {
+      "from": "I.47",
+      "to": "II.14"
+    },
+    {
+      "from": "II.5",
+      "to": "II.14"
+    }
+  ]
+}

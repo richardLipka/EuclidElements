@@ -1,0 +1,1179 @@
+/**
+ * Euclid's Elements — Unified Multi-Book Interactive Application (CZ / EN)
+ * Uses standalone `EuclidGeom` (`packages/euclid-geom/src/geom_engine.js`),
+ * `window.EUCLID_BUNDLE` (books, foundations, svgPreviews, dag),
+ * and `window.EUCLID_BUILDERS` (interactive SVG builders).
+ */
+(function () {
+  const BUNDLE = window.EUCLID_BUNDLE;
+  const BUILDERS = window.EUCLID_BUILDERS || {};
+  const GEOM = window.EuclidGeom;
+
+  const I18N = {
+    cs: {
+      appTitle: 'Eukleidovy Základy',
+      book0Label: '0 · Úvod, definice a postuláty',
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III', 'IV', 'V', 'VI'][n] || n}`,
+      introChapters: [
+        { id: 'intro', label: 'Úvod & Zdroje' },
+        { id: 'posts1', label: 'Postuláty (I.1–5)' },
+        { id: 'cns1', label: 'Obecné pojmy (I)' },
+        { id: 'defs1', label: 'Definice (Kniha I)' },
+        { id: 'defs2', label: 'Definice (Kniha II)' }
+      ],
+      dagBtn: 'Graf závislostí',
+      dragHint: 'Modré body lze táhnout myší',
+      staticHint: 'Vizuální náhled (lze stáhnout SVG/PNG)',
+      prevBtn: '◀ Zpět',
+      nextBtn: 'Další ▶',
+      playBtn: '▶ Přehrát',
+      pauseBtn: '⏸ Pauza',
+      allBtn: 'Vše',
+      areasBtn: 'Barvy ploch',
+      resetBtn: 'Reset',
+      stepLabel: (c, m) => `${c} / ${m}`,
+      stepFull: (c, m) => `Krok ${c} / ${m}`,
+      kindConstr: 'Konstrukční úloha (Q.E.F.)',
+      kindThm: 'Důkazová věta (Q.E.D.)',
+      claimPrefix: 'Tvrzení',
+      footnotesHead: 'Poznámky pod čarou',
+      negCondHead: (n) => `Negativní podmínky a hraniční případy (${n})`,
+      depsHead: 'Vnořené konstrukce, použité věty a skryté axiomy',
+      usesLabel: 'Používá:',
+      hiddenLabel: 'Skrytý předpoklad:',
+      inspectorIdle: 'Najeďte myší na výraz v textu nebo na bod, úsečku, kružnici, plochu či <strong>úhel</strong> v obrázku.',
+      foundInspector: 'Klikněte na postulát, obecný pojem či definici vlevo pro zobrazení jeho náhledu.',
+      lockedHint: 'Uzamčeno (klikem uvolníte)',
+      previewHint: 'Náhled',
+      popupJumpHere: 'Kliknutím přejdete na větu →',
+      popupJumpBook: (bk) => `Kliknutím přepnete na Knihu ${bk} →`,
+      popupJumpFound: 'Kliknutím otevřete v Úvodu & Postulátech →',
+      dagTitle: 'Graf závislostí vět a axiomů (DAG)',
+      dagAll: 'Vše (I–II)',
+      dagB1: 'Kniha I',
+      dagB2: 'Kniha II',
+      dagAnc: (id) => `Předci ${id}`,
+      dagClose: 'Zavřít ✕',
+      dagHint: 'Klikněte na libovolný uzel v grafu — rozsvítí se všechny vstupní (modře) i výstupní (jantarově) vazby a zde zobrazíte detaily s tlačítkem pro přechod na stranu.',
+      dagDependsOn: 'Závisí na (vstupní):',
+      dagUsedBy: 'Použito v (výstupní):',
+      dagNone: 'žádné',
+      dagOpenBtn: 'Přejít na tuto stranu →',
+      dagLegPost: 'Postulát / Obecný pojem',
+      dagLegDef: 'Definice',
+      dagLegConstr: 'Konstrukční úloha',
+      dagLegThm: 'Důkazová věta',
+      dagLegSel: 'Vybraný uzel',
+      dagLegIn: 'Závisí na (vstupní)',
+      dagLegOut: 'Použito v (výstupní)',
+      footerLicense: 'Kód &amp; <code>euclid-geom</code>: <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener">MIT</a> · Texty PerseusDL: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>',
+      parts: {
+        enunciation: 'Znění věty (Protasis)', setting_out: 'Zadání (Ekthesis)',
+        specification: 'Úkol / Tvrzení (Diorismos)', construction: 'Konstrukce (Kataskeue)',
+        proof: 'Důkaz (Apodeixis)', conclusion: 'Závěr (Symperasma)'
+      },
+      geomKind: {
+        pt: 'Bod', seg: 'Úsečka / přímka', circle: 'Kružnice',
+        angle: 'Úhel (objekt + ramena)', tri: 'Trojúhelník',
+        poly: 'Čtverec / obdélník (plocha)', gnomon: 'Gnómon / soudélník (plocha)'
+      }
+    },
+    en: {
+      appTitle: "Euclid's Elements",
+      book0Label: '0 · Introduction, Definitions & Postulates',
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III', 'IV', 'V', 'VI'][n] || n}`,
+      introChapters: [
+        { id: 'intro', label: 'Introduction & Sources' },
+        { id: 'posts1', label: 'Postulates (I.1–5)' },
+        { id: 'cns1', label: 'Common Notions (I)' },
+        { id: 'defs1', label: 'Definitions (Book I)' },
+        { id: 'defs2', label: 'Definitions (Book II)' }
+      ],
+      dagBtn: 'Dependency Graph',
+      dragHint: 'Blue points are draggable',
+      staticHint: 'Visual diagram (downloadable SVG/PNG)',
+      prevBtn: '◀ Prev',
+      nextBtn: 'Next ▶',
+      playBtn: '▶ Play',
+      pauseBtn: '⏸ Pause',
+      allBtn: 'All',
+      areasBtn: 'Area colors',
+      resetBtn: 'Reset',
+      stepLabel: (c, m) => `${c} / ${m}`,
+      stepFull: (c, m) => `Step ${c} / ${m}`,
+      kindConstr: 'Construction (Q.E.F.)',
+      kindThm: 'Theorem (Q.E.D.)',
+      claimPrefix: 'Claim',
+      footnotesHead: 'Footnotes',
+      negCondHead: (n) => `Boundary & negative conditions (${n})`,
+      depsHead: 'Dependencies, cited propositions & hidden axioms',
+      usesLabel: 'Uses:',
+      hiddenLabel: 'Hidden assumption:',
+      inspectorIdle: 'Hover any geometric symbol in the text or any point, segment, circle, polygon, or <strong>angle</strong> in the figure.',
+      foundInspector: 'Click any postulate, common notion, or definition on the left to preview its diagram.',
+      lockedHint: 'Locked (click to release)',
+      previewHint: 'Preview',
+      popupJumpHere: 'Click to jump to proposition →',
+      popupJumpBook: (bk) => `Click to open Book ${bk} →`,
+      popupJumpFound: 'Click to open in Introduction & Postulates →',
+      dagTitle: 'Theorem & Axiom Dependency Graph (DAG)',
+      dagAll: 'All (I–II)',
+      dagB1: 'Book I',
+      dagB2: 'Book II',
+      dagAnc: (id) => `Ancestors of ${id}`,
+      dagClose: 'Close ✕',
+      dagHint: 'Click any node in the graph to highlight all incoming (blue) and outgoing (amber) connections and inspect details, then use the button below to jump to that page.',
+      dagDependsOn: 'Depends on (incoming):',
+      dagUsedBy: 'Used by (outgoing):',
+      dagNone: 'none',
+      dagOpenBtn: 'Open this page →',
+      dagLegPost: 'Postulate / Common Notion',
+      dagLegDef: 'Definition',
+      dagLegConstr: 'Construction',
+      dagLegThm: 'Theorem',
+      dagLegSel: 'Selected node',
+      dagLegIn: 'Depends on (in)',
+      dagLegOut: 'Used by (out)',
+      footerLicense: 'Code &amp; <code>euclid-geom</code>: <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener">MIT</a> · PerseusDL texts: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>',
+      parts: {
+        enunciation: 'Enunciation (Protasis)', setting_out: 'Setting-out (Ekthesis)',
+        specification: 'Specification (Diorismos)', construction: 'Construction (Kataskeue)',
+        proof: 'Proof (Apodeixis)', conclusion: 'Conclusion (Symperasma)'
+      },
+      geomKind: {
+        pt: 'Point', seg: 'Line / segment', circle: 'Circle',
+        angle: 'Angle (object + arms)', tri: 'Triangle',
+        poly: 'Square / rectangle (area)', gnomon: 'Gnomon (area)'
+      }
+    }
+  };
+
+  const GRC_TO_LAT_DEFAULT = {
+    'Α': 'A', 'Β': 'B', 'Γ': 'C', 'Δ': 'D', 'Ε': 'E',
+    'Ζ': 'F', 'Η': 'G', 'Θ': 'H', 'Κ': 'K', 'Λ': 'L', 'Μ': 'M',
+    'Ν': 'N', 'Ξ': 'O', 'Ο': 'P', 'Π': 'Q', 'Ρ': 'R', 'Σ': 'S', 'Τ': 'T', 'Υ': 'U'
+  };
+
+  const FOUNDATION_MAP = {};
+  for (const bk of Object.values(BUNDLE.books)) {
+    const f = bk.foundations || {};
+    for (const grp of ['definitions', 'postulates', 'common_notions']) {
+      for (const item of (f[grp] || [])) {
+        FOUNDATION_MAP[item.id] = { ...item, group: grp, book: bk.book };
+      }
+    }
+  }
+
+  const state = {
+    uiLang: 'cs',
+    bookNum: 1,            // 0 = Intro & Postulates book; 1 = Book I; 2 = Book II
+    introChapter: 'intro', // 'intro' | 'posts1' | 'cns1' | 'defs1' | 'defs2'
+    selectedFoundId: 'I.Post.1',
+    propIdx: 0,
+    step: 0,
+    langs: { grc: true, grc_lat: false, en: true, cs: true, cs_mod: true },
+    labelScript: 'lat',
+    hoveredGeom: null,
+    lockedGeom: null,
+    hoveredAreaGroup: null,
+    showAreaColors: true,
+    freePoints: {},
+    dragging: null,
+    currentScene: null,
+    dagFilter: 'all',
+    dagSelectedId: null,
+    playTimer: null
+  };
+
+  const T = () => I18N[state.uiLang];
+  const getBook = () => BUNDLE.books[String(state.bookNum)];
+  const getProp = () => state.bookNum === 0 ? null : getBook().propositions[state.propIdx];
+  const maxStep = (prop) => prop ? Math.max(...prop.segments.map(s => s.step || 0), 0) : 0;
+
+  function getFreePoints(propId) {
+    if (!state.freePoints[propId]) {
+      const b = BUILDERS[propId];
+      state.freePoints[propId] = b && b.defaults ? JSON.parse(JSON.stringify(b.defaults)) : {};
+    }
+    return state.freePoints[propId];
+  }
+
+  function svgEl(tag, attrs = {}) {
+    const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+    return el;
+  }
+
+  function latToGrc(lat, prop) {
+    const inv = {};
+    const lmap = (prop && prop.letter_map) || GRC_TO_LAT_DEFAULT;
+    Object.entries(lmap).forEach(([g, l]) => inv[l] = g);
+    Object.entries(GRC_TO_LAT_DEFAULT).forEach(([g, l]) => { if (!inv[l]) inv[l] = g; });
+    return lat.split('').map(ch => inv[ch] || ch).join('');
+  }
+
+  function circlePerms(abc) {
+    const [a, b, c] = abc.split('');
+    return [a+b+c, a+c+b, b+a+c, b+c+a, c+a+b, c+b+a];
+  }
+
+  function romanToInt(rom) {
+    const vals = { I: 1, V: 5, X: 10, L: 50 };
+    let total = 0, prev = 0;
+    for (let i = rom.length - 1; i >= 0; i--) {
+      const v = vals[rom[i]] || 0;
+      total += v < prev ? -v : v;
+      prev = v;
+    }
+    return total;
+  }
+
+  function linkifyRefs(htmlStr) {
+    if (!htmlStr) return '';
+    let out = htmlStr.replace(/\b(?:(II|I)\.\s*)?(Post|C\.\s*N|Def)\.?\s*(\d{1,2})\b/gi, (match, bk, kindRaw, numStr) => {
+      const book = (bk || 'I').toUpperCase();
+      const kLow = kindRaw.replace(/\s+/g, '').toLowerCase();
+      const prefix = kLow.startsWith('post') ? 'Post' : (kLow.startsWith('def') ? 'Def' : 'C.N');
+      const fid = `${book}.${prefix}.${parseInt(numStr, 10)}`;
+      if (!FOUNDATION_MAP[fid]) return match;
+      return `<a class="prop-ref-link foundation-ref" href="#${fid}" data-found-jump="${fid}">${match}</a>`;
+    });
+    out = out.replace(/\b(II|I)\.\s*(\d{1,2}|[IVXL]{1,6})\.?(?!\s*(?:Post|Def|C\.\s*N))/g, (match, bk, numRaw) => {
+      const num = /^\d+$/.test(numRaw) ? parseInt(numRaw, 10) : romanToInt(numRaw.toUpperCase());
+      const bkNum = bk === 'II' ? 2 : 1;
+      const targetId = `${bk}.${num}`;
+      const bkObj = BUNDLE.books[String(bkNum)];
+      if (!bkObj || !bkObj.propositions.some(p => p.id === targetId)) return match;
+      const cls = bkNum === state.bookNum ? 'prop-ref-link' : 'prop-ref-link external-book';
+      return `<a class="${cls}" href="#${targetId}" data-prop-jump="${targetId}">${match}</a>`;
+    });
+    return out;
+  }
+
+  function annotateText(text, lang, prop) {
+    if (!text) return '';
+    const escaped = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const lmap = prop.letter_map || GRC_TO_LAT_DEFAULT;
+    const toLatFromGrc = (s) => s.split('').map(ch => lmap[ch] || GRC_TO_LAT_DEFAULT[ch] || ch).join('');
+    const toLatFromTranslit = (s) => {
+      const res = [];
+      for (let i = 0; i < s.length; i++) {
+        if (s.slice(i, i + 2) === 'TH') { res.push('H'); i++; }
+        else if (s[i] === 'Ē') res.push('G');
+        else if (s[i] === 'Z') res.push('F');
+        else if (s[i] === 'G') res.push('C');
+        else res.push(s[i]);
+      }
+      return res.join('');
+    };
+
+    const scene = state.currentScene;
+    const ptSet = new Set(), segList = [], polyList = [], angMap = {}, circMap = {};
+    if (scene) {
+      (scene.points || []).forEach(p => {
+        const k = p.label || p.key; if (k && k.length === 1) ptSet.add(k);
+        const idK = (p.id || '').replace('pt:', ''); if (idK && idK.length === 1) ptSet.add(idK);
+      });
+      (scene.segments || []).forEach(s => { const nm = s.id.replace('seg:', ''); if (!segList.includes(nm)) segList.push(nm); });
+      (scene.polygons || []).forEach(p => { const nm = p.id.replace('tri:', ''); if (!polyList.includes(nm)) polyList.push(nm); });
+      (scene.angles || []).forEach(a => {
+        const canon = a.id, raw = canon.replace('angle:', '');
+        angMap[raw] = canon; angMap[raw.split('').reverse().join('')] = canon;
+        (a.aliases || []).forEach(al => { const ar = al.replace(/^angle:/, ''); angMap[ar] = canon; angMap[ar.split('').reverse().join('')] = canon; });
+      });
+      (scene.circles || []).forEach(c => {
+        const name = c.label || c.id.split('|')[1] || c.id.replace('circle:', '');
+        if (name && name.length === 3) circlePerms(name).forEach(p => circMap[p] = c.id);
+      });
+    }
+    const segSet = new Set(segList.flatMap(s => [s, s.split('').reverse().join('')]));
+    const findPoly = (lat) => { const s = lat.split('').sort().join(''); const m = polyList.find(t => t.length === lat.length && t.split('').sort().join('') === s); return m ? 'tri:' + m : null; };
+    const findSeg = (lat) => { const rev = lat.split('').reverse().join(''); if (segSet.has(lat)) { const c = segList.find(s => s === lat || s === rev); return c ? 'seg:' + c : null; } return (lat.length === 1 && segList.includes(lat)) ? 'seg:' + lat : null; };
+    const findDynSeg = (lat) => (lat.length === 2 && lat[0] !== lat[1] && ptSet.has(lat[0]) && ptSet.has(lat[1])) ? 'seg:' + lat : null;
+
+    function detectContext(beforeStr, afterStr) {
+      const b = beforeStr.slice(-48).toLowerCase(), a = afterStr.slice(0, 28).toLowerCase();
+      const art = '(?:(?:τ[ὸοῦῷὰῶνῆῆς]|τῇ|τὴν|ὁ|ἡ|οἱ|αἱ|to|tou|tōi|tēi|tēn|tēs|ta|tōn|ho|hē|hoi|hai|the|na|nad|a|and|καὶ|kai)\\s+)*';
+      const listTail = '(?:(?:[a-uα-ω]{1,4}|th[a-u]?)\\s*(?:,|a|and|καὶ|kai)\\s*)?';
+      if (new RegExp(`(?:△|triangles?|trojúhelník[^\\s,.;:]*|τρίγων[^\\s,.;:]*|τριγών[^\\s,.;:]*|trigōn[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /(?:△|triangles?|trojúhelník[^\s,.;:]*|τρίγων[^\s,.;:]*|τριγών[^\s,.;:]*|trigōn[^\s,.;:]*)\s*$/.test(b) || /^\s*(?:τρίγων|τριγών|trigōn)/.test(a)) return 'poly';
+      if (new RegExp(`(?:squares?|čtverec|čtverc[^\\s,.;:]*|obdélník[^\\s,.;:]*|pravoúhelník[^\\s,.;:]*|gnóm[^\\s,.;:]*|gnomons?|soudélník[^\\s,.;:]*|γνώμ[^\\s,.;:]*|γνωμ[^\\s,.;:]*|gnōm[^\\s,.;:]*|parallelograms?|rovnoběžník[^\\s,.;:]*|doplněk|doplňk[^\\s,.;:]*|lichoběžník[^\\s,.;:]*|trapezium|mnohoúhelník[^\\s,.;:]*|útvar[^\\s,.;:]*|τετράγων[^\\s,.;:]*|τετραγών[^\\s,.;:]*|παραλληλόγραμμ[^\\s,.;:]*|παραλληλογράμμ[^\\s,.;:]*|παραπλήρωμ[^\\s,.;:]*|tetragōn[^\\s,.;:]*|parallēlogram[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /^\s*(?:τετράγων|τετραγών|παραλληλόγραμμ|παραλληλογράμμ|tetragōn|parallēlogram)/.test(a)) return 'poly';
+      if (new RegExp(`(?:∠|\\bangles?|\\búhel|\\búhl[^\\s,.;:]*|ὑπὸ|\\bhypo)\\s+${art}${listTail}$`).test(b) || /(?:∠|\bangles?|\búhel|\búhl[^\s,.;:]*|ὑπὸ|\bhypo)\s*$/.test(b) || /^\s*(?:γωνί|gōni)/.test(a)) return 'angle';
+      if (new RegExp(`(?:circles?|semicircles?|kruh[^\\s,.;:]*|kružnic[^\\s,.;:]*|půlkružnic[^\\s,.;:]*|κύκλ[^\\s,.;:]*|kykl[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /^\s*(?:κύκλ|kykl)/.test(a)) return 'circle';
+      if (new RegExp(`(?:points?|bod[^\\s,.;:]*|střed[^\\s,.;:]*|vrchol[^\\s,.;:]*|pat[^\\s,.;:]*|σημεῖ[^\\s,.;:]*|σημεί[^\\s,.;:]*|sēmei[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /^\s*(?:σημεῖ|σημεί|sēmei)/.test(a)) return 'pt';
+      if (/(?:lines?|sides?|bases?|přímk[^\s,.;:]*|polopřímk[^\s,.;:]*|úsečk[^\s,.;:]*|stran[^\s,.;:]*|základn[^\s,.;:]*|spojnic[^\s,.;:]*|ramen[^\s,.;:]*|poloměr[^\s,.;:]*|úhlopříčk[^\s,.;:]*|přepon[^\s,.;:]*|odvěsn[^\s,.;:]*|εὐθεῖ|εὐθεί|πλευρ|βάσι)/.test(b)) return 'seg';
+      return null;
+    }
+
+    function resolveRef(rawLetters, ctxHint) {
+      const lat = lang === 'grc' ? toLatFromGrc(rawLetters) : (lang === 'grc_lat' ? toLatFromTranslit(rawLetters) : rawLetters);
+      if (ctxHint === 'angle' && angMap[lat]) return angMap[lat];
+      if (ctxHint === 'poly') { const pm = findPoly(lat); if (pm) return pm; }
+      if (ctxHint === 'circle' && circMap[lat]) return circMap[lat];
+      if (ctxHint === 'pt' && lat.length === 1 && ptSet.has(lat)) return 'pt:' + lat;
+      if (ctxHint === 'seg') { const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm; }
+      if (lat.length === 4) return findPoly(lat);
+      if (lat.length === 3) return circMap[lat] || angMap[lat] || findPoly(lat);
+      if (lat.length === 2) return findSeg(lat) || findPoly(lat) || findDynSeg(lat);
+      if (lat.length === 1) return segList.includes(lat) ? 'seg:' + lat : (ptSet.has(lat) ? 'pt:' + lat : null);
+      return null;
+    }
+
+    const refPlaceholders = [];
+    let work = escaped;
+    if (lang !== 'grc' && lang !== 'grc_lat') {
+      work = work.replace(/\b(?:(?:II|I)\.\s*)?(?:Post|C\.\s*N|Def)\.?\s*\d{1,2}\b|\b(?:II|I)\.\s*(?:\d{1,2}|[IVXL]{1,6})\.?/gi, (m) => {
+        const idx = refPlaceholders.length; refPlaceholders.push(m); return `@@REF${idx}@@`;
+      });
+    }
+    if (lang === 'grc') {
+      work = work.replace(/[ΑΒΓΔΕΖΗΘΚΛΜΝΞΟΠΡΣΤΥ]{1,4}/g, (m, off, full) => {
+        const ref = resolveRef(m, detectContext(full.slice(0, off), full.slice(off + m.length)));
+        return ref ? `<span class="geom-token" data-geom="${ref}">${m}</span>` : m;
+      });
+    } else if (lang === 'grc_lat') {
+      work = work.replace(/\b(?:TH|[ABGDEZĒKLMNXOPRSTU]){1,4}\b/g, (m, off, full) => {
+        const ref = resolveRef(m, detectContext(full.slice(0, off), full.slice(off + m.length)));
+        return ref ? `<span class="geom-token" data-geom="${ref}">${m}</span>` : m;
+      });
+    } else {
+      work = work.replace(/([∠△]?)(\b[A-U]{1,4}\b)/g, (m, sym, letters, off, full) => {
+        if (/^(?:I|II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX)$/.test(letters)) return m;
+        const ctx = sym === '∠' ? 'angle' : (sym === '△' ? 'poly' : detectContext(full.slice(0, off), full.slice(off + m.length)));
+        if (letters === 'A' && !sym && ctx !== 'pt' && ctx !== 'seg') return m;
+        const ref = resolveRef(letters, ctx);
+        return ref ? `<span class="geom-token" data-geom="${ref}">${sym}${letters}</span>` : m;
+      });
+    }
+    if (refPlaceholders.length) work = work.replace(/@@REF(\d+)@@/g, (_, i) => linkifyRefs(refPlaceholders[Number(i)]));
+    return work;
+  }
+
+  function describeGeomId(id, prop) {
+    if (!id) return '';
+    const [kind, rest] = id.split(':');
+    const raw = rest.split('|')[1] || rest;
+    const grc = latToGrc(raw, prop);
+    const gk = T().geomKind;
+    let label = gk[kind] || kind;
+    if (kind === 'tri') label = ['NOP', 'KLM', 'STU'].includes(raw) ? gk.gnomon : (raw.length === 3 ? gk.tri : gk.poly);
+    return `<strong>${label} ${raw}</strong> &nbsp;·&nbsp; GRC: <span style="font-family:var(--font-grc)">${grc}</span>`;
+  }
+
+  function stopPlayback() {
+    if (state.playTimer) { clearInterval(state.playTimer); state.playTimer = null; }
+    const bp = document.getElementById('btn-play');
+    if (bp) { bp.textContent = T().playBtn; bp.classList.remove('active'); }
+  }
+
+  function scrollToActiveSegment() {
+    const card = document.querySelector(`.segment-card[data-step="${state.step}"]`);
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function jumpToPropById(targetId) {
+    stopPlayback();
+    const parts = targetId.split('.');
+    const bkNum = parts[0] === 'II' ? 2 : 1;
+    const bkObj = BUNDLE.books[String(bkNum)];
+    if (!bkObj) return false;
+    const idx = bkObj.propositions.findIndex(p => p.id === targetId);
+    if (idx < 0) return false;
+    state.bookNum = bkNum;
+    state.propIdx = idx;
+    state.step = maxStep(bkObj.propositions[idx]);
+    state.hoveredGeom = null;
+    state.lockedGeom = null;
+    state.hoveredAreaGroup = null;
+    if (window.location.hash !== '#' + targetId) history.replaceState(null, '', '#' + targetId);
+    renderAll();
+    document.getElementById('text-column').scrollTop = 0;
+    return true;
+  }
+
+  function jumpToFoundation(fid) {
+    const item = FOUNDATION_MAP[fid];
+    if (!item) return;
+    stopPlayback();
+    state.bookNum = 0;
+    state.selectedFoundId = fid;
+    if (item.book === 2) state.introChapter = 'defs2';
+    else if (item.group === 'postulates') state.introChapter = 'posts1';
+    else if (item.group === 'common_notions') state.introChapter = 'cns1';
+    else state.introChapter = 'defs1';
+    if (window.location.hash !== '#' + fid) history.replaceState(null, '', '#' + fid);
+    renderAll();
+    const el = document.getElementById('found-card-' + fid);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function renderHeader() {
+    document.getElementById('app-title').textContent = T().appTitle;
+    document.getElementById('btn-dag').textContent = T().dagBtn;
+    document.getElementById('btn-prev').textContent = T().prevBtn;
+    document.getElementById('btn-next').textContent = T().nextBtn;
+    document.getElementById('btn-play').textContent = state.playTimer ? T().pauseBtn : T().playBtn;
+    document.getElementById('btn-all').textContent = T().allBtn;
+    document.getElementById('btn-areas').textContent = T().areasBtn;
+    document.getElementById('btn-reset').textContent = T().resetBtn;
+    document.getElementById('footer-license').innerHTML = T().footerLicense;
+
+    const sel = document.getElementById('book-select');
+    sel.innerHTML = '';
+    const opt0 = document.createElement('option');
+    opt0.value = '0';
+    opt0.textContent = T().book0Label;
+    if (state.bookNum === 0) opt0.selected = true;
+    sel.appendChild(opt0);
+
+    Object.keys(BUNDLE.books).sort((a, b) => Number(a) - Number(b)).forEach(bkKey => {
+      const n = Number(bkKey);
+      const opt = document.createElement('option');
+      opt.value = String(n);
+      opt.textContent = T().bookLabel(n);
+      if (n === state.bookNum) opt.selected = true;
+      sel.appendChild(opt);
+    });
+  }
+
+  function renderCarousel() {
+    const car = document.getElementById('chapter-carousel');
+    car.innerHTML = '';
+    if (state.bookNum === 0) {
+      T().introChapters.forEach(ch => {
+        const b = document.createElement('button');
+        b.textContent = ch.label;
+        if (state.introChapter === ch.id) b.classList.add('active');
+        b.onclick = () => {
+          state.introChapter = ch.id;
+          if (ch.id === 'posts1') state.selectedFoundId = 'I.Post.1';
+          else if (ch.id === 'cns1') state.selectedFoundId = 'I.C.N.1';
+          else if (ch.id === 'defs1') state.selectedFoundId = 'I.Def.15';
+          else if (ch.id === 'defs2') state.selectedFoundId = 'II.Def.2';
+          renderAll();
+          document.getElementById('text-column').scrollTop = 0;
+        };
+        car.appendChild(b);
+      });
+    } else {
+      getBook().propositions.forEach((p, idx) => {
+        const b = document.createElement('button');
+        b.textContent = p.id;
+        b.title = state.uiLang === 'en' ? p.title_en : p.title_cs;
+        if (idx === state.propIdx) b.classList.add('active');
+        b.onclick = () => {
+          stopPlayback();
+          state.propIdx = idx;
+          state.step = maxStep(p);
+          state.hoveredGeom = null;
+          state.lockedGeom = null;
+          state.hoveredAreaGroup = null;
+          history.replaceState(null, '', '#' + p.id);
+          renderAll();
+          document.getElementById('text-column').scrollTop = 0;
+        };
+        car.appendChild(b);
+      });
+    }
+    const activeBtn = car.querySelector('button.active');
+    if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  }
+
+  function clearSvgLayers() {
+    ['layer-polys', 'layer-circles', 'layer-angles', 'layer-segments', 'layer-angle-arms', 'layer-points', 'layer-static-svg']
+      .forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = ''; });
+  }
+
+  function renderIntroCanvas() {
+    clearSvgLayers();
+    state.currentScene = null;
+    document.getElementById('warning-banner').classList.remove('visible');
+    document.getElementById('step-claim-banner').classList.remove('visible');
+    document.getElementById('step-timeline').innerHTML = '';
+    document.getElementById('area-legend').classList.remove('visible');
+    document.getElementById('live-metrics').classList.remove('visible');
+    document.getElementById('step-controls-left').style.display = 'none';
+    document.getElementById('btn-areas').style.display = 'none';
+    document.getElementById('btn-reset').style.display = 'none';
+    document.getElementById('drag-hint').textContent = T().staticHint;
+
+    const previewId = state.introChapter === 'intro' ? 'I.47' : state.selectedFoundId;
+    const prev = BUNDLE.svgPreviews[previewId] || BUNDLE.svgPreviews['I.Post.1'];
+    const found = FOUNDATION_MAP[previewId];
+    const title = found
+      ? `${found.short_id || found.id} — ${(state.uiLang === 'en' ? found.en : (found.cs_mod || found.cs)).slice(0, 68)}`
+      : (previewId === 'I.47' ? (state.uiLang === 'en' ? 'I.47 — Pythagorean Theorem (Preview)' : 'I.47 — Pythagorova věta (náhled)') : previewId);
+    document.getElementById('canvas-title').textContent = title;
+
+    if (prev && prev.svg) {
+      // Extract inner SVG markup (everything inside <svg ...>...</svg>) into #layer-static-svg
+      const inner = prev.svg.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
+      document.getElementById('layer-static-svg').innerHTML = inner;
+    }
+    document.getElementById('inspector-bar').innerHTML = `<span>${T().foundInspector}</span>`;
+  }
+
+  function renderGeometry() {
+    if (state.bookNum === 0) { renderIntroCanvas(); return; }
+
+    document.getElementById('step-controls-left').style.display = 'inline-flex';
+    document.getElementById('btn-areas').style.display = '';
+    document.getElementById('btn-reset').style.display = '';
+    document.getElementById('drag-hint').textContent = T().dragHint;
+
+    const prop = getProp();
+    const builder = BUILDERS[prop.id];
+    const scene = builder
+      ? (builder.dsl ? GEOM.buildSceneFromDSL(builder.dsl, getFreePoints(prop.id)) : builder.build(getFreePoints(prop.id)))
+      : { points: [], circles: [], segments: [], angles: [], polygons: [], warnings: [], broken: false };
+    state.currentScene = scene;
+    const curStep = state.step, maxS = maxStep(prop);
+
+    const shortTitle = (state.uiLang === 'en' ? prop.title_en : prop.title_cs) || '';
+    document.getElementById('canvas-title').textContent = `${prop.id} — ${shortTitle.length > 68 ? shortTitle.slice(0, 66) + '…' : shortTitle}`;
+    document.getElementById('step-indicator').textContent = T().stepLabel(curStep, maxS);
+    document.getElementById('btn-prev').disabled = curStep <= 0;
+    document.getElementById('btn-next').disabled = curStep >= maxS;
+
+    const banner = document.getElementById('warning-banner');
+    const frame = document.getElementById('canvas-frame');
+    if (scene.warnings && scene.warnings.length) { banner.innerHTML = scene.warnings.join('<br>'); banner.classList.add('visible'); }
+    else { banner.innerHTML = ''; banner.classList.remove('visible'); }
+    frame.classList.toggle('is-broken', !!scene.broken);
+
+    const curSeg = prop.segments.find(s => s.step === curStep);
+    const claimBanner = document.getElementById('step-claim-banner');
+    if (curSeg && (curSeg.claim || curSeg.op_label)) {
+      const titleStr = `${T().stepFull(curStep, maxS)} · ${curSeg.op_label || T().parts[curSeg.part] || curSeg.part}`;
+      const claimStr = curSeg.claim ? `<span class="step-claim-text">${linkifyRefs(curSeg.claim)}</span>` : '';
+      claimBanner.innerHTML = `<span class="step-claim-title">${titleStr}</span>${claimStr}`;
+      claimBanner.classList.add('visible');
+    } else { claimBanner.innerHTML = ''; claimBanner.classList.remove('visible'); }
+
+    const timeline = document.getElementById('step-timeline');
+    timeline.innerHTML = '';
+    for (let sIdx = 0; sIdx <= maxS; sIdx++) {
+      const sObj = prop.segments.find(s => s.step === sIdx);
+      const dot = document.createElement('button');
+      dot.className = 'step-dot' + (sIdx === curStep ? ' active' : (sIdx < curStep ? ' visited' : ''));
+      dot.textContent = String(sIdx);
+      dot.title = sObj ? `${T().stepFull(sIdx, maxS)}: ${sObj.op_label || T().parts[sObj.part] || sObj.part}` : `${sIdx}`;
+      dot.onclick = () => { stopPlayback(); state.step = sIdx; renderAll(); scrollToActiveSegment(); };
+      timeline.appendChild(dot);
+    }
+
+    const metricsEl = document.getElementById('live-metrics');
+    if (scene.metrics) { metricsEl.textContent = scene.metrics; metricsEl.classList.add('visible'); }
+    else metricsEl.classList.remove('visible');
+
+    const legendEl = document.getElementById('area-legend');
+    if (scene.areaLegend && scene.areaLegend.length && state.showAreaColors) {
+      legendEl.innerHTML = '';
+      scene.areaLegend.forEach(item => {
+        const chip = document.createElement('span');
+        chip.className = 'area-chip';
+        chip.dataset.areaGroup = item.group;
+        chip.innerHTML = `<span class="area-swatch swatch-${item.group}"></span><span>${item.label}</span>`;
+        chip.addEventListener('mouseenter', () => { state.hoveredAreaGroup = item.group; applyHighlights(); });
+        chip.addEventListener('mouseleave', () => { state.hoveredAreaGroup = null; applyHighlights(); });
+        legendEl.appendChild(chip);
+      });
+      legendEl.classList.add('visible');
+    } else { legendEl.innerHTML = ''; legendEl.classList.remove('visible'); }
+
+    const inStep = (item) => item.step <= curStep && (item.untilStep === undefined || curStep <= item.untilStep);
+    const isNew = (item) => curStep > 0 && item.step === curStep;
+    clearSvgLayers();
+
+    const lPolys = document.getElementById('layer-polys'), lCircles = document.getElementById('layer-circles'),
+          lAngles = document.getElementById('layer-angles'), lSegs = document.getElementById('layer-segments'),
+          lArms = document.getElementById('layer-angle-arms'), lPts = document.getElementById('layer-points');
+
+    function attachInteract(el, geomId, aliases = []) {
+      el.dataset.geom = geomId;
+      if (aliases.length) el.dataset.aliases = aliases.join(',');
+      el.addEventListener('mouseenter', () => { state.hoveredGeom = geomId; applyHighlights(); });
+      el.addEventListener('mouseleave', () => { state.hoveredGeom = null; applyHighlights(); });
+      el.addEventListener('click', (e) => { e.stopPropagation(); state.lockedGeom = state.lockedGeom === geomId ? null : geomId; applyHighlights(); });
+    }
+
+    (scene.polygons || []).filter(inStep).forEach(poly => {
+      const showArea = state.showAreaColors && poly.areaGroup && (poly.areaStep === undefined || curStep >= poly.areaStep);
+      const areaCls = showArea ? ` area-${poly.areaGroup}` : '';
+      const newCls = (isNew(poly) || (poly.areaStep !== undefined && poly.areaStep === curStep)) ? ' is-newly-added' : '';
+      const el = svgEl('polygon', { class: 'g-poly' + areaCls + newCls, points: poly.pts.map(pt => `${pt.x},${pt.y}`).join(' ') });
+      if (showArea) el.dataset.areaGroup = poly.areaGroup;
+      attachInteract(el, poly.id);
+      if (showArea) {
+        el.addEventListener('mouseenter', () => { state.hoveredAreaGroup = poly.areaGroup; applyHighlights(); });
+        el.addEventListener('mouseleave', () => { state.hoveredAreaGroup = null; applyHighlights(); });
+      }
+      lPolys.appendChild(el);
+    });
+
+    (scene.circles || []).filter(inStep).forEach(c => {
+      const vis = svgEl('circle', { class: `g-circle-vis ${c.broken ? 'is-broken' : ''} ${isNew(c) ? 'is-newly-added' : ''}`, cx: c.cx, cy: c.cy, r: c.r });
+      vis.dataset.geom = c.id;
+      const hit = svgEl('circle', { class: 'g-circle-hit', cx: c.cx, cy: c.cy, r: c.r });
+      attachInteract(hit, c.id);
+      lCircles.appendChild(vis); lCircles.appendChild(hit);
+    });
+
+    (scene.angles || []).filter(inStep).forEach(ang => {
+      const { sector, arcList } = GEOM.anglePaths(ang.vertex, ang.p1, ang.p2, ang.r, ang.arcs || 1);
+      const secEl = svgEl('path', { class: `g-angle-sector ${isNew(ang) ? 'is-newly-added' : ''}`, d: sector });
+      attachInteract(secEl, ang.id, ang.aliases || []);
+      lAngles.appendChild(secEl);
+      arcList.forEach(d => {
+        const arcEl = svgEl('path', { class: 'g-angle-arc', d });
+        arcEl.dataset.geom = ang.id; if (ang.aliases) arcEl.dataset.aliases = ang.aliases.join(',');
+        lAngles.appendChild(arcEl);
+      });
+      [ang.p1, ang.p2].forEach(endPt => {
+        const arm = svgEl('line', { class: 'g-angle-arm', x1: ang.vertex.x, y1: ang.vertex.y, x2: endPt.x, y2: endPt.y });
+        arm.dataset.angleOwner = ang.id; if (ang.aliases) arm.dataset.aliases = ang.aliases.join(',');
+        lArms.appendChild(arm);
+      });
+    });
+
+    (scene.segments || []).filter(inStep).forEach(s => {
+      const vis = svgEl('line', { class: `g-seg-vis ${s.cls || ''} ${isNew(s) ? 'is-newly-added' : ''}`, x1: s.a.x, y1: s.a.y, x2: s.b.x, y2: s.b.y });
+      vis.dataset.geom = s.id;
+      const hit = svgEl('line', { class: 'g-seg-hit', x1: s.a.x, y1: s.a.y, x2: s.b.x, y2: s.b.y });
+      attachInteract(hit, s.id);
+      lSegs.appendChild(vis); lSegs.appendChild(hit);
+    });
+
+    (scene.points || []).filter(inStep).forEach(p => {
+      const bindId = p.bindGeom || p.id;
+      if (!p.labelOnly) {
+        const dot = svgEl('circle', { class: `g-pt-dot ${p.draggable ? 'draggable' : ''} ${isNew(p) ? 'is-newly-added' : ''}`, cx: p.x, cy: p.y, r: p.draggable ? 6 : (p.subtle ? 3.5 : 4.5) });
+        attachInteract(dot, bindId);
+        if (p.draggable) {
+          dot.addEventListener('pointerdown', (e) => {
+            e.stopPropagation();
+            state.dragging = { propId: prop.id, key: p.key || p.id.replace('pt:', '') };
+            dot.setPointerCapture(e.pointerId);
+          });
+        }
+        lPts.appendChild(dot);
+      }
+      const baseLbl = p.label || p.key || '';
+      const lblText = state.labelScript === 'grc' ? latToGrc(baseLbl, prop) : baseLbl;
+      if (lblText) {
+        const lbl = svgEl('text', { class: 'g-pt-label', x: p.x + (p.dx || 0), y: p.y + (p.dy || 0), 'text-anchor': 'middle' });
+        lbl.textContent = lblText; lbl.dataset.geom = bindId; lPts.appendChild(lbl);
+      }
+    });
+
+    applyHighlights();
+  }
+
+  function renderIntroText() {
+    const col = document.getElementById('text-column');
+    const isEn = state.uiLang === 'en';
+    const b1f = BUNDLE.books['1'].foundations;
+    const b2f = BUNDLE.books['2'].foundations;
+
+    if (state.introChapter === 'intro') {
+      col.innerHTML = isEn ? `
+        <div class="prop-header">
+          <span class="prop-badge">Introduction · Project &amp; Methodology</span>
+          <h2 class="prop-title">Euclid's Elements — Multilingual Interactive Edition</h2>
+          <p class="prop-subtitle">Aligned Ancient Greek, transliteration, English, historical 1907 Czech, and modern Czech paired with interactive Euclidean SVG geometry.</p>
+        </div>
+        <div class="intro-card">
+          <h3>Textual Sources</h3>
+          <ul>
+            <li><strong>Ancient Greek (GRC):</strong> J. L. Heiberg, <em>Euclidis Elementa</em> — Perseus Digital Library (<code>perseus-grc2.xml</code>, CC BY-SA 4.0).</li>
+            <li><strong>English (EN):</strong> T. L. Heath, <em>The Thirteen Books of Euclid's Elements</em> — Perseus Digital Library (<code>perseus-eng2.xml</code>, CC BY-SA 4.0).</li>
+            <li><strong>Historical Czech (CS-1907):</strong> František Servít, <em>Eukleidovy Základy</em> (1907, Public Domain PDF scan).</li>
+            <li><strong>Multilingual display inspiration:</strong> <a href="https://github.com/richardLipka/SanskrtNaWeb" target="_blank" rel="noopener">SanskrtNaWeb</a>.</li>
+          </ul>
+        </div>
+        <div class="intro-card">
+          <h3>Tools &amp; Models Used</h3>
+          <ul>
+            <li><strong>OCR (Optical Character Recognition):</strong> <strong>Tesseract OCR 5.4.0</strong> (<code>ces.traineddata</code>) + <strong>PyMuPDF</strong> (300 DPI splitting of 2-up Servít 1907 PDF spreads).</li>
+            <li><strong>Text post-processing (Local LLM):</strong> <strong>Ollama · <code>jirictrnacty/OpenEuroLLM-Czech-FIX</code></strong> (Gemma-based Czech model). <em>Note: Gemma does not perform OCR; it exclusively cleans and repairs already-extracted Tesseract text paragraph by paragraph (≤ 480 chars) anchored against the English point alphabet.</em></li>
+            <li><strong>Curatorial LLM (Antigravity / Gemini):</strong> Trilingual verification (<code>GRC ↔ EN ↔ CS-1907</code>), Gold modern Czech (<code>CS-MOD</code>), mathematical footnotes, atomic proof decomposition, and interactive SVG / DSL geometry.</li>
+            <li><strong>Geometry Library:</strong> Standalone MIT-licensed <code>packages/euclid-geom</code> (reusable Euclidean DSL + SVG/PNG exporter).</li>
+          </ul>
+        </div>
+        <div class="intro-card">
+          <h3>Conversion Pipeline</h3>
+          <div class="pipeline-steps">
+            <span class="pipe-chip">1. Perseus XML Extract</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">2. Tesseract 5.4 OCR</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">3. Gemma Text Cleanup</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">4. 5-Layer Alignment &amp; Atomic Steps</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">5. Automated Validation</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">6. euclid-geom + DAG</span>
+          </div>
+        </div>
+      ` : `
+        <div class="prop-header">
+          <span class="prop-badge">Úvod · Projekt, zdroje a postup</span>
+          <h2 class="prop-title">Eukleidovy Základy — Vícejazyčná interaktivní edice</h2>
+          <p class="prop-subtitle">Propojení pěti zarovnaných jazykových vrstev (starořečtina, transliterace, angličtina, Servít 1907, moderní čeština) se živou SVG geometrií a grafem závislostí vět.</p>
+        </div>
+        <div class="intro-card">
+          <h3>Zdroje textů</h3>
+          <ul>
+            <li><strong>Starořečtina (GRC):</strong> J. L. Heiberg, <em>Euclidis Elementa</em> — Perseus Digital Library (<code>perseus-grc2.xml</code>, CC BY-SA 4.0).</li>
+            <li><strong>Angličtina (EN):</strong> T. L. Heath, <em>The Thirteen Books of Euclid's Elements</em> — Perseus Digital Library (<code>perseus-eng2.xml</code>, CC BY-SA 4.0).</li>
+            <li><strong>Historická čeština (CS-1907):</strong> František Servít, <em>Eukleidovy Základy</em> (1907, Public Domain, sken PDF).</li>
+            <li><strong>Inspirace pro vícejazyčné zobrazení:</strong> projekt <a href="https://github.com/richardLipka/SanskrtNaWeb" target="_blank" rel="noopener">SanskrtNaWeb</a>.</li>
+          </ul>
+        </div>
+        <div class="intro-card">
+          <h3>Použité nástroje a modely</h3>
+          <ul>
+            <li><strong>OCR (rozpoznávání textu ze skenů):</strong> <strong>Tesseract OCR 5.4.0</strong> (<code>ces.traineddata</code>) + <strong>PyMuPDF</strong> (rozdělení dvoustran PDF Servíta v 300 DPI).</li>
+            <li><strong>Post-processing textu (lokální LLM):</strong> <strong>Ollama · <code>jirictrnacty/OpenEuroLLM-Czech-FIX</code></strong> (český model na bázi Gemmy). <em>Gemma neprovádí OCR — zpracovává a čistí již připravený text z Tesseractu po malých odstavcích (≤ 480 znaků) s ukotvením v anglické abecedě bodů.</em></li>
+            <li><strong>Kurátorský LLM (Antigravity / Gemini):</strong> Trojjazyčné srovnání (<code>GRC ↔ EN ↔ CS-1907</code>), modernizace češtiny (<code>CS-MOD Gold</code>), poznámky pod čarou, rozklad dlouhých důkazů na atomické kroky a interaktivní SVG / DSL konstrukce.</li>
+            <li><strong>Geometrická knihovna:</strong> Samostatný znovupoužitelný balíček <code>packages/euclid-geom</code> (licence MIT).</li>
+          </ul>
+        </div>
+        <div class="intro-card">
+          <h3>Stručný nástin postupu převodu</h3>
+          <div class="pipeline-steps">
+            <span class="pipe-chip">1. Extrakce Perseus XML</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">2. Tesseract 5.4 OCR</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">3. Čištění textu Gemmou</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">4. 5 vrstev &amp; atomické kroky</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">5. Automatický audit</span><span class="pipe-arrow">→</span>
+            <span class="pipe-chip">6. euclid-geom + DAG</span>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    const mapChap = {
+      posts1: { title: isEn ? 'Book I — Postulates (1–5)' : 'Kniha I — Postuláty (1–5)', items: b1f.postulates || [] },
+      cns1: { title: isEn ? 'Book I — Common Notions (1, 2, 3, 7, 8)' : 'Kniha I — Obecné pojmy (1, 2, 3, 7, 8)', items: b1f.common_notions || [] },
+      defs1: { title: isEn ? 'Book I — Definitions (1–23)' : 'Kniha I — Definice (1–23)', items: b1f.definitions || [] },
+      defs2: { title: isEn ? 'Book II — Definitions (1–2)' : 'Kniha II — Definice (1–2)', items: b2f.definitions || [] }
+    };
+    const chap = mapChap[state.introChapter] || mapChap.posts1;
+    let html = `<div class="prop-header"><span class="prop-badge">${T().book0Label}</span><h2 class="prop-title">${chap.title}</h2></div>`;
+    chap.items.forEach(it => {
+      const isSel = it.id === state.selectedFoundId;
+      const hasPrev = !!BUNDLE.svgPreviews[it.id];
+      html += `<div class="segment-card ${isSel ? 'active-step' : ''}" id="found-card-${it.id}" data-found-select="${it.id}">`;
+      html += `<div class="segment-meta"><span>${it.short_id || it.id}</span>${hasPrev ? `<span class="step-pill">SVG</span>` : ''}</div>`;
+      if (state.langs.grc && it.grc) html += `<div class="lang-line"><span class="lang-tag">GRC</span><div class="lang-grc">${it.grc}</div></div>`;
+      if (state.langs.grc_lat && it.grc_lat) html += `<div class="lang-line"><span class="lang-tag">GRC-LAT</span><div class="lang-grc-lat">${it.grc_lat}</div></div>`;
+      if (state.langs.en && it.en) html += `<div class="lang-line"><span class="lang-tag">EN</span><div class="lang-en">${it.en}</div></div>`;
+      if (state.langs.cs && it.cs) html += `<div class="lang-line"><span class="lang-tag">CS-1907</span><div class="lang-cs">${it.cs}</div></div>`;
+      if (state.langs.cs_mod && it.cs_mod) html += `<div class="lang-line"><span class="lang-tag">CS-MOD</span><div class="lang-cs-mod">${it.cs_mod}</div></div>`;
+      html += `</div>`;
+    });
+    col.innerHTML = html;
+    col.querySelectorAll('[data-found-select]').forEach(card => {
+      card.addEventListener('click', () => {
+        state.selectedFoundId = card.dataset.foundSelect;
+        renderIntroCanvas();
+        col.querySelectorAll('.segment-card').forEach(c => c.classList.toggle('active-step', c.dataset.foundSelect === state.selectedFoundId));
+      });
+    });
+  }
+
+  function renderText() {
+    if (state.bookNum === 0) { renderIntroText(); return; }
+    const prop = getProp();
+    const col = document.getElementById('text-column');
+    const kindLabel = prop.kind === 'construction' ? T().kindConstr : T().kindThm;
+    const footnotes = (prop.footnotes || []).map((fn, i) => ({ ...fn, num: i + 1 }));
+    const mainTitle = state.uiLang === 'en' ? prop.title_en : prop.title_cs;
+    const subTitle = state.uiLang === 'en' ? prop.title_cs : prop.title_en;
+
+    let html = `
+      <div class="prop-header">
+        <span class="prop-badge">${prop.id} · ${kindLabel}</span>
+        <h2 class="prop-title">${prop.roman}. ${mainTitle}</h2>
+        <p class="prop-subtitle">${subTitle}</p>
+      </div>
+    `;
+
+    prop.segments.forEach((seg, idx) => {
+      const isActive = seg.step === state.step;
+      const stepFns = footnotes.filter(fn => fn.step === seg.step);
+      const fnSup = stepFns.map(fn => `<a class="fn-ref" data-fn="${fn.num}" title="${fn.source}">${fn.num}</a>`).join('');
+      html += `<div class="segment-card ${isActive ? 'active-step' : ''}" data-step="${seg.step}" data-seg-idx="${idx}">`;
+      html += `<div class="segment-meta"><span>${seg.op_label || T().parts[seg.part] || seg.part}${fnSup}</span><span class="step-pill">${T().stepFull(seg.step, maxStep(prop))}</span></div>`;
+      if (seg.claim) html += `<div class="seg-claim-badge">${T().claimPrefix}: ${linkifyRefs(seg.claim)}</div>`;
+      if (state.langs.grc && seg.grc) html += `<div class="lang-line"><span class="lang-tag">GRC</span><div class="lang-grc">${annotateText(seg.grc, 'grc', prop)}</div></div>`;
+      if (state.langs.grc_lat && seg.grc_lat) html += `<div class="lang-line"><span class="lang-tag">GRC-LAT</span><div class="lang-grc-lat">${annotateText(seg.grc_lat, 'grc_lat', prop)}</div></div>`;
+      if (state.langs.en && seg.en) html += `<div class="lang-line"><span class="lang-tag">EN</span><div class="lang-en">${annotateText(seg.en, 'en', prop)}</div></div>`;
+      if (state.langs.cs && seg.cs) html += `<div class="lang-line"><span class="lang-tag">CS-1907</span><div class="lang-cs">${annotateText(seg.cs, 'cs', prop)}</div></div>`;
+      if (state.langs.cs_mod && seg.cs_mod) html += `<div class="lang-line"><span class="lang-tag">CS-MOD</span><div class="lang-cs-mod">${annotateText(seg.cs_mod, 'cs_mod', prop)}</div></div>`;
+      html += `</div>`;
+    });
+
+    if (footnotes.length) {
+      html += `<div class="footnotes-section"><h3>${T().footnotesHead}</h3><ol class="footnotes-list">` +
+        footnotes.map(fn => `<li id="fn-item-${fn.num}"><span class="fn-source">${fn.source}</span>${linkifyRefs(fn.text)}</li>`).join('') + `</ol></div>`;
+    }
+    if (prop.negative_conditions && prop.negative_conditions.length) {
+      html += `<details class="meta-box"><summary>${T().negCondHead(prop.negative_conditions.length)}</summary><ul>` +
+        prop.negative_conditions.map(c => `<li>${linkifyRefs(c)}</li>`).join('') + `</ul></details>`;
+    }
+    if (prop.dependencies && ((prop.dependencies.explicit || []).length || (prop.dependencies.hidden_or_axiomatic || []).length)) {
+      html += `<details class="meta-box"><summary>${T().depsHead}</summary><ul>` +
+        (prop.dependencies.explicit || []).map(d => `<li><strong>${T().usesLabel}</strong> ${linkifyRefs(d)}</li>`).join('') +
+        (prop.dependencies.hidden_or_axiomatic || []).map(d => `<li><strong>${T().hiddenLabel}</strong> ${linkifyRefs(d)}</li>`).join('') + `</ul></details>`;
+    }
+
+    col.innerHTML = html;
+
+    col.querySelectorAll('.segment-card').forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('.geom-token, .fn-ref, .prop-ref-link')) return;
+        stopPlayback(); state.step = Number(card.dataset.step); renderAll();
+      });
+    });
+    col.querySelectorAll('.fn-ref').forEach(ref => {
+      ref.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const li = document.getElementById('fn-item-' + ref.dataset.fn);
+        if (li) { li.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); li.classList.add('fn-flash'); setTimeout(() => li.classList.remove('fn-flash'), 1200); }
+      });
+    });
+    col.querySelectorAll('.geom-token').forEach(tok => {
+      tok.addEventListener('mouseenter', () => { state.hoveredGeom = tok.dataset.geom; applyHighlights(); });
+      tok.addEventListener('mouseleave', () => { state.hoveredGeom = null; applyHighlights(); });
+      tok.addEventListener('click', (e) => { e.stopPropagation(); state.lockedGeom = state.lockedGeom === tok.dataset.geom ? null : tok.dataset.geom; applyHighlights(); });
+    });
+  }
+
+  function applyHighlights() {
+    if (state.bookNum === 0) return;
+    const prop = getProp(), scene = state.currentScene, active = state.hoveredGeom || state.lockedGeom;
+    const textSet = new Set(), svgSet = new Set();
+
+    if (state.hoveredAreaGroup && state.showAreaColors && scene) {
+      (scene.polygons || []).forEach(poly => { if (poly.areaGroup === state.hoveredAreaGroup) { svgSet.add(poly.id); textSet.add(poly.id); } });
+    }
+    document.querySelectorAll('.area-chip').forEach(ch => ch.classList.toggle('active', ch.dataset.areaGroup === state.hoveredAreaGroup));
+
+    const expandId = (gid) => {
+      textSet.add(gid); svgSet.add(gid);
+      if (!scene) return;
+      (scene.angles || []).forEach(ang => {
+        const normAliases = (ang.aliases || []).map(al => al.startsWith('angle:') ? al : 'angle:' + al);
+        const allIds = [ang.id, ...normAliases];
+        if (allIds.includes(gid)) { allIds.forEach(id => { textSet.add(id); svgSet.add(id); }); (ang.rays || []).forEach(r => svgSet.add(r)); }
+      });
+      (scene.polygons || []).forEach(poly => { if (poly.id === gid) (poly.edges || []).forEach(e => svgSet.add(e)); });
+    };
+
+    if (active) expandId(active);
+    else if (scene) { const curSeg = prop.segments.find(s => s.step === state.step); if (curSeg && curSeg.focus) curSeg.focus.forEach(expandId); }
+
+    document.querySelectorAll('#geom-svg .g-dyn-seg').forEach(n => n.remove());
+    if (scene) {
+      const staticSegs = new Set((scene.segments || []).map(s => s.id));
+      const ptByKey = {};
+      (scene.points || []).forEach(p => { const k = p.label || p.key; if (k) ptByKey[k] = p; const idK = (p.id || '').replace('pt:', ''); if (idK) ptByKey[idK] = p; });
+      const lAngles = document.getElementById('layer-angles');
+      svgSet.forEach(gid => {
+        if (gid.startsWith('seg:') && !staticSegs.has(gid)) {
+          const raw = gid.slice(4);
+          if (raw.length === 2 && ptByKey[raw[0]] && ptByKey[raw[1]] && lAngles) {
+            const p1 = ptByKey[raw[0]], p2 = ptByKey[raw[1]];
+            lAngles.appendChild(svgEl('line', { class: 'g-dyn-seg', x1: p1.x, y1: p1.y, x2: p2.x, y2: p2.y }));
+            svgSet.add('pt:' + raw[0]); svgSet.add('pt:' + raw[1]);
+          }
+        }
+      });
+    }
+
+    document.querySelectorAll('.geom-token').forEach(tok => tok.classList.toggle('is-highlighted', textSet.has(tok.dataset.geom)));
+    document.querySelectorAll('#geom-svg [data-geom]').forEach(el => {
+      const hit = svgSet.has(el.dataset.geom) || (el.dataset.aliases && el.dataset.aliases.split(',').some(a => svgSet.has(a) || svgSet.has('angle:' + a)));
+      el.classList.toggle('is-highlighted', !!hit);
+    });
+    document.querySelectorAll('#geom-svg .g-angle-arm').forEach(arm => {
+      const hit = svgSet.has(arm.dataset.angleOwner) || (arm.dataset.aliases && arm.dataset.aliases.split(',').some(a => svgSet.has(a) || svgSet.has('angle:' + a)));
+      arm.classList.toggle('is-highlighted', !!hit);
+    });
+
+    const bar = document.getElementById('inspector-bar');
+    bar.innerHTML = active
+      ? `<span>${describeGeomId(active, prop)}</span><span style="font-size:0.71rem;opacity:0.75">${state.lockedGeom ? T().lockedHint : T().previewHint}</span>`
+      : `<span>${T().inspectorIdle}</span>`;
+  }
+
+  // Interactive DAG: click node -> inspect incoming/outgoing connections -> jump from inspector popup!
+  function renderDagModal() {
+    const dag = BUNDLE.dag;
+    if (!dag) return;
+    const curProp = getProp();
+    const curId = curProp ? curProp.id : 'I.47';
+    if (!state.dagSelectedId) state.dagSelectedId = curId;
+
+    document.getElementById('dag-title').textContent = T().dagTitle;
+    document.getElementById('dag-close').textContent = T().dagClose;
+
+    const filters = document.getElementById('dag-filters');
+    filters.innerHTML = '';
+    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
+      const b = document.createElement('button');
+      b.className = 'btn' + (state.dagFilter === fid ? ' active' : '');
+      b.textContent = lbl;
+      b.onclick = () => { state.dagFilter = fid; renderDagModal(); };
+      filters.appendChild(b);
+    });
+
+    document.getElementById('dag-legend').innerHTML =
+      `<span class="dag-leg-item"><span class="dag-swatch" style="background:#D4A042"></span>${T().dagLegPost}</span>` +
+      `<span class="dag-leg-item"><span class="dag-swatch" style="background:#8E826E"></span>${T().dagLegDef}</span>` +
+      `<span class="dag-leg-item"><span class="dag-swatch" style="background:#1B4F8C"></span>${T().dagLegConstr}</span>` +
+      `<span class="dag-leg-item"><span class="dag-swatch" style="background:#3A4654"></span>${T().dagLegThm}</span>` +
+      `<span class="dag-leg-item"><span class="dag-swatch" style="background:#B06A12"></span>${T().dagLegSel}</span>` +
+      `<span class="dag-leg-item"><span class="dag-swatch" style="background:#1B4F8C;height:4px"></span>${T().dagLegIn}</span>` +
+      `<span class="dag-leg-item"><span class="dag-swatch" style="background:#B06A12;height:4px"></span>${T().dagLegOut}</span>`;
+
+    let nodes = dag.nodes, edges = dag.edges;
+    if (state.dagFilter === 'b1') {
+      const keep = new Set(nodes.filter(n => n.book === 1).map(n => n.id));
+      nodes = nodes.filter(n => keep.has(n.id));
+      edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
+    } else if (state.dagFilter === 'b2') {
+      const keep = new Set(nodes.filter(n => n.book === 2).map(n => n.id));
+      edges.forEach(e => { if (keep.has(e.to)) keep.add(e.from); });
+      nodes = nodes.filter(n => keep.has(n.id));
+      edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
+    } else if (state.dagFilter === 'ancestors') {
+      const keep = new Set([curId]);
+      let changed = true;
+      while (changed) { changed = false; edges.forEach(e => { if (keep.has(e.to) && !keep.has(e.from)) { keep.add(e.from); changed = true; } }); }
+      nodes = nodes.filter(n => keep.has(n.id));
+      edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
+    }
+
+    const byLayer = new Map();
+    nodes.forEach(n => { if (!byLayer.has(n.layer)) byLayer.set(n.layer, []); byLayer.get(n.layer).push(n); });
+    const layers = [...byLayer.keys()].sort((a, b) => a - b);
+    const colW = 100, rowH = 48, nodeW = 76, nodeH = 28, padX = 24, padY = 20;
+    const maxPerLayer = Math.max(...layers.map(l => byLayer.get(l).length), 1);
+    const svgW = Math.max(700, layers.length * colW + padX * 2);
+    const svgH = Math.max(400, maxPerLayer * rowH + padY * 2);
+
+    const pos = {};
+    layers.forEach((l, li) => {
+      const list = byLayer.get(l);
+      const startY = (svgH - list.length * rowH) / 2 + rowH / 2;
+      list.forEach((n, ni) => { pos[n.id] = { x: padX + li * colW + nodeW / 2, y: startY + ni * rowH }; });
+    });
+
+    const container = document.getElementById('dag-body');
+    container.innerHTML = '';
+    const dsvg = svgEl('svg', { width: svgW, height: svgH, viewBox: `0 0 ${svgW} ${svgH}` });
+    const gEdges = svgEl('g'), gNodes = svgEl('g');
+    dsvg.appendChild(gEdges); dsvg.appendChild(gNodes);
+
+    const selId = nodes.some(n => n.id === state.dagSelectedId) ? state.dagSelectedId : null;
+    const inSet = new Set(), outSet = new Set();
+    if (selId) {
+      edges.forEach(e => { if (e.to === selId) inSet.add(e.from); if (e.from === selId) outSet.add(e.to); });
+    }
+
+    edges.forEach(e => {
+      const p1 = pos[e.from], p2 = pos[e.to];
+      if (!p1 || !p2) return;
+      const mx = (p1.x + p2.x) / 2;
+      let cls = 'dag-edge';
+      if (selId) {
+        if (e.to === selId) cls += ' is-in';
+        else if (e.from === selId) cls += ' is-out';
+        else cls += ' is-dimmed';
+      }
+      gEdges.appendChild(svgEl('path', { class: cls, d: `M ${p1.x + nodeW / 2} ${p1.y} C ${mx} ${p1.y}, ${mx} ${p2.y}, ${p2.x - nodeW / 2} ${p2.y}` }));
+    });
+
+    nodes.forEach(n => {
+      const p = pos[n.id];
+      const isSel = n.id === selId;
+      const isRelated = !selId || isSel || inSet.has(n.id) || outSet.has(n.id);
+      const fill = isSel ? '#B06A12'
+        : (n.kind === 'postulate' || n.kind === 'common_notion') ? '#D4A042'
+        : n.kind === 'definition' ? '#8E826E'
+        : n.kind === 'construction' ? '#1B4F8C' : '#3A4654';
+      const g = svgEl('g', { class: 'dag-node' + (isRelated ? '' : ' is-dimmed'), transform: `translate(${p.x - nodeW / 2}, ${p.y - nodeH / 2})` });
+      g.appendChild(svgEl('rect', { width: nodeW, height: nodeH, rx: 5, fill, stroke: isSel ? '#1B1A17' : '#FDFBF4', 'stroke-width': isSel ? 2.5 : 1.2 }));
+      const txt = svgEl('text', { x: nodeW / 2, y: nodeH / 2 + 4, 'text-anchor': 'middle', fill: '#FDFBF4', 'font-family': 'Inter, sans-serif', 'font-size': 11, 'font-weight': 700 });
+      txt.textContent = n.short_id || n.id;
+      g.appendChild(txt);
+      // Click selects node for inspection (does NOT jump immediately!)
+      g.addEventListener('click', () => { state.dagSelectedId = n.id; renderDagModal(); });
+      gNodes.appendChild(g);
+    });
+    container.appendChild(dsvg);
+
+    // Populate DAG Inspector Panel (with preview, clickable neighbors, AND explicit jump button!)
+    const insp = document.getElementById('dag-inspector');
+    const selNode = dag.nodes.find(n => n.id === selId);
+    if (!selNode) {
+      insp.innerHTML = `<p style="color:var(--ink-muted)">${T().dagHint}</p>`;
+      return;
+    }
+    const prev = BUNDLE.svgPreviews[selNode.id];
+    const title = state.uiLang === 'en' ? selNode.title_en : selNode.title_cs;
+    const inChips = [...inSet].map(id => `<button class="dag-chip in" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
+    const outChips = [...outSet].map(id => `<button class="dag-chip out" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
+    insp.innerHTML =
+      `<h3>${selNode.short_id || selNode.id}</h3>` +
+      `<div class="dag-insp-title">${title}</div>` +
+      (prev ? `<div class="dag-insp-svg">${prev.svg}</div>` : '') +
+      `<button class="btn primary" id="dag-jump-btn" style="width:100%;padding:7px;margin-bottom:12px">${T().dagOpenBtn}</button>` +
+      `<div><strong>${T().dagDependsOn}</strong></div><div class="dag-chip-list">${inChips}</div>` +
+      `<div><strong>${T().dagUsedBy}</strong></div><div class="dag-chip-list">${outChips}</div>`;
+
+    insp.querySelectorAll('[data-dag-pick]').forEach(btn => {
+      btn.onclick = () => { state.dagSelectedId = btn.dataset.dagPick; renderDagModal(); };
+    });
+    document.getElementById('dag-jump-btn').onclick = () => {
+      document.getElementById('dag-modal').classList.remove('visible');
+      if (selNode.kind === 'construction' || selNode.kind === 'theorem') jumpToPropById(selNode.id);
+      else jumpToFoundation(selNode.id);
+    };
+  }
+
+  // Hover preview popup on text links
+  const popup = document.getElementById('prop-preview-popup');
+  function positionPopup(e) {
+    const pad = 14, w = 296, h = 290;
+    let x = e.clientX + 16, y = e.clientY + 16;
+    if (x + w + pad > window.innerWidth) x = Math.max(pad, e.clientX - w - 16);
+    if (y + h + pad > window.innerHeight) y = Math.max(pad, e.clientY - h - 16);
+    popup.style.left = x + 'px'; popup.style.top = y + 'px';
+  }
+  function hidePreviewPopup() { popup.classList.remove('visible'); }
+  function showPreviewPopup(id, kind, e) {
+    const prev = BUNDLE.svgPreviews[id];
+    if (kind === 'found') {
+      const it = FOUNDATION_MAP[id]; if (!it) return;
+      const body = state.uiLang === 'en' ? it.en : (it.cs_mod || it.cs);
+      popup.innerHTML =
+        `<div class="prop-preview-head"><span class="prop-preview-id found">${it.short_id || it.id}</span></div>` +
+        (prev ? `<div class="prop-preview-svg" style="margin-bottom:6px">${prev.svg}</div>` : '') +
+        `<div class="prop-preview-body">${body}</div>` +
+        `<div class="prop-preview-foot">${T().popupJumpFound}</div>`;
+    } else {
+      const bkNum = id.startsWith('II.') ? 2 : 1;
+      const propObj = (BUNDLE.books[String(bkNum)]?.propositions || []).find(p => p.id === id);
+      if (!prev && !propObj) return;
+      const title = propObj ? (state.uiLang === 'en' ? propObj.title_en : propObj.title_cs) : prev.title_cs;
+      const foot = bkNum === state.bookNum ? T().popupJumpHere : T().popupJumpBook(bkNum === 2 ? 'II' : 'I');
+      popup.innerHTML =
+        `<div class="prop-preview-head"><span class="prop-preview-id">${id}</span><span class="prop-preview-title">${title}</span></div>` +
+        (prev ? `<div class="prop-preview-svg">${prev.svg}</div>` : '') +
+        `<div class="prop-preview-foot">${foot}</div>`;
+    }
+    positionPopup(e); popup.classList.add('visible');
+  }
+
+  document.addEventListener('click', (e) => {
+    const lnk = e.target.closest('.prop-ref-link');
+    if (!lnk) return;
+    e.preventDefault(); e.stopPropagation(); hidePreviewPopup();
+    if (lnk.dataset.foundJump) jumpToFoundation(lnk.dataset.foundJump);
+    else if (lnk.dataset.propJump) jumpToPropById(lnk.dataset.propJump);
+  });
+
+  let activeHoverLink = null;
+  document.addEventListener('mouseover', (e) => {
+    const lnk = e.target.closest('.prop-ref-link');
+    if (!lnk) return;
+    activeHoverLink = lnk;
+    if (lnk.dataset.foundJump) showPreviewPopup(lnk.dataset.foundJump, 'found', e);
+    else if (lnk.dataset.propJump) showPreviewPopup(lnk.dataset.propJump, 'prop', e);
+  });
+  document.addEventListener('mousemove', (e) => { if (activeHoverLink && popup.classList.contains('visible')) positionPopup(e); });
+  document.addEventListener('mouseout', (e) => { if (activeHoverLink && (!e.relatedTarget || !activeHoverLink.contains(e.relatedTarget))) { activeHoverLink = null; hidePreviewPopup(); } });
+
+  // Events: book select, carousel arrows, dragging, language & UI toggles, SVG/PNG downloads, DAG modal
+  document.getElementById('book-select').addEventListener('change', (e) => {
+    stopPlayback();
+    state.bookNum = Number(e.target.value);
+    state.propIdx = 0;
+    state.step = state.bookNum === 0 ? 0 : maxStep(getProp());
+    state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
+    renderAll();
+    document.getElementById('text-column').scrollTop = 0;
+  });
+
+  document.getElementById('carousel-left').onclick = () => { document.getElementById('chapter-carousel').scrollBy({ left: -260, behavior: 'smooth' }); };
+  document.getElementById('carousel-right').onclick = () => { document.getElementById('chapter-carousel').scrollBy({ left: 260, behavior: 'smooth' }); };
+
+  const svg = document.getElementById('geom-svg');
+  svg.addEventListener('pointermove', (e) => {
+    if (!state.dragging) return;
+    const rect = svg.getBoundingClientRect();
+    const x = Math.max(25, Math.min(535, ((e.clientX - rect.left) / rect.width) * 560));
+    const y = Math.max(25, Math.min(415, ((e.clientY - rect.top) / rect.height) * 440));
+    const fp = getFreePoints(state.dragging.propId);
+    if (fp[state.dragging.key]) { fp[state.dragging.key] = { x, y }; renderGeometry(); }
+  });
+  window.addEventListener('pointerup', () => { state.dragging = null; });
+  svg.addEventListener('click', () => { if (state.lockedGeom) { state.lockedGeom = null; applyHighlights(); } });
+
+  document.getElementById('ui-cs').onclick = () => { state.uiLang = 'cs'; document.getElementById('ui-cs').classList.add('active'); document.getElementById('ui-en').classList.remove('active'); renderAll(); };
+  document.getElementById('ui-en').onclick = () => { state.uiLang = 'en'; document.getElementById('ui-en').classList.add('active'); document.getElementById('ui-cs').classList.remove('active'); renderAll(); };
+
+  ['grc', 'grc_lat', 'en', 'cs', 'cs_mod'].forEach(lang => {
+    const btn = document.getElementById('toggle-' + lang);
+    btn.onclick = () => {
+      if (state.langs[lang] && Object.values(state.langs).filter(Boolean).length === 1) return;
+      state.langs[lang] = !state.langs[lang]; btn.classList.toggle('active', state.langs[lang]); renderText(); applyHighlights();
+    };
+  });
+
+  document.getElementById('labels-lat').onclick = () => { state.labelScript = 'lat'; document.getElementById('labels-lat').classList.add('active'); document.getElementById('labels-grc').classList.remove('active'); renderGeometry(); };
+  document.getElementById('labels-grc').onclick = () => { state.labelScript = 'grc'; document.getElementById('labels-grc').classList.add('active'); document.getElementById('labels-lat').classList.remove('active'); renderGeometry(); };
+
+  document.getElementById('btn-play').onclick = () => {
+    if (state.playTimer) { stopPlayback(); return; }
+    const maxS = maxStep(getProp());
+    if (state.step >= maxS) { state.step = maxS > 1 ? 1 : 0; renderAll(); scrollToActiveSegment(); }
+    const bp = document.getElementById('btn-play'); bp.textContent = T().pauseBtn; bp.classList.add('active');
+    state.playTimer = setInterval(() => {
+      if (state.step >= maxStep(getProp())) { stopPlayback(); return; }
+      state.step += 1; renderAll(); scrollToActiveSegment();
+    }, 2400);
+  };
+  document.getElementById('btn-prev').onclick = () => { stopPlayback(); state.step = Math.max(0, state.step - 1); renderAll(); scrollToActiveSegment(); };
+  document.getElementById('btn-next').onclick = () => { stopPlayback(); state.step = Math.min(maxStep(getProp()), state.step + 1); renderAll(); scrollToActiveSegment(); };
+  document.getElementById('btn-all').onclick = () => { stopPlayback(); state.step = maxStep(getProp()); renderAll(); };
+  document.getElementById('btn-areas').onclick = (e) => { state.showAreaColors = !state.showAreaColors; e.target.classList.toggle('active', state.showAreaColors); renderGeometry(); };
+  document.getElementById('btn-reset').onclick = () => { if (getProp()) { delete state.freePoints[getProp().id]; renderGeometry(); } };
+
+  // SVG & PNG Downloads via standalone `EuclidGeom` library!
+  const exportBaseName = () => state.bookNum === 0
+    ? `Euclid_${state.selectedFoundId.replace(/\./g, '_')}`
+    : `Euclid_${getProp().id.replace('.', '_')}_step${state.step}`;
+  document.getElementById('btn-dl-svg').onclick = () => GEOM.downloadSvg(svg, exportBaseName() + '.svg');
+  document.getElementById('btn-dl-png').onclick = () => GEOM.downloadPng(svg, exportBaseName() + '.png', 2);
+
+  document.getElementById('btn-dag').onclick = () => {
+    state.dagSelectedId = getProp() ? getProp().id : state.selectedFoundId;
+    document.getElementById('dag-modal').classList.add('visible');
+    renderDagModal();
+  };
+  document.getElementById('dag-close').onclick = () => { document.getElementById('dag-modal').classList.remove('visible'); };
+  document.getElementById('dag-modal').addEventListener('click', (e) => { if (e.target.id === 'dag-modal') e.target.classList.remove('visible'); });
+
+  function renderAll() { renderHeader(); renderCarousel(); renderGeometry(); renderText(); applyHighlights(); }
+
+  window.addEventListener('hashchange', () => {
+    const h = window.location.hash.replace(/^#/, '');
+    if (FOUNDATION_MAP[h]) jumpToFoundation(h);
+    else if (h) jumpToPropById(h);
+  });
+
+  const initHash = window.location.hash.replace(/^#/, '');
+  if (FOUNDATION_MAP[initHash]) jumpToFoundation(initHash);
+  else if (!initHash || !jumpToPropById(initHash)) { state.step = maxStep(getProp()); renderAll(); }
+})();

@@ -1,0 +1,9 @@
+# Large binary sources, OCR page renders, and local model artifacts
+sources/*.pdf
+tessdata/
+ocr_work/pages/
+ocr_work/raw_ocr_*.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

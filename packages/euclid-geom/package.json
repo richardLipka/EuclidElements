@@ -1,0 +1,15 @@
+{
+  "name": "euclid-geom",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency Euclidean interactive SVG geometry engine, declarative construction DSL, equal-area proof highlighter, and SVG/PNG exporter.",
+  "main": "src/geom_engine.js",
+  "module": "src/geom_engine.js",
+  "license": "MIT",
+  "author": "Richard Lipka (KIV, FAV ZČU)",
+  "keywords": ["euclid", "geometry", "svg", "interactive", "dsl", "education"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/richardLipka/EuclidElements.git",
+    "directory": "packages/euclid-geom"
+  }
+}

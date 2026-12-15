@@ -1,0 +1,1935 @@
+{
+  "meta": {
+    "work": "Euclid's Elements — Book II",
+    "book": 2,
+    "languages": [
+      "grc",
+      "grc_lat",
+      "en",
+      "cs",
+      "cs_mod"
+    ],
+    "sources": {
+      "grc": "J. L. Heiberg (PerseusDL/canonical-greekLit, perseus-grc2, CC BY-SA 4.0)",
+      "en": "T. L. Heath (PerseusDL/canonical-greekLit, perseus-eng2, CC BY-SA 4.0)",
+      "cs": "František Servít (1907, Public Domain) — Tesseract 5.4 + OpenEuroLLM-Czech-FIX + trilingual verification"
+    }
+  },
+  "definitions": [
+    {
+      "id": "II.Def.1",
+      "number": 1,
+      "grc": "πᾶν παραλληλόγραμμον ὀρθογώνιον περιέχεσθαι λέγεται ὑπὸ δύο τῶν τὴν ὀρθὴν γωνίαν περιεχουσῶν εὐθειῶν.",
+      "grc_lat": "pan parallēlogrammon orthogōnion periechesthai legetai hypo dyo tōn tēn orthēn gōnian periechousōn eutheiōn.",
+      "en": "Any rectangular parallelogram is said to be contained by the two straight lines containing the right angle.",
+      "cs": "O každém pravoúhlém rovnoběžníku se říká, že jest sevřen dvěma přímkami pravý úhel svírajícími.",
+      "cs_mod": "O každém obdélníku říkáme, že je určen (sevřen) dvěma stranami, které svírají pravý úhel.",
+      "short_id": "II.Def.1"
+    },
+    {
+      "id": "II.Def.2",
+      "number": 2,
+      "grc": "παντὸς δὲ παραλληλογράμμου χωρίου τῶν περὶ τὴν διάμετρον αὐτοῦ παραλληλογράμμων ἓν ὁποιονοῦν σὺν τοῖς δυσὶ παραπληρώμασι γνώμων καλείσθω.",
+      "grc_lat": "pantos de parallēlogrammou chōriou tōn peri tēn diametron autou parallēlogrammōn hen hopoionoun syn tois dysi paraplērōmasi gnōmōn kaleisthō.",
+      "en": "And in any parallelogrammic area let any one whatever of the parallelograms about its diameter with the two complements be called a gnomon.",
+      "cs": "V každém pak útvaru rovnoběžníkovém každý z rovnoběžníků při úhlopříčce s oběma doplňky slove soudélník (gnómon).",
+      "cs_mod": "V každém rovnoběžníku nazýváme kterýkoli ze dvou rovnoběžníků ležících podél úhlopříčky spolu s oběma doplňky gnómonem.",
+      "short_id": "II.Def.2"
+    }
+  ],
+  "propositions": [
+    {
+      "id": "II.1",
+      "number": 1,
+      "roman": "I",
+      "kind": "theorem",
+      "title_en": "If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut straight line and each of the segments.",
+      "title_cs": "Jsou-li dány dvě úsečky a jedna z nich je rozdělena na libovolný počet částí, pak obdélník o stranách daných těmito dvěma úsečkami má stejný obsah jako součet obdélníků sestrojených z nerozdělené úsečky a každé jednotlivé části druhé úsečky.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "K",
+          "L"
+        ],
+        "segments": [
+          "BC",
+          "BD",
+          "BF",
+          "BG",
+          "BH",
+          "BK",
+          "CH",
+          "DE",
+          "DK",
+          "DL",
+          "EC",
+          "EH",
+          "EL",
+          "GB",
+          "GH"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": []
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν ὦσι δύο εὐθεῖαι, τμηθῇ δὲ ἡ ἑτέρα αὐτῶν εἰς ὁσαδηποτοῦν τμήματα, τὸ περιεχόμενον ὀρθογώνιον ὑπὸ τῶν δύο εὐθειῶν ἴσον ἐστὶ τοῖς ὑπό τε τῆς ἀτμήτου καὶ ἑκάστου τῶν τμημάτων περιεχομένοις ὀρθογωνίοις.",
+          "grc_lat": "ean ōsi dyo eutheiai, tmēthēi de hē hetera autōn eis hosadēpotoun tmēmata, to periechomenon orthogōnion hypo tōn dyo eutheiōn ison esti tois hypo te tēs atmētou kai hekastou tōn tmēmatōn periechomenois orthogōniois.",
+          "en": "If there be two straight lines, and one of them be cut into any number of segments whatever, the rectangle contained by the two straight lines is equal to the rectangles contained by the uncut straight line and each of the segments.",
+          "cs": "Když jsou dvě přímky a jedna z nich se rozdělí na několik dílů, pravoúhelník sevřený těmi dvěma přímkami rovná se pravoúhelníkům sevřeným přímkou nerozdělenou a každou z úseček.",
+          "cs_mod": "Jsou-li dány dvě úsečky a jedna z nich je rozdělena na libovolný počet částí, pak obdélník o stranách daných těmito dvěma úsečkami má stejný obsah jako součet obdélníků sestrojených z nerozdělené úsečky a každé jednotlivé části druhé úsečky."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "ἔστωσαν δύο εὐθεῖαι αἱ Α, ΒΓ, καὶ τετμήσθω ἡ ΒΓ, ὡς ἔτυχεν, κατὰ τὰ Δ, Ε σημεῖα· λέγω, ὅτι τὸ ὑπὸ τῶν Α, ΒΓ περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ τε ὑπὸ τῶν Α, ΒΔ περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ὑπὸ τῶν Α, ΔΕ καὶ ἔτι τῷ ὑπὸ τῶν Α, ΕΓ.",
+          "grc_lat": "estōsan dyo eutheiai hai A, BG, kai tetmēsthō hē BG, hōs etychen, kata ta D, E sēmeia; legō, hoti to hypo tōn A, BG periechomenon orthogōnion ison esti tōi te hypo tōn A, BD periechomenōi orthogōniōi kai tōi hypo tōn A, DE kai eti tōi hypo tōn A, EG.",
+          "en": "Let A, BC be two straight lines, and let BC be cut at random at the points D, E; I say that the rectangle contained by A, BC is equal to the rectangle contained by A, BD, that contained by A, DE and that contained by A, EC.",
+          "cs": "Buďte dvě přímky A, BC, a BC buď rozdělena jakkoli v bodech D, E; pravím, že pravoúhelník sevřený přímkami A, BC rovná se pravoúhelníkům sevřeným přímkami A, BD a A, DE a ještě A, EC.",
+          "cs_mod": "Nechť jsou dány dvě úsečky A a BC, přičemž úsečka BC je libovolně rozdělena v bodech D a E. Tvrdím, že obdélník o stranách A a BC má stejný obsah jako součet obdélníků o stranách A, BD, dále A, DE a A, EC."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "ἤχθω γὰρ ἀπὸ τοῦ Β τῇ ΒΓ πρὸς ὀρθὰς ἡ ΒΖ, καὶ κείσθω τῇ Α ἴση ἡ ΒΗ, καὶ διὰ μὲν τοῦ Η τῇ ΒΓ παράλληλος ἤχθω ἡ ΗΘ, διὰ δὲ τῶν Δ, Ε, Γ τῇ ΒΗ παράλληλοι ἤχθωσαν αἱ ΔΚ, ΕΛ, ΓΘ. ἴσον δή ἐστι τὸ ΒΘ τοῖς ΒΚ, ΔΛ, ΕΘ. καί ἐστι τὸ μὲν ΒΘ τὸ ὑπὸ τῶν Α, ΒΓ· περιέχεται μὲν γὰρ ὑπὸ τῶν ΗΒ, ΒΓ, ἴση δὲ ἡ ΒΗ τῇ Α· τὸ δὲ ΒΚ τὸ ὑπὸ τῶν Α, ΒΔ· περιέχεται μὲν γὰρ ὑπὸ τῶν ΗΒ, ΒΔ, ἴση δὲ ἡ ΒΗ τῇ Α. τὸ δὲ ΔΛ τὸ ὑπὸ τῶν Α, ΔΕ· ἴση γὰρ ἡ ΔΚ, τουτέστιν ἡ ΒΗ, τῇ Α. καὶ ἔτι ὁμοίως τὸ ΕΘ τὸ ὑπὸ τῶν Α, ΕΓ· τὸ ἄρα ὑπὸ τῶν Α, ΒΓ ἴσον ἐστὶ τῷ τε ὑπὸ Α, ΒΔ καὶ τῷ ὑπὸ Α, ΔΕ καὶ ἔτι τῷ ὑπὸ Α, ΕΓ.",
+          "grc_lat": "ēchthō gar apo tou B tēi BG pros orthas hē BZ, kai keisthō tēi A isē hē BĒ, kai dia men tou Ē tēi BG parallēlos ēchthō hē ĒTH, dia de tōn D, E, G tēi BĒ parallēloi ēchthōsan hai DK, EL, GTH. ison dē esti to BTH tois BK, DL, ETH. kai esti to men BTH to hypo tōn A, BG; periechetai men gar hypo tōn ĒB, BG, isē de hē BĒ tēi A; to de BK to hypo tōn A, BD; periechetai men gar hypo tōn ĒB, BD, isē de hē BĒ tēi A. to de DL to hypo tōn A, DE; isē gar hē DK, toutestin hē BĒ, tēi A. kai eti homoiōs to ETH to hypo tōn A, EG; to ara hypo tōn A, BG ison esti tōi te hypo A, BD kai tōi hypo A, DE kai eti tōi hypo A, EG.",
+          "en": "For let BF be drawn from B at right angles to BC; [I. 11] let BG be made equal to A, [I. 3] through G let GH be drawn parallel to BC, [I. 31] and through D, E, C let DK, EL, CH be drawn parallel to BG. Then BH is equal to BK, DL, EH. Now BH is the rectangle A, BC, for it is contained by GB, BC, and BG is equal to A; BK is the rectangle A, BD, for it is contained by GB, BD, and BG is equal to A; and DL is the rectangle A, DE, for DK, that is BG [I. 34], is equal to A. Similarly also EH is the rectangle A, EC.",
+          "cs": "Nuže veďme z B k BC kolmici BF, a budiž BG = A, a z G veďme GH ∥ BC, a z D, E, C veďme DK, EL, CH rovnoběžně s BG. Patrně BH = BK + DL + EH. A BH jest z A, BC, neboť je sevřen přímkami GB, BC, a BG = A; BK jest z A, BD, neboť sevřen jest přímkami GB, BD, a BG = A; DL je z A, DE, neboť DK, t. j. BG = A. A podobně ještě EH je z A, EC; tedy pravoúhelník z A, BC rovná se pravoúhelníkům z A, BD a z A, DE a ještě z A, EC.",
+          "cs_mod": "Z bodu B vztyčme k úsečce BC kolmici BF (I.11) a oddělme na ní úsečku BG rovnou A (I.3). Bodem G veďme rovnoběžku GH s BC (I.31) a body D, E, C veďme přímky DK, EL, CH rovnoběžné s BG. Pak celkový obdélník BH je roven součtu obsahů obdélníků BK, DL a EH. Obdélník BH má přitom strany GB a BC (kde BG = A), je tedy obdélníkem ze stran A a BC; obdélník BK má strany GB a BD (tj. A a BD); obdélník DL má strany DK a DE, přičemž DK = BG = A (I.34); a obdobně EH je obdélníkem ze stran A a EC."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα ὦσι δύο εὐθεῖαι, τμηθῇ δὲ ἡ ἑτέρα αὐτῶν εἰς ὁσαδηποτοῦν τμήματα, τὸ περιεχόμενον ὀρθογώνιον ὑπὸ τῶν δύο εὐθειῶν ἴσον ἐστὶ τοῖς ὑπό τε τῆς ἀτμήτου καὶ ἑκάστου τῶν τμημάτων περιεχομένοις ὀρθογωνίοις· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara ōsi dyo eutheiai, tmēthēi de hē hetera autōn eis hosadēpotoun tmēmata, to periechomenon orthogōnion hypo tōn dyo eutheiōn ison esti tois hypo te tēs atmētou kai hekastou tōn tmēmatōn periechomenois orthogōniois; hoper edei deixai.",
+          "en": "Therefore the rectangle A, BC is equal to the rectangle A, BD, the rectangle A, DE and the rectangle A, EC. Therefore etc. Q. E. D.",
+          "cs": "Když jsou tedy dvě přímky — —.",
+          "cs_mod": "Obdélník o stranách A a BC má tedy stejný obsah jako součet obdélníků o stranách A, BD; A, DE a A, EC (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když jsou dvě přímky a jedna z nich se rozdělí na několik dílů, pravoúhelník sevřený těmi dvěma přímkami rovná se pravoúhelníkům sevřeným přímkou nerozdělenou a každou z úseček.\n\nBuďte dvě přímky A, BC, a BC buď rozdělena jakkoli v bodech D, E'; pravím, že pravoúhelník sevřený přímkami A, BC rovná se pravoúhelníkům BDC sevřeným přímkami A, BD a A, DE a ještě A, EC. Nuže veďme z B k BC kolmici BZ, a budiž BG — A a z G vedme GH || BC a z D, E, C vedme DK, EL, CH rovnoběžně s BG. Patrně BH = BK - DL + EH. A BH jest z A, BC, neboť je sevřen přímkami Z, H, GB, BC; BG pak — A; BK jest z A, PF. BD, neboť sevřen jest přímkami GB, BD; BG pak = BA. DL je z A, DE, neboť DK, t. j. BW = BA. A podobně ještě EH je z A, EC; tedy pravoúhelník z A, BC rovná se pravoúhelníkům z A, BD a z A, DE a ještě z A, BC.\n\nKdyž jsou tedy dvě přímky — —.",
+      "negative_conditions": [
+        "Body dělení D, E musí ležet striktně uvnitř úsečky BC a nesmějí splývat; jinak některý dílčí obdélník degeneruje na úsečku s nulovým obsahem.",
+        "Úsečka A musí mít kladnou délku (A > 0), jinak se celý obdélník BH zhroutí do úsečky BC."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.3 (přenesení úsečky)",
+          "I.11 (vztyčení kolmice)",
+          "I.31 (sestrojení rovnoběžky)",
+          "I.34 (protější strany rovnoběžníku)"
+        ],
+        "hidden_or_axiomatic": [
+          "Aditivita obsahu disjunktních obdélníků (implicitně z CN 2 a rozkladu plochy)."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.1_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky tato věta vyjadřuje distributivní zákon a(b + c + d) = ab + ac + ad. Servítův termín „pravoúhelník sevřený přímkami“ je v moderní češtině převeden jako „obdélník o stranách“."
+        }
+      ]
+    },
+    {
+      "id": "II.2",
+      "number": 2,
+      "roman": "II",
+      "kind": "theorem",
+      "title_en": "If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.",
+      "title_cs": "Je-li úsečka libovolně rozdělena bodem na dvě části, má součet obdélníků sestrojených z celé úsečky a každé z obou jejích částí stejný obsah jako čtverec nad celou úsečkou.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AE",
+          "AF",
+          "BA",
+          "BC",
+          "BE",
+          "CE",
+          "CF",
+          "DA"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:AB",
+          "tri:AC",
+          "tri:ADEB",
+          "tri:BA",
+          "tri:BC"
+        ]
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ ὑπὸ τῆς ὅλης καὶ ἑκατέρου τῶν τμημάτων περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ ἀπὸ τῆς ὅλης τετραγώνῳ.",
+          "grc_lat": "ean eutheia grammē tmēthēi, hōs etychen, to hypo tēs holēs kai hekaterou tōn tmēmatōn periechomenon orthogōnion ison esti tōi apo tēs holēs tetragōnōi.",
+          "en": "If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.",
+          "cs": "Když se přímka libovolně rozdělí, pravoúhelníky sevřené celou a oběma úsečkami rovnají se čtverci z celé.",
+          "cs_mod": "Je-li úsečka libovolně rozdělena bodem na dvě části, má součet obdélníků sestrojených z celé úsečky a každé z obou jejích částí stejný obsah jako čtverec nad celou úsečkou."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "εὐθεῖα γὰρ ἡ ΑΒ τετμήσθω, ὡς ἔτυχεν, κατὰ τὸ Γ σημεῖον· λέγω, ὅτι τὸ ὑπὸ τῶν ΑΒ, ΒΓ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ὑπὸ ΒΑ, ΑΓ περιεχομένου ὀρθογωνίου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΒ τετραγώνῳ.",
+          "grc_lat": "eutheia gar hē AB tetmēsthō, hōs etychen, kata to G sēmeion; legō, hoti to hypo tōn AB, BG periechomenon orthogōnion meta tou hypo BA, AG periechomenou orthogōniou ison esti tōi apo tēs AB tetragōnōi.",
+          "en": "For let the straight line AB be cut at random at the point C; I say that the rectangle contained by AB, BC together with the rectangle contained by BA, AC is equal to the square on AB.",
+          "cs": "Nuže přímka AB buď libovolně rozdělena v bodě C; pravím, že pravoúhelník sevřený přímkami AB, BC i s pravoúhelníkem z BA, AC rovná se čtverci z AB.",
+          "cs_mod": "Nechť je úsečka AB libovolně rozdělena v bodě C. Tvrdím, že součet obsahů obdélníku o stranách AB, BC a obdélníku o stranách BA, AC je roven obsahu čtverce nad AB."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΔΕΒ, καὶ ἤχθω διὰ τοῦ Γ ὁποτέρᾳ τῶν ΑΔ, ΒΕ παράλληλος ἡ ΓΖ. ἴσον δή ἐστι τὸ ΑΕ τοῖς ΑΖ, ΓΕ. καί ἐστι τὸ μὲν ΑΕ τὸ ἀπὸ τῆς ΑΒ τετράγωνον, τὸ δὲ ΑΖ τὸ ὑπὸ τῶν ΒΑ, ΑΓ περιεχόμενον ὀρθογώνιον· περιέχεται μὲν γὰρ ὑπὸ τῶν ΔΑ, ΑΓ, ἴση δὲ ἡ ΑΔ τῇ ΑΒ· τὸ δὲ ΓΕ τὸ ὑπὸ τῶν ΑΒ, ΒΓ· ἴση γὰρ ἡ ΒΕ τῇ ΑΒ. τὸ ἄρα ὑπὸ τῶν ΒΑ, ΑΓ μετὰ τοῦ ὑπὸ τῶν ΑΒ, ΒΓ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΒ τετραγώνῳ.",
+          "grc_lat": "Anagegraphthō gar apo tēs AB tetragōnon to ADEB, kai ēchthō dia tou G hopoterai tōn AD, BE parallēlos hē GZ. ison dē esti to AE tois AZ, GE. kai esti to men AE to apo tēs AB tetragōnon, to de AZ to hypo tōn BA, AG periechomenon orthogōnion; periechetai men gar hypo tōn DA, AG, isē de hē AD tēi AB; to de GE to hypo tōn AB, BG; isē gar hē BE tēi AB. to ara hypo tōn BA, AG meta tou hypo tōn AB, BG ison esti tōi apo tēs AB tetragōnōi.",
+          "en": "For let the square ADEB be described on AB [I. 46], and let CF be drawn through C parallel to either AD or BE. [I. 31] Then AE is equal to AF, CE. Now AE is the square on AB; AF is the rectangle contained by BA, AC, for it is contained by DA, AC, and AD is equal to AB; and CE is the rectangle AB, BC, for BE is equal to AB.",
+          "cs": "Nuže narýsujme z AB čtverec ADEB a z C veďme CF rovnoběžně s AD nebo BE. Je patrné, že AE rovná se AF + CE. I jest AE čtverec z AB; AF pak pravoúhelník z BA, AC, neboť je sevřen přímkami DA, AC, a AD = AB; CE pak je z AB, BC, neboť BE = AB. Tedy pravoúhelník z BA, AC spolu s pravoúhelníkem z AB, BC rovná se čtverci z AB.",
+          "cs_mod": "Nad úsečkou AB sestrojme čtverec ADEB (I.46) a bodem C veďme přímku CF rovnoběžnou s AD i BE (I.31). Pak je celý čtverec AE složen z obdélníků AF a CE. Čtverec AE je čtvercem nad AB; obdélník AF má strany DA a AC, kde AD = AB, je tedy obdélníkem ze stran BA a AC; a obdélník CE má strany BE a BC, kde BE = AB, je tedy obdélníkem ze stran AB a BC."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ ὑπὸ τῆς ὅλης καὶ ἑκατέρου τῶν τμημάτων περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ ἀπὸ τῆς ὅλης τετραγώνῳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi, hōs etychen, to hypo tēs holēs kai hekaterou tōn tmēmatōn periechomenon orthogōnion ison esti tōi apo tēs holēs tetragōnōi; hoper edei deixai.",
+          "en": "Therefore the rectangle BA, AC together with the rectangle AB, BC is equal to the square on AB. Therefore etc. Q. E. D.",
+          "cs": "Když se tedy přímka libovolně rozdělí — —.",
+          "cs_mod": "Součet obdélníků o stranách BA, AC a AB, BC má tedy stejný obsah jako čtverec nad AB (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se přímka libovolně rozdělí, pravoúhelníky sevřené celou a oběma úsečkami A C B rovnají se čtverci z celé.\n\nx\n\nNuže přímka AB buď libovolně rozdělena v bodě C; pravím, že pravoúhelník sevřený přímkami AB, BC i s pravoúhelníkem z BA, AC rovná se čtverci z AC.\n\nNuže narýsujme z AB čtverec ADEB a z C veďme CF rovnoběžně s AD nebo BP.\n\nJe patrné, že AE rovná se AF + CE. I jest AE\n\nčtverec z 48; AF pak pravoúhelník z BA, AC, neboť je sevřen přímkami DA, AC, a D z E | AD— AB; CE pak je z AB, BC, neboť BZ — AB. Tedy rovnoběžník z B4A, AC\n\nspolu s rovnoběžníkem z AB, BC rovná se čtverci z AB.\n\nKdyž se tedy přímka libovolně rozdělí, — —.\n\nAlgebraicky: jestliže a = b + c, bude ab + ac = ač.",
+      "negative_conditions": [
+        "Bod C musí ležet uvnitř úsečky AB; leží-li vně, rozklad přechází na rozdíl obsahů místo součtu."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.31 (rovnoběžka)",
+          "I.46 (sestrojení čtverce)"
+        ],
+        "hidden_or_axiomatic": [
+          "Speciální případ II.1 pro A = BC a dvě části."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.2_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: pro a = b + c platí ab + ac = a². Servít připojuje tuto algebraickou identitu jako poznámku pod čarou."
+        }
+      ]
+    },
+    {
+      "id": "II.3",
+      "number": 3,
+      "roman": "III",
+      "kind": "theorem",
+      "title_en": "If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má obdélník o stranách tvořených celou úsečkou a jednou z částí stejný obsah jako součet obdélníku z obou částí a čtverce nad vybranou částí.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AE",
+          "AF",
+          "BC",
+          "BE",
+          "CB",
+          "CD",
+          "CE",
+          "DB",
+          "DC",
+          "ED"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:AC",
+          "tri:CB",
+          "tri:CDEB"
+        ]
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ ὑπὸ τῆς ὅλης καὶ ἑνὸς τῶν τμημάτων περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ τε ὑπὸ τῶν τμημάτων περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τοῦ προειρημένου τμήματος τετραγώνῳ.",
+          "grc_lat": "ean eutheia grammē tmēthēi, hōs etychen, to hypo tēs holēs kai henos tōn tmēmatōn periechomenon orthogōnion ison esti tōi te hypo tōn tmēmatōn periechomenōi orthogōniōi kai tōi apo tou proeirēmenou tmēmatos tetragōnōi.",
+          "en": "If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.",
+          "cs": "Když se přímka libovolně rozdělí, pravoúhelník celou přímkou a jednou úsečkou sevřený rovná se pravoúhelníku úsečkami sevřenému a čtverci z řečené úsečky.",
+          "cs_mod": "Je-li úsečka libovolně rozdělena na dvě části, má obdélník o stranách tvořených celou úsečkou a jednou z částí stejný obsah jako součet obdélníku z obou částí a čtverce nad vybranou částí."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "εὐθεῖα γὰρ ἡ ΑΒ τετμήσθω, ὡς ἔτυχεν, κατὰ τὸ Γ· λέγω, ὅτι τὸ ὑπὸ τῶν ΑΒ, ΒΓ περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ τε ὑπὸ τῶν ΑΓ, ΓΒ περιεχομένῳ ὀρθογωνίῳ μετὰ τοῦ ἀπὸ τῆς ΒΓ τετραγώνου.",
+          "grc_lat": "eutheia gar hē AB tetmēsthō, hōs etychen, kata to G; legō, hoti to hypo tōn AB, BG periechomenon orthogōnion ison esti tōi te hypo tōn AG, GB periechomenōi orthogōniōi meta tou apo tēs BG tetragōnou.",
+          "en": "For let the straight line AB be cut at random at C; I say that the rectangle contained by AB, BC is equal to the rectangle contained by AC, CB together with the square on BC.",
+          "cs": "Nuže přímka AB buď libovolně rozdělena v C; pravím, že pravoúhelník sevřený přímkami AB, BC rovná se pravoúhelníku sevřenému úsečkami AC, CB a čtvercem z BC.",
+          "cs_mod": "Nechť je úsečka AB libovolně rozdělena v bodě C. Tvrdím, že obdélník o stranách AB a BC má stejný obsah jako součet obdélníku o stranách AC, CB a čtverce nad BC."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΓΒ τετράγωνον τὸ ΓΔΕΒ, καὶ διήχθω ἡ ΕΔ ἐπὶ τὸ Ζ, καὶ διὰ τοῦ Α ὁποτέρᾳ τῶν ΓΔ, ΒΕ παράλληλος ἤχθω ἡ ΑΖ. ἴσον δή ἐστι τὸ ΑΕ τοῖς ΑΔ, ΓΕ· καί ἐστι τὸ μὲν ΑΕ τὸ ὑπὸ τῶν ΑΒ, ΒΓ περιεχόμενον ὀρθογώνιον· περιέχεται μὲν γὰρ ὑπὸ τῶν ΑΒ, ΒΕ, ἴση δὲ ἡ ΒΕ τῇ ΒΓ· τὸ δὲ ΑΔ τὸ ὑπὸ τῶν ΑΓ, ΓΒ· ἴση γὰρ ἡ ΔΓ τῇ ΓΒ· τὸ δὲ ΔΒ τὸ ἀπὸ τῆς ΓΒ τετράγωνον· τὸ ἄρα ὑπὸ τῶν ΑΒ, ΒΓ περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ ὑπὸ τῶν ΑΓ, ΓΒ περιεχομένῳ ὀρθογωνίῳ μετὰ τοῦ ἀπὸ τῆς ΒΓ τετραγώνου.",
+          "grc_lat": "Anagegraphthō gar apo tēs GB tetragōnon to GDEB, kai diēchthō hē ED epi to Z, kai dia tou A hopoterai tōn GD, BE parallēlos ēchthō hē AZ. ison dē esti to AE tois AD, GE; kai esti to men AE to hypo tōn AB, BG periechomenon orthogōnion; periechetai men gar hypo tōn AB, BE, isē de hē BE tēi BG; to de AD to hypo tōn AG, GB; isē gar hē DG tēi GB; to de DB to apo tēs GB tetragōnon; to ara hypo tōn AB, BG periechomenon orthogōnion ison esti tōi hypo tōn AG, GB periechomenōi orthogōniōi meta tou apo tēs BG tetragōnou.",
+          "en": "For let the square CDEB be described on CB; [I. 46] let ED be drawn through to F, and through A let AF be drawn parallel to either CD or BE. [I. 31] Then AE is equal to AD, CE. Now AE is the rectangle contained by AB, BC, for it is contained by AB, BE, and BE is equal to BC;",
+          "cs": "Nuže narýsujme z CB čtverec CDEB, prodlužme ED do F a z A veďme AF ∥ CD nebo BE. Patrně AE = AD + CE; a jest AE pravoúhelník z AB, BC, neboť sevřen je přímkami AB, BE a BE = BC. AD pak je z AC, CB, neboť DC = CB. DB pak je čtverec z CB. Tedy pravoúhelník z AB, BC rovná se pravoúhelníku z AC, CB se čtvercem z BC.",
+          "cs_mod": "Nad úsečkou CB sestrojme čtverec CDEB (I.46), prodloužme stranu ED do bodu F a bodem A veďme přímku AF rovnoběžnou s CD i BE (I.31). Pak je celý obdélník AE složen z obdélníku AD a čtverce CE (DB). Přitom AE je obdélníkem ze stran AB a BC, neboť BE = BC."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ ὑπὸ τῆς ὅλης καὶ ἑνὸς τῶν τμημάτων περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ τε ὑπὸ τῶν τμημάτων περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τοῦ προειρημένου τμήματος τετραγώνῳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi, hōs etychen, to hypo tēs holēs kai henos tōn tmēmatōn periechomenon orthogōnion ison esti tōi te hypo tōn tmēmatōn periechomenōi orthogōniōi kai tōi apo tou proeirēmenou tmēmatos tetragōnōi; hoper edei deixai.",
+          "en": "AD is the rectangle AC, CB, for DC is equal to CB; and DB is the square on CB. Therefore the rectangle contained by AB, BC is equal to the rectangle contained by AC, CB together with the square on BC. Therefore etc. Q. E. D.",
+          "cs": "Když se tedy přímka libovolně rozdělí — —.",
+          "cs_mod": "Obdélník AD má strany AC a DC = CB, a DB je čtverec nad CB. Obdélník o stranách AB a BC má tedy stejný obsah jako součet obdélníku o stranách AC, CB a čtverce nad BC (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se přímka libovolně rozdělí, pravoúhelník celou přímkou a jednou úsečkou sevřený rovná se pravoúhelníku úsečkami sevřenému a čtverci z řečené úsečky C B.\n\nNuže přímka AB buď libovolně rozdělena v C; pravím, že pravoúhelník sevřený přímkami AB, BC rovná se pravoúhelníku sevřenému úsečkami AC, CB a čtvercem z BC.\n\nNuže narýsujme z CB čtverec, prodlužme ZD do F a z A vedme AP||CD: nebo BEF. Patrně AE = AD - CZ a jest z D E AE pravoúhelník z AB, BC; neboť sevřen je přímkami AB, BE a BE = BC. AD pak je z AC, CB, neboť DC = CB. DB pak je čtverec z CB. Tedy pravoúhelník z AB, BC rovná se pravoúhelníku z AC, CB se čtvercem z BC.\n\nKdyž se tedy přímka libovolně rozdělí — —.",
+      "negative_conditions": [
+        "Bod C musí ležet uvnitř úsečky AB; pokud by splynul s A nebo B, jedna část zanikne."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.31 (rovnoběžka)",
+          "I.46 (sestrojení čtverce)"
+        ],
+        "hidden_or_axiomatic": [
+          "Speciální případ II.1 pro obdélník (AC + CB) · CB."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.3_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: (a + b)b = ab + b²."
+        }
+      ]
+    },
+    {
+      "id": "II.4",
+      "number": 4,
+      "roman": "IV",
+      "kind": "theorem",
+      "title_en": "If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má čtverec nad celou úsečkou stejný obsah jako součet čtverců nad oběma částmi a dvojnásobku obdélníku o stranách daných těmito částmi.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "K"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AG",
+          "BA",
+          "BC",
+          "BD",
+          "BK",
+          "CB",
+          "CF",
+          "CG",
+          "CK",
+          "DE",
+          "EB",
+          "GC",
+          "GE",
+          "GK",
+          "HF",
+          "HG",
+          "HK",
+          "KB",
+          "KC"
+        ],
+        "circles": [],
+        "angles": [
+          "angle:ABD",
+          "angle:ADB",
+          "angle:BCG",
+          "angle:CGB",
+          "angle:CGK",
+          "angle:GBC",
+          "angle:GCB",
+          "angle:GKB",
+          "angle:KBC"
+        ],
+        "polygons": [
+          "tri:AC",
+          "tri:ADEB",
+          "tri:CB",
+          "tri:CGKB",
+          "tri:CK",
+          "tri:HF",
+          "tri:KC"
+        ]
+      },
+      "segments": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "op_label": "Znění věty (Protasis)",
+          "claim": "(a + b)² = a² + b² + 2ab",
+          "focus": [
+            "seg:AB"
+          ],
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ ἀπὸ τῆς ὅλης τετράγωνον ἴσον ἐστὶ τοῖς τε ἀπὸ τῶν τμημάτων τετραγώνοις καὶ τῷ δὶς ὑπὸ τῶν τμημάτων περιεχομένῳ ὀρθογωνίῳ.",
+          "grc_lat": "ean eutheia grammē tmēthēi, hōs etychen, to apo tēs holēs tetragōnon ison esti tois te apo tōn tmēmatōn tetragōnois kai tōi dis hypo tōn tmēmatōn periechomenōi orthogōniōi.",
+          "en": "If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.",
+          "cs": "Když se přímka libovolně rozdělí, čtverec z celé rovná se čtvercům z úseček a dvojnásobnému pravoúhelníku úsečkami sevřenému.",
+          "cs_mod": "Je-li úsečka libovolně rozdělena na dvě části, má čtverec nad celou úsečkou stejný obsah jako součet čtverců nad oběma částmi a dvojnásobku obdélníku o stranách daných těmito částmi."
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "op_label": "Zadání (Ekthesis)",
+          "claim": "Úsečka AB je libovolně rozdělena v bodě C.",
+          "focus": [
+            "seg:AC",
+            "seg:CB",
+            "pt:C"
+          ],
+          "grc": "εὐθεῖα γὰρ γραμμὴ ἡ ΑΒ τετμήσθω, ὡς ἔτυχεν, κατὰ τὸ Γ. λέγω, ὅτι τὸ ἀπὸ τῆς ΑΒ τετράγωνον ἴσον ἐστὶ τοῖς τε ἀπὸ τῶν ΑΓ, ΓΒ τετραγώνοις καὶ τῷ δὶς ὑπὸ τῶν ΑΓ, ΓΒ περιεχομένῳ ὀρθογωνίῳ.",
+          "grc_lat": "eutheia gar grammē hē AB tetmēsthō, hōs etychen, kata to G. legō, hoti to apo tēs AB tetragōnon ison esti tois te apo tōn AG, GB tetragōnois kai tōi dis hypo tōn AG, GB periechomenōi orthogōniōi.",
+          "en": "For let the straight line AB be cut at random at C; I say that the square on AB is equal to the squares on AC, CB and twice the rectangle contained by AC, CB.",
+          "cs": "Nuže přímka AB buď libovolně rozdělena v C; pravím, že čtverec z AB rovná se čtvercům z AC a z CB a dvojnásobnému pravoúhelníku úsečkami AC, CB sevřenému.",
+          "cs_mod": "Nechť je úsečka AB libovolně rozdělena v bodě C. Tvrdím, že obsah čtverce nad AB se rovná součtu obsahů čtverců nad AC a CB a dvojnásobku obdélníku o stranách AC a CB."
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "op_label": "Konstrukce 1 · Čtverec ADEB a úhlopříčka BD (I.46)",
+          "claim": "Nad AB sestrojíme čtverec ADEB (I.46) a jeho úhlopříčku BD.",
+          "focus": [
+            "tri:ADEB",
+            "seg:BD"
+          ],
+          "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΔΕΒ, καὶ ἐπεζεύχθω ἡ ΒΔ,",
+          "grc_lat": "Anagegraphthō gar apo tēs AB tetragōnon to ADEB, kai epezeuchthō hē BD,",
+          "en": "For let the square ADEB be described on AB, [I. 46] let BD be joined;",
+          "cs": "Nuže narýsujme z AB čtverec ADEB a veďme spojnici BD;",
+          "cs_mod": "Nad úsečkou AB sestrojme čtverec ADEB (I.46) a sestrojme jeho úhlopříčku BD."
+        },
+        {
+          "step": 3,
+          "part": "construction",
+          "op_label": "Konstrukce 2 · Mřížka rovnoběžek CF a HK (I.31)",
+          "claim": "Rovnoběžky CF ∥ AD a HK ∥ AB (I.31) rozdělí čtverec ADEB na 4 části.",
+          "focus": [
+            "seg:CF",
+            "seg:HK",
+            "pt:G"
+          ],
+          "grc": "καὶ διὰ μὲν τοῦ Γ ὁποτέρᾳ τῶν ΑΔ, ΕΒ παράλληλος ἤχθω ἡ ΓΖ, διὰ δὲ τοῦ Η ὁποτέρᾳ τῶν ΑΒ, ΔΕ παράλληλος ἤχθω ἡ ΘΚ.",
+          "grc_lat": "kai dia men tou G hopoterai tōn AD, EB parallēlos ēchthō hē GZ, dia de tou Ē hopoterai tōn AB, DE parallēlos ēchthō hē THK.",
+          "en": "through C let CF be drawn parallel to either AD or EB, and through G let HK be drawn parallel to either AB or DE. [I. 31]",
+          "cs": "z bodu C veďme přímku CF ∥ AD nebo BE a bodem G veďme přímku HK ∥ AB nebo DE.",
+          "cs_mod": "Bodem C veďme přímku CF rovnoběžnou s AD i EB a průsečíkem G veďme přímku HK rovnoběžnou s AB i DE (I.31)."
+        },
+        {
+          "step": 4,
+          "part": "proof",
+          "op_label": "Důkaz 1 · Vnitřní čtverce CGKB (= CB²) a HF (= AC²)",
+          "claim": "Pomocí úhlů při úhlopříčce (I.29, I.5, I.6, I.34) dokážeme, že CGKB (CK) a HF jsou čtverce.",
+          "focus": [
+            "tri:CGKB",
+            "tri:HF",
+            "angle:CGB",
+            "angle:ADB",
+            "angle:ABD"
+          ],
+          "grc": "καὶ ἐπεὶ παράλληλός ἐστιν ἡ ΓΖ τῇ ΑΔ, καὶ εἰς αὐτὰς ἐμπέπτωκεν ἡ ΒΔ, ἡ ἐκτὸς γωνία ἡ ὑπὸ ΓΗΒ ἴση ἐστὶ τῇ ἐντὸς καὶ ἀπεναντίον τῇ ὑπὸ ΑΔΒ. ἀλλʼ ἡ ὑπὸ ΑΔΒ τῇ ὑπὸ ΑΒΔ ἐστιν ἴση, ἐπεὶ καὶ πλευρὰ ἡ ΒΑ τῇ ΑΔ ἐστιν ἴση· καὶ ἡ ὑπὸ ΓΗΒ ἄρα τῇ ὑπὸ ΗΒΓ ἐστιν ἴση· ὥστε καὶ πλευρὰ ἡ ΒΓ πλευρᾷ τῇ ΓΗ ἐστιν ἴση. ἀλλʼ ἡ μὲν ΓΒ τῇ ΗΚ ἐστιν ἴση, ἡ δὲ ΓΗ τῇ ΚΒ· καὶ ἡ ΗΚ ἄρα τῇ ΚΒ ἐστιν ἴση· ἰσόπλευρον ἄρα ἐστὶ τὸ ΓΗΚΒ. λέγω δή, ὅτι καὶ ὀρθογώνιον... τετράγωνον ἄρα ἐστὶ τὸ ΓΗΚΒ· καί ἐστιν ἀπὸ τῆς ΓΒ. διὰ τὰ αὐτὰ δὴ καὶ τὸ ΘΖ τετράγωνόν ἐστιν· καί ἐστιν ἀπὸ τῆς ΘΗ, τουτέστιν ἀπὸ τῆς ΑΓ. τὰ ἄρα ΘΖ, ΚΓ τετράγωνα ἀπὸ τῶν ΑΓ, ΓΒ εἰσιν.",
+          "grc_lat": "kai epei parallēlos estin hē GZ tēi AD, kai eis autas empeptōken hē BD, hē ektos gōnia hē hypo GĒB isē esti tēi entos kai apenantion tēi hypo ADB. all' hē hypo ADB tēi hypo ABD estin isē, epei kai pleura hē BA tēi AD estin isē; kai hē hypo GĒB ara tēi hypo ĒBG estin isē; hōste kai pleura hē BG pleurai tēi GĒ estin isē. all' hē men GB tēi ĒK estin isē, hē de GĒ tēi KB; kai hē ĒK ara tēi KB estin isē; isopleuron ara esti to GĒKB. legō dē, hoti kai orthogōnion... tetragōnon ara esti to GĒKB; kai estin apo tēs GB. dia ta auta dē kai to THZ tetragōnon estin; kai estin apo tēs THĒ, toutestin apo tēs AG. ta ara THZ, KG tetragōna apo tōn AG, GB eisin.",
+          "en": "Then, since CF is parallel to AD, and BD has fallen on them, the exterior angle CGB is equal to the interior and opposite angle ADB. [I. 29] But angle ADB equals ABD [I. 5], so BC = CG [I. 6], and CGKB is equilateral and right-angled [I. 29, I. 34]; therefore CGKB is a square on CB. For the same reason HF is a square on HG = AC. Therefore HF, KC are the squares on AC, CB.",
+          "cs": "A ježto CF ∥ AD a protíná je BD, ∠CGB = ∠ADB = ∠ABD, tedy BC = CG; i protější strany jsou si rovny a všechny úhly pravé, tedy CGKB jest čtverec z CB. Z téže příčiny i HF jest čtverec z HG, t. j. AC. Tedy HF, KC jsou čtverce z AC, CB.",
+          "cs_mod": "Z rovnoběžnosti CF ∥ AD a úhlopříčky BD plyne ∠CGB = ∠ADB = ∠ABD (I.29, I.5), odkud BC = CG (I.6) a všechny úhly CGKB jsou pravé (I.29, I.34); čtyřúhelník CGKB je tedy čtverec nad CB. Ze stejného důvodu je HF čtverec nad HG = AC."
+        },
+        {
+          "step": 5,
+          "part": "proof",
+          "op_label": "Důkaz 2 · Rovné doplňky AG = GE = AC · CB (I.43)",
+          "claim": "Doplňky kolem úhlopříčky mají stejný obsah (I.43): AG = GE = AC · CB ⇒ AG + GE = 2 · AC · CB.",
+          "focus": [
+            "tri:AG",
+            "tri:GE"
+          ],
+          "grc": "καὶ ἐπεὶ ἴσον ἐστὶ τὸ ΑΗ τῷ ΗΕ, καί ἐστι τὸ ΑΗ τὸ ὑπὸ τῶν ΑΓ, ΓΒ· ἴση γὰρ ἡ ΗΓ τῇ ΓΒ· καὶ τὸ ΗΕ ἄρα ἴσον ἐστὶ τῷ ὑπὸ τῶν ΑΓ, ΓΒ. τὰ ἄρα ΑΗ, ΗΕ ἴσα ἐστὶ τῷ δὶς ὑπὸ τῶν ΑΓ, ΓΒ.",
+          "grc_lat": "kai epei ison esti to AĒ tōi ĒE, kai esti to AĒ to hypo tōn AG, GB; isē gar hē ĒG tēi GB; kai to ĒE ara ison esti tōi hypo tōn AG, GB. ta ara AĒ, ĒE isa esti tōi dis hypo tōn AG, GB.",
+          "en": "Now, since AG is equal to GE [I. 43], and AG is the rectangle AC, CB, for GC is equal to CB, therefore GE is also equal to the rectangle AC, CB. Therefore AG, GE are equal to twice the rectangle AC, CB.",
+          "cs": "A ježto AG = GE (I. XLIII.) a jest AG z AC, CB, neboť GC = CB, tedy též GE = AC × CB; tedy AG + GE = 2 AC × CB.",
+          "cs_mod": "Doplňky AG a GE kolem úhlopříčky mají stejný obsah (I.43) a každý z nich je obdélníkem o stranách AC a CB (neboť GC = CB), takže dohromady dávají AG + GE = 2 · (AC · CB)."
+        },
+        {
+          "step": 6,
+          "part": "conclusion",
+          "op_label": "Závěr (Symperasma) · ADEB = HF + CK + AG + GE",
+          "claim": "Všechny 4 části tvoří celý čtverec ADEB: AB² = AC² + CB² + 2 · AC · CB (Q.E.D.).",
+          "focus": [
+            "tri:ADEB",
+            "tri:HF",
+            "tri:CK",
+            "tri:AG",
+            "tri:GE"
+          ],
+          "grc": "ἐκ δὴ τούτου φανερόν, ὅτι ἐν τοῖς τετραγώνοις χωρίοις τὰ περὶ τὴν διάμετρον παραλληλόγραμμα τετράγωνά ἐστιν.",
+          "grc_lat": "ek dē toutou phaneron, hoti en tois tetragōnois chōriois ta peri tēn diametron parallēlogramma tetragōna estin.",
+          "en": "Therefore the square on AB is equal to the squares on AC, CB and twice the rectangle contained by AC, CB. Therefore etc. Q. E. D.",
+          "cs": "Když se tedy přímka libovolně rozdělí — —. [Důsledek: Z toho zajisté patrno, že ve čtvercích rovnoběžníky objímající úhlopříčku jsou čtverce.]",
+          "cs_mod": "Čtverec nad AB má tedy stejný obsah jako součet čtverců nad AC a CB a dvojnásobku obdélníku o stranách AC a CB (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se přímka libovolně rozdělí, čtverec celé i v A a B z rovná se čtvercům z úseček a dvojnásobnému pravoúhelníku úsečkami sevřenému. Nuže přímka AB buď libovolně rozdělena v C; pravím, že'čtverec\n\nZ AB rovná se čtvercům z AC a z CB a dvojnásobnému pravoúhelníku úsečkami AC, CB sevřenému.\n\nNuže nařýsujme z AB čtverec ADEB, a véďme spojnici BD; z bodu C veďme přímku CF || AD nebo BF, a bodem K veďme přímku HK || AB nebo DE. A ježto CF | AD a KH | DE, pak K\n\nprotíná je BD, vnější úhel AXCGB rovná se vnitřnímu protějšímu (souhlasnému) ADB.\n\nAvšak ΔABD, ježto též strana o\n\nBA, AD, tedy též ACGB = GBC, a. a\n\ntak i strana BC = CG... Avšak CB = GK |\n\nA CG = BK, tedy též GK = KB; tedy i F\n\nCGKB. rovnostranný. Pravím ovšem, že D jest všecko.\n\ntakže pravoúhlý. Neboť ježto CGE || BK a\n\nprotíná je přímka CB), tedy A KBC + GCB = 2R. Avšak A KBC jest pravý, pravým tedy též jest X BCG; a tak i protější CGK a GKB jsou pravé. Tedy CGKB jest pravoúhelník; dokázáno však, že i stejnostranný, jest to tedy čtverec, a je z CB. Z téže příčiny ovšem\n\nBuď a=b, pak bude ac == be; buď a==bc, bude c = P+R a y + 2.\n\ni HF jest čtverec, a jest z HG, t.j. AC. Tedy AF, KC jsou čtverce z AC, CB. A ježto 4G = GE (I. xLut.) a jest 4G z AC, CB, neboť IC=CB; tedy též GB = AC x CB; tedy AG +GE=2ACxCB. Jsou pak HF, CK čtverce z AC, CB; tedy ty čtyři HF+CK+AG+GB = AO + CB+HF+ 2 ACx CB. Avšak HF, CK, 4G, GE jest celý ADEB, což jest čtverec z AB; tedy AB = AAC + CB PR2AC x CB.\n\nKdyž se tedy přímka libovolně rozdělí, — —.\n\n[Důstledek.\n\nZ toho zajisté patrno, že ve čtvercích rovnoběžníky objímající úhlopříčku jsou čtverce.",
+      "negative_conditions": [
+        "Bod C musí ležet uvnitř úsečky AB; leží-li vně, dostáváme místo čtverce součtu čtverec rozdílu (srov. II.7)."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.5",
+          "I.6",
+          "I.29",
+          "I.31",
+          "I.34",
+          "I.43 (rovnost doplňků)",
+          "I.46 (čtverec)"
+        ],
+        "hidden_or_axiomatic": [
+          "Porisma (důsledek): rovnoběžníky kolem úhlopříčky čtverce jsou samy čtverce."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.4_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Slavná geometrická podoba binomického vzorce (a + b)² = a² + b² + 2ab. Eukleidés pečlivě dokazuje i to, že vnitřní díly CGKB a HF jsou skutečně čtverce (což shrnuje v porismatu na konci)."
+        }
+      ]
+    },
+    {
+      "id": "II.5",
+      "number": 5,
+      "roman": "V",
+      "kind": "theorem",
+      "title_en": "If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.",
+      "title_cs": "Je-li úsečka rozdělena jednou na dvě stejné a podruhé na dvě nestejné části, pak součet obdélníku z nestejných částí a čtverce nad úsečkou mezi oběma body dělení má stejný obsah jako čtverec nad polovinou celé úsečky.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AH",
+          "AK",
+          "AL",
+          "BE",
+          "BF",
+          "BM",
+          "CB",
+          "CD",
+          "CE",
+          "CH",
+          "CL",
+          "CM",
+          "DB",
+          "DF",
+          "DG",
+          "DH",
+          "DM",
+          "EF",
+          "HF",
+          "KM",
+          "LG"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:AD",
+          "tri:CEFB",
+          "tri:CH",
+          "tri:DB",
+          "tri:HF",
+          "tri:NOP"
+        ]
+      },
+      "segments": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "op_label": "Znění věty (Protasis)",
+          "claim": "AD · DB + CD² = CB²  [(a + b)(a − b) + b² = a²]",
+          "focus": [
+            "seg:AB"
+          ],
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ εἰς ἴσα καὶ ἄνισα, τὸ ὑπὸ τῶν ἀνίσων τῆς ὅλης τμημάτων περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς μεταξὺ τῶν τομῶν τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ἡμισείας τετραγώνῳ.",
+          "grc_lat": "ean eutheia grammē tmēthēi eis isa kai anisa, to hypo tōn anisōn tēs holēs tmēmatōn periechomenon orthogōnion meta tou apo tēs metaxy tōn tomōn tetragōnou ison esti tōi apo tēs hēmiseias tetragōnōi.",
+          "en": "If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.",
+          "cs": "Když se přímka rozdělí v úsečky stejné a nestejné, pravoúhelník nestejnými úsečkami celé sevřený se čtvercem úsečky mezi průsečíky rovná se čtverci půlky.",
+          "cs_mod": "Je-li úsečka rozdělena jednou na dvě stejné a podruhé na dvě nestejné části, pak součet obdélníku z nestejných částí a čtverce nad úsečkou mezi oběma body dělení má stejný obsah jako čtverec nad polovinou celé úsečky."
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "op_label": "Zadání (Ekthesis)",
+          "claim": "AB rozpůlena v C a nerovnoměrně rozdělena v D.",
+          "focus": [
+            "seg:AC",
+            "seg:CB",
+            "seg:CD",
+            "pt:C",
+            "pt:D"
+          ],
+          "grc": "εὐθεῖα γάρ τις ἡ ΑΒ τετμήσθω εἰς μὲν ἴσα κατὰ τὸ Γ, εἰς δὲ ἄνισα κατὰ τὸ Δ· λέγω, ὅτι τὸ ὑπὸ τῶν ΑΔ, ΔΒ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ΓΔ τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΓΒ τετραγώνῳ.",
+          "grc_lat": "eutheia gar tis hē AB tetmēsthō eis men isa kata to G, eis de anisa kata to D; legō, hoti to hypo tōn AD, DB periechomenon orthogōnion meta tou apo tēs GD tetragōnou ison esti tōi apo tēs GB tetragōnōi.",
+          "en": "For let a straight line AB be cut into equal segments at C and into unequal segments at D; I say that the rectangle contained by AD, DB together with the square on CD is equal to the square on CB.",
+          "cs": "Nuže rozdělme jakousi přímku AB na úsečky stejné v C a nestejné v D; pravím, že AD × DB + CD² = CB².",
+          "cs_mod": "Nechť je úsečka AB rozdělena na dvě stejné části v bodě C a na dvě nestejné části v bodě D. Tvrdím, že obdélník o stranách AD, DB spolu se čtvercem nad CD má stejný obsah jako čtverec nad CB."
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "op_label": "Konstrukce 1 · Čtverec CEFB nad polovinou CB (I.46)",
+          "claim": "Nad polovinou CB sestrojíme čtverec CEFB (I.46) a úhlopříčku BE.",
+          "focus": [
+            "tri:CEFB",
+            "seg:BE"
+          ],
+          "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΓΒ τετράγωνον τὸ ΓΕΖΒ, καὶ ἐπεζεύχθω ἡ ΒΕ,",
+          "grc_lat": "Anagegraphthō gar apo tēs GB tetragōnon to GEZB, kai epezeuchthō hē BE,",
+          "en": "For let the square CEFB be described on CB, [I. 46] and let BE be joined;",
+          "cs": "Nuže narýsujme z CB čtverec CEFB a spojnici BE,",
+          "cs_mod": "Nad polovinou CB sestrojme čtverec CEFB (I.46) a jeho úhlopříčku BE."
+        },
+        {
+          "step": 3,
+          "part": "construction",
+          "op_label": "Konstrukce 2 · Rovnoběžky DG, KM, AK (I.31)",
+          "claim": "Rovnoběžky DG, KM a AK (I.31) vytvoří obdélníky AL, CH, HF, DM a vnitřní čtverec LG.",
+          "focus": [
+            "seg:DG",
+            "seg:KM",
+            "seg:AK"
+          ],
+          "grc": "καὶ διὰ μὲν τοῦ Δ ὁποτέρᾳ τῶν ΓΕ, ΒΖ παράλληλος ἤχθω ἡ ΔΗ, διὰ δὲ τοῦ Θ πάλιν ὁποτέρᾳ τῶν ΑΒ, ΕΖ παράλληλος ἤχθω ἡ ΚΜ, καὶ πάλιν διὰ τοῦ Α ὁποτέρᾳ τῶν ΓΛ, ΒΜ παράλληλος ἤχθω ἡ ΑΚ.",
+          "grc_lat": "kai dia men tou D hopoterai tōn GE, BZ parallēlos ēchthō hē DĒ, dia de tou TH palin hopoterai tōn AB, EZ parallēlos ēchthō hē KM, kai palin dia tou A hopoterai tōn GL, BM parallēlos ēchthō hē AK.",
+          "en": "through D let DG be drawn parallel to either CE or BF, through H let KM be drawn parallel to either AB or EF, and through A let AK be drawn parallel to either CL or BM. [I. 31]",
+          "cs": "a z D veďme DG ∥ CE nebo BF, z H pak KM ∥ AB nebo EF a dále z A veďme AK ∥ CL nebo BM.",
+          "cs_mod": "Bodem D veďme DG rovnoběžnou s CE i BF, bodem H veďme KM rovnoběžnou s AB i EF a bodem A veďme AK rovnoběžnou s CL i BM (I.31)."
+        },
+        {
+          "step": 4,
+          "part": "proof",
+          "op_label": "Důkaz 1 · Přesun ploch: CH = HF (I.43) a AL = DF (I.36)",
+          "claim": "Doplňky CH = HF (I.43) ⇒ CM = DF; a protože AC = CB, platí AL = CM = DF (I.36).",
+          "focus": [
+            "tri:CH",
+            "tri:HF",
+            "tri:AL",
+            "tri:DF"
+          ],
+          "grc": "καὶ ἐπεὶ ἴσον ἐστὶ τὸ ΓΘ παραπλήρωμα τῷ ΘΖ παραπληρώματι, κοινὸν προσκείσθω τὸ ΔΜ· ὅλον ἄρα τὸ ΓΜ ὅλῳ τῷ ΔΖ ἴσον ἐστίν. ἀλλὰ τὸ ΓΜ τῷ ΑΛ ἴσον ἐστίν, ἐπεὶ καὶ ἡ ΑΓ τῇ ΓΒ ἴση ἐστίν· καὶ τὸ ΑΛ ἄρα τῷ ΔΖ ἴσον ἐστίν.",
+          "grc_lat": "kai epei ison esti to GTH paraplērōma tōi THZ paraplērōmati, koinon proskeisthō to DM; holon ara to GM holōi tōi DZ ison estin. alla to GM tōi AL ison estin, epei kai hē AG tēi GB isē estin; kai to AL ara tōi DZ ison estin.",
+          "en": "Then, since the complement CH is equal to the complement HF, [I. 43] let DM be added to each; therefore the whole CM is equal to the whole DF. But CM is equal to AL, since AC is also equal to CB; [I. 36] therefore AL is also equal to DF.",
+          "cs": "A ježto doplněk CH rovná se doplňku HF (I. XLIII.), společným přičtěme DM; tedy celý CM = DF. Avšak CM = AL, ježto též AC = CB (I. XXXVI.); tedy též AL = DF.",
+          "cs_mod": "Doplňky CH a HF kolem úhlopříčky mají stejný obsah (I.43); přičtením DM dostaneme CM = DF. Protože AC = CB, mají obdélníky CM a AL stejný obsah (I.36), tedy AL = DF."
+        },
+        {
+          "step": 5,
+          "part": "proof",
+          "op_label": "Důkaz 2 · Gnómon NOP = AD · DB + čtverec LG = CD²",
+          "claim": "Přičtením CH dostaneme gnómon NOP = AH = AD · DB; přičtením LG = CD² vyplníme celý čtverec CEFB!",
+          "focus": [
+            "tri:NOP",
+            "tri:LG"
+          ],
+          "grc": "κοινὸν προσκείσθω τὸ ΓΘ· ὅλον ἄρα τὸ ΑΘ τῷ ΝΞΟ γνώμονι ἴσον ἐστίν. ἀλλὰ τὸ ΑΘ τὸ ὑπὸ τῶν ΑΔ, ΔΒ ἐστίν· ἴση γὰρ ἡ ΔΘ τῇ ΔΒ· καὶ ὁ ΝΞΟ ἄρα γνώμων ἴσος ἐστὶ τῷ ὑπὸ τῶν ΑΔ, ΔΒ. κοινὸν προσκείσθω τὸ ΛΗ, ὅ ἐστιν ἴσον τῷ ἀπὸ τῆς ΓΔ· ὁ ἄρα ΝΞΟ γνώμων καὶ τὸ ΛΗ ἴσα ἐστὶ τῷ τε ὑπὸ τῶν ΑΔ, ΔΒ περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τῆς ΓΔ τετραγώνῳ.",
+          "grc_lat": "koinon proskeisthō to GTH; holon ara to ATH tōi NXO gnōmoni ison estin. alla to ATH to hypo tōn AD, DB estin; isē gar hē DTH tēi DB; kai ho NXO ara gnōmōn isos esti tōi hypo tōn AD, DB. koinon proskeisthō to LĒ, ho estin ison tōi apo tēs GD; ho ara NXO gnōmōn kai to LĒ isa esti tōi te hypo tōn AD, DB periechomenōi orthogōniōi kai tōi apo tēs GD tetragōnōi.",
+          "en": "Let CH be added to each; therefore the whole AH is equal to the gnomon NOP. But AH is the rectangle AD, DB, for DH is equal to DB, therefore the gnomon NOP is also equal to the rectangle AD, DB. Let LG, which is equal to the square on CD, be added to each; therefore the gnomon NOP and LG are equal to the rectangle AD, DB and the square on CD.",
+          "cs": "Společným přičtěme CH; celý tedy AH rovná se soudélníku NOP. Avšak AH je z AD, DB, neboť DH = DB; tedy též soudélník NOP = AD × DB. Společným přičtěme LG, jenž jest čtverec z CD; tedy soudélník NOP + LG = AD × DB + CD².",
+          "cs_mod": "Přičtením CH k oběma stranám získáme, že obdélník AH (= AD · DB) má stejný obsah jako gnómon NOP. Přičtením čtverce LG nad CD k oběma stranám dostaneme NOP + LG = AD · DB + CD²."
+        },
+        {
+          "step": 6,
+          "part": "conclusion",
+          "op_label": "Závěr (Symperasma) · NOP + LG = CEFB = CB²",
+          "claim": "Gnómon NOP + čtverec LG = čtverec CEFB ⇒ AD · DB + CD² = CB² (Q.E.D.).",
+          "focus": [
+            "tri:CEFB",
+            "tri:NOP",
+            "tri:LG"
+          ],
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ εἰς ἴσα καὶ ἄνισα, τὸ ὑπὸ τῶν ἀνίσων τῆς ὅλης τμημάτων περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς μεταξὺ τῶν τομῶν τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ἡμισείας τετραγώνῳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi eis isa kai anisa, to hypo tōn anisōn tēs holēs tmēmatōn periechomenon orthogōnion meta tou apo tēs metaxy tōn tomōn tetragōnou ison esti tōi apo tēs hēmiseias tetragōnōi; hoper edei deixai.",
+          "en": "But the gnomon NOP and LG are the whole square CEFB, which is described on CB; therefore the rectangle contained by AD, DB together with the square on CD is equal to the square on CB. Therefore etc. Q. E. D.",
+          "cs": "Když se tedy přímka rozdělí v úsečky stejné a — —.",
+          "cs_mod": "Gnómon NOP spolu se čtvercem LG však tvoří celý čtverec CEFB nad CB; obdélník o stranách AD, DB spolu se čtvercem nad CD má tedy stejný obsah jako čtverec nad CB (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se přímka rozdělí v úsečky stejné a nestejné, pravoúhelník nestejnými úsečkami celé sevřený se čtvercem úsečky mezi průsečíky rovná se čtverci půlky.\n\nNuže rozdělme jakousi přímku AB na úsečky stejné v C a nestejné v D; pravím, že AD x DB = CD².\n\nA CD p CB.\n\nNuže narýsujme z CB čtverec CEFB.\n\nNo a spojnici BF a z D veďme DG || CH.\n\nnebo BF, z H pak KM; AB nebo EF\n\nM a) dále z A veďme AK || CL nebo BM. Z MW – 0; má-li A ježto doplněk CH rovná se doplňku CD HF, společným přičtěme 2M; tedy celý CFG CM= DF. Avšak CM== AL, ježto též\n\nAC=CB; tedy též AL = DF. Společným přičtěme CH; celý tedy AH rovná se soudélníku MNO. Avšak AH je z AD, DB; neboť DH = DB; tedy též soudélník MNO LG = AD + DB + CD. Avšak soudélník MNO+LG je celý čtverec CEFB, jenž jest z CB; tedy AD x DB + CD = CB.\n\nKdyž se tedy přímka rozdělí v úsečky stejné a — —.",
+      "negative_conditions": [
+        "Bod D musí ležet uvnitř úsečky AB a nesmí splývat se středem C (při D = C platí triviálně CD = 0 a AD · DB = CB²); leží-li D vně AB, přechází věta na II.6."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.31",
+          "I.36",
+          "I.43 (rovnost doplňků)",
+          "I.46",
+          "II.4 (porisma: čtverce kolem úhlopříčky)"
+        ],
+        "hidden_or_axiomatic": [
+          "Rozklad čtverce CEFB na gnómon NOP a vnitřní čtverec LG."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.5_1",
+          "step": 0,
+          "source": "Terminologie (gnómon / soudélník)",
+          "text": "Řecký termín γνώμων (gnómon — útvar tvaru písmene L vzniklý odebráním menšího čtverce ze čtverce) překládá Servít roku 1907 krásným českým slovem „soudélník“. V moderní češtině používáme ustálený termín „gnómon“."
+        },
+        {
+          "id": "fn_II.5_2",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: pro poloviční délku a = CB a odchylku b = CD platí (a + b)(a − b) + b² = a², tedy známý vzorec pro rozdíl čtverců a² − b² = (a + b)(a − b)."
+        }
+      ]
+    },
+    {
+      "id": "II.6",
+      "number": 6,
+      "roman": "VI",
+      "kind": "theorem",
+      "title_en": "If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.",
+      "title_cs": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má obdélník ze součtu celé úsečky s připojenou a z připojené úsečky spolu se čtvercem nad polovinou stejný obsah jako čtverec nad úsečkou složenou z poloviny a připojené úsečky.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AK",
+          "AL",
+          "AM",
+          "BC",
+          "BD",
+          "BG",
+          "CB",
+          "CD",
+          "CH",
+          "CL",
+          "CM",
+          "DB",
+          "DE",
+          "DF",
+          "DM",
+          "EC",
+          "EF",
+          "HF",
+          "KM",
+          "LG"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:AD",
+          "tri:CEFD",
+          "tri:DB",
+          "tri:NOP"
+        ]
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ δίχα, προστεθῇ δέ τις αὐτῇ εὐθεῖα ἐπʼ εὐθείας, τὸ ὑπὸ τῆς ὅλης σὺν τῇ προσκειμένῃ καὶ τῆς προσκειμένης περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ἡμισείας τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς συγκειμένης ἔκ τε τῆς ἡμισείας καὶ τῆς προσκειμένης τετραγώνῳ.",
+          "grc_lat": "ean eutheia grammē tmēthēi dicha, prostethēi de tis autēi eutheia ep' eutheias, to hypo tēs holēs syn tēi proskeimenēi kai tēs proskeimenēs periechomenon orthogōnion meta tou apo tēs hēmiseias tetragōnou ison esti tōi apo tēs synkeimenēs ek te tēs hēmiseias kai tēs proskeimenēs tetragōnōi.",
+          "en": "If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.",
+          "cs": "Když se rozpůlí přímka, připojí se k ní vpřímém směru jiná, pravoúhelník z celé s připojenou a z připojené spolu se čtvercem z půlky rovná se čtverci z půlky a připojené.",
+          "cs_mod": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má obdélník ze součtu celé úsečky s připojenou a z připojené úsečky spolu se čtvercem nad polovinou stejný obsah jako čtverec nad úsečkou složenou z poloviny a připojené úsečky."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "εὐθεῖα γάρ τις ἡ ΑΒ τετμήσθω δίχα κατὰ τὸ Γ σημεῖον, προσκείσθω δέ τις αὐτῇ εὐθεῖα ἐπʼ εὐθείας ἡ ΒΔ· λέγω, ὅτι τὸ ὑπὸ τῶν ΑΔ, ΔΒ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ΓΒ τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΓΔ τετραγώνῳ.",
+          "grc_lat": "eutheia gar tis hē AB tetmēsthō dicha kata to G sēmeion, proskeisthō de tis autēi eutheia ep' eutheias hē BD; legō, hoti to hypo tōn AD, DB periechomenon orthogōnion meta tou apo tēs GB tetragōnou ison esti tōi apo tēs GD tetragōnōi.",
+          "en": "For let a straight line AB be bisected at the point C, and let a straight line BD be added to it in a straight line;",
+          "cs": "Nuže buď nějaká přímka AB rozpůlena v bodě C a k ní v přímém směru připojena přímka BD; pravím, že AD × DB + CB² = CD².",
+          "cs_mod": "Nechť je úsečka AB rozdělena na dvě stejné části v bodě C a v přímém směru prodloužena o úsečku BD."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΓΔ τετράγωνον τὸ ΓΕΖΔ, καὶ ἐπεζεύχθω ἡ ΔΕ, καὶ διὰ μὲν τοῦ Β σημείου ὁποτέρᾳ τῶν ΕΓ, ΔΖ παράλληλος ἤχθω ἡ ΒΗ, διὰ δὲ τοῦ Θ σημείου ὁποτέρᾳ τῶν ΑΒ, ΕΖ παράλληλος ἤχθω ἡ ΚΜ, καὶ ἔτι διὰ τοῦ Α ὁποτέρᾳ τῶν ΓΛ, ΔΜ παράλληλος ἤχθω ἡ ΑΚ. ἐπεὶ οὖν ἴση ἐστὶν ἡ ΑΓ τῇ ΓΒ, ἴσον ἐστὶ καὶ τὸ ΑΛ τῷ ΓΘ. ἀλλὰ τὸ ΓΘ τῷ ΘΖ ἴσον ἐστίν. καὶ τὸ ΑΛ ἄρα τῷ ΘΖ ἐστιν ἴσον. κοινὸν προσκείσθω τὸ ΓΜ· ὅλον ἄρα τὸ ΑΜ τῷ ΝΞΟ γνώμονί ἐστιν ἴσον. ἀλλὰ τὸ ΑΜ ἐστι τὸ ὑπὸ τῶν ΑΔ, ΔΒ· ἴση γάρ ἐστιν ἡ ΔΜ τῇ ΔΒ· καὶ ὁ ΝΞΟ ἄρα γνώμων ἴσος ἐστὶ τῷ ὑπὸ τῶν ΑΔ, ΔΒ περιεχομένῳ ὀρθογωνίῳ. κοινὸν προσκείσθω τὸ ΛΗ, ὅ ἐστιν ἴσον τῷ ἀπὸ τῆς ΒΓ τετραγώνῳ· τὸ ἄρα ὑπὸ τῶν ΑΔ, ΔΒ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ΓΒ τετραγώνου ἴσον ἐστὶ τῷ ΝΞΟ γνώμονι καὶ τῷ ΛΗ. ἀλλὰ ὁ ΝΞΟ γνώμων καὶ τὸ ΛΗ ὅλον ἐστὶ τὸ ΓΕΖΔ τετράγωνον, ὅ ἐστιν ἀπὸ τῆς ΓΔ· τὸ ἄρα ὑπὸ τῶν ΑΔ, ΔΒ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ΓΒ τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΓΔ τετραγώνῳ.",
+          "grc_lat": "Anagegraphthō gar apo tēs GD tetragōnon to GEZD, kai epezeuchthō hē DE, kai dia men tou B sēmeiou hopoterai tōn EG, DZ parallēlos ēchthō hē BĒ, dia de tou TH sēmeiou hopoterai tōn AB, EZ parallēlos ēchthō hē KM, kai eti dia tou A hopoterai tōn GL, DM parallēlos ēchthō hē AK. epei oun isē estin hē AG tēi GB, ison esti kai to AL tōi GTH. alla to GTH tōi THZ ison estin. kai to AL ara tōi THZ estin ison. koinon proskeisthō to GM; holon ara to AM tōi NXO gnōmoni estin ison. alla to AM esti to hypo tōn AD, DB; isē gar estin hē DM tēi DB; kai ho NXO ara gnōmōn isos esti tōi hypo tōn AD, DB periechomenōi orthogōniōi. koinon proskeisthō to LĒ, ho estin ison tōi apo tēs BG tetragōnōi; to ara hypo tōn AD, DB periechomenon orthogōnion meta tou apo tēs GB tetragōnou ison esti tōi NXO gnōmoni kai tōi LĒ. alla ho NXO gnōmōn kai to LĒ holon esti to GEZD tetragōnon, ho estin apo tēs GD; to ara hypo tōn AD, DB periechomenon orthogōnion meta tou apo tēs GB tetragōnou ison esti tōi apo tēs GD tetragōnōi.",
+          "en": "I say that the rectangle contained by AD, DB together with the square on CB is equal to the square on CD. For let the square CEFD be described on CD, [I. 46] and let DE be joined; through the point B let BG be drawn parallel to either EC or DF, through the point H let KM be drawn parallel to either AB or EF, and further through A let AK be drawn parallel to either CL or DM. [I. 31] Then, since AC is equal to CB, AL is also equal to CH. [I. 36] But CH is equal to HF. [I. 43] Therefore AL is also equal to HF. Let CM be added to each; therefore the whole AM is equal to the gnomon NOP. But AM is the rectangle AD, DB, for DM is equal to DB; therefore the gnomon NOP is also equal to the rectangle AD, DB. Let LG, which is equal to the square on BC, be added to each; therefore the rectangle contained by AD, DB together with the square on CB is equal to the gnomon NOP and LG.",
+          "cs": "Nuže buď narýsován z CD čtverec CEFD a spojnice DE, a z bodu B veďme BG ∥ EC nebo DF, a z bodu H veďme KM ∥ AB nebo EF a rovněž z A veďme přímku AK ∥ CL nebo DM. Ježto tedy AC = CB, též AL = CH (I. XXXVI.); avšak CH = HF (I. XLIII.); tedy též AL = HF. Společným přičtěme CM; celý tedy AM rovná se soudélníku NOP. Avšak AM je z AD, DB, neboť DM = DB; tedy též soudélník NOP = AD × DB. Společným přičtěmež LG = BC²; tedy AD × DB + CB² = NOP + LG. Avšak NOP + LG je čtverec CEFD celý, jenž jest z CD; tedy AD × DB + CB² = CD².",
+          "cs_mod": "Tvrdím, že obdélník o stranách AD, DB spolu se čtvercem nad CB má stejný obsah jako čtverec nad CD. Nad CD sestrojme čtverec CEFD (I.46) a úhlopříčku DE; bodem B veďme BG rovnoběžnou s EC i DF, bodem H veďme KM rovnoběžnou s AB i EF a bodem A veďme AK rovnoběžnou s CL i DM (I.31). Protože AC = CB, mají rovnoběžníky AL a CH stejný obsah (I.36), a doplňky CH a HF kolem úhlopříčky jsou si rovny obsahem (I.43), tedy AL = HF. Přičtením obdélníku CM k oběma stranám dostaneme, že celý obdélník AM má stejný obsah jako gnómon NOP. Obdélník AM má přitom strany AD a DM = DB, takže gnómon NOP má obsah AD · DB. Přičtením čtverce LG nad BC k oběma stranám získáme rovnost obsahu obdélníku AD, DB se čtvercem nad CB a součtu gnómonu NOP s LG."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ δίχα, προστεθῇ δέ τις αὐτῇ εὐθεῖα ἐπʼ εὐθείας, τὸ ὑπὸ τῆς ὅλης σὺν τῇ προσκειμένῃ καὶ τῆς προσκειμένης περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ἡμισείας τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς συγκειμένης ἔκ τε τῆς ἡμισείας καὶ τῆς προσκειμένης τετραγώνῳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi dicha, prostethēi de tis autēi eutheia ep' eutheias, to hypo tēs holēs syn tēi proskeimenēi kai tēs proskeimenēs periechomenon orthogōnion meta tou apo tēs hēmiseias tetragōnou ison esti tōi apo tēs synkeimenēs ek te tēs hēmiseias kai tēs proskeimenēs tetragōnōi; hoper edei deixai.",
+          "en": "But the gnomon NOP and LG are the whole square CEFD, which is described on CD; therefore the rectangle contained by AD, DB together with the square on CB is equal to the square on CD. Therefore etc. Q. E. D.",
+          "cs": "Když se tedy rozpůlí přímka a připojí se — —.",
+          "cs_mod": "Gnómon NOP spolu se čtvercem LG však tvoří celý čtverec CEFD nad CD; obdélník o stranách AD, DB spolu se čtvercem nad CB má tedy stejný obsah jako čtverec nad CD (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se rozpůlí přímka, připojí se k ní vpřímém směru jiná, pravoúhelník z celé s připojenou a z připojené spolu se čtvercem z půlky rovná se čtverci z půlky a připojené.\n\nNuže buď nějaká přímka AB rozpůlena v bodě C, k ní buď přibojována oboustranně po jejím poloobvodu úseky CA a CB.\n\npojena v přímém směru přímka BD; 4,4 C B pravím, že AD > DB - CB (BD). Nuže buď narýsován z CD čtverec Pat A CEFD a spojnice DJE, a z bodu E veďme R 20 a BG||EC nebo JF a z bodu H vedme úsečku KL a KM || AB nebo EF a rovněž z A vedme přímku AK||CE nebo DM. Ježto tedy AC = CB, též AL= CH; avšak CH — HF (z L111.); tedy též AL = EG ra HF. Společným přičtěme CM; celý tedy AM rovná se soudélníku NOP. Avšak AM je z AD, DB, neboť DM— DB; tedy též soudélník NOP — AD > DB. Společným přištěmež LG — BC*; tedy AD x DB + CB = NOP + LG. Avšak NOP + LG je čtverec CEFD celý, jenž jest z CD; tedy AD x DB + CB*—= CD².\n\nKdyž se tedy rozpůlí přímka a připojí se — —.",
+      "negative_conditions": [
+        "Bod D musí ležet na prodloužení úsečky AB za bodem B (BD > 0); leží-li uvnitř AB, platí věta II.5."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.31",
+          "I.36",
+          "I.43",
+          "I.46",
+          "II.4 (porisma)"
+        ],
+        "hidden_or_axiomatic": [
+          "Slouží jako klíčový krok při konstrukci zlatého řezu v II.11."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.6_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: pro a = CB a b = BD platí (2a + b)b + a² = (a + b)². Geometricky řeší kvadratickou rovnici x² + 2ax = c²."
+        }
+      ]
+    },
+    {
+      "id": "II.7",
+      "number": 7,
+      "roman": "VII",
+      "kind": "theorem",
+      "title_en": "If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má součet čtverce nad celou úsečkou a čtverce nad jednou z částí stejný obsah jako součet dvojnásobku obdélníku z celé úsečky a této části a čtverce nad zbývající částí.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "K",
+          "L",
+          "M"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AF",
+          "AG",
+          "BC",
+          "BF",
+          "BG",
+          "CA",
+          "CE",
+          "CF",
+          "DG",
+          "GD",
+          "GE"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:AB",
+          "tri:ADEB",
+          "tri:BC",
+          "tri:BG",
+          "tri:CF",
+          "tri:GD",
+          "tri:KLM"
+        ]
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ ἀπὸ τῆς ὅλης καὶ τὸ ἀφʼ ἑνὸς τῶν τμημάτων τὰ συναμφότερα τετράγωνα ἴσα ἐστὶ τῷ τε δὶς ὑπὸ τῆς ὅλης καὶ τοῦ εἰρημένου τμήματος περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τοῦ λοιποῦ τμήματος τετραγώνῳ.",
+          "grc_lat": "ean eutheia grammē tmēthēi, hōs etychen, to apo tēs holēs kai to aph' henos tōn tmēmatōn ta synamphotera tetragōna isa esti tōi te dis hypo tēs holēs kai tou eirēmenou tmēmatos periechomenōi orthogōniōi kai tōi apo tou loipou tmēmatos tetragōnōi.",
+          "en": "If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the said segment and the square on the remaining segment.",
+          "cs": "Když se přímka libovolně rozdělí, čtverec celé a čtverec jedné úsečky součtem rovnají se dvojnásobnému pravoúhelníku z celé a řečené úsečky a čtverci úsečky zbývající.",
+          "cs_mod": "Je-li úsečka libovolně rozdělena na dvě části, má součet čtverce nad celou úsečkou a čtverce nad jednou z částí stejný obsah jako součet dvojnásobku obdélníku z celé úsečky a této části a čtverce nad zbývající částí."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "εὐθεῖα γάρ τις ἡ ΑΒ τετμήσθω, ὡς ἔτυχεν, κατὰ τὸ Γ σημεῖον· λέγω, ὅτι τὰ ἀπὸ τῶν ΑΒ, ΒΓ τετράγωνα ἴσα ἐστὶ τῷ τε δὶς ὑπὸ τῶν ΑΒ, ΒΓ περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τῆς ΓΑ τετραγώνῳ.",
+          "grc_lat": "eutheia gar tis hē AB tetmēsthō, hōs etychen, kata to G sēmeion; legō, hoti ta apo tōn AB, BG tetragōna isa esti tōi te dis hypo tōn AB, BG periechomenōi orthogōniōi kai tōi apo tēs GA tetragōnōi.",
+          "en": "For let a straight line AB be cut at random at the point C;",
+          "cs": "Nuže rozdělme nějakou přímku AB v bodě C; pravím, že AB² + BC² = 2 AB × BC + CA².",
+          "cs_mod": "Nechť je úsečka AB libovolně rozdělena v bodě C."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΔΕΒ· καὶ καταγεγράφθω τὸ σχῆμα. ἐπεὶ οὖν ἴσον ἐστὶ τὸ ΑΗ τῷ ΗΕ, κοινὸν προσκείσθω τὸ ΓΖ· ὅλον ἄρα τὸ ΑΖ ὅλῳ τῷ ΓΕ ἴσον ἐστίν· τὰ ἄρα ΑΖ, ΓΕ διπλάσιά ἐστι τοῦ ΑΖ. ἀλλὰ τὰ ΑΖ, ΓΕ ὁ ΚΛΜ ἐστι γνώμων καὶ τὸ ΓΖ τετράγωνον· ὁ ΚΛΜ ἄρα γνώμων καὶ τὸ ΓΖ διπλάσιά ἐστι τοῦ ΑΖ. ἔστι δὲ τοῦ ΑΖ διπλάσιον καὶ τὸ δὶς ὑπὸ τῶν ΑΒ, ΒΓ· ἴση γὰρ ἡ ΒΖ τῇ ΒΓ· ὁ ἄρα ΚΛΜ γνώμων καὶ τὸ ΓΖ τετράγωνον ἴσον ἐστὶ τῷ δὶς ὑπὸ τῶν ΑΒ, ΒΓ. κοινὸν προσκείσθω τὸ ΔΗ, ὅ ἐστιν ἀπὸ τῆς ΑΓ τετράγωνον· ὁ ἄρα ΚΛΜ γνώμων καὶ τὰ ΒΗ, ΗΔ τετράγωνα ἴσα ἐστὶ τῷ τε δὶς ὑπὸ τῶν ΑΒ, ΒΓ περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τῆς ΑΓ τετραγώνῳ. ἀλλὰ ὁ ΚΛΜ γνώμων καὶ τὰ ΒΗ, ΗΔ τετράγωνα ὅλον ἐστὶ τὸ ΑΔΕΒ καὶ τὸ ΓΖ, ἅ ἐστιν ἀπὸ τῶν ΑΒ, ΒΓ τετράγωνα· τὰ ἄρα ἀπὸ τῶν ΑΒ, ΒΓ τετράγωνα ἴσα ἐστὶ τῷ τε δὶς ὑπὸ τῶν ΑΒ, ΒΓ περιεχομένῳ ὀρθογωνίῳ μετὰ τοῦ ἀπὸ τῆς ΑΓ τετραγώνου.",
+          "grc_lat": "Anagegraphthō gar apo tēs AB tetragōnon to ADEB; kai katagegraphthō to schēma. epei oun ison esti to AĒ tōi ĒE, koinon proskeisthō to GZ; holon ara to AZ holōi tōi GE ison estin; ta ara AZ, GE diplasia esti tou AZ. alla ta AZ, GE ho KLM esti gnōmōn kai to GZ tetragōnon; ho KLM ara gnōmōn kai to GZ diplasia esti tou AZ. esti de tou AZ diplasion kai to dis hypo tōn AB, BG; isē gar hē BZ tēi BG; ho ara KLM gnōmōn kai to GZ tetragōnon ison esti tōi dis hypo tōn AB, BG. koinon proskeisthō to DĒ, ho estin apo tēs AG tetragōnon; ho ara KLM gnōmōn kai ta BĒ, ĒD tetragōna isa esti tōi te dis hypo tōn AB, BG periechomenōi orthogōniōi kai tōi apo tēs AG tetragōnōi. alla ho KLM gnōmōn kai ta BĒ, ĒD tetragōna holon esti to ADEB kai to GZ, ha estin apo tōn AB, BG tetragōna; ta ara apo tōn AB, BG tetragōna isa esti tōi te dis hypo tōn AB, BG periechomenōi orthogōniōi meta tou apo tēs AG tetragōnou.",
+          "en": "I say that the squares on AB, BC are equal to twice the rectangle contained by AB, BC and the square on CA. For let the square ADEB be described on AB, [I. 46] and let the figure be drawn. Then, since AG is equal to GE, [I. 43] let CF be added to each; therefore the whole AF is equal to the whole CE. Therefore AF, CE are double of AF. But AF, CE are the gnomon KLM and the square CF; therefore the gnomon KLM and the square CF are double of AF. But twice the rectangle AB, BC is also double of AF; for BF is equal to BC; therefore the gnomon KLM and the square CF are equal to twice the rectangle AB, BC. Let DG, which is the square on AC, be added to each; therefore the gnomon KLM and the squares BG, GD are equal to twice the rectangle contained by AB, BC and the square on AC.",
+          "cs": "Nuže narýsujme z AB čtverec ADEB a útvar budiž linkami vyznačen. Ježto zajisté AG = GE (I. XLIII.), společným přičtěme CF; tedy celý AF = CE; tedy AF + CE = 2 AF. Avšak AF + CE jest soudélník KLM a CF čtverec; tedy soudélník KLM + CF = 2 AF. Jest pak 2 AB × BC = 2 AF, neboť BF = BC; tedy soudélník KLM + CF = 2 AB × BC. Společným přičtěme DG, což je čtverec z AC; tedy soudélník KLM + BG + GD = 2 AB × BC + AC². Avšak KLM + BG + GD = ADEB + CF, což jsou čtverce z AB a BC; tedy AB² + BC² = 2 AB × BC + AC².",
+          "cs_mod": "Tvrdím, že součet obsahů čtverců nad AB a BC se rovná dvojnásobku obdélníku o stranách AB, BC spolu se čtvercem nad CA. Nad AB sestrojme čtverec ADEB (I.46) a doplňme pomocné rovnoběžky a úhlopříčku jako v II.4. Protože doplňky AG a GE mají stejný obsah (I.43), přičtením čtverce CF dostaneme rovnost obsahů AF = CE, a tedy AF + CE = 2 · AF. Součet AF + CE však tvoří gnómon KLM a čtverec CF (překrytý dvakrát), takže gnómon KLM + CF = 2 · AF. Protože BF = BC, je 2 · AF = 2 · (AB · BC), tedy gnómon KLM + CF = 2 · (AB · BC). Přičtením čtverce DG nad AC k oběma stranám dostaneme rovnost gnómonu KLM se čtverci BG a GD a dvojnásobku obdélníku AB, BC se čtvercem nad AC."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ ἀπὸ τῆς ὅλης καὶ τὸ ἀφʼ ἑνὸς τῶν τμημάτων τὰ συναμφότερα τετράγωνα ἴσα ἐστὶ τῷ τε δὶς ὑπὸ τῆς ὅλης καὶ τοῦ εἰρημένου τμήματος περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τοῦ λοιποῦ τμήματος τετραγώνῳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi, hōs etychen, to apo tēs holēs kai to aph' henos tōn tmēmatōn ta synamphotera tetragōna isa esti tōi te dis hypo tēs holēs kai tou eirēmenou tmēmatos periechomenōi orthogōniōi kai tōi apo tou loipou tmēmatos tetragōnōi; hoper edei deixai.",
+          "en": "But the gnomon KLM and the squares BG, GD are the whole ADEB and CF, which are squares described on AB, BC; therefore the squares on AB, BC are equal to twice the rectangle contained by AB, BC together with the square on AC. Therefore etc. Q. E. D.",
+          "cs": "Když se tedy přímka libovolně rozdělí — —.",
+          "cs_mod": "Gnómon KLM spolu se čtverci BG a GD však tvoří celý čtverec ADEB nad AB a čtverec CF nad BC; součet čtverců nad AB a BC má tedy stejný obsah jako dvojnásobek obdélníku o stranách AB, BC spolu se čtvercem nad AC (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se přímka libovolně rozdělí, čtverec celé a čtverec jedné úsečky součtem rovnají se dvojnásobnému pravoúhelníku z celé a řečené úsečky a čtverci úsečky zbývající.\n\nNuže rozdělme nějakou přímku AB v bodě C; pravím, že AB = AC + CB? = 2 AC x CB - 4 CA?.\n\nNuže narýsujme z AB čtverec ADZB, a útvar budiž linkami vyznačen.\n\nJežto zajisté AG — GZ, společným přičtěme CZF; tedy celý AF—= CZ; tedy AF CE--2 AF. Avšak AF -4 CE jest sou- délník KLM a CF čtverec; tedy soudélník KLM 4- CF = 2 AF. Jest pak 2 AB x BC= 2 AF, neboť BF=— BC; tedy | soudélník KLM 4- CF=?2 AB >< BC. Společným při- p čtěme DG, což je čtverec Z AC; tedy o soudélník KLM- BG 4+ GD = 2 ABx BC D 4- AC?. Avšak KLM + BG + GD= ADŽB 4+ CF, což jsou čtverce Z AB a BC: tedy AB*4+ BC = 2 AB x BC + AC\"\n\nKdyž se tedy přímka libovolně rozdělí, čtverec budiž.\n\nPůlkou přímky budiž a, připojenou b; bude AB = (a + b) .\n\nbudiž v = 2(a + b) a – b, neboť d = 2(a + b) a – b.",
+      "negative_conditions": [
+        "Bod C musí ležet uvnitř úsečky AB; překryv čtverce CF (BG) se v důkazu započítává dvakrát (jednou v AF, jednou v CE)."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.43",
+          "I.46",
+          "II.4 (konstrukce vnitřního rozkladu čtverce)"
+        ],
+        "hidden_or_axiomatic": [
+          "Základ pro důkaz kosinové věty pro ostroúhlé trojúhelníky v II.13."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.7_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: a² + b² = 2ab + (a − b)², ekvivalentně (a − b)² = a² − 2ab + b². Protože antická matematika nepracuje se zápornými obsahy, zapisuje Eukleidés vzorec bez znaménka mínus."
+        }
+      ]
+    },
+    {
+      "id": "II.8",
+      "number": 8,
+      "roman": "VIII",
+      "kind": "theorem",
+      "title_en": "If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.",
+      "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má čtyřnásobek obdélníku z celé úsečky a jedné z částí spolu se čtvercem nad zbývající částí stejný obsah jako čtverec nad úsečkou složenou z celé úsečky a vybrané části.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AG",
+          "AK",
+          "BC",
+          "BD",
+          "BK",
+          "CB",
+          "CG",
+          "CK",
+          "CP",
+          "DK",
+          "GK",
+          "GQ",
+          "GR",
+          "KD",
+          "KN",
+          "ML",
+          "MQ",
+          "OH",
+          "QL",
+          "QR",
+          "RF",
+          "RN",
+          "RP"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:AB",
+          "tri:AEFD",
+          "tri:AG",
+          "tri:BD",
+          "tri:CK",
+          "tri:CP",
+          "tri:DK",
+          "tri:KD",
+          "tri:ML",
+          "tri:MQ",
+          "tri:STU"
+        ]
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ τετράκις ὑπὸ τῆς ὅλης καὶ ἑνὸς τῶν τμημάτων περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τοῦ λοιποῦ τμήματος τετραγώνου ἴσον ἐστὶ τῷ ἀπό τε τῆς ὅλης καὶ τοῦ εἰρημένου τμήματος ὡς ἀπὸ μιᾶς ἀναγραφέντι τετραγώνῳ.",
+          "grc_lat": "ean eutheia grammē tmēthēi, hōs etychen, to tetrakis hypo tēs holēs kai henos tōn tmēmatōn periechomenon orthogōnion meta tou apo tou loipou tmēmatos tetragōnou ison esti tōi apo te tēs holēs kai tou eirēmenou tmēmatos hōs apo mias anagraphenti tetragōnōi.",
+          "en": "If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.",
+          "cs": "Když se přímka libovolně rozdělí, čtyřnásobný pravoúhelník z celé a jedné úsečky spolu s čtvercem úsečky zbývající rovná se čtverci celé a řečené úsečky vjedno vzatých.",
+          "cs_mod": "Je-li úsečka libovolně rozdělena na dvě části, má čtyřnásobek obdélníku z celé úsečky a jedné z částí spolu se čtvercem nad zbývající částí stejný obsah jako čtverec nad úsečkou složenou z celé úsečky a vybrané části."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "εὐθεῖα γάρ τις ἡ ΑΒ τετμήσθω, ὡς ἔτυχεν, κατὰ τὸ Γ σημεῖον· λέγω, ὅτι τὸ τετράκις ὑπὸ τῶν ΑΒ, ΒΓ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ΑΓ τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΒ, ΒΓ ὡς ἀπὸ μιᾶς ἀναγραφέντι τετραγώνῳ.",
+          "grc_lat": "eutheia gar tis hē AB tetmēsthō, hōs etychen, kata to G sēmeion; legō, hoti to tetrakis hypo tōn AB, BG periechomenon orthogōnion meta tou apo tēs AG tetragōnou ison esti tōi apo tēs AB, BG hōs apo mias anagraphenti tetragōnōi.",
+          "en": "For let a straight line AB be cut at random at the point C;",
+          "cs": "Nuže rozdělme libovolně nějakou přímku AB v bodě C; pravím, že čtyřnásobný pravoúhelník z AB, BC spolu s čtvercem z AC rovná se čtverci z AB, BC v jedno vzatých.",
+          "cs_mod": "Nechť je úsečka AB libovolně rozdělena v bodě C."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "Ἐκβεβλήσθω γὰρ ἐπʼ εὐθείας τῇ ΑΒ εὐθεῖα ἡ ΒΔ, καὶ κείσθω τῇ ΓΒ ἴση ἡ ΒΔ, καὶ ἀναγεγράφθω ἀπὸ τῆς ΑΔ τετράγωνον τὸ ΑΕΖΔ, καὶ καταγεγράφθω διπλοῦν τὸ σχῆμα. ἐπεὶ οὖν ἴση ἐστὶν ἡ ΓΒ τῇ ΒΔ, ἀλλὰ ἡ μὲν ΓΒ τῇ ΗΚ ἐστιν ἴση, ἡ δὲ ΒΔ τῇ ΚΝ, καὶ ἡ ΗΚ ἄρα τῇ ΚΝ ἐστιν ἴση. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΠΡ τῇ ΡΟ ἐστιν ἴση. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΒΓ τῇ ΒΔ, ἡ δὲ ΗΚ τῇ ΚΝ, ἴσον ἄρα ἐστὶ καὶ τὸ μὲν ΓΚ τῷ ΚΔ, τὸ δὲ ΗΡ τῷ ΡΝ. ἀλλὰ τὸ ΓΚ τῷ ΡΝ ἐστιν ἴσον· παραπληρώματα γὰρ τοῦ ΓΟ παραλληλογράμμου· καὶ τὸ ΚΔ ἄρα τῷ ΗΡ ἴσον ἐστίν· τὰ τέσσαρα ἄρα τὰ ΔΚ, ΓΚ, ΗΡ, ΡΝ ἴσα ἀλλήλοις ἐστίν. τὰ τέσσαρα ἄρα τετραπλάσιά ἐστι τοῦ ΓΚ. πάλιν, ἐπεὶ ἴση ἐστὶν ἡ ΓΒ τῇ ΒΔ, ἀλλὰ ἡ μὲν ΒΔ τῇ ΒΚ, τουτέστι τῇ ΓΗ ἴση, ἡ δὲ ΓΒ τῇ ΗΚ, τουτέστι τῇ ΗΠ, ἐστιν ἴση, καὶ ἡ ΓΗ ἄρα τῇ ΗΠ ἴση ἐστίν. καὶ ἐπεὶ ἴση ἐστὶν ἡ μὲν ΓΗ τῇ ΗΠ, ἡ δὲ ΠΡ τῇ ΡΟ, ἴσον ἐστὶ καὶ τὸ μὲν ΑΗ τῷ ΜΠ, τὸ δὲ ΠΛ τῷ ΡΖ. ἀλλὰ τὸ ΜΠ τῷ ΠΛ ἐστιν ἴσον· παραπληρώματα γὰρ τοῦ ΜΛ παραλληλογράμμου· καὶ τὸ ΑΗ ἄρα τῷ ΡΖ ἴσον ἐστίν· τὰ τέσσαρα ἄρα τὰ ΑΗ, ΜΠ, ΠΛ, ΡΖ ἴσα ἀλλήλοις ἐστίν· τὰ τέσσαρα ἄρα τοῦ ΑΗ ἐστι τετραπλάσια. ἐδείχθη δὲ καὶ τὰ τέσσαρα τὰ ΓΚ, ΚΔ, ΗΡ, ΡΝ τοῦ ΓΚ τετραπλάσια· τὰ ἄρα ὀκτώ, ἃ περιέχει τὸν ΣΤΥ γνώμονα, τετραπλάσιά ἐστι τοῦ ΑΚ. καὶ ἐπεὶ τὸ ΑΚ τὸ ὑπὸ τῶν ΑΒ, ΒΔ ἐστιν· ἴση γὰρ ἡ ΒΚ τῇ ΒΔ· τὸ ἄρα τετράκις ὑπὸ τῶν ΑΒ, ΒΔ τετραπλάσιόν ἐστι τοῦ ΑΚ. ἐδείχθη δὲ τοῦ ΑΚ τετραπλάσιος καὶ ὁ ΣΤΥ γνώμων· τὸ ἄρα τετράκις ὑπὸ τῶν ΑΒ, ΒΔ ἴσον ἐστὶ τῷ ΣΤΥ γνώμονι. κοινὸν προσκείσθω τὸ ΞΘ, ὅ ἐστιν ἴσον τῷ ἀπὸ τῆς ΑΓ τετραγώνῳ· τὸ ἄρα τετράκις ὑπὸ τῶν ΑΒ, ΒΔ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ ΑΓ τετραγώνου ἴσον ἐστὶ τῷ ΣΤΥ γνώμονι καὶ τῷ ΞΘ. ἀλλὰ ὁ ΣΤΥ γνώμων καὶ τὸ ΞΘ ὅλον ἐστὶ τὸ ΑΕΖΔ τετράγωνον, ὅ ἐστιν ἀπὸ τῆς ΑΔ· τὸ ἄρα τετράκις ὑπὸ τῶν ΑΒ, ΒΔ μετὰ τοῦ ἀπὸ ΑΓ ἴσον ἐστὶ τῷ ἀπὸ ΑΔ τετραγώνῳ· ἴση δὲ ἡ ΒΔ τῇ ΒΓ. τὸ ἄρα τετράκις ὑπὸ τῶν ΑΒ, ΒΓ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ ΑΓ τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΔ, τουτέστι τῷ ἀπὸ τῆς ΑΒ καὶ ΒΓ ὡς ἀπὸ μιᾶς ἀναγραφέντι τετραγώνῳ.",
+          "grc_lat": "Ekbeblēsthō gar ep' eutheias tēi AB eutheia hē BD, kai keisthō tēi GB isē hē BD, kai anagegraphthō apo tēs AD tetragōnon to AEZD, kai katagegraphthō diploun to schēma. epei oun isē estin hē GB tēi BD, alla hē men GB tēi ĒK estin isē, hē de BD tēi KN, kai hē ĒK ara tēi KN estin isē. dia ta auta dē kai hē PR tēi RO estin isē. kai epei isē estin hē BG tēi BD, hē de ĒK tēi KN, ison ara esti kai to men GK tōi KD, to de ĒR tōi RN. alla to GK tōi RN estin ison; paraplērōmata gar tou GO parallēlogrammou; kai to KD ara tōi ĒR ison estin; ta tessara ara ta DK, GK, ĒR, RN isa allēlois estin. ta tessara ara tetraplasia esti tou GK. palin, epei isē estin hē GB tēi BD, alla hē men BD tēi BK, toutesti tēi GĒ isē, hē de GB tēi ĒK, toutesti tēi ĒP, estin isē, kai hē GĒ ara tēi ĒP isē estin. kai epei isē estin hē men GĒ tēi ĒP, hē de PR tēi RO, ison esti kai to men AĒ tōi MP, to de PL tōi RZ. alla to MP tōi PL estin ison; paraplērōmata gar tou ML parallēlogrammou; kai to AĒ ara tōi RZ ison estin; ta tessara ara ta AĒ, MP, PL, RZ isa allēlois estin; ta tessara ara tou AĒ esti tetraplasia. edeichthē de kai ta tessara ta GK, KD, ĒR, RN tou GK tetraplasia; ta ara oktō, ha periechei ton STY gnōmona, tetraplasia esti tou AK. kai epei to AK to hypo tōn AB, BD estin; isē gar hē BK tēi BD; to ara tetrakis hypo tōn AB, BD tetraplasion esti tou AK. edeichthē de tou AK tetraplasios kai ho STY gnōmōn; to ara tetrakis hypo tōn AB, BD ison esti tōi STY gnōmoni. koinon proskeisthō to XTH, ho estin ison tōi apo tēs AG tetragōnōi; to ara tetrakis hypo tōn AB, BD periechomenon orthogōnion meta tou apo AG tetragōnou ison esti tōi STY gnōmoni kai tōi XTH. alla ho STY gnōmōn kai to XTH holon esti to AEZD tetragōnon, ho estin apo tēs AD; to ara tetrakis hypo tōn AB, BD meta tou apo AG ison esti tōi apo AD tetragōnōi; isē de hē BD tēi BG. to ara tetrakis hypo tōn AB, BG periechomenon orthogōnion meta tou apo AG tetragōnou ison esti tōi apo tēs AD, toutesti tōi apo tēs AB kai BG hōs apo mias anagraphenti tetragōnōi.",
+          "en": "I say that four times the rectangle contained by AB, BC together with the square on AC is equal to the square described on AB, BC as on one straight line. For let [the straight line] BD be produced in a straight line [with AB], and let BD be made equal to CB; let the square AEFD be described on AD, and let the figure be drawn double. Then, since CB is equal to BD, while CB is equal to GK, and BD to KN, therefore GK is also equal to KN. For the same reason QR is also equal to RP. And, since BC is equal to BD, and GK to KN, therefore CK is also equal to KD, and GR to RN. [I. 36] But CK is equal to RN, for they are complements of the parallelogram CP; [I. 43] therefore KD is also equal to GR; therefore the four areas DK, CK, GR, RN are equal to one another. Therefore the four are quadruple of CK. Again, since CB is equal to BD, while BD is equal to BK, that is CG, and CB is equal to GK, that is GQ, therefore CG is also equal to GQ. And, since CG is equal to GQ, and QR to RP, AG is also equal to MQ, and QL to RF. [I. 36] But MQ is equal to QL, for they are complements of the parallelogram ML; [I. 43] therefore AG is also equal to RF; therefore the four areas AG, MQ, QL, RF are equal to one another. Therefore the four are quadruple of AG. But the four areas CK, KD, GR, RN were proved to be quadruple of CK; therefore the eight areas, which contain the gnomon STU, are quadruple of AK. Now, since AK is the rectangle AB, BD, for BK is equal to BD, therefore four times the rectangle AB, BD is quadruple of AK. But the gnomon STU was also proved to be quadruple of AK; therefore four times the rectangle AB, BD is equal to the gnomon STU. Let OH, which is equal to the square on AC, be added to each; therefore four times the rectangle AB, BD together with the square on AC is equal to the gnomon STU and OH. But the gnomon STU and OH are the whole square AEFD, which is described on AD. therefore four times the rectangle AB, BD together with the square on AC is equal to the square on AD",
+          "cs": "Nuže veďme dále přímým směrem BD a budiž BD = CB, a narýsujme z AD čtverec AEFD, a útvar vyznačme dvojími linkami. Ježto tedy CB = BD, avšak CB = GK a BD = KN, tedy GK = KN. Z téže příčiny je patrně QR = RP. A ježto BC = BD a GK = KN, tedy též CK = KD a GR = RN (I. XXXVI.). Avšak CK = RN, neboť jsou to doplňky rovnoběžníku CP (I. XLIII.); tedy též KD = GR; tedy všecky čtyři DK, CK, GR, RN jsou si rovny. Ty čtyři tedy jsou čtyřikrát větší než CK. Ježto dále CB = BD, avšak BD = BK, t. j. CG, a CB = GK, t. j. GQ, tedy též CG = GQ. A ježto CG = GQ a QR = RP, též AG = MQ a QL = RF (I. XXXVI.). Avšak MQ = QL, neboť jsou to doplňky rovnoběžníku ML (I. XLIII.); tedy též AG = RF; tedy ty čtyři AG, MQ, QL, RF jsou si rovny; tedy ty čtyři jsou čtyřikrát větší než AG. Bylo pak dokázáno, že též čtyři CK, KD, GR, RN jsou čtyřikrát větší než CK; tedy všech osm obsahujících soudélník STU jest čtyřikrát větší než AK. A ježto AK jest z AB a BD, neboť BK = BD, tedy 4 AB × BD = 4 AK. Dokázáno však bylo, že též soudélník STU = 4 AK; tedy 4 AB × BD = STU. Společným přičtěme OH, což rovno čtverci z AC; tedy 4 AB × BD + AC² = STU + OH. Avšak STU + OH jest celý čtverec AEFD, jenž jest z AD; tedy 4 AB × BD + AC² = AD².",
+          "cs_mod": "Tvrdím, že čtyřnásobek obdélníku o stranách AB, BC spolu se čtvercem nad AC má stejný obsah jako čtverec nad součtem AB + BC. Prodloužme AB za bodem B o úsečku BD = CB, nad celou AD sestrojme čtverec AEFD (I.46) a doplňme dvojitou mřížku rovnoběžek. Protože CB = BD, platí GK = KN a obdobně QR = RP, odkud plyne rovnost obsahů CK = KD a GR = RN (I.36). Doplňky CK a RN v rovnoběžníku CP mají stejný obsah (I.43), takže všechny čtyři čtverce DK, CK, GR, RN jsou si rovny a jejich součet je čtyřnásobkem CK. Obdobně z CG = GQ a QR = RP plyne AG = MQ a QL = RF (I.36), a protože doplňky MQ a QL v rovnoběžníku ML jsou si rovny (I.43), mají všechny čtyři obdélníky AG, MQ, QL, RF stejný obsah a jejich součet je čtyřnásobkem AG. Všech osm částí tvořících gnómon STU má tedy dohromady čtyřnásobný obsah obdélníku AK = AB · BD (neboť BK = BD). Přičtením vnitřního čtverce OH nad AC k oběma stranám dostaneme 4 · (AB · BD) + AC² = STU + OH = čtverec AEFD nad AD."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ, ὡς ἔτυχεν, τὸ τετράκις ὑπὸ τῆς ὅλης καὶ ἑνὸς τῶν τμημάτων περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τοῦ λοιποῦ τμήματος τετραγώνου ἴσον ἐστὶ τῷ ἀπό τε τῆς ὅλης καὶ τοῦ εἰρημένου τμήματος ὡς ἀπὸ μιᾶς ἀναγραφέντι τετραγώνῳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi, hōs etychen, to tetrakis hypo tēs holēs kai henos tōn tmēmatōn periechomenon orthogōnion meta tou apo tou loipou tmēmatos tetragōnou ison esti tōi apo te tēs holēs kai tou eirēmenou tmēmatos hōs apo mias anagraphenti tetragōnōi; hoper edei deixai.",
+          "en": "But BD is equal to BC; therefore four times the rectangle contained by AB, BC together with the square on AC is equal to the square on AD, that is to the square described on AB and BC as on one straight line. Therefore etc. Q. E. D.",
+          "cs": "BD však rovná se BC; tedy 4 AB × BC + AC² = AD², t. j. čtverci z AB a BC v jedno vzatých. Když se tedy přímka libovolně rozdělí — —.",
+          "cs_mod": "Protože BD = BC, má čtyřnásobek obdélníku o stranách AB, BC spolu se čtvercem nad AC stejný obsah jako čtverec nad AD, tj. nad součtem AB a BC (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se přímka libovolně rozdělí, čtyřnásobný pravoúhelník z celé a jedné úsečky spolu s čtvercem úsečky zbývající rovná se čtverci celé a řečené úsečky vjedno vzatých.\n\nNuže rozdělme libovolně nějakou přímku AB v bodě C; pravím, že čtyřnásobný pravoúhelník z AB, BC spolu s čtvercem z AC rovná se čtverci z AB, BC v jedno vzatých. 9)\n\nNuže veďme dále přímým směrem BD a budiž BD=— (B), a narýsujme z AD čtverec AZFD, a útvar vyznačme dvojími linkami.\n\nJežto tedy CB = BD, avšak CB = GK,\n\nA : C B D BC— KN, tedy GK= KN. Z téže příčiny je patrně OR= RP: A ježto BC= BD a GK = KN, tedy též CK= KD a GR= RN. Avšak CK= FN, neboť jsou to doplňky\n\n; p rovnoběžníku; tedy též KD = GR; tedy\n\nJeště všecky čtyři úhly ∠DCK, ∠GRN jsou si rovny.\n\nTy čtyři tedy jsou čtyřikrát větší než CK. Ježto dále CB=CD=BD, avšak BD=BM/BK, t. j. CG, a CB=GK, t.j. GO, tedy a též CG = GE. A ježto CG=CG/GO a JR = BF/HL, též AG = MO a OL =BF/RF. Avšak MO=AL, neboť to doplňky rovnoběžníku ML; tedy též 4G = RF; tedy ty čtyři 4G, MO, OL, RF jsou si rovny; tedy ty čtyři jsou čtyřikrát větší než 4G. Bylo pak dokázáno, že též čtyři úsečky CK, KD, GR, RN jsou čtyřikrát větší než úsečka CK; tedy všech osm obsahujících soudélník STU jest čtyřikrát větší než AK. A ježto AK jest z AB a BC, neboť BK rovno BD, tedy 4 AB krát BD rovno 4 AK. Dokázáno však bylo, že též soudélník STU rovno 4 AK; tedy 3 AB krát BD rovno STU. Společným buď OH, což rovno čtverci z AC; tedy 4 AB krát BD plus AC krát — rovno STU mínus OH. Avšak STU mínus OH jest celý čtverec AEFD, jenž jest z AD; tedy 4 AB krát BD plus 40 krát — rovno AD na druhou. BD však rovno BC. Tedy 4 AB krát BC mínus AC krát — rovno AD na druhou, t. j. Čtverci z AB a BC v jedno vzati.\n\nKdyž se tedy přímka libovolně rozdělí, čtyřnásobný úhel — —.\n\nSK S",
+      "negative_conditions": [
+        "Bod C musí ležet uvnitř AB a prodloužení BD musí mít přesně délku CB (BD = CB), aby všech osm částí gnómonu STU tvořilo přesně čtyřnásobek AK."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.36",
+          "I.43",
+          "I.46",
+          "II.4 (porisma)"
+        ],
+        "hidden_or_axiomatic": [
+          "Rozklad čtverce (a + b)² na vnitřní čtverec (a − b)² a osmikomorový gnómon STU o obsahu 4ab."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.8_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: 4ab + (a − b)² = (a + b)² (kde a = AB, b = BC, a − b = AC). Nejsložitější mřížkový diagram celé Knihy II (využívá písmena až po U)."
+        }
+      ]
+    },
+    {
+      "id": "II.9",
+      "number": 9,
+      "roman": "IX",
+      "kind": "theorem",
+      "title_en": "If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.",
+      "title_cs": "Je-li úsečka rozdělena jednou na dvě stejné a podruhé na dvě nestejné části, má součet čtverců nad nestejnými částmi dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou mezi oběma body dělení.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AE",
+          "AF",
+          "CB",
+          "CD",
+          "CE",
+          "DB",
+          "DF",
+          "EA",
+          "EB",
+          "EC",
+          "EF",
+          "EG",
+          "FD",
+          "FG",
+          "GF"
+        ],
+        "circles": [],
+        "angles": [
+          "angle:ACE",
+          "angle:AEB",
+          "angle:AEC",
+          "angle:AEF",
+          "angle:BFD",
+          "angle:CAE",
+          "angle:CEA",
+          "angle:CEB",
+          "angle:DFB",
+          "angle:EAC",
+          "angle:EBC",
+          "angle:ECB",
+          "angle:EFG",
+          "angle:EGF",
+          "angle:FDB",
+          "angle:GEF"
+        ],
+        "polygons": []
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ εἰς ἴσα καὶ ἄνισα, τὰ ἀπὸ τῶν ἀνίσων τῆς ὅλης τμημάτων τετράγωνα διπλάσιά ἐστι τοῦ τε ἀπὸ τῆς ἡμισείας καὶ τοῦ ἀπὸ τῆς μεταξὺ τῶν τομῶν τετραγώνου.",
+          "grc_lat": "ean eutheia grammē tmēthēi eis isa kai anisa, ta apo tōn anisōn tēs holēs tmēmatōn tetragōna diplasia esti tou te apo tēs hēmiseias kai tou apo tēs metaxy tōn tomōn tetragōnou.",
+          "en": "If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.",
+          "cs": "Když se rozdělí přímka na úsečky stejné a nestejné, čtverce nestejných úseček přímky celé jsou dvakrát větší nežli čtverce z půlky a z úsečky mezi průsečíky.",
+          "cs_mod": "Je-li úsečka rozdělena jednou na dvě stejné a podruhé na dvě nestejné části, má součet čtverců nad nestejnými částmi dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou mezi oběma body dělení."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "εὐθεῖα γάρ τις ἡ ΑΒ τετμήσθω εἰς μὲν ἴσα κατὰ τὸ Γ, εἰς δὲ ἄνισα κατὰ τὸ Δ· λέγω, ὅτι τὰ ἀπὸ τῶν ΑΔ, ΔΒ τετράγωνα διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων.",
+          "grc_lat": "eutheia gar tis hē AB tetmēsthō eis men isa kata to G, eis de anisa kata to D; legō, hoti ta apo tōn AD, DB tetragōna diplasia esti tōn apo tōn AG, GD tetragōnōn.",
+          "en": "For let a straight line AB be cut into equal segments at C, and into unequal segments at D;",
+          "cs": "Nuže rozdělme nějakou přímku AB na úsečky stejné v C anestejné v D; pravím, že čtverce z AD a z DB dvakrát větší jsou nežli čtverce z AC a z CD.",
+          "cs_mod": "Nechť je úsečka AB rozdělena na dvě stejné části v bodě C a na dvě nestejné části v bodě D."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "ἤχθω γὰρ ἀπὸ τοῦ Γ τῇ ΑΒ πρὸς ὀρθὰς ἡ ΓΕ, καὶ κείσθω ἴση ἑκατέρᾳ τῶν ΑΓ, ΓΒ, καὶ ἐπεζεύχθωσαν αἱ ΕΑ, ΕΒ, καὶ διὰ μὲν τοῦ Δ τῇ ΕΓ παράλληλος ἤχθω ἡ ΔΖ, διὰ δὲ τοῦ Ζ τῇ ΑΒ ἡ ΖΗ, καὶ ἐπεζεύχθω ἡ ΑΖ. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΓ τῇ ΓΕ, ἴση ἐστὶ καὶ ἡ ὑπὸ ΕΑΓ γωνία τῇ ὑπὸ ΑΕΓ. καὶ ἐπεὶ ὀρθή ἐστιν ἡ πρὸς τῷ Γ, λοιπαὶ ἄρα αἱ ὑπὸ ΕΑΓ, ΑΕΓ μιᾷ ὀρθῇ ἴσαι εἰσίν· καί εἰσιν ἴσαι· ἡμίσεια ἄρα ὀρθῆς ἐστιν ἑκατέρα τῶν ὑπὸ ΓΕΑ, ΓΑΕ. διὰ τὰ αὐτὰ δὴ καὶ ἑκατέρα τῶν ὑπὸ ΓΕΒ, ΕΒΓ ἡμίσειά ἐστιν ὀρθῆς· ὅλη ἄρα ἡ ὑπὸ ΑΕΒ ὀρθή ἐστιν. καὶ ἐπεὶ ἡ ὑπὸ ΗΕΖ ἡμίσειά ἐστιν ὀρθῆς, ὀρθὴ δὲ ἡ ὑπὸ ΕΗΖ· ἴση γάρ ἐστι τῇ ἐντὸς καὶ ἀπεναντίον τῇ ὑπὸ ΕΓΒ· λοιπὴ ἄρα ἡ ὑπὸ ΕΖΗ ἡμίσειά ἐστιν ὀρθῆς· ἴση ἄρα ἐστὶν ἡ ὑπὸ ΗΕΖ γωνία τῇ ὑπὸ ΕΖΗ· ὥστε καὶ πλευρὰ ἡ ΕΗ τῇ ΗΖ ἐστιν ἴση. πάλιν ἐπεὶ ἡ πρὸς τῷ β γωνία ἡμίσειά ἐστιν ὀρθῆς, ὀρθὴ δὲ ἡ ὑπὸ ΖΔΒ· ἴση γὰρ πάλιν ἐστὶ τῇ ἐντὸς καὶ ἀπεναντίον τῇ ὑπὸ ΕΓΒ· λοιπὴ ἄρα ἡ ὑπὸ ΒΖΔ ἡμίσειά ἐστιν ὀρθῆς· ἴση ἄρα ἡ πρὸς τῷ Β γωνία τῇ ὑπὸ ΔΖΒ· ὥστε καὶ πλευρὰ ἡ ΖΔ πλευρᾷ τῇ ΔΒ ἐστιν ἴση. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΓ τῇ ΓΕ, ἴσον ἐστὶ καὶ τὸ ἀπὸ ΑΓ τῷ ἀπὸ ΓΕ· τὰ ἄρα ἀπὸ τῶν ΑΓ, ΓΕ τετράγωνα διπλάσιά ἐστι τοῦ ἀπὸ ΑΓ. τοῖς δὲ ἀπὸ τῶν ΑΓ, ΓΕ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΕΑ τετράγωνον· ὀρθὴ γὰρ ἡ ὑπὸ ΑΓΕ γωνία· τὸ ἄρα ἀπὸ τῆς ΕΑ διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΑΓ. πάλιν, ἐπεὶ ἴση ἐστὶν ἡ ΕΗ τῇ ΗΖ, ἴσον καὶ τὸ ἀπὸ τῆς ΕΗ τῷ ἀπὸ τῆς ΗΖ· τὰ ἄρα ἀπὸ τῶν ΕΗ, ΗΖ τετράγωνα διπλάσιά ἐστι τοῦ ἀπὸ τῆς ΗΖ τετραγώνου. τοῖς δὲ ἀπὸ τῶν ΕΗ, ΗΖ τετραγώνοις ἴσον ἐστὶ τὸ ἀπὸ τῆς ΕΖ τετράγωνον· τὸ ἄρα ἀπὸ τῆς ΕΖ τετράγωνον διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΗΖ. ἴση δὲ ἡ ΗΖ τῇ ΓΔ· τὸ ἄρα ἀπὸ τῆς ΕΖ διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΓΔ. ἔστι δὲ καὶ τὸ ἀπὸ τῆς ΕΑ διπλάσιον τοῦ ἀπὸ τῆς ΑΓ· τὰ ἄρα ἀπὸ τῶν ΑΕ, ΕΖ τετράγωνα διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων. τοῖς δὲ ἀπὸ τῶν ΑΕ, ΕΖ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΑΖ τετράγωνον· ὀρθὴ γάρ ἐστιν ἡ ὑπὸ ΑΕΖ γωνία· τὸ ἄρα ἀπὸ τῆς ΑΖ τετράγωνον διπλάσιόν ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ. τῷ δὲ ἀπὸ τῆς ΑΖ ἴσα τὰ ἀπὸ τῶν ΑΔ, ΔΖ· ὀρθὴ γὰρ ἡ πρὸς τῷ Δ γωνία· τὰ ἄρα ἀπὸ τῶν ΑΔ, ΔΖ διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων. ἴση δὲ ἡ ΔΖ τῇ ΔΒ· τὰ ἄρα ἀπὸ τῶν ΑΔ, ΔΒ τετράγωνα διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων.",
+          "grc_lat": "ēchthō gar apo tou G tēi AB pros orthas hē GE, kai keisthō isē hekaterai tōn AG, GB, kai epezeuchthōsan hai EA, EB, kai dia men tou D tēi EG parallēlos ēchthō hē DZ, dia de tou Z tēi AB hē ZĒ, kai epezeuchthō hē AZ. kai epei isē estin hē AG tēi GE, isē esti kai hē hypo EAG gōnia tēi hypo AEG. kai epei orthē estin hē pros tōi G, loipai ara hai hypo EAG, AEG miai orthēi isai eisin; kai eisin isai; hēmiseia ara orthēs estin hekatera tōn hypo GEA, GAE. dia ta auta dē kai hekatera tōn hypo GEB, EBG hēmiseia estin orthēs; holē ara hē hypo AEB orthē estin. kai epei hē hypo ĒEZ hēmiseia estin orthēs, orthē de hē hypo EĒZ; isē gar esti tēi entos kai apenantion tēi hypo EGB; loipē ara hē hypo EZĒ hēmiseia estin orthēs; isē ara estin hē hypo ĒEZ gōnia tēi hypo EZĒ; hōste kai pleura hē EĒ tēi ĒZ estin isē. palin epei hē pros tōi b gōnia hēmiseia estin orthēs, orthē de hē hypo ZDB; isē gar palin esti tēi entos kai apenantion tēi hypo EGB; loipē ara hē hypo BZD hēmiseia estin orthēs; isē ara hē pros tōi B gōnia tēi hypo DZB; hōste kai pleura hē ZD pleurai tēi DB estin isē. kai epei isē estin hē AG tēi GE, ison esti kai to apo AG tōi apo GE; ta ara apo tōn AG, GE tetragōna diplasia esti tou apo AG. tois de apo tōn AG, GE ison esti to apo tēs EA tetragōnon; orthē gar hē hypo AGE gōnia; to ara apo tēs EA diplasion esti tou apo tēs AG. palin, epei isē estin hē EĒ tēi ĒZ, ison kai to apo tēs EĒ tōi apo tēs ĒZ; ta ara apo tōn EĒ, ĒZ tetragōna diplasia esti tou apo tēs ĒZ tetragōnou. tois de apo tōn EĒ, ĒZ tetragōnois ison esti to apo tēs EZ tetragōnon; to ara apo tēs EZ tetragōnon diplasion esti tou apo tēs ĒZ. isē de hē ĒZ tēi GD; to ara apo tēs EZ diplasion esti tou apo tēs GD. esti de kai to apo tēs EA diplasion tou apo tēs AG; ta ara apo tōn AE, EZ tetragōna diplasia esti tōn apo tōn AG, GD tetragōnōn. tois de apo tōn AE, EZ ison esti to apo tēs AZ tetragōnon; orthē gar estin hē hypo AEZ gōnia; to ara apo tēs AZ tetragōnon diplasion esti tōn apo tōn AG, GD. tōi de apo tēs AZ isa ta apo tōn AD, DZ; orthē gar hē pros tōi D gōnia; ta ara apo tōn AD, DZ diplasia esti tōn apo tōn AG, GD tetragōnōn. isē de hē DZ tēi DB; ta ara apo tōn AD, DB tetragōna diplasia esti tōn apo tōn AG, GD tetragōnōn.",
+          "en": "I say that the squares on AD, DB are double of the squares on AC, CD. For let CE be drawn from C at right angles to AB, and let it be made equal to either AC or CB; let EA, EB be joined, let DF be drawn through D parallel to EC, and FG through F parallel to AB, and let AF be joined. Then, since AC is equal to CE, the angle EAC is also equal to the angle AEC. And, since the angle at C is right, the remaining angles EAC, AEC are equal to one right angle. [I. 32] And they are equal; therefore each of the angles CEA, CAE is half a right angle. For the same reason each of the angles CEB, EBC is also half a right angle; therefore the whole angle AEB is right. And, since the angle GEF is half a right angle, and the angle EGF is right, for it is equal to the interior and opposite angle ECB, [I. 29] the remaining angle EFG is half a right angle; [I. 32] therefore the angle GEF is equal to the angle EFG, so that the side EG is also equal to GF. [I. 6] Again, since the angle at B is half a right angle, and the angle FDB is right, for it is again equal to the interior and opposite angle ECB, [I. 29] the remaining angle BFD is half a right angle; [I. 32] therefore the angle at B is equal to the angle DFB, so that the side FD is also equal to the side DB. [I. 6] Now, since AC is equal to CE, the square on AC is also equal to the square on CE; therefore the squares on AC, CE are double of the square on AC. But the square on EA is equal to the squares on AC, CE, for the angle ACE is right; [I. 47] therefore the square on EA is double of the square on AC. Again, since EG is equal to GF, the square on EG is also equal to the square on GF; therefore the squares on EG, GF are double of the square on GF. But the square on EF is equal to the squares on EG, GF; therefore the square on EF is double of the square on GF. But GF is equal to CD; [I. 34] therefore the square on EF is double of the square on CD. But the square on EA is also double of the square on AC; therefore the squares on AE, EF are double of the squares on AC, CD. And the square on AF is equal to the squares on AE, EF, for the angle AEF is right; [I. 47] therefore the square on AF is double of the squares on AC, CD. But the squares on AD, DF are equal to the square on AF, for the angle at D is right; [I. 47] therefore the squares on AD, DF are double of the squares on AC, CD.",
+          "cs": "Nuže z C vedena buď přímka CE kolmo k AB a buď CE = AC nebo CB, a spojnice EA, EB, a z D veďme DF ∥ EC a z F přímku FG ∥ AB a spojnici AF. A ježto AC = CE, též ∠EAC = ∠AEC; a ježto úhel při C jest pravý, tedy ostatní ∠EAC + ∠AEC = R a jsou stejné; tedy každý z úhlů ∠CEA, ∠CAE jest polovina pravého. Z téže příčiny ovšem ∠CEB i ∠EBC jsou každý polovina pravého; celý tedy ∠AEB = R. A ježto ∠GEF = R/2 a ∠EGF = R, neboť se rovná vnitřnímu souhlasnému ∠ECB, tedy zbývající ∠EFG = R/2; a tak též strana EG = GF. Ježto dále úhel při B jest R/2 a ∠FDB = R, neboť se rovná opět vnitřnímu souhlasnému ∠ECB, tedy zbývající ∠BFD = R/2; tedy ∠B = ∠DFB, a tak též strana FD = DB. A ježto AC = CE, také AC² = CE²; tedy AC² + CE² = 2 AC². Avšak AC² + CE² = EA², neboť ∠ACE = R; tedy EA² = 2 AC². Dále, ježto EG = GF, také EG² + GF² = 2 GF². Avšak EG² + GF² = EF²; tedy EF² = 2 GF². GF však se rovná CD; tedy EF² = 2 CD². Jest pak i EA² = 2 AC²; tedy AE² + EF² = 2(AC² + CD²). Avšak AE² + EF² = AF², neboť ∠AEF = R; tedy AF² = 2(AC² + CD²). Též AF² = AD² + DF², neboť ∠D = R; tedy AD² + DF² = 2(AC² + CD²).",
+          "cs_mod": "Tvrdím, že AD² + DB² = 2(AC² + CD²). Z bodu C vztyčme k AB kolmici CE délky AC = CB (I.11, I.3), spojme EA, EB, bodem D veďme DF ∥ EC, bodem F veďme FG ∥ AB (I.31) a spojme AF. V rovnoramenném pravoúhlém trojúhelníku △ACE (s pravým úhlem ∠ACE) jsou úhly ∠CAE a ∠CEA rovny polovině pravého úhlu (I.5, I.32), stejně tak ∠CEB a ∠EBC, takže celý ∠AEB je pravý. Protože ∠GEF = 45° a ∠EGF = ∠ECB = 90° (I.29), je i ∠EFG = 45° (I.32), odkud EG = GF (I.6). Obdobně v △FDB je ∠FDB = 90° a ∠B = 45°, tedy ∠BFD = 45° a FD = DB. Podle Pythagorovy věty (I.47) platí EA² = AC² + CE² = 2 AC² a EF² = EG² + GF² = 2 GF² = 2 CD² (neboť GF = CD podle I.34). Jelikož ∠AEF = 90°, dostaneme opět z I.47 rovnost AF² = AE² + EF² = 2(AC² + CD²), a protože ∠ADF = 90°, platí také AF² = AD² + DF², tedy AD² + DF² = 2(AC² + CD²)."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ εἰς ἴσα καὶ ἄνισα, τὰ ἀπὸ τῶν ἀνίσων τῆς ὅλης τμημάτων τετράγωνα διπλάσιά ἐστι τοῦ τε ἀπὸ τῆς ἡμισείας καὶ τοῦ ἀπὸ τῆς μεταξὺ τῶν τομῶν τετραγώνου· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi eis isa kai anisa, ta apo tōn anisōn tēs holēs tmēmatōn tetragōna diplasia esti tou te apo tēs hēmiseias kai tou apo tēs metaxy tōn tomōn tetragōnou; hoper edei deixai.",
+          "en": "And DF is equal to DB; therefore the squares on AD, DB are double of the squares on AC, CD. Therefore etc. Q. E. D.",
+          "cs": "DF však rovná se DB; tedy AD² + DB² = 2(AC² + CD²). Když se tedy rozdělí přímka na úsečky stejné a nestejné — —.",
+          "cs_mod": "Jelikož DF = DB, platí AD² + DB² = 2(AC² + CD²) (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se rozdělí přímka na úsečky stejné a nestejné, čtverce nestejných úseček přímky celé jsou dvakrát větší nežli čtverce z půlky a z úsečky mezi průsečíky.\n\nNuže rozdělme nějakou přímku AB na úsečky stejné v C anestejné v D; pravím, že čtverce z AD a z DB dvakrát větší jsou nežli čtverce z AC a z CD.\n\nÚsečkami budižte a, b; bude 4(a)-b; dále d = [(a)+eb) RP] n. 4(a) b)a)b W = [(a + b) + aj! 9% Jednak MN, CH, jednak OP, BL (a úhlopříčkou DE).\n\nOmni když kosodělník s ak budež?\n\nNuže z C vedena buď přímka CE kolmo k AB a buď CE = AC nebo CB, a spojnice AZ, EB, a z D vedme DF || EC a z F FG || AB a spojnici AF. A ježto ∠ACE = ∠C, též △AEF ≡ △AKC, a ježto při C jest pravý, tedy ostatní ∠BAC - ∠AWC = R a jsou stejné; tedy △AXC ≡ △EFR.\n\nCAE = ba Z téže příčiny ovšem AXCEB i EBC jsou každý Pů celý tedy AEB= R. A ježto GEF=5 a EGF= R, neboť se rovná vnitřnímu protějšímu (souhlasnému) ECP; tedy zbývající BrG = a tak též strana FG = GF. Ježto dále ZB jest : a FDB=—= R, neboť se rovná opět vnitřnímu protějšímu (souhlasnému) ECB; tedy zbývající BFD =% tedy AB— DPRB; atak též strana FD— DB. A ježto\n\nAC = CE, také AC *==CE\"*; tedy AC? 4+ CE*=2 AC. Avšak AC- CE*= EA? neboť AX ACE== R; tedy BA)— 2 AC?. Dále, ježto EG — GF, také HG* 4+GF: = 2GP. Avšak EFG++GP = ZF; tedy EF\"* 2GF*. GF však se rovná CD; tedy EF?—=2CD?. Jest pak i EA*=2 ACP; tedy ABRA BFR 2 (4C 4- CD?). Avšak A£* 4 EF*—= AF\" neboť AÁBPF—= R; tedy AF 2(40C3+P CD). Též AFP = AD* + DF?, neboť A D= R. Tedy 4D*4 DF*—=2(4C?4- CD). DF však rovná se DB; tedy AD* 4 DB—=2(AC* + CD).\n\nKdyž se tedy rozdělí přímka na úsečky stejné a nestejné — —.\n\nPe",
+      "negative_conditions": [
+        "Bod D musí ležet uvnitř úsečky AB; leží-li D na prodloužení AB vně, platí obdobná věta II.10."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.5",
+          "I.6",
+          "I.29",
+          "I.31",
+          "I.32",
+          "I.34",
+          "I.47 (Pythagorova věta)"
+        ],
+        "hidden_or_axiomatic": [
+          "První věta Knihy II, která místo rozkladu na obdélníky využívá opakovaně Pythagorovu větu I.47."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.9_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: (a + b)² + (a − b)² = 2(a² + b²) (paralelogramový zákon pro jednorozměrné úsečky)."
+        }
+      ]
+    },
+    {
+      "id": "II.10",
+      "number": 10,
+      "roman": "X",
+      "kind": "theorem",
+      "title_en": "If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.",
+      "title_cs": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má součet čtverce nad celou prodlouženou úsečkou a čtverce nad připojenou úsečkou dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou složenou z poloviny a připojené úsečky.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AE",
+          "AG",
+          "BD",
+          "CA",
+          "CB",
+          "CD",
+          "CE",
+          "DB",
+          "DG",
+          "EA",
+          "EB",
+          "EC",
+          "EF",
+          "EG",
+          "FD",
+          "FE",
+          "FG",
+          "GD",
+          "GF"
+        ],
+        "circles": [],
+        "angles": [
+          "angle:AEB",
+          "angle:AEC",
+          "angle:BDG",
+          "angle:CEB",
+          "angle:CEF",
+          "angle:DBG",
+          "angle:DCE",
+          "angle:DGB",
+          "angle:EAC",
+          "angle:EBC",
+          "angle:EFD",
+          "angle:EGF",
+          "angle:FEB",
+          "angle:FEG"
+        ],
+        "polygons": []
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ δίχα, προστεθῇ δέ τις αὐτῇ εὐθεῖα ἐπʼ εὐθείας, τὸ ἀπὸ τῆς ὅλης σὺν τῇ προσκειμένῃ καὶ τὸ ἀπὸ τῆς προσκειμένης τὰ συναμφότερα τετράγωνα διπλάσιά ἐστι τοῦ τε ἀπὸ τῆς ἡμισείας καὶ τοῦ ἀπὸ τῆς συγκειμένης ἔκ τε τῆς ἡμισείας καὶ τῆς προσκειμένης ὡς ἀπὸ μιᾶς ἀναγραφέντος τετραγώνου.",
+          "grc_lat": "ean eutheia grammē tmēthēi dicha, prostethēi de tis autēi eutheia ep' eutheias, to apo tēs holēs syn tēi proskeimenēi kai to apo tēs proskeimenēs ta synamphotera tetragōna diplasia esti tou te apo tēs hēmiseias kai tou apo tēs synkeimenēs ek te tēs hēmiseias kai tēs proskeimenēs hōs apo mias anagraphentos tetragōnou.",
+          "en": "If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.",
+          "cs": "Když se přímka rozpůlí a připojí se k ní v přímém směru jiná, čtverce z celé s připojenou a z připojené jsou celkem dvakrát větší nežli čtverec z půlky se čtvercem z půlky a připojené v jedno vzatých.",
+          "cs_mod": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má součet čtverce nad celou prodlouženou úsečkou a čtverce nad připojenou úsečkou dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou složenou z poloviny a připojené úsečky."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "εὐθεῖα γάρ τις ἡ ΑΒ τετμήσθω δίχα κατὰ τὸ Γ, προσκείσθω δέ τις αὐτῇ εὐθεῖα ἐπʼ εὐθείας ἡ ΒΔ· λέγω, ὅτι τὰ ἀπὸ τῶν ΑΔ, ΔΒ τετράγωνα διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων.",
+          "grc_lat": "eutheia gar tis hē AB tetmēsthō dicha kata to G, proskeisthō de tis autēi eutheia ep' eutheias hē BD; legō, hoti ta apo tōn AD, DB tetragōna diplasia esti tōn apo tōn AG, GD tetragōnōn.",
+          "en": "For let a straight line AB be bisected at C, and let a straight line BD be added to it in a straight line;",
+          "cs": "Nuže buď nějaká přímka AB rozpůlena v C a k ní ve směru přímém připojena jiná BD; pravím, že AD² + DB² = 2(AC² + CD²).",
+          "cs_mod": "Nechť je úsečka AB rozdělena na dvě stejné části v bodě C a v přímém směru prodloužena o úsečku BD."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "ἤχθω γὰρ ἀπὸ τοῦ Γ σημείου τῇ ΑΒ πρὸς ὀρθὰς ἡ ΓΕ, καὶ κείσθω ἴση ἑκατέρᾳ, τῶν ΑΓ, ΓΒ, καὶ ἐπεζεύχθωσαν αἱ ΕΑ, ΕΒ· καὶ διὰ μὲν τοῦ Ε τῇ ΑΔ παράλληλος ἤχθω ἡ ΕΖ, διὰ δὲ τοῦ Δ τῇ ΓΕ παράλληλος ἤχθω ἡ ΖΔ. καὶ ἐπεὶ εἰς παραλλήλους εὐθείας τὰς ΕΓ, ΖΔ εὐθεῖά τις ἐνέπεσεν ἡ ΕΖ, αἱ ὑπὸ ΓΕΖ, ΕΖΔ ἄρα δυσὶν ὀρθαῖς ἴσαι εἰσίν· αἱ ἄρα ὑπὸ ΖΕΒ, ΕΖΔ δύο ὀρθῶν ἐλάσσονές εἰσιν· αἱ δὲ ἀπʼ ἐλασσόνων ἢ δύο ὀρθῶν ἐκβαλλόμεναι συμπίπτουσιν· αἱ ἄρα ΕΒ, ΖΔ ἐκβαλλόμεναι ἐπὶ τὰ Β, Δ μέρη συμπεσοῦνται. ἐκβεβλήσθωσαν καὶ συμπιπτέτωσαν κατὰ τὸ Η, καὶ ἐπεζεύχθω ἡ ΑΗ. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΓ τῇ ΓΕ, ἴση ἐστὶ καὶ γωνία ἡ ὑπὸ ΕΑΓ τῇ ὑπὸ ΑΕΓ· καὶ ὀρθὴ ἡ πρὸς τῷ Γ· ἡμίσεια ἄρα ὀρθῆς ἐστιν ἑκατέρα τῶν ὑπὸ ΕΑΓ, ΑΕΓ. διὰ τὰ αὐτὰ δὴ καὶ ἑκατέρα τῶν ὑπὸ ΓΕΒ, ΕΒΓ ἡμίσειά ἐστιν ὀρθῆς· ὀρθὴ ἄρα ἐστὶν ἡ ὑπὸ ΑΕΒ. καὶ ἐπεὶ ἡμίσεια ὀρθῆς ἐστιν ἡ ὑπὸ ΕΒΓ, ἡμίσεια ἄρα ὀρθῆς καὶ ἡ ὑπὸ ΔΒΗ. ἔστι δὲ καὶ ἡ ὑπὸ ΒΔΗ ὀρθή· ἴση γάρ ἐστι τῇ ὑπὸ ΔΓΕ· ἐναλλὰξ γάρ· λοιπὴ ἄρα ἡ ὑπὸ ΔΗΒ ἡμίσειά ἐστιν ὀρθῆς· ἡ ἄρα ὑπὸ ΔΗΒ τῇ ὑπὸ ΔΒΗ ἐστιν ἴση· ὥστε καὶ πλευρὰ ἡ ΒΔ πλευρᾷ τῇ ΗΔ ἐστιν ἴση. πάλιν, ἐπεὶ ἡ ὑπὸ ΕΗΖ ἡμίσειά ἐστιν ὀρθῆς, ὀρθὴ δὲ ἡ πρὸς τῷ Ζ· ἴση γάρ ἐστι τῇ ἀπεναντίον τῇ πρὸς τῷ Γ· λοιπὴ ἄρα ἡ ὑπὸ ΖΕΗ ἡμίσειά ἐστιν ὀρθῆς· ἴση ἄρα ἡ ὑπὸ ΕΗΖ γωνία τῇ ὑπὸ ΖΕΗ· ὥστε καὶ πλευρὰ ἡ ΗΖ πλευρᾷ τῇ ΕΖ ἐστιν ἴση. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΕΓ τῇ ΓΑ, ἴσον ἐστὶ καὶ τὸ ἀπὸ τῆς ΕΓ τετράγωνον τῷ ἀπὸ τῆς ΓΑ τετραγώνῳ· τὰ ἄρα ἀπὸ τῶν ΕΓ, ΓΑ τετράγωνα διπλάσιά ἐστι τοῦ ἀπὸ τῆς ΓΑ τετραγώνου. τοῖς δὲ ἀπὸ τῶν ΕΓ, ΓΑ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΕΑ· τὸ ἄρα ἀπὸ τῆς ΕΑ τετράγωνον διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΑΓ τετραγώνου. πάλιν, ἐπεὶ ἴση ἐστὶν ἡ ΖΗ τῇ ΕΖ, ἴσον ἐστὶ καὶ τὸ ἀπὸ τῆς ΖΗ τῷ ἀπὸ τῆς ΖΕ· τὰ ἄρα ἀπὸ τῶν ΗΖ, ΖΕ διπλάσιά ἐστι τοῦ ἀπὸ τῆς ΕΖ. τοῖς δὲ ἀπὸ τῶν ΗΖ, ΖΕ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΕΗ· τὸ ἄρα ἀπὸ τῆς ΕΗ διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΕΖ. ἴση δὲ ἡ ΕΖ τῇ ΓΔ· τὸ ἄρα ἀπὸ τῆς ΕΗ τετράγωνον διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΓΔ. ἐδείχθη δὲ καὶ τὸ ἀπὸ τῆς ΕΑ διπλάσιον τοῦ ἀπὸ τῆς ΑΓ· τὰ ἄρα ἀπὸ τῶν ΑΕ, ΕΗ τετράγωνα διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων. τοῖς δὲ ἀπὸ τῶν ΑΕ, ΕΗ τετραγώνοις ἴσον ἐστὶ τὸ ἀπὸ τῆς ΑΗ τετράγωνον· τὸ ἄρα ἀπὸ τῆς ΑΗ διπλάσιόν ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ. τῷ δὲ ἀπὸ τῆς ΑΗ ἴσα ἐστὶ τὰ ἀπὸ τῶν ΑΔ, ΔΗ· τὰ ἄρα ἀπὸ τῶν ΑΔ, ΔΗ τετράγωνα διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων. ἴση δὲ ἡ ΔΗ τῇ ΔΒ· τὰ ἄρα ἀπὸ τῶν ΑΔ, ΔΒ τετράγωνα διπλάσιά ἐστι τῶν ἀπὸ τῶν ΑΓ, ΓΔ τετραγώνων.",
+          "grc_lat": "ēchthō gar apo tou G sēmeiou tēi AB pros orthas hē GE, kai keisthō isē hekaterai, tōn AG, GB, kai epezeuchthōsan hai EA, EB; kai dia men tou E tēi AD parallēlos ēchthō hē EZ, dia de tou D tēi GE parallēlos ēchthō hē ZD. kai epei eis parallēlous eutheias tas EG, ZD eutheia tis enepesen hē EZ, hai hypo GEZ, EZD ara dysin orthais isai eisin; hai ara hypo ZEB, EZD dyo orthōn elassones eisin; hai de ap' elassonōn ē dyo orthōn ekballomenai sympiptousin; hai ara EB, ZD ekballomenai epi ta B, D merē sympesountai. ekbeblēsthōsan kai sympiptetōsan kata to Ē, kai epezeuchthō hē AĒ. kai epei isē estin hē AG tēi GE, isē esti kai gōnia hē hypo EAG tēi hypo AEG; kai orthē hē pros tōi G; hēmiseia ara orthēs estin hekatera tōn hypo EAG, AEG. dia ta auta dē kai hekatera tōn hypo GEB, EBG hēmiseia estin orthēs; orthē ara estin hē hypo AEB. kai epei hēmiseia orthēs estin hē hypo EBG, hēmiseia ara orthēs kai hē hypo DBĒ. esti de kai hē hypo BDĒ orthē; isē gar esti tēi hypo DGE; enallax gar; loipē ara hē hypo DĒB hēmiseia estin orthēs; hē ara hypo DĒB tēi hypo DBĒ estin isē; hōste kai pleura hē BD pleurai tēi ĒD estin isē. palin, epei hē hypo EĒZ hēmiseia estin orthēs, orthē de hē pros tōi Z; isē gar esti tēi apenantion tēi pros tōi G; loipē ara hē hypo ZEĒ hēmiseia estin orthēs; isē ara hē hypo EĒZ gōnia tēi hypo ZEĒ; hōste kai pleura hē ĒZ pleurai tēi EZ estin isē. kai epei isē estin hē EG tēi GA, ison esti kai to apo tēs EG tetragōnon tōi apo tēs GA tetragōnōi; ta ara apo tōn EG, GA tetragōna diplasia esti tou apo tēs GA tetragōnou. tois de apo tōn EG, GA ison esti to apo tēs EA; to ara apo tēs EA tetragōnon diplasion esti tou apo tēs AG tetragōnou. palin, epei isē estin hē ZĒ tēi EZ, ison esti kai to apo tēs ZĒ tōi apo tēs ZE; ta ara apo tōn ĒZ, ZE diplasia esti tou apo tēs EZ. tois de apo tōn ĒZ, ZE ison esti to apo tēs EĒ; to ara apo tēs EĒ diplasion esti tou apo tēs EZ. isē de hē EZ tēi GD; to ara apo tēs EĒ tetragōnon diplasion esti tou apo tēs GD. edeichthē de kai to apo tēs EA diplasion tou apo tēs AG; ta ara apo tōn AE, EĒ tetragōna diplasia esti tōn apo tōn AG, GD tetragōnōn. tois de apo tōn AE, EĒ tetragōnois ison esti to apo tēs AĒ tetragōnon; to ara apo tēs AĒ diplasion esti tōn apo tōn AG, GD. tōi de apo tēs AĒ isa esti ta apo tōn AD, DĒ; ta ara apo tōn AD, DĒ tetragōna diplasia esti tōn apo tōn AG, GD tetragōnōn. isē de hē DĒ tēi DB; ta ara apo tōn AD, DB tetragōna diplasia esti tōn apo tōn AG, GD tetragōnōn.",
+          "en": "I say that the squares on AD, DB are double of the squares on AC, CD. For let CE be drawn from the point C at right angles to AB [I. 11], and let it be made equal to either AC or CB [I. 3]; let EA, EB be joined; through E let EF be drawn parallel to AD, and through D let FD be drawn parallel to CE. [I. 31] Then, since a straight line EF falls on the parallel straight lines EC, FD, the angles CEF, EFD are equal to two right angles; [I. 29] therefore the angles FEB, EFD are less than two right angles. But straight lines produced from angles less than two right angles meet; [I. Post. 5] therefore EB, FD, if produced in the direction B, D, will meet. Let them be produced and meet at G, and let AG be joined. Then, since AC is equal to CE, the angle EAC is also equal to the angle AEC; [I. 5] and the angle at C is right; therefore each of the angles EAC, AEC is half a right angle. [I. 32] For the same reason each of the angles CEB, EBC is also half a right angle; therefore the angle AEB is right. And, since the angle EBC is half a right angle, the angle DBG is also half a right angle. [I. 15] But the angle BDG is also right, for it is equal to the angle DCE, they being alternate; [I. 29] therefore the remaining angle DGB is half a right angle; [I. 32] therefore the angle DGB is equal to the angle DBG, so that the side BD is also equal to the side GD. [I. 6] Again, since the angle EGF is half a right angle, and the angle at F is right, for it is equal to the opposite angle, the angle at C, [I. 34] the remaining angle FEG is half a right angle; [I. 32] therefore the angle EGF is equal to the angle FEG, so that the side GF is also equal to the side EF. [I. 6] Now, since the square on EC is equal to the square on CA, the squares on EC, CA are double of the square on CA. But the square on EA is equal to the squares on EC, CA; [I. 47] therefore the square on EA is double of the square on AC. [C. N. 1] Again, since FG is equal to EF, the square on FG is also equal to the square on FE; therefore the squares on GF, FE are double of the square on EF. But the square on EG is equal to the squares on GF, FE; [I. 47] therefore the square on EG is double of the square on EF. And EF is equal to CD; [I. 34] therefore the square on EG is double of the square on CD. But the square on EA was also proved double of the square on AC; therefore the squares on AE, EG are double of the squares on AC, CD. And the square on AG is equal to the squares on AE, EG; [I. 47] therefore the square on AG is double of the squares on AC, CD. But the squares on AD, DG are equal to the square on AG; [I. 47] therefore the squares on AD, DG are double of the squares on AC, CD.",
+          "cs": "Nuže z bodu C veďme CE kolmou na AB a buď CE = AC nebo CB, a spojme EA, EB, a z E veďme EF ∥ AD a z D veďme přímku FD ∥ CE. A ježto rovnoběžky EC, FD protíná nějaká přímka EF, tedy ∠CEF + ∠EFD = 2R; tedy ∠FEB + ∠EFD < 2R; přímky však při menších úhlech než jsou dva pravé, prodlouženy jsouce, se stýkají (Post. 5); tedy EB, FD, prodlouženy jsouce směrem k B, D, se setkají. Buďte prodlouženy a stýkejte se v G, a spojme AG. A ježto AC = CE, též ∠EAC = ∠AEC = R/2. Z téže příčiny ovšem ∠CEB = ∠EBC = R/2, tedy ∠AEB = R. A ježto ∠EBC = R/2, tedy též ∠DBG = R/2 (I. XV.). Jest pak i ∠BDG = R, neboť je stejný s ∠DCE, totiž střídavý; tedy zbývající ∠DGB = R/2, pročež ∠DGB = ∠DBG; a tak i strana BD = GD. Dále, ježto ∠EGF = R/2 a úhel při F = R, neboť se rovná protějšímu při C, tedy zbývající ∠FEG = R/2; tedy ∠EGF = ∠FEG; a tak i strana GF = EF. A ježto EC = CA, tedy EC² + CA² = 2 CA². Avšak EC² + CA² = EA²; tedy EA² = 2 AC². Ježto dále FG = EF, také FG² + FE² = 2 EF². Avšak GF² + FE² = EG²; tedy EG² = 2 EF². Avšak EF = CD; tedy EG² = 2 CD². Bylo pak dokázáno, že též EA² = 2 AC²; tedy AE² + EG² = 2(AC² + CD²); avšak AE² + EG² = AG²; tedy AG² = 2(AC² + CD²). Čtverec pak AG² = AD² + DG²; tedy AD² + DG² = 2(AC² + CD²).",
+          "cs_mod": "Tvrdím, že AD² + DB² = 2(AC² + CD²). Z bodu C vztyčme kolmici CE délky AC = CB (I.11, I.3), spojme EA, EB, bodem E veďme EF ∥ AD a bodem D veďme FD ∥ CE (I.31). Protože EF protíná rovnoběžky EC a FD, platí ∠CEF + ∠EFD = 2R (I.29), takže ∠FEB + ∠EFD < 2R; podle 5. postulátu se proto polopřímky EB a FD protnou v nějakém bodě G; spojme AG. Stejně jako v II.9 jsou úhly ∠EAC, ∠AEC, ∠CEB, ∠EBC rovny polovině pravého úhlu (45°) a ∠AEB je pravý. Vrcholový úhel ∠DBG je také 45° (I.15) a střídavý úhel ∠BDG = ∠DCE = 90° (I.29), takže ∠DGB = 45° (I.32) a BD = GD (I.6). V △EFG je ∠F = ∠C = 90° (I.34) a ∠EGF = 45°, takže ∠FEG = 45° a GF = EF. Opakovaným použitím Pythagorovy věty (I.47) dostaneme EA² = 2 AC², EG² = 2 EF² = 2 CD², AG² = AE² + EG² = 2(AC² + CD²) a konečně AD² + DG² = AG² = 2(AC² + CD²)."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμηθῇ δίχα, προστεθῇ δέ τις αὐτῇ εὐθεῖα ἐπʼ εὐθείας, τὸ ἀπὸ τῆς ὅλης σὺν τῇ προσκειμένῃ καὶ τὸ ἀπὸ τῆς προσκειμένης τὰ συναμφότερα τετράγωνα διπλάσιά ἐστι τοῦ τε ἀπὸ τῆς ἡμισείας καὶ τοῦ ἀπὸ τῆς συγκειμένης ἔκ τε τῆς ἡμισείας καὶ τῆς προσκειμένης ὡς ἀπὸ μιᾶς ἀναγραφέντος τετραγώνου· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "ean ara eutheia grammē tmēthēi dicha, prostethēi de tis autēi eutheia ep' eutheias, to apo tēs holēs syn tēi proskeimenēi kai to apo tēs proskeimenēs ta synamphotera tetragōna diplasia esti tou te apo tēs hēmiseias kai tou apo tēs synkeimenēs ek te tēs hēmiseias kai tēs proskeimenēs hōs apo mias anagraphentos tetragōnou; hoper edei deixai.",
+          "en": "And DG is equal to DB; therefore the squares on AD, DB are double of the squares on AC, CD. Therefore etc. Q. E. D.",
+          "cs": "DG pak = DB; tedy AD² + DB² = 2(AC² + CD²). Když se tedy přímka rozpůlí a připojí se — —.",
+          "cs_mod": "Protože DG = DB, platí AD² + DB² = 2(AC² + CD²) (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "Když se přímka rozpůlí a připojí se k ní v přímém směru jiná, čtverce z celé s připojenou a z připojené jsou celkem dvakrát větší nežli čtverec z půlky se čtvercem z půlky a připojené v jedno vzatých.\n\nNuže buď nějaká přímka AB rozpůlena v C a k ní ve směru přímém připojena jiná BD; pravím, že AD = DB = 2(AC * CD)\n\nNuže z bodu C veďme CE kolmou na AB a buď CE = AC nebo CB, a spojme EA, EB a z E vedme EF || AD a z D veďme přímku FD | CE. A ježto rovnoběžky EC, FD protíná nějaká přímka EF, tedy ∠XCEF = ∠EFD; tedy (∠CEB + ∠EFD) < 2R; přímky však při menších úhlech než jsou dva pravé, prodlouženy.\n\njsouce, se stýkají; tedy EB, FD, prodlouženy jsouce směrem k B, D, se setkají. Buďte prodlouženy a stýkejte se v G, a spojme AG. A ježto AC = CE, též ∠EAC = ∠AEC. Z téže příčiny ovšem ∠ACEB=\n\nEBC = F. tedy ∠AEB = R. A ježto ∠A EBC = Z, tedy též ∠ADBG =\n\n2 3 5 Jest pak i AX BDG = R, neboť je stejný s DCE, totiž střídavý ; tedy zbývající ADGB = 5, pročež A DGB = DBG); a tak i strana BD = GD. Dále, ježto ∠EGF = Ž a úhel při F = R, neboť se rovná pro tějšímu při C; tedy zbývající ∠PBG = Ž; tedy ∠XEG = ∠FEG; a tak i strana GF = EF. A ježto EC² + CA² , tedy BO + CA² = 2 CA² . Avšak EC² + CA² = EA² ; tedy EA² — 2 AC². Ježto dále FG = EF, také FG² = FE² ; tedy FG²—FE²= 2 EF²?*. Avšak GP + FE² = EG² ; tedy FG² = 2 EF². Avšak EF = CD; tedy EG² = 2CD². Bylo pak dokázáno, že též EA = 2 AC; tedy AE + EG = 2(AC - CD); avšak AB + BG = AG; AG = 2(AC - CD). Čtverec pak 4EG - AD + DG; tedy AD + DG = 2(AC - CD); DG pak = DB; tedy AD + DB = 2(AC + CD). Když se tedy přímka rozpůlí a připojí se — —.",
+      "negative_conditions": [
+        "Bod D musí ležet na prodloužení AB za bodem B; pro vnitřní bod D platí věta II.9."
+      ],
+      "dependencies": {
+        "explicit": [
+          "Post. 5 (postulát o rovnoběžkách)",
+          "I.5",
+          "I.6",
+          "I.15",
+          "I.29",
+          "I.31",
+          "I.32",
+          "I.34",
+          "I.47"
+        ],
+        "hidden_or_axiomatic": [
+          "Explicitní použití 5. postulátu pro existenci průsečíku G."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.10_1",
+          "step": 0,
+          "source": "Geometrická algebra",
+          "text": "Algebraicky: (2a + b)² + b² = 2(a² + (a + b)²). Všimněte si, že Eukleidés zde výslovně aplikuje 5. postulát k důkazu existence průsečíku G."
+        }
+      ]
+    },
+    {
+      "id": "II.11",
+      "number": 11,
+      "roman": "XI",
+      "kind": "construction",
+      "title_en": "To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",
+      "title_cs": "Rozdělme danou úsečku na dvě části tak, aby obdélník ze stran tvořených celou úsečkou a jednou z částí měl stejný obsah jako čtverec nad zbývající částí.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "K"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "AE",
+          "AF",
+          "AH",
+          "AK",
+          "BA",
+          "BD",
+          "BE",
+          "BH",
+          "CA",
+          "CF",
+          "EB",
+          "EF",
+          "FA",
+          "FG",
+          "FH",
+          "FK",
+          "GH",
+          "HA",
+          "HD"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:AB",
+          "tri:ABDC",
+          "tri:BH",
+          "tri:CF",
+          "tri:FA",
+          "tri:FH"
+        ]
+      },
+      "segments": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "op_label": "Znění úlohy (Protasis)",
+          "claim": "Rozdělit úsečku ve zlatém řezu: AB · BH = AH² (φ ≈ 1,6180).",
+          "focus": [
+            "seg:AB"
+          ],
+          "grc": "τὴν δοθεῖσαν εὐθεῖαν τεμεῖν ὥστε τὸ ὑπὸ τῆς ὅλης καὶ τοῦ ἑτέρου τῶν τμημάτων περιεχόμενον ὀρθογώνιον ἴσον εἶναι τῷ ἀπὸ τοῦ λοιποῦ τμήματος τετραγώνῳ.",
+          "grc_lat": "tēn dotheisan eutheian temein hōste to hypo tēs holēs kai tou heterou tōn tmēmatōn periechomenon orthogōnion ison einai tōi apo tou loipou tmēmatos tetragōnōi.",
+          "en": "To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",
+          "cs": "Rozděl danou přímku tak, aby pravoúhelník z celé a z jedné úsečky rovnal se čtverci úsečky zbývající.",
+          "cs_mod": "Rozdělme danou úsečku na dvě části tak, aby obdélník ze stran tvořených celou úsečkou a jednou z částí měl stejný obsah jako čtverec nad zbývající částí."
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "op_label": "Zadání (Ekthesis)",
+          "claim": "Je dána úsečka AB; hledáme dělící bod H na AB.",
+          "focus": [
+            "seg:AB"
+          ],
+          "grc": "ἔστω ἡ δοθεῖσα εὐθεῖα ἡ ΑΒ· δεῖ δὴ τὴν ΑΒ τεμεῖν ὥστε τὸ ὑπὸ τῆς ὅλης καὶ τοῦ ἑτέρου τῶν τμημάτων περιεχόμενον ὀρθογώνιον ἴσον εἶναι τῷ ἀπὸ τοῦ λοιποῦ τμήματος τετραγώνῳ.",
+          "grc_lat": "estō hē dotheisa eutheia hē AB; dei dē tēn AB temein hōste to hypo tēs holēs kai tou heterou tōn tmēmatōn periechomenon orthogōnion ison einai tōi apo tou loipou tmēmatos tetragōnōi.",
+          "en": "Let AB be the given straight line; thus it is required to cut AB so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",
+          "cs": "Danou přímkou buď AB; má se tedy AB rozděliti, aby pravoúhelník z celé a z jedné úsečky rovnal se čtverci úsečky zbývající.",
+          "cs_mod": "Nechť je dána úsečka AB. Máme ji rozdělit tak, aby obdélník z celé úsečky AB a jedné z částí měl stejný obsah jako čtverec nad druhou částí."
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "op_label": "Konstrukce 1 · Čtverec ABDC a střed E strany AC (I.46, I.10)",
+          "claim": "Nad AB sestrojíme čtverec ABDC (I.46), rozpolíme AC v E (I.10) a spojíme BE.",
+          "focus": [
+            "tri:ABDC",
+            "pt:E",
+            "seg:BE"
+          ],
+          "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΒΔΓ, καὶ τετμήσθω ἡ ΑΓ δίχα κατὰ τὸ Ε σημεῖον, καὶ ἐπεζεύχθω ἡ ΒΕ,",
+          "grc_lat": "Anagegraphthō gar apo tēs AB tetragōnon to ABDG, kai tetmēsthō hē AG dicha kata to E sēmeion, kai epezeuchthō hē BE,",
+          "en": "For let the square ABDC be described on AB; [I. 46] let AC be bisected at the point E, and let BE be joined;",
+          "cs": "Nuže narýsujme z AB čtverec ABDC a rozpolme AC v bodě E i spojme BE,",
+          "cs_mod": "Nad úsečkou AB sestrojme čtverec ABDC (I.46), rozpolme stranu AC v bodě E (I.10) a spojme BE."
+        },
+        {
+          "step": 3,
+          "part": "construction",
+          "op_label": "Konstrukce 2 · Oblouk EF = BE a čtverec FH (I.3, I.46)",
+          "claim": "Přenosem EF = BE na prodlouženou CA získáme bod F, nad AF čtverec FH a bod H na AB!",
+          "focus": [
+            "circle:EBF",
+            "seg:AF",
+            "tri:FH",
+            "pt:H"
+          ],
+          "grc": "καὶ διήχθω ἡ ΓΑ ἐπὶ τὸ Ζ, καὶ κείσθω τῇ ΒΕ ἴση ἡ ΕΖ, καὶ ἀναγεγράφθω ἀπὸ τῆς ΑΖ τετράγωνον τὸ ΖΘ, καὶ διήχθω ἡ ΗΘ ἐπὶ τὸ Κ· λέγω, ὅτι ἡ ΑΒ τέτμηται κατὰ τὸ Θ, ὥστε τὸ ὑπὸ τῶν ΑΒ, ΒΘ ὀρθογώνιον ἴσον ποιεῖν τῷ ἀπὸ τῆς ΑΘ τετραγώνῳ.",
+          "grc_lat": "kai diēchthō hē GA epi to Z, kai keisthō tēi BE isē hē EZ, kai anagegraphthō apo tēs AZ tetragōnon to ZTH, kai diēchthō hē ĒTH epi to K; legō, hoti hē AB tetmētai kata to TH, hōste to hypo tōn AB, BTH orthogōnion ison poiein tōi apo tēs ATH tetragōnōi.",
+          "en": "let CA be drawn through to F, and let EF be made equal to BE; let the square FH be described on AF, and let GH be drawn through to K. I say that AB has been cut at H so as to make the rectangle AB, BH equal to the square on AH.",
+          "cs": "a prodlužme CA do F, a buď EF = BE, a narýsujme z AF čtverec FH a prodlužme GH do K; pravím, že AB jest rozdělena v H, takže činí pravoúhelník z AB, BH rovným čtverci z AH.",
+          "cs_mod": "Prodloužme stranu CA za bod A do bodu F tak, aby EF = BE (I.3), nad AF sestrojme čtverec FH a prodloužme GH do bodu K na CD. Tvrdím, že bod H dělí AB ve zlatém řezu (AB · BH = AH²)."
+        },
+        {
+          "step": 4,
+          "part": "proof",
+          "op_label": "Důkaz 1 · Aplikace II.6 a Pythagorovy věty I.47 na △BAE",
+          "claim": "CF · FA + AE² = EF² (II.6) = EB² = BA² + AE² (I.47) ⇒ CF · FA = AB², tj. FK = AD.",
+          "focus": [
+            "tri:BAE",
+            "tri:FK",
+            "tri:AD"
+          ],
+          "grc": "ἐπεὶ γὰρ εὐθεῖα ἡ ΑΓ τέτμηται δίχα κατὰ τὸ Ε, πρόσκειται δὲ αὐτῇ ἡ ΖΑ, τὸ ἄρα ὑπὸ τῶν ΓΖ, ΖΑ ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ΑΕ τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΕΖ τετραγώνῳ. ἴση δὲ ἡ ΕΖ τῇ ΕΒ· τὸ ἄρα ὑπὸ τῶν ΓΖ, ΖΑ μετὰ τοῦ ἀπὸ τῆς ΑΕ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΕΒ. ἀλλὰ τῷ ἀπὸ τῆς ΕΒ ἴσα ἐστὶ τὰ ἀπὸ τῶν ΒΑ, ΑΕ τετράγωνα· ὀρθὴ γὰρ ἡ πρὸς τῷ Α γωνία· τὸ ἄρα ὑπὸ τῶν ΓΖ, ΖΑ μετὰ τοῦ ἀπὸ τῆς ΑΕ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΒΑ, ΑΕ τετραγώνοις. κοινὸν ἀφῃρήσθω τὸ ἀπὸ τῆς ΑΕ τετράγωνον· λοιπὸν ἄρα τὸ ὑπὸ τῶν ΓΖ, ΖΑ περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΒ τετραγώνῳ. καί ἐστι τὸ μὲν ὑπὸ τῶν ΓΖ, ΖΑ τὸ ΖΚ· ἴση γὰρ ἡ ΑΖ τῇ ΖΗ· τὸ δὲ ἀπὸ τῆς ΑΒ τὸ ΑΔ· τὸ ἄρα ΖΚ ἴσον ἐστὶ τῷ ΑΔ.",
+          "grc_lat": "epei gar eutheia hē AG tetmētai dicha kata to E, proskeitai de autēi hē ZA, to ara hypo tōn GZ, ZA orthogōnion meta tou apo tēs AE tetragōnou ison esti tōi apo tēs EZ tetragōnōi. isē de hē EZ tēi EB; to ara hypo tōn GZ, ZA meta tou apo tēs AE ison esti tōi apo tēs EB. alla tōi apo tēs EB isa esti ta apo tōn BA, AE tetragōna; orthē gar hē pros tōi A gōnia; to ara hypo tōn GZ, ZA meta tou apo tēs AE ison esti tois apo tōn BA, AE tetragōnois. koinon aphēirēsthō to apo tēs AE tetragōnon; loipon ara to hypo tōn GZ, ZA periechomenon orthogōnion ison esti tōi apo tēs AB tetragōnōi. kai esti to men hypo tōn GZ, ZA to ZK; isē gar hē AZ tēi ZĒ; to de apo tēs AB to AD; to ara ZK ison esti tōi AD.",
+          "en": "Since AC is bisected at E and FA is added, CF·FA + AE² = EF² [II. 6] = EB² = BA² + AE² [I. 47]. Subtracting AE² gives CF·FA = AB², i.e. FK = AD.",
+          "cs": "Neboť AC rozpůlena jest v E a připojena k ní FA, tedy CF × FA + AE² = EF² (II. VI.) = EB² = BA² + AE² (I. XLVII.). Odečtěme společný AE², tedy CF × FA = AB², čili FK = AD.",
+          "cs_mod": "Protože AC je rozpůlena v E a prodloužena o FA, platí podle II.6 rovnost CF · FA + AE² = EF² = EB² = BA² + AE² (podle I.47 v △BAE). Odečtením AE² dostaneme CF · FA = AB², tedy obdélník FK má stejný obsah jako čtverec AD."
+        },
+        {
+          "step": 5,
+          "part": "proof",
+          "op_label": "Důkaz 2 · Odečtení společného AK ⇒ FH = HD",
+          "claim": "Odečteme-li společný obdélník AK od FK = AD, zbyde rovnost obsahů čtverce FH a obdélníku HD!",
+          "focus": [
+            "tri:FH",
+            "tri:HD",
+            "tri:AK"
+          ],
+          "grc": "κοινὸν ἀφῃρήσθω τὸ ΑΚ· λοιπὸν ἄρα τὸ ΖΘ τῷ ΘΔ ἴσον ἐστίν.",
+          "grc_lat": "koinon aphēirēsthō to AK; loipon ara to ZTH tōi THD ison estin.",
+          "en": "Let AK be subtracted from each; therefore FH which remains is equal to HD.",
+          "cs": "Odečten buď společný AK, zbývající tedy FH = HD.",
+          "cs_mod": "Odečtením společného obdélníku AK od obou stran získáme rovnost obsahů zbývajících útvarů: čtverec FH = obdélník HD."
+        },
+        {
+          "step": 6,
+          "part": "conclusion",
+          "op_label": "Závěr (Symperasma) · AB · BH = AH² (zlatý řez)",
+          "claim": "HD = AB · BH a FH = AH² ⇒ AB · BH = AH² (Q.E.F.).",
+          "focus": [
+            "tri:FH",
+            "tri:HD"
+          ],
+          "grc": "ἡ ἄρα δοθεῖσα εὐθεῖα ἡ ΑΒ τέτμηται κατὰ τὸ Θ ὥστε τὸ ὑπὸ τῶν ΑΒ, ΒΘ περιεχόμενον ὀρθογώνιον ἴσον ποιεῖν τῷ ἀπὸ τῆς ΘΑ τετραγώνῳ· ὅπερ ἔδει ποιῆσαι.",
+          "grc_lat": "hē ara dotheisa eutheia hē AB tetmētai kata to TH hōste to hypo tōn AB, BTH periechomenon orthogōnion ison poiein tōi apo tēs THA tetragōnōi; hoper edei poiēsai.",
+          "en": "And HD is the rectangle AB, BH, for AB is equal to BD; and FH is the square on AH; therefore the rectangle contained by AB, BH is equal to the square on HA. therefore the given straight line AB has been cut at H so as to make the rectangle contained by AB, BH equal to the square on HA. Q. E. F.",
+          "cs": "Jest HD = AB × BH, neboť AB = BD; a FH = AH²; tedy pravoúhelník z AB, BH rovná se čtverci z HA. Tedy daná přímka AB rozdělena je v H, takže pravoúhelník AB a BH činí rovným čtverci z HA; což právě bylo vykonati.",
+          "cs_mod": "Obdélník HD má přitom strany AB (= BD) a BH a čtverec FH má stranu AH; platí tedy AB · BH = AH². Úsečka AB byla tedy bodem H rozdělena v požadovaném poměru (Q.E.F.)."
+        }
+      ],
+      "raw_servit_refined": "Rozděl danou přímku tak, aby pravoúhelník z celé a z jedné úsečky rovnal se čtverci úsečky zbývající. Danou přímkou buď AB; má se tedy AB rozděliti, aby pravoúhelník z celé a z jedné úsečky rovnal se čtverci úsečky zbývající. Nuže narýsujme z AB čtverec ABDC a rozpolme AC v bodě Z i spojme BF a prodlužme CA do F, a buď EF=BR, a narýsujme z AF čtverec FH a prodlužme GH do K; pravím, že AB jest rozdělena v H, takže A—B činí pravoúhelník z AB, BH rovným čtverci. Neboť AC rozpůlena jest v Z a připojena k ní FA, tedy CF = FA + AF? = ků (i EF) (II. v1). Avšak EF=EB; tedy CF = FA + AE*= EB%, ale EB*—= BA*+AE), neboť A je pravý; tedy CF = FA + AE*. Z C K D a odečtěme společný AE, tedy zbývající CF, FA = AB. I jest FK = CF x FA, neboť FG = AD; pak AD = AB. Odečten buď společný AK, zbývající tedy FH = HD. Jest HD = AB x BH, neboť AB = BD; a FH = AH. Tedy daná přímka AB rozdělena je v H, takže pravoúhelník AB a BH činí rovným čtverci HA. Což právě bylo vykonati.",
+      "negative_conditions": [
+        "Úsečka AB musí mít kladnou délku; bod H vždy padne dovnitř úsečky AB, neboť EF = BE = (√5/2)·AB > AE = (1/2)·AB, takže AH = AF = ((√5 − 1)/2)·AB ≈ 0,618·AB < AB."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.3",
+          "I.10",
+          "I.46",
+          "I.47 (Pythagorova věta)",
+          "II.6"
+        ],
+        "hidden_or_axiomatic": [
+          "Geometrická konstrukce zlatého řezu (v Knize VI zvaného dělení v krajním a středním poměru), klíčová pro sestrojení pravidelného pětiúhelníku v Knize IV."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.11_1",
+          "step": 0,
+          "source": "Zlatý řez",
+          "text": "Geometrické řešení kvadratické rovnice x² + ax = a², jejíž kladný kořen je x = a·(√5 − 1)/2 ≈ 0,618·a (zlatý řez)."
+        }
+      ]
+    },
+    {
+      "id": "II.12",
+      "number": 12,
+      "roman": "XII",
+      "kind": "theorem",
+      "title_en": "In obtuse-angled triangles the square on the side subtending the obtuse angle is greater than the squares on the sides containing the obtuse angle by twice the rectangle contained by one of the sides about the obtuse angle, namely that on which the perpendicular falls, and the straight line cut off outside by the perpendicular towards the obtuse angle.",
+      "title_cs": "V tupoúhlém trojúhelníku je obsah čtverce nad stranou ležící proti tupému úhlu větší než součet čtverců nad stranami svírajícími tupý úhel o dvojnásobek obdélníku ze strany, na jejíž prodloužení dopadá výška, a vnější úsečky odříznuté patou této výšky u tupého úhlu.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "BA",
+          "BC",
+          "BD",
+          "CA",
+          "CB",
+          "CD",
+          "DB",
+          "DC"
+        ],
+        "circles": [],
+        "angles": [
+          "angle:BAC"
+        ],
+        "polygons": [
+          "tri:AD",
+          "tri:CA"
+        ]
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐν τοῖς ἀμβλυγωνίοις τριγώνοις τὸ ἀπὸ τῆς τὴν ἀμβλεῖαν γωνίαν ὑποτεινούσης πλευρᾶς τετράγωνον μεῖζόν ἐστι τῶν ἀπὸ τῶν τὴν ἀμβλεῖαν γωνίαν περιεχουσῶν πλευρῶν τετραγώνων τῷ περιεχομένῳ δὶς ὑπό τε μιᾶς τῶν περὶ τὴν ἀμβλεῖαν γωνίαν, ἐφʼ ἣν ἡ κάθετος πίπτει, καὶ τῆς ἀπολαμβανομένης ἐκτὸς ὑπὸ τῆς καθέτου πρὸς τῇ ἀμβλείᾳ γωνίᾳ.",
+          "grc_lat": "en tois amblygōniois trigōnois to apo tēs tēn ambleian gōnian hypoteinousēs pleuras tetragōnon meizon esti tōn apo tōn tēn ambleian gōnian periechousōn pleurōn tetragōnōn tōi periechomenōi dis hypo te mias tōn peri tēn ambleian gōnian, eph' hēn hē kathetos piptei, kai tēs apolambanomenēs ektos hypo tēs kathetou pros tēi ambleiai gōniai.",
+          "en": "In obtuse-angled triangles the square on the side subtending the obtuse angle is greater than the squares on the sides containing the obtuse angle by twice the rectangle contained by one of the sides about the obtuse angle, namely that on which the perpendicular falls, and the straight line cut off outside by the perpendicular towards the obtuse angle.",
+          "cs": "V trojúhelnících tupoúhlých čtverec strany proti úhlu tupému větší jest nežli čtverce stran tupý úhel svírajících o dvojnásobný pravoúhelník sevřený jedním ramenem úhlu tupého, na něž dopadá kolmice, a vnější úsečkou při úhlu tupém, již kolmice omezuje.",
+          "cs_mod": "V tupoúhlém trojúhelníku je obsah čtverce nad stranou ležící proti tupému úhlu větší než součet čtverců nad stranami svírajícími tupý úhel o dvojnásobek obdélníku ze strany, na jejíž prodloužení dopadá výška, a vnější úsečky odříznuté patou této výšky u tupého úhlu."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "ἔστω ἀμβλυγώνιον τρίγωνον τὸ ΑΒΓ ἀμβλεῖαν ἔχον τὴν ὑπὸ ΒΑΓ, καὶ ἤχθω ἀπὸ τοῦ Β σημείου ἐπὶ τὴν ΓΑ ἐκβληθεῖσαν κάθετος ἡ ΒΔ. λέγω, ὅτι τὸ ἀπὸ τῆς ΒΓ τετράγωνον μεῖζόν ἐστι τῶν ἀπὸ τῶν ΒΑ, ΑΓ τετραγώνων τῷ δὶς ὑπὸ τῶν ΓΑ, ΑΔ περιεχομένῳ ὀρθογωνίῳ.",
+          "grc_lat": "estō amblygōnion trigōnon to ABG ambleian echon tēn hypo BAG, kai ēchthō apo tou B sēmeiou epi tēn GA ekblētheisan kathetos hē BD. legō, hoti to apo tēs BG tetragōnon meizon esti tōn apo tōn BA, AG tetragōnōn tōi dis hypo tōn GA, AD periechomenōi orthogōniōi.",
+          "en": "Let ABC be an obtuse-angled triangle having the angle BAC obtuse, and let BD be drawn from the point B perpendicular to CA produced;",
+          "cs": "Tupoúhlým trojúhelníkem budiž ABC a měj tupý úhel BAC, a vedena buď z bodu B na prodlouženou CA kolmice BD; pravím, že BC² jest větší než BA² + AC² o 2 CA × AD.",
+          "cs_mod": "Nechť je △ABC tupoúhlý trojúhelník s tupým úhlem ∠BAC a nechť je z bodu B spuštěna kolmice BD na prodloužení strany CA."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "ἐπεὶ γὰρ εὐθεῖα ἡ ΓΑ τέτμηται, ὡς ἔτυχεν, κατὰ τὸ Α σημεῖον, τὸ ἄρα ἀπὸ τῆς ΔΓ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΓΑ, ΑΔ τετραγώνοις καὶ τῷ δὶς ὑπὸ τῶν ΓΑ, ΑΔ περιεχομένῳ ὀρθογωνίῳ. κοινὸν προσκείσθω τὸ ἀπὸ τῆς ΔΒ· τὰ ἄρα ἀπὸ τῶν ΓΔ, ΔΒ ἴσα ἐστὶ τοῖς τε ἀπὸ τῶν ΓΑ, ΑΔ, ΔΒ τετραγώνοις καὶ τῷ δὶς ὑπὸ τῶν ΓΑ, ΑΔ περιεχομένῳ ὀρθογωνίῳ. ἀλλὰ τοῖς μὲν ἀπὸ τῶν ΓΔ, ΔΒ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΓΒ· ὀρθὴ γὰρ ἡ πρὸς τῷ Δ γωνία· τοῖς δὲ ἀπὸ τῶν ΑΔ, ΔΒ ἴσον τὸ ἀπὸ τῆς ΑΒ· τὸ ἄρα ἀπὸ τῆς ΓΒ τετράγωνον ἴσον ἐστὶ τοῖς τε ἀπὸ τῶν ΓΑ, ΑΒ τετραγώνοις καὶ τῷ δὶς ὑπὸ τῶν ΓΑ, ΑΔ περιεχομένῳ ὀρθογωνίῳ· ὥστε τὸ ἀπὸ τῆς ΓΒ τετράγωνον τῶν ἀπὸ τῶν ΓΑ, ΑΒ τετραγώνων μεῖζόν ἐστι τῷ δὶς ὑπὸ τῶν ΓΑ, ΑΔ περιεχομένῳ ὀρθογωνίῳ.",
+          "grc_lat": "epei gar eutheia hē GA tetmētai, hōs etychen, kata to A sēmeion, to ara apo tēs DG ison esti tois apo tōn GA, AD tetragōnois kai tōi dis hypo tōn GA, AD periechomenōi orthogōniōi. koinon proskeisthō to apo tēs DB; ta ara apo tōn GD, DB isa esti tois te apo tōn GA, AD, DB tetragōnois kai tōi dis hypo tōn GA, AD periechomenōi orthogōniōi. alla tois men apo tōn GD, DB ison esti to apo tēs GB; orthē gar hē pros tōi D gōnia; tois de apo tōn AD, DB ison to apo tēs AB; to ara apo tēs GB tetragōnon ison esti tois te apo tōn GA, AB tetragōnois kai tōi dis hypo tōn GA, AD periechomenōi orthogōniōi; hōste to apo tēs GB tetragōnon tōn apo tōn GA, AB tetragōnōn meizon esti tōi dis hypo tōn GA, AD periechomenōi orthogōniōi.",
+          "en": "I say that the square on BC is greater than the squares on BA, AC by twice the rectangle contained by CA, AD. For, since the straight line CD has been cut at random at the point A, the square on DC is equal to the squares on CA, AD and twice the rectangle contained by CA, AD. [II. 4] Let the square on DB be added to each; therefore the squares on CD, DB are equal to the squares on CA, AD, DB and twice the rectangle CA, AD.",
+          "cs": "Neboť ježto přímka CD nahodile rozdělena v bodě A, tedy DC² = CA² + AD² + 2 CA × AD (II. IV.). Společným přičtěme DB²; tedy CD² + DB² = CA² + AD² + DB² + 2 CA × AD. Avšak CD² + DB² = CB², neboť ∠D = R (I. XLVII.); avšak AD² + DB² = AB²; tedy CB² = CA² + AB² + 2 CA × AD; a tak CB² jest větší než CA² + AB² o 2 CA × AD.",
+          "cs_mod": "Tvrdím, že BC² je větší než BA² + AC² o dvojnásobek obdélníku ze stran CA a AD. Protože je úsečka CD rozdělena bodem A, platí podle II.4 rovnost DC² = CA² + AD² + 2 · (CA · AD). Přičtením čtverce DB² k oběma stranám dostaneme CD² + DB² = CA² + AD² + DB² + 2 · (CA · AD)."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐν ἄρα τοῖς ἀμβλυγωνίοις τριγώνοις τὸ ἀπὸ τῆς τὴν ἀμβλεῖαν γωνίαν ὑποτεινούσης πλευρᾶς τετράγωνον μεῖζόν ἐστι τῶν ἀπὸ τῶν τὴν ἀμβλεῖαν γωνίαν περιεχουσῶν πλευρῶν τετραγώνων τῷ περιεχομένῳ δὶς ὑπό τε μιᾶς τῶν περὶ τὴν ἀμβλεῖαν γωνίαν, ἐφʼ ἣν ἡ κάθετος πίπτει, καὶ τῆς ἀπολαμβανομένης ἐκτὸς ὑπὸ τῆς καθέτου πρὸς τῇ ἀμβλείᾳ γωνίᾳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "en ara tois amblygōniois trigōnois to apo tēs tēn ambleian gōnian hypoteinousēs pleuras tetragōnon meizon esti tōn apo tōn tēn ambleian gōnian periechousōn pleurōn tetragōnōn tōi periechomenōi dis hypo te mias tōn peri tēn ambleian gōnian, eph' hēn hē kathetos piptei, kai tēs apolambanomenēs ektos hypo tēs kathetou pros tēi ambleiai gōniai; hoper edei deixai.",
+          "en": "But the square on CB is equal to the squares on CD, DB, for the angle at D is right; [I. 47] and the square on AB is equal to the squares on AD, DB; [I. 47] therefore the square on CB is equal to the squares on CA, AB and twice the rectangle contained by CA, AD; so that the square on CB is greater than the squares on CA, AB by twice the rectangle contained by CA, AD. Therefore etc. Q. E. D.",
+          "cs": "Tedy v trojúhelnících tupoúhlých — —.",
+          "cs_mod": "Protože úhel při D je pravý, platí podle Pythagorovy věty (I.47) rovnosti CD² + DB² = CB² a AD² + DB² = AB². Odtud plyne CB² = CA² + AB² + 2 · (CA · AD), takže čtverec nad CB je větší než součet čtverců nad CA a AB o dvojnásobek obdélníku ze stran CA a AD (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "V trojúhelnících tupoúhlých čtverec strany proti úhlu tupému větší jest nežli čtverce stran tupý úhel svírajících odvojnásobný pravoúhelník sevřený jedním ramenem úhlu tupého, na něž dopadá kolmice; a vnější úsečkou při úhlu tupém, již kolmice omezuje. B\n\nTupoúhlým trojúhelníkem budiž ABC a měj tupý úhel BAC, a vedena buď z bodu B na prodlouženou CA kolmice BD; pravím, že BA + AC = CA + AD.\n\nNeboť ježto přímka CD nahodile rozdělena v bodě A, tedy DC krát DA rovno CA na druhou plus AD na druhou (II. 1v.). Společným příčtěme z p DB krát DA; tedy CD krát DP rovno CA krát PA DB krát plus dvě krát A procento x AD. Avšak CD krát DP rovno CB, neboť AD rovno R; avšak AD krát DA rovno DB krát AB; tedy C5 krát DA rovno 04? AB krát DA mínus dvě krát CA krát AD.\n\nTedy v trojúhelnících tupoúhlých — —.",
+      "negative_conditions": [
+        "Úhel ∠BAC musí být tupý (> 90°), aby pata kolmice D ležela vně úsečky CA za vrcholem A; pro pravý úhel se věta redukuje na Pythagorovu větu I.47 (AD = 0), pro ostrý úhel platí II.13."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.12 (spuštění kolmice)",
+          "I.47 (Pythagorova věta)",
+          "II.4 (čtverec součtu)"
+        ],
+        "hidden_or_axiomatic": [
+          "Předpokládá se, že u tupého úhlu ∠BAC padne pata kolmice D na prodloužení CA za vrchol A (plyne z I.17)."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.12_1",
+          "step": 0,
+          "source": "Kosinová věta",
+          "text": "Zobecnění Pythagorovy věty pro tupoúhlé trojúhelníky: c² = a² + b² − 2ab cos γ (pro γ > 90° je cos γ < 0, takže člen +2·CA·AD má kladné znaménko)."
+        }
+      ]
+    },
+    {
+      "id": "II.13",
+      "number": 13,
+      "roman": "XIII",
+      "kind": "theorem",
+      "title_en": "In acute-angled triangles the square on the side subtending the acute angle is less than the squares on the sides containing the acute angle by twice the rectangle contained by one of the sides about the acute angle, namely that on which the perpendicular falls, and the straight line cut off within by the perpendicular towards the acutc angle.",
+      "title_cs": "V ostroúhlém trojúhelníku je obsah čtverce nad stranou ležící proti ostrému úhlu menší než součet čtverců nad stranami svírajícími tento ostrý úhel o dvojnásobek obdélníku ze strany, na niž dopadá výška, a vnitřní úsečky odříznuté patou výšky u tohoto ostrého úhlu.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "segments": [
+          "AB",
+          "AC",
+          "AD",
+          "BA",
+          "BC",
+          "BD",
+          "CB",
+          "DA",
+          "DC"
+        ],
+        "circles": [],
+        "angles": [],
+        "polygons": [
+          "tri:BD",
+          "tri:CB"
+        ]
+      },
+      "segments": [
+        {
+          "part": "enunciation",
+          "step": 0,
+          "grc": "ἐν τοῖς ὀξυγωνίοις τριγώνοις τὸ ἀπὸ τῆς τὴν ὀξεῖαν γωνίαν ὑποτεινούσης πλευρᾶς τετράγωνον ἔλαττόν ἐστι τῶν ἀπὸ τῶν τὴν ὀξεῖαν γωνίαν περιεχουσῶν πλευρῶν τετραγώνων τῷ περιεχομένῳ δὶς ὑπό τε μιᾶς τῶν περὶ τὴν ὀξεῖαν γωνίαν, ἐφʼ ἣν ἡ κάθετος πίπτει, καὶ τῆς ἀπολαμβανομένης ἐντὸς ὑπὸ τῆς καθέτου πρὸς τῇ ὀξείᾳ γωνίᾳ.",
+          "grc_lat": "en tois oxygōniois trigōnois to apo tēs tēn oxeian gōnian hypoteinousēs pleuras tetragōnon elatton esti tōn apo tōn tēn oxeian gōnian periechousōn pleurōn tetragōnōn tōi periechomenōi dis hypo te mias tōn peri tēn oxeian gōnian, eph' hēn hē kathetos piptei, kai tēs apolambanomenēs entos hypo tēs kathetou pros tēi oxeiai gōniai.",
+          "en": "In acute-angled triangles the square on the side subtending the acute angle is less than the squares on the sides containing the acute angle by twice the rectangle contained by one of the sides about the acute angle, namely that on which the perpendicular falls, and the straight line cut off within by the perpendicular towards the acutc angle.",
+          "cs": "V trojúhelnících ostroúhlých čtverec strany proti úhlu ostrému jest menší nežli čtverec stran úhel ostrý svírajících o dvojnásobný pravoúhelník sevřený jedním ramenem úhlu ostrého, na něž dopadá kolmice, a vnitřní úsečkou jeho při úhlu ostrém, již kolmice omezuje.",
+          "cs_mod": "V ostroúhlém trojúhelníku je obsah čtverce nad stranou ležící proti ostrému úhlu menší než součet čtverců nad stranami svírajícími tento ostrý úhel o dvojnásobek obdélníku ze strany, na niž dopadá výška, a vnitřní úsečky odříznuté patou výšky u tohoto ostrého úhlu."
+        },
+        {
+          "part": "setting_out",
+          "step": 1,
+          "grc": "ἔστω ὀξυγώνιον τρίγωνον τὸ ΑΒΓ ὀξεῖαν ἔχον τὴν πρὸς τῷ Β γωνίαν, καὶ ἤχθω ἀπὸ τοῦ Α σημείου ἐπὶ τὴν ΒΓ κάθετος ἡ ΑΔ· λέγω, ὅτι τὸ ἀπὸ τῆς ΑΓ τετράγωνον ἔλαττόν ἐστι τῶν ἀπὸ τῶν ΓΒ, ΒΑ τετραγώνων τῷ δὶς ὑπὸ τῶν ΓΒ, ΒΔ περιεχομένῳ ὀρθογωνίῳ.",
+          "grc_lat": "estō oxygōnion trigōnon to ABG oxeian echon tēn pros tōi B gōnian, kai ēchthō apo tou A sēmeiou epi tēn BG kathetos hē AD; legō, hoti to apo tēs AG tetragōnon elatton esti tōn apo tōn GB, BA tetragōnōn tōi dis hypo tōn GB, BD periechomenōi orthogōniōi.",
+          "en": "Let ABC be an acute-angled triangle having the angle at B acute, and let AD be drawn from the point A perpendicular to BC;",
+          "cs": "Ostroúhlým trojúhelníkem budiž ABC a měj ostrý úhel při B, a vedena buď z bodu A na BC kolmice AD; pravím, že AC² jest menší než CB² + BA² o 2 CB × BD.",
+          "cs_mod": "Nechť je △ABC ostroúhlý trojúhelník s ostrým úhlem při vrcholu B a nechť je z bodu A spuštěna kolmice AD na stranu BC."
+        },
+        {
+          "part": "proof",
+          "step": 2,
+          "grc": "ἐπεὶ γὰρ εὐθεῖα ἡ ΓΒ τέτμηται, ὡς ἔτυχεν, κατὰ τὸ Δ, τὰ ἄρα ἀπὸ τῶν ΓΒ, ΒΔ τετράγωνα ἴσα ἐστὶ τῷ τε δὶς ὑπὸ τῶν ΓΒ, ΒΔ περιεχομένῳ ὀρθογωνίῳ καὶ τῷ ἀπὸ τῆς ΔΓ τετραγώνῳ. κοινὸν προσκείσθω τὸ ἀπὸ τῆς ΔΑ τετράγωνον· τὰ ἄρα ἀπὸ τῶν ΓΒ, ΒΔ, ΔΑ τετράγωνα ἴσα ἐστὶ τῷ τε δὶς ὑπὸ τῶν ΓΒ, ΒΔ περιεχομένῳ ὀρθογωνίῳ καὶ τοῖς ἀπὸ τῶν ΑΔ, ΔΓ τετραγώνοις. ἀλλὰ τοῖς μὲν ἀπὸ τῶν ΒΔ, ΔΑ ἴσον τὸ ἀπὸ τῆς ΑΒ· ὀρθὴ γὰρ ἡ πρὸς τῷ Δ γωνίᾳ· τοῖς δὲ ἀπὸ τῶν ΑΔ, ΔΓ ἴσον τὸ ἀπὸ τῆς ΑΓ· τὰ ἄρα ἀπὸ τῶν ΓΒ, ΒΑ ἴσα ἐστὶ τῷ τε ἀπὸ τῆς ΑΓ καὶ τῷ δὶς ὑπὸ τῶν ΓΒ, ΒΔ· ὥστε μόνον τὸ ἀπὸ τῆς ΑΓ ἔλαττόν ἐστι τῶν ἀπὸ τῶν ΓΒ, ΒΑ τετραγώνων τῷ δὶς ὑπὸ τῶν ΓΒ, ΒΔ περιεχομένῳ ὀρθογωνίῳ.",
+          "grc_lat": "epei gar eutheia hē GB tetmētai, hōs etychen, kata to D, ta ara apo tōn GB, BD tetragōna isa esti tōi te dis hypo tōn GB, BD periechomenōi orthogōniōi kai tōi apo tēs DG tetragōnōi. koinon proskeisthō to apo tēs DA tetragōnon; ta ara apo tōn GB, BD, DA tetragōna isa esti tōi te dis hypo tōn GB, BD periechomenōi orthogōniōi kai tois apo tōn AD, DG tetragōnois. alla tois men apo tōn BD, DA ison to apo tēs AB; orthē gar hē pros tōi D gōniai; tois de apo tōn AD, DG ison to apo tēs AG; ta ara apo tōn GB, BA isa esti tōi te apo tēs AG kai tōi dis hypo tōn GB, BD; hōste monon to apo tēs AG elatton esti tōn apo tōn GB, BA tetragōnōn tōi dis hypo tōn GB, BD periechomenōi orthogōniōi.",
+          "en": "I say that the square on AC is less than the squares on CB, BA by twice the rectangle contained by CB, BD. For, since the straight line CB has been cut at random at D, the squares on CB, BD are equal to twice the rectangle contained by CB, BD and the square on DC. [II. 7] Let the square on DA be added to each; therefore the squares on CB, BD, DA are equal to twice the rectangle contained by CB, BD and the squares on AD, DC. But the square on AB is equal to the squares on BD, DA, for the angle at D is right; [I. 47] and the square on AC is equal to the squares on AD, DC; therefore the squares on CB, BA are equal to the square on AC and twice the rectangle CB, BD,",
+          "cs": "Neboť ježto přímka CB jest nahodile rozdělena v D, tedy CB² + BD² = 2 CB × BD + DC² (II. VII.). Společným přičtěme DA²; tedy CB² + BD² + DA² = 2 CB × BD + AD² + DC². Avšak BD² + DA² = AB², neboť ∠D = R (I. XLVII.); čtverce pak AD² + DC² = AC²; tedy CB² + BA² = AC² + 2 CB × BD.",
+          "cs_mod": "Tvrdím, že AC² je menší než CB² + BA² o dvojnásobek obdélníku ze stran CB a BD. Protože je úsečka CB rozdělena bodem D, platí podle II.7 rovnost CB² + BD² = 2 · (CB · BD) + DC². Přičtením čtverce DA² k oběma stranám dostaneme CB² + BD² + DA² = 2 · (CB · BD) + AD² + DC². Protože úhel při D je pravý, platí podle Pythagorovy věty (I.47) rovnosti BD² + DA² = AB² a AD² + DC² = AC², odkud plyne CB² + BA² = AC² + 2 · (CB · BD)."
+        },
+        {
+          "part": "conclusion",
+          "step": 3,
+          "grc": "ἐν ἄρα τοῖς ὀξυγωνίοις τριγώνοις τὸ ἀπὸ τῆς τὴν ὀξεῖαν γωνίαν ὑποτεινούσης πλευρᾶς τετράγωνον ἔλαττόν ἐστι τῶν ἀπὸ τῶν τὴν ὀξεῖαν γωνίαν περιεχουσῶν πλευρῶν τετραγώνων τῷ περιεχομένῳ δὶς ὑπό τε μιᾶς τῶν περὶ τὴν ὀξεῖαν γωνίαν, ἐφʼ ἣν ἡ κάθετος πίπτει, καὶ τῆς ἀπολαμβανομένης ἐντὸς ὑπὸ τῆς καθέτου πρὸς τῇ ὀξείᾳ γωνίᾳ· ὅπερ ἔδει δεῖξαι.",
+          "grc_lat": "en ara tois oxygōniois trigōnois to apo tēs tēn oxeian gōnian hypoteinousēs pleuras tetragōnon elatton esti tōn apo tōn tēn oxeian gōnian periechousōn pleurōn tetragōnōn tōi periechomenōi dis hypo te mias tōn peri tēn oxeian gōnian, eph' hēn hē kathetos piptei, kai tēs apolambanomenēs entos hypo tēs kathetou pros tēi oxeiai gōniai; hoper edei deixai.",
+          "en": "so that the square on AC alone is less than the squares on CB, BA by twice the rectangle contained by CB, BD. Therefore etc. Q. E. D.",
+          "cs": "A tak pouhý AC² jest menší než CB² + BA² o dvojnásobný pravoúhelník z CB, BD. Tedy v trojúhelnících ostroúhlých — —.",
+          "cs_mod": "Samotný čtverec nad AC je tedy menší než součet čtverců nad CB a BA o dvojnásobek obdélníku ze stran CB a BD (Q.E.D.)."
+        }
+      ],
+      "raw_servit_refined": "V trojúhelnících ostroúhlých čtverec strany proti úhlu ostrému jest menší nežli čtverec stran úhel ostrý svírajících o dvojnásobný pravoúhelník sevřený jedním ramenem úhlu ostrého, na něž dopadá kolmice, a vnitřní úsečkou jeho při úhlu ostrém, již kolmice omezuje.\n\nOstrým trojúhelníkem budiž ABC a měj ostrý úhel X 8, a vedena buď z bodu A na BC kolmice AD; pravím, že AC² = CB * BD + BA².\n\nNeboť ježto přímka CB jest nahodile rozdělena v D, tedy CB + BD = 2CB > xBD-+ DC? (I. VI). Společným přičtěme DA?; tedy CB + BD + DA = 2CB x BD++ AD* 4+ DC*. Avšak BD*4+ DA—= AP, neboť AX D—= R; čtvercům pak AD*+ DŮ* = AC?; tedy CB* + BA = ACP 2CBx BD; a tak pouhý A40*< (CB*4 BA? o dvojnásobný pravoúhelník CB :x BD. v.\n\nTedy v trojúhelnících ostroúhlých — —.\n\nA",
+      "negative_conditions": [
+        "Úhel při B musí být ostrý (< 90°) a Eukleidův důkaz předpokládá, že pata D leží uvnitř úsečky BC (tedy i úhel při C je ostrý); případ tupého úhlu při C se řeší obdobně."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.12 (spuštění kolmice)",
+          "I.47 (Pythagorova věta)",
+          "II.7 (čtverec rozdílu)"
+        ],
+        "hidden_or_axiomatic": [
+          "Pata výšky D leží na úsečce BC (vyžaduje ostroúhlost při B i C)."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.13_1",
+          "step": 0,
+          "source": "Kosinová věta",
+          "text": "Zobecnění Pythagorovy věty pro ostroúhlý úhel: b² = a² + c² − 2ac cos β (zde bez znaménka mínus zapsáno jako CB² + BA² = AC² + 2·CB·BD)."
+        }
+      ]
+    },
+    {
+      "id": "II.14",
+      "number": 14,
+      "roman": "XIV",
+      "kind": "construction",
+      "title_en": "To construct a square equal to a given rectilineal figure.",
+      "title_cs": "K danému mnohoúhelníku sestrojme čtverec se stejným obsahem.",
+      "entities": {
+        "points": [
+          "A",
+          "B",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "segments": [
+          "BD",
+          "BE",
+          "BF",
+          "DE",
+          "ED",
+          "EF",
+          "EG",
+          "EH",
+          "GB",
+          "GE",
+          "GF",
+          "GH",
+          "HE"
+        ],
+        "circles": [
+          "circle:BHF"
+        ],
+        "angles": [],
+        "polygons": [
+          "tri:BD",
+          "tri:BE",
+          "tri:EF"
+        ]
+      },
+      "segments": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "op_label": "Znění úlohy (Protasis)",
+          "claim": "K danému mnohoúhelníku sestrojit čtverec se stejným obsahem (kvadratura).",
+          "focus": [
+            "tri:BD"
+          ],
+          "grc": "τῷ δοθέντι εὐθυγράμμῳ ἴσον τετράγωνον συστήσασθαι.",
+          "grc_lat": "tōi dothenti euthygrammōi ison tetragōnon systēsasthai.",
+          "en": "To construct a square equal to a given rectilineal figure.",
+          "cs": "Sestroj čtverec rovný danému útvaru přímkovému.",
+          "cs_mod": "K danému mnohoúhelníku sestrojme čtverec se stejným obsahem."
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "op_label": "Zadání & Přeměna na obdélník BD (I.45)",
+          "claim": "Mnohoúhelník A převedeme podle I.45 na obdélník BD o stejném obsahu.",
+          "focus": [
+            "tri:BD"
+          ],
+          "grc": "ἔστω τὸ δοθὲν εὐθύγραμμον τὸ Α· δεῖ δὴ τῷ Α εὐθυγράμμῳ ἴσον τετράγωνον συστήσασθαι.",
+          "grc_lat": "estō to dothen euthygrammon to A; dei dē tōi A euthygrammōi ison tetragōnon systēsasthai.",
+          "en": "Let A be the given rectilineal figure; thus it is required to construct a square equal to the rectilineal figure A.",
+          "cs": "Daným útvarem přímkovým budiž A; má se tedy sestrojiti čtverec útvaru přímkovému A rovný.",
+          "cs_mod": "Nechť je dán mnohoúhelník A. Máme sestrojit čtverec o stejném obsahu, jaký má mnohoúhelník A."
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "op_label": "Konstrukce 1 · Prodloužení EF = ED a půlkružnice BHF",
+          "claim": "Prodloužíme BE o EF = ED (I.3), najdeme střed G úsečky BF (I.10) a narýsujeme půlkružnici BHF.",
+          "focus": [
+            "seg:EF",
+            "pt:G",
+            "circle:BHF"
+          ],
+          "grc": "Εἰ μὲν οὖν ἴση ἐστὶν ἡ ΒΕ τῇ ΕΔ, γεγονὸς ἂν εἴη τὸ ἐπιταχθέν· εἰ δὲ μή, μία τῶν ΒΕ, ΕΔ μείζων ἐστίν. ἔστω μείζων ἡ ΒΕ, καὶ ἐκβεβλήσθω ἐπὶ τὸ Ζ, καὶ κείσθω τῇ ΕΔ ἴση ἡ ΕΖ, καὶ τετμήσθω ἡ ΒΖ δίχα κατὰ τὸ Η, καὶ κέντρῳ τῷ Η διαστήματι δὲ ἑνὶ τῶν ΗΒ, ΗΖ ἡμικύκλιον γεγράφθω τὸ ΒΘΖ,",
+          "grc_lat": "Ei men oun isē estin hē BE tēi ED, gegonos an eiē to epitachthen; ei de mē, mia tōn BE, ED meizōn estin. estō meizōn hē BE, kai ekbeblēsthō epi to Z, kai keisthō tēi ED isē hē EZ, kai tetmēsthō hē BZ dicha kata to Ē, kai kentrōi tōi Ē diastēmati de heni tōn ĒB, ĒZ hēmikyklion gegraphthō to BTHZ,",
+          "en": "If BE = ED, the task is done; otherwise let BE be greater, produce it to F with EF = ED, bisect BF at G, and with centre G and distance GB describe the semicircle BHF;",
+          "cs": "Jestliže BE = ED, byl by úkol vykonán; pakli ne, buď větší BE a prodloužena buď do F, a buď ED = EF, a rozpolme BF v G a ze středu G narýsujme poloměrem GB nebo GF polokruh BHF,",
+          "cs_mod": "Pokud BE = ED, je BD již hledaný čtverec. Jinak prodloužme delší stranu BE o úsečku EF = ED (I.3), rozpolme BF v bodě G (I.10) a se středem G a poloměrem GB (= GF) sestrojme půlkružnici BHF."
+        },
+        {
+          "step": 3,
+          "part": "construction",
+          "op_label": "Konstrukce 2 · Výška EH a poloměr GH",
+          "claim": "Prodloužením DE do průsečíku H s půlkružnicí získáme stranu hledaného čtverce EH a pravoúhlý △HEG.",
+          "focus": [
+            "seg:EH",
+            "seg:GH",
+            "tri:HEG",
+            "angle:HEG"
+          ],
+          "grc": "καὶ ἐκβεβλήσθω ἡ ΔΕ ἐπὶ τὸ Θ, καὶ ἐπεζεύχθω ἡ ΗΘ.",
+          "grc_lat": "kai ekbeblēsthō hē DE epi to TH, kai epezeuchthō hē ĒTH.",
+          "en": "let DE be produced to H, and let GH be joined.",
+          "cs": "a prodlužme DE do H. Veďme spojnici GH.",
+          "cs_mod": "Prodloužme stranu DE až do průsečíku H s půlkružnicí BHF a spojme body G a H poloměrem GH."
+        },
+        {
+          "step": 4,
+          "part": "proof",
+          "op_label": "Důkaz · Aplikace II.5 a Pythagorovy věty I.47 ⇒ EH² = BE · ED",
+          "claim": "BE · EF + EG² = GF² (II.5) = GH² = HE² + EG² (I.47) ⇒ EH² = BE · EF = BD!",
+          "focus": [
+            "tri:BD",
+            "tri:EH"
+          ],
+          "grc": "ἐπεὶ οὖν εὐθεῖα ἡ ΒΖ τέτμηται εἰς μὲν ἴσα κατὰ τὸ Η, εἰς δὲ ἄνισα κατὰ τὸ Ε, τὸ ἄρα ὑπὸ τῶν ΒΕ, ΕΖ περιεχόμενον ὀρθογώνιον μετὰ τοῦ ἀπὸ τῆς ΕΗ τετραγώνου ἴσον ἐστὶ τῷ ἀπὸ τῆς ΗΖ τετραγώνῳ. ἴση δὲ ἡ ΗΖ τῇ ΗΘ· τὸ ἄρα ὑπὸ τῶν ΒΕ, ΕΖ μετὰ τοῦ ἀπὸ τῆς ΗΕ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΗΘ. τῷ δὲ ἀπὸ τῆς ΗΘ ἴσα ἐστὶ τὰ ἀπὸ τῶν ΘΕ, ΕΗ τετράγωνα· τὸ ἄρα ὑπὸ τῶν ΒΕ, ΕΖ μετὰ τοῦ ἀπὸ τῆς ΗΕ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΘΕ, ΕΗ τετραγώνοις. κοινὸν ἀφῃρήσθω τὸ ἀπὸ τῆς ΗΕ τετράγωνον· λοιπὸν ἄρα τὸ ὑπὸ τῶν ΒΕ, ΕΖ περιεχόμενον ὀρθογώνιον ἴσον ἐστὶ τῷ ἀπὸ τῆς ΕΘ τετραγώνῳ. ἀλλὰ τὸ ὑπὸ τῶν ΒΕ, ΕΖ τὸ ΒΔ ἐστίν· ἴση γὰρ ἡ ΕΖ τῇ ΕΔ· τὸ ἄρα ΒΔ παραλληλόγραμμον ἴσον ἐστὶ τῷ ἀπὸ τῆς ΘΕ τετραγώνῳ.",
+          "grc_lat": "epei oun eutheia hē BZ tetmētai eis men isa kata to Ē, eis de anisa kata to E, to ara hypo tōn BE, EZ periechomenon orthogōnion meta tou apo tēs EĒ tetragōnou ison esti tōi apo tēs ĒZ tetragōnōi. isē de hē ĒZ tēi ĒTH; to ara hypo tōn BE, EZ meta tou apo tēs ĒE ison esti tōi apo tēs ĒTH. tōi de apo tēs ĒTH isa esti ta apo tōn THE, EĒ tetragōna; to ara hypo tōn BE, EZ meta tou apo tēs ĒE ison esti tois apo tōn THE, EĒ tetragōnois. koinon aphēirēsthō to apo tēs ĒE tetragōnon; loipon ara to hypo tōn BE, EZ periechomenon orthogōnion ison esti tōi apo tēs ETH tetragōnōi. alla to hypo tōn BE, EZ to BD estin; isē gar hē EZ tēi ED; to ara BD parallēlogrammon ison esti tōi apo tēs THE tetragōnōi.",
+          "en": "Since BF is cut equally at G and unequally at E, BE·EF + EG² = GF² [II. 5] = GH² = HE² + EG² [I. 47]. Subtracting GE² gives BE·EF = EH². Since EF = ED, BD = EH².",
+          "cs": "Ježto tedy BF rozdělena v G na díly stejné a v E na nestejné, tedy BE × EF + EG² = GF² (II. V.) = GH² = HE² + EG² (I. XLVII.). Odečtěme společný GE²; tedy BE × EF = EH². Avšak BE × EF = BD, tedy BD = HE².",
+          "cs_mod": "Podle II.5 platí BE · EF + EG² = GF² = GH²; a podle I.47 v pravoúhlém △HEG platí GH² = HE² + EG². Odečtením společného EG² získáme BE · EF = EH², a protože EF = ED, má čtverec nad EH stejný obsah jako obdélník BD (= mnohoúhelník A)."
+        },
+        {
+          "step": 5,
+          "part": "conclusion",
+          "op_label": "Závěr (Symperasma) · Čtverec nad EH = mnohoúhelník A",
+          "claim": "Sestrojený čtverec nad EH má přesně stejný obsah jako daný mnohoúhelník A (Q.E.F.).",
+          "focus": [
+            "tri:BD",
+            "tri:EH"
+          ],
+          "grc": "τῷ ἄρα δοθέντι εὐθυγράμμῳ τῷ Α ἴσον τετράγωνον συνέσταται τὸ ἀπὸ τῆς ΕΘ ἀναγραφησόμενον· ὅπερ ἔδει ποιῆσαι.",
+          "grc_lat": "tōi ara dothenti euthygrammōi tōi A ison tetragōnon synestatai to apo tēs ETH anagraphēsomenon; hoper edei poiēsai.",
+          "en": "Therefore a square, namely that which can be described on EH, has been constructed equal to the given rectilineal figure A. Q. E. F.",
+          "cs": "Tedy danému útvaru přímkovému A rovný čtverec, jenž bude narýsován z EH, jest sestrojen; což právě bylo vykonati.",
+          "cs_mod": "K danému mnohoúhelníku A byl tedy sestrojen čtverec nad stranou EH o stejném obsahu (Q.E.F.)."
+        }
+      ],
+      "raw_servit_refined": "Sestrojíme čtverec rovný danému útvaru přímkovému.\n\nDaným útvarem přímkovým (čtyřúhelníkem) budiž 4; má se tedy sestrojiti čtverec útvaru přímkovému A rovný.\n\nNuže budiž sestrojen útvaru přímkovému A rovný obdélník BD. Jest-li ovšem ∠BHF = ∠ED, byl by úkol vykonán; neboť sestrojen jest\n\n8\n\nČtverec BD rovný útvaru přímkovému A; pakli ne, jest BE nebo ED větší. Buď větší BZ a prodloužena buď do F, a buď ED — EF, a rozděleno.\n\npolme BF v G a ze středu G narýsujme poloměrem GB nebo GF polokruh BAF a prodlužme DE do H. Vedeďme spojnici GH. Ježto tedy přímka BF rozdělena v G na díly stejné, na nestejné pak v E, tedy BE = EF + EG = GF (I. v.). GF však — -| GH ; tedy BE + EF + GE = GH?. Tomu\n\na Y však se rovnají čtverce HE a EG? Tedy\n\nKo p | pravoúhelník BEx EF+GE*= HE*+4 B G -p EG*. Odečtěme společný GE*; tedy zbývající pravoúhelník BE x EF = EH?*.\n\nc D Avšak BE»>w EF = BD, neboť EF — ED,\n\ntedy BD = HE?*. BD však jest rovno útvaru.\n\npřímkovému A. Tedy též útvar přímkový A rovná se čtverci, jenž bude narýsován z EH.\n\nTedy danému útvaru přímkovému A rovný čtverec jest sestrojen.\n\njenž bude narýsován z ∡H; což právě bylo vykonáno.\n\nB\n\nNN.\n\n9. 10.",
+      "negative_conditions": [
+        "Pokud již obdélník BD splňuje BE = ED, konstrukce půlkružnice není nutná (E splývá se středem G).",
+        "Průsečík H polopřímky DE s půlkružnicí BHF existuje, protože E leží striktně uvnitř průměru BF (EG < GF = GH)."
+      ],
+      "dependencies": {
+        "explicit": [
+          "I.3",
+          "I.10",
+          "I.45 (přeměna mnohoúhelníku na obdélník)",
+          "I.47 (Pythagorova věta)",
+          "II.5"
+        ],
+        "hidden_or_axiomatic": [
+          "Geometrická konstrukce geometrického průměru EH = √(BE · ED), tedy Eukleidova věta o výšce v půlkružnici."
+        ]
+      },
+      "footnotes": [
+        {
+          "id": "fn_II.14_1",
+          "step": 0,
+          "source": "Kvadratura mnohoúhelníku",
+          "text": "Vyvrcholení Knihy II: každý mnohoúhelník lze pomocí pravítka a kružítka převést na čtverec téhož obsahu (konstrukcí geometrického průměru x = √(ab)). Odtud pramenila antická otázka kvadratury kruhu."
+        }
+      ]
+    }
+  ],
+  "foundations": {
+    "definitions": [
+      {
+        "id": "II.Def.1",
+        "number": 1,
+        "grc": "πᾶν παραλληλόγραμμον ὀρθογώνιον περιέχεσθαι λέγεται ὑπὸ δύο τῶν τὴν ὀρθὴν γωνίαν περιεχουσῶν εὐθειῶν.",
+        "grc_lat": "pan parallēlogrammon orthogōnion periechesthai legetai hypo dyo tōn tēn orthēn gōnian periechousōn eutheiōn.",
+        "en": "Any rectangular parallelogram is said to be contained by the two straight lines containing the right angle.",
+        "cs": "O každém pravoúhlém rovnoběžníku se říká, že jest sevřen dvěma přímkami pravý úhel svírajícími.",
+        "cs_mod": "O každém obdélníku říkáme, že je určen (sevřen) dvěma stranami, které svírají pravý úhel.",
+        "short_id": "II.Def.1"
+      },
+      {
+        "id": "II.Def.2",
+        "number": 2,
+        "grc": "παντὸς δὲ παραλληλογράμμου χωρίου τῶν περὶ τὴν διάμετρον αὐτοῦ παραλληλογράμμων ἓν ὁποιονοῦν σὺν τοῖς δυσὶ παραπληρώμασι γνώμων καλείσθω.",
+        "grc_lat": "pantos de parallēlogrammou chōriou tōn peri tēn diametron autou parallēlogrammōn hen hopoionoun syn tois dysi paraplērōmasi gnōmōn kaleisthō.",
+        "en": "And in any parallelogrammic area let any one whatever of the parallelograms about its diameter with the two complements be called a gnomon.",
+        "cs": "V každém pak útvaru rovnoběžníkovém každý z rovnoběžníků při úhlopříčce s oběma doplňky slove soudélník (gnómon).",
+        "cs_mod": "V každém rovnoběžníku nazýváme kterýkoli ze dvou rovnoběžníků ležících podél úhlopříčky spolu s oběma doplňky gnómonem.",
+        "short_id": "II.Def.2"
+      }
+    ],
+    "postulates": [],
+    "common_notions": []
+  }
+}
