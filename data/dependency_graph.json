@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_nodes": 76,
-    "total_edges": 258,
+    "total_edges": 257,
     "max_layer": 22
   },
   "nodes": [
@@ -843,7 +843,19 @@
       "title_en": "If a straight line be cut into equal and unequal segments, the squares on the unequal segments of the whole are double of the square on the half and of the square on the straight line between the points of section.",
       "layer": 20,
       "in_degree": 9,
-      "out_degree": 1
+      "out_degree": 0
+    },
+    {
+      "id": "II.10",
+      "short_id": "II.10",
+      "book": 2,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má součet čtverce nad celou prodlouženou úsečkou a čtverce nad připojenou úsečkou dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou složenou z poloviny a připojené úsečky.",
+      "title_en": "If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.",
+      "layer": 20,
+      "in_degree": 12,
+      "out_degree": 0
     },
     {
       "id": "II.11",
@@ -892,18 +904,6 @@
       "layer": 21,
       "in_degree": 9,
       "out_degree": 1
-    },
-    {
-      "id": "II.10",
-      "short_id": "II.10",
-      "book": 2,
-      "number": 10,
-      "kind": "theorem",
-      "title_cs": "Je-li úsečka rozdělena v polovině a prodloužena v přímém směru o další úsečku, má součet čtverce nad celou prodlouženou úsečkou a čtverce nad připojenou úsečkou dvojnásobný obsah oproti součtu čtverce nad polovinou a čtverce nad úsečkou složenou z poloviny a připojené úsečky.",
-      "title_en": "If a straight line be bisected, and a straight line be added to it in a straight line, the square on the whole with the added straight line and the square on the added straight line both together are double of the square on the half and of the square described on the straight line made up of the half and the added straight line as on one straight line.",
-      "layer": 21,
-      "in_degree": 13,
-      "out_degree": 0
     },
     {
       "id": "II.14",
@@ -1881,10 +1881,6 @@
     },
     {
       "from": "I.Post.5",
-      "to": "II.10"
-    },
-    {
-      "from": "II.9",
       "to": "II.10"
     },
     {
