@@ -1118,7 +1118,31 @@
     col.querySelectorAll('.geom-token').forEach(tok => {
       tok.addEventListener('mouseenter', () => { state.hoveredGeom = tok.dataset.geom; applyHighlights(); });
       tok.addEventListener('mouseleave', () => { state.hoveredGeom = null; applyHighlights(); });
-      tok.addEventListener('click', (e) => { e.stopPropagation(); state.lockedGeom = state.lockedGeom === tok.dataset.geom ? null : tok.dataset.geom; applyHighlights(); });
+      tok.addEventListener('click', (e) => {
+        e.stopPropagation();
+        stopPlayback();
+        const gid = tok.dataset.geom;
+        const card = tok.closest('.segment-card');
+        const cardStep = card ? Number(card.dataset.step) : null;
+        // Move visualization to the step containing this shape (or the clicked card's step!)
+        const scene = state.currentScene;
+        let targetStep = cardStep;
+        if (scene) {
+          const allEls = [...(scene.points || []), ...(scene.segments || []), ...(scene.circles || []), ...(scene.angles || []), ...(scene.polygons || [])];
+          const match = allEls.find(el => el.id === gid || (el.aliases && el.aliases.some(a => a === gid || 'angle:' + a === gid)));
+          if (match) {
+            const visibleAtCard = cardStep !== null && match.step <= cardStep && (match.untilStep === undefined || cardStep <= match.untilStep);
+            if (!visibleAtCard) targetStep = match.step;
+          }
+        }
+        state.lockedGeom = gid;
+        if (targetStep !== null && targetStep !== state.step) {
+          state.step = targetStep;
+          renderAll();
+        } else {
+          applyHighlights();
+        }
+      });
     });
   }
 
