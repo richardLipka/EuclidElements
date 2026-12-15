@@ -11,7 +11,8 @@
 </head>
 <body>
   <div class="app-viewport">
-    <!-- FIXED TOP HEADER -->
+    <!-- STICKY TOP BLOCK: HEADER + 2-ROW NAVIGATION NEVER MOVE -->
+    <div class="sticky-top">
     <header class="topbar">
       <div class="brand">
         <h1 id="app-title">Eukleidovy Základy</h1>
@@ -57,8 +58,9 @@
         <button class="carousel-arrow" id="carousel-right" aria-label="Scroll right">›</button>
       </div>
     </nav>
+    </div>
 
-    <!-- MAIN WORKSPACE: AIRY FRAMELESS 2-COLUMN (MORE SPACE FOR TEXT, COMPACT FIXED RIGHT CANVAS) -->
+    <!-- MAIN WORKSPACE: SINGLE PAGE SCROLLBAR ON RIGHT, STICKY CANVAS, FOOTER AT NATURAL BOTTOM -->
     <main class="workspace">
       <section class="text-column" id="text-column"></section>
 
@@ -99,9 +101,9 @@
         <div class="canvas-controls" id="canvas-controls">
           <div class="step-controls" id="step-controls-left">
             <button class="btn" id="btn-prev">◀ Zpět</button>
-            <button class="btn" id="btn-play">▶ Přehrát</button>
-            <span id="step-indicator" style="min-width:64px;text-align:center;font-weight:600;color:var(--blue)">0 / 0</span>
+            <span id="step-indicator" style="min-width:58px;text-align:center;font-weight:600;color:var(--blue)">0 / 0</span>
             <button class="btn primary" id="btn-next">Další ▶</button>
+            <button class="btn" id="btn-play">▶ Přehrát</button>
             <button class="btn" id="btn-all">Vše</button>
           </div>
           <div class="step-controls">
@@ -118,16 +120,16 @@
       </aside>
     </main>
 
-    <!-- FIXED COMPACT FOOTER -->
+    <!-- NATURAL BOTTOM FOOTER (visible after scrolling the text, with official KIV & FAV logos) -->
     <footer class="app-footer">
       <div class="footer-left">
         <a href="https://www.kiv.zcu.cz/cs/lide/lipka/" target="_blank" rel="noopener" id="footer-author">Richard Lipka</a>
         <span class="footer-sep">·</span>
-        <a class="inst-badge" href="https://www.kiv.zcu.cz" target="_blank" rel="noopener" title="Katedra informatiky a výpočetní techniky, FAV ZČU">
-          <svg width="40" height="18" viewBox="0 0 40 18" aria-hidden="true"><rect width="40" height="18" rx="3" fill="#1B4F8C"/><text x="20" y="13" text-anchor="middle" fill="#FDFBF4" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">KIV</text></svg>
+        <a class="inst-logo-link" href="https://www.kiv.zcu.cz" target="_blank" rel="noopener" title="Katedra informatiky a výpočetní techniky, FAV ZČU">
+          <img src="assets/logo_kiv.svg" alt="KIV ZČU" class="inst-logo" />
         </a>
-        <a class="inst-badge" href="https://fav.zcu.cz" target="_blank" rel="noopener" title="Fakulta aplikovaných věd, Západočeská univerzita v Plzni">
-          <svg width="42" height="18" viewBox="0 0 42 18" aria-hidden="true"><rect width="42" height="18" rx="3" fill="#B06A12"/><text x="21" y="13" text-anchor="middle" fill="#FDFBF4" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">FAV</text></svg>
+        <a class="inst-logo-link" href="https://fav.zcu.cz" target="_blank" rel="noopener" title="Fakulta aplikovaných věd, Západočeská univerzita v Plzni">
+          <img src="assets/logo_fav.svg" alt="FAV ZČU" class="inst-logo" />
         </a>
       </div>
       <div class="footer-right">

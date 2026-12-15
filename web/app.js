@@ -445,7 +445,7 @@
     state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
     if (window.location.hash !== '#' + targetId) history.replaceState(null, '', '#' + targetId);
     renderAll();
-    document.getElementById('text-column').scrollTop = 0;
+    window.scrollTo({ top: 0, behavior: 'instant' });
     if (targetStep !== null) scrollToActiveSegment();
     return true;
   }
@@ -523,7 +523,7 @@
           }
         }
         renderAll();
-        document.getElementById('text-column').scrollTop = 0;
+        window.scrollTo({ top: 0, behavior: 'instant' });
       };
       secRow.appendChild(sb);
     });
@@ -546,7 +546,7 @@
           else if (ch.id === 'defs1') state.selectedFoundId = 'I.Def.15';
           else if (ch.id === 'defs2') state.selectedFoundId = 'II.Def.2';
           renderAll();
-          document.getElementById('text-column').scrollTop = 0;
+          window.scrollTo({ top: 0, behavior: 'instant' });
         };
         car.appendChild(b);
       });
@@ -565,7 +565,7 @@
           state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
           history.replaceState(null, '', '#' + p.id);
           renderAll();
-          document.getElementById('text-column').scrollTop = 0;
+          window.scrollTo({ top: 0, behavior: 'instant' });
         };
         car.appendChild(b);
       });
@@ -1351,7 +1351,7 @@
     state.step = state.bookNum === 0 ? 0 : maxStep(getProp());
     state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
     renderAll();
-    document.getElementById('text-column').scrollTop = 0;
+    window.scrollTo({ top: 0, behavior: 'instant' });
   });
 
   document.getElementById('search-form').addEventListener('submit', (e) => {
@@ -1363,7 +1363,7 @@
     state.searchQuery = q;
     state.searchPreviewId = null;
     renderAll();
-    document.getElementById('text-column').scrollTop = 0;
+    window.scrollTo({ top: 0, behavior: 'instant' });
   });
 
   document.getElementById('carousel-left').onclick = () => { document.getElementById('chapter-carousel').scrollBy({ left: -280, behavior: 'smooth' }); };
