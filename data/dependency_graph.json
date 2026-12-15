@@ -1,8 +1,8 @@
 {
   "meta": {
-    "total_nodes": 76,
-    "total_edges": 257,
-    "max_layer": 22
+    "total_nodes": 113,
+    "total_edges": 412,
+    "max_layer": 23
   },
   "nodes": [
     {
@@ -15,7 +15,7 @@
       "title_en": "Things which are equal to the same thing are also equal to one another.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 15
+      "out_degree": 17
     },
     {
       "id": "I.Post.1",
@@ -63,7 +63,7 @@
       "title_en": "If equals be subtracted from equals, the remainders are equal.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 5
+      "out_degree": 8
     },
     {
       "id": "I.Post.3",
@@ -75,7 +75,7 @@
       "title_en": "To describe a circle with any centre and distance.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 5
+      "out_degree": 6
     },
     {
       "id": "I.4",
@@ -87,7 +87,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 11
+      "out_degree": 19
     },
     {
       "id": "I.Post.4",
@@ -147,7 +147,7 @@
       "title_en": "When a straight line set up on a straight line makes the adjacent angles equal to one another, each of the equal angles is right, and the straight line standing on the other is called a perpendicular to that on which it stands.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 3
+      "out_degree": 7
     },
     {
       "id": "I.Def.15",
@@ -159,7 +159,7 @@
       "title_en": "A circle is a plane figure contained by one line such that all the straight lines falling upon it from one point among those lying within the figure are equal to one another;",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "I.Def.22",
@@ -219,7 +219,7 @@
       "title_en": "Given two unequal straight lines, to cut off from the greater a straight line equal to the less.",
       "layer": 3,
       "in_degree": 5,
-      "out_degree": 17
+      "out_degree": 18
     },
     {
       "id": "I.5",
@@ -231,7 +231,7 @@
       "title_en": "In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.",
       "layer": 4,
       "in_degree": 4,
-      "out_degree": 8
+      "out_degree": 13
     },
     {
       "id": "I.6",
@@ -243,7 +243,7 @@
       "title_en": "If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.",
       "layer": 4,
       "in_degree": 3,
-      "out_degree": 3
+      "out_degree": 4
     },
     {
       "id": "I.7",
@@ -267,7 +267,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.",
       "layer": 6,
       "in_degree": 1,
-      "out_degree": 5
+      "out_degree": 10
     },
     {
       "id": "I.9",
@@ -291,7 +291,7 @@
       "title_en": "To draw a straight line at right angles to a given straight line from a given point on it.",
       "layer": 7,
       "in_degree": 4,
-      "out_degree": 6
+      "out_degree": 14
     },
     {
       "id": "I.10",
@@ -303,7 +303,7 @@
       "title_en": "To bisect a given finite straight line.",
       "layer": 8,
       "in_degree": 3,
-      "out_degree": 5
+      "out_degree": 12
     },
     {
       "id": "I.13",
@@ -315,7 +315,7 @@
       "title_en": "If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.",
       "layer": 8,
       "in_degree": 4,
-      "out_degree": 6
+      "out_degree": 7
     },
     {
       "id": "I.12",
@@ -327,7 +327,7 @@
       "title_en": "To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.",
       "layer": 9,
       "in_degree": 6,
-      "out_degree": 2
+      "out_degree": 8
     },
     {
       "id": "I.14",
@@ -351,7 +351,19 @@
       "title_en": "If two straight lines cut one another, they make the vertical angles equal to one another.",
       "layer": 9,
       "in_degree": 4,
-      "out_degree": 5
+      "out_degree": 7
+    },
+    {
+      "id": "III.1",
+      "short_id": "III.1",
+      "book": 3,
+      "number": 1,
+      "kind": "construction",
+      "title_cs": "Nalézt střed dané kružnice.",
+      "title_en": "To find the centre of a given circle.",
+      "layer": 9,
+      "in_degree": 4,
+      "out_degree": 17
     },
     {
       "id": "I.16",
@@ -363,7 +375,7 @@
       "title_en": "In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.",
       "layer": 10,
       "in_degree": 7,
-      "out_degree": 5
+      "out_degree": 7
     },
     {
       "id": "I.29",
@@ -378,6 +390,30 @@
       "out_degree": 11
     },
     {
+      "id": "III.5",
+      "short_id": "III.5",
+      "book": 3,
+      "number": 5,
+      "kind": "theorem",
+      "title_cs": "Protínají-li se dvě kružnice, nemají společný střed.",
+      "title_en": "If two circles cut one another, they will not have the same centre.",
+      "layer": 10,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "III.9",
+      "short_id": "III.9",
+      "book": 3,
+      "number": 9,
+      "kind": "theorem",
+      "title_cs": "Vedou-li z vnitřního bodu kružnice více než dvě stejně dlouhé úsečky ke kružnici, je tento bod středem.",
+      "title_en": "If a point be taken within a circle, and more than two equal straight lines fall from the point on the circle, the point taken is the centre of the circle.",
+      "layer": 10,
+      "in_degree": 4,
+      "out_degree": 2
+    },
+    {
       "id": "I.17",
       "short_id": "I.17",
       "book": 1,
@@ -387,7 +423,7 @@
       "title_en": "In any triangle two angles taken together in any manner are less than two right angles.",
       "layer": 11,
       "in_degree": 3,
-      "out_degree": 0
+      "out_degree": 3
     },
     {
       "id": "I.18",
@@ -411,7 +447,7 @@
       "title_en": "If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.",
       "layer": 11,
       "in_degree": 4,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "I.27",
@@ -426,6 +462,18 @@
       "out_degree": 4
     },
     {
+      "id": "III.10",
+      "short_id": "III.10",
+      "book": 3,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Kružnice neprotíná kružnici ve více než dvou bodech.",
+      "title_en": "A circle does not cut a circle at more points than two.",
+      "layer": 11,
+      "in_degree": 4,
+      "out_degree": 2
+    },
+    {
       "id": "I.19",
       "short_id": "I.19",
       "book": 1,
@@ -435,7 +483,7 @@
       "title_en": "In any triangle the greater angle is subtended by the greater side.",
       "layer": 12,
       "in_degree": 2,
-      "out_degree": 2
+      "out_degree": 5
     },
     {
       "id": "I.28",
@@ -486,6 +534,18 @@
       "out_degree": 12
     },
     {
+      "id": "III.3",
+      "short_id": "III.3",
+      "book": 3,
+      "number": 3,
+      "kind": "theorem",
+      "title_cs": "Půlí-li přímka procházející středem tětivu neprocházející středem, je na ni kolmá; a naopak.",
+      "title_en": "If in a circle a straight line through the centre bisect a straight line not through the centre, it also cuts it at right angles; and if it cut it at right angles, it also bisects it.",
+      "layer": 12,
+      "in_degree": 5,
+      "out_degree": 7
+    },
+    {
       "id": "I.20",
       "short_id": "I.20",
       "book": 1,
@@ -495,7 +555,7 @@
       "title_en": "In any triangle two sides taken together in any manner are greater than the remaining one.",
       "layer": 13,
       "in_degree": 5,
-      "out_degree": 2
+      "out_degree": 7
     },
     {
       "id": "I.35",
@@ -522,6 +582,42 @@
       "out_degree": 6
     },
     {
+      "id": "III.2",
+      "short_id": "III.2",
+      "book": 3,
+      "number": 2,
+      "kind": "theorem",
+      "title_cs": "Vezmou-li se na obvodu kružnice dva libovolné body, padne jejich spojnice dovnitř kružnice.",
+      "title_en": "If on the circumference of a circle two points be taken at random, the straight line joining the points will fall within the circle.",
+      "layer": 13,
+      "in_degree": 4,
+      "out_degree": 3
+    },
+    {
+      "id": "III.4",
+      "short_id": "III.4",
+      "book": 3,
+      "number": 4,
+      "kind": "theorem",
+      "title_cs": "Protínají-li se v kružnici dvě tětivy neprocházející středem, nemohou se navzájem půlit.",
+      "title_en": "If in a circle two straight lines cut one another which are not through the centre, they do not bisect one another.",
+      "layer": 13,
+      "in_degree": 2,
+      "out_degree": 1
+    },
+    {
+      "id": "III.6",
+      "short_id": "III.6",
+      "book": 3,
+      "number": 6,
+      "kind": "theorem",
+      "title_cs": "Dotýkají-li se dvě kružnice, nemají společný střed.",
+      "title_en": "If two circles touch one another, they will not have the same centre.",
+      "layer": 13,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
       "id": "I.21",
       "short_id": "I.21",
       "book": 1,
@@ -531,7 +627,7 @@
       "title_en": "If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.",
       "layer": 14,
       "in_degree": 3,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "I.22",
@@ -558,6 +654,54 @@
       "out_degree": 4
     },
     {
+      "id": "III.11",
+      "short_id": "III.11",
+      "book": 3,
+      "number": 11,
+      "kind": "theorem",
+      "title_cs": "Dotýkají-li se dvě kružnice zevnitř, prochází prodloužená spojnice jejich středů bodem dotyku.",
+      "title_en": "If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.",
+      "layer": 14,
+      "in_degree": 3,
+      "out_degree": 4
+    },
+    {
+      "id": "III.12",
+      "short_id": "III.12",
+      "book": 3,
+      "number": 12,
+      "kind": "theorem",
+      "title_cs": "Dotýkají-li se dvě kružnice zvenčí, prochází spojnice jejich středů bodem dotyku.",
+      "title_en": "If two circles touch one another externally, the straight line joining their centres will pass through the point of contact.",
+      "layer": 14,
+      "in_degree": 2,
+      "out_degree": 0
+    },
+    {
+      "id": "III.16",
+      "short_id": "III.16",
+      "book": 3,
+      "number": 16,
+      "kind": "theorem",
+      "title_cs": "Kolmice vztyčená na konci průměru padne celá mimo kružnici; mezi ni a oblouk nevložíš žádnou jinou přímku a rohovinový úhel je menší než jakýkoli ostrý úhel.",
+      "title_en": "The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle, and into the space between the straight line and the circumference another straight line cannot be interposed; further the angle of the semicircle is greater, and the remaining angle less, than any acute rectilineal angle.",
+      "layer": 14,
+      "in_degree": 5,
+      "out_degree": 4
+    },
+    {
+      "id": "III.18",
+      "short_id": "III.18",
+      "book": 3,
+      "number": 18,
+      "kind": "theorem",
+      "title_cs": "Dotýká-li se přímka kružnice, je poloměr do bodu dotyku kolmý na tuto tečnu.",
+      "title_en": "If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.",
+      "layer": 14,
+      "in_degree": 5,
+      "out_degree": 3
+    },
+    {
       "id": "I.23",
       "short_id": "I.23",
       "book": 1,
@@ -567,7 +711,55 @@
       "title_en": "On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.",
       "layer": 15,
       "in_degree": 2,
-      "out_degree": 3
+      "out_degree": 9
+    },
+    {
+      "id": "III.13",
+      "short_id": "III.13",
+      "book": 3,
+      "number": 13,
+      "kind": "theorem",
+      "title_cs": "Kružnice se nedotýká kružnice ve více než jednom bodě, ať se dotýká zevnitř, nebo zvenčí.",
+      "title_en": "A circle does not touch a circle at more points than one, whether it touch it internally or externally.",
+      "layer": 15,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "III.17",
+      "short_id": "III.17",
+      "book": 3,
+      "number": 17,
+      "kind": "construction",
+      "title_cs": "Z daného vnějšího bodu sestrojit tečnu k dané kružnici.",
+      "title_en": "From a given point to draw a straight line touching a given circle.",
+      "layer": 15,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
+      "id": "III.19",
+      "short_id": "III.19",
+      "book": 3,
+      "number": 19,
+      "kind": "theorem",
+      "title_cs": "Dotýká-li se přímka kružnice, prochází kolmice vztyčená v bodě dotyku středem kružnice.",
+      "title_en": "If a straight line touch a circle, and from the point of contact a straight line be drawn at right angles to the tangent, the centre of the circle will be on the straight line so drawn.",
+      "layer": 15,
+      "in_degree": 1,
+      "out_degree": 1
+    },
+    {
+      "id": "III.23",
+      "short_id": "III.23",
+      "book": 3,
+      "number": 23,
+      "kind": "theorem",
+      "title_cs": "Na téže úsečce a na téže straně nelze sestrojit dvě podobné a neshodné kruhové úseče.",
+      "title_en": "On the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.",
+      "layer": 15,
+      "in_degree": 3,
+      "out_degree": 1
     },
     {
       "id": "I.24",
@@ -579,7 +771,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also have the base greater than the base.",
       "layer": 16,
       "in_degree": 5,
-      "out_degree": 1
+      "out_degree": 4
     },
     {
       "id": "I.31",
@@ -592,6 +784,30 @@
       "layer": 16,
       "in_degree": 2,
       "out_degree": 17
+    },
+    {
+      "id": "III.24",
+      "short_id": "III.24",
+      "book": 3,
+      "number": 24,
+      "kind": "theorem",
+      "title_cs": "Podobné kruhové úseče nad shodnými úsečkami jsou si navzájem rovny.",
+      "title_en": "Similar segments of circles on equal straight lines are equal to one another.",
+      "layer": 16,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "III.25",
+      "short_id": "III.25",
+      "book": 3,
+      "number": 25,
+      "kind": "construction",
+      "title_cs": "K dané kruhové úseči doplnit celou kružnici, jejíž je tato úseč částí.",
+      "title_en": "Given a segment of a circle, to describe the complete circle of which it is a segment.",
+      "layer": 16,
+      "in_degree": 6,
+      "out_degree": 0
     },
     {
       "id": "I.25",
@@ -615,7 +831,7 @@
       "title_en": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.",
       "layer": 17,
       "in_degree": 4,
-      "out_degree": 2
+      "out_degree": 6
     },
     {
       "id": "I.37",
@@ -664,6 +880,42 @@
       "layer": 17,
       "in_degree": 4,
       "out_degree": 0
+    },
+    {
+      "id": "III.7",
+      "short_id": "III.7",
+      "book": 3,
+      "number": 7,
+      "kind": "theorem",
+      "title_cs": "Z vnitřního bodu na průměru (různého od středu) je nejdelší úsečka procházející středem, nejkratší zbývající část průměru a délka monotónně klesá.",
+      "title_en": "If on the diameter of a circle a point be taken which is not the centre of the circle, and from the point straight lines fall upon the circle, that will be greatest on which the centre is, the remainder of the same diameter will be least, and of the rest the nearer to the straight line through the centre is always greater than the more remote, and only two equal straight lines will fall from the point on the circle, one on each side of the least straight line.",
+      "layer": 17,
+      "in_degree": 4,
+      "out_degree": 1
+    },
+    {
+      "id": "III.8",
+      "short_id": "III.8",
+      "book": 3,
+      "number": 8,
+      "kind": "theorem",
+      "title_cs": "Z vnějšího bodu kružnice je nejdelší sečna procházející středem, nejkratší vnější část téže přímky a délky monotónně klesají/rostou.",
+      "title_en": "If a point be taken outside a circle and from the point straight lines be drawn through to the circle, one of which is through the centre and the others are drawn at random, then, of the straight lines which fall on the concave circumference, that through the centre is greatest, while of the rest the nearer to that through the centre is always greater than the more remote, but, of the straight lines falling on the convex circumference, that between the point and the diameter is least, while of the rest the nearer to the least is always less than the more remote, and only two equal straight lines will fall on the circle from the point, one on each side of the least.",
+      "layer": 17,
+      "in_degree": 6,
+      "out_degree": 1
+    },
+    {
+      "id": "III.26",
+      "short_id": "III.26",
+      "book": 3,
+      "number": 26,
+      "kind": "theorem",
+      "title_cs": "Ve shodných kružnicích stojí shodné úhly (středové i obvodové) na shodných obloucích.",
+      "title_en": "In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.",
+      "layer": 17,
+      "in_degree": 4,
+      "out_degree": 2
     },
     {
       "id": "I.39",
@@ -738,6 +990,30 @@
       "out_degree": 5
     },
     {
+      "id": "III.20",
+      "short_id": "III.20",
+      "book": 3,
+      "number": 20,
+      "kind": "theorem",
+      "title_cs": "Středový úhel v kružnici je dvakrát větší než obvodový úhel stojící na témže oblouku.",
+      "title_en": "In a circle the angle at the centre is double of the angle at the circumference, when the angles have the same circumference as base.",
+      "layer": 18,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "III.28",
+      "short_id": "III.28",
+      "book": 3,
+      "number": 28,
+      "kind": "theorem",
+      "title_cs": "Ve shodných kružnicích vytínají shodné tětivy shodné oblouky (větší s větším, menší s menším).",
+      "title_en": "In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater and the less to the less.",
+      "layer": 18,
+      "in_degree": 4,
+      "out_degree": 1
+    },
+    {
       "id": "I.42",
       "short_id": "I.42",
       "book": 1,
@@ -759,7 +1035,7 @@
       "title_en": "In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.",
       "layer": 19,
       "in_degree": 6,
-      "out_degree": 7
+      "out_degree": 10
     },
     {
       "id": "II.5",
@@ -771,7 +1047,7 @@
       "title_en": "If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.",
       "layer": 19,
       "in_degree": 5,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "II.6",
@@ -783,7 +1059,7 @@
       "title_en": "If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.",
       "layer": 19,
       "in_degree": 5,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "II.7",
@@ -805,6 +1081,42 @@
       "kind": "theorem",
       "title_cs": "Je-li úsečka libovolně rozdělena na dvě části, má čtyřnásobek obdélníku z celé úsečky a jedné z částí spolu se čtvercem nad zbývající částí stejný obsah jako čtverec nad úsečkou složenou z celé úsečky a vybrané části.",
       "title_en": "If a straight line be cut at random, four times the rectangle contained by the whole and one of the segments together with the square on the remaining segment is equal to the square described on the whole and the aforesaid segment as on one straight line.",
+      "layer": 19,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "III.21",
+      "short_id": "III.21",
+      "book": 3,
+      "number": 21,
+      "kind": "theorem",
+      "title_cs": "Obvodové úhly v téže kruhové úseči jsou si navzájem rovny.",
+      "title_en": "In a circle the angles in the same segment are equal to one another.",
+      "layer": 19,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "III.27",
+      "short_id": "III.27",
+      "book": 3,
+      "number": 27,
+      "kind": "theorem",
+      "title_cs": "Ve shodných kružnicích jsou úhly stojící na shodných obloucích shodné (středové i obvodové).",
+      "title_en": "In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.",
+      "layer": 19,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "III.30",
+      "short_id": "III.30",
+      "book": 3,
+      "number": 30,
+      "kind": "construction",
+      "title_cs": "Rozpůlit daný kruhový oblouk.",
+      "title_en": "To bisect a given circumference.",
       "layer": 19,
       "in_degree": 4,
       "out_degree": 0
@@ -894,6 +1206,66 @@
       "out_degree": 0
     },
     {
+      "id": "III.14",
+      "short_id": "III.14",
+      "book": 3,
+      "number": 14,
+      "kind": "theorem",
+      "title_cs": "V kružnici jsou shodné tětivy stejně vzdáleny od středu; a tětivy stejně vzdálené od středu jsou shodné.",
+      "title_en": "In a circle equal straight lines are equally distant from the centre, and those which are equally distant from the centre are equal to one another.",
+      "layer": 20,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
+      "id": "III.22",
+      "short_id": "III.22",
+      "book": 3,
+      "number": 22,
+      "kind": "theorem",
+      "title_cs": "Součet protějších úhlů čtyřúhelníku vepsaného do kružnice se rovná dvěma pravým úhlům.",
+      "title_en": "The opposite angles of quadrilaterals in circles are equal to two right angles.",
+      "layer": 20,
+      "in_degree": 2,
+      "out_degree": 2
+    },
+    {
+      "id": "III.29",
+      "short_id": "III.29",
+      "book": 3,
+      "number": 29,
+      "kind": "theorem",
+      "title_cs": "Ve shodných kružnicích přísluší ke shodným obloukům shodné tětivy.",
+      "title_en": "In equal circles equal circumferences are subtended by equal straight lines.",
+      "layer": 20,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "III.35",
+      "short_id": "III.35",
+      "book": 3,
+      "number": 35,
+      "kind": "theorem",
+      "title_cs": "Protínají-li se v kružnici dvě tětivy, rovná se obdélník ze dvou částí jedné obdélníku ze dvou částí druhé (mocnost vnitřního bodu).",
+      "title_en": "If in a circle two straight lines cut one another, the rectangle contained by the segments of the one is equal to the rectangle contained by the segments of the other.",
+      "layer": 20,
+      "in_degree": 6,
+      "out_degree": 0
+    },
+    {
+      "id": "III.36",
+      "short_id": "III.36",
+      "book": 3,
+      "number": 36,
+      "kind": "theorem",
+      "title_cs": "Vede-li z vnějšího bodu sečna a tečna, rovná se obdélník z celé sečny a její vnější části čtverci nad tečnou (mocnost vnějšího bodu).",
+      "title_en": "If a point be taken outside a circle and from it there fall on the circle two straight lines, and if one of them cut the circle and the other touch it, the rectangle contained by the whole of the straight line which cuts the circle and the straight line intercepted on it outside between the point and the convex circumference will be equal to the square on the tangent.",
+      "layer": 20,
+      "in_degree": 7,
+      "out_degree": 1
+    },
+    {
       "id": "I.45",
       "short_id": "I.45",
       "book": 1,
@@ -906,6 +1278,42 @@
       "out_degree": 1
     },
     {
+      "id": "III.15",
+      "short_id": "III.15",
+      "book": 3,
+      "number": 15,
+      "kind": "theorem",
+      "title_cs": "Ze všech tětiv v kružnici je nejdelší průměr a z ostatních je bližší středu vždy delší než vzdálenější.",
+      "title_en": "Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.",
+      "layer": 21,
+      "in_degree": 7,
+      "out_degree": 0
+    },
+    {
+      "id": "III.31",
+      "short_id": "III.31",
+      "book": 3,
+      "number": 31,
+      "kind": "theorem",
+      "title_cs": "Obvodový úhel v půlkruhu je pravý (Thaletova věta), ve větší úseči ostrý a v menší tupý.",
+      "title_en": "In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.",
+      "layer": 21,
+      "in_degree": 7,
+      "out_degree": 2
+    },
+    {
+      "id": "III.37",
+      "short_id": "III.37",
+      "book": 3,
+      "number": 37,
+      "kind": "theorem",
+      "title_cs": "Platí-li pro sečnu DCA a úsečku DB z vnějšího bodu rovnost AD·DC = DB², pak je DB tečnou kružnice.",
+      "title_en": "If a point be taken outside a circle and from the point there fall on the circle two straight lines, if one of them cut the circle, and the other fall on it, and if further the rectangle contained by the whole of the straight line which cuts the circle and the straight line intercepted on it outside between the point and the convex circumference be equal to the square on the straight line which falls on the circle, the straight line which falls on it will touch the circle.",
+      "layer": 21,
+      "in_degree": 6,
+      "out_degree": 0
+    },
+    {
       "id": "II.14",
       "short_id": "II.14",
       "book": 2,
@@ -915,6 +1323,42 @@
       "title_en": "To construct a square equal to a given rectilineal figure.",
       "layer": 22,
       "in_degree": 5,
+      "out_degree": 0
+    },
+    {
+      "id": "III.32",
+      "short_id": "III.32",
+      "book": 3,
+      "number": 32,
+      "kind": "theorem",
+      "title_cs": "Úsekový úhel mezi tečnou a tětivou se rovná obvodovému úhlu v střídavé kruhové úseči.",
+      "title_en": "If a straight line touch a circle, and from the point of contact there be drawn across, in the circle, a straight line cutting the circle, the angles which it makes with the tangent will be equal to the angles in the alternate segments of the circle.",
+      "layer": 22,
+      "in_degree": 6,
+      "out_degree": 2
+    },
+    {
+      "id": "III.33",
+      "short_id": "III.33",
+      "book": 3,
+      "number": 33,
+      "kind": "construction",
+      "title_cs": "Nad danou úsečkou sestrojit kruhovou úseč pojímající daný úhel.",
+      "title_en": "On a given straight line to describe a segment of a circle admitting an angle equal to a given rectilineal angle.",
+      "layer": 23,
+      "in_degree": 7,
+      "out_degree": 0
+    },
+    {
+      "id": "III.34",
+      "short_id": "III.34",
+      "book": 3,
+      "number": 34,
+      "kind": "construction",
+      "title_cs": "Od dané kružnice odříznout úseč pojímající daný úhel.",
+      "title_en": "From a given circle to cut off a segment admitting an angle equal to a given rectilineal angle.",
+      "layer": 23,
+      "in_degree": 3,
       "out_degree": 0
     }
   ],
@@ -1946,6 +2390,626 @@
     {
       "from": "II.5",
       "to": "II.14"
+    },
+    {
+      "from": "I.10",
+      "to": "III.1"
+    },
+    {
+      "from": "I.11",
+      "to": "III.1"
+    },
+    {
+      "from": "I.8",
+      "to": "III.1"
+    },
+    {
+      "from": "I.Def.10",
+      "to": "III.1"
+    },
+    {
+      "from": "I.16",
+      "to": "III.2"
+    },
+    {
+      "from": "I.19",
+      "to": "III.2"
+    },
+    {
+      "from": "I.5",
+      "to": "III.2"
+    },
+    {
+      "from": "III.1",
+      "to": "III.2"
+    },
+    {
+      "from": "I.26",
+      "to": "III.3"
+    },
+    {
+      "from": "I.5",
+      "to": "III.3"
+    },
+    {
+      "from": "I.8",
+      "to": "III.3"
+    },
+    {
+      "from": "I.Def.10",
+      "to": "III.3"
+    },
+    {
+      "from": "III.1",
+      "to": "III.3"
+    },
+    {
+      "from": "III.1",
+      "to": "III.4"
+    },
+    {
+      "from": "III.3",
+      "to": "III.4"
+    },
+    {
+      "from": "I.15",
+      "to": "III.5"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "III.5"
+    },
+    {
+      "from": "I.Def.15",
+      "to": "III.5"
+    },
+    {
+      "from": "I.15",
+      "to": "III.6"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "III.6"
+    },
+    {
+      "from": "III.3",
+      "to": "III.6"
+    },
+    {
+      "from": "I.20",
+      "to": "III.7"
+    },
+    {
+      "from": "I.23",
+      "to": "III.7"
+    },
+    {
+      "from": "I.24",
+      "to": "III.7"
+    },
+    {
+      "from": "I.4",
+      "to": "III.7"
+    },
+    {
+      "from": "I.20",
+      "to": "III.8"
+    },
+    {
+      "from": "I.21",
+      "to": "III.8"
+    },
+    {
+      "from": "I.23",
+      "to": "III.8"
+    },
+    {
+      "from": "I.24",
+      "to": "III.8"
+    },
+    {
+      "from": "I.4",
+      "to": "III.8"
+    },
+    {
+      "from": "III.1",
+      "to": "III.8"
+    },
+    {
+      "from": "I.10",
+      "to": "III.9"
+    },
+    {
+      "from": "I.8",
+      "to": "III.9"
+    },
+    {
+      "from": "I.Def.10",
+      "to": "III.9"
+    },
+    {
+      "from": "III.1",
+      "to": "III.9"
+    },
+    {
+      "from": "I.10",
+      "to": "III.10"
+    },
+    {
+      "from": "I.11",
+      "to": "III.10"
+    },
+    {
+      "from": "III.1",
+      "to": "III.10"
+    },
+    {
+      "from": "III.5",
+      "to": "III.10"
+    },
+    {
+      "from": "I.20",
+      "to": "III.11"
+    },
+    {
+      "from": "III.3",
+      "to": "III.11"
+    },
+    {
+      "from": "III.6",
+      "to": "III.11"
+    },
+    {
+      "from": "I.20",
+      "to": "III.12"
+    },
+    {
+      "from": "III.3",
+      "to": "III.12"
+    },
+    {
+      "from": "III.1",
+      "to": "III.13"
+    },
+    {
+      "from": "III.11",
+      "to": "III.13"
+    },
+    {
+      "from": "III.2",
+      "to": "III.13"
+    },
+    {
+      "from": "I.12",
+      "to": "III.14"
+    },
+    {
+      "from": "I.47",
+      "to": "III.14"
+    },
+    {
+      "from": "III.1",
+      "to": "III.14"
+    },
+    {
+      "from": "III.3",
+      "to": "III.14"
+    },
+    {
+      "from": "III.4",
+      "to": "III.14"
+    },
+    {
+      "from": "I.11",
+      "to": "III.15"
+    },
+    {
+      "from": "I.12",
+      "to": "III.15"
+    },
+    {
+      "from": "I.20",
+      "to": "III.15"
+    },
+    {
+      "from": "I.24",
+      "to": "III.15"
+    },
+    {
+      "from": "I.3",
+      "to": "III.15"
+    },
+    {
+      "from": "III.14",
+      "to": "III.15"
+    },
+    {
+      "from": "III.5",
+      "to": "III.15"
+    },
+    {
+      "from": "I.12",
+      "to": "III.16"
+    },
+    {
+      "from": "I.17",
+      "to": "III.16"
+    },
+    {
+      "from": "I.19",
+      "to": "III.16"
+    },
+    {
+      "from": "I.5",
+      "to": "III.16"
+    },
+    {
+      "from": "III.2",
+      "to": "III.16"
+    },
+    {
+      "from": "I.11",
+      "to": "III.17"
+    },
+    {
+      "from": "I.4",
+      "to": "III.17"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "III.17"
+    },
+    {
+      "from": "III.1",
+      "to": "III.17"
+    },
+    {
+      "from": "III.16",
+      "to": "III.17"
+    },
+    {
+      "from": "I.12",
+      "to": "III.18"
+    },
+    {
+      "from": "I.17",
+      "to": "III.18"
+    },
+    {
+      "from": "I.19",
+      "to": "III.18"
+    },
+    {
+      "from": "III.1",
+      "to": "III.18"
+    },
+    {
+      "from": "III.2",
+      "to": "III.18"
+    },
+    {
+      "from": "III.18",
+      "to": "III.19"
+    },
+    {
+      "from": "I.32",
+      "to": "III.20"
+    },
+    {
+      "from": "I.5",
+      "to": "III.20"
+    },
+    {
+      "from": "III.9",
+      "to": "III.20"
+    },
+    {
+      "from": "III.1",
+      "to": "III.21"
+    },
+    {
+      "from": "III.20",
+      "to": "III.21"
+    },
+    {
+      "from": "III.8",
+      "to": "III.21"
+    },
+    {
+      "from": "I.32",
+      "to": "III.22"
+    },
+    {
+      "from": "III.21",
+      "to": "III.22"
+    },
+    {
+      "from": "I.16",
+      "to": "III.23"
+    },
+    {
+      "from": "III.10",
+      "to": "III.23"
+    },
+    {
+      "from": "III.11",
+      "to": "III.23"
+    },
+    {
+      "from": "III.10",
+      "to": "III.24"
+    },
+    {
+      "from": "III.11",
+      "to": "III.24"
+    },
+    {
+      "from": "III.23",
+      "to": "III.24"
+    },
+    {
+      "from": "I.10",
+      "to": "III.25"
+    },
+    {
+      "from": "I.11",
+      "to": "III.25"
+    },
+    {
+      "from": "I.23",
+      "to": "III.25"
+    },
+    {
+      "from": "I.4",
+      "to": "III.25"
+    },
+    {
+      "from": "I.6",
+      "to": "III.25"
+    },
+    {
+      "from": "III.9",
+      "to": "III.25"
+    },
+    {
+      "from": "I.4",
+      "to": "III.26"
+    },
+    {
+      "from": "III.1",
+      "to": "III.26"
+    },
+    {
+      "from": "III.11",
+      "to": "III.26"
+    },
+    {
+      "from": "III.24",
+      "to": "III.26"
+    },
+    {
+      "from": "I.23",
+      "to": "III.27"
+    },
+    {
+      "from": "III.20",
+      "to": "III.27"
+    },
+    {
+      "from": "III.26",
+      "to": "III.27"
+    },
+    {
+      "from": "I.8",
+      "to": "III.28"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "III.28"
+    },
+    {
+      "from": "III.1",
+      "to": "III.28"
+    },
+    {
+      "from": "III.26",
+      "to": "III.28"
+    },
+    {
+      "from": "I.4",
+      "to": "III.29"
+    },
+    {
+      "from": "III.1",
+      "to": "III.29"
+    },
+    {
+      "from": "III.27",
+      "to": "III.29"
+    },
+    {
+      "from": "I.10",
+      "to": "III.30"
+    },
+    {
+      "from": "I.11",
+      "to": "III.30"
+    },
+    {
+      "from": "I.4",
+      "to": "III.30"
+    },
+    {
+      "from": "III.28",
+      "to": "III.30"
+    },
+    {
+      "from": "I.10",
+      "to": "III.31"
+    },
+    {
+      "from": "I.17",
+      "to": "III.31"
+    },
+    {
+      "from": "I.32",
+      "to": "III.31"
+    },
+    {
+      "from": "I.5",
+      "to": "III.31"
+    },
+    {
+      "from": "I.Def.10",
+      "to": "III.31"
+    },
+    {
+      "from": "III.22",
+      "to": "III.31"
+    },
+    {
+      "from": "III.7",
+      "to": "III.31"
+    },
+    {
+      "from": "I.11",
+      "to": "III.32"
+    },
+    {
+      "from": "I.13",
+      "to": "III.32"
+    },
+    {
+      "from": "I.32",
+      "to": "III.32"
+    },
+    {
+      "from": "III.19",
+      "to": "III.32"
+    },
+    {
+      "from": "III.22",
+      "to": "III.32"
+    },
+    {
+      "from": "III.31",
+      "to": "III.32"
+    },
+    {
+      "from": "I.10",
+      "to": "III.33"
+    },
+    {
+      "from": "I.11",
+      "to": "III.33"
+    },
+    {
+      "from": "I.23",
+      "to": "III.33"
+    },
+    {
+      "from": "I.4",
+      "to": "III.33"
+    },
+    {
+      "from": "III.16",
+      "to": "III.33"
+    },
+    {
+      "from": "III.31",
+      "to": "III.33"
+    },
+    {
+      "from": "III.32",
+      "to": "III.33"
+    },
+    {
+      "from": "I.23",
+      "to": "III.34"
+    },
+    {
+      "from": "III.16",
+      "to": "III.34"
+    },
+    {
+      "from": "III.32",
+      "to": "III.34"
+    },
+    {
+      "from": "I.12",
+      "to": "III.35"
+    },
+    {
+      "from": "I.47",
+      "to": "III.35"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "III.35"
+    },
+    {
+      "from": "II.5",
+      "to": "III.35"
+    },
+    {
+      "from": "III.1",
+      "to": "III.35"
+    },
+    {
+      "from": "III.3",
+      "to": "III.35"
+    },
+    {
+      "from": "I.12",
+      "to": "III.36"
+    },
+    {
+      "from": "I.47",
+      "to": "III.36"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "III.36"
+    },
+    {
+      "from": "II.6",
+      "to": "III.36"
+    },
+    {
+      "from": "III.1",
+      "to": "III.36"
+    },
+    {
+      "from": "III.18",
+      "to": "III.36"
+    },
+    {
+      "from": "III.3",
+      "to": "III.36"
+    },
+    {
+      "from": "I.8",
+      "to": "III.37"
+    },
+    {
+      "from": "III.1",
+      "to": "III.37"
+    },
+    {
+      "from": "III.16",
+      "to": "III.37"
+    },
+    {
+      "from": "III.17",
+      "to": "III.37"
+    },
+    {
+      "from": "III.18",
+      "to": "III.37"
+    },
+    {
+      "from": "III.36",
+      "to": "III.37"
     }
   ]
 }
