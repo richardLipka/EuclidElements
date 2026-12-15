@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III', 'IV', 'V', 'VI'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -108,7 +108,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III', 'IV', 'V', 'VI'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -287,9 +287,11 @@
     return total;
   }
 
+  const BOOK_ROM_RE = '(?:XIII|XII|XI|IX|VIII|VII|VI|IV|III|II|X|V|I)';
+
   function linkifyRefs(htmlStr) {
     if (!htmlStr) return '';
-    let out = htmlStr.replace(/\b(?:(II|I)\.\s*)?(Post|C\.\s*N|Def)\.?\s*(\d{1,2})\b/gi, (match, bk, kindRaw, numStr) => {
+    let out = htmlStr.replace(new RegExp(`\\b(?:(${BOOK_ROM_RE})\\.\\s*)?(Post|C\\.\\s*N|Def)\\.?\\s*(\\d{1,2})\\b`, 'gi'), (match, bk, kindRaw, numStr) => {
       const book = (bk || 'I').toUpperCase();
       const kLow = kindRaw.replace(/\s+/g, '').toLowerCase();
       const prefix = kLow.startsWith('post') ? 'Post' : (kLow.startsWith('def') ? 'Def' : 'C.N');
@@ -297,9 +299,9 @@
       if (!FOUNDATION_MAP[fid]) return match;
       return `<a class="prop-ref-link foundation-ref" href="#${fid}" data-found-jump="${fid}">${match}</a>`;
     });
-    out = out.replace(/\b(II|I)\.\s*(\d{1,2}|[IVXL]{1,6})\.?(?!\s*(?:Post|Def|C\.\s*N))/g, (match, bk, numRaw) => {
+    out = out.replace(new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,2}|[IVXL]{1,6})\\.?(?!\\s*(?:Post|Def|C\\.\\s*N))`, 'g'), (match, bk, numRaw) => {
       const num = /^\d+$/.test(numRaw) ? parseInt(numRaw, 10) : romanToInt(numRaw.toUpperCase());
-      const bkNum = bk === 'II' ? 2 : 1;
+      const bkNum = romanToInt(bk);
       const targetId = `${bk}.${num}`;
       const bkObj = BUNDLE.books[String(bkNum)];
       if (!bkObj || !bkObj.propositions.some(p => p.id === targetId)) return match;
@@ -433,7 +435,7 @@
     stopPlayback();
     state.searchMode = false;
     const parts = targetId.split('.');
-    const bkNum = parts[0] === 'II' ? 2 : 1;
+    const bkNum = romanToInt(parts[0]);
     const bkObj = BUNDLE.books[String(bkNum)];
     if (!bkObj) return false;
     const idx = bkObj.propositions.findIndex(p => p.id === targetId);
@@ -1371,11 +1373,12 @@
         `<div class="prop-preview-body">${body}</div>` +
         `<div class="prop-preview-foot">${T().popupJumpFound}</div>`;
     } else {
-      const bkNum = id.startsWith('II.') ? 2 : 1;
+      const romBk = id.split('.')[0];
+      const bkNum = romanToInt(romBk);
       const propObj = (BUNDLE.books[String(bkNum)]?.propositions || []).find(p => p.id === id);
       if (!prev && !propObj) return;
       const title = propObj ? (state.uiLang === 'en' ? propObj.title_en : propObj.title_cs) : prev.title_cs;
-      const foot = bkNum === state.bookNum ? T().popupJumpHere : T().popupJumpBook(bkNum === 2 ? 'II' : 'I');
+      const foot = bkNum === state.bookNum ? T().popupJumpHere : T().popupJumpBook(romBk);
       popup.innerHTML =
         `<div class="prop-preview-head"><span class="prop-preview-id">${id}</span><span class="prop-preview-title">${title}</span></div>` +
         (prev ? `<div class="prop-preview-svg">${prev.svg}</div>` : '') +

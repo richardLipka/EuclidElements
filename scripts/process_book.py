@@ -31,7 +31,10 @@ from greek_translit import transliterate_greek
 from refine_ocr_with_gemma import refine_segment
 from modernize_cs_with_gemma import SYSTEM_PROMPT as BASE_MOD_PROMPT, call_gemma, parse_response
 
-BOOK_ROMAN = {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI"}
+BOOK_ROMAN = {
+    1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI", 7: "VII",
+    8: "VIII", 9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII",
+}
 
 BOOK2_PROMPT_ADDENDUM = """
 DODATEK PRO KNIHU II (geometrická algebra — obdélníky, čtverce, gnómon):

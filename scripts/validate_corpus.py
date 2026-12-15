@@ -73,7 +73,10 @@ def detect_book_number(pid: str) -> int:
     if not m:
         return 1
     rom = m.group(1)
-    rom_map = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6}
+    rom_map = {
+        "I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7,
+        "VIII": 8, "IX": 9, "X": 10, "XI": 11, "XII": 12, "XIII": 13,
+    }
     return rom_map.get(rom, 1)
 
 

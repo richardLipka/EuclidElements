@@ -68,8 +68,9 @@ def main():
 
     if args.rebuild_web or not args.book:
         run_step("5. Rebuild Cross-Book Dependency DAG (CZ & EN)", [py, "scripts/build_dependency_graph.py"])
-        run_step("6. Export Final-State SVG Previews", ["node", "scripts/export_svg_previews.mjs"])
-        run_step("7. Bundle Unified Offline Web App (web/)", [py, "scripts/build_web_app.py"])
+        run_step("6. Bundle Geometry Builders (Books I–XIII)", [py, "scripts/build_web_app.py", "--builders-only"])
+        run_step("7. Export Final-State SVG Previews (all books + foundations)", ["node", "scripts/export_svg_previews.mjs"])
+        run_step("8. Bundle Unified Offline Web App (web/)", [py, "scripts/build_web_app.py"])
         print("\nALL DONE -> Open web/index.html in any browser (offline file:/// supported).")
 
 

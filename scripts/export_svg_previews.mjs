@@ -6,6 +6,7 @@
  * Used by hover preview popups on proposition reference links (both in-book and cross-book!).
  */
 import fs from 'fs';
+import vm from 'vm';
 
 const AREA_STYLES = {
   A: 'fill="rgba(27,79,140,0.22)" stroke="rgba(27,79,140,0.65)" stroke-width="1.4"',
@@ -74,24 +75,35 @@ function renderFinalSvg(scene, maxStep) {
   return parts.join('');
 }
 
-function collectFromShowcase(htmlPath, outMap) {
-  const html = fs.readFileSync(htmlPath, 'utf8').replace(/\r\n/g, '\n');
-  const mData = html.match(/const EUCLID_DATA = (\{[\s\S]*?\});\n/);
-  const data = JSON.parse(mData[1]);
-  const mGeom = html.match(/const GRC_TO_LAT_DEFAULT = [\s\S]*?const GEOM_BUILDERS = \{[\s\S]*?\n    \};/);
-  const runner = new Function(mGeom[0] + '\nreturn { GEOM_BUILDERS };');
-  const { GEOM_BUILDERS } = runner();
+function collectAllBooks(outMap) {
+  const sandbox = { window: {}, console, Math, JSON, Object, Array, Set, Map, Number, String };
+  sandbox.window = sandbox;
+  vm.createContext(sandbox);
+  vm.runInContext(fs.readFileSync('packages/euclid-geom/src/geom_engine.js', 'utf8'), sandbox);
+  vm.runInContext(fs.readFileSync('web/builders_bundle.js', 'utf8'), sandbox);
+  const builders = sandbox.EUCLID_BUILDERS || {};
+  const dsl = sandbox.EuclidGeom;
 
-  for (const p of data.propositions) {
-    const b = GEOM_BUILDERS[p.id];
-    if (!b) continue;
-    const maxStep = Math.max(...p.segments.map(s => s.step || 0), 0);
-    const scene = b.build(b.defaults);
-    outMap[p.id] = {
-      id: p.id,
-      title_cs: p.title_cs,
-      svg: renderFinalSvg(scene, maxStep),
-    };
+  const bookPaths = [];
+  if (fs.existsSync('data/book1_all48_aligned.json')) bookPaths.push('data/book1_all48_aligned.json');
+  for (let n = 2; n <= 13; n++) {
+    const bp = `data/book${n}_aligned.json`;
+    if (fs.existsSync(bp)) bookPaths.push(bp);
+  }
+
+  for (const bp of bookPaths) {
+    const data = JSON.parse(fs.readFileSync(bp, 'utf8'));
+    for (const p of (data.propositions || [])) {
+      const b = builders[p.id];
+      if (!b) continue;
+      const maxStep = Math.max(...p.segments.map(s => s.step || 0), 0);
+      const scene = b.dsl ? dsl.buildSceneFromDSL(b.dsl, b.defaults || {}) : b.build(b.defaults);
+      outMap[p.id] = {
+        id: p.id,
+        title_cs: p.title_cs,
+        svg: renderFinalSvg(scene, maxStep),
+      };
+    }
   }
 }
 
@@ -277,8 +289,7 @@ function addFoundationPreviews(outMap) {
 }
 
 const previews = {};
-collectFromShowcase('prototype/book1_showcase.html', previews);
-collectFromShowcase('prototype/book2_showcase.html', previews);
+collectAllBooks(previews);
 addFoundationPreviews(previews);
 
 fs.writeFileSync('data/svg_previews.json', JSON.stringify(previews), 'utf8');

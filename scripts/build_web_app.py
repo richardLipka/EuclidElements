@@ -30,16 +30,22 @@ def clean_book(data, book_num):
     return out
 
 
+def discover_book_files():
+    found = []
+    if os.path.exists("data/book1_all48_aligned.json"):
+        found.append((1, "data/book1_all48_aligned.json"))
+    for n in range(2, 14):
+        p = f"data/book{n}_aligned.json"
+        if os.path.exists(p):
+            found.append((n, p))
+    return found
+
+
 def build_books_bundle():
     books = {}
-    book_files = [
-        (1, "data/book1_all48_aligned.json"),
-        (2, "data/book2_aligned.json"),
-    ]
-    for num, path in book_files:
-        if os.path.exists(path):
-            with open(path, "r", encoding="utf-8") as f:
-                books[str(num)] = clean_book(json.load(f), num)
+    for num, path in discover_book_files():
+        with open(path, "r", encoding="utf-8") as f:
+            books[str(num)] = clean_book(json.load(f), num)
 
     svg_previews = {}
     if os.path.exists("data/svg_previews.json"):
@@ -79,36 +85,42 @@ def build_books_bundle():
 
 
 def build_builders_bundle():
-    # Extract Book I (1..48) builders from prototype/book1_showcase.html and Book II (1..14) from scripts/geom_builders_book2.js
-    with open("prototype/book1_showcase.html", "r", encoding="utf-8") as f:
-        b1_html = f.read().replace("\r\n", "\n")
+    # Collect Book I (1..48) builders from prototype/book1_showcase.html (if present) or existing bundle,
+    # plus auto-discover ALL scripts/geom_builders_book{N}.js for Books II–XIII!
+    extra_parts = []
+    for n in range(2, 14):
+        bp = f"scripts/geom_builders_book{n}.js"
+        if os.path.exists(bp):
+            with open(bp, "r", encoding="utf-8") as f:
+                extra_parts.append(f.read().strip())
 
-    m_helpers = re.search(
-        r"(    const dist = [\s\S]*?)(    const GEOM_BUILDERS = \{)",
-        b1_html,
-    )
-    m_gb1 = re.search(r"    const GEOM_BUILDERS = \{([\s\S]*?)\n    \};", b1_html)
-    assert m_helpers and m_gb1, "Could not extract Book I helpers/GEOM_BUILDERS"
-
-    with open("scripts/geom_builders_book2.js", "r", encoding="utf-8") as f:
-        b2_js = f.read().strip()
-
-    js_out = (
-        "(function(global) {\n"
-        + m_helpers.group(1)
-        + "\n  global.EUCLID_BUILDERS = {\n"
-        + m_gb1.group(1).rstrip()
-        + ",\n"
-        + b2_js
-        + "\n  };\n"
-        + "})(window);\n"
-    )
-    out_path = "web/builders_bundle.js"
-    with open(out_path, "w", encoding="utf-8") as f:
-        f.write(js_out)
-    print(f"Built {out_path} ({os.path.getsize(out_path) / 1024:.1f} KB)")
+    if os.path.exists("prototype/book1_showcase.html"):
+        with open("prototype/book1_showcase.html", "r", encoding="utf-8") as f:
+            b1_html = f.read().replace("\r\n", "\n")
+        m_helpers = re.search(r"(    const dist = [\s\S]*?)(    const GEOM_BUILDERS = \{)", b1_html)
+        m_gb1 = re.search(r"    const GEOM_BUILDERS = \{([\s\S]*?)\n    \};", b1_html)
+        assert m_helpers and m_gb1, "Could not extract Book I helpers/GEOM_BUILDERS"
+        js_out = (
+            "(function(global) {\n"
+            + m_helpers.group(1)
+            + "\n  global.EUCLID_BUILDERS = {\n"
+            + m_gb1.group(1).rstrip()
+            + (",\n" + ",\n".join(extra_parts) if extra_parts else "")
+            + "\n  };\n"
+            + "})(window);\n"
+        )
+        out_path = "web/builders_bundle.js"
+        with open(out_path, "w", encoding="utf-8") as f:
+            f.write(js_out)
+        print(f"Built {out_path} ({os.path.getsize(out_path) / 1024:.1f} KB | Books I + {len(extra_parts)} extra book modules)")
+    elif os.path.exists("web/builders_bundle.js"):
+        print("Keeping existing web/builders_bundle.js (prototype/book1_showcase.html not present).")
 
 
 if __name__ == "__main__":
-    build_books_bundle()
-    build_builders_bundle()
+    import sys
+    if "--builders-only" in sys.argv:
+        build_builders_bundle()
+    else:
+        build_builders_bundle()
+        build_books_bundle()

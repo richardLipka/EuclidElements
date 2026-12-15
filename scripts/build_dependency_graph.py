@@ -13,7 +13,11 @@ import json
 import os
 import re
 
-ROMAN_TO_INT = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6}
+ROMAN_TO_INT = {
+    "I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7,
+    "VIII": 8, "IX": 9, "X": 10, "XI": 11, "XII": 12, "XIII": 13,
+}
+BOOK_ROM_RE = r"(?:XIII|XII|XI|IX|VIII|VII|VI|IV|III|II|X|V|I)"
 
 
 def extract_citations(text: str, valid_ids: set, self_id: str):
@@ -21,8 +25,8 @@ def extract_citations(text: str, valid_ids: set, self_id: str):
     if not text:
         return refs
 
-    # Proposition refs: I.46, I. 46, II.5, II. 6
-    for m in re.finditer(r"\b(II|I)\.\s*(\d{1,2})\b", text):
+    # Proposition refs: I.46, II.5, III.12, ..., XIII.18
+    for m in re.finditer(rf"\b({BOOK_ROM_RE})\.\s*(\d{{1,2}})\b", text):
         cid = f"{m.group(1)}.{int(m.group(2))}"
         if cid in valid_ids and cid != self_id:
             refs.add(cid)
@@ -39,9 +43,9 @@ def extract_citations(text: str, valid_ids: set, self_id: str):
         if cid in valid_ids:
             refs.add(cid)
 
-    # Definitions: [Def. 15], [I. Def. 15], [II. Def. 2]
-    for m in re.finditer(r"\b(?:(II|I)\.\s*)?Def\.?\s*(\d{1,2})\b", text, re.I):
-        bk = m.group(1) or "I"
+    # Definitions: [Def. 15], [I. Def. 15], [II. Def. 2], [III. Def. 1]
+    for m in re.finditer(rf"\b(?:({BOOK_ROM_RE})\.\s*)?Def\.?\s*(\d{{1,2}})\b", text, re.I):
+        bk = (m.group(1) or "I").upper()
         cid = f"{bk}.Def.{int(m.group(2))}"
         if cid in valid_ids:
             refs.add(cid)
@@ -50,12 +54,20 @@ def extract_citations(text: str, valid_ids: set, self_id: str):
 
 
 def main():
+    default_books = []
+    if os.path.exists("data/book1_all48_aligned.json"):
+        default_books.append("data/book1_all48_aligned.json")
+    for n in range(2, 14):
+        p = f"data/book{n}_aligned.json"
+        if os.path.exists(p):
+            default_books.append(p)
+
     parser = argparse.ArgumentParser(description="Build cross-book Euclid dependency DAG (CZ & EN).")
     parser.add_argument(
         "--books",
         nargs="+",
-        default=["data/book1_all48_aligned.json", "data/book2_aligned.json"],
-        help="Aligned book JSON paths",
+        default=default_books,
+        help="Aligned book JSON paths (auto-discovers Books I-XIII by default)",
     )
     parser.add_argument("--out", default="data/dependency_graph.json", help="Output DAG JSON path")
     args = parser.parse_args()
