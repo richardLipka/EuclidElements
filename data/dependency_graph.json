@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_nodes": 75,
-    "total_edges": 241,
+    "total_nodes": 76,
+    "total_edges": 258,
     "max_layer": 22
   },
   "nodes": [
@@ -51,7 +51,7 @@
       "title_en": "To produce a finite straight line continuously in a straight line.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 4
+      "out_degree": 7
     },
     {
       "id": "I.C.N.3",
@@ -75,7 +75,7 @@
       "title_en": "To describe a circle with any centre and distance.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "I.4",
@@ -111,7 +111,7 @@
       "title_en": "That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side on which are the angles less than the two right angles.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 3
+      "out_degree": 4
     },
     {
       "id": "I.C.N.7",
@@ -135,7 +135,7 @@
       "title_en": "[8] The whole is greater than the part.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 0
+      "out_degree": 6
     },
     {
       "id": "I.Def.10",
@@ -159,7 +159,19 @@
       "title_en": "A circle is a plane figure contained by one line such that all the straight lines falling upon it from one point among those lying within the figure are equal to one another;",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 4
+    },
+    {
+      "id": "I.Def.22",
+      "short_id": "Def.22",
+      "book": 1,
+      "number": 22,
+      "kind": "definition",
+      "title_cs": "Ze čtyřúhelníků je čtverec rovnostranný i pravoúhlý, obdélník pravoúhlý, ale ne rovnostranný, kosočtverec rovnostranný, ale ne pravoúhlý, kosodélník má protější strany i úhly rovné, ale není ani rovnostranný ani pravoúhlý; ostatní čtyřúhelníky se nazývají lichoběžníky (resp. obecné čtyřúhelníky).",
+      "title_en": "Of quadrilateral figures, a square is that which is both equilateral and right-angled; an oblong that which is right-angled but not equilateral; a rhombus that which is equilateral but not right-angled; and a rhomboid that which has its opposite sides and angles equal to one another but is neither equilateral nor right-angled. And let quadrilaterals other than these be called trapezia.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "I.Def.23",
@@ -207,7 +219,7 @@
       "title_en": "Given two unequal straight lines, to cut off from the greater a straight line equal to the less.",
       "layer": 3,
       "in_degree": 5,
-      "out_degree": 14
+      "out_degree": 17
     },
     {
       "id": "I.5",
@@ -314,7 +326,7 @@
       "title_cs": "K dané neomezené přímce spusťme kolmici z daného bodu ležícího mimo ni.",
       "title_en": "To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.",
       "layer": 9,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 2
     },
     {
@@ -326,7 +338,7 @@
       "title_cs": "Vycházejí-li z téhož bodu na přímce na opačné strany dvě polopřímky tak, že součet vedlejších úhlů je roven dvěma pravým úhlům, tvoří tyto dvě polopřímky jednu přímku.",
       "title_en": "If with any straight line, and at a point on it, two straight lines not lying on the same side make the adjacent angles equal to two right angles, the two straight lines will be in a straight line with one another.",
       "layer": 9,
-      "in_degree": 4,
+      "in_degree": 6,
       "out_degree": 2
     },
     {
@@ -350,7 +362,7 @@
       "title_cs": "V každém trojúhelníku je vnější úhel při prodloužení jedné strany větší než každý z obou protilehlých vnitřních úhlů.",
       "title_en": "In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.",
       "layer": 10,
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 5
     },
     {
@@ -398,7 +410,7 @@
       "title_cs": "Mají-li dva trojúhelníky dva úhly po řadě rovné dvěma úhlům druhého trojúhelníku a jednu stranu rovnou odpovídající straně — buď stranu přilehlou k těmto úhlům (věta usu), nebo stranu ležící proti jednomu z nich (věta uus) — pak se rovnají i zbývající strany a zbývající úhel.",
       "title_en": "If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.",
       "layer": 11,
-      "in_degree": 2,
+      "in_degree": 4,
       "out_degree": 1
     },
     {
@@ -482,7 +494,7 @@
       "title_cs": "V každém trojúhelníku je součet délek kterýchkoli dvou stran větší než délka třetí strany (trojúhelníková nerovnost).",
       "title_en": "In any triangle two sides taken together in any manner are greater than the remaining one.",
       "layer": 13,
-      "in_degree": 2,
+      "in_degree": 5,
       "out_degree": 2
     },
     {
@@ -518,7 +530,7 @@
       "title_cs": "Sestrojíme-li uvnitř trojúhelníku z krajních bodů jedné strany dvě úsečky sbíhající se ve vnitřním bodě, je součet jejich délek menší než součet zbývajících dvou stran trojúhelníku, avšak svírají větší úhel.",
       "title_en": "If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.",
       "layer": 14,
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 0
     },
     {
@@ -530,7 +542,7 @@
       "title_cs": "Ze tří úseček rovných třem daným úsečkám sestrojme trojúhelník; přitom je nutné, aby součet délek kterýchkoli dvou daných úseček byl větší než délka třetí úsečky.",
       "title_en": "Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one. [I. 20]",
       "layer": 14,
-      "in_degree": 2,
+      "in_degree": 4,
       "out_degree": 1
     },
     {
@@ -566,7 +578,7 @@
       "title_cs": "Mají-li dva trojúhelníky dvě strany po řadě rovné dvěma stranám druhého trojúhelníku, ale úhel sevřený těmito stranami je v jednom větší než ve druhém, má první trojúhelník také delší základnu.",
       "title_en": "If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also have the base greater than the base.",
       "layer": 16,
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 1
     },
     {
@@ -602,7 +614,7 @@
       "title_cs": "V každém trojúhelníku se vnější úhel při prodloužení jedné strany rovná součtu obou protilehlých vnitřních úhlů, a součet všech tří vnitřních úhlů trojúhelníku se rovná dvěma pravým úhlům.",
       "title_en": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.",
       "layer": 17,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 2
     },
     {
@@ -638,7 +650,7 @@
       "title_cs": "Na dané úsečce sestrojme čtverec.",
       "title_en": "On a given straight line to describe a square.",
       "layer": 17,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 9
     },
     {
@@ -662,7 +674,7 @@
       "title_cs": "Trojúhelníky se stejným obsahem ležící na téže základně a na téže její straně leží také mezi týmiž rovnoběžkami.",
       "title_en": "Equal triangles which are on the same base and on the same side are also in the same parallels.",
       "layer": 18,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 0
     },
     {
@@ -674,7 +686,7 @@
       "title_cs": "Trojúhelníky se stejným obsahem ležící na stejně dlouhých základnách (na jedné přímce) a na téže její straně leží také mezi týmiž rovnoběžkami.",
       "title_en": "Equal triangles which are on equal bases and on the same side are also in the same parallels.",
       "layer": 18,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 0
     },
     {
@@ -1064,6 +1076,10 @@
       "to": "I.12"
     },
     {
+      "from": "I.Def.15",
+      "to": "I.12"
+    },
+    {
       "from": "I.Post.1",
       "to": "I.12"
     },
@@ -1100,6 +1116,14 @@
       "to": "I.14"
     },
     {
+      "from": "I.C.N.8",
+      "to": "I.14"
+    },
+    {
+      "from": "I.Post.2",
+      "to": "I.14"
+    },
+    {
       "from": "I.Post.4",
       "to": "I.14"
     },
@@ -1133,6 +1157,10 @@
     },
     {
       "from": "I.4",
+      "to": "I.16"
+    },
+    {
+      "from": "I.C.N.8",
       "to": "I.16"
     },
     {
@@ -1180,7 +1208,19 @@
       "to": "I.20"
     },
     {
+      "from": "I.3",
+      "to": "I.20"
+    },
+    {
       "from": "I.5",
+      "to": "I.20"
+    },
+    {
+      "from": "I.C.N.8",
+      "to": "I.20"
+    },
+    {
+      "from": "I.Post.2",
       "to": "I.20"
     },
     {
@@ -1192,11 +1232,23 @@
       "to": "I.21"
     },
     {
+      "from": "I.Post.2",
+      "to": "I.21"
+    },
+    {
       "from": "I.20",
       "to": "I.22"
     },
     {
       "from": "I.3",
+      "to": "I.22"
+    },
+    {
+      "from": "I.Def.15",
+      "to": "I.22"
+    },
+    {
+      "from": "I.Post.3",
       "to": "I.22"
     },
     {
@@ -1213,6 +1265,10 @@
     },
     {
       "from": "I.23",
+      "to": "I.24"
+    },
+    {
+      "from": "I.3",
       "to": "I.24"
     },
     {
@@ -1236,7 +1292,15 @@
       "to": "I.26"
     },
     {
+      "from": "I.3",
+      "to": "I.26"
+    },
+    {
       "from": "I.4",
+      "to": "I.26"
+    },
+    {
+      "from": "I.C.N.8",
       "to": "I.26"
     },
     {
@@ -1309,6 +1373,10 @@
     },
     {
       "from": "I.31",
+      "to": "I.32"
+    },
+    {
+      "from": "I.Post.5",
       "to": "I.32"
     },
     {
@@ -1416,6 +1484,10 @@
       "to": "I.39"
     },
     {
+      "from": "I.C.N.8",
+      "to": "I.39"
+    },
+    {
       "from": "I.31",
       "to": "I.40"
     },
@@ -1425,6 +1497,10 @@
     },
     {
       "from": "I.C.N.1",
+      "to": "I.40"
+    },
+    {
+      "from": "I.C.N.8",
       "to": "I.40"
     },
     {
@@ -1549,6 +1625,10 @@
     },
     {
       "from": "I.34",
+      "to": "I.46"
+    },
+    {
+      "from": "I.Def.22",
       "to": "I.46"
     },
     {
