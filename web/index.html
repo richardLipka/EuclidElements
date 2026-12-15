@@ -11,7 +11,7 @@
 </head>
 <body>
   <div class="app-viewport">
-    <!-- FIXED TOP HEADER (Exact order: Title | Book Select | Graph | Languages | Script | UI Lang) -->
+    <!-- FIXED TOP HEADER -->
     <header class="topbar">
       <div class="brand">
         <h1 id="app-title">Eukleidovy Základy</h1>
@@ -22,6 +22,11 @@
         <select id="book-select" class="book-select" aria-label="Výběr knihy / Select Book"></select>
 
         <button class="action-pill" id="btn-dag">Graf závislostí</button>
+
+        <form id="search-form" class="search-box" role="search">
+          <input type="search" id="search-input" placeholder="Hledat (GRC/EN/CS)…" autocomplete="off" />
+          <button type="submit" id="search-btn" title="Hledat / Search">⌕</button>
+        </form>
 
         <div class="control-group" title="Textové vrstvy / Text layers">
           <button id="toggle-grc" class="active">GRC</button>
@@ -43,14 +48,17 @@
       </div>
     </header>
 
-    <!-- FIXED 1-ROW FULL-WIDTH CHAPTER CAROUSEL -->
-    <div class="chapter-carousel-bar">
-      <button class="carousel-arrow" id="carousel-left" aria-label="Scroll left">‹</button>
-      <div class="chapter-carousel" id="chapter-carousel"></div>
-      <button class="carousel-arrow" id="carousel-right" aria-label="Scroll right">›</button>
-    </div>
+    <!-- FIXED 2-ROW NAVIGATION: ROW 1 = BOOK SECTIONS, ROW 2 = SCROLLBAR-FREE DnD CHAPTER CAROUSEL -->
+    <nav class="nav-band" id="nav-band">
+      <div class="section-row" id="section-row"></div>
+      <div class="chapter-carousel-bar">
+        <button class="carousel-arrow" id="carousel-left" aria-label="Scroll left">‹</button>
+        <div class="chapter-carousel" id="chapter-carousel"></div>
+        <button class="carousel-arrow" id="carousel-right" aria-label="Scroll right">›</button>
+      </div>
+    </nav>
 
-    <!-- MAIN WORKSPACE: LEFT SCROLLS INDEPENDENTLY, RIGHT STAYS FIXED -->
+    <!-- MAIN WORKSPACE: AIRY FRAMELESS 2-COLUMN (MORE SPACE FOR TEXT, COMPACT FIXED RIGHT CANVAS) -->
     <main class="workspace">
       <section class="text-column" id="text-column"></section>
 
@@ -92,15 +100,15 @@
           <div class="step-controls" id="step-controls-left">
             <button class="btn" id="btn-prev">◀ Zpět</button>
             <button class="btn" id="btn-play">▶ Přehrát</button>
-            <span id="step-indicator" style="min-width:78px;text-align:center;font-weight:600;color:var(--blue)">0 / 0</span>
+            <span id="step-indicator" style="min-width:64px;text-align:center;font-weight:600;color:var(--blue)">0 / 0</span>
             <button class="btn primary" id="btn-next">Další ▶</button>
             <button class="btn" id="btn-all">Vše</button>
           </div>
           <div class="step-controls">
-            <button class="btn active" id="btn-areas">Barvy ploch</button>
+            <button class="btn active" id="btn-areas">Barvy</button>
             <button class="btn" id="btn-reset">Reset</button>
-            <button class="btn" id="btn-dl-svg" title="Stáhnout obrázek jako vektorové SVG">↓ SVG</button>
-            <button class="btn" id="btn-dl-png" title="Stáhnout obrázek jako rastrové PNG (2×)">↓ PNG</button>
+            <button class="btn" id="btn-dl-svg" title="Stáhnout SVG">↓ SVG</button>
+            <button class="btn" id="btn-dl-png" title="Stáhnout PNG (2×)">↓ PNG</button>
           </div>
         </div>
 
@@ -110,7 +118,7 @@
       </aside>
     </main>
 
-    <!-- FIXED COMPACT FOOTER (Author | KIV & FAV logos | License | GitHub) -->
+    <!-- FIXED COMPACT FOOTER -->
     <footer class="app-footer">
       <div class="footer-left">
         <a href="https://www.kiv.zcu.cz/cs/lide/lipka/" target="_blank" rel="noopener" id="footer-author">Richard Lipka</a>
@@ -133,7 +141,7 @@
     </footer>
   </div>
 
-  <!-- INTERACTIVE DEPENDENCY DAG MODAL (Click node to inspect connections, jump from popup card!) -->
+  <!-- INTERACTIVE DEPENDENCY DAG MODAL (Drag-to-pan + source/target node highlights + inspector jump) -->
   <div class="dag-modal" id="dag-modal">
     <div class="dag-panel">
       <div class="dag-header">

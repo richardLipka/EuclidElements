@@ -22,6 +22,33 @@
         { id: 'defs2', label: 'Definice (Kniha II)' }
       ],
       dagBtn: 'Graf závislostí',
+      searchPh: 'Hledat (GRC/EN/CS)…',
+      searchTitle: (q, n) => `Výsledky hledání pro „${q}“ (${n})`,
+      searchEmpty: 'Nebyly nalezeny žádné shody v žádné jazykové vrstvě.',
+      searchBack: '← Zpět na text',
+      searchAllLangs: 'Všechny jazyky',
+      sections: {
+        0: [
+          { id: 'all', label: 'Vše (Úvod & Základy)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2'] },
+          { id: 's0', label: 'Úvod & Zdroje', items: ['intro'] },
+          { id: 's1', label: 'Základy Knihy I', items: ['posts1', 'cns1', 'defs1'] },
+          { id: 's2', label: 'Základy Knihy II', items: ['defs2'] }
+        ],
+        1: [
+          { id: 'all', label: 'Všechny (I.1–48)', min: 1, max: 48 },
+          { id: 's1', label: 'I–X · Trojúhelníky', min: 1, max: 10 },
+          { id: 's2', label: 'XI–XXVI · Kolmice & shodnost', min: 11, max: 26 },
+          { id: 's3', label: 'XXVII–XXXIV · Rovnoběžky', min: 27, max: 34 },
+          { id: 's4', label: 'XXXV–XLVIII · Obsahy & Pythagoras', min: 35, max: 48 }
+        ],
+        2: [
+          { id: 'all', label: 'Všechny (II.1–14)', min: 1, max: 14 },
+          { id: 'alg', label: 'II.1–8 · Geometrická algebra', min: 1, max: 8 },
+          { id: 'pyth', label: 'II.9–10 · Pythagorovské identity', min: 9, max: 10 },
+          { id: 'gold', label: 'II.11–13 · Zlatý řez & Kosinové věty', min: 11, max: 13 },
+          { id: 'quad', label: 'II.14 · Kvadratura', min: 14, max: 14 }
+        ]
+      },
       dragHint: 'Modré body lze táhnout myší',
       staticHint: 'Vizuální náhled (lze stáhnout SVG/PNG)',
       prevBtn: '◀ Zpět',
@@ -90,6 +117,33 @@
         { id: 'defs2', label: 'Definitions (Book II)' }
       ],
       dagBtn: 'Dependency Graph',
+      searchPh: 'Search (GRC/EN/CS)…',
+      searchTitle: (q, n) => `Search results for “${q}” (${n})`,
+      searchEmpty: 'No matches found across any language layer.',
+      searchBack: '← Back to book',
+      searchAllLangs: 'All languages',
+      sections: {
+        0: [
+          { id: 'all', label: 'All (Intro & Foundations)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2'] },
+          { id: 's0', label: 'Intro & Sources', items: ['intro'] },
+          { id: 's1', label: 'Book I Foundations', items: ['posts1', 'cns1', 'defs1'] },
+          { id: 's2', label: 'Book II Foundations', items: ['defs2'] }
+        ],
+        1: [
+          { id: 'all', label: 'All (I.1–48)', min: 1, max: 48 },
+          { id: 's1', label: 'I–X · Triangles', min: 1, max: 10 },
+          { id: 's2', label: 'XI–XXVI · Perpendiculars & Congruence', min: 11, max: 26 },
+          { id: 's3', label: 'XXVII–XXXIV · Parallels', min: 27, max: 34 },
+          { id: 's4', label: 'XXXV–XLVIII · Areas & Pythagoras', min: 35, max: 48 }
+        ],
+        2: [
+          { id: 'all', label: 'All (II.1–14)', min: 1, max: 14 },
+          { id: 'alg', label: 'II.1–8 · Geometric Algebra', min: 1, max: 8 },
+          { id: 'pyth', label: 'II.9–10 · Pythagorean Identities', min: 9, max: 10 },
+          { id: 'gold', label: 'II.11–13 · Golden Ratio & Law of Cosines', min: 11, max: 13 },
+          { id: 'quad', label: 'II.14 · Quadrature', min: 14, max: 14 }
+        ]
+      },
       dragHint: 'Blue points are draggable',
       staticHint: 'Visual diagram (downloadable SVG/PNG)',
       prevBtn: '◀ Prev',
@@ -167,10 +221,15 @@
   const state = {
     uiLang: 'cs',
     bookNum: 1,            // 0 = Intro & Postulates book; 1 = Book I; 2 = Book II
+    activeSection: 'all',
     introChapter: 'intro', // 'intro' | 'posts1' | 'cns1' | 'defs1' | 'defs2'
     selectedFoundId: 'I.Post.1',
     propIdx: 0,
     step: 0,
+    searchMode: false,
+    searchQuery: '',
+    searchLangFilter: 'all',
+    searchPreviewId: null,
     langs: { grc: true, grc_lat: false, en: true, cs: true, cs_mod: true },
     labelScript: 'lat',
     hoveredGeom: null,
@@ -370,8 +429,9 @@
     if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
-  function jumpToPropById(targetId) {
+  function jumpToPropById(targetId, targetStep = null) {
     stopPlayback();
+    state.searchMode = false;
     const parts = targetId.split('.');
     const bkNum = parts[0] === 'II' ? 2 : 1;
     const bkObj = BUNDLE.books[String(bkNum)];
@@ -379,14 +439,14 @@
     const idx = bkObj.propositions.findIndex(p => p.id === targetId);
     if (idx < 0) return false;
     state.bookNum = bkNum;
+    state.activeSection = 'all';
     state.propIdx = idx;
-    state.step = maxStep(bkObj.propositions[idx]);
-    state.hoveredGeom = null;
-    state.lockedGeom = null;
-    state.hoveredAreaGroup = null;
+    state.step = targetStep !== null ? targetStep : maxStep(bkObj.propositions[idx]);
+    state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
     if (window.location.hash !== '#' + targetId) history.replaceState(null, '', '#' + targetId);
     renderAll();
     document.getElementById('text-column').scrollTop = 0;
+    if (targetStep !== null) scrollToActiveSegment();
     return true;
   }
 
@@ -394,7 +454,9 @@
     const item = FOUNDATION_MAP[fid];
     if (!item) return;
     stopPlayback();
+    state.searchMode = false;
     state.bookNum = 0;
+    state.activeSection = 'all';
     state.selectedFoundId = fid;
     if (item.book === 2) state.introChapter = 'defs2';
     else if (item.group === 'postulates') state.introChapter = 'posts1';
@@ -409,6 +471,7 @@
   function renderHeader() {
     document.getElementById('app-title').textContent = T().appTitle;
     document.getElementById('btn-dag').textContent = T().dagBtn;
+    document.getElementById('search-input').placeholder = T().searchPh;
     document.getElementById('btn-prev').textContent = T().prevBtn;
     document.getElementById('btn-next').textContent = T().nextBtn;
     document.getElementById('btn-play').textContent = state.playTimer ? T().pauseBtn : T().playBtn;
@@ -436,14 +499,47 @@
   }
 
   function renderCarousel() {
+    // Row 1: Book Sections
+    const secs = T().sections[state.bookNum] || [{ id: 'all', label: 'All', min: 1, max: 99 }];
+    const activeSec = secs.find(s => s.id === state.activeSection) || secs[0];
+    const secRow = document.getElementById('section-row');
+    secRow.innerHTML = '';
+    secs.forEach(sec => {
+      const sb = document.createElement('button');
+      sb.textContent = sec.label;
+      if (sec.id === activeSec.id) sb.classList.add('active');
+      sb.onclick = () => {
+        stopPlayback();
+        state.searchMode = false;
+        state.activeSection = sec.id;
+        if (state.bookNum === 0 && sec.items && sec.items.length) {
+          state.introChapter = sec.items[0];
+        } else if (state.bookNum > 0) {
+          const firstIdx = getBook().propositions.findIndex(p => p.number >= sec.min && p.number <= sec.max);
+          if (firstIdx >= 0) {
+            state.propIdx = firstIdx;
+            state.step = maxStep(getBook().propositions[firstIdx]);
+            state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
+          }
+        }
+        renderAll();
+        document.getElementById('text-column').scrollTop = 0;
+      };
+      secRow.appendChild(sb);
+    });
+
+    // Row 2: Scrollbar-free DnD Chapter Carousel
     const car = document.getElementById('chapter-carousel');
     car.innerHTML = '';
     if (state.bookNum === 0) {
+      const allowed = activeSec.items ? new Set(activeSec.items) : null;
       T().introChapters.forEach(ch => {
+        if (allowed && !allowed.has(ch.id)) return;
         const b = document.createElement('button');
         b.textContent = ch.label;
         if (state.introChapter === ch.id) b.classList.add('active');
         b.onclick = () => {
+          state.searchMode = false;
           state.introChapter = ch.id;
           if (ch.id === 'posts1') state.selectedFoundId = 'I.Post.1';
           else if (ch.id === 'cns1') state.selectedFoundId = 'I.C.N.1';
@@ -456,17 +552,17 @@
       });
     } else {
       getBook().propositions.forEach((p, idx) => {
+        if (activeSec.min !== undefined && (p.number < activeSec.min || p.number > activeSec.max)) return;
         const b = document.createElement('button');
         b.textContent = p.id;
         b.title = state.uiLang === 'en' ? p.title_en : p.title_cs;
-        if (idx === state.propIdx) b.classList.add('active');
+        if (idx === state.propIdx && !state.searchMode) b.classList.add('active');
         b.onclick = () => {
           stopPlayback();
+          state.searchMode = false;
           state.propIdx = idx;
           state.step = maxStep(p);
-          state.hoveredGeom = null;
-          state.lockedGeom = null;
-          state.hoveredAreaGroup = null;
+          state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
           history.replaceState(null, '', '#' + p.id);
           renderAll();
           document.getElementById('text-column').scrollTop = 0;
@@ -483,7 +579,7 @@
       .forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = ''; });
   }
 
-  function renderIntroCanvas() {
+  function renderStaticPreviewOnCanvas(previewId, customTitle) {
     clearSvgLayers();
     state.currentScene = null;
     document.getElementById('warning-banner').classList.remove('visible');
@@ -496,23 +592,30 @@
     document.getElementById('btn-reset').style.display = 'none';
     document.getElementById('drag-hint').textContent = T().staticHint;
 
-    const previewId = state.introChapter === 'intro' ? 'I.47' : state.selectedFoundId;
     const prev = BUNDLE.svgPreviews[previewId] || BUNDLE.svgPreviews['I.Post.1'];
-    const found = FOUNDATION_MAP[previewId];
-    const title = found
-      ? `${found.short_id || found.id} — ${(state.uiLang === 'en' ? found.en : (found.cs_mod || found.cs)).slice(0, 68)}`
-      : (previewId === 'I.47' ? (state.uiLang === 'en' ? 'I.47 — Pythagorean Theorem (Preview)' : 'I.47 — Pythagorova věta (náhled)') : previewId);
-    document.getElementById('canvas-title').textContent = title;
-
+    document.getElementById('canvas-title').textContent = customTitle || previewId;
     if (prev && prev.svg) {
-      // Extract inner SVG markup (everything inside <svg ...>...</svg>) into #layer-static-svg
       const inner = prev.svg.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
       document.getElementById('layer-static-svg').innerHTML = inner;
     }
     document.getElementById('inspector-bar').innerHTML = `<span>${T().foundInspector}</span>`;
   }
 
+  function renderIntroCanvas() {
+    const previewId = state.introChapter === 'intro' ? 'I.47' : state.selectedFoundId;
+    const found = FOUNDATION_MAP[previewId];
+    const title = found
+      ? `${found.short_id || found.id} — ${(state.uiLang === 'en' ? found.en : (found.cs_mod || found.cs)).slice(0, 68)}`
+      : (previewId === 'I.47' ? (state.uiLang === 'en' ? 'I.47 — Pythagorean Theorem (Preview)' : 'I.47 — Pythagorova věta (náhled)') : previewId);
+    renderStaticPreviewOnCanvas(previewId, title);
+  }
+
   function renderGeometry() {
+    if (state.searchMode) {
+      const pid = state.searchPreviewId || 'I.47';
+      renderStaticPreviewOnCanvas(pid, `${pid} — ${T().previewHint}`);
+      return;
+    }
     if (state.bookNum === 0) { renderIntroCanvas(); return; }
 
     document.getElementById('step-controls-left').style.display = 'inline-flex';
@@ -779,7 +882,141 @@
     });
   }
 
+  const normSearch = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+  function makeHighlightSnippet(text, queryRaw) {
+    if (!text) return '';
+    const nText = normSearch(text);
+    const nQ = normSearch(queryRaw);
+    const idx = nText.indexOf(nQ);
+    if (idx < 0) return '';
+    // Map normalized index roughly back to original string slice
+    const start = Math.max(0, idx - 48);
+    const end = Math.min(text.length, idx + queryRaw.length + 72);
+    const rawSlice = (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+    const esc = rawSlice.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    // Highlight matching substring case/diacritic-insensitively
+    const safePattern = queryRaw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    try {
+      const re = new RegExp(safePattern, 'gi');
+      if (re.test(esc)) return esc.replace(re, (m) => `<mark>${m}</mark>`);
+    } catch (_) {}
+    return esc;
+  }
+
+  function runFulltextSearch(queryRaw) {
+    const q = normSearch(queryRaw.trim());
+    if (!q) return [];
+    const results = [];
+    const langs = ['grc', 'grc_lat', 'en', 'cs', 'cs_mod'];
+    const langLabels = { grc: 'GRC', grc_lat: 'GRC-LAT', en: 'EN', cs: 'CS-1907', cs_mod: 'CS-MOD' };
+
+    // 1. Search Foundations (Def., Post., C.N.) across all books
+    Object.values(FOUNDATION_MAP).forEach(it => {
+      const matches = [];
+      langs.forEach(l => {
+        if (state.searchLangFilter !== 'all' && state.searchLangFilter !== l) return;
+        if (it[l] && normSearch(it[l]).includes(q)) {
+          matches.push({ lang: langLabels[l], snippet: makeHighlightSnippet(it[l], queryRaw) });
+        }
+      });
+      if (matches.length) {
+        results.push({
+          kind: 'found', id: it.id, shortId: it.short_id || it.id,
+          title: state.uiLang === 'en' ? it.en : (it.cs_mod || it.cs),
+          matches
+        });
+      }
+    });
+
+    // 2. Search all Propositions (all 5 layers + claims + footnotes) across all books
+    Object.values(BUNDLE.books).forEach(bk => {
+      (bk.propositions || []).forEach(p => {
+        const matches = [];
+        let firstStep = null;
+        (p.segments || []).forEach(seg => {
+          langs.forEach(l => {
+            if (state.searchLangFilter !== 'all' && state.searchLangFilter !== l) return;
+            if (seg[l] && normSearch(seg[l]).includes(q)) {
+              if (firstStep === null) firstStep = seg.step;
+              if (matches.length < 3) matches.push({ lang: langLabels[l], step: seg.step, snippet: makeHighlightSnippet(seg[l], queryRaw) });
+            }
+          });
+        });
+        if (state.searchLangFilter === 'all' || state.searchLangFilter === 'cs_mod') {
+          (p.footnotes || []).forEach(fn => {
+            if (fn.text && normSearch(fn.text).includes(q) && matches.length < 3) {
+              matches.push({ lang: 'FN', step: fn.step || 0, snippet: makeHighlightSnippet(fn.text, queryRaw) });
+            }
+          });
+        }
+        if (matches.length) {
+          results.push({
+            kind: 'prop', id: p.id, shortId: p.id, step: firstStep,
+            title: state.uiLang === 'en' ? p.title_en : p.title_cs,
+            matches
+          });
+        }
+      });
+    });
+    return results;
+  }
+
+  function renderSearchResults() {
+    const col = document.getElementById('text-column');
+    const q = state.searchQuery.trim();
+    const hits = runFulltextSearch(q);
+    if (hits.length && !state.searchPreviewId) state.searchPreviewId = hits[0].id;
+
+    const filterBtns = [
+      ['all', T().searchAllLangs], ['grc', 'GRC'], ['grc_lat', 'GRC-LAT'],
+      ['en', 'EN'], ['cs', 'CS-1907'], ['cs_mod', 'CS-MOD']
+    ].map(([k, lbl]) => `<button class="btn ${state.searchLangFilter === k ? 'active' : ''}" data-sf="${k}">${lbl}</button>`).join('');
+
+    let html = `
+      <div class="search-header">
+        <div>
+          <span class="prop-badge">Fulltext · GRC · GRC-LAT · EN · CS-1907 · CS-MOD</span>
+          <h2 class="prop-title">${T().searchTitle(q, hits.length)}</h2>
+        </div>
+        <button class="btn" id="btn-search-back">${T().searchBack}</button>
+      </div>
+      <div class="search-filters">${filterBtns}</div>
+    `;
+
+    if (!hits.length) {
+      html += `<p style="color:var(--ink-muted)">${T().searchEmpty}</p>`;
+    } else {
+      html += hits.map(h => `
+        <div class="search-hit-card" data-hit-kind="${h.kind}" data-hit-id="${h.id}" data-hit-step="${h.step ?? ''}">
+          <div class="search-hit-head">
+            <span class="search-hit-id ${h.kind === 'found' ? 'found' : ''}">${h.shortId}</span>
+            <span class="search-hit-title">${h.title.length > 120 ? h.title.slice(0, 118) + '…' : h.title}</span>
+          </div>
+          ${h.matches.map(m => `<div class="search-snippet"><span class="lang-tag" style="margin-right:6px">${m.lang}</span>${m.snippet}</div>`).join('')}
+        </div>
+      `).join('');
+    }
+    col.innerHTML = html;
+
+    document.getElementById('btn-search-back').onclick = () => { state.searchMode = false; renderAll(); };
+    col.querySelectorAll('[data-sf]').forEach(btn => {
+      btn.onclick = () => { state.searchLangFilter = btn.dataset.sf; renderSearchResults(); };
+    });
+    col.querySelectorAll('.search-hit-card').forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        state.searchPreviewId = card.dataset.hitId;
+        renderStaticPreviewOnCanvas(card.dataset.hitId, `${card.dataset.hitId} — ${T().previewHint}`);
+      });
+      card.addEventListener('click', () => {
+        if (card.dataset.hitKind === 'found') jumpToFoundation(card.dataset.hitId);
+        else jumpToPropById(card.dataset.hitId, card.dataset.hitStep !== '' ? Number(card.dataset.hitStep) : null);
+      });
+    });
+  }
+
   function renderText() {
+    if (state.searchMode) { renderSearchResults(); return; }
     if (state.bookNum === 0) { renderIntroText(); return; }
     const prop = getProp();
     const col = document.getElementById('text-column');
@@ -996,18 +1233,28 @@
     nodes.forEach(n => {
       const p = pos[n.id];
       const isSel = n.id === selId;
-      const isRelated = !selId || isSel || inSet.has(n.id) || outSet.has(n.id);
+      const isSrc = !isSel && inSet.has(n.id);
+      const isTgt = !isSel && outSet.has(n.id);
+      const isRelated = !selId || isSel || isSrc || isTgt;
       const fill = isSel ? '#B06A12'
         : (n.kind === 'postulate' || n.kind === 'common_notion') ? '#D4A042'
         : n.kind === 'definition' ? '#8E826E'
         : n.kind === 'construction' ? '#1B4F8C' : '#3A4654';
-      const g = svgEl('g', { class: 'dag-node' + (isRelated ? '' : ' is-dimmed'), transform: `translate(${p.x - nodeW / 2}, ${p.y - nodeH / 2})` });
-      g.appendChild(svgEl('rect', { width: nodeW, height: nodeH, rx: 5, fill, stroke: isSel ? '#1B1A17' : '#FDFBF4', 'stroke-width': isSel ? 2.5 : 1.2 }));
+      const stroke = isSel ? '#1B1A17' : (isSrc ? '#1B4F8C' : (isTgt ? '#B06A12' : '#FDFBF4'));
+      const sw = isSel ? 2.8 : ((isSrc || isTgt) ? 3.2 : 1.2);
+      const nodeCls = 'dag-node' + (isSel ? ' is-selected' : (isSrc ? ' is-source' : (isTgt ? ' is-target' : (isRelated ? '' : ' is-dimmed'))));
+      const g = svgEl('g', { class: nodeCls, transform: `translate(${p.x - nodeW / 2}, ${p.y - nodeH / 2})` });
+      g.appendChild(svgEl('rect', { width: nodeW, height: nodeH, rx: 5, fill, stroke, 'stroke-width': sw }));
       const txt = svgEl('text', { x: nodeW / 2, y: nodeH / 2 + 4, 'text-anchor': 'middle', fill: '#FDFBF4', 'font-family': 'Inter, sans-serif', 'font-size': 11, 'font-weight': 700 });
       txt.textContent = n.short_id || n.id;
       g.appendChild(txt);
-      // Click selects node for inspection (does NOT jump immediately!)
-      g.addEventListener('click', () => { state.dagSelectedId = n.id; renderDagModal(); });
+      // Click selects node (ignored if user was dragging to pan!)
+      g.addEventListener('click', (ev) => {
+        if (dagDidPan) return;
+        ev.stopPropagation();
+        state.dagSelectedId = n.id;
+        renderDagModal();
+      });
       gNodes.appendChild(g);
     });
     container.appendChild(dsvg);
@@ -1094,9 +1341,11 @@
   document.addEventListener('mousemove', (e) => { if (activeHoverLink && popup.classList.contains('visible')) positionPopup(e); });
   document.addEventListener('mouseout', (e) => { if (activeHoverLink && (!e.relatedTarget || !activeHoverLink.contains(e.relatedTarget))) { activeHoverLink = null; hidePreviewPopup(); } });
 
-  // Events: book select, carousel arrows, dragging, language & UI toggles, SVG/PNG downloads, DAG modal
+  // Events: book select, search form, carousel arrows + DnD drag-to-scroll, DAG drag-to-pan
   document.getElementById('book-select').addEventListener('change', (e) => {
     stopPlayback();
+    state.searchMode = false;
+    state.activeSection = 'all';
     state.bookNum = Number(e.target.value);
     state.propIdx = 0;
     state.step = state.bookNum === 0 ? 0 : maxStep(getProp());
@@ -1105,8 +1354,74 @@
     document.getElementById('text-column').scrollTop = 0;
   });
 
-  document.getElementById('carousel-left').onclick = () => { document.getElementById('chapter-carousel').scrollBy({ left: -260, behavior: 'smooth' }); };
-  document.getElementById('carousel-right').onclick = () => { document.getElementById('chapter-carousel').scrollBy({ left: 260, behavior: 'smooth' }); };
+  document.getElementById('search-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const q = document.getElementById('search-input').value.trim();
+    if (!q) { state.searchMode = false; renderAll(); return; }
+    stopPlayback();
+    state.searchMode = true;
+    state.searchQuery = q;
+    state.searchPreviewId = null;
+    renderAll();
+    document.getElementById('text-column').scrollTop = 0;
+  });
+
+  document.getElementById('carousel-left').onclick = () => { document.getElementById('chapter-carousel').scrollBy({ left: -280, behavior: 'smooth' }); };
+  document.getElementById('carousel-right').onclick = () => { document.getElementById('chapter-carousel').scrollBy({ left: 280, behavior: 'smooth' }); };
+
+  // DnD drag-to-scroll gesture on chapter carousel (6px threshold preserves normal button clicks!)
+  (function initCarouselDnD() {
+    const car = document.getElementById('chapter-carousel');
+    let down = false, startX = 0, startLeft = 0, dragged = false;
+    car.addEventListener('pointerdown', (e) => {
+      down = true; dragged = false; startX = e.clientX; startLeft = car.scrollLeft;
+    });
+    window.addEventListener('pointermove', (e) => {
+      if (!down) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 6) {
+        dragged = true;
+        car.classList.add('is-dragging');
+        car.scrollLeft = startLeft - dx;
+      }
+    });
+    window.addEventListener('pointerup', () => {
+      if (!down) return;
+      down = false;
+      car.classList.remove('is-dragging');
+      if (dragged) {
+        const blockClick = (ev) => { ev.preventDefault(); ev.stopPropagation(); };
+        car.addEventListener('click', blockClick, { capture: true, once: true });
+        setTimeout(() => car.removeEventListener('click', blockClick, { capture: true }), 50);
+      }
+    });
+  })();
+
+  // DnD drag-to-pan gesture on empty space inside DAG canvas (#dag-body)
+  let dagDidPan = false;
+  (function initDagPan() {
+    const body = document.getElementById('dag-body');
+    let down = false, sx = 0, sy = 0, sl = 0, st = 0;
+    body.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('.dag-node')) return; // pan only when dragging on empty canvas!
+      down = true; dagDidPan = false;
+      sx = e.clientX; sy = e.clientY; sl = body.scrollLeft; st = body.scrollTop;
+      body.classList.add('is-panning');
+    });
+    window.addEventListener('pointermove', (e) => {
+      if (!down) return;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (Math.abs(dx) > 4 || Math.abs(dy) > 4) dagDidPan = true;
+      body.scrollLeft = sl - dx;
+      body.scrollTop = st - dy;
+    });
+    window.addEventListener('pointerup', () => {
+      if (!down) return;
+      down = false;
+      body.classList.remove('is-panning');
+      setTimeout(() => { dagDidPan = false; }, 30);
+    });
+  })();
 
   const svg = document.getElementById('geom-svg');
   svg.addEventListener('pointermove', (e) => {
