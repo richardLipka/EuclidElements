@@ -215,8 +215,10 @@ header.topbar {
 .lang-cs { font-family: var(--font-serif); font-size: 1.02rem; color: var(--ink); }
 .lang-cs-mod { font-family: var(--font-serif); font-size: 1.02rem; color: #163A66; }
 
-.geom-token { border-bottom: 1.5px dotted rgba(27, 79, 140, 0.55); border-radius: 2px; padding: 0 2px; cursor: pointer; }
+.geom-token { border-bottom: 1.5px dotted rgba(27, 79, 140, 0.55); border-radius: 2px; padding: 0 2px; cursor: pointer; scroll-margin-top: 136px; }
 .geom-token:hover, .geom-token.is-highlighted { background: var(--blue-wash); color: var(--blue); border-bottom: 1.5px solid var(--blue); }
+@keyframes tokenFlash { 0% { box-shadow: 0 0 0 6px rgba(176, 106, 18, 0.45); background: rgba(176, 106, 18, 0.25); } 100% { box-shadow: 0 0 0 0 transparent; } }
+.geom-token.is-jumped { animation: tokenFlash 1.1s ease-out; }
 
 .prop-ref-link {
   color: var(--blue); font-family: var(--font-ui); font-size: 0.86em; font-weight: 600;

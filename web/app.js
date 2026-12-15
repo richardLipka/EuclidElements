@@ -610,6 +610,28 @@
     renderStaticPreviewOnCanvas(previewId, title);
   }
 
+  function scrollToGeomInText(geomId) {
+    if (!geomId) return;
+    // Collect all matching .geom-token elements in the text (including angle aliases!)
+    const matchIds = new Set([geomId]);
+    const scene = state.currentScene;
+    if (scene && geomId.startsWith('angle:')) {
+      (scene.angles || []).forEach(ang => {
+        const normAl = (ang.aliases || []).map(a => a.startsWith('angle:') ? a : 'angle:' + a);
+        const all = [ang.id, ...normAl];
+        if (all.includes(geomId)) all.forEach(x => matchIds.add(x));
+      });
+    }
+    const allToks = [...document.querySelectorAll('#text-column .geom-token')].filter(t => matchIds.has(t.dataset.geom));
+    if (!allToks.length) return;
+    // Prefer a match in the active step; otherwise jump to the first occurrence in the proposition
+    const activeTok = allToks.find(t => t.closest('.segment-card.active-step')) || allToks[0];
+    activeTok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    activeTok.classList.remove('is-jumped');
+    void activeTok.offsetWidth;
+    activeTok.classList.add('is-jumped');
+  }
+
   function renderGeometry() {
     if (state.searchMode) {
       const pid = state.searchPreviewId || 'I.47';
@@ -647,8 +669,18 @@
     const claimBanner = document.getElementById('step-claim-banner');
     if (curSeg && (curSeg.claim || curSeg.op_label)) {
       const titleStr = `${T().stepFull(curStep, maxS)} · ${curSeg.op_label || T().parts[curSeg.part] || curSeg.part}`;
-      const claimStr = curSeg.claim ? `<span class="step-claim-text">${linkifyRefs(curSeg.claim)}</span>` : '';
+      const claimStr = curSeg.claim ? `<span class="step-claim-text">${annotateText(curSeg.claim, 'cs_mod', prop)}</span>` : '';
       claimBanner.innerHTML = `<span class="step-claim-title">${titleStr}</span>${claimStr}`;
+      claimBanner.querySelectorAll('.geom-token').forEach(tok => {
+        tok.addEventListener('mouseenter', () => { state.hoveredGeom = tok.dataset.geom; applyHighlights(); });
+        tok.addEventListener('mouseleave', () => { state.hoveredGeom = null; applyHighlights(); });
+        tok.addEventListener('click', (e) => {
+          e.stopPropagation();
+          state.lockedGeom = tok.dataset.geom;
+          applyHighlights();
+          scrollToGeomInText(tok.dataset.geom);
+        });
+      });
       claimBanner.classList.add('visible');
     } else { claimBanner.innerHTML = ''; claimBanner.classList.remove('visible'); }
 
@@ -696,7 +728,13 @@
       if (aliases.length) el.dataset.aliases = aliases.join(',');
       el.addEventListener('mouseenter', () => { state.hoveredGeom = geomId; applyHighlights(); });
       el.addEventListener('mouseleave', () => { state.hoveredGeom = null; applyHighlights(); });
-      el.addEventListener('click', (e) => { e.stopPropagation(); state.lockedGeom = state.lockedGeom === geomId ? null : geomId; applyHighlights(); });
+      el.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willLock = state.lockedGeom !== geomId;
+        state.lockedGeom = willLock ? geomId : null;
+        applyHighlights();
+        if (willLock) scrollToGeomInText(geomId);
+      });
     }
 
     (scene.polygons || []).filter(inStep).forEach(poly => {
@@ -1039,7 +1077,7 @@
       const fnSup = stepFns.map(fn => `<a class="fn-ref" data-fn="${fn.num}" title="${fn.source}">${fn.num}</a>`).join('');
       html += `<div class="segment-card ${isActive ? 'active-step' : ''}" data-step="${seg.step}" data-seg-idx="${idx}">`;
       html += `<div class="segment-meta"><span>${seg.op_label || T().parts[seg.part] || seg.part}${fnSup}</span><span class="step-pill">${T().stepFull(seg.step, maxStep(prop))}</span></div>`;
-      if (seg.claim) html += `<div class="seg-claim-badge">${T().claimPrefix}: ${linkifyRefs(seg.claim)}</div>`;
+      if (seg.claim) html += `<div class="seg-claim-badge">${T().claimPrefix}: ${annotateText(seg.claim, 'cs_mod', prop)}</div>`;
       if (state.langs.grc && seg.grc) html += `<div class="lang-line"><span class="lang-tag">GRC</span><div class="lang-grc">${annotateText(seg.grc, 'grc', prop)}</div></div>`;
       if (state.langs.grc_lat && seg.grc_lat) html += `<div class="lang-line"><span class="lang-tag">GRC-LAT</span><div class="lang-grc-lat">${annotateText(seg.grc_lat, 'grc_lat', prop)}</div></div>`;
       if (state.langs.en && seg.en) html += `<div class="lang-line"><span class="lang-tag">EN</span><div class="lang-en">${annotateText(seg.en, 'en', prop)}</div></div>`;
