@@ -35,7 +35,7 @@ MOD_STYLE_PATTERNS = [
     (re.compile(r"\b(ježto|buďtež|budiž|ležiž|odníti|odňata|odejmi|vykonati|sestrojiti|zříditi|pravím)\b", re.I), "Přežívající archaismus z r. 1907 v cs_mod"),
     (re.compile(r"\bsestrojeď\w*|\bsestroje\b|\bje-li dány\b|\btaková délky\b|\bs těžištěm\b|\btěžištěm kružnic", re.I), "Známý gramatický/věcný úlet 8B modelu v cs_mod"),
     (re.compile(r"\bpoloměr\w*\s+úhl\w*|\búsečk\w*\s+omezen\w*|\brovnostranných úhl", re.I), "Nesmyslný geometrický termín v cs_mod"),
-    (re.compile(r"\b(koncovk\w*|zhotovíme|Prohlásím|Říci budu|Společná poznámka|bude kryt\b|kryt s\b|kongruentní|poločář\w*|záramen\w*|K\.\s*E\.\s*F\.)", re.I), "Nevhodný překlad / kalk v cs_mod"),
+    (re.compile(r"\b(koncovk\w*|zhotovíme|Prohlásím|Říci budu|Společná poznámka|bude kryt\b|kryt s\b|kongruentní|poločář\w*|záramen\w*|K\.\s*E\.\s*F\.|Q\.\s*E\.\s*[DF]\.?)", re.I), "Nevhodný překlad / kalk nebo latinské Q.E.D./Q.E.F. v cs_mod"),
     (re.compile(r"\[C\.N\.|\[Post\.|\[Def\.|\[I+\.\s*\d+", re.I), "Prosáklá anglická značka z EN reference do cs_mod"),
     (re.compile(r"I+\.\s*(?:xxxrv|xxxvn|xui111|xx11|xxvIr)", re.I), "Přežívající OCR zkomolenina římské číslice v cs_mod"),
 ]

@@ -930,7 +930,7 @@
           "en": "Therefore etc. Q.E.D. (Being) what it was required to prove.",
           "cs": "Když tedy mají dva trojúhelníky — —. [Pozn. Servíta: Eukl. opakuje do slova jako v záhlaví.]",
           "grc_lat": "ean ara dyo trigōna tas dyo pleuras tais dyo pleurais isas echēi hekateran hekaterai kai tēn gōnian tēi gōniai isēn echēi tēn hypo tōn isōn eutheiōn periechomenēn, kai tēn basin tēi basei isēn hexei, kai to trigōnon tōi trigōnōi ison estai, kai hai loipai gōniai tais loipais gōniais isai esontai hekatera hekaterai, hyph' has hai isai pleurai hypoteinousin; hoper edei deixai.",
-          "cs_mod": "Mají-li tedy dva trojúhelníky dvě strany po řadě rovné a úhel jimi sevřený stejný, jsou shodné (Q.E.D.)."
+          "cs_mod": "Mají-li tedy dva trojúhelníky dvě strany po řadě rovné a úhel jimi sevřený stejný, jsou shodné, což bylo třeba dokázat."
         }
       ],
       "discrepancies": [
@@ -962,7 +962,7 @@
           "id": "fn2",
           "step": 4,
           "source": "Textová kritika",
-          "text": "Heath dává větu o dvou přímkách uzavírajících prostor do hranatých závorek [...] jako pravděpodobnou interpolaci. Servít ji má bez závorek s poznámkou k Zásadě 9."
+          "text": "Heath dává větu o dvou přímkách uzavírajících prostor do hranatých závorek [.] jako pravděpodobnou interpolaci. Servít ji má bez závorek s poznámkou k Zásadě 9."
         },
         {
           "id": "fn3",
@@ -1492,7 +1492,7 @@
           "en": "Therefore etc. Q.E.D.",
           "cs": "Tedy na téže přímce — —.",
           "grc_lat": "ouk ara epi tēs autēs eutheias dyo tais autais eutheiais allai dyo eutheiai isai hekatera hekaterai systathēsontai pros allōi kai allōi sēmeiōi epi ta auta merē ta auta perata echousai tais ex archēs eutheiais; hoper edei deixai.",
-          "cs_mod": "Na téže úsečce tedy nelze na téže straně ze dvou různých bodů sestrojit dvě jiné úsečky po řadě rovné původním se stejnými krajními body (Q.E.D.)."
+          "cs_mod": "Na téže úsečce tedy nelze na téže straně ze dvou různých bodů sestrojit dvě jiné úsečky po řadě rovné původním se stejnými krajními body, což bylo třeba dokázat."
         }
       ],
       "discrepancies": [
@@ -1675,7 +1675,7 @@
           "en": "If therefore etc. Q.E.D.",
           "cs": "Když mají tedy dva trojúhelníky — —.",
           "grc_lat": "ean ara dyo trigōna tas dyo pleuras tais dyo pleurais isas echēi hekateran hekaterai kai tēn basin tēi basei isēn echēi, kai tēn gōnian tēi gōniai isēn hexei tēn hypo tōn isōn eutheiōn periechomenēn; hoper edei deixai.",
-          "cs_mod": "Když mají tedy dva trojúhelníky △ABC a △DEF dvě a dvě strany shodné, a také základny BC a EF jsou shodné, pak i úhly sevřené těmito shodnými stranami budou shodné. Q.E.D."
+          "cs_mod": "Když mají tedy dva trojúhelníky △ABC a △DEF dvě a dvě strany shodné, a také základny BC a EF jsou shodné, pak i úhly sevřené těmito shodnými stranami budou shodné; což bylo třeba dokázat."
         }
       ],
       "discrepancies": [
@@ -2115,7 +2115,7 @@
           "grc_lat": "tēi ara dotheisēi eutheiai tēi AB apo tou pros autēi dothentos sēmeiou tou G pros orthas gōnias eutheia grammē ēktai hē GZ; hoper edei poiēsai.",
           "en": "Therefore the straight line CF has been drawn at right angles to the given straight line AB from the given point C on it. Q. E. F.",
           "cs": "Tedy na dané přímce AB z daného na ní bodu C je vztýčena kolmice; což právě bylo vykonati.",
-          "cs_mod": "K dané přímce AB byla tedy z daného bodu C na ní ležícího vztyčena kolmice CF; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "K dané přímce AB byla tedy z daného bodu C na ní ležícího vztyčena kolmice CF; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Tím pádem je úsečka FC kolmicí k dané přímce AB z bodu C na ní ležícího. Q. E. F."
         }
       ],
@@ -2213,7 +2213,7 @@
           "grc_lat": "epi tēn dotheisan ara eutheian apeiron tēn AB apo tou dothentos sēmeiou tou G, ho mē estin ep' autēs, kathetos ēktai hē GTH; hoper edei poiēsai.",
           "en": "Therefore CH has been drawn perpendicular to the given infinite straight line AB from the given point C which is not on it. Q. E. F.",
           "cs": "Neboť ježto GH = HE, HC pak společná, patrně obě přímky GH, HC rovny jsou jednotlivě oběma EH, CH, též zá-kladna CG = CE; tedy úhel CHG = EHC. Když pak se postaví přímka na přímku tak, že tvoří vedlejší úhly navzájem stejné, každý z těch stejných úhlů jest pravý, a postavená přímka zove se kolmicí té, na které stojí. K dané tedy přímce neomezené AB z daného mimo ni bodu C spuštěna jest kolmice CH; což právě bylo vykonati.",
-          "cs_mod": "Z daného bodu C mimo danou neomezenou přímku AB byla tedy k této přímce spuštěna kolmice CH; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "Z daného bodu C mimo danou neomezenou přímku AB byla tedy k této přímce spuštěna kolmice CH; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Protože *GH* je rovna *HE*, a *HC* je společná, pak jsou strany úseček *CG*, *CH* rovny stranám úseček *EH*, *HC*; a základna *CG* je rovna základně *CE*; proto je úhel *CHG* roven úhlu *EHC*. Jsou to sousední úhly. Pokud na přímku spadne jiná přímka, která vytvoří sousední úhly stejné velikosti, pak každý z těchto úhlů je pravý a přímka postavená na druhé straně se nazývá kolmice k té první. K dané přímce neomezené *AB* byla tedy z bodu *C*, který neleží na ní, spuštěna kolmice *CH*; což jsme právě měli sestrojit."
         }
       ],
@@ -2300,7 +2300,7 @@
           "grc_lat": "ean ara eutheia ep' eutheian statheisa gōnias poiēi, ētoi dyo orthas ē dysin orthais isas poiēsei; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "tedy též ∠DBA, ABC rovnají se dvěma pravým.",
-          "cs_mod": "Stojí-li tedy přímka na jiné přímce, tvoří buď dva pravé úhly, nebo úhly rovné dvěma pravým úhlům (Q.E.D.).",
+          "cs_mod": "Stojí-li tedy přímka na jiné přímce, tvoří buď dva pravé úhly, nebo úhly rovné dvěma pravým úhlům, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy úhly DBA a ABC jsou rovny dvěma pravým."
         }
       ],
@@ -2383,7 +2383,7 @@
           "grc_lat": "ean ara pros tini eutheiai kai tōi pros autēi sēmeiōi dyo eutheiai mē epi ta auta merē keimenai tas ephexēs gōnias dysin orthais isas poiōsin, ep' eutheias esontai allēlais hai eutheiai; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Podobně ovšem dokážeme, že žádná jiná kromě BD; tedy CB je v přímce ku BD.",
-          "cs_mod": "Vycházejí-li tedy z bodu na přímce na opačné strany dvě polopřímky tvořící vedlejší úhly rovné dvěma pravým, leží spolu v jedné přímce (Q.E.D.).",
+          "cs_mod": "Vycházejí-li tedy z bodu na přímce na opačné strany dvě polopřímky tvořící vedlejší úhly rovné dvěma pravým, leží spolu v jedné přímce, což bylo třeba dokázat.",
           "cs_mod_gemma": "Neboť jestliže úsečka BD neleží ve stejné přímce s úsečkou BC, nechť polopřímka BE leží ve stejné přímce s úsečkou BC. Protože polopřímka AB stojí na přímce CBE, pak jsou úhly ABC a ABE rovny dvěma pravým úhlům; avšak i úhly ABC a ABD jsou rovny dvěma pravým úhlům; tedy úhly CBA a ABE jsou rovny úhlům CBA a ABD. Odeberme od obou úhel CBA; zbývající úhel ABE je roven úhlu ABD, menší většímu, což je nemožné. Tedy polopřímka BE neleží ve stejné přímce s úsečkou BC. Podobně lze dokázat, že ani jiná polopřímka kromě BD neleží ve stejné přímce s BC. Proto leží úsečka BC ve stejné přímce s úsečkou BD."
         }
       ],
@@ -2466,7 +2466,7 @@
           "grc_lat": "ek dē toutou phaneron hoti, ean dyo eutheiai temnōsin allēlas, tas pros tēi tomēi gōnias tetrasin orthais isas poiēsousin.",
           "en": "[Porism. From this it is manifest that, if two straight lines cut one another, they will make the angles at the point of section equal to four right angles.",
           "cs": "Podobně ovšem se dokáže, že též ∠CEB = ∠DEA.",
-          "cs_mod": "Protínají-li se tedy dvě přímky, jsou vrcholové úhly rovny (Q.E.D.). [Dodatek: součet všech úhlů kolem průsečíku se rovná čtyřem pravým úhlům.]",
+          "cs_mod": "Protínají-li se tedy dvě přímky, jsou vrcholové úhly rovny, což bylo třeba dokázat. [Dodatek: součet všech úhlů kolem průsečíku se rovná čtyřem pravým úhlům.]",
           "cs_mod_gemma": "Podobně lze dokázat, že též ∠CEB = ∠DEA."
         }
       ],
@@ -2556,7 +2556,7 @@
           "grc_lat": "pantos ara trigōnou mias tōn pleurōn prosekblētheisēs hē ektos gōnia hekateras tōn entos kai apenantion gōniōn meizōn estin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "ACD > ABC.",
-          "cs_mod": "V každém trojúhelníku je tedy vnější úhel větší než každý z obou protilehlých vnitřních úhlů (Q.E.D.).",
+          "cs_mod": "V každém trojúhelníku je tedy vnější úhel větší než každý z obou protilehlých vnitřních úhlů, což bylo třeba dokázat.",
           "cs_mod_gemma": "Protože úhel ECD je větší než úhel ECF, vyplývá z toho, že vnější úhel ACD je větší než vnitřní úhel BAC. Podobně lze dokázat, že i v případě rozdělení strany BC na polovinu platí, že vnější úhel BCD je větší než vnitřní úhel ABC. Tím je věta dokázána. Q. E. D."
         }
       ],
@@ -2635,7 +2635,7 @@
           "grc_lat": "pantos ara trigōnou hai dyo gōniai dyo orthōn elassones eisi pantēi metalambanomenai; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Tedy v každém trojúhelníku — —.",
-          "cs_mod": "V každém trojúhelníku je tedy součet kterýchkoli dvou úhlů menší než dva pravé úhly (Q.E.D.).",
+          "cs_mod": "V každém trojúhelníku je tedy součet kterýchkoli dvou úhlů menší než dva pravé úhly, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy v každém trojúhelníku součet kterýchkoli dvou úhlů jest menší než dva pravé úhly. Q. E. D."
         }
       ],
@@ -2716,7 +2716,7 @@
           "grc_lat": "pantos ara trigōnou hē meizōn pleura tēn meizona gōnian hypoteinei; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "mnohem větší tedy jest ABC než ACB.",
-          "cs_mod": "V každém trojúhelníku tedy leží proti delší straně větší úhel (Q.E.D.).",
+          "cs_mod": "V každém trojúhelníku tedy leží proti delší straně větší úhel, což bylo třeba dokázat.",
           "cs_mod_gemma": "V každém trojúhelníku je úhel proti delší straně větší."
         }
       ],
@@ -2794,7 +2794,7 @@
           "grc_lat": "pantos ara trigōnou hypo tēn meizona gōnian hē meizōn pleura hypoteinei; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Jest tedy AC delší než AB.",
-          "cs_mod": "V každém trojúhelníku tedy leží proti většímu úhlu delší strana (Q.E.D.).",
+          "cs_mod": "V každém trojúhelníku tedy leží proti většímu úhlu delší strana, což bylo třeba dokázat.",
           "cs_mod_gemma": "V každém trojúhelníku leží proti většímu úhlu delší strana."
         }
       ],
@@ -2879,7 +2879,7 @@
           "grc_lat": "pantos ara trigōnou hai dyo pleurai tēs loipēs meizones eisi pantēi metalambanomenai; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Tedy v každém trojúhelníku — —.",
-          "cs_mod": "V každém trojúhelníku je tedy součet kterýchkoli dvou stran větší než strana třetí (Q.E.D.).",
+          "cs_mod": "V každém trojúhelníku je tedy součet kterýchkoli dvou stran větší než strana třetí, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy v každém trojúhelníku dvě strany po sečtení jsou delší než strana zbývající."
         }
       ],
@@ -2971,7 +2971,7 @@
           "grc_lat": "ean ara trigōnou epi mias tōn pleurōn apo tōn peratōn dyo eutheiai entos systathōsin, hai systatheisai tōn loipōn tou trigōnou dyo pleurōn elattones men eisin, meizona de gōnian periechousin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "tedy BA a AC mnohem delší jsou než BD a DC.",
-          "cs_mod": "Úsečky sestrojené uvnitř trojúhelníku od krajních bodů jedné strany mají tedy menší součet délek než zbývající dvě strany, ale svírají větší úhel (Q.E.D.).",
+          "cs_mod": "Úsečky sestrojené uvnitř trojúhelníku od krajních bodů jedné strany mají tedy menší součet délek než zbývající dvě strany, ale svírají větší úhel, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy úsečky BA a AC jsou mnohem delší než úsečky BD a DC."
         }
       ],
@@ -3062,7 +3062,7 @@
           "grc_lat": "ek triōn ara eutheiōn tōn KZ, ZĒ, ĒK, hai eisin isai trisi tais dotheisais eutheiais tais A, B, G, trigōnon synestatai to KZĒ; hoper edei poiēsai.",
           "en": "Therefore out of the three straight lines KF, FG, GK, which are equal to the three given straight lines A, B, C, the triangle KFG has been constructed. Q. E. F.",
           "cs": "Tedy ze tří přímek KF, FG, (*K, jež se rovnají třem daným přímkám A, B, C, je sestrojen A KFG; což právě bylo vykonati.",
-          "cs_mod": "Z úseček KF, FG, GK rovných daným úsečkám A, B, C byl tedy sestrojen trojúhelník △KFG; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "Z úseček KF, FG, GK rovných daným úsečkám A, B, C byl tedy sestrojen trojúhelník △KFG; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Z úseček KF, FG a KG, které mají délky rovnající se daným úsečkám A, B a C, je sestaven trojúhelník KFG. K. E. F."
         }
       ],
@@ -3152,7 +3152,7 @@
           "grc_lat": "pros ara tēi dotheisēi eutheiai tēi AB kai tōi pros autēi sēmeiōi tōi A tēi dotheisēi gōniai euthygrammōi tēi hypo DGE isē gōnia euthygrammos synestatai hē hypo ZAĒ; hoper edei poiēsai.",
           "en": "Therefore on the given straight line AB, and at the point A on it, the rectilineal angle FAG has been constructed equal to the given rectilineal angle DCE. Q. E. F.",
           "cs": "Ježto tedy obě DC, CE rovnají se jednotlivě oběma FA, AG i základna DE = FG, tedy úhel DCE = FAG.",
-          "cs_mod": "Na dané přímce AB v daném bodě A byl tedy sestrojen úhel ∠FAG rovný danému úhlu ∠DCE; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "Na dané přímce AB v daném bodě A byl tedy sestrojen úhel ∠FAG rovný danému úhlu ∠DCE; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Protože úsečky DC a CE jsou po řadě rovny úsečkám FA a AG a také úsečka DE je rovna úsečce FG, pak úhel DCE je roven úhlu FAG."
         }
       ],
@@ -3243,7 +3243,7 @@
           "grc_lat": "ean ara dyo trigōna tas dyo pleuras dysi pleurais isas echēi hekateran hekaterai, tēn de gōnian tēs gōnias meizona echēi tēn hypo tōn isōn eutheiōn periechomenēn, kai tēn basin tēs baseōs meizona hexei; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Avšak EG = BC, tedy BC > EF.",
-          "cs_mod": "Má-li tedy jeden ze dvou trojúhelníků se dvěma rovnými stranami větší sevřený úhel, má i delší základnu (Q.E.D.).",
+          "cs_mod": "Má-li tedy jeden ze dvou trojúhelníků se dvěma rovnými stranami větší sevřený úhel, má i delší základnu, což bylo třeba dokázat.",
           "cs_mod_gemma": "Protože EG je rovna BC, platí, že BC je delší než EF."
         }
       ],
@@ -3328,7 +3328,7 @@
           "grc_lat": "ean ara dyo trigōna tas dyo pleuras dysi pleurais isas echēi hekateran hekaterai, tēn de basin tēs baseōs meizona echēi, kai tēn gōnian tēs gōnias meizona hexei tēn hypo tōn isōn eutheiōn periechomenēn; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "|",
-          "cs_mod": "Má-li tedy jeden ze dvou trojúhelníků se dvěma rovnými stranami delší základnu, má i větší sevřený úhel (Q.E.D.).",
+          "cs_mod": "Má-li tedy jeden ze dvou trojúhelníků se dvěma rovnými stranami delší základnu, má i větší sevřený úhel, což bylo třeba dokázat.",
           "cs_mod_gemma": "Kdyby dva trojúhelníky měly dvě strany po dvou střídavě rovné a základna jednoho byla delší než základna druhého, pak bude i úhel sevřený těmito dvěma stranami v jednom trojúhelníku větší než v druhém."
         }
       ],
@@ -3420,7 +3420,7 @@
           "grc_lat": "ean ara dyo trigōna tas dyo gōnias dysi gōniais isas echēi hekateran hekaterai kai mian pleuran miai pleurai isēn ētoi tēn pros tais isais gōniais, ē tēn hypoteinousan hypo mian tōn isōn gōniōn, kai tas loipas pleuras tais loipais pleurais isas hexei kai tēn loipēn gōnian tēi loipēi gōniai; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Když mají tedy dva trojúhelníky — —.",
-          "cs_mod": "Dva trojúhelníky se dvěma stejnými úhly a jednou odpovídající stranou stejnou mají tedy rovny i zbývající strany a třetí úhel (Q.E.D.).",
+          "cs_mod": "Dva trojúhelníky se dvěma stejnými úhly a jednou odpovídající stranou stejnou mají tedy rovny i zbývající strany a třetí úhel, což bylo třeba dokázat.",
           "cs_mod_gemma": "Když mají dva trojúhelníky dva úhly dvěma úhlům jednotlivě rovné a jednu stranu jedné straně rovnou, ať už při stejných úhlech nebo proti jednomu ze stejných úhlů, pak budou mít i ostatní strany rovny ostatním stranám zbývajícímu úhlu zbývajícímu."
         }
       ],
@@ -3503,7 +3503,7 @@
           "grc_lat": "ean ara eis dyo eutheias eutheia empiptousa tas enallax gōnias isas allēlais poiēi, parallēloi esontai hai eutheiai; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "18",
-          "cs_mod": "Tvoří-li tedy příčka se dvěma přímkami stejné střídavé úhly, jsou tyto přímky rovnoběžné (Q.E.D.).",
+          "cs_mod": "Tvoří-li tedy příčka se dvěma přímkami stejné střídavé úhly, jsou tyto přímky rovnoběžné, což bylo třeba dokázat.",
           "cs_mod_gemma": "Protože přímka EF protíná přímky AB a CD a tvoří střídavé úhly AEF a EFD, které jsou si rovny, pak jsou přímky AB a CD rovnoběžné."
         }
       ],
@@ -3587,7 +3587,7 @@
           "grc_lat": "ean ara eis dyo eutheias eutheia empiptousa tēn ektos gōnian tēi entos kai apenantion kai epi ta auta merē isēn poiēi ē tas entos kai epi ta auta merē dysin orthais isas, parallēloi esontai hai eutheiai; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "tedy AB || CD.",
-          "cs_mod": "V obou případech jsou tedy přímky AB a CD rovnoběžné (Q.E.D.).",
+          "cs_mod": "V obou případech jsou tedy přímky AB a CD rovnoběžné, což bylo třeba dokázat.",
           "cs_mod_gemma": "Proto úsečky AB a CD jsou rovnoběžné."
         }
       ],
@@ -3671,7 +3671,7 @@
           "grc_lat": "hē ara eis tas parallēlous eutheias eutheia empiptousa tas te enallax gōnias isas allēlais poiei kai tēn ektos tēi entos kai apenantion isēn kai tas entos kai epi ta auta merē dysin orthais isas; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Avšak EGB + BGH = 2R; tedy též AGH + GHD = 2R.",
-          "cs_mod": "Příčka protínající rovnoběžky tedy tvoří stejné střídavé i souhlasné úhly a přilehlé vnitřní úhly o součtu dvou pravých (Q.E.D.).",
+          "cs_mod": "Příčka protínající rovnoběžky tedy tvoří stejné střídavé i souhlasné úhly a přilehlé vnitřní úhly o součtu dvou pravých, což bylo třeba dokázat.",
           "cs_mod_gemma": "Neboť kdyby úhel AGH nebyl roven úhlu GHD, pak by jeden z nich byl větší. Nechť je úhel AGH větší. Přičtěme k oběma úhlům úhel BGH; tedy součet úhlů AGH a BGH je větší než součet úhlů BGH a GHD. Ale součet úhlů AGH a BGH se rovná dvěma pravým úhlům; [I. 13] tedy součet úhlů BGH a GHD je menší než dva pravé úhly. Protože ramena úhlů, která jsou menší než dva pravé úhly, pokud jsou prodloužena do nekonečna, se protínají; [Post. 5] tedy přímky AB a CD, pokud by byly prodlouženy do nekonečna, by se protínaly; ale to není možné, protože jsou podle předpokladu rovnoběžné. Proto úhel AGH není různý od úhlu GHD a je mu roven. Avšak úhel AGH je roven úhlu EGB; [I. 15] tedy i úhel EGB je roven úhlu GHD. Přičtěme k oběma úhlům úhel BGH; tedy součet úhlů EGB a BGH se rovná součtu úhlů BGH a GHD. Ale součet úhlů EGB a BGH se rovná dvěma pravým úhlům; [I. 13] tedy i součet úhlů BGH a GHD se rovná dvěma pravým úhlům."
         }
       ],
@@ -3757,7 +3757,7 @@
           "grc_lat": "Hai ara tēi autēi eutheiai parallēloi kai allēlais eisi parallēloi; hoper edei deixai.",
           "en": "Therefore AB is parallel to CD. Q. E. D.",
           "cs": "Tedy AB je rovnoběžná s CD.",
-          "cs_mod": "Podle věty I.27 je tedy přímka AB rovnoběžná s přímkou CD (Q.E.D.).",
+          "cs_mod": "Podle věty I.27 je tedy přímka AB rovnoběžná s přímkou CD, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy úsečka AB je rovnoběžná s úsečkou CD."
         }
       ],
@@ -3842,7 +3842,7 @@
           "grc_lat": "dia tou dothentos ara sēmeiou tou A tēi dotheisēi eutheiai tēi BG parallēlos eutheia grammē ēktai hē EAZ; hoper edei poiēsai.",
           "en": "Therefore through the given point A the straight line EAF has been drawn parallel to the given straight line BC. Q. E. F.",
           "cs": "Tedy daným bodem A vedena jest přímka EAF s BC rovnoběžná;\ncož právě bylo vykonati.",
-          "cs_mod": "Daným bodem A byla tedy vedena přímka EAF rovnoběžná s danou přímkou BC; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "Daným bodem A byla tedy vedena přímka EAF rovnoběžná s danou přímkou BC; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Protože polopřímka EAF prochází daným bodem A, byla sestrojena rovnoběžně s přímkou BC. K. E. F."
         }
       ],
@@ -3925,7 +3925,7 @@
           "grc_lat": "pantos ara trigōnou mias tōn pleurōn prosekblētheisēs hē ektos gōnia dysi tais entos kai apenantion isē estin, kai hai entos tou trigōnou treis gōniai dysin orthais isai eisin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "pravím, že se vnější úhel ACD rovná dvěma vnitřním protějším CAB a ABC, a tři vnitřní úhly trojúhelníku ABC, BCA a CAB rovnají se dvěma pravým.",
-          "cs_mod": "V každém trojúhelníku se tedy vnější úhel rovná součtu dvou protilehlých vnitřních úhlů a součet vnitřních úhlů se rovná dvěma pravým (Q.E.D.).",
+          "cs_mod": "V každém trojúhelníku se tedy vnější úhel rovná součtu dvou protilehlých vnitřních úhlů a součet vnitřních úhlů se rovná dvěma pravým, což bylo třeba dokázat.",
           "cs_mod_gemma": "Prohlásím tedy, že vnější úhel ACD je roven vnitřním protilehlým úhlům CAB a ABC, a tři vnitřní úhly trojúhelníku ABC – BCA a CAB – se rovnají dvěma pravým úhlům."
         }
       ],
@@ -4009,7 +4009,7 @@
           "grc_lat": "hai ara tas isas te kai parallēlous epi ta auta merē epizeugnyousai eutheiai kai autai isai te kai parallēloi eisin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Bylo však dokázáno, že jest jí též rovna.",
-          "cs_mod": "Úsečky AC a BD jsou tedy stejně dlouhé i rovnoběžné (Q.E.D.).",
+          "cs_mod": "Úsečky AC a BD jsou tedy stejně dlouhé i rovnoběžné, což bylo třeba dokázat.",
           "cs_mod_gemma": "Byla již dříve dokázána její rovnost."
         }
       ],
@@ -4094,7 +4094,7 @@
           "grc_lat": "hē ara BG diametros dicha temnei to ABGD parallēlogrammon; hoper edei deixai.",
           "en": "Therefore the diameter BC bisects the parallelogram ACDB. Q. E. D.",
           "cs": "Tedy úhlopříčka BC rovnoběžník ABCD půlí; což právě bylo dokázati.",
-          "cs_mod": "Úhlopříčka BC tedy půlí rovnoběžník ACDB na dvě stejné části (Q.E.D.).",
+          "cs_mod": "Úhlopříčka BC tedy půlí rovnoběžník ACDB na dvě stejné části, což bylo třeba dokázat.",
           "cs_mod_gemma": "Protože AB je shodná s CD a BC je společná, strany AB, BC jsou shodné se stranami DC, CB a úhel ABC je shodný s úhlem BCD, proto je i strana AC shodná s DB a △ABC je shodný s △DCB."
         }
       ],
@@ -4187,7 +4187,7 @@
           "grc_lat": "ta ara parallēlogramma ta epi tēs autēs baseōs onta kai en tais autais parallēlois isa allēlois estin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "celý tedy rovnoběžník ABCD rovná se celému rovnoběžníku EBCF.",
-          "cs_mod": "Rovnoběžníky na téže základně a mezi týmiž rovnoběžkami mají tedy stejný obsah (Q.E.D.).",
+          "cs_mod": "Rovnoběžníky na téže základně a mezi týmiž rovnoběžkami mají tedy stejný obsah, což bylo třeba dokázat.",
           "cs_mod_gemma": "Rovnoběžníky ABCD a EBCF leží na téže základně BC a jsou sevřeny stejnými rovnoběžkami AF a BC."
         }
       ],
@@ -4277,7 +4277,7 @@
           "grc_lat": "ta ara parallēlogramma ta epi isōn baseōn onta kai en tais autais parallēlois isa allēlois estin; hoper edei deixai.",
           "en": "For the same reason also EFGH is equal to the same EBCH; [I. 35] so that the parallelogram ABCD is also equal to EFGH. [C.N. 1] Therefore etc. Q. E. D.",
           "cs": "Z téže příčiny ovšem též EFGH = EBCH;, a tak i rovnoběžník ABCD = EFGH.",
-          "cs_mod": "Ze stejného důvodu má rovnoběžník EFGH stejný obsah jako EBCH (podle I.35); tedy rovnoběžníky ABCD a EFGH mají stejný obsah (Q.E.D.).",
+          "cs_mod": "Ze stejného důvodu má rovnoběžník EFGH stejný obsah jako EBCH (podle I.35); tedy rovnoběžníky ABCD a EFGH mají stejný obsah, což bylo třeba dokázat.",
           "cs_mod_gemma": "Z téže příčiny platí i EFGH = EBCH a tedy rovnoběžník ABCD je také roven EFGH."
         }
       ],
@@ -4365,7 +4365,7 @@
           "grc_lat": "ta ara trigōna ta epi tēs autēs baseōs onta kai en tais autais parallēlois isa allēlois estin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DBC.",
-          "cs_mod": "Trojúhelníky na téže základně a mezi týmiž rovnoběžkami mají tedy stejný obsah (Q.E.D.).",
+          "cs_mod": "Trojúhelníky na téže základně a mezi týmiž rovnoběžkami mají tedy stejný obsah, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy trojúhelník ABC je roven trojúhelníku DBC."
         }
       ],
@@ -4457,7 +4457,7 @@
           "grc_lat": "ta ara trigōna ta epi isōn baseōn onta kai en tais autais parallēlois isa allēlois estin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DEF.",
-          "cs_mod": "Trojúhelníky na stejně dlouhých základnách a mezi týmiž rovnoběžkami mají tedy stejný obsah (Q.E.D.).",
+          "cs_mod": "Trojúhelníky na stejně dlouhých základnách a mezi týmiž rovnoběžkami mají tedy stejný obsah, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy trojúhelník ABC je roven trojúhelníku DEF."
         }
       ],
@@ -4539,7 +4539,7 @@
           "grc_lat": "ta ara isa trigōna ta epi tēs autēs baseōs onta kai epi ta auta merē kai en tais autais parallēlois estin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "tedy AD || BC.",
-          "cs_mod": "Přímka AD je tedy rovnoběžná se základnou BC (Q.E.D.).",
+          "cs_mod": "Přímka AD je tedy rovnoběžná se základnou BC, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy AD je rovnoběžná s BC."
         }
       ],
@@ -4624,7 +4624,7 @@
           "grc_lat": "ta ara isa trigōna ta epi isōn baseōn onta kai epi ta auta merē kai en tais autais parallēlois estin; hoper edei deixai.",
           "en": "Similarly we can prove that neither is any other straight line except AD; therefore AD is parallel to BE. Therefore etc. Q. E. D.]",
           "cs": "Podobně dokážeme, že ani žádná jiná kromě AD; tedy AD || BE.",
-          "cs_mod": "Obdobně se ukáže, že ani žádná jiná přímka kromě AD není rovnoběžná s BE; platí tedy AD ∥ BE (Q.E.D.).",
+          "cs_mod": "Obdobně se ukáže, že ani žádná jiná přímka kromě AD není rovnoběžná s BE; platí tedy AD ∥ BE, což bylo třeba dokázat.",
           "cs_mod_gemma": "Nuže nechť je spojena úsečka AD; tvrdím, že AD je rovnoběžná s BE. Jestliže tomu tak není, nechť bude z bodu A vedena polopřímka AF rovnoběžná s BE a nechť je spojeno úsečka FE. Pak △ABC je shodný s △FCE; neboť leží na stejných základenách BC, CE a mezi týmiž rovnoběžkami BE, AF [I. 38]. Ale △ABC je shodný s △DCE; proto i △DCE je shodný s △FCE, což je nemožné, protože větší trojúhelník by byl shodný s menším. Proto AF není rovnoběžná s BE. Podobně dokážeme, že ani žádná jiná úsečka kromě AD; tedy AD je rovnoběžná s BE."
         }
       ],
@@ -4704,7 +4704,7 @@
           "grc_lat": "ean ara parallēlogrammon trigōnōi basin te echēi tēn autēn kai en tais autais parallēlois ēi, diplasion esti to parallēlogrammon tou trigōnou; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "a tak rovnoběžník ABCD je dvakrát větší také než trojúhelník EBC.",
-          "cs_mod": "Obsah rovnoběžníku ABCD je tedy dvojnásobkem obsahu trojúhelníku △EBC (Q.E.D.).",
+          "cs_mod": "Obsah rovnoběžníku ABCD je tedy dvojnásobkem obsahu trojúhelníku △EBC, což bylo třeba dokázat.",
           "cs_mod_gemma": "Když má rovnoběžník se trojúhelníkem stejnou stranu a leží mezi stejnými rovnoběžkami, je rovnoběžník dvakrát větší než trojúhelník."
         }
       ],
@@ -4790,7 +4790,7 @@
           "grc_lat": "tōi ara dothenti trigōnōi tōi ABG ison parallēlogrammon synestatai to ZEGĒ en gōniai tēi hypo GEZ, hētis estin isē tēi D; hoper edei poiēsai.",
           "en": "Therefore the parallelogram FECG has been constructed equal to the given triangle ABC, in the angle CEF which is equal to D. Q. E. F.",
           "cs": "Tedy na úhlu CEF, jenž je stejný s'D, sestrojen jest rovnoběžník FECG rovný danému trojúhelníku ABC; což právě bylo vykonati.",
-          "cs_mod": "Byl tedy sestrojen rovnoběžník FECG se stejným obsahem jako daný trojúhelník △ABC a s úhlem ∠CEF rovným D; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "Byl tedy sestrojen rovnoběžník FECG se stejným obsahem jako daný trojúhelník △ABC a s úhlem ∠CEF rovným D; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Tedy na úhlu CEF, který je roven danému úhlu D, sestrojíme rovnoběžník FECG rovný danému trojúhelníku ABC; což bylo třeba sestrojit."
         }
       ],
@@ -4879,7 +4879,7 @@
           "grc_lat": "pantos ara parallēlogrammou chōriou tōn peri tēn diametron parallēlogrammōn ta paraplērōmata isa allēlois estin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "tedy zbývající doplněk BK rovná se zbývajícímu doplňku KD.",
-          "cs_mod": "Doplňky BK a KD mají tedy stejný obsah (Q.E.D.).",
+          "cs_mod": "Doplňky BK a KD mají tedy stejný obsah, což bylo třeba dokázat.",
           "cs_mod_gemma": "Tedy zbývající doplňky jsou si rovny."
         }
       ],
@@ -4977,7 +4977,7 @@
           "grc_lat": "para tēn dotheisan ara eutheian tēn AB tōi dothenti trigōnōi tōi G ison parallēlogrammon parabeblētai to LB en gōniai tēi hypo ABM, hē estin isē tēi D; hoper edei poiēsai.",
           "en": "Therefore the parallelogram LB equal to the given triangle C has been applied to the given straight line AB, in the angle ABM which is equal to D. Q. E. F.",
           "cs": "K dané tedy přímce AB daným úhlem ABM, který jest stejný s D, přistaven jest rovnoběžník rovný danému A C; což právě bylo vykonati.",
-          "cs_mod": "K dané úsečce AB byl tedy přiložen rovnoběžník LB s úhlem ∠ABM = D a se stejným obsahem jako daný trojúhelník C; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "K dané úsečce AB byl tedy přiložen rovnoběžník LB s úhlem ∠ABM = D a se stejným obsahem jako daný trojúhelník C; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "K dané tedy úsečce AB, s daným úhlem ABM, který je roven D, přistaven jest rovnoběžník rovný danému trojúhelníku C; což právě bylo třeba sestrojit."
         }
       ],
@@ -5069,7 +5069,7 @@
           "grc_lat": "tōi ara dothenti euthygrammōi tōi ABGD ison parallēlogrammon synestatai to KZLM en gōniai tēi hypo ZKM, hē estin isē tēi dotheisēi tēi E; hoper edei poiēsai.",
           "en": "Therefore the parallelogram KFLM has been constructed equal to the given rectilineal figure ABCD, in the angle FKM which is equal to the given angle E. Q. E. F.",
           "cs": "Veďme spojnici DB a sestrojme rovnoběžník FH rovný trojúhelníku ABD na úhlu HKF, a přistavme ku přímce GH rovnoběžník GM rovný trojúhelníku DBC na úhlu GHM.",
-          "cs_mod": "Byl tedy sestrojen rovnoběžník KFLM s úhlem ∠FKM = E a se stejným obsahem jako daný mnohoúhelník ABCD; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "Byl tedy sestrojen rovnoběžník KFLM s úhlem ∠FKM = E a se stejným obsahem jako daný mnohoúhelník ABCD; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Veďme spojnici DB a sestrojme rovnoběžník FH rovný trojúhelníku ABD na úhlu HKF, a přistavme k přímce GH rovnoběžník GM rovný trojúhelníku DBC na úhlu GHM. Tímto způsobem byl sestrojován rovnoběžník KFLM rovný danému útvaru ABCD v úhlu FKM, který se rovná danému úhlu E. Q. E. F."
         }
       ],
@@ -5155,7 +5155,7 @@
           "grc_lat": "tetragōnon ara estin; kai estin apo tēs AB eutheias anagegrammenon; hoper edei poiēsai.",
           "en": "Therefore it is a square; and it is described on the straight line AB. Q. E. F.",
           "cs": "což právě bylo vykonati.",
-          "cs_mod": "Útvar ADEB je tedy čtverec sestrojený na dané úsečce AB; což bylo třeba sestrojit (Q.E.F.).",
+          "cs_mod": "Útvar ADEB je tedy čtverec sestrojený na dané úsečce AB; což bylo třeba sestrojit, což bylo třeba sestrojit.",
           "cs_mod_gemma": "Tím je čtverec narýsován na dané úsečce."
         }
       ],
@@ -5381,7 +5381,7 @@
           "step": 10,
           "part": "conclusion",
           "op_label": "Závěr (Symperasma) · BDEC = GB + HC",
-          "claim": "Sečtením BL + CL = GB + HC dostáváme BDEC = GB + HC, tedy BC² = BA² + AC² (Q.E.D.).",
+          "claim": "Sečtením BL + CL = GB + HC dostáváme BDEC = GB + HC, tedy BC² = BA² + AC², což bylo třeba dokázat.",
           "focus": [
             "tri:BDEC",
             "tri:GB",
@@ -5391,7 +5391,7 @@
           "grc_lat": "holon ara to BDEG tetragōnon dysi tois ĒB, THG tetragōnois ison estin. kai esti to men BDEG tetragōnon apo tēs BG anagraphen, ta de ĒB, THG apo tōn BA, AG. to ara apo tēs BG pleuras tetragōnon ison esti tois apo tōn BA, AG pleurōn tetragōnois; hoper edei deixai.",
           "en": "therefore the whole square BDEC is equal to the two squares GB, HC. [C.N. 2] And the square BDEC is described on BC, and the squares GB, HC on BA, AC. Therefore the square on the side BC is equal to the squares on the sides BA, AC. Q. E. D.",
           "cs": "Celý tedy čtverec BDEC rovná se součtu obou čtverců GB, HC. I jest čtverec BDEC narýsován na BC, a GB, HC na BA, AC. Tedy BC² = BA² + AC². Tedy v pravoúhlých trojúhelnících — —.",
-          "cs_mod": "Součtem má tedy celý čtverec BDEC nad přeponou BC stejný obsah jako součet čtverců GB a HC nad odvěsnami BA a AC: BC² = BA² + AC² (Q.E.D.)."
+          "cs_mod": "Součtem má tedy celý čtverec BDEC nad přeponou BC stejný obsah jako součet čtverců GB a HC nad odvěsnami BA a AC: BC² = BA² + AC², což bylo třeba dokázat."
         }
       ],
       "raw_servit_refined": "XLVII.\nV pravoúhlých trojúhelnících čtverec na straně proti úhlu pravému ležící rovná se čtvercům na stra- nách pravý úhel svírajících (»věta Pythagorova«).\n\nTrojúhelníkem pravoúhlým buď ABC, maje pravý úhel BAC; pravím, že čtverec na BC rovná se součtem čtvercům na BA a na AC.\n\nNuže buď narýrován na BC čtverec BDEC, na BA, AC pak GB, HC, a z bodu A vedena buď AZ || BD nebo CZF a spoj nice AD, FC. A ježto úhly BAC i BAG jsou pravé, tož na jakési přímce BA a při bodě A na ní dvě přímky AC, AG na rozličných stranách tvoří stýkavé úhly rovné dvěma pravým, tedy CA, AG činí přímku; z téže příčiny ovšem též BA, AH činí přímku (I. xiv.). A ježto úhel DBC = FBA, oba totiž jsou pravé; společný přičtěmež ABC; tedy: celý úhel DBA = FBC. A ježto DB = BC a FB = BA, jsou ovšem strany AB, BD oběma stranám FB, BC jednotlivě rovny, a úhel ABD = FBC; tedy základna AD = FC a trojúhelník ABD = trojúhelník FBC; a dvakrát větší než trojúhelník ABD jest rovnoběžník BL; neboť mají touž základnu a jsou mezi týmiž rovnoběžkami BD, AL (I. xli.). A dvakrát větší než trojúhelník FBC je čtverec GB, neboť mají touž základnu a jsou mezí týmiž rovnoběžkami ZB, GC. [Dvoj- násobky pak týchž veličin jsou si rovny.] Tedy též rovnoběžník BL rovná se čtverci GB. :",
@@ -5475,7 +5475,7 @@
           "grc_lat": "ean ara trigōnou to apo mias tōn pleurōn tetragōnon ison ēi tois apo tōn loipōn tou trigōnou dyo pleurōn tetragōnois, hē periechomenē gōnia hypo tōn loipōn tou trigōnou dyo pleurōn orthē estin; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
           "cs": "pravý tedy též ∠BAC.",
-          "cs_mod": "Úhel ∠BAC sevřený stranami BA a AC je tedy pravý (Q.E.D.).",
+          "cs_mod": "Úhel ∠BAC sevřený stranami BA a AC je tedy pravý, což bylo třeba dokázat.",
           "cs_mod_gemma": "Proto je i ∠BAC pravý."
         }
       ],
