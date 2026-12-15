@@ -1,8 +1,8 @@
 {
   "meta": {
-    "total_nodes": 113,
-    "total_edges": 412,
-    "max_layer": 23
+    "total_nodes": 129,
+    "total_edges": 514,
+    "max_layer": 29
   },
   "nodes": [
     {
@@ -15,7 +15,7 @@
       "title_en": "Things which are equal to the same thing are also equal to one another.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 17
+      "out_degree": 18
     },
     {
       "id": "I.Post.1",
@@ -75,7 +75,7 @@
       "title_en": "To describe a circle with any centre and distance.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 6
+      "out_degree": 8
     },
     {
       "id": "I.4",
@@ -87,7 +87,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 19
+      "out_degree": 23
     },
     {
       "id": "I.Post.4",
@@ -171,7 +171,7 @@
       "title_en": "Of quadrilateral figures, a square is that which is both equilateral and right-angled; an oblong that which is right-angled but not equilateral; a rhombus that which is equilateral but not right-angled; and a rhomboid that which has its opposite sides and angles equal to one another but is neither equilateral nor right-angled. And let quadrilaterals other than these be called trapezia.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "I.Def.23",
@@ -219,7 +219,7 @@
       "title_en": "Given two unequal straight lines, to cut off from the greater a straight line equal to the less.",
       "layer": 3,
       "in_degree": 5,
-      "out_degree": 18
+      "out_degree": 19
     },
     {
       "id": "I.5",
@@ -231,7 +231,7 @@
       "title_en": "In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.",
       "layer": 4,
       "in_degree": 4,
-      "out_degree": 13
+      "out_degree": 15
     },
     {
       "id": "I.6",
@@ -243,7 +243,7 @@
       "title_en": "If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.",
       "layer": 4,
       "in_degree": 3,
-      "out_degree": 4
+      "out_degree": 7
     },
     {
       "id": "I.7",
@@ -267,7 +267,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.",
       "layer": 6,
       "in_degree": 1,
-      "out_degree": 10
+      "out_degree": 12
     },
     {
       "id": "I.9",
@@ -279,7 +279,7 @@
       "title_en": "To bisect a given rectilineal angle.",
       "layer": 7,
       "in_degree": 4,
-      "out_degree": 1
+      "out_degree": 5
     },
     {
       "id": "I.11",
@@ -291,7 +291,7 @@
       "title_en": "To draw a straight line at right angles to a given straight line from a given point on it.",
       "layer": 7,
       "in_degree": 4,
-      "out_degree": 14
+      "out_degree": 17
     },
     {
       "id": "I.10",
@@ -303,7 +303,7 @@
       "title_en": "To bisect a given finite straight line.",
       "layer": 8,
       "in_degree": 3,
-      "out_degree": 12
+      "out_degree": 14
     },
     {
       "id": "I.13",
@@ -315,7 +315,7 @@
       "title_en": "If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.",
       "layer": 8,
       "in_degree": 4,
-      "out_degree": 7
+      "out_degree": 9
     },
     {
       "id": "I.12",
@@ -327,7 +327,7 @@
       "title_en": "To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.",
       "layer": 9,
       "in_degree": 6,
-      "out_degree": 8
+      "out_degree": 10
     },
     {
       "id": "I.14",
@@ -351,7 +351,7 @@
       "title_en": "If two straight lines cut one another, they make the vertical angles equal to one another.",
       "layer": 9,
       "in_degree": 4,
-      "out_degree": 7
+      "out_degree": 8
     },
     {
       "id": "III.1",
@@ -363,7 +363,7 @@
       "title_en": "To find the centre of a given circle.",
       "layer": 9,
       "in_degree": 4,
-      "out_degree": 17
+      "out_degree": 22
     },
     {
       "id": "I.16",
@@ -387,7 +387,7 @@
       "title_en": "A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior angles on the same side equal to two right angles.",
       "layer": 10,
       "in_degree": 5,
-      "out_degree": 11
+      "out_degree": 12
     },
     {
       "id": "III.5",
@@ -447,7 +447,7 @@
       "title_en": "If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.",
       "layer": 11,
       "in_degree": 4,
-      "out_degree": 2
+      "out_degree": 5
     },
     {
       "id": "I.27",
@@ -495,7 +495,7 @@
       "title_en": "If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite angle on the same side, or the interior angles on the same side equal to two right angles, the straight lines will be parallel to one another.",
       "layer": 12,
       "in_degree": 3,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "I.30",
@@ -507,7 +507,7 @@
       "title_en": "Straight lines parallel to the same straight line are also parallel to one another.",
       "layer": 12,
       "in_degree": 3,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "I.33",
@@ -531,7 +531,7 @@
       "title_en": "In parallelogrammic areas the opposite sides and angles are equal to one another, and the diameter bisects the areas.",
       "layer": 12,
       "in_degree": 4,
-      "out_degree": 12
+      "out_degree": 14
     },
     {
       "id": "III.3",
@@ -639,7 +639,7 @@
       "title_en": "Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one. [I. 20]",
       "layer": 14,
       "in_degree": 4,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
       "id": "I.36",
@@ -687,7 +687,7 @@
       "title_en": "The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle, and into the space between the straight line and the circumference another straight line cannot be interposed; further the angle of the semicircle is greater, and the remaining angle less, than any acute rectilineal angle.",
       "layer": 14,
       "in_degree": 5,
-      "out_degree": 4
+      "out_degree": 11
     },
     {
       "id": "III.18",
@@ -699,7 +699,7 @@
       "title_en": "If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.",
       "layer": 14,
       "in_degree": 5,
-      "out_degree": 3
+      "out_degree": 6
     },
     {
       "id": "I.23",
@@ -711,7 +711,7 @@
       "title_en": "On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.",
       "layer": 15,
       "in_degree": 2,
-      "out_degree": 9
+      "out_degree": 11
     },
     {
       "id": "III.13",
@@ -783,7 +783,7 @@
       "title_en": "Through a given point to draw a straight line parallel to a given straight line.",
       "layer": 16,
       "in_degree": 2,
-      "out_degree": 17
+      "out_degree": 18
     },
     {
       "id": "III.24",
@@ -831,7 +831,7 @@
       "title_en": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.",
       "layer": 17,
       "in_degree": 4,
-      "out_degree": 6
+      "out_degree": 10
     },
     {
       "id": "I.37",
@@ -915,7 +915,7 @@
       "title_en": "In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.",
       "layer": 17,
       "in_degree": 4,
-      "out_degree": 2
+      "out_degree": 4
     },
     {
       "id": "I.39",
@@ -1014,6 +1014,18 @@
       "out_degree": 1
     },
     {
+      "id": "IV.3",
+      "short_id": "IV.3",
+      "book": 4,
+      "number": 3,
+      "kind": "construction",
+      "title_cs": "Kolem dané kružnice opsat trojúhelník shodných úhlů s daným trojúhelníkem.",
+      "title_en": "About a given circle to circumscribe a triangle equiangular with a given triangle.",
+      "layer": 18,
+      "in_degree": 7,
+      "out_degree": 4
+    },
+    {
       "id": "I.42",
       "short_id": "I.42",
       "book": 1,
@@ -1035,7 +1047,7 @@
       "title_en": "In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.",
       "layer": 19,
       "in_degree": 6,
-      "out_degree": 10
+      "out_degree": 11
     },
     {
       "id": "II.5",
@@ -1107,7 +1119,7 @@
       "title_en": "In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.",
       "layer": 19,
       "in_degree": 3,
-      "out_degree": 1
+      "out_degree": 4
     },
     {
       "id": "III.30",
@@ -1119,7 +1131,7 @@
       "title_en": "To bisect a given circumference.",
       "layer": 19,
       "in_degree": 4,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "I.44",
@@ -1179,7 +1191,7 @@
       "title_en": "To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",
       "layer": 20,
       "in_degree": 5,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "II.12",
@@ -1239,7 +1251,7 @@
       "title_en": "In equal circles equal circumferences are subtended by equal straight lines.",
       "layer": 20,
       "in_degree": 3,
-      "out_degree": 0
+      "out_degree": 2
     },
     {
       "id": "III.35",
@@ -1287,7 +1299,7 @@
       "title_en": "Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.",
       "layer": 21,
       "in_degree": 7,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "III.31",
@@ -1299,7 +1311,7 @@
       "title_en": "In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.",
       "layer": 21,
       "in_degree": 7,
-      "out_degree": 2
+      "out_degree": 4
     },
     {
       "id": "III.37",
@@ -1311,7 +1323,19 @@
       "title_en": "If a point be taken outside a circle and from the point there fall on the circle two straight lines, if one of them cut the circle, and the other fall on it, and if further the rectangle contained by the whole of the straight line which cuts the circle and the straight line intercepted on it outside between the point and the convex circumference be equal to the square on the straight line which falls on the circle, the straight line which falls on it will touch the circle.",
       "layer": 21,
       "in_degree": 6,
-      "out_degree": 0
+      "out_degree": 1
+    },
+    {
+      "id": "IV.15",
+      "short_id": "IV.15",
+      "book": 4,
+      "number": 15,
+      "kind": "construction",
+      "title_cs": "Do dané kružnice vepsat pravidelný šestiúhelník (jeho strana se rovná poloměru kružnice).",
+      "title_en": "In a given circle to inscribe an equilateral and equiangular hexagon.",
+      "layer": 21,
+      "in_degree": 9,
+      "out_degree": 1
     },
     {
       "id": "II.14",
@@ -1335,7 +1359,19 @@
       "title_en": "If a straight line touch a circle, and from the point of contact there be drawn across, in the circle, a straight line cutting the circle, the angles which it makes with the tangent will be equal to the angles in the alternate segments of the circle.",
       "layer": 22,
       "in_degree": 6,
-      "out_degree": 2
+      "out_degree": 4
+    },
+    {
+      "id": "IV.6",
+      "short_id": "IV.6",
+      "book": 4,
+      "number": 6,
+      "kind": "construction",
+      "title_cs": "Do dané kružnice vepsat čtverec.",
+      "title_en": "In a given circle to inscribe a square.",
+      "layer": 22,
+      "in_degree": 7,
+      "out_degree": 3
     },
     {
       "id": "III.33",
@@ -1359,6 +1395,162 @@
       "title_en": "From a given circle to cut off a segment admitting an angle equal to a given rectilineal angle.",
       "layer": 23,
       "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "IV.2",
+      "short_id": "IV.2",
+      "book": 4,
+      "number": 2,
+      "kind": "construction",
+      "title_cs": "Do dané kružnice vepsat trojúhelník shodných úhlů s daným trojúhelníkem.",
+      "title_en": "In a given circle to inscribe a triangle equiangular with a given triangle.",
+      "layer": 23,
+      "in_degree": 5,
+      "out_degree": 2
+    },
+    {
+      "id": "IV.5",
+      "short_id": "IV.5",
+      "book": 4,
+      "number": 5,
+      "kind": "construction",
+      "title_cs": "Kolem daného trojúhelníku opsat kružnici.",
+      "title_en": "About a given triangle to circumscribe a circle.",
+      "layer": 23,
+      "in_degree": 5,
+      "out_degree": 4
+    },
+    {
+      "id": "IV.9",
+      "short_id": "IV.9",
+      "book": 4,
+      "number": 9,
+      "kind": "construction",
+      "title_cs": "Kolem daného čtverce opsat kružnici.",
+      "title_en": "About a given square to circumscribe a circle.",
+      "layer": 23,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "IV.4",
+      "short_id": "IV.4",
+      "book": 4,
+      "number": 4,
+      "kind": "construction",
+      "title_cs": "Do daného trojúhelníku vepsat kružnici.",
+      "title_en": "In a given triangle to inscribe a circle.",
+      "layer": 24,
+      "in_degree": 5,
+      "out_degree": 3
+    },
+    {
+      "id": "IV.8",
+      "short_id": "IV.8",
+      "book": 4,
+      "number": 8,
+      "kind": "construction",
+      "title_cs": "Do daného čtverce vepsat kružnici.",
+      "title_en": "In a given square to inscribe a circle.",
+      "layer": 24,
+      "in_degree": 6,
+      "out_degree": 0
+    },
+    {
+      "id": "IV.13",
+      "short_id": "IV.13",
+      "book": 4,
+      "number": 13,
+      "kind": "construction",
+      "title_cs": "Do daného pravidelného pětiúhelníku vepsat kružnici.",
+      "title_en": "In a given pentagon, which is equilateral and equiangular, to inscribe a circle.",
+      "layer": 24,
+      "in_degree": 6,
+      "out_degree": 1
+    },
+    {
+      "id": "IV.7",
+      "short_id": "IV.7",
+      "book": 4,
+      "number": 7,
+      "kind": "construction",
+      "title_cs": "Kolem dané kružnice opsat čtverec.",
+      "title_en": "About a given circle to circumscribe a square.",
+      "layer": 25,
+      "in_degree": 8,
+      "out_degree": 1
+    },
+    {
+      "id": "IV.14",
+      "short_id": "IV.14",
+      "book": 4,
+      "number": 14,
+      "kind": "construction",
+      "title_cs": "Kolem daného pravidelného pětiúhelníku opsat kružnici.",
+      "title_en": "About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.",
+      "layer": 25,
+      "in_degree": 5,
+      "out_degree": 0
+    },
+    {
+      "id": "IV.1",
+      "short_id": "IV.1",
+      "book": 4,
+      "number": 1,
+      "kind": "construction",
+      "title_cs": "Do dané kružnice zapustit tětivu rovnou dané úsečce, která není delší než průměr kružnice.",
+      "title_en": "Into a given circle to fit a straight line equal to a given straight line which is not greater than the diameter of the circle.",
+      "layer": 26,
+      "in_degree": 5,
+      "out_degree": 2
+    },
+    {
+      "id": "IV.10",
+      "short_id": "IV.10",
+      "book": 4,
+      "number": 10,
+      "kind": "construction",
+      "title_cs": "Sestrojit rovnoramenný trojúhelník, jehož každý úhel u základny je dvojnásobkem úhlu při vrcholu (36°–72°–72°).",
+      "title_en": "To construct an isosceles triangle having each of the angles at the base double of the remaining one.",
+      "layer": 27,
+      "in_degree": 8,
+      "out_degree": 1
+    },
+    {
+      "id": "IV.11",
+      "short_id": "IV.11",
+      "book": 4,
+      "number": 11,
+      "kind": "construction",
+      "title_cs": "Do dané kružnice vepsat pravidelný pětiúhelník.",
+      "title_en": "In a given circle to inscribe an equilateral and equiangular pentagon.",
+      "layer": 28,
+      "in_degree": 7,
+      "out_degree": 2
+    },
+    {
+      "id": "IV.12",
+      "short_id": "IV.12",
+      "book": 4,
+      "number": 12,
+      "kind": "construction",
+      "title_cs": "Kolem dané kružnice opsat pravidelný pětiúhelník.",
+      "title_en": "About a given circle to circumscribe an equilateral and equiangular pentagon.",
+      "layer": 29,
+      "in_degree": 9,
+      "out_degree": 0
+    },
+    {
+      "id": "IV.16",
+      "short_id": "IV.16",
+      "book": 4,
+      "number": 16,
+      "kind": "construction",
+      "title_cs": "Do dané kružnice vepsat pravidelný patnáctiúhelník.",
+      "title_en": "In a given circle to inscribe a fifteen-angled figure which shall be both equilateral and equiangular.",
+      "layer": 29,
+      "in_degree": 6,
       "out_degree": 0
     }
   ],
@@ -3010,6 +3202,414 @@
     {
       "from": "III.36",
       "to": "III.37"
+    },
+    {
+      "from": "I.3",
+      "to": "IV.1"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "IV.1"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "IV.1"
+    },
+    {
+      "from": "III.15",
+      "to": "IV.1"
+    },
+    {
+      "from": "IV.7",
+      "to": "IV.1"
+    },
+    {
+      "from": "I.23",
+      "to": "IV.2"
+    },
+    {
+      "from": "I.32",
+      "to": "IV.2"
+    },
+    {
+      "from": "III.16",
+      "to": "IV.2"
+    },
+    {
+      "from": "III.32",
+      "to": "IV.2"
+    },
+    {
+      "from": "IV.3",
+      "to": "IV.2"
+    },
+    {
+      "from": "I.13",
+      "to": "IV.3"
+    },
+    {
+      "from": "I.23",
+      "to": "IV.3"
+    },
+    {
+      "from": "I.32",
+      "to": "IV.3"
+    },
+    {
+      "from": "III.1",
+      "to": "IV.3"
+    },
+    {
+      "from": "III.16",
+      "to": "IV.3"
+    },
+    {
+      "from": "III.18",
+      "to": "IV.3"
+    },
+    {
+      "from": "IV.4",
+      "to": "IV.3"
+    },
+    {
+      "from": "I.12",
+      "to": "IV.4"
+    },
+    {
+      "from": "I.26",
+      "to": "IV.4"
+    },
+    {
+      "from": "I.9",
+      "to": "IV.4"
+    },
+    {
+      "from": "III.16",
+      "to": "IV.4"
+    },
+    {
+      "from": "IV.5",
+      "to": "IV.4"
+    },
+    {
+      "from": "I.10",
+      "to": "IV.5"
+    },
+    {
+      "from": "I.11",
+      "to": "IV.5"
+    },
+    {
+      "from": "I.4",
+      "to": "IV.5"
+    },
+    {
+      "from": "III.31",
+      "to": "IV.5"
+    },
+    {
+      "from": "IV.6",
+      "to": "IV.5"
+    },
+    {
+      "from": "I.11",
+      "to": "IV.6"
+    },
+    {
+      "from": "I.22",
+      "to": "IV.6"
+    },
+    {
+      "from": "I.4",
+      "to": "IV.6"
+    },
+    {
+      "from": "I.Def.22",
+      "to": "IV.6"
+    },
+    {
+      "from": "III.1",
+      "to": "IV.6"
+    },
+    {
+      "from": "III.31",
+      "to": "IV.6"
+    },
+    {
+      "from": "IV.3",
+      "to": "IV.6"
+    },
+    {
+      "from": "I.11",
+      "to": "IV.7"
+    },
+    {
+      "from": "I.28",
+      "to": "IV.7"
+    },
+    {
+      "from": "I.30",
+      "to": "IV.7"
+    },
+    {
+      "from": "I.34",
+      "to": "IV.7"
+    },
+    {
+      "from": "III.1",
+      "to": "IV.7"
+    },
+    {
+      "from": "III.16",
+      "to": "IV.7"
+    },
+    {
+      "from": "III.18",
+      "to": "IV.7"
+    },
+    {
+      "from": "IV.4",
+      "to": "IV.7"
+    },
+    {
+      "from": "I.10",
+      "to": "IV.8"
+    },
+    {
+      "from": "I.29",
+      "to": "IV.8"
+    },
+    {
+      "from": "I.31",
+      "to": "IV.8"
+    },
+    {
+      "from": "I.34",
+      "to": "IV.8"
+    },
+    {
+      "from": "III.16",
+      "to": "IV.8"
+    },
+    {
+      "from": "IV.5",
+      "to": "IV.8"
+    },
+    {
+      "from": "I.22",
+      "to": "IV.9"
+    },
+    {
+      "from": "I.6",
+      "to": "IV.9"
+    },
+    {
+      "from": "I.8",
+      "to": "IV.9"
+    },
+    {
+      "from": "IV.6",
+      "to": "IV.9"
+    },
+    {
+      "from": "I.32",
+      "to": "IV.10"
+    },
+    {
+      "from": "I.5",
+      "to": "IV.10"
+    },
+    {
+      "from": "I.6",
+      "to": "IV.10"
+    },
+    {
+      "from": "II.11",
+      "to": "IV.10"
+    },
+    {
+      "from": "III.32",
+      "to": "IV.10"
+    },
+    {
+      "from": "III.37",
+      "to": "IV.10"
+    },
+    {
+      "from": "IV.1",
+      "to": "IV.10"
+    },
+    {
+      "from": "IV.5",
+      "to": "IV.10"
+    },
+    {
+      "from": "I.9",
+      "to": "IV.11"
+    },
+    {
+      "from": "III.26",
+      "to": "IV.11"
+    },
+    {
+      "from": "III.27",
+      "to": "IV.11"
+    },
+    {
+      "from": "III.29",
+      "to": "IV.11"
+    },
+    {
+      "from": "IV.10",
+      "to": "IV.11"
+    },
+    {
+      "from": "IV.2",
+      "to": "IV.11"
+    },
+    {
+      "from": "IV.3",
+      "to": "IV.11"
+    },
+    {
+      "from": "I.26",
+      "to": "IV.12"
+    },
+    {
+      "from": "I.47",
+      "to": "IV.12"
+    },
+    {
+      "from": "I.8",
+      "to": "IV.12"
+    },
+    {
+      "from": "III.1",
+      "to": "IV.12"
+    },
+    {
+      "from": "III.16",
+      "to": "IV.12"
+    },
+    {
+      "from": "III.18",
+      "to": "IV.12"
+    },
+    {
+      "from": "III.27",
+      "to": "IV.12"
+    },
+    {
+      "from": "IV.11",
+      "to": "IV.12"
+    },
+    {
+      "from": "IV.4",
+      "to": "IV.12"
+    },
+    {
+      "from": "I.12",
+      "to": "IV.13"
+    },
+    {
+      "from": "I.26",
+      "to": "IV.13"
+    },
+    {
+      "from": "I.4",
+      "to": "IV.13"
+    },
+    {
+      "from": "I.9",
+      "to": "IV.13"
+    },
+    {
+      "from": "III.16",
+      "to": "IV.13"
+    },
+    {
+      "from": "IV.5",
+      "to": "IV.13"
+    },
+    {
+      "from": "I.4",
+      "to": "IV.14"
+    },
+    {
+      "from": "I.6",
+      "to": "IV.14"
+    },
+    {
+      "from": "I.9",
+      "to": "IV.14"
+    },
+    {
+      "from": "IV.13",
+      "to": "IV.14"
+    },
+    {
+      "from": "IV.6",
+      "to": "IV.14"
+    },
+    {
+      "from": "I.13",
+      "to": "IV.15"
+    },
+    {
+      "from": "I.15",
+      "to": "IV.15"
+    },
+    {
+      "from": "I.32",
+      "to": "IV.15"
+    },
+    {
+      "from": "I.5",
+      "to": "IV.15"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "IV.15"
+    },
+    {
+      "from": "III.1",
+      "to": "IV.15"
+    },
+    {
+      "from": "III.26",
+      "to": "IV.15"
+    },
+    {
+      "from": "III.27",
+      "to": "IV.15"
+    },
+    {
+      "from": "III.29",
+      "to": "IV.15"
+    },
+    {
+      "from": "III.30",
+      "to": "IV.16"
+    },
+    {
+      "from": "IV.1",
+      "to": "IV.16"
+    },
+    {
+      "from": "IV.11",
+      "to": "IV.16"
+    },
+    {
+      "from": "IV.15",
+      "to": "IV.16"
+    },
+    {
+      "from": "IV.2",
+      "to": "IV.16"
+    },
+    {
+      "from": "IV.3",
+      "to": "IV.16"
     }
   ]
 }
