@@ -277,6 +277,7 @@
     hoveredAreaGroup: null,
     showAreaColors: true,
     freePoints: {},
+    circleTfs: {},
     dragging: null,
     currentScene: null,
     dagFilter: 'all',
@@ -295,6 +296,67 @@
       state.freePoints[propId] = b && b.defaults ? JSON.parse(JSON.stringify(b.defaults)) : {};
     }
     return state.freePoints[propId];
+  }
+
+  /**
+   * For every proposition with a given circle (step <= 1, non-construction),
+   * ensures the circle has both a draggable center and a draggable radius handle
+   * (changing center translates the construction; changing radius scales it cleanly).
+   */
+  function applyGivenCircleTransform(propId, scene) {
+    if (!scene || scene.customCircleHandles) return;
+    const givenCircles = (scene.circles || []).filter(c => (c.step || 1) <= 1 && c.cls !== 'construction' && c.r > 5);
+    if (!givenCircles.length) return;
+    const c0 = givenCircles[0];
+    const cx0 = c0.cx, cy0 = c0.cy, r0 = c0.r;
+    const tf = state.circleTfs[propId] || { dx: 0, dy: 0, scale: 1, handleAngle: -Math.PI / 6 };
+    const tr = (p) => p ? { ...p, x: cx0 + tf.dx + (p.x - cx0) * tf.scale, y: cy0 + tf.dy + (p.y - cy0) * tf.scale } : p;
+
+    if (tf.dx !== 0 || tf.dy !== 0 || tf.scale !== 1) {
+      scene.points = (scene.points || []).map(tr);
+      scene.circles = (scene.circles || []).map(c => ({
+        ...c,
+        cx: cx0 + tf.dx + (c.cx - cx0) * tf.scale,
+        cy: cy0 + tf.dy + (c.cy - cy0) * tf.scale,
+        r: c.r * tf.scale
+      }));
+      scene.segments = (scene.segments || []).map(s => ({ ...s, a: tr(s.a), b: tr(s.b) }));
+      scene.angles = (scene.angles || []).map(a => ({ ...a, vertex: tr(a.vertex), p1: tr(a.p1), p2: tr(a.p2) }));
+      scene.polygons = (scene.polygons || []).map(pl => ({ ...pl, pts: (pl.pts || []).map(tr) }));
+    }
+
+    const curC = scene.circles.find(c => c.id === c0.id) || { cx: cx0 + tf.dx, cy: cy0 + tf.dy, r: r0 * tf.scale };
+    scene._circleTf = { cx0, cy0, r0, tf };
+
+    // 1. Ensure a draggable center point is visible from step 1
+    const existingCenter = (scene.points || []).find(p => Math.hypot(p.x - curC.cx, p.y - curC.cy) < 6);
+    if (existingCenter) {
+      existingCenter.draggable = true;
+      existingCenter.dragMode = 'circle-center';
+      existingCenter.step = Math.min(existingCenter.step || 1, 1);
+    } else {
+      scene.points = scene.points || [];
+      scene.points.push({
+        id: 'pt:_O', key: '_O', label: 'O',
+        x: curC.cx, y: curC.cy, step: 1,
+        draggable: true, dragMode: 'circle-center', dx: -12, dy: 14
+      });
+    }
+
+    // 2. Ensure a draggable radius handle on the circumference + subtle dashed radius segment
+    const rx = curC.cx + curC.r * Math.cos(tf.handleAngle);
+    const ry = curC.cy + curC.r * Math.sin(tf.handleAngle);
+    scene.segments = scene.segments || [];
+    scene.segments.push({
+      id: 'seg:_radius', a: { x: curC.cx, y: curC.cy }, b: { x: rx, y: ry },
+      step: 1, cls: 'construction'
+    });
+    scene.points = scene.points || [];
+    scene.points.push({
+      id: 'pt:_R', key: '_R', label: 'r',
+      x: rx, y: ry, step: 1,
+      draggable: true, dragMode: 'circle-radius', dx: 12, dy: -8
+    });
   }
 
   function svgEl(tag, attrs = {}) {
@@ -369,7 +431,8 @@
     };
 
     const scene = state.currentScene;
-    const ptSet = new Set(), segList = [], polyList = [], angMap = {}, circMap = {};
+    const ptSet = new Set(), segList = [], polyList = [], angMap = {}, circList = [];
+    const canonKey = (s) => [...new Set(s.split(''))].sort().join('');
     if (scene) {
       (scene.points || []).forEach(p => {
         const k = p.label || p.key; if (k && k.length === 1) ptSet.add(k);
@@ -383,37 +446,96 @@
         (a.aliases || []).forEach(al => { const ar = al.replace(/^angle:/, ''); angMap[ar] = canon; angMap[ar.split('').reverse().join('')] = canon; });
       });
       (scene.circles || []).forEach(c => {
-        const name = c.label || c.id.split('|')[1] || c.id.replace('circle:', '');
-        if (name && name.length === 3) circlePerms(name).forEach(p => circMap[p] = c.id);
+        const name = (c.label || c.id.split('|')[1] || c.id.replace('circle:', '')).replace(/[^A-Z]/g, '');
+        if (name && name.length >= 3) {
+          circList.push({ id: c.id, name, key: canonKey(name), set: new Set(name.split('')) });
+        }
       });
     }
     const segSet = new Set(segList.flatMap(s => [s, s.split('').reverse().join('')]));
-    const findPoly = (lat) => { const s = lat.split('').sort().join(''); const m = polyList.find(t => t.length === lat.length && t.split('').sort().join('') === s); return m ? 'tri:' + m : null; };
-    const findSeg = (lat) => { const rev = lat.split('').reverse().join(''); if (segSet.has(lat)) { const c = segList.find(s => s === lat || s === rev); return c ? 'seg:' + c : null; } return (lat.length === 1 && segList.includes(lat)) ? 'seg:' + lat : null; };
+    const findPoly = (lat) => {
+      if (lat.length < 2) return null;
+      const ck = canonKey(lat);
+      const exact = polyList.find(t => t.length === lat.length && canonKey(t) === ck);
+      if (exact) return 'tri:' + exact;
+      // Fallback: same unique vertex set (handles e.g. 5/6-gons listed in cyclic order)
+      const bySet = polyList.find(t => t.length >= 3 && canonKey(t) === ck);
+      return bySet ? 'tri:' + bySet : null;
+    };
+    const findCircle = (lat, allowSubset = false) => {
+      if (!circList.length || lat.length < 2) return null;
+      const ck = canonKey(lat);
+      // 1. Exact canonical letter-set match (works for 3, 4, 5, 6+ letter circle names in any permutation)
+      const exact = circList.find(c => c.key === ck);
+      if (exact) return exact.id;
+      if (allowSubset && lat.length >= 2) {
+        // 2. All letters of token are subset of a circle's label (e.g. 'circle ABC' or 'arc BC' on circle ABCD)
+        const subMatches = circList.filter(c => lat.split('').every(ch => c.set.has(ch)));
+        if (subMatches.length === 1) return subMatches[0].id;
+        // 3. Or circle's label is subset of token (e.g. 'circle ABCD' when builder named it ABC)
+        const supMatches = circList.filter(c => [...c.set].every(ch => lat.includes(ch)));
+        if (supMatches.length === 1) return supMatches[0].id;
+        // 4. Single circle in scene with explicit circle/arc/segment keyword
+        if (circList.length === 1 && lat.length >= 3) return circList[0].id;
+      }
+      return null;
+    };
+    const findSeg = (lat) => {
+      const rev = lat.split('').reverse().join('');
+      if (segSet.has(lat)) { const c = segList.find(s => s === lat || s === rev); return c ? 'seg:' + c : null; }
+      return (lat.length === 1 && segList.includes(lat)) ? 'seg:' + lat : null;
+    };
     const findDynSeg = (lat) => (lat.length === 2 && lat[0] !== lat[1] && ptSet.has(lat[0]) && ptSet.has(lat[1])) ? 'seg:' + lat : null;
 
+    // Phase 2: Distance-weighted multilingual shape-context detector (CS / CS-MOD / EN / GRC / GRC-LAT)
+    const SHAPE_RULES = [
+      { kind: 'angle', re: /(?:∠|\bangles?|\búhel|\búhl[^\s,.;:()]*|γωνί[^\s,.;:()]*|gōni[^\s,.;:()]*|ὑπὸ|\bhypo\b)/gi },
+      { kind: 'circle', re: /(?:\bcircles?|\bsemicircles?|\bcircumferences?|\bsegments?|\bsectors?|\barcs?|\bkruh[^\s,.;:()]*|\bkružnic[^\s,.;:()]*|\bpůlkružnic[^\s,.;:()]*|\bpolokruž[^\s,.;:()]*|\boblouk[^\s,.;:()]*|\bobl\.|\búseč[^\s,.;:()]*|\bvýseč[^\s,.;:()]*|κύκλ[^\s,.;:()]*|kykl[^\s,.;:()]*|ἡμικύκλ[^\s,.;:()]*|περιφέρ[^\s,.;:()]*|peripher[^\s,.;:()]*|τμῆμ[^\s,.;:()]*|τμήμ[^\s,.;:()]*|tmēm[^\s,.;:()]*|τομ[εέ][^\s,.;:()]*)/gi },
+      { kind: 'poly', re: /(?:△|\btriangles?|\bsquares?|\bquadrilaterals?|\bpentagons?|\bhexagons?|\bparallelograms?|\brectangles?|\btrapezium|\bgnomons?|\bfigures?|\btrojúhelník[^\s,.;:()]*|\bčtverec|\bčtverc[^\s,.;:()]*|\bčtyřúhelník[^\s,.;:()]*|\bpětiúhelník[^\s,.;:()]*|\bšestiúhelník[^\s,.;:()]*|\bpatnáctiúhelník[^\s,.;:()]*|\bobdélník[^\s,.;:()]*|\bpravoúhelník[^\s,.;:()]*|\brovnoběžník[^\s,.;:()]*|\bgnóm[^\s,.;:()]*|\bsoudélník[^\s,.;:()]*|\bdoplněk|\bdoplňk[^\s,.;:()]*|\blichoběžník[^\s,.;:()]*|\bmnohoúhelník[^\s,.;:()]*|\bútvar[^\s,.;:()]*|\bobrazec|\bobrazc[^\s,.;:()]*|τρίγων[^\s,.;:()]*|τριγών[^\s,.;:()]*|trigōn[^\s,.;:()]*|τετράγων[^\s,.;:()]*|τετραγών[^\s,.;:()]*|tetragōn[^\s,.;:()]*|τετράπλευρ[^\s,.;:()]*|tetrapleur[^\s,.;:()]*|πεντάγων[^\s,.;:()]*|πενταγών[^\s,.;:()]*|pentagōn[^\s,.;:()]*|ἑξάγων[^\s,.;:()]*|ἑξαγών[^\s,.;:()]*|hexagōn[^\s,.;:()]*|παραλληλόγραμμ[^\s,.;:()]*|παραλληλογράμμ[^\s,.;:()]*|parallēlogram[^\s,.;:()]*|γνώμ[^\s,.;:()]*|γνωμ[^\s,.;:()]*|gnōm[^\s,.;:()]*|παραπλήρωμ[^\s,.;:()]*)/gi },
+      { kind: 'pt', re: /(?:\bpoints?|\bcentres?|\bcenters?|\bvertices|\bvertex|\bbod[^\s,.;:()]*|\bstřed[^\s,.;:()]*|\bvrchol[^\s,.;:()]*|\bpat[aěuy][^\s,.;:()]*|σημεῖ[^\s,.;:()]*|σημεί[^\s,.;:()]*|sēmei[^\s,.;:()]*|κέντρ[^\s,.;:()]*|kentr[^\s,.;:()]*)/gi },
+      { kind: 'seg', re: /(?:\blines?|\bsides?|\bbases?|\bchords?|\btangents?|\bsecants?|\bdiameters?|\bradi(?:us|i)|\bperpendiculars?|\bpřímk[^\s,.;:()]*|\bpolopřímk[^\s,.;:()]*|\búsečk[^\s,.;:()]*|\btětiv[^\s,.;:()]*|\btečn[^\s,.;:()]*|\bsečn[^\s,.;:()]*|\bprůměr[^\s,.;:()]*|\bkolmic[^\s,.;:()]*|\bstran[^\s,.;:()]*|\bzákladn[^\s,.;:()]*|\bspojnic[^\s,.;:()]*|\bramen[^\s,.;:()]*|\bpoloměr[^\s,.;:()]*|\búhlopříčk[^\s,.;:()]*|\bpřepon[^\s,.;:()]*|\bodvěsn[^\s,.;:()]*|εὐθεῖ[^\s,.;:()]*|εὐθεί[^\s,.;:()]*|διάμετρ[^\s,.;:()]*|diametr[^\s,.;:()]*|πλευρ[^\s,.;:()]*|βάσι[^\s,.;:()]*)/gi }
+    ];
+
     function detectContext(beforeStr, afterStr) {
-      const b = beforeStr.slice(-48).toLowerCase(), a = afterStr.slice(0, 28).toLowerCase();
-      const art = '(?:(?:τ[ὸοῦῷὰῶνῆῆς]|τῇ|τὴν|ὁ|ἡ|οἱ|αἱ|to|tou|tōi|tēi|tēn|tēs|ta|tōn|ho|hē|hoi|hai|the|na|nad|a|and|καὶ|kai)\\s+)*';
-      const listTail = '(?:(?:[a-uα-ω]{1,4}|th[a-u]?)\\s*(?:,|a|and|καὶ|kai)\\s*)?';
-      if (new RegExp(`(?:△|triangles?|trojúhelník[^\\s,.;:]*|τρίγων[^\\s,.;:]*|τριγών[^\\s,.;:]*|trigōn[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /(?:△|triangles?|trojúhelník[^\s,.;:]*|τρίγων[^\s,.;:]*|τριγών[^\s,.;:]*|trigōn[^\s,.;:]*)\s*$/.test(b) || /^\s*(?:τρίγων|τριγών|trigōn)/.test(a)) return 'poly';
-      if (new RegExp(`(?:squares?|čtverec|čtverc[^\\s,.;:]*|obdélník[^\\s,.;:]*|pravoúhelník[^\\s,.;:]*|gnóm[^\\s,.;:]*|gnomons?|soudélník[^\\s,.;:]*|γνώμ[^\\s,.;:]*|γνωμ[^\\s,.;:]*|gnōm[^\\s,.;:]*|parallelograms?|rovnoběžník[^\\s,.;:]*|doplněk|doplňk[^\\s,.;:]*|lichoběžník[^\\s,.;:]*|trapezium|mnohoúhelník[^\\s,.;:]*|útvar[^\\s,.;:]*|τετράγων[^\\s,.;:]*|τετραγών[^\\s,.;:]*|παραλληλόγραμμ[^\\s,.;:]*|παραλληλογράμμ[^\\s,.;:]*|παραπλήρωμ[^\\s,.;:]*|tetragōn[^\\s,.;:]*|parallēlogram[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /^\s*(?:τετράγων|τετραγών|παραλληλόγραμμ|παραλληλογράμμ|tetragōn|parallēlogram)/.test(a)) return 'poly';
-      if (new RegExp(`(?:∠|\\bangles?|\\búhel|\\búhl[^\\s,.;:]*|ὑπὸ|\\bhypo)\\s+${art}${listTail}$`).test(b) || /(?:∠|\bangles?|\búhel|\búhl[^\s,.;:]*|ὑπὸ|\bhypo)\s*$/.test(b) || /^\s*(?:γωνί|gōni)/.test(a)) return 'angle';
-      if (new RegExp(`(?:circles?|semicircles?|kruh[^\\s,.;:]*|kružnic[^\\s,.;:]*|půlkružnic[^\\s,.;:]*|κύκλ[^\\s,.;:]*|kykl[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /^\s*(?:κύκλ|kykl)/.test(a)) return 'circle';
-      if (new RegExp(`(?:points?|bod[^\\s,.;:]*|střed[^\\s,.;:]*|vrchol[^\\s,.;:]*|pat[^\\s,.;:]*|σημεῖ[^\\s,.;:]*|σημεί[^\\s,.;:]*|sēmei[^\\s,.;:]*)\\s+${art}${listTail}$`).test(b) || /^\s*(?:σημεῖ|σημεί|sēmei)/.test(a)) return 'pt';
-      if (/(?:lines?|sides?|bases?|přímk[^\s,.;:]*|polopřímk[^\s,.;:]*|úsečk[^\s,.;:]*|stran[^\s,.;:]*|základn[^\s,.;:]*|spojnic[^\s,.;:]*|ramen[^\s,.;:]*|poloměr[^\s,.;:]*|úhlopříčk[^\s,.;:]*|přepon[^\s,.;:]*|odvěsn[^\s,.;:]*|εὐθεῖ|εὐθεί|πλευρ|βάσι)/.test(b)) return 'seg';
-      return null;
+      // Stop at sentence/clause boundaries (. ; · :) so we only inspect the local phrase
+      const bTail = beforeStr.slice(-68);
+      const bClause = bTail.split(/[.;·:?!]/).pop() || '';
+      const aHead = (afterStr.slice(0, 36).split(/[.;·:?!]/)[0]) || '';
+
+      let bestKind = null, bestDist = Infinity;
+      for (const rule of SHAPE_RULES) {
+        rule.re.lastIndex = 0;
+        let m;
+        while ((m = rule.re.exec(bClause)) !== null) {
+          const dist = bClause.length - (m.index + m[0].length);
+          if (dist < bestDist) { bestDist = dist; bestKind = rule.kind; }
+        }
+        // Check immediate post-position (very common in Ancient Greek: "ὁ ΑΒΓΔ κύκλος", "τὸ ΑΒΓΔΕ πεντάγωνον")
+        rule.re.lastIndex = 0;
+        const ma = rule.re.exec(aHead);
+        if (ma && ma.index <= 14) {
+          // Slight preference for immediate post-keyword if closer than preceding keyword
+          const dist = ma.index + 2;
+          if (dist < bestDist) { bestDist = dist; bestKind = rule.kind; }
+        }
+      }
+      return bestKind;
     }
 
     function resolveRef(rawLetters, ctxHint) {
       const lat = lang === 'grc' ? toLatFromGrc(rawLetters) : (lang === 'grc_lat' ? toLatFromTranslit(rawLetters) : rawLetters);
       if (ctxHint === 'angle' && angMap[lat]) return angMap[lat];
+      if (ctxHint === 'circle') {
+        const cm = findCircle(lat, true); if (cm) return cm;
+        if (lat.length === 2) { const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm; }
+      }
       if (ctxHint === 'poly') { const pm = findPoly(lat); if (pm) return pm; }
-      if (ctxHint === 'circle' && circMap[lat]) return circMap[lat];
       if (ctxHint === 'pt' && lat.length === 1 && ptSet.has(lat)) return 'pt:' + lat;
       if (ctxHint === 'seg') { const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm; }
-      if (lat.length === 4) return findPoly(lat);
-      if (lat.length === 3) return circMap[lat] || angMap[lat] || findPoly(lat);
+      // Context-free fallbacks (now supporting 1..8 letters including 4..6-letter circles & polygons!)
+      if (lat.length >= 5) return findPoly(lat) || findCircle(lat, false);
+      if (lat.length === 4) return findPoly(lat) || findCircle(lat, false);
+      if (lat.length === 3) return findCircle(lat, false) || angMap[lat] || findPoly(lat);
       if (lat.length === 2) return findSeg(lat) || findPoly(lat) || findDynSeg(lat);
       if (lat.length === 1) return segList.includes(lat) ? 'seg:' + lat : (ptSet.has(lat) ? 'pt:' + lat : null);
       return null;
@@ -422,23 +544,24 @@
     const refPlaceholders = [];
     let work = escaped;
     if (lang !== 'grc' && lang !== 'grc_lat') {
-      work = work.replace(/\b(?:(?:II|I)\.\s*)?(?:Post|C\.\s*N|Def)\.?\s*\d{1,2}\b|\b(?:II|I)\.\s*(?:\d{1,2}|[IVXL]{1,6})\.?/gi, (m) => {
+      work = work.replace(new RegExp(`\\b(?:(?:${BOOK_ROM_RE})\\.\\s*)?(?:Post|C\\.\\s*N|Def)\\.?\\s*(?:(?:${BOOK_ROM_RE})\\.\\s*)?\\d{1,2}\\b|\\b(?:${BOOK_ROM_RE})\\.\\s*(?:\\d{1,2}|[IVXL]{1,6})\\.?`, 'gi'), (m) => {
         const idx = refPlaceholders.length; refPlaceholders.push(m); return `@@REF${idx}@@`;
       });
     }
+    const ROMAN_SKIP = /^(?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX|XXI|XXII|XXIII|XXIV|XXV|XXVI|XXVII|XXVIII|XXIX|XXX|XXXI|XXXII|XXXIII|XXXIV|XXXV|XXXVI|XXXVII)$/;
     if (lang === 'grc') {
-      work = work.replace(/[ΑΒΓΔΕΖΗΘΚΛΜΝΞΟΠΡΣΤΥ]{1,4}/g, (m, off, full) => {
+      work = work.replace(/[ΑΒΓΔΕΖΗΘΚΛΜΝΞΟΠΡΣΤΥ]{1,8}/g, (m, off, full) => {
         const ref = resolveRef(m, detectContext(full.slice(0, off), full.slice(off + m.length)));
         return ref ? `<span class="geom-token" data-geom="${ref}">${m}</span>` : m;
       });
     } else if (lang === 'grc_lat') {
-      work = work.replace(/\b(?:TH|[ABGDEZĒKLMNXOPRSTU]){1,4}\b/g, (m, off, full) => {
+      work = work.replace(/\b(?:TH|[ABGDEZĒKLMNXOPRSTU]){1,8}\b/g, (m, off, full) => {
         const ref = resolveRef(m, detectContext(full.slice(0, off), full.slice(off + m.length)));
         return ref ? `<span class="geom-token" data-geom="${ref}">${m}</span>` : m;
       });
     } else {
-      work = work.replace(/([∠△]?)(\b[A-U]{1,4}\b)/g, (m, sym, letters, off, full) => {
-        if (/^(?:I|II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX)$/.test(letters)) return m;
+      work = work.replace(/([∠△]?)(\b[A-U]{1,8}\b)/g, (m, sym, letters, off, full) => {
+        if (ROMAN_SKIP.test(letters) && !ptSet.has(letters)) return m;
         const ctx = sym === '∠' ? 'angle' : (sym === '△' ? 'poly' : detectContext(full.slice(0, off), full.slice(off + m.length)));
         if (letters === 'A' && !sym && ctx !== 'pt' && ctx !== 'seg') return m;
         const ref = resolveRef(letters, ctx);
@@ -456,7 +579,14 @@
     const grc = latToGrc(raw, prop);
     const gk = T().geomKind;
     let label = gk[kind] || kind;
-    if (kind === 'tri') label = ['NOP', 'KLM', 'STU'].includes(raw) ? gk.gnomon : (raw.length === 3 ? gk.tri : gk.poly);
+    if (kind === 'tri') {
+      if (['NOP', 'KLM', 'STU'].includes(raw)) label = gk.gnomon;
+      else if (raw.length === 3) label = gk.tri;
+      else if (raw.length === 5) label = state.uiLang === 'en' ? 'Pentagon' : 'Pětiúhelník';
+      else if (raw.length === 6) label = state.uiLang === 'en' ? 'Hexagon' : 'Šestiúhelník';
+      else if (raw === 'P15') label = state.uiLang === 'en' ? '15-gon' : 'Patnáctiúhelník';
+      else label = gk.poly;
+    }
     return `<strong>${label} ${raw}</strong> &nbsp;·&nbsp; GRC: <span style="font-family:var(--font-grc)">${grc}</span>`;
   }
 
@@ -694,6 +824,7 @@
     const scene = builder
       ? (builder.dsl ? GEOM.buildSceneFromDSL(builder.dsl, getFreePoints(prop.id)) : builder.build(getFreePoints(prop.id)))
       : { points: [], circles: [], segments: [], angles: [], polygons: [], warnings: [], broken: false };
+    applyGivenCircleTransform(prop.id, scene);
     state.currentScene = scene;
     const curStep = state.step, maxS = maxStep(prop);
 
@@ -836,7 +967,7 @@
         if (p.draggable) {
           dot.addEventListener('pointerdown', (e) => {
             e.stopPropagation();
-            state.dragging = { propId: prop.id, key: p.key || p.id.replace('pt:', '') };
+            state.dragging = { propId: prop.id, key: p.key || p.id.replace('pt:', ''), mode: p.dragMode || 'point' };
             dot.setPointerCapture(e.pointerId);
           });
         }
@@ -1541,8 +1672,36 @@
     const rect = svg.getBoundingClientRect();
     const x = Math.max(25, Math.min(535, ((e.clientX - rect.left) / rect.width) * 560));
     const y = Math.max(25, Math.min(415, ((e.clientY - rect.top) / rect.height) * 440));
+    const ctf = state.currentScene && state.currentScene._circleTf;
+    if (state.dragging.mode === 'circle-center' && ctf) {
+      const tf = state.circleTfs[state.dragging.propId] || (state.circleTfs[state.dragging.propId] = { dx: 0, dy: 0, scale: 1, handleAngle: -Math.PI / 6 });
+      tf.dx = Math.max(-160, Math.min(160, x - ctf.cx0));
+      tf.dy = Math.max(-130, Math.min(130, y - ctf.cy0));
+      renderGeometry();
+      return;
+    }
+    if (state.dragging.mode === 'circle-radius' && ctf) {
+      const tf = state.circleTfs[state.dragging.propId] || (state.circleTfs[state.dragging.propId] = { dx: 0, dy: 0, scale: 1, handleAngle: -Math.PI / 6 });
+      const cx = ctf.cx0 + tf.dx, cy = ctf.cy0 + tf.dy;
+      const distR = Math.hypot(x - cx, y - cy);
+      tf.scale = Math.max(0.45, Math.min(1.45, distR / (ctf.r0 || 100)));
+      tf.handleAngle = Math.atan2(y - cy, x - cx);
+      renderGeometry();
+      return;
+    }
     const fp = getFreePoints(state.dragging.propId);
-    if (fp[state.dragging.key]) { fp[state.dragging.key] = { x, y }; renderGeometry(); }
+    if (fp[state.dragging.key]) {
+      if (ctf) {
+        const tf = ctf.tf;
+        fp[state.dragging.key] = {
+          x: ctf.cx0 + (x - ctf.cx0 - tf.dx) / (tf.scale || 1),
+          y: ctf.cy0 + (y - ctf.cy0 - tf.dy) / (tf.scale || 1)
+        };
+      } else {
+        fp[state.dragging.key] = { x, y };
+      }
+      renderGeometry();
+    }
   });
   window.addEventListener('pointerup', () => { state.dragging = null; });
   svg.addEventListener('click', () => { if (state.lockedGeom) { state.lockedGeom = null; applyHighlights(); } });
@@ -1575,7 +1734,7 @@
   document.getElementById('btn-next').onclick = () => { stopPlayback(); state.step = Math.min(maxStep(getProp()), state.step + 1); renderAll(); scrollToActiveSegment(); };
   document.getElementById('btn-all').onclick = () => { stopPlayback(); state.step = maxStep(getProp()); renderAll(); };
   document.getElementById('btn-areas').onclick = (e) => { state.showAreaColors = !state.showAreaColors; e.target.classList.toggle('active', state.showAreaColors); renderGeometry(); };
-  document.getElementById('btn-reset').onclick = () => { if (getProp()) { delete state.freePoints[getProp().id]; renderGeometry(); } };
+  document.getElementById('btn-reset').onclick = () => { if (getProp()) { delete state.freePoints[getProp().id]; delete state.circleTfs[getProp().id]; renderGeometry(); } };
 
   // SVG & PNG Downloads via standalone `EuclidGeom` library!
   const exportBaseName = () => state.bookNum === 0

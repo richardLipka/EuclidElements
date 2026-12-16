@@ -1,7 +1,10 @@
       'IV.1': {
-        defaults: { D2: { x: 225, y: 72 } },
+        defaults: { D2: { x: 225, y: 72 }, O: { x: 300, y: 235 }, R: { x: 400, y: 177 } },
         build(f) {
-          const O = { x: 300, y: 235 }, r = 115;
+          const O = { x: Math.max(150, Math.min(420, f.O.x)), y: Math.max(155, Math.min(315, f.O.y)) };
+          const r = Math.max(45, Math.min(155, dist(O, f.R)));
+          const rAng = Math.atan2(f.R.y - O.y, f.R.x - O.x);
+          const R = { x: O.x + r * Math.cos(rAng), y: O.y + r * Math.sin(rAng) };
           const B = { x: O.x - r, y: O.y }, C = { x: O.x + r, y: O.y };
           const D1 = { x: 65, y: 72 };
           const lenD = Math.max(25, Math.min(270, f.D2.x - D1.x));
@@ -11,11 +14,14 @@
           const inter = broken ? [] : circleIntersections(O, r, C, lenD);
           const A = inter.length ? (inter[0].y < inter[1].y ? inter[0] : inter[1]) : B;
           return {
+            customCircleHandles: true,
             broken,
             warnings: broken ? [`Porušena podmínka IV.1: daná úsečka D (${lenD.toFixed(0)}) je delší než průměr BC (${(2*r).toFixed(0)}) — nelze ji zapustit do kružnice!`] : [],
-            metrics: `|D| = ${lenD.toFixed(0)}, průměr |BC| = ${(2*r).toFixed(0)} ${broken ? '(NELZE!)' : `⇒ tětiva |CA| = ${dist(C, A).toFixed(0)}`}`,
+            metrics: `|D| = ${lenD.toFixed(0)}, r = ${r.toFixed(0)}, průměr |BC| = ${(2*r).toFixed(0)} ${broken ? '(NELZE!)' : `⇒ tětiva |CA| = ${dist(C, A).toFixed(0)}`}`,
             points: [
               { id: 'pt:D', key: 'D2', label: 'D', ...D2, draggable: true, step: 1, dx: 10, dy: -6 },
+              { id: 'pt:O', key: 'O', label: 'O', ...O, draggable: true, step: 1, dx: -12, dy: 14 },
+              { id: 'pt:R', key: 'R', label: 'r', ...R, draggable: true, step: 1, dx: 12, dy: -8 },
               { id: 'pt:B', key: 'B', ...B, step: 2, dx: -16, dy: 4 },
               { id: 'pt:C', key: 'C', ...C, step: 2, dx: 12, dy: 4 },
               { id: 'pt:E', key: 'E', ...E, step: 2, dx: 0, dy: 18 },
@@ -27,6 +33,7 @@
             ],
             segments: [
               { id: 'seg:D', a: D1, b: D2, step: 1 },
+              { id: 'seg:_radius', a: O, b: R, step: 1, cls: 'construction' },
               { id: 'seg:BC', a: B, b: C, step: 2 },
               { id: 'seg:CE', a: C, b: E, step: 2 },
               { id: 'seg:CA', a: C, b: A, step: 3 }
