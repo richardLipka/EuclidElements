@@ -486,6 +486,9 @@
       return (lat.length === 1 && segList.includes(lat)) ? 'seg:' + lat : null;
     };
     const findDynSeg = (lat) => (lat.length === 2 && lat[0] !== lat[1] && ptSet.has(lat[0]) && ptSet.has(lat[1])) ? 'seg:' + lat : null;
+    const allInPts = (lat) => lat.length >= 3 && new Set(lat.split('')).size === lat.length && lat.split('').every(ch => ptSet.has(ch));
+    const findDynAngle = (lat) => (lat.length === 3 && allInPts(lat)) ? 'angle:' + lat : null;
+    const findDynPoly = (lat) => (lat.length >= 3 && lat.length <= 6 && allInPts(lat)) ? 'tri:' + lat : null;
 
     // Phase 2: Distance-weighted multilingual shape-context detector (uses open EuclidGeom.SHAPE_REGISTRY)
     const SHAPE_RULES = GEOM.getShapeRules ? GEOM.getShapeRules() : [];
@@ -518,18 +521,21 @@
 
     function resolveRef(rawLetters, ctxHint) {
       const lat = lang === 'grc' ? toLatFromGrc(rawLetters) : (lang === 'grc_lat' ? toLatFromTranslit(rawLetters) : rawLetters);
-      if (ctxHint === 'angle' && angMap[lat]) return angMap[lat];
+      if (ctxHint === 'angle') { const am = angMap[lat] || findDynAngle(lat); if (am) return am; }
       if (ctxHint === 'circle') {
         const cm = findCircle(lat, true); if (cm) return cm;
         if (lat.length === 2) { const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm; }
       }
-      if (ctxHint === 'poly') { const pm = findPoly(lat); if (pm) return pm; }
+      if (ctxHint === 'poly') { const pm = findPoly(lat) || findDynPoly(lat); if (pm) return pm; }
       if (ctxHint === 'pt' && lat.length === 1 && ptSet.has(lat)) return 'pt:' + lat;
-      if (ctxHint === 'seg') { const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm; }
-      // Context-free fallbacks (now supporting 1..8 letters including 4..6-letter circles & polygons!)
-      if (lat.length >= 5) return findPoly(lat) || findCircle(lat, false);
-      if (lat.length === 4) return findPoly(lat) || findCircle(lat, false);
-      if (lat.length === 3) return findCircle(lat, false) || angMap[lat] || findPoly(lat);
+      if (ctxHint === 'seg') {
+        const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm;
+        if (lat.length === 3 && allInPts(lat)) return findSeg(lat[0] + lat[2]) || findDynSeg(lat[0] + lat[2]);
+      }
+      // Context-free fallbacks (1..8 letters including dynamic polygons & angles when all vertices exist!)
+      if (lat.length >= 5) return findPoly(lat) || findCircle(lat, false) || findDynPoly(lat);
+      if (lat.length === 4) return findPoly(lat) || findCircle(lat, false) || findDynPoly(lat);
+      if (lat.length === 3) return findCircle(lat, false) || angMap[lat] || findPoly(lat) || findDynPoly(lat);
       if (lat.length === 2) return findSeg(lat) || findPoly(lat) || findDynSeg(lat);
       if (lat.length === 1) return segList.includes(lat) ? 'seg:' + lat : (ptSet.has(lat) ? 'pt:' + lat : null);
       return null;
@@ -1366,19 +1372,40 @@
     if (active) expandId(active);
     else if (scene) { const curSeg = prop.segments.find(s => s.step === state.step); if (curSeg && curSeg.focus) curSeg.focus.forEach(expandId); }
 
-    document.querySelectorAll('#geom-svg .g-dyn-seg').forEach(n => n.remove());
+    document.querySelectorAll('#geom-svg .g-dyn-seg, #geom-svg .g-dyn-poly, #geom-svg .g-dyn-angle').forEach(n => n.remove());
     if (scene) {
       const staticSegs = new Set((scene.segments || []).map(s => s.id));
+      const staticPolys = new Set((scene.polygons || []).map(p => p.id));
+      const staticAngs = new Set((scene.angles || []).flatMap(a => [a.id, ...(a.aliases || []).map(x => x.startsWith('angle:') ? x : 'angle:' + x)]));
       const ptByKey = {};
       (scene.points || []).forEach(p => { const k = p.label || p.key; if (k) ptByKey[k] = p; const idK = (p.id || '').replace('pt:', ''); if (idK) ptByKey[idK] = p; });
       const lAngles = document.getElementById('layer-angles');
       svgSet.forEach(gid => {
+        if (!lAngles) return;
         if (gid.startsWith('seg:') && !staticSegs.has(gid)) {
           const raw = gid.slice(4);
-          if (raw.length === 2 && ptByKey[raw[0]] && ptByKey[raw[1]] && lAngles) {
+          if (raw.length === 2 && ptByKey[raw[0]] && ptByKey[raw[1]]) {
             const p1 = ptByKey[raw[0]], p2 = ptByKey[raw[1]];
             lAngles.appendChild(svgEl('line', { class: 'g-dyn-seg', x1: p1.x, y1: p1.y, x2: p2.x, y2: p2.y }));
             svgSet.add('pt:' + raw[0]); svgSet.add('pt:' + raw[1]);
+          }
+        } else if (gid.startsWith('angle:') && !staticAngs.has(gid)) {
+          const raw = gid.slice(6);
+          if (raw.length === 3 && ptByKey[raw[0]] && ptByKey[raw[1]] && ptByKey[raw[2]] && GEOM.anglePaths) {
+            const p1 = ptByKey[raw[0]], v = ptByKey[raw[1]], p2 = ptByKey[raw[2]];
+            const { sector, arcList } = GEOM.anglePaths(v, p1, p2, 24, 1);
+            lAngles.appendChild(svgEl('path', { class: 'g-dyn-angle', d: sector }));
+            arcList.forEach(d => lAngles.appendChild(svgEl('path', { class: 'g-dyn-angle-arc', d })));
+            lAngles.appendChild(svgEl('line', { class: 'g-dyn-seg', x1: v.x, y1: v.y, x2: p1.x, y2: p1.y }));
+            lAngles.appendChild(svgEl('line', { class: 'g-dyn-seg', x1: v.x, y1: v.y, x2: p2.x, y2: p2.y }));
+            svgSet.add('pt:' + raw[0]); svgSet.add('pt:' + raw[1]); svgSet.add('pt:' + raw[2]);
+          }
+        } else if (gid.startsWith('tri:') && !staticPolys.has(gid)) {
+          const raw = gid.slice(4);
+          const pts = raw.split('').map(ch => ptByKey[ch]).filter(Boolean);
+          if (pts.length === raw.length && pts.length >= 3) {
+            lAngles.appendChild(svgEl('polygon', { class: 'g-dyn-poly', points: pts.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ') }));
+            raw.split('').forEach(ch => svgSet.add('pt:' + ch));
           }
         }
       });

@@ -515,3 +515,27 @@ footer.app-footer a:hover { text-decoration: underline; }
   .tools-rail-head { width: 100%; }
   .tool-chip { min-width: 118px; }
 }
+
+/* Dynamic on-demand shape highlights (for any mentioned triangle, polygon, or angle) */
+.g-dyn-poly {
+  fill: rgba(13, 122, 86, 0.16);
+  stroke: #0D7A56;
+  stroke-width: 2.4;
+  stroke-dasharray: 5 3;
+  pointer-events: none;
+}
+.g-dyn-angle {
+  fill: rgba(13, 122, 86, 0.24);
+  stroke: none;
+  pointer-events: none;
+}
+.g-dyn-angle-arc {
+  fill: none;
+  stroke: #0D7A56;
+  stroke-width: 2.2;
+  pointer-events: none;
+}
+.tool-chip.tier-3 {
+  border-left: 3px solid #5B6B7C;
+}
+.tool-chip.tier-3 .tool-chip-icon { color: #5B6B7C; }

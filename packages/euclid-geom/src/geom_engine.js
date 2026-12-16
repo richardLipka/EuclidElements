@@ -436,46 +436,125 @@
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,3 17,8 14.5,16 5.5,16 3,8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
   });
 
+  // Tier 3: Core Deductive Proof Tools (Congruence, Parallels, Area & Circle Theorems)
+  registerTool('congrSAS', {
+    tier: 3, ref: 'I.4',
+    nameCs: 'Shodnost SUS', nameEn: 'Congruence SAS',
+    descCs: 'Dvě strany a sevřený úhel (I.4)', descEn: 'Side-Angle-Side congruence (I.4)',
+    builtFrom: ['ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="3,15 9,5 12,15" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="10,15 15,5 18,15" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('congrSSS', {
+    tier: 3, ref: 'I.8',
+    nameCs: 'Shodnost SSS', nameEn: 'Congruence SSS',
+    descCs: 'Všechny tři strany shodné (I.8)', descEn: 'Side-Side-Side congruence (I.8)',
+    builtFrom: ['ruler', 'compass'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="3,15 9,5 12,15" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="10,15 15,5 18,15" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('congrASA', {
+    tier: 3, ref: 'I.26',
+    nameCs: 'Shodnost USU', nameEn: 'Congruence ASA/AAS',
+    descCs: 'Dva úhly a strana (I.26)', descEn: 'Two angles and a side (I.26)',
+    builtFrom: ['ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="3,15 9,5 12,15" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="10,15 15,5 18,15" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('parallelAngles', {
+    tier: 3, ref: 'I.29',
+    nameCs: 'Úhly u rovnoběžek', nameEn: 'Parallel angles',
+    descCs: 'Střídavé a souhlasné úhly (I.29)', descEn: 'Alternate & corresponding angles (I.29)',
+    builtFrom: ['parallel'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="6" x2="18" y2="6" stroke="currentColor" stroke-width="1.5"/><line x1="2" y1="14" x2="18" y2="14" stroke="currentColor" stroke-width="1.5"/><line x1="5" y1="18" x2="15" y2="2" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('angleSum', {
+    tier: 3, ref: 'I.32',
+    nameCs: 'Součet úhlů △ = 2R', nameEn: 'Triangle angle sum',
+    descCs: 'Vnější úhel a součet 180° (I.32)', descEn: 'Exterior angle & 180° sum (I.32)',
+    builtFrom: ['parallelAngles'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="3,15 10,4 17,15" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('complements', {
+    tier: 3, ref: 'I.43',
+    nameCs: 'Doplňky rovnoběžníku', nameEn: 'Complements (I.43)',
+    descCs: 'Rovnost ploch kolem úhlopříčky (I.43)', descEn: 'Equal complements about diagonal',
+    builtFrom: ['parallel'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="3" y="4" width="14" height="12" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="3" y1="16" x2="17" y2="4" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('pythagoras', {
+    tier: 3, ref: 'I.47',
+    nameCs: 'Pythagorova věta', nameEn: 'Pythagoras (I.47)',
+    descCs: 'a² + b² = c² v pravoúhlém △', descEn: 'Squares on sides of right △',
+    builtFrom: ['squareOn', 'parallel'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="4,16 4,5 16,16" fill="none" stroke="currentColor" stroke-width="1.6"/><polyline points="4,12 8,12 8,16" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('thales', {
+    tier: 3, ref: 'III.31',
+    nameCs: 'Thaletova věta', nameEn: "Thales' theorem",
+    descCs: 'Obvodový úhel v půlkruhu = 90° (III.31)', descEn: 'Angle in semicircle is right',
+    builtFrom: ['angleSum'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M2,15 A8,8 0 0 1 18,15 Z" fill="none" stroke="currentColor" stroke-width="1.4"/><polyline points="2,15 10,7 18,15" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('altSegment', {
+    tier: 3, ref: 'III.32',
+    nameCs: 'Úsekový úhel', nameEn: 'Alternate segment',
+    descCs: 'Úhel tečny a tětivy = obvodový (III.32)', descEn: 'Tangent-chord = inscribed angle',
+    builtFrom: ['tangentAt', 'thales'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="2" y1="16" x2="18" y2="16" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="16" x2="15" y2="6" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
     'I.Post.1': 'ruler', 'I.Post.2': 'ruler', 'Post.1': 'ruler', 'Post.2': 'ruler',
     'I.Post.3': 'compass', 'Post.3': 'compass',
     'I.1': 'equilateral', 'I.2': 'transferSeg', 'I.3': 'transferSeg',
+    'I.4': 'congrSAS', 'I.8': 'congrSSS',
     'I.9': 'bisectAngle', 'I.10': 'bisectSeg', 'I.11': 'perpAt', 'I.12': 'perpDrop',
-    'I.23': 'copyAngle', 'I.31': 'parallel', 'I.46': 'squareOn',
+    'I.23': 'copyAngle', 'I.26': 'congrASA', 'I.29': 'parallelAngles',
+    'I.31': 'parallel', 'I.32': 'angleSum', 'I.43': 'complements',
+    'I.46': 'squareOn', 'I.47': 'pythagoras',
     'II.11': 'goldenCut', 'III.1': 'findCenter', 'III.16': 'tangentAt',
-    'III.17': 'tangentFrom', 'III.30': 'bisectArc', 'IV.1': 'fitChord',
-    'IV.5': 'circumcircle', 'IV.10': 'goldenTri', 'IV.11': 'pentagon'
+    'III.17': 'tangentFrom', 'III.30': 'bisectArc', 'III.31': 'thales', 'III.32': 'altSegment',
+    'IV.1': 'fitChord', 'IV.5': 'circumcircle', 'IV.10': 'goldenTri', 'IV.11': 'pentagon'
   };
 
   function inferStepTools(prop, scene, curStep) {
     const found = [];
     const addTool = (tid) => { if (EUCLID_TOOLS[tid] && !found.includes(tid)) found.push(tid); };
 
-    // 1. Explicit tools recorded by Construction engine
+    // 1. Explicit tools recorded by Construction engine or curated on segment
     if (scene && scene.stepTools && Array.isArray(scene.stepTools[curStep])) {
       scene.stepTools[curStep].forEach(addTool);
     }
-
-    // 2. Parse cited constructive propositions in current segment (op_label, claim, en, cs_mod)
     const seg = prop && (prop.segments || []).find(s => s.step === curStep);
+    if (seg && Array.isArray(seg.tools)) {
+      seg.tools.forEach(addTool);
+    }
+
+    // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:IV|III|II|I)\.\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:IV|III|II|I)\.\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');
         if (REF_TO_TOOL[key]) addTool(REF_TO_TOOL[key]);
       }
+      // 3. Semantic cue detection (CS/EN) for steps that construct without citing a proposition number
+      if (seg.part === 'construction' || seg.part === 'proof') {
+        const low = text.toLowerCase();
+        if (/\b(?:circle|kružnic|kruh|opišme|narýsujme kruh)\b/.test(low) && /\b(?:describe|draw|opiš|narýsuj|sestroj)\b/.test(low)) addTool('compass');
+        if (/\b(?:join|produced?|spojme|veďme|prodlužme)\b/.test(low)) addTool('ruler');
+        if (/\b(?:parallel|rovnoběžk|rovnoběžn)\b/.test(low) && /\b(?:draw|veďme|sestroj)\b/.test(low)) addTool('parallel');
+        if (/\b(?:bisect|rozpůl)\b/.test(low)) addTool(/\b(?:angle|úhl|úhel)\b/.test(low) ? 'bisectAngle' : 'bisectSeg');
+        if (/\b(?:perpendicular|at right angles|kolmic)\b/.test(low) && /\b(?:draw|vztyč|spusť|veď)\b/.test(low)) addTool(/\b(?:drop|spusť)\b/.test(low) ? 'perpDrop' : 'perpAt');
+      }
     }
 
-    // 3. Infer primitive Straightedge / Compass from geometry elements newly introduced at curStep
+    // 4. Infer primitive Straightedge / Compass from geometry elements newly introduced at curStep
     if (scene && curStep > 0) {
       const hasNewCircle = (scene.circles || []).some(c => c.step === curStep);
       const hasNewSeg = (scene.segments || []).some(s => s.step === curStep && !s.id.startsWith('seg:_'));
       if (hasNewCircle) addTool('compass');
-      if (hasNewSeg && found.length === 0) addTool('ruler');
-      else if (hasNewSeg && !found.includes('ruler')) addTool('ruler');
+      if (hasNewSeg && !found.includes('ruler')) addTool('ruler');
     }
 
     return found.map(id => EUCLID_TOOLS[id]);
