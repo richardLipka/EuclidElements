@@ -728,6 +728,27 @@
     builtFrom: ['leastRatio', 'multN'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="6" x2="8" y2="6" stroke="currentColor" stroke-width="1.8"/><line x1="2" y1="11" x2="11" y2="11" stroke="currentColor" stroke-width="1.8"/><line x1="2" y1="16" x2="18" y2="16" stroke="currentColor" stroke-width="2.2"/></svg>'
   });
+  registerTool('geomProg', {
+    tier: 3, ref: 'VIII.2',
+    nameCs: 'Geometrická posloupnost', nameEn: 'Continued proportion',
+    descCs: 'Nejmenší spojitě úměrná řada aⁿ⁻¹, aⁿ⁻²b, …, bⁿ⁻¹ (VIII.1–10)', descEn: 'Least numbers in continued proportion aⁿ⁻¹, …, bⁿ⁻¹ (VIII.1–10)',
+    builtFrom: ['leastRatio', 'multN'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="13" width="3" height="4" fill="currentColor"/><rect x="6.5" y="10" width="3" height="7" fill="currentColor"/><rect x="11" y="6.5" width="3" height="10.5" fill="currentColor"/><rect x="15.5" y="2.5" width="3" height="14.5" fill="currentColor"/></svg>'
+  });
+  registerTool('squareCube', {
+    tier: 3, ref: 'VIII.11',
+    nameCs: 'Čtverce a krychle (a², a³)', nameEn: 'Squares & cubes (a², a³)',
+    descCs: 'Střední úměrné a dělitelnost čtvercových a krychlových čísel (VIII.11–17, 22–25)', descEn: 'Mean proportionals & divisibility of squares and cubes (VIII.11–17, 22–25)',
+    builtFrom: ['geomProg', 'multN'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="3" y="7" width="8" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3,7 L7,3 L15,3 L15,11 L11,15 M11,7 L15,3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('simNum', {
+    tier: 3, ref: 'VIII.18',
+    nameCs: 'Podobná rovinná / tělesová čísla', nameEn: 'Similar plane / solid numbers',
+    descCs: 'Podobná čísla s 1 či 2 středními úměrnými a poměrem čtverců/krychlí (VIII.18–27)', descEn: 'Similar plane/solid numbers with 1 or 2 mean proportionals (VIII.18–27)',
+    builtFrom: ['squareCube', 'ratioN'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="10" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="10" y="6" width="8" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -769,7 +790,14 @@
     'VII.25': 'coprime', 'VII.26': 'coprime', 'VII.27': 'coprime', 'VII.28': 'coprime',
     'VII.29': 'primeDef', 'VII.30': 'euclidLemma', 'VII.31': 'primeDef', 'VII.32': 'primeDef',
     'VII.33': 'leastRatio', 'VII.34': 'lcmAlg', 'VII.35': 'lcmAlg', 'VII.36': 'lcmAlg',
-    'VII.37': 'divides', 'VII.38': 'divides', 'VII.39': 'lcmAlg'
+    'VII.37': 'divides', 'VII.38': 'divides', 'VII.39': 'lcmAlg',
+    'VIII.1': 'geomProg', 'VIII.2': 'geomProg', 'VIII.3': 'geomProg', 'VIII.4': 'lcmAlg',
+    'VIII.5': 'ratioN', 'VIII.6': 'geomProg', 'VIII.7': 'geomProg', 'VIII.8': 'geomProg',
+    'VIII.9': 'geomProg', 'VIII.10': 'geomProg', 'VIII.11': 'squareCube', 'VIII.12': 'squareCube',
+    'VIII.13': 'geomProg', 'VIII.14': 'squareCube', 'VIII.15': 'squareCube', 'VIII.16': 'squareCube',
+    'VIII.17': 'squareCube', 'VIII.18': 'simNum', 'VIII.19': 'simNum', 'VIII.20': 'simNum',
+    'VIII.21': 'simNum', 'VIII.22': 'squareCube', 'VIII.23': 'squareCube', 'VIII.24': 'squareCube',
+    'VIII.25': 'squareCube', 'VIII.26': 'simNum', 'VIII.27': 'simNum'
   };
 
   function inferStepTools(prop, scene, curStep) {
@@ -788,7 +816,7 @@
     // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:VII|VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VII|VI|V)\.?\s*\d{1,2}|(?:VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:VIII|VII|VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VII|VI|V)\.?\s*\d{1,2}|(?:VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');

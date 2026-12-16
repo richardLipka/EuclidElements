@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -92,6 +92,13 @@
           { id: 'arith', label: 'VII.4–19 · Díly, úměry & násobení', min: 4, max: 19 },
           { id: 'prime', label: 'VII.20–32 · Nesoudělnost & prvočísla', min: 20, max: 32 },
           { id: 'lcm', label: 'VII.33–39 · NSN & díly čísel', min: 33, max: 39 }
+        ],
+        8: [
+          { id: 'all', label: 'Všechny (VIII.1–27)', min: 1, max: 27 },
+          { id: 'gp', label: 'VIII.1–5 · Spojitě úměrné řady & rovinná čísla', min: 1, max: 5 },
+          { id: 'means', label: 'VIII.6–10 · Dělitelnost & vkládání průměrů', min: 6, max: 10 },
+          { id: 'sqcb', label: 'VIII.11–17 · Čtvercová & krychlová čísla', min: 11, max: 17 },
+          { id: 'sim', label: 'VIII.18–27 · Podobná rovinná & tělesová čísla', min: 18, max: 27 }
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
@@ -121,7 +128,7 @@
       popupJumpBook: (bk) => `Kliknutím přepnete na Knihu ${bk} →`,
       popupJumpFound: 'Kliknutím otevřete v Úvodu & Postulátech →',
       dagTitle: 'Graf závislostí vět a axiomů (DAG)',
-      dagAll: 'Vše (I–VII)',
+      dagAll: 'Vše (I–VIII)',
       dagB1: 'Kniha I',
       dagB2: 'Kniha II',
       dagB3: 'Kniha III',
@@ -129,6 +136,7 @@
       dagB5: 'Kniha V',
       dagB6: 'Kniha VI',
       dagB7: 'Kniha VII',
+      dagB8: 'Kniha VIII',
       dagAnc: (id) => `Předci ${id}`,
       dagClose: 'Zavřít ✕',
       dagHint: 'Klikněte na libovolný uzel v grafu — rozsvítí se všechny vstupní (modře) i výstupní (jantarově) vazby a zde zobrazíte detaily s tlačítkem pro přechod na stranu.',
@@ -158,7 +166,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -237,6 +245,13 @@
           { id: 'arith', label: 'VII.4–19 · Parts, Proportions & Products', min: 4, max: 19 },
           { id: 'prime', label: 'VII.20–32 · Coprimality & Primes', min: 20, max: 32 },
           { id: 'lcm', label: 'VII.33–39 · LCM & Parts of Numbers', min: 33, max: 39 }
+        ],
+        8: [
+          { id: 'all', label: 'All (VIII.1–27)', min: 1, max: 27 },
+          { id: 'gp', label: 'VIII.1–5 · Continued Proportions & Plane Numbers', min: 1, max: 5 },
+          { id: 'means', label: 'VIII.6–10 · Divisibility & Mean Insertion', min: 6, max: 10 },
+          { id: 'sqcb', label: 'VIII.11–17 · Square & Cube Numbers', min: 11, max: 17 },
+          { id: 'sim', label: 'VIII.18–27 · Similar Plane & Solid Numbers', min: 18, max: 27 }
         ]
       },
       dragHint: 'Blue points are draggable',
@@ -266,7 +281,7 @@
       popupJumpBook: (bk) => `Click to open Book ${bk} →`,
       popupJumpFound: 'Click to open in Introduction & Postulates →',
       dagTitle: 'Theorem & Axiom Dependency Graph (DAG)',
-      dagAll: 'All (I–VII)',
+      dagAll: 'All (I–VIII)',
       dagB1: 'Book I',
       dagB2: 'Book II',
       dagB3: 'Book III',
@@ -274,6 +289,7 @@
       dagB5: 'Book V',
       dagB6: 'Book VI',
       dagB7: 'Book VII',
+      dagB8: 'Book VIII',
       dagAnc: (id) => `Ancestors of ${id}`,
       dagClose: 'Close ✕',
       dagHint: 'Click any node in the graph to highlight all incoming (blue) and outgoing (amber) connections and inspect details, then use the button below to jump to that page.',
@@ -1560,7 +1576,7 @@
 
     const filters = document.getElementById('dag-filters');
     filters.innerHTML = '';
-    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['b3', T().dagB3], ['b4', T().dagB4], ['b5', T().dagB5], ['b6', T().dagB6], ['b7', T().dagB7], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
+    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['b3', T().dagB3], ['b4', T().dagB4], ['b5', T().dagB5], ['b6', T().dagB6], ['b7', T().dagB7], ['b8', T().dagB8], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
       const b = document.createElement('button');
       b.className = 'btn' + (state.dagFilter === fid ? ' active' : '');
       b.textContent = lbl;
@@ -1582,7 +1598,7 @@
       const keep = new Set(nodes.filter(n => n.book === 1).map(n => n.id));
       nodes = nodes.filter(n => keep.has(n.id));
       edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
-    } else if (state.dagFilter === 'b2' || state.dagFilter === 'b3' || state.dagFilter === 'b4' || state.dagFilter === 'b5' || state.dagFilter === 'b6' || state.dagFilter === 'b7') {
+    } else if (state.dagFilter === 'b2' || state.dagFilter === 'b3' || state.dagFilter === 'b4' || state.dagFilter === 'b5' || state.dagFilter === 'b6' || state.dagFilter === 'b7' || state.dagFilter === 'b8') {
       const targetBk = Number(state.dagFilter.slice(1));
       const keep = new Set(nodes.filter(n => n.book === targetBk).map(n => n.id));
       edges.forEach(e => { if (keep.has(e.to)) keep.add(e.from); });
