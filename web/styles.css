@@ -401,6 +401,19 @@ footer.app-footer a:hover { text-decoration: underline; }
 .dag-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px; border-bottom: 1px solid var(--parchment-border); background: var(--parchment-card); font-family: var(--font-ui); }
 .dag-header h2 { margin: 0; font-size: 0.98rem; color: var(--ink); }
 .dag-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.dag-layout-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  padding: 6px 16px; border-bottom: 1px solid var(--parchment-border);
+  background: var(--parchment-surface); font-family: var(--font-ui); font-size: 0.78rem;
+}
+.dag-layout-label { font-weight: 700; color: var(--ink-muted); margin-right: 4px; }
+.dag-layout-desc { margin-left: auto; color: var(--ink-muted); font-size: 0.75rem; }
+.dag-lane-bg { fill: rgba(27, 79, 140, 0.035); stroke: rgba(142, 130, 110, 0.25); stroke-width: 1; }
+.dag-lane-bg.alt { fill: rgba(176, 106, 18, 0.035); }
+.dag-lane-label { font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; fill: #6B6254; }
+.dag-ring { fill: none; stroke: rgba(142, 130, 110, 0.24); stroke-width: 1; stroke-dasharray: 4 4; }
+.dag-node.is-draggable { cursor: grab; }
+.dag-node.is-dragging { cursor: grabbing; }
 .dag-workspace { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 330px; overflow: hidden; }
 .dag-body { overflow: auto; background: #FDFBF4; padding: 12px; cursor: grab; user-select: none; }
 .dag-body.is-panning { cursor: grabbing; }

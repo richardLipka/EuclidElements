@@ -138,6 +138,16 @@
       dagB7: 'Kniha VII',
       dagB8: 'Kniha VIII',
       dagAnc: (id) => `Předci ${id}`,
+      dagLayoutLabel: 'Rozložení:',
+      dagReheat: '⟳ Zatřást',
+      dagLayouts: [
+        { id: 'layered', label: 'Vrstvy (→)', desc: 'Původní deduktivní vrstvy zleva doprava (axiomy → hluboké věty)' },
+        { id: 'circular', label: 'Po kruhu', desc: 'Kruhový chord-diagram podle knih — zvýrazní meziknižní svazky' },
+        { id: 'force', label: 'Pružiny & tlumení', desc: 'Dynamická fyzikální simulace — uzly lze táhnout myší!' },
+        { id: 'radial', label: 'Soustředné prstence', desc: 'Axiomy uprostřed, každá deduktivní vrstva na větším poloměru' },
+        { id: 'books', label: 'Pásy po knihách', desc: 'Vodorovné pásy (Základy, Knihy I–VIII) pro meziknižní závislosti' },
+        { id: 'topdown', label: 'Pyramida (↓)', desc: 'Hierarchický DAG shora dolů s barycentrickým omezením křížení' }
+      ],
       dagClose: 'Zavřít ✕',
       dagHint: 'Klikněte na libovolný uzel v grafu — rozsvítí se všechny vstupní (modře) i výstupní (jantarově) vazby a zde zobrazíte detaily s tlačítkem pro přechod na stranu.',
       dagDependsOn: 'Závisí na (vstupní):',
@@ -291,6 +301,16 @@
       dagB7: 'Book VII',
       dagB8: 'Book VIII',
       dagAnc: (id) => `Ancestors of ${id}`,
+      dagLayoutLabel: 'Layout:',
+      dagReheat: '⟳ Reheat',
+      dagLayouts: [
+        { id: 'layered', label: 'Layered (→)', desc: 'Classic left-to-right deductive layers (axioms → deep theorems)' },
+        { id: 'circular', label: 'Circular', desc: 'Chord layout grouped by book — highlights cross-book bundles' },
+        { id: 'force', label: 'Springs & Damping', desc: 'Live force-directed physics — drag any node with the mouse!' },
+        { id: 'radial', label: 'Concentric Rings', desc: 'Axioms at center, deeper deductive layers on outer rings' },
+        { id: 'books', label: 'Book Swimlanes', desc: 'Horizontal lanes (Foundations, Books I–VIII) for book structure' },
+        { id: 'topdown', label: 'Top-Down Pyramid (↓)', desc: 'Vertical DAG with barycentric ordering to reduce edge crossings' }
+      ],
       dagClose: 'Close ✕',
       dagHint: 'Click any node in the graph to highlight all incoming (blue) and outgoing (amber) connections and inspect details, then use the button below to jump to that page.',
       dagDependsOn: 'Depends on (incoming):',
@@ -358,6 +378,7 @@
     currentScene: null,
     canvasZoom: { x: 0, y: 0, w: 560, h: 440 },
     dagFilter: 'all',
+    dagLayout: 'layered',
     dagSelectedId: null,
     dagZoom: 1,
     dagBaseSize: { w: 700, h: 400 },
@@ -1563,8 +1584,381 @@
       : `<span>${T().inspectorIdle}</span>`;
   }
 
-  // Interactive DAG: click node -> inspect incoming/outgoing connections -> jump from inspector popup!
+  // Interactive DAG: 6 switchable layouts (layered, circular, force springs+damping, radial, books, topdown)
+  let dagForceRaf = null;
+  let dagForceState = null;
+
+  function stopDagForce() {
+    if (dagForceRaf !== null) { cancelAnimationFrame(dagForceRaf); dagForceRaf = null; }
+    dagForceState = null;
+  }
+
+  function dagNodeSortKey(n) {
+    const isFound = (n.kind === 'postulate' || n.kind === 'common_notion' || n.kind === 'definition');
+    const numMatch = (n.id || '').match(/(\d+)$/);
+    const num = numMatch ? Number(numMatch[1]) : 0;
+    return (isFound ? 0 : n.book * 1000) + (isFound ? n.book * 100 : 0) + num;
+  }
+
+  function computeDagLayout(layoutId, nodes, edges, nodeW, nodeH) {
+    const pos = {};
+    const bgEls = [];
+    let svgW = 900, svgH = 600;
+    let edgePath = (p1, p2) => `M ${p1.x} ${p1.y} L ${p2.x} ${p2.y}`;
+
+    if (layoutId === 'layered') {
+      const byLayer = new Map();
+      nodes.forEach(n => { if (!byLayer.has(n.layer)) byLayer.set(n.layer, []); byLayer.get(n.layer).push(n); });
+      const layers = [...byLayer.keys()].sort((a, b) => a - b);
+      const colW = 100, rowH = 48, padX = 24, padY = 20;
+      const maxPerLayer = Math.max(...layers.map(l => byLayer.get(l).length), 1);
+      svgW = Math.max(700, layers.length * colW + padX * 2);
+      svgH = Math.max(400, maxPerLayer * rowH + padY * 2);
+      layers.forEach((l, li) => {
+        const list = byLayer.get(l);
+        const startY = (svgH - list.length * rowH) / 2 + rowH / 2;
+        list.forEach((n, ni) => { pos[n.id] = { x: padX + li * colW + nodeW / 2, y: startY + ni * rowH }; });
+      });
+      edgePath = (p1, p2) => {
+        const mx = (p1.x + p2.x) / 2;
+        return `M ${p1.x + nodeW / 2} ${p1.y} C ${mx} ${p1.y}, ${mx} ${p2.y}, ${p2.x - nodeW / 2} ${p2.y}`;
+      };
+    } else if (layoutId === 'circular') {
+      const sorted = [...nodes].sort((a, b) => dagNodeSortKey(a) - dagNodeSortKey(b));
+      const N = Math.max(1, sorted.length);
+      const R = Math.max(240, Math.min(1150, (N * 34) / (2 * Math.PI)));
+      const pad = 110;
+      const cx = R + pad, cy = R + pad;
+      svgW = Math.round((R + pad) * 2);
+      svgH = Math.round((R + pad) * 2);
+      bgEls.push(svgEl('circle', { class: 'dag-ring', cx, cy, r: R }));
+      const bookSpans = new Map();
+      sorted.forEach((n, i) => {
+        const ang = (2 * Math.PI * i) / N - Math.PI / 2;
+        pos[n.id] = { x: cx + R * Math.cos(ang), y: cy + R * Math.sin(ang) };
+        const bkKey = (n.kind === 'postulate' || n.kind === 'common_notion' || n.kind === 'definition') ? 0 : n.book;
+        if (!bookSpans.has(bkKey)) bookSpans.set(bkKey, { min: i, max: i });
+        else bookSpans.get(bkKey).max = i;
+      });
+      const roms = ['Základy', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+      bookSpans.forEach((sp, bkKey) => {
+        const mid = (sp.min + sp.max) / 2;
+        const ang = (2 * Math.PI * mid) / N - Math.PI / 2;
+        const lx = cx + (R + 62) * Math.cos(ang), ly = cy + (R + 62) * Math.sin(ang);
+        const t = svgEl('text', { class: 'dag-lane-label', x: lx, y: ly + 4, 'text-anchor': 'middle' });
+        t.textContent = bkKey === 0 ? (state.uiLang === 'en' ? 'Found.' : 'Základy') : `${state.uiLang === 'en' ? 'Book' : 'Kniha'} ${roms[bkKey] || bkKey}`;
+        bgEls.push(t);
+      });
+      edgePath = (p1, p2) => {
+        const qx = cx + ((p1.x + p2.x) / 2 - cx) * 0.28;
+        const qy = cy + ((p1.y + p2.y) / 2 - cy) * 0.28;
+        return `M ${p1.x} ${p1.y} Q ${qx.toFixed(1)} ${qy.toFixed(1)}, ${p2.x} ${p2.y}`;
+      };
+    } else if (layoutId === 'radial') {
+      const byLayer = new Map();
+      nodes.forEach(n => { if (!byLayer.has(n.layer)) byLayer.set(n.layer, []); byLayer.get(n.layer).push(n); });
+      const layers = [...byLayer.keys()].sort((a, b) => a - b);
+      const ringStep = layers.length > 14 ? 54 : 74;
+      const baseR = 90;
+      const maxR = baseR + Math.max(1, layers.length - 1) * ringStep;
+      const pad = 90;
+      const cx = maxR + pad, cy = maxR + pad;
+      svgW = Math.round((maxR + pad) * 2);
+      svgH = Math.round((maxR + pad) * 2);
+      layers.forEach((l, li) => {
+        const list = byLayer.get(l).sort((a, b) => dagNodeSortKey(a) - dagNodeSortKey(b));
+        const r = li === 0 && list.length === 1 ? 0 : baseR + li * ringStep;
+        if (r > 0) {
+          bgEls.push(svgEl('circle', { class: 'dag-ring', cx, cy, r }));
+          const lbl = svgEl('text', { class: 'dag-lane-label', x: cx + r + 4, y: cy - 4, 'font-size': 10 });
+          lbl.textContent = `L${l}`;
+          bgEls.push(lbl);
+        }
+        list.forEach((n, ni) => {
+          const ang = (2 * Math.PI * ni) / Math.max(1, list.length) - Math.PI / 2 + li * 0.14;
+          pos[n.id] = { x: cx + r * Math.cos(ang), y: cy + r * Math.sin(ang) };
+        });
+      });
+      edgePath = (p1, p2) => {
+        const mx = (p1.x + p2.x) / 2, my = (p1.y + p2.y) / 2;
+        const qx = mx + (cx - mx) * 0.14, qy = my + (cy - my) * 0.14;
+        return `M ${p1.x} ${p1.y} Q ${qx.toFixed(1)} ${qy.toFixed(1)}, ${p2.x} ${p2.y}`;
+      };
+    } else if (layoutId === 'books') {
+      const lanes = new Map();
+      nodes.forEach(n => {
+        const isFound = (n.kind === 'postulate' || n.kind === 'common_notion' || n.kind === 'definition');
+        const key = isFound ? 0 : n.book;
+        if (!lanes.has(key)) lanes.set(key, []);
+        lanes.get(key).push(n);
+      });
+      const laneKeys = [...lanes.keys()].sort((a, b) => a - b);
+      const colStep = 90, laneH = 74, leftLabelW = 104, padX = 28, padY = 20;
+      const maxCols = Math.max(...laneKeys.map(k => lanes.get(k).length), 1);
+      svgW = Math.max(820, leftLabelW + maxCols * colStep + padX * 2);
+      svgH = Math.max(400, laneKeys.length * laneH + padY * 2);
+      const roms = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+      laneKeys.forEach((k, li) => {
+        const yTop = padY + li * laneH;
+        const yMid = yTop + laneH / 2;
+        bgEls.push(svgEl('rect', { class: 'dag-lane-bg' + (li % 2 ? ' alt' : ''), x: 10, y: yTop + 4, width: svgW - 20, height: laneH - 8, rx: 6 }));
+        const lbl = svgEl('text', { class: 'dag-lane-label', x: 22, y: yMid + 4 });
+        lbl.textContent = k === 0 ? (state.uiLang === 'en' ? 'Foundations' : 'Základy') : `${state.uiLang === 'en' ? 'Book' : 'Kniha'} ${roms[k] || k}`;
+        bgEls.push(lbl);
+        const list = lanes.get(k).sort((a, b) => dagNodeSortKey(a) - dagNodeSortKey(b));
+        list.forEach((n, ni) => { pos[n.id] = { x: leftLabelW + ni * colStep + nodeW / 2, y: yMid }; });
+      });
+      edgePath = (p1, p2) => {
+        if (Math.abs(p1.y - p2.y) < 4) {
+          const arcH = Math.min(34, Math.max(16, Math.abs(p2.x - p1.x) * 0.14));
+          return `M ${p1.x} ${p1.y - nodeH / 2} Q ${(p1.x + p2.x) / 2} ${p1.y - nodeH / 2 - arcH}, ${p2.x} ${p2.y - nodeH / 2}`;
+        }
+        const my = (p1.y + p2.y) / 2;
+        return `M ${p1.x} ${p1.y} C ${p1.x} ${my}, ${p2.x} ${my}, ${p2.x} ${p2.y}`;
+      };
+    } else if (layoutId === 'topdown') {
+      const byLayer = new Map();
+      nodes.forEach(n => { if (!byLayer.has(n.layer)) byLayer.set(n.layer, []); byLayer.get(n.layer).push(n); });
+      const layers = [...byLayer.keys()].sort((a, b) => a - b);
+      // 2-pass barycentric ordering to minimize edge crossings
+      const orderIdx = {};
+      const parents = new Map(), children = new Map();
+      edges.forEach(e => {
+        if (!parents.has(e.to)) parents.set(e.to, []);
+        parents.get(e.to).push(e.from);
+        if (!children.has(e.from)) children.set(e.from, []);
+        children.get(e.from).push(e.to);
+      });
+      layers.forEach(l => {
+        byLayer.get(l).sort((a, b) => dagNodeSortKey(a) - dagNodeSortKey(b));
+        byLayer.get(l).forEach((n, i) => { orderIdx[n.id] = i; });
+      });
+      for (let pass = 0; pass < 2; pass++) {
+        for (let li = 1; li < layers.length; li++) {
+          const list = byLayer.get(layers[li]);
+          list.sort((a, b) => {
+            const pa = parents.get(a.id) || [], pb = parents.get(b.id) || [];
+            const ba = pa.length ? pa.reduce((s, id) => s + (orderIdx[id] ?? 0), 0) / pa.length : orderIdx[a.id];
+            const bb = pb.length ? pb.reduce((s, id) => s + (orderIdx[id] ?? 0), 0) / pb.length : orderIdx[b.id];
+            return ba - bb;
+          });
+          list.forEach((n, i) => { orderIdx[n.id] = i; });
+        }
+        for (let li = layers.length - 2; li >= 0; li--) {
+          const list = byLayer.get(layers[li]);
+          list.sort((a, b) => {
+            const ca = children.get(a.id) || [], cb = children.get(b.id) || [];
+            const ba = ca.length ? ca.reduce((s, id) => s + (orderIdx[id] ?? 0), 0) / ca.length : orderIdx[a.id];
+            const bb = cb.length ? cb.reduce((s, id) => s + (orderIdx[id] ?? 0), 0) / cb.length : orderIdx[b.id];
+            return ba - bb;
+          });
+          list.forEach((n, i) => { orderIdx[n.id] = i; });
+        }
+      }
+      const colW = 90, rowH = 68, padX = 28, padY = 24;
+      const maxPerLayer = Math.max(...layers.map(l => byLayer.get(l).length), 1);
+      svgW = Math.max(760, maxPerLayer * colW + padX * 2);
+      svgH = Math.max(460, layers.length * rowH + padY * 2);
+      layers.forEach((l, li) => {
+        const list = byLayer.get(l);
+        const startX = (svgW - list.length * colW) / 2 + colW / 2;
+        list.forEach((n, ni) => { pos[n.id] = { x: startX + ni * colW, y: padY + li * rowH + nodeH / 2 }; });
+      });
+      edgePath = (p1, p2) => {
+        const my = (p1.y + p2.y) / 2;
+        return `M ${p1.x} ${p1.y + nodeH / 2} C ${p1.x} ${my}, ${p2.x} ${my}, ${p2.x} ${p2.y - nodeH / 2}`;
+      };
+    } else if (layoutId === 'force') {
+      const N = Math.max(1, nodes.length);
+      svgW = Math.max(960, Math.round(Math.sqrt(N) * 118));
+      svgH = Math.max(680, Math.round(Math.sqrt(N) * 86));
+      const cx = svgW / 2, cy = svgH / 2;
+      const maxL = Math.max(1, ...nodes.map(n => n.layer));
+      nodes.forEach((n, i) => {
+        const ang = (i * 2.39996) + (n.book * 0.7);
+        const rad = 60 + Math.sqrt(i + 1) * 26;
+        pos[n.id] = {
+          x: Math.max(60, Math.min(svgW - 60, cx + Math.cos(ang) * rad + ((n.layer / maxL) - 0.5) * 180)),
+          y: Math.max(40, Math.min(svgH - 40, cy + Math.sin(ang) * rad * 0.8))
+        };
+      });
+      edgePath = (p1, p2) => `M ${p1.x.toFixed(1)} ${p1.y.toFixed(1)} L ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+    }
+
+    return { pos, svgW, svgH, bgEls, edgePath };
+  }
+
+  function updateDagInspectorAndHighlights(dag, nodes, edges, dsvg) {
+    const selId = nodes.some(n => n.id === state.dagSelectedId) ? state.dagSelectedId : null;
+    const inSet = new Set(), outSet = new Set();
+    if (selId) {
+      edges.forEach(e => { if (e.to === selId) inSet.add(e.from); if (e.from === selId) outSet.add(e.to); });
+    }
+
+    if (dsvg) {
+      dsvg.querySelectorAll('.dag-edge').forEach(el => {
+        const fr = el.dataset.from, to = el.dataset.to;
+        el.classList.remove('is-in', 'is-out', 'is-dimmed');
+        if (selId) {
+          if (to === selId) el.classList.add('is-in');
+          else if (fr === selId) el.classList.add('is-out');
+          else el.classList.add('is-dimmed');
+        }
+      });
+      dsvg.querySelectorAll('.dag-node').forEach(g => {
+        const nid = g.dataset.nodeId;
+        const kind = g.dataset.nodeKind;
+        const isSel = nid === selId;
+        const isSrc = !isSel && inSet.has(nid);
+        const isTgt = !isSel && outSet.has(nid);
+        const isRelated = !selId || isSel || isSrc || isTgt;
+        g.classList.toggle('is-selected', isSel);
+        g.classList.toggle('is-source', isSrc);
+        g.classList.toggle('is-target', isTgt);
+        g.classList.toggle('is-dimmed', !isRelated);
+        const rect = g.querySelector('rect');
+        if (rect) {
+          const fill = isSel ? '#B06A12'
+            : (kind === 'postulate' || kind === 'common_notion') ? '#D4A042'
+            : kind === 'definition' ? '#8E826E'
+            : kind === 'construction' ? '#1B4F8C' : '#3A4654';
+          const stroke = isSel ? '#1B1A17' : (isSrc ? '#1B4F8C' : (isTgt ? '#B06A12' : '#FDFBF4'));
+          const sw = isSel ? 2.8 : ((isSrc || isTgt) ? 3.2 : 1.2);
+          rect.setAttribute('fill', fill);
+          rect.setAttribute('stroke', stroke);
+          rect.setAttribute('stroke-width', sw);
+        }
+      });
+    }
+
+    const insp = document.getElementById('dag-inspector');
+    const selNode = dag.nodes.find(n => n.id === selId);
+    if (!selNode) {
+      insp.innerHTML = `<p style="color:var(--ink-muted)">${T().dagHint}</p>`;
+      return;
+    }
+    const prev = BUNDLE.svgPreviews[selNode.id];
+    const title = state.uiLang === 'en' ? selNode.title_en : selNode.title_cs;
+    const inChips = [...inSet].map(id => `<button class="dag-chip in" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
+    const outChips = [...outSet].map(id => `<button class="dag-chip out" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
+    insp.innerHTML =
+      `<h3>${selNode.short_id || selNode.id}</h3>` +
+      `<div class="dag-insp-title">${title}</div>` +
+      (prev ? `<div class="dag-insp-svg">${prev.svg}</div>` : '') +
+      `<button class="btn primary" id="dag-jump-btn" style="width:100%;padding:7px;margin-bottom:12px">${T().dagOpenBtn}</button>` +
+      `<div><strong>${T().dagDependsOn}</strong></div><div class="dag-chip-list">${inChips}</div>` +
+      `<div><strong>${T().dagUsedBy}</strong></div><div class="dag-chip-list">${outChips}</div>`;
+
+    insp.querySelectorAll('[data-dag-pick]').forEach(btn => {
+      btn.onclick = () => {
+        state.dagSelectedId = btn.dataset.dagPick;
+        if (state.dagLayout === 'force' && dagForceState) updateDagInspectorAndHighlights(dag, nodes, edges, dsvg);
+        else renderDagModal();
+      };
+    });
+    document.getElementById('dag-jump-btn').onclick = () => {
+      stopDagForce();
+      document.getElementById('dag-modal').classList.remove('visible');
+      if (selNode.kind === 'construction' || selNode.kind === 'theorem') jumpToPropById(selNode.id);
+      else jumpToFoundation(selNode.id);
+    };
+  }
+
+  function startDagForceSimulation(nodes, edges, pos, svgW, svgH, nodeW, nodeH, nodeEls, edgeEls) {
+    stopDagForce();
+    const vel = {};
+    nodes.forEach(n => { vel[n.id] = { vx: 0, vy: 0 }; });
+    const sim = {
+      nodes, edges, pos, vel, svgW, svgH, nodeW, nodeH, nodeEls, edgeEls,
+      draggingId: null, active: true, steps: 0
+    };
+    dagForceState = sim;
+
+    const kRep = 4200;
+    const kSpring = 0.036;
+    const restLen = nodes.length > 120 ? 112 : 128;
+    const kGrav = 0.0065;
+    const damping = 0.84;
+    const cx = svgW / 2, cy = svgH / 2;
+
+    function tick() {
+      if (!sim.active || dagForceState !== sim) return;
+      const N = nodes.length;
+      // 1. Coulomb node-node repulsion
+      for (let i = 0; i < N; i++) {
+        const a = nodes[i], pa = pos[a.id], va = vel[a.id];
+        for (let j = i + 1; j < N; j++) {
+          const b = nodes[j], pb = pos[b.id], vb = vel[b.id];
+          let dx = pb.x - pa.x, dy = pb.y - pa.y;
+          let d2 = dx * dx + dy * dy;
+          if (d2 < 1) { dx = (Math.random() - 0.5) * 4; dy = (Math.random() - 0.5) * 4; d2 = 16; }
+          if (d2 > 160000) continue; // cutoff at 400px for speed
+          const d = Math.sqrt(d2);
+          const f = kRep / Math.max(900, d2);
+          const fx = (dx / d) * f, fy = (dy / d) * f;
+          va.vx -= fx; va.vy -= fy;
+          vb.vx += fx; vb.vy += fy;
+        }
+      }
+      // 2. Hooke springs along edges
+      for (let i = 0; i < edges.length; i++) {
+        const e = edges[i];
+        const p1 = pos[e.from], p2 = pos[e.to];
+        if (!p1 || !p2) continue;
+        const dx = p2.x - p1.x, dy = p2.y - p1.y;
+        const d = Math.hypot(dx, dy) || 1;
+        const f = kSpring * (d - restLen);
+        const fx = (dx / d) * f, fy = (dy / d) * f;
+        vel[e.from].vx += fx; vel[e.from].vy += fy;
+        vel[e.to].vx -= fx; vel[e.to].vy -= fy;
+      }
+      // 3. Center gravity + velocity damping + clamp
+      let maxSpeed = 0;
+      for (let i = 0; i < N; i++) {
+        const id = nodes[i].id, p = pos[id], v = vel[id];
+        if (sim.draggingId === id) { v.vx = 0; v.vy = 0; continue; }
+        v.vx = (v.vx + (cx - p.x) * kGrav) * damping;
+        v.vy = (v.vy + (cy - p.y) * kGrav) * damping;
+        const spd = Math.hypot(v.vx, v.vy);
+        if (spd > 24) { v.vx = (v.vx / spd) * 24; v.vy = (v.vy / spd) * 24; }
+        p.x = Math.max(nodeW / 2 + 16, Math.min(svgW - nodeW / 2 - 16, p.x + v.vx));
+        p.y = Math.max(nodeH / 2 + 16, Math.min(svgH - nodeH / 2 - 16, p.y + v.vy));
+        if (spd > maxSpeed) maxSpeed = spd;
+      }
+      // 4. Update DOM transforms & edge paths
+      for (let i = 0; i < N; i++) {
+        const id = nodes[i].id, p = pos[id], g = nodeEls[id];
+        if (g) g.setAttribute('transform', `translate(${(p.x - nodeW / 2).toFixed(1)}, ${(p.y - nodeH / 2).toFixed(1)})`);
+      }
+      for (let i = 0; i < edgeEls.length; i++) {
+        const item = edgeEls[i];
+        const p1 = pos[item.from], p2 = pos[item.to];
+        if (p1 && p2) item.el.setAttribute('d', `M ${p1.x.toFixed(1)} ${p1.y.toFixed(1)} L ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`);
+      }
+      sim.steps += 1;
+      if (sim.draggingId || maxSpeed > 0.14 || sim.steps < 30) {
+        dagForceRaf = requestAnimationFrame(tick);
+      } else {
+        dagForceRaf = null;
+      }
+    }
+
+    sim.wake = () => {
+      if (dagForceRaf === null && sim.active) dagForceRaf = requestAnimationFrame(tick);
+    };
+    sim.reheat = () => {
+      nodes.forEach(n => {
+        vel[n.id].vx += (Math.random() - 0.5) * 22;
+        vel[n.id].vy += (Math.random() - 0.5) * 22;
+      });
+      sim.steps = 0;
+      sim.wake();
+    };
+    dagForceRaf = requestAnimationFrame(tick);
+  }
+
   function renderDagModal() {
+    stopDagForce();
     const dag = BUNDLE.dag;
     if (!dag) return;
     const curProp = getProp();
@@ -1583,6 +1977,45 @@
       b.onclick = () => { state.dagFilter = fid; renderDagModal(); };
       filters.appendChild(b);
     });
+
+    // Layout switcher bar (6 layouts + Reheat button for Force layout)
+    const layoutBar = document.getElementById('dag-layout-bar');
+    if (layoutBar) {
+      layoutBar.innerHTML = '';
+      const lblSpan = document.createElement('span');
+      lblSpan.className = 'dag-layout-label';
+      lblSpan.textContent = T().dagLayoutLabel;
+      layoutBar.appendChild(lblSpan);
+      const layouts = T().dagLayouts || [];
+      let activeDesc = '';
+      layouts.forEach(lay => {
+        const b = document.createElement('button');
+        b.className = 'btn' + (state.dagLayout === lay.id ? ' active' : '');
+        b.textContent = lay.label;
+        b.title = lay.desc;
+        if (state.dagLayout === lay.id) activeDesc = lay.desc;
+        b.onclick = () => {
+          state.dagLayout = lay.id;
+          state.dagZoom = 1;
+          renderDagModal();
+        };
+        layoutBar.appendChild(b);
+      });
+      if (state.dagLayout === 'force') {
+        const reheatBtn = document.createElement('button');
+        reheatBtn.className = 'btn';
+        reheatBtn.id = 'dag-reheat-btn';
+        reheatBtn.textContent = T().dagReheat;
+        reheatBtn.onclick = () => { if (dagForceState) dagForceState.reheat(); };
+        layoutBar.appendChild(reheatBtn);
+      }
+      if (activeDesc) {
+        const descSpan = document.createElement('span');
+        descSpan.className = 'dag-layout-desc';
+        descSpan.textContent = activeDesc;
+        layoutBar.appendChild(descSpan);
+      }
+    }
 
     document.getElementById('dag-legend').innerHTML =
       `<span class="dag-leg-item"><span class="dag-swatch" style="background:#D4A042"></span>${T().dagLegPost}</span>` +
@@ -1612,20 +2045,8 @@
       edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
     }
 
-    const byLayer = new Map();
-    nodes.forEach(n => { if (!byLayer.has(n.layer)) byLayer.set(n.layer, []); byLayer.get(n.layer).push(n); });
-    const layers = [...byLayer.keys()].sort((a, b) => a - b);
-    const colW = 100, rowH = 48, nodeW = 76, nodeH = 28, padX = 24, padY = 20;
-    const maxPerLayer = Math.max(...layers.map(l => byLayer.get(l).length), 1);
-    const svgW = Math.max(700, layers.length * colW + padX * 2);
-    const svgH = Math.max(400, maxPerLayer * rowH + padY * 2);
-
-    const pos = {};
-    layers.forEach((l, li) => {
-      const list = byLayer.get(l);
-      const startY = (svgH - list.length * rowH) / 2 + rowH / 2;
-      list.forEach((n, ni) => { pos[n.id] = { x: padX + li * colW + nodeW / 2, y: startY + ni * rowH }; });
-    });
+    const nodeW = 76, nodeH = 28;
+    const { pos, svgW, svgH, bgEls, edgePath } = computeDagLayout(state.dagLayout || 'layered', nodes, edges, nodeW, nodeH);
 
     const container = document.getElementById('dag-body');
     container.innerHTML = '';
@@ -1638,84 +2059,79 @@
     });
     const dagResetBtn = document.getElementById('dag-zoom-reset');
     if (dagResetBtn) dagResetBtn.textContent = Math.round(state.dagZoom * 100) + '%';
-    const gEdges = svgEl('g'), gNodes = svgEl('g');
-    dsvg.appendChild(gEdges); dsvg.appendChild(gNodes);
+    const gBg = svgEl('g'), gEdges = svgEl('g'), gNodes = svgEl('g');
+    bgEls.forEach(el => gBg.appendChild(el));
+    dsvg.appendChild(gBg); dsvg.appendChild(gEdges); dsvg.appendChild(gNodes);
 
-    const selId = nodes.some(n => n.id === state.dagSelectedId) ? state.dagSelectedId : null;
-    const inSet = new Set(), outSet = new Set();
-    if (selId) {
-      edges.forEach(e => { if (e.to === selId) inSet.add(e.from); if (e.from === selId) outSet.add(e.to); });
-    }
-
+    const edgeEls = [];
     edges.forEach(e => {
       const p1 = pos[e.from], p2 = pos[e.to];
       if (!p1 || !p2) return;
-      const mx = (p1.x + p2.x) / 2;
-      let cls = 'dag-edge';
-      if (selId) {
-        if (e.to === selId) cls += ' is-in';
-        else if (e.from === selId) cls += ' is-out';
-        else cls += ' is-dimmed';
-      }
-      gEdges.appendChild(svgEl('path', { class: cls, d: `M ${p1.x + nodeW / 2} ${p1.y} C ${mx} ${p1.y}, ${mx} ${p2.y}, ${p2.x - nodeW / 2} ${p2.y}` }));
+      const el = svgEl('path', { class: 'dag-edge', d: edgePath(p1, p2) });
+      el.dataset.from = e.from; el.dataset.to = e.to;
+      gEdges.appendChild(el);
+      edgeEls.push({ from: e.from, to: e.to, el });
     });
 
+    const nodeEls = {};
+    const isForce = state.dagLayout === 'force';
     nodes.forEach(n => {
       const p = pos[n.id];
-      const isSel = n.id === selId;
-      const isSrc = !isSel && inSet.has(n.id);
-      const isTgt = !isSel && outSet.has(n.id);
-      const isRelated = !selId || isSel || isSrc || isTgt;
-      const fill = isSel ? '#B06A12'
-        : (n.kind === 'postulate' || n.kind === 'common_notion') ? '#D4A042'
-        : n.kind === 'definition' ? '#8E826E'
-        : n.kind === 'construction' ? '#1B4F8C' : '#3A4654';
-      const stroke = isSel ? '#1B1A17' : (isSrc ? '#1B4F8C' : (isTgt ? '#B06A12' : '#FDFBF4'));
-      const sw = isSel ? 2.8 : ((isSrc || isTgt) ? 3.2 : 1.2);
-      const nodeCls = 'dag-node' + (isSel ? ' is-selected' : (isSrc ? ' is-source' : (isTgt ? ' is-target' : (isRelated ? '' : ' is-dimmed'))));
-      const g = svgEl('g', { class: nodeCls, transform: `translate(${p.x - nodeW / 2}, ${p.y - nodeH / 2})` });
-      g.appendChild(svgEl('rect', { width: nodeW, height: nodeH, rx: 5, fill, stroke, 'stroke-width': sw }));
+      const g = svgEl('g', {
+        class: 'dag-node' + (isForce ? ' is-draggable' : ''),
+        transform: `translate(${(p.x - nodeW / 2).toFixed(1)}, ${(p.y - nodeH / 2).toFixed(1)})`
+      });
+      g.dataset.nodeId = n.id;
+      g.dataset.nodeKind = n.kind;
+      g.appendChild(svgEl('rect', { width: nodeW, height: nodeH, rx: 5, fill: '#3A4654', stroke: '#FDFBF4', 'stroke-width': 1.2 }));
       const txt = svgEl('text', { x: nodeW / 2, y: nodeH / 2 + 4, 'text-anchor': 'middle', fill: '#FDFBF4', 'font-family': 'Inter, sans-serif', 'font-size': 11, 'font-weight': 700 });
       txt.textContent = n.short_id || n.id;
       g.appendChild(txt);
-      // Click selects node (ignored if user was dragging to pan!)
+      let nodeDragged = false;
+      if (isForce) {
+        g.addEventListener('pointerdown', (ev) => {
+          ev.stopPropagation();
+          if (!dagForceState) return;
+          nodeDragged = false;
+          const sx = ev.clientX, sy = ev.clientY;
+          const rect = dsvg.getBoundingClientRect();
+          dagForceState.draggingId = n.id;
+          g.classList.add('is-dragging');
+          dagForceState.wake();
+          const onMove = (mv) => {
+            if (Math.hypot(mv.clientX - sx, mv.clientY - sy) > 4) nodeDragged = true;
+            if (!dagForceState || dagForceState.draggingId !== n.id) return;
+            const nx = ((mv.clientX - rect.left) / rect.width) * svgW;
+            const ny = ((mv.clientY - rect.top) / rect.height) * svgH;
+            pos[n.id].x = Math.max(nodeW / 2 + 12, Math.min(svgW - nodeW / 2 - 12, nx));
+            pos[n.id].y = Math.max(nodeH / 2 + 12, Math.min(svgH - nodeH / 2 - 12, ny));
+            dagForceState.wake();
+          };
+          const onUp = () => {
+            window.removeEventListener('pointermove', onMove);
+            window.removeEventListener('pointerup', onUp);
+            g.classList.remove('is-dragging');
+            if (dagForceState && dagForceState.draggingId === n.id) dagForceState.draggingId = null;
+          };
+          window.addEventListener('pointermove', onMove);
+          window.addEventListener('pointerup', onUp);
+        });
+      }
       g.addEventListener('click', (ev) => {
-        if (dagDidPan) return;
+        if (dagDidPan || nodeDragged) return;
         ev.stopPropagation();
         state.dagSelectedId = n.id;
-        renderDagModal();
+        updateDagInspectorAndHighlights(dag, nodes, edges, dsvg);
       });
       gNodes.appendChild(g);
+      nodeEls[n.id] = g;
     });
     container.appendChild(dsvg);
 
-    // Populate DAG Inspector Panel (with preview, clickable neighbors, AND explicit jump button!)
-    const insp = document.getElementById('dag-inspector');
-    const selNode = dag.nodes.find(n => n.id === selId);
-    if (!selNode) {
-      insp.innerHTML = `<p style="color:var(--ink-muted)">${T().dagHint}</p>`;
-      return;
+    updateDagInspectorAndHighlights(dag, nodes, edges, dsvg);
+    if (isForce) {
+      startDagForceSimulation(nodes, edges, pos, svgW, svgH, nodeW, nodeH, nodeEls, edgeEls);
     }
-    const prev = BUNDLE.svgPreviews[selNode.id];
-    const title = state.uiLang === 'en' ? selNode.title_en : selNode.title_cs;
-    const inChips = [...inSet].map(id => `<button class="dag-chip in" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
-    const outChips = [...outSet].map(id => `<button class="dag-chip out" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
-    insp.innerHTML =
-      `<h3>${selNode.short_id || selNode.id}</h3>` +
-      `<div class="dag-insp-title">${title}</div>` +
-      (prev ? `<div class="dag-insp-svg">${prev.svg}</div>` : '') +
-      `<button class="btn primary" id="dag-jump-btn" style="width:100%;padding:7px;margin-bottom:12px">${T().dagOpenBtn}</button>` +
-      `<div><strong>${T().dagDependsOn}</strong></div><div class="dag-chip-list">${inChips}</div>` +
-      `<div><strong>${T().dagUsedBy}</strong></div><div class="dag-chip-list">${outChips}</div>`;
-
-    insp.querySelectorAll('[data-dag-pick]').forEach(btn => {
-      btn.onclick = () => { state.dagSelectedId = btn.dataset.dagPick; renderDagModal(); };
-    });
-    document.getElementById('dag-jump-btn').onclick = () => {
-      document.getElementById('dag-modal').classList.remove('visible');
-      if (selNode.kind === 'construction' || selNode.kind === 'theorem') jumpToPropById(selNode.id);
-      else jumpToFoundation(selNode.id);
-    };
   }
 
   // Hover preview popup on text links
@@ -2042,8 +2458,8 @@
     document.getElementById('dag-modal').classList.add('visible');
     renderDagModal();
   };
-  document.getElementById('dag-close').onclick = () => { document.getElementById('dag-modal').classList.remove('visible'); };
-  document.getElementById('dag-modal').addEventListener('click', (e) => { if (e.target.id === 'dag-modal') e.target.classList.remove('visible'); });
+  document.getElementById('dag-close').onclick = () => { stopDagForce(); document.getElementById('dag-modal').classList.remove('visible'); };
+  document.getElementById('dag-modal').addEventListener('click', (e) => { if (e.target.id === 'dag-modal') { stopDagForce(); e.target.classList.remove('visible'); } });
 
   function renderAll() { renderHeader(); renderCarousel(); renderGeometry(); renderText(); applyHighlights(); }
 
