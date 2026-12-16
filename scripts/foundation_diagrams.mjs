@@ -681,5 +681,52 @@ export function buildAllFoundationPreviews() {
         lbl(280, 265, 'A : C  =  D : F', '#0D7A56', 25, 700)
       )
     },
+
+    // === BOOK VI · DEFINITIONS (1–4) ===
+    'Def.VI.1': {
+      title_cs: 'Definice VI.1 · Podobné přímočaré obrazce',
+      svg: wrap(
+        poly([[70, 315], [245, 315], [215, 130], [115, 165]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.5) +
+        poly([[335, 315], [458, 315], [437, 185], [367, 210]], 'rgba(13,122,86,0.16)', '#0D7A56', 2.5) +
+        lbl(160, 250, 'F₁', '#1B4F8C', 20, 700) + lbl(402, 265, 'F₂', '#0D7A56', 20, 700) +
+        lbl(285, 240, '~', '#B06A12', 30, 700) +
+        lbl(280, 375, 'shodné odpovídající úhly  a  a₁:a₂ = b₁:b₂ = c₁:c₂ = d₁:d₂', '#4A4338', 14, 600)
+      )
+    },
+    'Def.VI.2': {
+      title_cs: 'Definice VI.2 · Nepřímo (recipročně) úměrné obrazce',
+      svg: wrap(
+        `<rect x="70" y="135" width="165" height="90" fill="rgba(27,79,140,0.15)" stroke="#1B4F8C" stroke-width="2.4"/>` +
+        `<rect x="335" y="105" width="110" height="135" fill="rgba(13,122,86,0.16)" stroke="#0D7A56" stroke-width="2.4"/>` +
+        lbl(152, 122, 'a₁', '#1B4F8C', 16, 700) + lbl(52, 185, 'b₁', '#1B4F8C', 16, 700) +
+        lbl(390, 92, 'a₂', '#0D7A56', 16, 700) + lbl(465, 178, 'b₂', '#0D7A56', 16, 700) +
+        lbl(280, 305, 'a₁ : a₂  =  b₂ : b₁   ⇔   a₁·b₁ = a₂·b₂', '#B06A12', 18, 700) +
+        lbl(280, 345, 'předchůdce a následník v opačném pořadí (VI.14–15)', '#4A4338', 14)
+      )
+    },
+    'Def.VI.3': {
+      title_cs: 'Definice VI.3 · Dělení vnějším a středním poměrem (zlatý řez)',
+      svg: wrap(
+        ln(85, 210, 475, 210, '#1B1A17', 4) +
+        ln(85, 210, 326, 210, '#1B4F8C', 5) +
+        ln(326, 210, 475, 210, '#0D7A56', 5) +
+        pt(85, 210, 'A', 0, 30) + pt(326, 210, 'E', 0, 30, '#B06A12') + pt(475, 210, 'B', 0, 30) +
+        lbl(205, 185, 'AE ≈ 0,618·AB', '#1B4F8C', 15, 700) +
+        lbl(400, 185, 'EB ≈ 0,382·AB', '#0D7A56', 15, 700) +
+        lbl(280, 300, 'AB : AE  =  AE : EB  =  φ ≈ 1,6180', '#B06A12', 20, 700) +
+        lbl(280, 340, 'zlatý řez (II.11, VI.30)', '#4A4338', 14)
+      )
+    },
+    'Def.VI.4': {
+      title_cs: 'Definice VI.4 · Výška obrazce',
+      svg: wrap(
+        poly([[115, 320], [455, 320], [235, 115]], 'rgba(27,79,140,0.12)', '#1B1A17', 2.4) +
+        ln(235, 115, 235, 320, '#B06A12', 3, '7 4') +
+        `<rect x="235" y="296" width="24" height="24" fill="rgba(176,106,18,0.16)" stroke="#B06A12" stroke-width="1.8"/>` +
+        pt(235, 115, 'A', 0, -14) + pt(115, 320, 'B', -14, 18) + pt(455, 320, 'C', 14, 18) + pt(235, 320, 'D', 0, 26, '#B06A12') +
+        lbl(215, 225, 'h', '#B06A12', 20, 700) +
+        lbl(280, 382, 'kolmice spuštěná z vrcholu na přímku základny', '#4A4338', 14, 600)
+      )
+    },
   };
 }

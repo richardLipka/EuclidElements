@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -22,7 +22,8 @@
         { id: 'defs2', label: 'Definice (Kniha II)' },
         { id: 'defs3', label: 'Definice (Kniha III)' },
         { id: 'defs4', label: 'Definice (Kniha IV)' },
-        { id: 'defs5', label: 'Definice (Kniha V)' }
+        { id: 'defs5', label: 'Definice (Kniha V)' },
+        { id: 'defs6', label: 'Definice (Kniha VI)' }
       ],
       dagBtn: 'Graf závislostí',
       searchPh: 'Hledat (GRC/EN/CS)…',
@@ -32,13 +33,14 @@
       searchAllLangs: 'Všechny jazyky',
       sections: {
         0: [
-          { id: 'all', label: 'Vše (Úvod & Základy)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5'] },
+          { id: 'all', label: 'Vše (Úvod & Základy)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6'] },
           { id: 's0', label: 'Úvod & Zdroje', items: ['intro'] },
           { id: 's1', label: 'Základy Knihy I', items: ['posts1', 'cns1', 'defs1'] },
           { id: 's2', label: 'Základy Knihy II', items: ['defs2'] },
           { id: 's3', label: 'Základy Knihy III', items: ['defs3'] },
           { id: 's4', label: 'Základy Knihy IV', items: ['defs4'] },
-          { id: 's5', label: 'Základy Knihy V', items: ['defs5'] }
+          { id: 's5', label: 'Základy Knihy V', items: ['defs5'] },
+          { id: 's6', label: 'Základy Knihy VI', items: ['defs6'] }
         ],
         1: [
           { id: 'all', label: 'Všechny (I.1–48)', min: 1, max: 48 },
@@ -74,6 +76,13 @@
           { id: 'ord', label: 'V.7–15 · Rovnost & uspořádání poměrů', min: 7, max: 15 },
           { id: 'trans', label: 'V.16–19 · Úpravy úměr (alternando–separando)', min: 16, max: 19 },
           { id: 'exaq', label: 'V.20–25 · Ex aequali & součty', min: 20, max: 25 }
+        ],
+        6: [
+          { id: 'all', label: 'Všechny (VI.1–33)', min: 1, max: 33 },
+          { id: 'sim', label: 'VI.1–8 · Podobnost trojúhelníků', min: 1, max: 8 },
+          { id: 'prop', label: 'VI.9–13 · Dělení & úměrné úsečky', min: 9, max: 13 },
+          { id: 'areas', label: 'VI.14–23 · Obsahy & podobné mnohoúhelníky', min: 14, max: 23 },
+          { id: 'appl', label: 'VI.24–33 · Přikládání ploch, zlatý řez & Pythagoras', min: 24, max: 33 }
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
@@ -103,12 +112,13 @@
       popupJumpBook: (bk) => `Kliknutím přepnete na Knihu ${bk} →`,
       popupJumpFound: 'Kliknutím otevřete v Úvodu & Postulátech →',
       dagTitle: 'Graf závislostí vět a axiomů (DAG)',
-      dagAll: 'Vše (I–V)',
+      dagAll: 'Vše (I–VI)',
       dagB1: 'Kniha I',
       dagB2: 'Kniha II',
       dagB3: 'Kniha III',
       dagB4: 'Kniha IV',
       dagB5: 'Kniha V',
+      dagB6: 'Kniha VI',
       dagAnc: (id) => `Předci ${id}`,
       dagClose: 'Zavřít ✕',
       dagHint: 'Klikněte na libovolný uzel v grafu — rozsvítí se všechny vstupní (modře) i výstupní (jantarově) vazby a zde zobrazíte detaily s tlačítkem pro přechod na stranu.',
@@ -138,7 +148,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -147,7 +157,8 @@
         { id: 'defs2', label: 'Definitions (Book II)' },
         { id: 'defs3', label: 'Definitions (Book III)' },
         { id: 'defs4', label: 'Definitions (Book IV)' },
-        { id: 'defs5', label: 'Definitions (Book V)' }
+        { id: 'defs5', label: 'Definitions (Book V)' },
+        { id: 'defs6', label: 'Definitions (Book VI)' }
       ],
       dagBtn: 'Dependency Graph',
       searchPh: 'Search (GRC/EN/CS)…',
@@ -157,13 +168,14 @@
       searchAllLangs: 'All languages',
       sections: {
         0: [
-          { id: 'all', label: 'All (Intro & Foundations)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5'] },
+          { id: 'all', label: 'All (Intro & Foundations)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6'] },
           { id: 's0', label: 'Intro & Sources', items: ['intro'] },
           { id: 's1', label: 'Book I Foundations', items: ['posts1', 'cns1', 'defs1'] },
           { id: 's2', label: 'Book II Foundations', items: ['defs2'] },
           { id: 's3', label: 'Book III Foundations', items: ['defs3'] },
           { id: 's4', label: 'Book IV Foundations', items: ['defs4'] },
-          { id: 's5', label: 'Book V Foundations', items: ['defs5'] }
+          { id: 's5', label: 'Book V Foundations', items: ['defs5'] },
+          { id: 's6', label: 'Book VI Foundations', items: ['defs6'] }
         ],
         1: [
           { id: 'all', label: 'All (I.1–48)', min: 1, max: 48 },
@@ -199,6 +211,13 @@
           { id: 'ord', label: 'V.7–15 · Equal & Greater Ratios', min: 7, max: 15 },
           { id: 'trans', label: 'V.16–19 · Alternando, Separando & Componendo', min: 16, max: 19 },
           { id: 'exaq', label: 'V.20–25 · Ex aequali & Sums', min: 20, max: 25 }
+        ],
+        6: [
+          { id: 'all', label: 'All (VI.1–33)', min: 1, max: 33 },
+          { id: 'sim', label: 'VI.1–8 · Similar Triangles', min: 1, max: 8 },
+          { id: 'prop', label: 'VI.9–13 · Division & Proportionals', min: 9, max: 13 },
+          { id: 'areas', label: 'VI.14–23 · Areas & Similar Polygons', min: 14, max: 23 },
+          { id: 'appl', label: 'VI.24–33 · Application of Areas, Golden Ratio & Pythagoras', min: 24, max: 33 }
         ]
       },
       dragHint: 'Blue points are draggable',
@@ -228,12 +247,13 @@
       popupJumpBook: (bk) => `Click to open Book ${bk} →`,
       popupJumpFound: 'Click to open in Introduction & Postulates →',
       dagTitle: 'Theorem & Axiom Dependency Graph (DAG)',
-      dagAll: 'All (I–V)',
+      dagAll: 'All (I–VI)',
       dagB1: 'Book I',
       dagB2: 'Book II',
       dagB3: 'Book III',
       dagB4: 'Book IV',
       dagB5: 'Book V',
+      dagB6: 'Book VI',
       dagAnc: (id) => `Ancestors of ${id}`,
       dagClose: 'Close ✕',
       dagHint: 'Click any node in the graph to highlight all incoming (blue) and outgoing (amber) connections and inspect details, then use the button below to jump to that page.',
@@ -667,6 +687,7 @@
     else if (item.book === 3) state.introChapter = 'defs3';
     else if (item.book === 4) state.introChapter = 'defs4';
     else if (item.book === 5) state.introChapter = 'defs5';
+    else if (item.book === 6) state.introChapter = 'defs6';
     else if (item.group === 'postulates') state.introChapter = 'posts1';
     else if (item.group === 'common_notions') state.introChapter = 'cns1';
     else state.introChapter = 'defs1';
@@ -753,6 +774,10 @@
           else if (ch.id === 'cns1') state.selectedFoundId = 'I.C.N.1';
           else if (ch.id === 'defs1') state.selectedFoundId = 'I.Def.15';
           else if (ch.id === 'defs2') state.selectedFoundId = 'II.Def.2';
+          else if (ch.id === 'defs3') state.selectedFoundId = 'Def.III.1';
+          else if (ch.id === 'defs4') state.selectedFoundId = 'Def.IV.1';
+          else if (ch.id === 'defs5') state.selectedFoundId = 'Def.V.5';
+          else if (ch.id === 'defs6') state.selectedFoundId = 'Def.VI.1';
           renderAll();
           window.scrollTo({ top: 0, behavior: 'instant' });
         };
@@ -1059,6 +1084,7 @@
     const b3f = (BUNDLE.books['3'] && BUNDLE.books['3'].foundations) || { definitions: [] };
     const b4f = (BUNDLE.books['4'] && BUNDLE.books['4'].foundations) || { definitions: [] };
     const b5f = (BUNDLE.books['5'] && BUNDLE.books['5'].foundations) || { definitions: [] };
+    const b6f = (BUNDLE.books['6'] && BUNDLE.books['6'].foundations) || { definitions: [] };
 
     if (state.introChapter === 'intro') {
       col.innerHTML = isEn ? `
@@ -1142,7 +1168,8 @@
       defs2: { title: isEn ? 'Book II — Definitions (1–2)' : 'Kniha II — Definice (1–2)', items: b2f.definitions || [] },
       defs3: { title: isEn ? 'Book III — Definitions (1–11)' : 'Kniha III — Definice (1–11)', items: b3f.definitions || [] },
       defs4: { title: isEn ? 'Book IV — Definitions (1–7)' : 'Kniha IV — Definice (1–7)', items: b4f.definitions || [] },
-      defs5: { title: isEn ? 'Book V — Definitions (1–18)' : 'Kniha V — Definice (1–18)', items: b5f.definitions || [] }
+      defs5: { title: isEn ? 'Book V — Definitions (1–18)' : 'Kniha V — Definice (1–18)', items: b5f.definitions || [] },
+      defs6: { title: isEn ? 'Book VI — Definitions (1–4)' : 'Kniha VI — Definice (1–4)', items: b6f.definitions || [] }
     };
     const chap = mapChap[state.introChapter] || mapChap.posts1;
     let html = `<div class="prop-header"><span class="prop-badge">${T().book0Label}</span><h2 class="prop-title">${chap.title}</h2></div>`;
@@ -1509,7 +1536,7 @@
 
     const filters = document.getElementById('dag-filters');
     filters.innerHTML = '';
-    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['b3', T().dagB3], ['b4', T().dagB4], ['b5', T().dagB5], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
+    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['b3', T().dagB3], ['b4', T().dagB4], ['b5', T().dagB5], ['b6', T().dagB6], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
       const b = document.createElement('button');
       b.className = 'btn' + (state.dagFilter === fid ? ' active' : '');
       b.textContent = lbl;
@@ -1531,7 +1558,7 @@
       const keep = new Set(nodes.filter(n => n.book === 1).map(n => n.id));
       nodes = nodes.filter(n => keep.has(n.id));
       edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
-    } else if (state.dagFilter === 'b2' || state.dagFilter === 'b3' || state.dagFilter === 'b4' || state.dagFilter === 'b5') {
+    } else if (state.dagFilter === 'b2' || state.dagFilter === 'b3' || state.dagFilter === 'b4' || state.dagFilter === 'b5' || state.dagFilter === 'b6') {
       const targetBk = Number(state.dagFilter.slice(1));
       const keep = new Set(nodes.filter(n => n.book === targetBk).map(n => n.id));
       edges.forEach(e => { if (keep.has(e.to)) keep.add(e.from); });

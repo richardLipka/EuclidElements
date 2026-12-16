@@ -92,7 +92,7 @@ def build_builders_bundle():
         bp = f"scripts/geom_builders_book{n}.js"
         if os.path.exists(bp):
             with open(bp, "r", encoding="utf-8") as f:
-                extra_parts.append(f.read().strip())
+                extra_parts.append(f.read().strip().rstrip(",\r\n "))
 
     if os.path.exists("prototype/book1_showcase.html"):
         with open("prototype/book1_showcase.html", "r", encoding="utf-8") as f:
@@ -100,11 +100,19 @@ def build_builders_bundle():
         m_helpers = re.search(r"(    const dist = [\s\S]*?)(    const GEOM_BUILDERS = \{)", b1_html)
         m_gb1 = re.search(r"    const GEOM_BUILDERS = \{([\s\S]*?)\n    \};", b1_html)
         assert m_helpers and m_gb1, "Could not extract Book I helpers/GEOM_BUILDERS"
+        extra_helpers = (
+            "    function footOfPerp(p, a, b) {\n"
+            "      const ab = sub(b, a), l2 = ab.x * ab.x + ab.y * ab.y || 1;\n"
+            "      const t = ((p.x - a.x) * ab.x + (p.y - a.y) * ab.y) / l2;\n"
+            "      return { x: a.x + t * ab.x, y: a.y + t * ab.y };\n"
+            "    }\n"
+        )
         js_out = (
             "(function(global) {\n"
             + m_helpers.group(1)
+            + extra_helpers
             + "\n  global.EUCLID_BUILDERS = {\n"
-            + m_gb1.group(1).rstrip()
+            + m_gb1.group(1).rstrip().rstrip(",")
             + (",\n" + ",\n".join(extra_parts) if extra_parts else "")
             + "\n  };\n"
             + "})(window);\n"

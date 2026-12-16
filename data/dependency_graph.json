@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_nodes": 177,
-    "total_edges": 633,
+    "total_nodes": 215,
+    "total_edges": 820,
     "max_layer": 29
   },
   "nodes": [
@@ -15,7 +15,19 @@
       "title_en": "Things which are equal to the same thing are also equal to one another.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 18
+      "out_degree": 19
+    },
+    {
+      "id": "I.Def.1",
+      "short_id": "Def.1",
+      "book": 1,
+      "number": 1,
+      "kind": "definition",
+      "title_cs": "Bod je to, co nemá žádné části (rozměry).",
+      "title_en": "A point is that which has no part.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "I.Post.1",
@@ -75,7 +87,7 @@
       "title_en": "To describe a circle with any centre and distance.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 8
+      "out_degree": 9
     },
     {
       "id": "I.4",
@@ -87,7 +99,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 23
+      "out_degree": 25
     },
     {
       "id": "I.Post.4",
@@ -111,7 +123,7 @@
       "title_en": "That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side on which are the angles less than the two right angles.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "I.C.N.7",
@@ -387,7 +399,7 @@
       "title_en": "Magnitudes are said to be in the same ratio, the first to the second and the third to the fourth, when, if any equimultiples whatever be taken of the first and third, and any equimultiples whatever of the second and fourth, the former equimultiples alike exceed, are alike equal to, or alike fall short of, the latter equimultiples respectively taken in corresponding order.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 9
+      "out_degree": 11
     },
     {
       "id": "Def.V.7",
@@ -400,6 +412,30 @@
       "layer": 0,
       "in_degree": 0,
       "out_degree": 2
+    },
+    {
+      "id": "Def.V.9",
+      "short_id": "Def. V.9",
+      "book": 5,
+      "number": 9,
+      "kind": "definition",
+      "title_cs": "Jsou-li tři veličiny spojitě úměrné (A : B = B : C), říkáme, že první má ke třetí dvojnásobný (kvadratický) poměr než ke druhé (A : C = A² : B²).",
+      "title_en": "When three magnitudes are proportional, the first is said to have to the third the duplicate ratio of that which it has to the second.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.V.11",
+      "short_id": "Def. V.11",
+      "book": 5,
+      "number": 11,
+      "kind": "definition",
+      "title_cs": "Odpovídajícími (homologními) členy úměry A : B = C : D nazýváme přední členy (A, C) navzájem a zadní členy (B, D) navzájem.",
+      "title_en": "The term corresponding magnitudes is used of antecedents in relation to antecedents, and of consequents in relation to consequents.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "Def.V.12",
@@ -460,6 +496,30 @@
       "layer": 0,
       "in_degree": 0,
       "out_degree": 2
+    },
+    {
+      "id": "Def.VI.1",
+      "short_id": "Def. VI.1",
+      "book": 6,
+      "number": 1,
+      "kind": "definition",
+      "title_cs": "Dva mnohoúhelníky jsou si podobné, jestliže mají odpovídající úhly po řadě shodné a strany přilehlé ke shodným úhlům úměrné.",
+      "title_en": "Similar rectilineal figures are such as have their angles severally equal and the sides about the equal angles proportional.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 6
+    },
+    {
+      "id": "Def.VI.3",
+      "short_id": "Def. VI.3",
+      "book": 6,
+      "number": 3,
+      "kind": "definition",
+      "title_cs": "Úsečka je rozdělena v krajním a středním poměru (zlatým řezem), jestliže celá úsečka má k větší části stejný poměr jako větší část k menší: AB : AE = AE : EB.",
+      "title_en": "A straight line is said to have been cut in extreme and mean ratio when, as the whole line is to the greater segment, so is the greater to the less.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "I.1",
@@ -543,7 +603,7 @@
       "title_en": "Given two unequal straight lines, to cut off from the greater a straight line equal to the less.",
       "layer": 3,
       "in_degree": 5,
-      "out_degree": 19
+      "out_degree": 24
     },
     {
       "id": "V.5",
@@ -555,7 +615,7 @@
       "title_en": "If a magnitude be the same multiple of a magnitude that a part subtracted is of a part subtracted, the remainder will also be the same multiple of the remainder that the whole is of the whole.",
       "layer": 3,
       "in_degree": 2,
-      "out_degree": 9
+      "out_degree": 11
     },
     {
       "id": "I.5",
@@ -567,7 +627,7 @@
       "title_en": "In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.",
       "layer": 4,
       "in_degree": 4,
-      "out_degree": 15
+      "out_degree": 17
     },
     {
       "id": "I.6",
@@ -579,7 +639,7 @@
       "title_en": "If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.",
       "layer": 4,
       "in_degree": 3,
-      "out_degree": 7
+      "out_degree": 8
     },
     {
       "id": "V.4",
@@ -603,7 +663,7 @@
       "title_en": "Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.",
       "layer": 4,
       "in_degree": 2,
-      "out_degree": 8
+      "out_degree": 11
     },
     {
       "id": "V.11",
@@ -615,7 +675,7 @@
       "title_en": "Ratios which are the same with the same ratio are also the same with one another.",
       "layer": 4,
       "in_degree": 2,
-      "out_degree": 4
+      "out_degree": 19
     },
     {
       "id": "V.12",
@@ -627,7 +687,7 @@
       "title_en": "If any number of magnitudes be proportional, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents.",
       "layer": 4,
       "in_degree": 3,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "I.7",
@@ -675,7 +735,7 @@
       "title_en": "Parts have the same ratio as the same multiples of them taken in corresponding order.",
       "layer": 5,
       "in_degree": 2,
-      "out_degree": 3
+      "out_degree": 5
     },
     {
       "id": "I.8",
@@ -687,7 +747,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.",
       "layer": 6,
       "in_degree": 1,
-      "out_degree": 12
+      "out_degree": 13
     },
     {
       "id": "V.9",
@@ -699,7 +759,7 @@
       "title_en": "Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.",
       "layer": 6,
       "in_degree": 1,
-      "out_degree": 2
+      "out_degree": 12
     },
     {
       "id": "V.10",
@@ -735,7 +795,7 @@
       "title_en": "To draw a straight line at right angles to a given straight line from a given point on it.",
       "layer": 7,
       "in_degree": 4,
-      "out_degree": 17
+      "out_degree": 19
     },
     {
       "id": "V.14",
@@ -771,7 +831,7 @@
       "title_en": "To bisect a given finite straight line.",
       "layer": 8,
       "in_degree": 3,
-      "out_degree": 14
+      "out_degree": 17
     },
     {
       "id": "I.13",
@@ -783,7 +843,7 @@
       "title_en": "If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.",
       "layer": 8,
       "in_degree": 4,
-      "out_degree": 9
+      "out_degree": 10
     },
     {
       "id": "V.16",
@@ -795,7 +855,7 @@
       "title_en": "If four magnitudes be proportional, they will also be proportional alternately.",
       "layer": 8,
       "in_degree": 7,
-      "out_degree": 2
+      "out_degree": 6
     },
     {
       "id": "V.17",
@@ -819,7 +879,7 @@
       "title_en": "To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.",
       "layer": 9,
       "in_degree": 6,
-      "out_degree": 10
+      "out_degree": 12
     },
     {
       "id": "I.14",
@@ -831,7 +891,7 @@
       "title_en": "If with any straight line, and at a point on it, two straight lines not lying on the same side make the adjacent angles equal to two right angles, the two straight lines will be in a straight line with one another.",
       "layer": 9,
       "in_degree": 6,
-      "out_degree": 2
+      "out_degree": 6
     },
     {
       "id": "I.15",
@@ -867,7 +927,7 @@
       "title_en": "If magnitudes be proportional separando, they will also be proportional componendo.",
       "layer": 9,
       "in_degree": 3,
-      "out_degree": 3
+      "out_degree": 5
     },
     {
       "id": "V.19",
@@ -891,7 +951,7 @@
       "title_en": "If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali.",
       "layer": 9,
       "in_degree": 6,
-      "out_degree": 1
+      "out_degree": 7
     },
     {
       "id": "I.16",
@@ -915,7 +975,7 @@
       "title_en": "A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior angles on the same side equal to two right angles.",
       "layer": 10,
       "in_degree": 5,
-      "out_degree": 12
+      "out_degree": 15
     },
     {
       "id": "III.5",
@@ -963,7 +1023,7 @@
       "title_en": "If a first magnitude have to a second the same ratio as a third has to a fourth, and also a fifth have to the second the same ratio as a sixth to the fourth, the first and fifth added together will have to the second the same ratio as the third and sixth have to the fourth.",
       "layer": 10,
       "in_degree": 3,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "V.25",
@@ -987,7 +1047,7 @@
       "title_en": "In any triangle two angles taken together in any manner are less than two right angles.",
       "layer": 11,
       "in_degree": 3,
-      "out_degree": 3
+      "out_degree": 5
     },
     {
       "id": "I.18",
@@ -1071,7 +1131,7 @@
       "title_en": "If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite angle on the same side, or the interior angles on the same side equal to two right angles, the straight lines will be parallel to one another.",
       "layer": 12,
       "in_degree": 3,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "I.30",
@@ -1107,7 +1167,7 @@
       "title_en": "In parallelogrammic areas the opposite sides and angles are equal to one another, and the diameter bisects the areas.",
       "layer": 12,
       "in_degree": 4,
-      "out_degree": 14
+      "out_degree": 17
     },
     {
       "id": "III.3",
@@ -1155,7 +1215,7 @@
       "title_en": "In any parallelogram the complements of the parallelograms about the diameter are equal to one another.",
       "layer": 13,
       "in_degree": 3,
-      "out_degree": 6
+      "out_degree": 9
     },
     {
       "id": "III.2",
@@ -1227,7 +1287,7 @@
       "title_en": "Parallelograms which are on equal bases and in the same parallels are equal to one another.",
       "layer": 14,
       "in_degree": 4,
-      "out_degree": 4
+      "out_degree": 7
     },
     {
       "id": "III.11",
@@ -1287,7 +1347,7 @@
       "title_en": "On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.",
       "layer": 15,
       "in_degree": 2,
-      "out_degree": 11
+      "out_degree": 15
     },
     {
       "id": "III.13",
@@ -1359,7 +1419,7 @@
       "title_en": "Through a given point to draw a straight line parallel to a given straight line.",
       "layer": 16,
       "in_degree": 2,
-      "out_degree": 18
+      "out_degree": 25
     },
     {
       "id": "III.24",
@@ -1407,7 +1467,7 @@
       "title_en": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.",
       "layer": 17,
       "in_degree": 4,
-      "out_degree": 10
+      "out_degree": 17
     },
     {
       "id": "I.37",
@@ -1419,7 +1479,7 @@
       "title_en": "Triangles which are on the same base and in the same parallels are equal to one another.",
       "layer": 17,
       "in_degree": 3,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "I.38",
@@ -1431,7 +1491,7 @@
       "title_en": "Triangles which are on equal bases and in the same parallels are equal to one another.",
       "layer": 17,
       "in_degree": 3,
-      "out_degree": 2
+      "out_degree": 4
     },
     {
       "id": "I.46",
@@ -1443,7 +1503,7 @@
       "title_en": "On a given straight line to describe a square.",
       "layer": 17,
       "in_degree": 6,
-      "out_degree": 9
+      "out_degree": 10
     },
     {
       "id": "II.1",
@@ -1503,7 +1563,7 @@
       "title_en": "Equal triangles which are on the same base and on the same side are also in the same parallels.",
       "layer": 18,
       "in_degree": 4,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "I.40",
@@ -1527,7 +1587,7 @@
       "title_en": "If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.",
       "layer": 18,
       "in_degree": 2,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "II.2",
@@ -1575,7 +1635,7 @@
       "title_en": "In a circle the angle at the centre is double of the angle at the circumference, when the angles have the same circumference as base.",
       "layer": 18,
       "in_degree": 4,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "III.28",
@@ -1695,7 +1755,7 @@
       "title_en": "In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.",
       "layer": 19,
       "in_degree": 3,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "III.30",
@@ -1710,6 +1770,18 @@
       "out_degree": 1
     },
     {
+      "id": "VI.1",
+      "short_id": "VI.1",
+      "book": 6,
+      "number": 1,
+      "kind": "theorem",
+      "title_cs": "Trojúhelníky a rovnoběžníky o téže výšce mají obsahy v poměru svých základen.",
+      "title_en": "Triangles and parallelograms which are under the same height are to one another as their bases.",
+      "layer": 19,
+      "in_degree": 8,
+      "out_degree": 8
+    },
+    {
       "id": "I.44",
       "short_id": "I.44",
       "book": 1,
@@ -1719,7 +1791,7 @@
       "title_en": "To a given straight line to apply, in a given rectilineal angle, a parallelogram equal to a given triangle.",
       "layer": 20,
       "in_degree": 7,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "I.48",
@@ -1854,6 +1926,66 @@
       "out_degree": 1
     },
     {
+      "id": "VI.2",
+      "short_id": "VI.2",
+      "book": 6,
+      "number": 2,
+      "kind": "theorem",
+      "title_cs": "Rovnoběžka vedená v trojúhelníku k jedné straně dělí zbývající dvě strany úměrně; a obráceně, dělí-li přímka dvě strany úměrně, je rovnoběžná se třetí stranou.",
+      "title_en": "If a straight line be drawn parallel to one of the sides of a triangle, it will cut the sides of the triangle proportionally; and, if the sides of the triangle be cut proportionally, the line joining the points of section will be parallel to the remaining side of the triangle.",
+      "layer": 20,
+      "in_degree": 7,
+      "out_degree": 7
+    },
+    {
+      "id": "VI.14",
+      "short_id": "VI.14",
+      "book": 6,
+      "number": 14,
+      "kind": "theorem",
+      "title_cs": "V rovnoběžnících se stejným obsahem a shodnými úhly jsou strany při shodných úhlech v obráceném poměru (a obráceně).",
+      "title_en": "In equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; and equiangular parallelograms in which the sides about the equal angles are reciprocally proportional are equal.",
+      "layer": 20,
+      "in_degree": 5,
+      "out_degree": 2
+    },
+    {
+      "id": "VI.15",
+      "short_id": "VI.15",
+      "book": 6,
+      "number": 15,
+      "kind": "theorem",
+      "title_cs": "V trojúhelnících se stejným obsahem a jedním shodným úhlem jsou strany při tomto úhlu v obráceném poměru (a obráceně).",
+      "title_en": "In equal triangles which have one angle equal to one angle the sides about the equal angles are reciprocally proportional; and those triangles which have one angle equal to one angle, and in which the sides about the equal angles are reciprocally proportional, are equal.",
+      "layer": 20,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
+      "id": "VI.21",
+      "short_id": "VI.21",
+      "book": 6,
+      "number": 21,
+      "kind": "theorem",
+      "title_cs": "Mnohoúhelníky podobné témuž mnohoúhelníku jsou podobné i sobě navzájem (tranzitivita podobnosti).",
+      "title_en": "Figures which are similar to the same rectilineal figure are also similar to one another.",
+      "layer": 20,
+      "in_degree": 4,
+      "out_degree": 3
+    },
+    {
+      "id": "VI.33",
+      "short_id": "VI.33",
+      "book": 6,
+      "number": 33,
+      "kind": "theorem",
+      "title_cs": "Ve shodných kružnicích mají středové i obvodové úhly týž poměr jako oblouky, na kterých stojí.",
+      "title_en": "In equal circles angles have the same ratio as the circumferences on which they stand, whether they stand at the centres or at the circumferences.",
+      "layer": 20,
+      "in_degree": 5,
+      "out_degree": 0
+    },
+    {
       "id": "I.45",
       "short_id": "I.45",
       "book": 1,
@@ -1863,7 +1995,7 @@
       "title_en": "To construct, in a given rectilineal angle, a parallelogram equal to a given rectilineal figure.",
       "layer": 21,
       "in_degree": 9,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "III.15",
@@ -1887,7 +2019,7 @@
       "title_en": "In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.",
       "layer": 21,
       "in_degree": 8,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "III.37",
@@ -1911,6 +2043,90 @@
       "title_en": "In a given circle to inscribe an equilateral and equiangular hexagon.",
       "layer": 21,
       "in_degree": 9,
+      "out_degree": 1
+    },
+    {
+      "id": "VI.3",
+      "short_id": "VI.3",
+      "book": 6,
+      "number": 3,
+      "kind": "theorem",
+      "title_cs": "Osa vnitřního úhlu trojúhelníku dělí protější stranu v poměru přilehlých stran (a obráceně).",
+      "title_en": "If an angle of a triangle be bisected and the straight line cutting the angle cut the base also, the segments of the base will have the same ratio as the remaining sides of the triangle; and, if the segments of the base have the same ratio as the remaining sides of the triangle, the straight line joined from the vertex to the point of section will bisect the angle of the triangle.",
+      "layer": 21,
+      "in_degree": 7,
+      "out_degree": 1
+    },
+    {
+      "id": "VI.4",
+      "short_id": "VI.4",
+      "book": 6,
+      "number": 4,
+      "kind": "theorem",
+      "title_cs": "V rovnoúhlých trojúhelnících jsou odpovídající strany při stejných úhlech úměrné (věta uu o podobnosti trojúhelníků).",
+      "title_en": "In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.",
+      "layer": 21,
+      "in_degree": 7,
+      "out_degree": 7
+    },
+    {
+      "id": "VI.9",
+      "short_id": "VI.9",
+      "book": 6,
+      "number": 9,
+      "kind": "construction",
+      "title_cs": "Od dané úsečky oddělit požadovaný n-tý díl (konstrukce dělení úsečky na stejné díly).",
+      "title_en": "From a given straight line to cut off a prescribed part.",
+      "layer": 21,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.10",
+      "short_id": "VI.10",
+      "book": 6,
+      "number": 10,
+      "kind": "construction",
+      "title_cs": "Rozdělit danou nerozdělenou úsečku podobně (ve stejném poměru) jako danou rozdělenou úsečku.",
+      "title_en": "To cut a given uncut straight line similarly to a given cut straight line.",
+      "layer": 21,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.11",
+      "short_id": "VI.11",
+      "book": 6,
+      "number": 11,
+      "kind": "construction",
+      "title_cs": "Ke dvěma daným úsečkám sestrojit třetí úměrnou (AB : AC = AC : CE).",
+      "title_en": "To two given straight lines to find a third proportional.",
+      "layer": 21,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "VI.12",
+      "short_id": "VI.12",
+      "book": 6,
+      "number": 12,
+      "kind": "construction",
+      "title_cs": "Ke třem daným úsečkám sestrojit čtvrtou úměrnou (A : B = C : HF).",
+      "title_en": "To three given straight lines to find a fourth proportional.",
+      "layer": 21,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "VI.16",
+      "short_id": "VI.16",
+      "book": 6,
+      "number": 16,
+      "kind": "theorem",
+      "title_cs": "Jsou-li čtyři úsečky úměrné, má obdélník ze stran krajních stejný obsah jako obdélník ze stran středních (AB : CD = E : F ⇔ AB·F = CD·E).",
+      "title_en": "If four straight lines be proportional, the rectangle contained by the extremes is equal to the rectangle contained by the means; and, if the rectangle contained by the extremes be equal to the rectangle contained by the means, the four straight lines will be proportional.",
+      "layer": 21,
+      "in_degree": 4,
       "out_degree": 1
     },
     {
@@ -1948,6 +2164,114 @@
       "layer": 22,
       "in_degree": 8,
       "out_degree": 3
+    },
+    {
+      "id": "VI.5",
+      "short_id": "VI.5",
+      "book": 6,
+      "number": 5,
+      "kind": "theorem",
+      "title_cs": "Mají-li dva trojúhelníky úměrné všechny tři páry stran, jsou si podobné (věta sss o podobnosti trojúhelníků).",
+      "title_en": "If two triangles have their sides proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.",
+      "layer": 22,
+      "in_degree": 7,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.6",
+      "short_id": "VI.6",
+      "book": 6,
+      "number": 6,
+      "kind": "theorem",
+      "title_cs": "Mají-li dva trojúhelníky jeden úhel shodný a strany, které jej svírají, úměrné, jsou si podobné (věta sus o podobnosti).",
+      "title_en": "If two triangles have one angle equal to one angle and the sides about the equal angles proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.",
+      "layer": 22,
+      "in_degree": 6,
+      "out_degree": 2
+    },
+    {
+      "id": "VI.7",
+      "short_id": "VI.7",
+      "book": 6,
+      "number": 7,
+      "kind": "theorem",
+      "title_cs": "Mají-li dva trojúhelníky jeden úhel shodný, strany při jiném úhlu úměrné a zbývající úhly oba ostré (nebo oba neostré), jsou si podobné (věta ssu o podobnosti).",
+      "title_en": "If two triangles have one angle equal to one angle, the sides about other angles proportional, and the remaining angles either both less or both not less than a right angle, the triangles will be equiangular and will have those angles equal, the sides about which are proportional.",
+      "layer": 22,
+      "in_degree": 8,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.8",
+      "short_id": "VI.8",
+      "book": 6,
+      "number": 8,
+      "kind": "theorem",
+      "title_cs": "Výška spuštěná z vrcholu pravého úhlu na přeponu dělí pravoúhlý trojúhelník na dva trojúhelníky podobné původnímu i sobě navzájem (Eukleidovy věty o výšce a odvěsně).",
+      "title_en": "If in a right-angled triangle a perpendicular be drawn from the right angle to the base, the triangles adjoining the perpendicular are similar both to the whole and to one another.",
+      "layer": 22,
+      "in_degree": 4,
+      "out_degree": 2
+    },
+    {
+      "id": "VI.17",
+      "short_id": "VI.17",
+      "book": 6,
+      "number": 17,
+      "kind": "theorem",
+      "title_cs": "Jsou-li tři úsečky spojitě úměrné (A : B = B : C), má obdélník z krajních stejný obsah jako čtverec nad střední (A·C = B²) — a obráceně.",
+      "title_en": "If three straight lines be proportional, the rectangle contained by the extremes is equal to the square on the mean; and, if the rectangle contained by the extremes be equal to the square on the mean, the three straight lines will be proportional.",
+      "layer": 22,
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.18",
+      "short_id": "VI.18",
+      "book": 6,
+      "number": 18,
+      "kind": "construction",
+      "title_cs": "Nad danou úsečkou sestrojit mnohoúhelník podobný a podobně položený k danému mnohoúhelníku.",
+      "title_en": "On a given straight line to describe a rectilineal figure similar and similarly situated to a given rectilineal figure.",
+      "layer": 22,
+      "in_degree": 6,
+      "out_degree": 4
+    },
+    {
+      "id": "VI.19",
+      "short_id": "VI.19",
+      "book": 6,
+      "number": 19,
+      "kind": "theorem",
+      "title_cs": "Poměr obsahů podobných trojúhelníků se rovná dvojnásobnému poměru (druhé mocnině poměru) jejich odpovídajících stran (△ABC : △DEF = BC² : EF²).",
+      "title_en": "Similar triangles are to one another in the duplicate ratio of the corresponding sides.",
+      "layer": 22,
+      "in_degree": 8,
+      "out_degree": 4
+    },
+    {
+      "id": "VI.23",
+      "short_id": "VI.23",
+      "book": 6,
+      "number": 23,
+      "kind": "theorem",
+      "title_cs": "Rovnoúhlé rovnoběžníky mají obsahy v poměru složeném z poměrů jejich stran (AC : CF = (BC : CG) · (DC : CE)).",
+      "title_en": "Equiangular parallelograms have to one another the ratio compounded of the ratios of their sides.",
+      "layer": 22,
+      "in_degree": 5,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.24",
+      "short_id": "VI.24",
+      "book": 6,
+      "number": 24,
+      "kind": "theorem",
+      "title_cs": "V každém rovnoběžníku jsou oba rovnoběžníky kolem úhlopříčky podobné celému rovnoběžníku i sobě navzájem.",
+      "title_en": "In any parallelogram the parallelograms about the diameter are similar both to the whole and to one another.",
+      "layer": 22,
+      "in_degree": 8,
+      "out_degree": 2
     },
     {
       "id": "III.33",
@@ -2010,6 +2334,54 @@
       "out_degree": 0
     },
     {
+      "id": "VI.13",
+      "short_id": "VI.13",
+      "book": 6,
+      "number": 13,
+      "kind": "construction",
+      "title_cs": "Ke dvěma daným úsečkám sestrojit střední úměrnou (geometrický průměr BD = √(AB·BC)).",
+      "title_en": "To two given straight lines to find a mean proportional.",
+      "layer": 23,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
+      "id": "VI.20",
+      "short_id": "VI.20",
+      "book": 6,
+      "number": 20,
+      "kind": "theorem",
+      "title_cs": "Podobné mnohoúhelníky lze rozložit na stejný počet podobných trojúhelníků a jejich obsahy jsou v poměru druhých mocnin odpovídajících stran.",
+      "title_en": "Similar polygons are divided into similar triangles, and into triangles equal in multitude and in the same ratio as the wholes, and the polygon has to the polygon a ratio duplicate of that which the corresponding side has to the corresponding side.",
+      "layer": 23,
+      "in_degree": 9,
+      "out_degree": 3
+    },
+    {
+      "id": "VI.26",
+      "short_id": "VI.26",
+      "book": 6,
+      "number": 26,
+      "kind": "theorem",
+      "title_cs": "Oddělí-li se od rovnoběžníku podobný a podobně položený rovnoběžník se společným úhlem, leží oba kolem téže úhlopříčky.",
+      "title_en": "If from a parallelogram there be taken away a parallelogram similar and similarly situated to the whole and having a common angle with it, it is about the same diameter with the whole.",
+      "layer": 23,
+      "in_degree": 4,
+      "out_degree": 3
+    },
+    {
+      "id": "VI.32",
+      "short_id": "VI.32",
+      "book": 6,
+      "number": 32,
+      "kind": "theorem",
+      "title_cs": "Přiloží-li se dva trojúhelníky s úměrnými dvěma stranami vrcholem k sobě tak, že odpovídající strany jsou rovnoběžné, leží zbývající dvě strany v jedné přímce.",
+      "title_en": "If two triangles having two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining sides of the triangles will be in a straight line.",
+      "layer": 23,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
       "id": "IV.4",
       "short_id": "IV.4",
       "book": 4,
@@ -2046,6 +2418,54 @@
       "out_degree": 1
     },
     {
+      "id": "VI.22",
+      "short_id": "VI.22",
+      "book": 6,
+      "number": 22,
+      "kind": "theorem",
+      "title_cs": "Jsou-li čtyři úsečky úměrné, jsou úměrné i podobné mnohoúhelníky nad nimi sestrojené — a obráceně.",
+      "title_en": "If four straight lines be proportional, the rectilineal figures similar and similarly described upon them will also be proportional; and, if the rectilineal figures similar and similarly described upon them be proportional, the straight lines will themselves also be proportional.",
+      "layer": 24,
+      "in_degree": 8,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.25",
+      "short_id": "VI.25",
+      "book": 6,
+      "number": 25,
+      "kind": "construction",
+      "title_cs": "Sestrojit mnohoúhelník podobný prvnímu danému mnohoúhelníku a zároveň rovný obsahem druhému danému mnohoúhelníku.",
+      "title_en": "To construct one and the same figure similar to a given rectilineal figure and equal to another given rectilineal figure.",
+      "layer": 24,
+      "in_degree": 9,
+      "out_degree": 2
+    },
+    {
+      "id": "VI.27",
+      "short_id": "VI.27",
+      "book": 6,
+      "number": 27,
+      "kind": "theorem",
+      "title_cs": "Ze všech rovnoběžníků přiložených k téže úsečce s deficitem podobným rovnoběžníku na její polovině má největší obsah ten, který je sestrojen na polovině (diorismos pro VI.28).",
+      "title_en": "Of all the parallelograms applied to the same straight line and deficient by parallelogrammic figures similar and similarly situated to that described on the half of the straight line, that parallelogram is greatest which is applied to the half of the straight line and is similar to the defect.",
+      "layer": 24,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "VI.31",
+      "short_id": "VI.31",
+      "book": 6,
+      "number": 31,
+      "kind": "theorem",
+      "title_cs": "V pravoúhlém trojúhelníku se obsah libovolného mnohoúhelníku nad přeponou rovná součtu obsahů podobných a podobně položených mnohoúhelníků nad odvěsnami (zobecněná Pythagorova věta).",
+      "title_en": "In right-angled triangles the figure on the side subtending the right angle is equal to the similar and similarly described figures on the sides containing the right angle.",
+      "layer": 24,
+      "in_degree": 6,
+      "out_degree": 0
+    },
+    {
       "id": "IV.7",
       "short_id": "IV.7",
       "book": 4,
@@ -2070,6 +2490,30 @@
       "out_degree": 0
     },
     {
+      "id": "VI.28",
+      "short_id": "VI.28",
+      "book": 6,
+      "number": 28,
+      "kind": "construction",
+      "title_cs": "K dané úsečce přiložit rovnoběžník rovný obsahem danému mnohoúhelníku s deficitem podobným danému rovnoběžníku (geometrické řešení ax − x² = c).",
+      "title_en": "To a given straight line to apply a parallelogram equal to a given rectilineal figure and deficient by a parallelogrammic figure similar to a given one: thus the given rectilineal figure must not be greater than the parallelogram described on the half of the straight line and similar to the defect.",
+      "layer": 25,
+      "in_degree": 8,
+      "out_degree": 0
+    },
+    {
+      "id": "VI.29",
+      "short_id": "VI.29",
+      "book": 6,
+      "number": 29,
+      "kind": "construction",
+      "title_cs": "K dané úsečce přiložit rovnoběžník rovný obsahem danému mnohoúhelníku s přesahem podobným danému rovnoběžníku (geometrické řešení ax + x² = c).",
+      "title_en": "To a given straight line to apply a parallelogram equal to a given rectilineal figure and exceeding by a parallelogrammic figure similar to a given one.",
+      "layer": 25,
+      "in_degree": 8,
+      "out_degree": 1
+    },
+    {
       "id": "IV.1",
       "short_id": "IV.1",
       "book": 4,
@@ -2080,6 +2524,18 @@
       "layer": 26,
       "in_degree": 6,
       "out_degree": 2
+    },
+    {
+      "id": "VI.30",
+      "short_id": "VI.30",
+      "book": 6,
+      "number": 30,
+      "kind": "construction",
+      "title_cs": "Rozdělit danou úsečku v krajním a středním poměru (zlatý řez pomocí VI.29).",
+      "title_en": "To cut a given finite straight line in extreme and mean ratio.",
+      "layer": 26,
+      "in_degree": 5,
+      "out_degree": 0
     },
     {
       "id": "IV.10",
@@ -4662,6 +5118,754 @@
     {
       "from": "V.19",
       "to": "V.25"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "VI.1"
+    },
+    {
+      "from": "I.3",
+      "to": "VI.1"
+    },
+    {
+      "from": "I.34",
+      "to": "VI.1"
+    },
+    {
+      "from": "I.38",
+      "to": "VI.1"
+    },
+    {
+      "from": "I.41",
+      "to": "VI.1"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.1"
+    },
+    {
+      "from": "V.15",
+      "to": "VI.1"
+    },
+    {
+      "from": "V.5",
+      "to": "VI.1"
+    },
+    {
+      "from": "I.37",
+      "to": "VI.2"
+    },
+    {
+      "from": "I.38",
+      "to": "VI.2"
+    },
+    {
+      "from": "I.39",
+      "to": "VI.2"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.2"
+    },
+    {
+      "from": "V.7",
+      "to": "VI.2"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.2"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.2"
+    },
+    {
+      "from": "I.29",
+      "to": "VI.3"
+    },
+    {
+      "from": "I.31",
+      "to": "VI.3"
+    },
+    {
+      "from": "I.5",
+      "to": "VI.3"
+    },
+    {
+      "from": "I.6",
+      "to": "VI.3"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.3"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.3"
+    },
+    {
+      "from": "VI.2",
+      "to": "VI.3"
+    },
+    {
+      "from": "I.17",
+      "to": "VI.4"
+    },
+    {
+      "from": "I.28",
+      "to": "VI.4"
+    },
+    {
+      "from": "I.34",
+      "to": "VI.4"
+    },
+    {
+      "from": "I.Post.5",
+      "to": "VI.4"
+    },
+    {
+      "from": "V.16",
+      "to": "VI.4"
+    },
+    {
+      "from": "V.22",
+      "to": "VI.4"
+    },
+    {
+      "from": "VI.2",
+      "to": "VI.4"
+    },
+    {
+      "from": "I.23",
+      "to": "VI.5"
+    },
+    {
+      "from": "I.32",
+      "to": "VI.5"
+    },
+    {
+      "from": "I.4",
+      "to": "VI.5"
+    },
+    {
+      "from": "I.8",
+      "to": "VI.5"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.5"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.5"
+    },
+    {
+      "from": "VI.4",
+      "to": "VI.5"
+    },
+    {
+      "from": "I.23",
+      "to": "VI.6"
+    },
+    {
+      "from": "I.32",
+      "to": "VI.6"
+    },
+    {
+      "from": "I.4",
+      "to": "VI.6"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.6"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.6"
+    },
+    {
+      "from": "VI.4",
+      "to": "VI.6"
+    },
+    {
+      "from": "I.13",
+      "to": "VI.7"
+    },
+    {
+      "from": "I.17",
+      "to": "VI.7"
+    },
+    {
+      "from": "I.23",
+      "to": "VI.7"
+    },
+    {
+      "from": "I.32",
+      "to": "VI.7"
+    },
+    {
+      "from": "I.5",
+      "to": "VI.7"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.7"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.7"
+    },
+    {
+      "from": "VI.4",
+      "to": "VI.7"
+    },
+    {
+      "from": "Def.VI.1",
+      "to": "VI.8"
+    },
+    {
+      "from": "I.12",
+      "to": "VI.8"
+    },
+    {
+      "from": "I.32",
+      "to": "VI.8"
+    },
+    {
+      "from": "VI.4",
+      "to": "VI.8"
+    },
+    {
+      "from": "I.3",
+      "to": "VI.9"
+    },
+    {
+      "from": "I.31",
+      "to": "VI.9"
+    },
+    {
+      "from": "V.18",
+      "to": "VI.9"
+    },
+    {
+      "from": "VI.2",
+      "to": "VI.9"
+    },
+    {
+      "from": "I.31",
+      "to": "VI.10"
+    },
+    {
+      "from": "I.34",
+      "to": "VI.10"
+    },
+    {
+      "from": "VI.2",
+      "to": "VI.10"
+    },
+    {
+      "from": "I.3",
+      "to": "VI.11"
+    },
+    {
+      "from": "I.31",
+      "to": "VI.11"
+    },
+    {
+      "from": "VI.2",
+      "to": "VI.11"
+    },
+    {
+      "from": "I.3",
+      "to": "VI.12"
+    },
+    {
+      "from": "I.31",
+      "to": "VI.12"
+    },
+    {
+      "from": "VI.2",
+      "to": "VI.12"
+    },
+    {
+      "from": "I.10",
+      "to": "VI.13"
+    },
+    {
+      "from": "I.11",
+      "to": "VI.13"
+    },
+    {
+      "from": "I.Post.3",
+      "to": "VI.13"
+    },
+    {
+      "from": "III.31",
+      "to": "VI.13"
+    },
+    {
+      "from": "VI.8",
+      "to": "VI.13"
+    },
+    {
+      "from": "I.14",
+      "to": "VI.14"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.14"
+    },
+    {
+      "from": "V.7",
+      "to": "VI.14"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.14"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.14"
+    },
+    {
+      "from": "I.14",
+      "to": "VI.15"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.15"
+    },
+    {
+      "from": "V.7",
+      "to": "VI.15"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.15"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.15"
+    },
+    {
+      "from": "I.11",
+      "to": "VI.16"
+    },
+    {
+      "from": "I.3",
+      "to": "VI.16"
+    },
+    {
+      "from": "I.31",
+      "to": "VI.16"
+    },
+    {
+      "from": "VI.14",
+      "to": "VI.16"
+    },
+    {
+      "from": "VI.16",
+      "to": "VI.17"
+    },
+    {
+      "from": "Def.VI.1",
+      "to": "VI.18"
+    },
+    {
+      "from": "I.23",
+      "to": "VI.18"
+    },
+    {
+      "from": "I.32",
+      "to": "VI.18"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.18"
+    },
+    {
+      "from": "V.22",
+      "to": "VI.18"
+    },
+    {
+      "from": "VI.4",
+      "to": "VI.18"
+    },
+    {
+      "from": "Def.V.11",
+      "to": "VI.19"
+    },
+    {
+      "from": "Def.V.9",
+      "to": "VI.19"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.19"
+    },
+    {
+      "from": "V.16",
+      "to": "VI.19"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.19"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.19"
+    },
+    {
+      "from": "VI.11",
+      "to": "VI.19"
+    },
+    {
+      "from": "VI.15",
+      "to": "VI.19"
+    },
+    {
+      "from": "Def.VI.1",
+      "to": "VI.20"
+    },
+    {
+      "from": "I.32",
+      "to": "VI.20"
+    },
+    {
+      "from": "I.Def.1",
+      "to": "VI.20"
+    },
+    {
+      "from": "V.12",
+      "to": "VI.20"
+    },
+    {
+      "from": "V.22",
+      "to": "VI.20"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.20"
+    },
+    {
+      "from": "VI.19",
+      "to": "VI.20"
+    },
+    {
+      "from": "VI.4",
+      "to": "VI.20"
+    },
+    {
+      "from": "VI.6",
+      "to": "VI.20"
+    },
+    {
+      "from": "Def.VI.1",
+      "to": "VI.21"
+    },
+    {
+      "from": "I.C.N.1",
+      "to": "VI.21"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.21"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.21"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.22"
+    },
+    {
+      "from": "V.22",
+      "to": "VI.22"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.22"
+    },
+    {
+      "from": "VI.11",
+      "to": "VI.22"
+    },
+    {
+      "from": "VI.12",
+      "to": "VI.22"
+    },
+    {
+      "from": "VI.18",
+      "to": "VI.22"
+    },
+    {
+      "from": "VI.19",
+      "to": "VI.22"
+    },
+    {
+      "from": "VI.20",
+      "to": "VI.22"
+    },
+    {
+      "from": "I.14",
+      "to": "VI.23"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.23"
+    },
+    {
+      "from": "V.22",
+      "to": "VI.23"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.23"
+    },
+    {
+      "from": "VI.12",
+      "to": "VI.23"
+    },
+    {
+      "from": "Def.VI.1",
+      "to": "VI.24"
+    },
+    {
+      "from": "I.29",
+      "to": "VI.24"
+    },
+    {
+      "from": "V.16",
+      "to": "VI.24"
+    },
+    {
+      "from": "V.18",
+      "to": "VI.24"
+    },
+    {
+      "from": "V.22",
+      "to": "VI.24"
+    },
+    {
+      "from": "VI.2",
+      "to": "VI.24"
+    },
+    {
+      "from": "VI.21",
+      "to": "VI.24"
+    },
+    {
+      "from": "VI.4",
+      "to": "VI.24"
+    },
+    {
+      "from": "I.44",
+      "to": "VI.25"
+    },
+    {
+      "from": "I.45",
+      "to": "VI.25"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.25"
+    },
+    {
+      "from": "V.16",
+      "to": "VI.25"
+    },
+    {
+      "from": "VI.1",
+      "to": "VI.25"
+    },
+    {
+      "from": "VI.13",
+      "to": "VI.25"
+    },
+    {
+      "from": "VI.18",
+      "to": "VI.25"
+    },
+    {
+      "from": "VI.19",
+      "to": "VI.25"
+    },
+    {
+      "from": "VI.20",
+      "to": "VI.25"
+    },
+    {
+      "from": "I.31",
+      "to": "VI.26"
+    },
+    {
+      "from": "V.11",
+      "to": "VI.26"
+    },
+    {
+      "from": "V.9",
+      "to": "VI.26"
+    },
+    {
+      "from": "VI.24",
+      "to": "VI.26"
+    },
+    {
+      "from": "I.36",
+      "to": "VI.27"
+    },
+    {
+      "from": "I.43",
+      "to": "VI.27"
+    },
+    {
+      "from": "VI.26",
+      "to": "VI.27"
+    },
+    {
+      "from": "I.10",
+      "to": "VI.28"
+    },
+    {
+      "from": "I.36",
+      "to": "VI.28"
+    },
+    {
+      "from": "I.43",
+      "to": "VI.28"
+    },
+    {
+      "from": "VI.18",
+      "to": "VI.28"
+    },
+    {
+      "from": "VI.21",
+      "to": "VI.28"
+    },
+    {
+      "from": "VI.25",
+      "to": "VI.28"
+    },
+    {
+      "from": "VI.26",
+      "to": "VI.28"
+    },
+    {
+      "from": "VI.27",
+      "to": "VI.28"
+    },
+    {
+      "from": "I.10",
+      "to": "VI.29"
+    },
+    {
+      "from": "I.36",
+      "to": "VI.29"
+    },
+    {
+      "from": "I.43",
+      "to": "VI.29"
+    },
+    {
+      "from": "VI.18",
+      "to": "VI.29"
+    },
+    {
+      "from": "VI.21",
+      "to": "VI.29"
+    },
+    {
+      "from": "VI.24",
+      "to": "VI.29"
+    },
+    {
+      "from": "VI.25",
+      "to": "VI.29"
+    },
+    {
+      "from": "VI.26",
+      "to": "VI.29"
+    },
+    {
+      "from": "Def.VI.3",
+      "to": "VI.30"
+    },
+    {
+      "from": "I.46",
+      "to": "VI.30"
+    },
+    {
+      "from": "VI.14",
+      "to": "VI.30"
+    },
+    {
+      "from": "VI.29",
+      "to": "VI.30"
+    },
+    {
+      "from": "VI.3",
+      "to": "VI.30"
+    },
+    {
+      "from": "Def.VI.1",
+      "to": "VI.31"
+    },
+    {
+      "from": "I.12",
+      "to": "VI.31"
+    },
+    {
+      "from": "V.24",
+      "to": "VI.31"
+    },
+    {
+      "from": "VI.19",
+      "to": "VI.31"
+    },
+    {
+      "from": "VI.20",
+      "to": "VI.31"
+    },
+    {
+      "from": "VI.8",
+      "to": "VI.31"
+    },
+    {
+      "from": "I.14",
+      "to": "VI.32"
+    },
+    {
+      "from": "I.29",
+      "to": "VI.32"
+    },
+    {
+      "from": "I.32",
+      "to": "VI.32"
+    },
+    {
+      "from": "VI.6",
+      "to": "VI.32"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "VI.33"
+    },
+    {
+      "from": "III.20",
+      "to": "VI.33"
+    },
+    {
+      "from": "III.27",
+      "to": "VI.33"
+    },
+    {
+      "from": "V.15",
+      "to": "VI.33"
+    },
+    {
+      "from": "V.5",
+      "to": "VI.33"
     }
   ]
 }

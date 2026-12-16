@@ -574,6 +574,90 @@
     builtFrom: ['ratioDef5'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M3,14 Q10,3 17,14" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="3" cy="14" r="1.8" fill="currentColor"/><circle cx="17" cy="14" r="1.8" fill="currentColor"/></svg>'
   });
+  registerTool('thalesParallel', {
+    tier: 3, ref: 'VI.2',
+    nameCs: 'Thaletova věta (rovnoběžka)', nameEn: 'Parallel proportionality',
+    descCs: 'Rovnoběžka se stranou dělí strany trojúhelníku v témže poměru (VI.2)', descEn: 'Line parallel to a triangle side cuts the sides proportionally (VI.2)',
+    builtFrom: ['parallel', 'ratioDef5'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,3 3,17 17,17" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="6.5" y1="10" x2="13.5" y2="10" stroke="currentColor" stroke-width="1.8"/></svg>'
+  });
+  registerTool('simAA', {
+    tier: 3, ref: 'VI.4',
+    nameCs: 'Podobnost uu', nameEn: 'AA similarity',
+    descCs: 'Rovnoúhlé trojúhelníky mají úměrné strany (VI.4)', descEn: 'Equiangular triangles have proportional sides (VI.4)',
+    builtFrom: ['parallelAngles', 'thalesParallel'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="2,16 7,6 12,16" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="11,16 14.5,9 18,16" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('simSSS', {
+    tier: 3, ref: 'VI.5',
+    nameCs: 'Podobnost sss', nameEn: 'SSS similarity',
+    descCs: 'Úměrné strany ⇒ rovnoúhlé podobné trojúhelníky (VI.5)', descEn: 'Proportional sides imply equiangular triangles (VI.5)',
+    builtFrom: ['copyAngle', 'simAA', 'congrSSS'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="2,16 8,4 14,16" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="11,16 14.5,9 18,16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.5"/></svg>'
+  });
+  registerTool('simSAS', {
+    tier: 3, ref: 'VI.6',
+    nameCs: 'Podobnost sus', nameEn: 'SAS similarity',
+    descCs: 'Shodný úhel a úměrné přilehlé strany ⇒ podobnost (VI.6)', descEn: 'Equal angle with proportional enclosing sides ⇒ similarity (VI.6)',
+    builtFrom: ['copyAngle', 'simAA', 'congrSAS'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M3,16 L8,5 L14,16" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5,14 A4,4 0 0,1 10,14" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('euclidAlt', {
+    tier: 3, ref: 'VI.8',
+    nameCs: 'Eukleidovy věty o výšce', nameEn: 'Right-triangle altitude',
+    descCs: 'Výška na přeponu dělí pravoúhlý trojúhelník na dva podobné (VI.8)', descEn: 'Altitude to hypotenuse creates two similar right triangles (VI.8)',
+    builtFrom: ['perpDrop', 'simAA'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="3,16 17,16 8,5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="5" x2="8" y2="16" stroke="currentColor" stroke-width="1.7"/></svg>'
+  });
+  registerTool('cutPart', {
+    tier: 3, ref: 'VI.9',
+    nameCs: 'Dělení úsečky na díly', nameEn: 'Divide segment',
+    descCs: 'Odříznutí předepsaného dílu či dělení v daném poměru (VI.9–10)', descEn: 'Cut off prescribed part or divide similarly (VI.9–10)',
+    builtFrom: ['parallel', 'thalesParallel'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="15" x2="18" y2="15" stroke="currentColor" stroke-width="1.8"/><line x1="7" y1="12" x2="7" y2="18" stroke="currentColor" stroke-width="1.5"/><line x1="12" y1="12" x2="12" y2="18" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('fourthProp', {
+    tier: 3, ref: 'VI.12',
+    nameCs: 'Třetí / čtvrtá úměrná', nameEn: 'Third / fourth proportional',
+    descCs: 'Konstrukce x pro a:b = c:x pomocí rovnoběžky (VI.11–12)', descEn: 'Construct x with a:b = c:x via parallel line (VI.11–12)',
+    builtFrom: ['parallel', 'thalesParallel'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M3,16 L17,16 M3,16 L15,4" stroke="currentColor" stroke-width="1.5"/><line x1="9" y1="10" x2="10" y2="16" stroke="currentColor" stroke-width="1.5"/><line x1="14" y1="5" x2="16" y2="16" stroke="currentColor" stroke-width="1.7"/></svg>'
+  });
+  registerTool('meanProp', {
+    tier: 3, ref: 'VI.13',
+    nameCs: 'Střední úměrná (√ab)', nameEn: 'Mean proportional (√ab)',
+    descCs: 'Kolmice k průměru v půlkružnici dává geometrický průměr (VI.13)', descEn: 'Perpendicular to diameter in semicircle gives √(ab) (VI.13)',
+    builtFrom: ['compass', 'perpAt', 'thales', 'euclidAlt'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M2,15 A8,8 0 0,1 18,15 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="12" y1="15" x2="12" y2="7.3" stroke="currentColor" stroke-width="1.8"/></svg>'
+  });
+  registerTool('simPoly', {
+    tier: 3, ref: 'VI.18',
+    nameCs: 'Podobný mnohoúhelník', nameEn: 'Similar polygon',
+    descCs: 'Sestrojení podobného a stejně položeného obrazce na úsečce (VI.18, VI.25)', descEn: 'Construct similar and similarly situated polygon on a segment (VI.18, VI.25)',
+    builtFrom: ['copyAngle', 'simAA'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="2,16 4,7 10,4 12,16" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="11,16 12.5,10 16.5,8 18,16" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('simArea', {
+    tier: 3, ref: 'VI.19',
+    nameCs: 'Poměr obsahů (k²)', nameEn: 'Duplicate ratio of areas',
+    descCs: 'Podobné útvary mají obsahy v poměru čtverců stran (VI.19–22)', descEn: 'Similar figures are in the duplicate ratio (k²) of sides (VI.19–22)',
+    builtFrom: ['simAA', 'fourthProp'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="10" width="6" height="6" fill="currentColor" opacity="0.3" stroke="currentColor" stroke-width="1.3"/><rect x="10" y="6" width="8" height="10" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('applyDeficit', {
+    tier: 3, ref: 'VI.28',
+    nameCs: 'Přiložení s defektem / přebytkem', nameEn: 'Elliptic / hyperbolic application',
+    descCs: 'Geometrické řešení kvadratické rovnice přiložením plochy (VI.27–29)', descEn: 'Geometric quadratic solver by application of areas (VI.27–29)',
+    builtFrom: ['simPoly', 'complements', 'meanProp'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="5" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="12" y="5" width="6" height="10" fill="currentColor" opacity="0.25" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('genPythagoras', {
+    tier: 3, ref: 'VI.31',
+    nameCs: 'Zobecněný Pythagoras', nameEn: 'Generalized Pythagoras',
+    descCs: 'Libovolný podobný útvar na přeponě = součet útvarů na odvěsnách (VI.31)', descEn: 'Any similar figure on hypotenuse equals sum on legs (VI.31)',
+    builtFrom: ['euclidAlt', 'simArea'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="6,14 15,14 6,6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6,14 A4.5,4.5 0 0,0 15,14" fill="currentColor" opacity="0.25" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -595,7 +679,16 @@
     'V.13': 'ratioDef7', 'V.14': 'ratioDef5', 'V.15': 'equimultiple',
     'V.16': 'alternando', 'V.17': 'separando', 'V.18': 'componendo', 'V.19': 'separando',
     'V.20': 'exAequali', 'V.21': 'exAequali', 'V.22': 'exAequali', 'V.23': 'exAequali',
-    'V.24': 'componendo', 'V.25': 'separando'
+    'V.24': 'componendo', 'V.25': 'separando',
+    'Def.VI.1': 'simPoly', 'VI.Def.1': 'simPoly', 'Def.VI.3': 'goldenCut', 'VI.Def.3': 'goldenCut',
+    'VI.1': 'simArea', 'VI.2': 'thalesParallel', 'VI.3': 'thalesParallel',
+    'VI.4': 'simAA', 'VI.5': 'simSSS', 'VI.6': 'simSAS', 'VI.7': 'simAA', 'VI.8': 'euclidAlt',
+    'VI.9': 'cutPart', 'VI.10': 'cutPart', 'VI.11': 'fourthProp', 'VI.12': 'fourthProp', 'VI.13': 'meanProp',
+    'VI.14': 'simArea', 'VI.15': 'simArea', 'VI.16': 'simArea', 'VI.17': 'meanProp',
+    'VI.18': 'simPoly', 'VI.19': 'simArea', 'VI.20': 'simArea', 'VI.21': 'simPoly',
+    'VI.22': 'simArea', 'VI.23': 'simArea', 'VI.24': 'simPoly', 'VI.25': 'simPoly',
+    'VI.26': 'simPoly', 'VI.27': 'applyDeficit', 'VI.28': 'applyDeficit', 'VI.29': 'applyDeficit',
+    'VI.30': 'goldenCut', 'VI.31': 'genPythagoras', 'VI.32': 'simSAS', 'VI.33': 'ratioDef5'
   };
 
   function inferStepTools(prop, scene, curStep) {
@@ -614,7 +707,7 @@
     // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*V\.?\s*\d{1,2}|V\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VI|V)\.?\s*\d{1,2}|(?:VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');
@@ -631,6 +724,10 @@
         if (/\b(?:equimultiple|násobk|stejn\w*\s+násob|multipl)\b/.test(low)) addTool('equimultiple');
         if (/\b(?:same ratio|stejný poměr|úměrn|eudox)\b/.test(low)) addTool('ratioDef5');
         if (/\b(?:greater ratio|větší poměr)\b/.test(low)) addTool('ratioDef7');
+        if (/\b(?:similar|podobn)\b/.test(low)) addTool('simAA');
+        if (/\b(?:mean proportional|střední úměrn)\b/.test(low)) addTool('meanProp');
+        if (/\b(?:fourth proportional|third proportional|čtvrt\w*\s+úměrn|třet\w*\s+úměrn)\b/.test(low)) addTool('fourthProp');
+        if (/\b(?:extreme and mean|zlatý řez|vnějším a středním)\b/.test(low)) addTool('goldenCut');
       }
     }
 
