@@ -34,8 +34,18 @@ def clean_page(page_obj):
     if key == "33R":
         txt = re.sub(r"(?m)^\s*VIL\.?\s*$", "VII.", txt)
 
-    # Strip bottom numeric/asterisk footnotes
-    txt = re.sub(r"(?m)^\s*(?:\d{1,2}\)|\*+\))\s+.*$", "", txt)
+    # Stop before Servít's appendix "Jiné důkazy." at the end of Book IV (p. 37L/37R)
+    if key in ("37L", "37R"):
+        m_app = re.search(r"(?m)^\s*Jiné\s+důkazy\.?", txt, re.I)
+        if m_app:
+            txt = txt[:m_app.start()].strip()
+        m_fn = re.search(r"(?m)^\s*%\)\s+Že\s+je\s+též", txt, re.I)
+        if m_fn:
+            txt = txt[:m_fn.start()].strip()
+
+    # Strip bottom numeric/asterisk footnotes and printer signatures ("5*", stray figure letters)
+    txt = re.sub(r"(?m)^\s*(?:\d{1,2}\)|\*+\)|%\))\s+.*$", "", txt)
+    txt = re.sub(r"(?m)^\s*\d+\*\s*$", "", txt)
     # Rejoin hyphenated line breaks
     txt = re.sub(r"-\s*\n\s*", "", txt)
     return txt.strip()

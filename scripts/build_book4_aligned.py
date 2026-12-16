@@ -83,6 +83,9 @@ def clean_servit_ocr(txt: str) -> str:
         ("přímice", "přímce"), (" | ", " "),
         ("jsst ", "jest "), ("BřD", "BFD"), ("YTedy", "Tedy"),
         ("ULN", "MLN"), ("DFF", "DFE"), ("ZM, MN", "LM, MN"),
+        ("pětilé úhelníku", "pětiúhelníku"), ("A4BCP", "ABCD"), ("45BC", "ABC"),
+        ("krub;", "kruh;"), ("stejnoúhlýš);", "stejnoúhlý;"), ("zapuD stíme", "zapustíme"),
+        ("zbýE vající", "zbývající"), ("obl. BF i CE", "obl. BE i CE"), ("spojíce B, F", "spojíce B, E"),
     ]
     for a, b in repls:
         txt = txt.replace(a, b)
@@ -609,7 +612,7 @@ def main():
         grc_paras = ge["grc"][k]["paragraphs"]
         en_paras = ge["eng"][k]["paragraphs"]
         sv_raw = clean_servit_ocr(sv["propositions"][k]["raw_ocr"])
-        sv_paras = [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n+", sv_raw) if p.strip()]
+        sv_paras = [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n+", sv_raw) if len(p.strip()) >= 10]
 
         en_enun = en_paras[0]
         en_set = en_paras[1] if len(en_paras) > 2 else ""
