@@ -284,6 +284,34 @@ def validate_dataset(path="data/book1_prop1_10_aligned.json"):
                 report["warnings"].append(f"[{loc}] V obecném znění věty (enunciation) cs_mod halucinuje konkrétní písmena bodů!")
                 p_warnings += 1
 
+            # 8. Systematic Servít appendix, printer-signature & corrupted-conclusion guards (Books I–XIII)
+            cs_raw = seg.get("cs", "").strip()
+            if re.search(r"\bJiné\s+důkazy\b|\bKn\.\s*[IVXL]+\.", cs_raw, re.I):
+                report["errors"].append(f"[{loc}] PŘILEPENÝ DODATEK v cs (např. 'Jiné důkazy' / 'Kn. ...') — ustřihněte v split_servit pomocí servit_cleaner.py!")
+                p_errors += 1
+            if re.search(r"(?:^|\s)\d{1,2}\*(?:\s|$)", cs_raw):
+                report["errors"].append(f"[{loc}] TISKOVÁ SIGNATURA ARCHU v cs ('{cs_raw[-12:]}') — odstraňte v servit_cleaner.py!")
+                p_errors += 1
+            if seg["part"] == "conclusion" and cs_raw and len(cs_raw) < 8:
+                report["errors"].append(f"[{loc}] POŠKOZENÝ ZÁVĚR v cs (jen {len(cs_raw)} znaků: '{cs_raw}') — pravděpodobně osamocený znak z obrázku/signatury!")
+                p_errors += 1
+            if seg["part"] in ("construction", "proof") and en_len > 150 and cs_len > 500 and (cs_len / en_len) > 2.6:
+                report["warnings"].append(f"[{loc}] Servítův cs krok je podezřele dlouhý oproti EN ({cs_len}/{en_len} znaků) — zkontrolujte přilepený text či dodatek!")
+                p_warnings += 1
+
+        # 9. Duplicate Servít 'cs' paragraph across distinct steps of the same proposition
+        seen_cs = {}
+        for seg in prop["segments"]:
+            cs_norm = re.sub(r"\s+", " ", seg.get("cs", "").strip())
+            if len(cs_norm) >= 45:
+                if cs_norm in seen_cs:
+                    report["errors"].append(
+                        f"[{pid}#step{seg['step']}({seg['part']})] DUPLICITNÍ Servítův text cs (shodný se step{seen_cs[cs_norm]}) — zkontrolujte rozdělení kroků!"
+                    )
+                    p_errors += 1
+                else:
+                    seen_cs[cs_norm] = seg["step"]
+
         report["stats"][pid] = {
             "segments": len(prop["segments"]),
             "footnotes": len(footnotes),

@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from scripts.process_book import transliterate_greek
+from scripts.servit_cleaner import strip_servit_appendices_and_noise, split_servit_paragraphs
 
 GRC_ENG_PATH = Path("data/book3_grc_eng.json")
 SERVIT_PATH = Path("ocr_work/servit_raw_book3.json")
@@ -1128,10 +1129,13 @@ def main():
 
         grc_paras = ge["grc"][k]["paragraphs"]
         en_paras = ge["eng"][k]["paragraphs"]
-        sv_raw = clean_servit_ocr(sv["propositions"][k]["raw_ocr"])
-        sv_paras = [p.strip() for p in re.split(r"\n\s*\n+", sv_raw) if p.strip()]
-        # Flatten single line breaks inside paragraphs
-        sv_paras = [re.sub(r"\s*\n\s*", " ", p).strip() for p in sv_paras]
+        sv_raw = clean_servit_ocr(strip_servit_appendices_and_noise(sv["propositions"][k]["raw_ocr"]))
+        sv_paras = split_servit_paragraphs(sv_raw, min_len=10)
+        # If OCR merged the entire proposition into 1 big paragraph (e.g. III.19), split by sentences cleanly
+        if len(sv_paras) == 1:
+            sents = split_clauses(sv_paras[0])
+            if len(sents) >= 4:
+                sv_paras = [sents[0], sents[1], " ".join(sents[2:-1]), sents[-1]]
 
         # Extract enunciation (p0), setting_out (p1), proof body (p2..-2), conclusion (p-1)
         en_enun = en_paras[0]

@@ -4355,7 +4355,7 @@
           "grc": "ἐὰν ἄρα δύο τρίγωνα τὰς δύο πλευρὰς δυσὶ πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκάτερᾳ, τὴν δὲ βάσιν τῆς βάσεως μείζονα ἔχῃ, καὶ τὴν γωνίαν τῆς γωνίας μείζονα ἕξει τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "ean ara dyo trigōna tas dyo pleuras dysi pleurais isas echēi hekateran hekaterai, tēn de basin tēs baseōs meizona echēi, kai tēn gōnian tēs gōnias meizona hexei tēn hypo tōn isōn eutheiōn periechomenēn; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
-          "cs": "|",
+          "cs": "Jestliže tedy dva trojúhelníky mají dvě strany rovny dvěma stranám — —.",
           "cs_mod": "Má-li tedy jeden ze dvou trojúhelníků se dvěma rovnými stranami delší základnu, má i větší sevřený úhel, což bylo třeba dokázat.",
           "cs_mod_gemma": "Kdyby dva trojúhelníky měly dvě strany po dvou střídavě rovné a základna jednoho byla delší než základna druhého, pak bude i úhel sevřený těmito dvěma stranami v jednom trojúhelníku větší než v druhém."
         }
@@ -4666,7 +4666,7 @@
           "grc": "ἐὰν ἄρα εἰς δύο εὐθείας εὐθεῖα ἐμπίπτουσα τὰς ἐναλλὰξ γωνίας ἴσας ἀλλήλαις ποιῇ, παράλληλοι ἔσονται αἱ εὐθεῖαι· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "ean ara eis dyo eutheias eutheia empiptousa tas enallax gōnias isas allēlais poiēi, parallēloi esontai hai eutheiai; hoper edei deixai.",
           "en": "Therefore etc. Q. E. D.",
-          "cs": "18",
+          "cs": "Tedy přímky AB a CD jsou rovnoběžné; což bylo dokázati.",
           "cs_mod": "Tvoří-li tedy příčka se dvěma přímkami stejné střídavé úhly, jsou tyto přímky rovnoběžné, což bylo třeba dokázat.",
           "cs_mod_gemma": "Protože přímka EF protíná přímky AB a CD a tvoří střídavé úhly AEF a EFD, které jsou si rovny, pak jsou přímky AB a CD rovnoběžné."
         }

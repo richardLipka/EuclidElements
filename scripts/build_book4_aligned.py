@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from scripts.process_book import transliterate_greek
+from scripts.servit_cleaner import strip_servit_appendices_and_noise, split_servit_paragraphs
 
 GRC_ENG_PATH = Path("data/book4_grc_eng.json")
 SERVIT_PATH = Path("ocr_work/servit_raw_book4.json")
@@ -611,8 +612,8 @@ def main():
 
         grc_paras = ge["grc"][k]["paragraphs"]
         en_paras = ge["eng"][k]["paragraphs"]
-        sv_raw = clean_servit_ocr(sv["propositions"][k]["raw_ocr"])
-        sv_paras = [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n+", sv_raw) if len(p.strip()) >= 10]
+        sv_raw = clean_servit_ocr(strip_servit_appendices_and_noise(sv["propositions"][k]["raw_ocr"]))
+        sv_paras = split_servit_paragraphs(sv_raw, min_len=10)
 
         en_enun = en_paras[0]
         en_set = en_paras[1] if len(en_paras) > 2 else ""
