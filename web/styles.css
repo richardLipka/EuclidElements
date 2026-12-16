@@ -426,22 +426,16 @@ footer.app-footer a:hover { text-decoration: underline; }
 .dag-leg-item { display: inline-flex; align-items: center; gap: 5px; }
 .dag-swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
 
-/* === Side Euclidean Tool Palette (Ruler, Compass & Composite Tools) === */
-.canvas-stage {
-  display: flex;
-  align-items: stretch;
-  gap: 10px;
-}
-.canvas-stage .canvas-frame {
-  flex: 1 1 auto;
-  min-width: 0;
-}
+/* === Horizontal Euclidean Tool Palette Row (below controls & area colors) === */
 .tools-rail {
-  flex: 0 0 132px;
   display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 6px 2px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 14px;
+  margin-bottom: 14px;
+  padding: 2px 0;
   font-size: 11.5px;
   color: var(--ink);
 }
@@ -449,21 +443,23 @@ footer.app-footer a:hover { text-decoration: underline; }
   display: none;
 }
 .tools-rail-head {
+  width: 100%;
   font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--muted);
-  padding: 0 4px 2px;
-  border-bottom: 1px solid rgba(139, 115, 85, 0.2);
+  padding: 0 2px 4px;
+  border-bottom: 1px solid rgba(139, 115, 85, 0.18);
 }
 .tool-chip {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: 5px 7px;
+  padding: 6px 9px;
+  min-width: 116px;
   border-radius: 6px;
-  background: rgba(253, 251, 244, 0.85);
+  background: rgba(253, 251, 244, 0.88);
   border: 1px solid rgba(139, 115, 85, 0.24);
   transition: border-color 0.15s, background 0.15s;
 }
@@ -482,7 +478,7 @@ footer.app-footer a:hover { text-decoration: underline; }
   gap: 5px;
   font-weight: 600;
   color: var(--ink);
-  line-height: 1.2;
+  line-height: 1.25;
 }
 .tool-chip-icon {
   display: inline-flex;
@@ -507,14 +503,17 @@ footer.app-footer a:hover { text-decoration: underline; }
   font-size: 10.5px;
   color: var(--muted);
   font-style: italic;
-  padding: 4px;
+  padding: 4px 2px;
 }
-@media (max-width: 1180px) {
-  .canvas-stage { flex-direction: column; }
-  .tools-rail { flex: none; flex-direction: row; flex-wrap: wrap; align-items: center; }
-  .tools-rail-head { width: 100%; }
-  .tool-chip { min-width: 118px; }
-}
+
+/* Generous vertical breathing room between steps, icons, tools, metrics & notes */
+.step-timeline { margin-top: 14px; margin-bottom: 12px; }
+.canvas-controls { margin-top: 10px; margin-bottom: 14px; row-gap: 10px; }
+.area-legend.visible { margin-top: 10px; margin-bottom: 10px; }
+.live-metrics.visible { margin-top: 12px; }
+.inspector-bar { margin-top: 12px; }
+.segment-card { margin-bottom: 16px; }
+.footnotes-section, .neg-conditions, .deps-section { margin-top: 24px; }
 
 /* Dynamic on-demand shape highlights (for any mentioned triangle, polygon, or angle) */
 .g-dyn-poly {

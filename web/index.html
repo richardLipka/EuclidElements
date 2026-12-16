@@ -73,30 +73,27 @@
         <div class="warning-banner" id="warning-banner"></div>
         <div class="step-claim-banner" id="step-claim-banner"></div>
 
-        <div class="canvas-stage">
-          <div class="canvas-frame" id="canvas-frame">
-            <svg id="geom-svg" viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <filter id="papyrus-grain" x="0%" y="0%" width="100%" height="100%">
-                  <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" />
-                  <feColorMatrix type="saturate" values="0" />
-                  <feComponentTransfer>
-                    <feFuncA type="linear" slope="0.032" />
-                  </feComponentTransfer>
-                </filter>
-              </defs>
-              <rect width="560" height="440" fill="#FDFBF4" />
-              <rect width="560" height="440" filter="url(#papyrus-grain)" pointer-events="none" />
-              <g id="layer-polys"></g>
-              <g id="layer-circles"></g>
-              <g id="layer-angles"></g>
-              <g id="layer-segments"></g>
-              <g id="layer-angle-arms"></g>
-              <g id="layer-points"></g>
-              <g id="layer-static-svg"></g>
-            </svg>
-          </div>
-          <div class="tools-rail" id="step-tools-rail" aria-label="Použité nástroje"></div>
+        <div class="canvas-frame" id="canvas-frame">
+          <svg id="geom-svg" viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="papyrus-grain" x="0%" y="0%" width="100%" height="100%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" />
+                <feColorMatrix type="saturate" values="0" />
+                <feComponentTransfer>
+                  <feFuncA type="linear" slope="0.032" />
+                </feComponentTransfer>
+              </filter>
+            </defs>
+            <rect width="560" height="440" fill="#FDFBF4" />
+            <rect width="560" height="440" filter="url(#papyrus-grain)" pointer-events="none" />
+            <g id="layer-polys"></g>
+            <g id="layer-circles"></g>
+            <g id="layer-angles"></g>
+            <g id="layer-segments"></g>
+            <g id="layer-angle-arms"></g>
+            <g id="layer-points"></g>
+            <g id="layer-static-svg"></g>
+          </svg>
         </div>
 
         <div class="step-timeline" id="step-timeline"></div>
@@ -118,6 +115,7 @@
         </div>
 
         <div class="area-legend" id="area-legend"></div>
+        <div class="tools-rail" id="step-tools-rail" aria-label="Použité nástroje"></div>
         <div class="live-metrics" id="live-metrics"></div>
         <div class="inspector-bar" id="inspector-bar"></div>
       </aside>
