@@ -79,3 +79,25 @@ Jedním příkazem přegeneruje:
 1. `data/dependency_graph.json` (kompletní meziknihový DAG v CZ i EN),
 2. `data/svg_previews.json` (finální SVG náhledy všech vět pro hover popupy),
 3. `web/books_bundle.js` + `web/builders_bundle.js` pro `web/index.html` (100 % offline přes `file:///`).
+
+
+---
+
+## 9. Sledování tvarů, řídících bodů a nástrojů napříč knihami (I–XIII)
+
+Před začátkem zpracování každé nové knihy **vždy spusťte**:
+```powershell
+python scripts/audit_shapes_and_tools.py
+```
+a zkontrolujte, jaké nové tvary, stupně volnosti (řídící body) a odvozené konstrukční nástroje nová kniha zavádí:
+
+| Knihy | Stav | Zavedené tvary & řídící body | Zavedené euklidovské nástroje |
+| :--- | :--- | :--- | :--- |
+| **I–II** | Hotovo (62 vět) | `pt` (1 bod), `seg` (2 body), `angle` (vrchol + 2), `tri` (3 vrcholy), `square` (2 body strany), `parallelogram` (3 vrcholy), `gnomon` | `Pravítko`, `Kružítko`, `I.1`, `I.3`, `I.9`, `I.10`, `I.11`, `I.12`, `I.23`, `I.31`, `I.46`, `II.11` |
+| **III–IV** | Hotovo (53 vět) | `circle` (střed + poloměr, 44 vět), `arc`/`segment` (3 body), `regPoly` (2 sousední vrcholy: 5-, 6-, 15-úhelník) | `III.1`, `III.16`, `III.17`, `III.30`, `IV.1`, `IV.5`, `IV.10`, `IV.11` |
+| **V–VI** | Plánováno | **Přidat do `SHAPE_REGISTRY`:** `ratio` (poměr veličin, úsečkové pásy s řídícími délkami), `similarPoly` (podobný n-úhelník se škálovacím řídícím bodem) | **Přidat do `EUCLID_TOOLS`:** `VI.9` (dělení úsečky na `n` dílů), `VI.11–13` (třetí, čtvrtá a střední úměrná) |
+| **VII–IX** | Plánováno | **Přidat:** `numberBar` (celočíselná úsečka s diskrétním řídícím bodem / krokováním po jednotkách) | **Přidat:** `VII.2` (Euklidův algoritmus — NSD) |
+| **X** | Plánováno | **Přidat:** `commensurablePair` (dvojice souměřitelných / nesouměřitelných úseček) | Konstrukce kvadratických iracionalit (`√a`, `√a ± √b`) |
+| **XI–XIII** | Plánováno | **Aktivovat `solid` + 3D projekci:** `plane`, `prism`, `pyramid`, `cylinder`, `cone`, `sphere`, 5 Platónských těles (řídící body = podstava + výška / poloměr + otáčení pohledu) | Prostorová kolmice (`XI.11–12`), konstrukce 5 pravidelných mnohostěnů (`XIII.13–17`) |
+
+**Závazné pravidlo:** Každá nová věta musí projít kontrolou `node scripts/test_entity_and_circles.mjs` (**0 statických vět**, **0 nespárovaných `focus` IDs**, **100 % rozlišení homonymních tvarů**).
