@@ -728,5 +728,188 @@ export function buildAllFoundationPreviews() {
         lbl(280, 382, 'kolmice spuštěná z vrcholu na přímku základny', '#4A4338', 14, 600)
       )
     },
+
+    // === BOOK VII · DEFINITIONS (1–22) ===
+    'Def.VII.1': {
+      title_cs: 'Definice VII.1 · Jednotka (monas)',
+      svg: wrap(
+        `<rect x="240" y="175" width="80" height="50" rx="6" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2.6"/>` +
+        lbl(280, 208, '1', '#B06A12', 28, 700) +
+        lbl(280, 275, 'jednotka (μονάς) — základ měření všech čísel', '#4A4338', 15, 600)
+      )
+    },
+    'Def.VII.2': {
+      title_cs: 'Definice VII.2 · Číslo (množství složené z jednotek)',
+      svg: wrap(
+        [0, 1, 2, 3, 4].map(i => `<rect x="${105 + i * 72}" y="175" width="64" height="46" rx="4" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.2"/>` + lbl(137 + i * 72, 205, '1', '#1B4F8C', 18, 700)).join('') +
+        lbl(280, 278, 'n = 1 + 1 + 1 + 1 + 1 = 5  (množství z jednotek)', '#1B4F8C', 17, 700)
+      )
+    },
+    'Def.VII.3': {
+      title_cs: 'Definice VII.3 · Díl (dělitel d ∣ n)',
+      svg: wrap(
+        `<rect x="85" y="125" width="95" height="32" rx="3" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2.2"/>` + lbl(132, 147, 'd = 3', '#0D7A56', 15, 700) +
+        [0, 1, 2, 3].map(i => `<rect x="${85 + i * 95}" y="205" width="95" height="32" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>`).join('') +
+        lbl(275, 275, 'n = 12 = 4 × 3  ⇒  3 je díl (¼) čísla 12', '#1B4F8C', 17, 700)
+      )
+    },
+    'Def.VII.4': {
+      title_cs: 'Definice VII.4 · Díly (zlomek k/n)',
+      svg: wrap(
+        [0, 1, 2].map(i => `<rect x="${95 + i * 74}" y="130" width="74" height="32" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2"/>`).join('') +
+        [0, 1, 2, 3, 4].map(i => `<rect x="${95 + i * 74}" y="210" width="74" height="32" fill="rgba(27,79,140,0.15)" stroke="#1B4F8C" stroke-width="2"/>`).join('') +
+        lbl(280, 290, '6 jsou díly (⅗) čísla 10 — nedělí jej beze zbytku', '#B06A12', 16, 700)
+      )
+    },
+    'Def.VII.5': {
+      title_cs: 'Definice VII.5 · Násobek',
+      svg: wrap(
+        `<rect x="85" y="130" width="95" height="30" fill="rgba(27,79,140,0.2)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(132, 151, 'a', '#1B4F8C', 16, 700) +
+        [0, 1, 2, 3].map(i => `<rect x="${85 + i * 95}" y="205" width="95" height="32" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2"/>` + lbl(132 + i * 95, 227, 'a', '#0D7A56', 15, 700)).join('') +
+        lbl(280, 285, 'b = 4·a je násobkem čísla a', '#0D7A56', 17, 700)
+      )
+    },
+    'Def.VII.6': {
+      title_cs: 'Definice VII.6 · Sudé číslo (2k)',
+      svg: wrap(
+        `<rect x="90" y="170" width="185" height="40" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        `<rect x="285" y="170" width="185" height="40" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        lbl(182, 196, 'k = 4', '#1B4F8C', 17, 700) + lbl(377, 196, 'k = 4', '#1B4F8C', 17, 700) +
+        lbl(280, 265, '8 = 4 + 4  (půlí se na dvě stejná čísla)', '#4A4338', 16, 600)
+      )
+    },
+    'Def.VII.7': {
+      title_cs: 'Definice VII.7 · Liché číslo (2k + 1)',
+      svg: wrap(
+        `<rect x="80" y="170" width="160" height="40" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        `<rect x="250" y="170" width="60" height="40" fill="rgba(176,106,18,0.26)" stroke="#B06A12" stroke-width="2.4"/>` +
+        `<rect x="320" y="170" width="160" height="40" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        lbl(160, 196, 'k = 4', '#1B4F8C', 16, 700) + lbl(280, 196, '+ 1', '#B06A12', 17, 700) + lbl(400, 196, 'k = 4', '#1B4F8C', 16, 700) +
+        lbl(280, 265, '9 = 4 + 1 + 4  (liší se o jednotku od sudého)', '#4A4338', 16, 600)
+      )
+    },
+    'Def.VII.8': {
+      title_cs: 'Definice VII.8 · Sudosudé číslo (sudé × sudé)',
+      svg: wrap(
+        [0, 1, 2, 3].map(r => [0, 1, 2, 3].map(c => `<rect x="${180 + c * 50}" y="${95 + r * 44}" width="44" height="38" rx="3" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="1.8"/>`).join('')).join('') +
+        lbl(280, 315, '16 = 4 × 4  (sudý počet sudých částí)', '#1B4F8C', 17, 700)
+      )
+    },
+    'Def.VII.9': {
+      title_cs: 'Definice VII.9 · Sudoliché číslo (sudé × liché)',
+      svg: wrap(
+        [0, 1].map(r => [0, 1, 2, 3, 4].map(c => `<rect x="${145 + c * 54}" y="${135 + r * 52}" width="48" height="44" rx="3" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="1.8"/>`).join('')).join('') +
+        lbl(280, 285, '10 = 2 × 5  (sudé číslo × liché číslo)', '#0D7A56', 17, 700)
+      )
+    },
+    'Def.VII.10': {
+      title_cs: 'Definice VII.10 · Licholiché číslo (liché × liché)',
+      svg: wrap(
+        [0, 1, 2].map(r => [0, 1, 2, 3, 4].map(c => `<rect x="${145 + c * 54}" y="${110 + r * 50}" width="48" height="42" rx="3" fill="rgba(176,106,18,0.20)" stroke="#B06A12" stroke-width="1.8"/>`).join('')).join('') +
+        lbl(280, 305, '15 = 3 × 5  (lichý počet lichých částí)', '#B06A12', 17, 700)
+      )
+    },
+    'Def.VII.11': {
+      title_cs: 'Definice VII.11 · Prvočíslo (kmenné číslo)',
+      svg: wrap(
+        [0, 1, 2, 3, 4, 5, 6].map(i => `<rect x="${75 + i * 58}" y="165" width="52" height="42" rx="4" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2"/>` + lbl(101 + i * 58, 192, '1', '#B06A12', 15, 700)).join('') +
+        lbl(280, 265, 'p = 7 : jediný menší dělitel je jednotka 1', '#B06A12', 17, 700) +
+        lbl(280, 300, '2, 3, 5, 7, 11, 13, 17, 19, …', '#4A4338', 15)
+      )
+    },
+    'Def.VII.12': {
+      title_cs: 'Definice VII.12 · Nesoudělná čísla (NSD = 1)',
+      svg: wrap(
+        `<rect x="85" y="125" width="240" height="30" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2.2"/>` + lbl(345, 146, '8', '#1B4F8C', 17, 700) +
+        `<rect x="85" y="185" width="270" height="30" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2.2"/>` + lbl(375, 206, '9', '#0D7A56', 17, 700) +
+        `<rect x="85" y="250" width="30" height="30" fill="rgba(176,106,18,0.26)" stroke="#B06A12" stroke-width="2.2"/>` + lbl(195, 271, 'společná míra = 1', '#B06A12', 16, 700) +
+        lbl(280, 330, 'NSD(8, 9) = 1  (navzájem kmenná)', '#4A4338', 16, 600)
+      )
+    },
+    'Def.VII.13': {
+      title_cs: 'Definice VII.13 · Složené číslo',
+      svg: wrap(
+        [0, 1, 2].map(r => [0, 1, 2, 3].map(c => `<rect x="${170 + c * 56}" y="${115 + r * 48}" width="50" height="42" rx="3" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>`).join('')).join('') +
+        lbl(280, 305, '12 = 3 × 4  (má vlastního dělitele > 1)', '#1B4F8C', 17, 700)
+      )
+    },
+    'Def.VII.14': {
+      title_cs: 'Definice VII.14 · Soudělná čísla (NSD > 1)',
+      svg: wrap(
+        [0, 1, 2].map(i => `<rect x="${85 + i * 90}" y="120" width="90" height="30" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>`).join('') + lbl(385, 141, '12', '#1B4F8C', 16, 700) +
+        [0, 1, 2, 3].map(i => `<rect x="${85 + i * 90}" y="180" width="90" height="30" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2"/>`).join('') + lbl(470, 201, '16', '#0D7A56', 16, 700) +
+        `<rect x="85" y="250" width="90" height="30" fill="rgba(176,106,18,0.26)" stroke="#B06A12" stroke-width="2.2"/>` + lbl(265, 271, 'společná míra d = 4', '#B06A12', 16, 700)
+      )
+    },
+    'Def.VII.15': {
+      title_cs: 'Definice VII.15 · Násobení přirozených čísel',
+      svg: wrap(
+        [0, 1, 2].map(i => `<rect x="${85 + i * 130}" y="165" width="124" height="38" rx="3" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(147 + i * 130, 190, 'b = 5', '#1B4F8C', 16, 700)).join('') +
+        lbl(280, 258, 'a · b = b + b + b = 3 × 5 = 15', '#B06A12', 18, 700)
+      )
+    },
+    'Def.VII.16': {
+      title_cs: 'Definice VII.16 · Rovinné číslo (a × b)',
+      svg: wrap(
+        [0, 1, 2].map(r => [0, 1, 2, 3, 4].map(c => `<rect x="${145 + c * 54}" y="${110 + r * 50}" width="48" height="44" rx="3" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="1.8"/>`).join('')).join('') +
+        lbl(115, 190, 'a = 3', '#B06A12', 16, 700) + lbl(280, 95, 'b = 5', '#0D7A56', 16, 700) +
+        lbl(280, 305, 'rovinné číslo = 3 × 5 = 15 (strany 3 a 5)', '#1B4F8C', 16, 700)
+      )
+    },
+    'Def.VII.17': {
+      title_cs: 'Definice VII.17 · Prostorové (tělesové) číslo (a × b × c)',
+      svg: wrap(
+        poly([[165, 175], [335, 175], [335, 295], [165, 295]], 'rgba(27,79,140,0.16)', '#1B4F8C', 2.2) +
+        poly([[165, 175], [230, 125], [400, 125], [335, 175]], 'rgba(13,122,86,0.16)', '#0D7A56', 2.2) +
+        poly([[335, 175], [400, 125], [400, 245], [335, 295]], 'rgba(176,106,18,0.18)', '#B06A12', 2.2) +
+        lbl(250, 322, 'a = 4', '#1B4F8C', 15, 700) + lbl(138, 240, 'b = 3', '#1B4F8C', 15, 700) + lbl(388, 285, 'c = 2', '#B06A12', 15, 700) +
+        lbl(280, 370, 'tělesové číslo = 4 × 3 × 2 = 24', '#4A4338', 16, 700)
+      )
+    },
+    'Def.VII.18': {
+      title_cs: 'Definice VII.18 · Čtvercové číslo (a²)',
+      svg: wrap(
+        [0, 1, 2, 3].map(r => [0, 1, 2, 3].map(c => `<rect x="${185 + c * 48}" y="${95 + r * 48}" width="42" height="42" rx="3" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>`).join('')).join('') +
+        lbl(280, 325, '4² = 4 × 4 = 16  (součin dvou stejných čísel)', '#1B4F8C', 17, 700)
+      )
+    },
+    'Def.VII.19': {
+      title_cs: 'Definice VII.19 · Krychlové číslo (a³)',
+      svg: wrap(
+        poly([[185, 170], [325, 170], [325, 310], [185, 310]], 'rgba(27,79,140,0.18)', '#1B4F8C', 2.4) +
+        poly([[185, 170], [245, 120], [385, 120], [325, 170]], 'rgba(13,122,86,0.18)', '#0D7A56', 2.4) +
+        poly([[325, 170], [385, 120], [385, 260], [325, 310]], 'rgba(176,106,18,0.20)', '#B06A12', 2.4) +
+        lbl(280, 365, '3³ = 3 × 3 × 3 = 27  (součin tří stejných čísel)', '#1B4F8C', 17, 700)
+      )
+    },
+    'Def.VII.20': {
+      title_cs: 'Definice VII.20 · Úměrná čísla (A : B = C : D)',
+      svg: wrap(
+        `<rect x="80" y="110" width="120" height="28" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(225, 130, '4', '#1B4F8C', 16, 700) +
+        `<rect x="80" y="152" width="180" height="28" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2"/>` + lbl(285, 172, '6', '#0D7A56', 16, 700) +
+        `<rect x="80" y="215" width="180" height="28" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(285, 235, '6', '#1B4F8C', 16, 700) +
+        `<rect x="80" y="257" width="270" height="28" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2"/>` + lbl(375, 277, '9', '#0D7A56', 16, 700) +
+        lbl(280, 340, '4 : 6  =  6 : 9  =  ⅔  (stejný díl / díly / násobek)', '#B06A12', 17, 700)
+      )
+    },
+    'Def.VII.21': {
+      title_cs: 'Definice VII.21 · Podobná rovinná a prostorová čísla',
+      svg: wrap(
+        `<rect x="85" y="165" width="120" height="80" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.2"/>` + lbl(145, 210, '2×3 = 6', '#1B4F8C', 16, 700) +
+        `<rect x="275" y="125" width="180" height="120" fill="rgba(13,122,86,0.16)" stroke="#0D7A56" stroke-width="2.2"/>` + lbl(365, 190, '4×6 = 24', '#0D7A56', 17, 700) +
+        lbl(280, 310, 'úměrné strany: 2 : 3 = 4 : 6  (podobná rovinná čísla)', '#4A4338', 16, 600)
+      )
+    },
+    'Def.VII.22': {
+      title_cs: 'Definice VII.22 · Dokonalé (plné) číslo',
+      svg: wrap(
+        `<rect x="85" y="125" width="390" height="36" rx="4" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(280, 149, '6  (dokonalé číslo)', '#1B4F8C', 17, 700) +
+        `<rect x="85" y="195" width="65" height="36" fill="rgba(176,106,18,0.24)" stroke="#B06A12" stroke-width="2"/>` + lbl(117, 219, '1', '#B06A12', 16, 700) +
+        `<rect x="150" y="195" width="130" height="36" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(215, 219, '+ 2', '#0D7A56', 16, 700) +
+        `<rect x="280" y="195" width="195" height="36" fill="rgba(27,79,140,0.22)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(377, 219, '+ 3', '#1B4F8C', 16, 700) +
+        lbl(280, 290, '6 = 1 + 2 + 3   |   28 = 1 + 2 + 4 + 7 + 14', '#B06A12', 18, 700) +
+        lbl(280, 325, 'součet všech vlastních dělitelů se rovná samotnému číslu', '#4A4338', 14)
+      )
+    },
   };
 }

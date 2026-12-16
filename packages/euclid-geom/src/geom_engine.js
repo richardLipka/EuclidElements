@@ -255,9 +255,9 @@
     re: /(?:\bpoints?|\bcentres?|\bcenters?|\bvertices|\bvertex|\bbod[^\s,.;:()]*|\bstřed[^\s,.;:()]*|\bvrchol[^\s,.;:()]*|\bpat[aěuy][^\s,.;:()]*|σημεῖ[^\s,.;:()]*|σημεί[^\s,.;:()]*|sēmei[^\s,.;:()]*|κέντρ[^\s,.;:()]*|kentr[^\s,.;:()]*)/gi
   });
   registerShape('seg', {
-    labelCs: 'Úsečka / přímka',
-    labelEn: 'Line / segment',
-    re: /(?:\blines?|\bsides?|\bbases?|\bchords?|\btangents?|\bsecants?|\bdiameters?|\bradi(?:us|i)|\bperpendiculars?|\bmagnitudes?|\bmultiples?|\bequimultiples?|\bparts?|\bremainders?|\bpřímk[^\s,.;:()]*|\bpolopřímk[^\s,.;:()]*|\búsečk[^\s,.;:()]*|\btětiv[^\s,.;:()]*|\btečn[^\s,.;:()]*|\bsečn[^\s,.;:()]*|\bprůměr[^\s,.;:()]*|\bkolmic[^\s,.;:()]*|\bstran[^\s,.;:()]*|\bzákladn[^\s,.;:()]*|\bspojnic[^\s,.;:()]*|\bramen[^\s,.;:()]*|\bpoloměr[^\s,.;:()]*|\búhlopříčk[^\s,.;:()]*|\bpřepon[^\s,.;:()]*|\bodvěsn[^\s,.;:()]*|\bveličin[^\s,.;:()]*|\bnásobk[^\s,.;:()]*|\bnásobek|\bčást[^\s,.;:()]*|\bdíl[^\s,.;:()]*|\bzbyt[^\s,.;:()]*|εὐθεῖ[^\s,.;:()]*|εὐθεί[^\s,.;:()]*|διάμετρ[^\s,.;:()]*|diametr[^\s,.;:()]*|πλευρ[^\s,.;:()]*|βάσι[^\s,.;:()]*|μέγεθ[^\s,.;:()]*|μεγέθ[^\s,.;:()]*|πολλαπλάσι[^\s,.;:()]*|μέρος|μερ[ῶω][^\s,.;:()]*|λοιπ[^\s,.;:()]*)/gi
+    labelCs: 'Úsečka / přímka / číslo',
+    labelEn: 'Line / segment / number',
+    re: /(?:\blines?|\bsides?|\bbases?|\bchords?|\btangents?|\bsecants?|\bdiameters?|\bradi(?:us|i)|\bperpendiculars?|\bmagnitudes?|\bmultiples?|\bequimultiples?|\bparts?|\bremainders?|\bnumbers?|\bunits?|\bproducts?|\bmeasures?|\bprimes?|\bpřímk[^\s,.;:()]*|\bpolopřímk[^\s,.;:()]*|\búsečk[^\s,.;:()]*|\btětiv[^\s,.;:()]*|\btečn[^\s,.;:()]*|\bsečn[^\s,.;:()]*|\bprůměr[^\s,.;:()]*|\bkolmic[^\s,.;:()]*|\bstran[^\s,.;:()]*|\bzákladn[^\s,.;:()]*|\bspojnic[^\s,.;:()]*|\bramen[^\s,.;:()]*|\bpoloměr[^\s,.;:()]*|\búhlopříčk[^\s,.;:()]*|\bpřepon[^\s,.;:()]*|\bodvěsn[^\s,.;:()]*|\bveličin[^\s,.;:()]*|\bnásobk[^\s,.;:()]*|\bnásobek|\bčást[^\s,.;:()]*|\bdíl[^\s,.;:()]*|\bzbyt[^\s,.;:()]*|\bčísl[^\s,.;:()]*|\bčísel[^\s,.;:()]*|\bjednotk[^\s,.;:()]*|\bsoučin[^\s,.;:()]*|\bdělitel[^\s,.;:()]*|\bprvočísl[^\s,.;:()]*|\bkmenn[^\s,.;:()]*|\bmír[^\s,.;:()]*|\bměr[^\s,.;:()]*|εὐθεῖ[^\s,.;:()]*|εὐθεί[^\s,.;:()]*|διάμετρ[^\s,.;:()]*|diametr[^\s,.;:()]*|πλευρ[^\s,.;:()]*|βάσι[^\s,.;:()]*|μέγεθ[^\s,.;:()]*|μεγέθ[^\s,.;:()]*|πολλαπλάσι[^\s,.;:()]*|μέρος|μερ[ῶω][^\s,.;:()]*|λοιπ[^\s,.;:()]*|ἀριθμ[^\s,.;:()]*|arithm[^\s,.;:()]*|μονά[δς][^\s,.;:()]*|mona[ds][^\s,.;:()]*)/gi
   });
   // Book V: General magnitudes, multiples & ratios (Eudoxus' Theory of Proportions)
   registerShape('magnitude', {
@@ -658,6 +658,76 @@
     builtFrom: ['euclidAlt', 'simArea'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="6,14 15,14 6,6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6,14 A4.5,4.5 0 0,0 15,14" fill="currentColor" opacity="0.25" stroke="currentColor" stroke-width="1.2"/></svg>'
   });
+  registerTool('euclidAlg', {
+    tier: 3, ref: 'VII.2',
+    nameCs: 'Eukleidův algoritmus (NSD)', nameEn: 'Euclidean Algorithm (GCD)',
+    descCs: 'Střídavé odčítání menšího od většího pro nalezení NSD(a, b) (VII.1–3)', descEn: 'Repeated subtraction (anthyphairesis) to find GCD(a, b) (VII.1–3)',
+    builtFrom: ['divides'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="6" x2="18" y2="6" stroke="currentColor" stroke-width="2"/><line x1="2" y1="11" x2="12" y2="11" stroke="currentColor" stroke-width="2"/><line x1="2" y1="16" x2="6" y2="16" stroke="currentColor" stroke-width="2.2"/></svg>'
+  });
+  registerTool('divides', {
+    tier: 2, ref: 'Def.VII.3',
+    nameCs: 'Dělitelnost / díl (d ∣ n)', nameEn: 'Divisibility / part (d ∣ n)',
+    descCs: 'Číslo d měří (dělí beze zbytku) číslo n, n = k·d (Def. VII.3–5)', descEn: 'Number d measures n exactly, n = k·d (Def. VII.3–5)',
+    builtFrom: [],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="1.8"/><line x1="6" y1="6" x2="6" y2="14" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="6" x2="10" y2="14" stroke="currentColor" stroke-width="1.5"/><line x1="14" y1="6" x2="14" y2="14" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('ratioN', {
+    tier: 3, ref: 'Def.VII.20',
+    nameCs: 'Úměrnost čísel', nameEn: 'Number proportion',
+    descCs: 'Diskrétní úměrnost přirozených čísel A:B = C:D (Def. VII.20, VII.11–19)', descEn: 'Discrete proportionality of integers A:B = C:D (Def. VII.20, VII.11–19)',
+    builtFrom: ['divides'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="6" cy="7" r="1.6" fill="currentColor"/><circle cx="6" cy="13" r="1.6" fill="currentColor"/><circle cx="14" cy="7" r="1.6" fill="currentColor"/><circle cx="14" cy="13" r="1.6" fill="currentColor"/></svg>'
+  });
+  registerTool('alternandoN', {
+    tier: 3, ref: 'VII.13',
+    nameCs: 'Střídavá úměra čísel', nameEn: 'Integer alternando',
+    descCs: 'A:B = C:D ⇒ A:C = B:D pro přirozená čísla (VII.9–13)', descEn: 'A:B = C:D ⇒ A:C = B:D for integers (VII.9–13)',
+    builtFrom: ['divides', 'ratioN'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M4,6 L16,14 M16,6 L4,14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>'
+  });
+  registerTool('multN', {
+    tier: 3, ref: 'VII.16',
+    nameCs: 'Násobení & komutativita', nameEn: 'Multiplication & commutativity',
+    descCs: 'Součin přirozených čísel A·B = B·A a křížové pravidlo (VII.15–19)', descEn: 'Integer product A·B = B·A and cross-multiplication (VII.15–19)',
+    builtFrom: ['divides'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="3" y="4" width="14" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="7.7" y1="4" x2="7.7" y2="16" stroke="currentColor" stroke-width="1"/><line x1="12.3" y1="4" x2="12.3" y2="16" stroke="currentColor" stroke-width="1"/><line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1"/></svg>'
+  });
+  registerTool('leastRatio', {
+    tier: 3, ref: 'VII.20',
+    nameCs: 'Nejmenší zástupci poměru', nameEn: 'Least numbers in ratio',
+    descCs: 'Základní tvar poměru dělí všechny rovné poměry (VII.20–22, VII.33)', descEn: 'Lowest-terms ratio divides all equal integer ratios (VII.20–22, VII.33)',
+    builtFrom: ['ratioN', 'euclidAlg'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="14" x2="9" y2="14" stroke="currentColor" stroke-width="2.2"/><line x1="3" y1="7" x2="17" y2="7" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>'
+  });
+  registerTool('coprime', {
+    tier: 3, ref: 'Def.VII.12',
+    nameCs: 'Nesoudělnost (NSD = 1)', nameEn: 'Coprimality (GCD = 1)',
+    descCs: 'Čísla s jediným společným dělitelem 1 (Def. VII.12, VII.21–28)', descEn: 'Numbers whose only common measure is the unit (Def. VII.12, VII.21–28)',
+    builtFrom: ['euclidAlg'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="7" cy="10" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="13" cy="10" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="10" y="12.5" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">1</text></svg>'
+  });
+  registerTool('primeDef', {
+    tier: 2, ref: 'Def.VII.11',
+    nameCs: 'Prvočíslo (kmenné číslo)', nameEn: 'Prime number',
+    descCs: 'Číslo dělitelné jen jednotkou a sebou samým (Def. VII.11, VII.29–32)', descEn: 'Number measured by an unit alone (Def. VII.11, VII.29–32)',
+    builtFrom: ['divides'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2 17,7 14.5,16 5.5,16 3,7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('euclidLemma', {
+    tier: 3, ref: 'VII.30',
+    nameCs: 'Eukleidovo lemma', nameEn: "Euclid's Lemma",
+    descCs: 'Prvočíslo dělící součin A·B dělí A nebo B (VII.30)', descEn: 'Prime dividing A·B divides A or B (VII.30)',
+    builtFrom: ['primeDef', 'leastRatio', 'multN'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M10,3 L10,9 M10,9 L4,16 M10,9 L16,16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>'
+  });
+  registerTool('lcmAlg', {
+    tier: 3, ref: 'VII.34',
+    nameCs: 'Nejmenší společný násobek (NSN)', nameEn: 'Least Common Multiple (LCM)',
+    descCs: 'Konstrukce NSN(a, b) = a·b / NSD(a, b) a NSN(a, b, c) (VII.34–39)', descEn: 'Construct LCM(a, b) and LCM(a, b, c) (VII.34–39)',
+    builtFrom: ['leastRatio', 'multN'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="6" x2="8" y2="6" stroke="currentColor" stroke-width="1.8"/><line x1="2" y1="11" x2="11" y2="11" stroke="currentColor" stroke-width="1.8"/><line x1="2" y1="16" x2="18" y2="16" stroke="currentColor" stroke-width="2.2"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -688,7 +758,18 @@
     'VI.18': 'simPoly', 'VI.19': 'simArea', 'VI.20': 'simArea', 'VI.21': 'simPoly',
     'VI.22': 'simArea', 'VI.23': 'simArea', 'VI.24': 'simPoly', 'VI.25': 'simPoly',
     'VI.26': 'simPoly', 'VI.27': 'applyDeficit', 'VI.28': 'applyDeficit', 'VI.29': 'applyDeficit',
-    'VI.30': 'goldenCut', 'VI.31': 'genPythagoras', 'VI.32': 'simSAS', 'VI.33': 'ratioDef5'
+    'VI.30': 'goldenCut', 'VI.31': 'genPythagoras', 'VI.32': 'simSAS', 'VI.33': 'ratioDef5',
+    'Def.VII.3': 'divides', 'Def.VII.11': 'primeDef', 'Def.VII.12': 'coprime', 'Def.VII.20': 'ratioN',
+    'VII.1': 'euclidAlg', 'VII.2': 'euclidAlg', 'VII.3': 'euclidAlg', 'VII.4': 'divides',
+    'VII.5': 'divides', 'VII.6': 'divides', 'VII.7': 'divides', 'VII.8': 'divides',
+    'VII.9': 'alternandoN', 'VII.10': 'alternandoN', 'VII.11': 'ratioN', 'VII.12': 'ratioN',
+    'VII.13': 'alternandoN', 'VII.14': 'ratioN', 'VII.15': 'multN', 'VII.16': 'multN',
+    'VII.17': 'multN', 'VII.18': 'multN', 'VII.19': 'ratioN', 'VII.20': 'leastRatio',
+    'VII.21': 'coprime', 'VII.22': 'coprime', 'VII.23': 'coprime', 'VII.24': 'coprime',
+    'VII.25': 'coprime', 'VII.26': 'coprime', 'VII.27': 'coprime', 'VII.28': 'coprime',
+    'VII.29': 'primeDef', 'VII.30': 'euclidLemma', 'VII.31': 'primeDef', 'VII.32': 'primeDef',
+    'VII.33': 'leastRatio', 'VII.34': 'lcmAlg', 'VII.35': 'lcmAlg', 'VII.36': 'lcmAlg',
+    'VII.37': 'divides', 'VII.38': 'divides', 'VII.39': 'lcmAlg'
   };
 
   function inferStepTools(prop, scene, curStep) {
@@ -707,7 +788,7 @@
     // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VI|V)\.?\s*\d{1,2}|(?:VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:VII|VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VII|VI|V)\.?\s*\d{1,2}|(?:VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');
