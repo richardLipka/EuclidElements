@@ -33,6 +33,19 @@ def strip_servit_appendices_and_noise(txt: str) -> str:
     txt = re.sub(r"(?:^|\s)\d{1,2}\*(?=\s|$)", " ", txt)
     # 3. Rejoin hyphenated line breaks
     txt = re.sub(r"-\s*\n\s*", "", txt)
+    return normalize_servit_ocr_symbols(txt.strip())
+
+
+def normalize_servit_ocr_symbols(txt: str) -> str:
+    """Normalize recurring Tesseract OCR artifacts in Servít 1907 Czech typography."""
+    if not txt:
+        return ""
+    txt = txt.replace("||", "∥")
+    txt = re.sub(r"==|—=", "=", txt)
+    txt = re.sub(r">>>|>>", ">", txt)
+    txt = re.sub(r"\+\+|\+-|-\+", "+", txt)
+    txt = re.sub(r"([a-záčďéěíňóřšťúůýž])-\s+([a-záčďéěíňóřšťúůýž])", r"\1\2", txt)
+    txt = re.sub(r"  +", " ", txt)
     return txt.strip()
 
 

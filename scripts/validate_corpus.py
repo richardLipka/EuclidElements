@@ -24,10 +24,14 @@ import sys
 
 OCR_ARTIFACT_PATTERNS = [
     (re.compile(r"\b(?!2R\b)[0-9][A-U]\b|\b[A-U][0-9]\b"), "Číslice smíchaná s geometrickým písmenem (OCR artefakt)"),
-    (re.compile(r"\b(GXKL|AFF|ZPF|DEZF|DFEÉ|A4B|A4C|A4BG|DJ)\b"), "Známý OCR překlep v geometrických písmenech"),
+    (re.compile(r"\b(GXKL|AFF|ZPF|DEZF|DFEÉ|A4B|A4C|A4BG|DJ|A48C|EFGC)\b"), "Známý OCR překlep v geometrických písmenech"),
     (re.compile(r"(?:^|\s)[Xx]\s+[A-U]{3}\b"), "Podezřelý znak X před trojicí písmen (pravděpodobně ∠)"),
     (re.compile(r"\bNA\s+[A-U]{3}\b"), "Podezřelý znak NA před trojicí písmen (pravděpodobně △)"),
-    (re.compile(r"—="), "Neopravené rovnítko '—=' z OCR"),
+    (re.compile(r"—=|==|>>|\+\+|\+-|-\+"), "Neopravený matematický operátor z OCR (—=, ==, >>, ++)"),
+    (re.compile(r"[£©$%]|(?<!\|)\|(?!\|)"), "Podezřelý OCR znak (£, ©, $, %, |)"),
+    (re.compile(r"[\u0400-\u04FF]"), "Znak cyrilice prosáklý z OCR do českého textu"),
+    (re.compile(r"[a-záčďéěíňóřšťúůýž]-\s+[a-záčďéěíňóřšťúůýž]"), "Neopravené rozdělení slova na konci řádku z OCR"),
+    (re.compile(r"\b(?:xui|xvr|xviit|xxm|xxrv|xxvir|xxvr|xxxrv|xxxvn|xxxvr|xxyviir|xv1|xx11)\b", re.I), "Zkomolená římská číslice v odkazu z OCR"),
 ]
 
 MOD_STYLE_PATTERNS = [
