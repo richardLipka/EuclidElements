@@ -60,6 +60,7 @@ def main():
             if args.skip_gemma_mod:
                 cmd.append("--skip-gemma-mod")
             run_step(f"3. Align + Chunked Gemma OCR + Atomic Split (Book {n})", cmd)
+            run_step(f"3b. Multilingual Atomic Proof Split (Book {n})", [py, "scripts/analyze_and_split_proofs.py", "--apply", aligned_out])
 
             rep_out = f"data/validation_report_book{n}.json"
             run_step(f"4. Validate Corpus (Book {n})", [py, "scripts/validate_corpus.py", aligned_out, rep_out])

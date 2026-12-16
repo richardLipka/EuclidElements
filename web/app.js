@@ -1041,8 +1041,9 @@
       legendEl.classList.add('visible');
     } else { legendEl.innerHTML = ''; legendEl.classList.remove('visible'); }
 
-    const inStep = (item) => item.step <= curStep && (item.untilStep === undefined || curStep <= item.untilStep);
-    const isNew = (item) => curStep > 0 && item.step === curStep;
+    const gStep = (curSeg && curSeg.geom_step !== undefined) ? curSeg.geom_step : curStep;
+    const inStep = (item) => item.step <= gStep && (item.untilStep === undefined || gStep <= item.untilStep);
+    const isNew = (item) => gStep > 0 && item.step === gStep && (!curSeg || curSeg.substep_index === undefined || curSeg.substep_index === 1);
     clearSvgLayers();
 
     const lPolys = document.getElementById('layer-polys'), lCircles = document.getElementById('layer-circles'),
@@ -1064,9 +1065,9 @@
     }
 
     (scene.polygons || []).filter(inStep).forEach(poly => {
-      const showArea = state.showAreaColors && poly.areaGroup && (poly.areaStep === undefined || curStep >= poly.areaStep);
+      const showArea = state.showAreaColors && poly.areaGroup && (poly.areaStep === undefined || gStep >= poly.areaStep);
       const areaCls = showArea ? ` area-${poly.areaGroup}` : '';
-      const newCls = (isNew(poly) || (poly.areaStep !== undefined && poly.areaStep === curStep)) ? ' is-newly-added' : '';
+      const newCls = (isNew(poly) || (poly.areaStep !== undefined && poly.areaStep === gStep)) ? ' is-newly-added' : '';
       const el = svgEl('polygon', { class: 'g-poly' + areaCls + newCls, points: poly.pts.map(pt => `${pt.x},${pt.y}`).join(' ') });
       if (showArea) el.dataset.areaGroup = poly.areaGroup;
       attachInteract(el, poly.id);
@@ -1407,11 +1408,33 @@
       </div>
     `;
 
+    const isEn = state.uiLang === 'en';
+    const romBook = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'][prop.book || state.bookNum] || String(state.bookNum);
+    let openGroupId = null;
+
     prop.segments.forEach((seg, idx) => {
+      const grpId = (seg.orig_group && seg.substep_total > 1) ? seg.orig_group : null;
+      if (openGroupId && grpId !== openGroupId) {
+        html += `</div>`;
+        openGroupId = null;
+      }
+      if (grpId && grpId !== openGroupId) {
+        const partLbl = T().parts[seg.orig_section || seg.part] || seg.part;
+        const grpHead = isEn
+          ? `Book ${romBook} · ${prop.id} (${prop.roman}) · ${partLbl}`
+          : `Kniha ${romBook} · ${prop.id} (${prop.roman}) · ${partLbl}`;
+        const grpNote = isEn
+          ? `Single original passage · split into ${seg.substep_total} atomic steps`
+          : `V originále jeden celek · rozděleno na ${seg.substep_total} atomické kroky`;
+        html += `<div class="orig-group-box"><div class="orig-group-header"><span class="orig-group-ref">${grpHead}</span><span class="orig-group-note">${grpNote}</span></div>`;
+        openGroupId = grpId;
+      }
+
       const isActive = seg.step === state.step;
       const stepFns = footnotes.filter(fn => fn.step === seg.step);
       const fnSup = stepFns.map(fn => `<a class="fn-ref" data-fn="${fn.num}" title="${fn.source}">${fn.num}</a>`).join('');
-      html += `<div class="segment-card ${isActive ? 'active-step' : ''}" data-step="${seg.step}" data-seg-idx="${idx}">`;
+      const subCls = grpId ? ' is-substep' : '';
+      html += `<div class="segment-card${subCls} ${isActive ? 'active-step' : ''}" data-step="${seg.step}" data-seg-idx="${idx}">`;
       html += `<div class="segment-meta"><span>${seg.op_label || T().parts[seg.part] || seg.part}${fnSup}</span><span class="step-pill">${T().stepFull(seg.step, maxStep(prop))}</span></div>`;
       if (seg.claim) html += `<div class="seg-claim-badge">${T().claimPrefix}: ${annotateText(seg.claim, 'cs_mod', prop)}</div>`;
       if (state.langs.grc && seg.grc) html += `<div class="lang-line"><span class="lang-tag">GRC</span><div class="lang-grc">${annotateText(seg.grc, 'grc', prop)}</div></div>`;
@@ -1421,6 +1444,7 @@
       if (state.langs.cs_mod && seg.cs_mod) html += `<div class="lang-line"><span class="lang-tag">CS-MOD</span><div class="lang-cs-mod">${annotateText(seg.cs_mod, 'cs_mod', prop)}</div></div>`;
       html += `</div>`;
     });
+    if (openGroupId) { html += `</div>`; openGroupId = null; }
 
     if (footnotes.length) {
       html += `<div class="footnotes-section"><h3>${T().footnotesHead}</h3><ol class="footnotes-list">` +

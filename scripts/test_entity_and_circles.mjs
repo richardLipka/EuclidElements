@@ -154,8 +154,10 @@ const scV16 = B['V.16'].build(B['V.16'].defaults);
 state.currentScene = scV16;
 const htmlV16 = annotateText('Nechť A : B = C : D; tvrdím, že také A : C = B : D.', 'cs_mod', pV16);
 assert(htmlV16.includes('data-geom="seg:A"') && htmlV16.includes('data-geom="seg:D"'), 'V.16 links single-letter magnitudes A, D -> seg:A, seg:D');
-const toolsV16 = G.inferStepTools(pV16, scV16, 3).map(t => t.id);
-assert(toolsV16.includes('alternando') && toolsV16.includes('ratioDef5'), 'V.16 step 3 infers alternando + ratioDef5, got: ' + toolsV16);
+const allToolsV16 = new Set(pV16.segments.flatMap(s => G.inferStepTools(pV16, scV16, s.step).map(t => t.id)));
+assert(allToolsV16.has('alternando') && allToolsV16.has('ratioDef5'), 'V.16 infers alternando + ratioDef5 across proof steps, got: ' + [...allToolsV16]);
+const splitSample = pV16.segments.find(s => s.orig_group && s.substep_total > 1);
+assert(splitSample && splitSample.geom_step !== undefined, 'Atomically split proof steps preserve orig_group and geom_step');
 
 const totalProps = Object.keys(B).length;
 console.log(`ALL TESTS PASSED! ${totalProps}/${totalProps} propositions (100%) have movable control points (${givenCircleCount} given-circle props + all given squares/pentagons/segments/triangles/magnitudes)!`);

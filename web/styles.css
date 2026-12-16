@@ -559,3 +559,36 @@ footer.app-footer a:hover { text-decoration: underline; }
   stroke-linecap: round;
   pointer-events: none;
 }
+
+/* Original-passage grouping for atomically split proof/construction steps */
+.orig-group-box {
+  margin: 12px 0;
+  padding: 8px 10px 6px 12px;
+  border-left: 3px solid #B06A12;
+  background: rgba(176, 106, 18, 0.04);
+  border-radius: 0 6px 6px 0;
+}
+.orig-group-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed rgba(176, 106, 18, 0.35);
+  font-family: var(--font-ui);
+}
+.orig-group-ref {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #8A5210;
+}
+.orig-group-note {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+.orig-group-box .segment-card.is-substep {
+  margin: 6px 0;
+  border-left-width: 2px;
+}
