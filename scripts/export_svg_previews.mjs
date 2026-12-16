@@ -7,6 +7,7 @@
  */
 import fs from 'fs';
 import vm from 'vm';
+import { buildAllFoundationPreviews } from './foundation_diagrams.mjs';
 
 const AREA_STYLES = {
   A: 'fill="rgba(27,79,140,0.22)" stroke="rgba(27,79,140,0.65)" stroke-width="1.4"',
@@ -286,6 +287,10 @@ function addFoundationPreviews(outMap) {
   for (const [id, obj] of Object.entries(foundations)) {
     outMap[id] = { id, ...obj };
   }
+  // Merge all 53 bespoke foundation illustrations (Book I–IV Defs, Posts, CNs)
+  for (const [id, obj] of Object.entries(buildAllFoundationPreviews())) {
+    outMap[id] = { id, ...obj };
+  }
 }
 
 const previews = {};
@@ -294,4 +299,4 @@ addFoundationPreviews(previews);
 
 fs.writeFileSync('data/svg_previews.json', JSON.stringify(previews), 'utf8');
 const sz = fs.statSync('data/svg_previews.json').size;
-console.log(`Exported ${Object.keys(previews).length} final-state SVG previews (62 props + foundations) -> data/svg_previews.json (${(sz / 1024).toFixed(1)} KB)`);
+console.log(`Exported ${Object.keys(previews).length} final-state SVG previews (115 props + 53 foundations) -> data/svg_previews.json (${(sz / 1024).toFixed(1)} KB)`);

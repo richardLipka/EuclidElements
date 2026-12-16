@@ -1,0 +1,507 @@
+/**
+ * Bespoke, clear Euclidean SVG illustrations for ALL 53 Foundations across Books I–IV:
+ *   - Book I:   5 Postulates (I.Post.1–5), 5 Common Notions (I.C.N.1,2,3,7,8), 23 Definitions (I.Def.1–23)
+ *   - Book II:  2 Definitions (II.Def.1–2)
+ *   - Book III: 11 Definitions (Def.III.1–11)
+ *   - Book IV:  7 Definitions (Def.IV.1–7)
+ */
+const wrap = (inner) =>
+  `<svg viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg"><rect width="560" height="440" fill="#FDFBF4"/>${inner}</svg>`;
+
+const pt = (x, y, lbl = '', dx = 0, dy = -14, color = '#1B4F8C') =>
+  `<circle cx="${x}" cy="${y}" r="5.5" fill="${color}" stroke="#FDFBF4" stroke-width="2"/>` +
+  (lbl ? `<text x="${x + dx}" y="${y + dy}" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#1B1A17">${lbl}</text>` : '');
+
+const ln = (x1, y1, x2, y2, color = '#1B1A17', sw = 2.6, dash = '') =>
+  `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${sw}" stroke-linecap="round"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
+
+const lbl = (x, y, text, color = '#4A4338', size = 15, weight = 600) =>
+  `<text x="${x}" y="${y}" text-anchor="middle" font-family="Georgia,serif" font-size="${size}" font-weight="${weight}" fill="${color}">${text}</text>`;
+
+const circ = (cx, cy, r, stroke = '#1B4F8C', sw = 2.6, fill = 'none', dash = '') =>
+  `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
+
+const poly = (pts, fill = 'rgba(27,79,140,0.12)', stroke = '#1B1A17', sw = 2.4) =>
+  `<polygon points="${pts.map(p => p.join(',')).join(' ')}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+
+export function buildAllFoundationPreviews() {
+  return {
+    // === BOOK I · POSTULATES (1–5) ===
+    'I.Post.1': {
+      title_cs: 'Postulát 1 · Spojení dvou bodů přímkou',
+      svg: wrap(ln(120, 260, 440, 180, '#1B4F8C', 3.2) + pt(120, 260, 'A', -14, 24) + pt(440, 180, 'B', 14, -14))
+    },
+    'I.Post.2': {
+      title_cs: 'Postulát 2 · Prodloužení úsečky v přímém směru',
+      svg: wrap(
+        ln(65, 220, 495, 220, '#8E826E', 2.2, '8 6') +
+        ln(175, 220, 385, 220, '#1B1A17', 3.6) +
+        `<polygon points="55,220 75,212 75,228" fill="#1B4F8C"/><polygon points="505,220 485,212 485,228" fill="#1B4F8C"/>` +
+        pt(175, 220, 'A', 0, 28) + pt(385, 220, 'B', 0, 28)
+      )
+    },
+    'I.Post.3': {
+      title_cs: 'Postulát 3 · Kružnice ze středu a poloměru',
+      svg: wrap(
+        circ(280, 220, 130, '#1B4F8C', 2.8, 'rgba(27,79,140,0.05)') +
+        ln(280, 220, 392, 155, '#0D7A56', 2.6, '6 4') +
+        pt(280, 220, 'O', -16, 18) + pt(392, 155, 'A', 16, -8, '#0D7A56') + lbl(342, 174, 'r', '#0D7A56', 17, 700)
+      )
+    },
+    'I.Post.4': {
+      title_cs: 'Postulát 4 · Všechny pravé úhly jsou si rovny',
+      svg: wrap(
+        ln(90, 280, 230, 280, '#1B1A17', 2.8) + ln(140, 280, 140, 140, '#1B1A17', 2.8) +
+        `<rect x="140" y="246" width="34" height="34" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>` +
+        lbl(170, 325, '90°', '#1B4F8C', 18, 700) +
+        lbl(280, 225, '=', '#1B4F8C', 30, 700) +
+        ln(330, 230, 450, 160, '#1B1A17', 2.8) + ln(375, 204, 445, 324, '#1B1A17', 2.8) +
+        `<polygon points="375,204 404,187 421,216 392,233" fill="rgba(13,122,86,0.16)" stroke="#0D7A56" stroke-width="2"/>` +
+        lbl(415, 355, '90°', '#0D7A56', 18, 700)
+      )
+    },
+    'I.Post.5': {
+      title_cs: 'Postulát 5 · Rovnoběžky a průsečík při α + β < 2R',
+      svg: wrap(
+        ln(70, 145, 480, 225, '#1B1A17', 2.6) + ln(70, 305, 480, 225, '#1B1A17', 2.6) +
+        ln(175, 90, 175, 360, '#1B4F8C', 2.6) +
+        `<path d="M175,165 L210,172 A36,36 0 0,1 175,201 Z" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="1.6"/>` +
+        `<path d="M175,285 L175,249 A36,36 0 0,1 210,278 Z" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="1.6"/>` +
+        lbl(224, 198, 'α', '#1B4F8C', 18, 700) + lbl(224, 265, 'β', '#0D7A56', 18, 700) +
+        pt(480, 225, 'P', 16, 6, '#B06A12') + lbl(330, 375, 'α + β < 2R  ⇒  protínají se v P', '#4A4338', 16, 600)
+      )
+    },
+
+    // === BOOK I · COMMON NOTIONS (1, 2, 3, 7, 8) ===
+    'I.C.N.1': {
+      title_cs: 'Obecný pojem 1 · Tranzitivita rovnosti (A = C, B = C ⇒ A = B)',
+      svg: wrap(
+        `<rect x="85" y="135" width="120" height="44" rx="5" fill="rgba(27,79,140,0.15)" stroke="#1B4F8C" stroke-width="2.2"/>` + lbl(145, 163, 'A', '#1B4F8C', 20, 700) +
+        `<rect x="355" y="135" width="120" height="44" rx="5" fill="rgba(27,79,140,0.15)" stroke="#1B4F8C" stroke-width="2.2"/>` + lbl(415, 163, 'B', '#1B4F8C', 20, 700) +
+        `<rect x="220" y="265" width="120" height="44" rx="5" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2.2"/>` + lbl(280, 293, 'C', '#0D7A56', 20, 700) +
+        ln(170, 182, 250, 262, '#4A4338', 2, '5 4') + ln(390, 182, 310, 262, '#4A4338', 2, '5 4') +
+        lbl(280, 163, '⇒  A = B', '#B06A12', 20, 700)
+      )
+    },
+    'I.C.N.2': {
+      title_cs: 'Obecný pojem 2 · Přičtení rovného k rovnému (A + C = B + D)',
+      svg: wrap(
+        `<rect x="90" y="140" width="150" height="42" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>` +
+        `<rect x="240" y="140" width="90" height="42" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2"/>` +
+        lbl(165, 167, 'A', '#1B4F8C', 18, 700) + lbl(285, 167, '+ C', '#0D7A56', 18, 700) +
+        `<rect x="90" y="235" width="150" height="42" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>` +
+        `<rect x="240" y="235" width="90" height="42" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2"/>` +
+        lbl(165, 262, 'B', '#1B4F8C', 18, 700) + lbl(285, 262, '+ D', '#0D7A56', 18, 700) +
+        lbl(425, 212, 'A = B, C = D', '#4A4338', 15, 600) + lbl(425, 240, '⇒ A+C = B+D', '#1B4F8C', 17, 700)
+      )
+    },
+    'I.C.N.3': {
+      title_cs: 'Obecný pojem 3 · Odečtení rovného od rovného (A − C = B − D)',
+      svg: wrap(
+        `<rect x="90" y="140" width="150" height="42" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` +
+        `<rect x="240" y="140" width="90" height="42" fill="rgba(176,106,18,0.12)" stroke="#B06A12" stroke-width="2" stroke-dasharray="5 4"/>` +
+        lbl(165, 167, 'A − C', '#1B4F8C', 17, 700) + lbl(285, 167, '−C', '#B06A12', 16, 700) +
+        `<rect x="90" y="235" width="150" height="42" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` +
+        `<rect x="240" y="235" width="90" height="42" fill="rgba(176,106,18,0.12)" stroke="#B06A12" stroke-width="2" stroke-dasharray="5 4"/>` +
+        lbl(165, 262, 'B − D', '#1B4F8C', 17, 700) + lbl(285, 262, '−D', '#B06A12', 16, 700) +
+        lbl(430, 215, '⇒ zbytky rovny', '#0D7A56', 16, 700)
+      )
+    },
+    'I.C.N.7': {
+      title_cs: 'Obecný pojem 7 · Přiložení (superpozice) ⇒ shodnost',
+      svg: wrap(
+        poly([[115, 290], [210, 130], [275, 290]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.4) +
+        poly([[295, 290], [390, 130], [455, 290]], 'rgba(13,122,86,0.16)', '#0D7A56', 2.4) +
+        ln(235, 210, 325, 210, '#B06A12', 2.4, '5 4') + `<polygon points="335,210 318,203 318,217" fill="#B06A12"/>` +
+        lbl(280, 350, 'Útvary, které se přesně kryjí, jsou shodné', '#4A4338', 15, 600)
+      )
+    },
+    'I.C.N.8': {
+      title_cs: 'Obecný pojem 8 · Celek je větší než jeho část',
+      svg: wrap(
+        `<rect x="115" y="130" width="330" height="170" fill="rgba(27,79,140,0.10)" stroke="#1B4F8C" stroke-width="2.6"/>` +
+        `<rect x="115" y="130" width="155" height="170" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2.6"/>` +
+        lbl(192, 220, 'Část', '#0D7A56', 20, 700) + lbl(360, 220, 'Zbytek', '#1B4F8C', 18, 600) +
+        lbl(280, 345, 'Celek  >  Část', '#1B1A17', 20, 700)
+      )
+    },
+
+    // === BOOK I · DEFINITIONS (1–23) ===
+    'I.Def.1': {
+      title_cs: 'Definice I.1 · Bod (nemá žádné části)',
+      svg: wrap(
+        circ(280, 215, 32, 'rgba(27,79,140,0.2)', 1.5, 'none', '4 4') +
+        pt(280, 215, 'A', 0, -22, '#1B4F8C') +
+        lbl(280, 310, 'Bod — bez délky, šířky i hloubky', '#4A4338', 15)
+      )
+    },
+    'I.Def.2': {
+      title_cs: 'Definice I.2 · Čára (délka bez šířky)',
+      svg: wrap(
+        `<path d="M95,255 Q210,120 300,220 T470,175" fill="none" stroke="#1B4F8C" stroke-width="3.2" stroke-linecap="round"/>` +
+        lbl(280, 325, 'Čára — délka bez šířky (křivka i přímka)', '#4A4338', 15)
+      )
+    },
+    'I.Def.3': {
+      title_cs: 'Definice I.3 · Krajními prvky čáry jsou body',
+      svg: wrap(
+        `<path d="M115,245 Q280,125 445,235" fill="none" stroke="#1B1A17" stroke-width="2.8"/>` +
+        pt(115, 245, 'A', -16, 22, '#0D7A56') + pt(445, 235, 'B', 16, 22, '#0D7A56') +
+        lbl(280, 330, 'Krajní body A, B ohraničují čáru', '#4A4338', 15)
+      )
+    },
+    'I.Def.4': {
+      title_cs: 'Definice I.4 · Přímka',
+      svg: wrap(
+        ln(85, 220, 475, 220, '#1B4F8C', 3.4) +
+        pt(140, 220, 'A', 0, -16) + pt(280, 220, 'B', 0, -16) + pt(420, 220, 'C', 0, -16) +
+        lbl(280, 295, 'Přímka leží rovnoměrně ke všem svým bodům', '#4A4338', 15)
+      )
+    },
+    'I.Def.5': {
+      title_cs: 'Definice I.5 · Plocha (délka a šířka)',
+      svg: wrap(
+        poly([[125, 285], [205, 145], [445, 145], [365, 285]], 'rgba(27,79,140,0.16)', '#1B4F8C', 2.6) +
+        lbl(285, 222, 'Plocha (délka × šířka)', '#1B4F8C', 17, 700)
+      )
+    },
+    'I.Def.6': {
+      title_cs: 'Definice I.6 · Hranicemi plochy jsou čáry',
+      svg: wrap(
+        poly([[140, 290], [185, 135], [415, 155], [390, 295]], 'rgba(27,79,140,0.08)', '#0D7A56', 3.4) +
+        lbl(280, 225, 'Plocha', '#4A4338', 16) + lbl(280, 345, 'Hranicemi plochy jsou hraniční čáry (zeleně)', '#0D7A56', 15, 600)
+      )
+    },
+    'I.Def.7': {
+      title_cs: 'Definice I.7 · Rovina',
+      svg: wrap(
+        poly([[95, 295], [175, 130], [465, 130], [385, 295]], 'rgba(27,79,140,0.10)', '#1B4F8C', 2.2) +
+        ln(145, 240, 415, 185, '#0D7A56', 2.4) + ln(185, 165, 365, 265, '#B06A12', 2.4) +
+        lbl(280, 345, 'Rovina obsahuje každou přímku svých dvou bodů', '#4A4338', 15)
+      )
+    },
+    'I.Def.8': {
+      title_cs: 'Definice I.8 · Rovinný úhel (sklon dvou čar)',
+      svg: wrap(
+        `<path d="M150,295 Q270,275 420,290" fill="none" stroke="#1B1A17" stroke-width="2.8"/>` +
+        `<path d="M150,295 Q250,200 365,125" fill="none" stroke="#1B1A17" stroke-width="2.8"/>` +
+        `<path d="M150,295 L215,288 A65,65 0 0,0 198,248 Z" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="1.8"/>` +
+        pt(150, 295, 'A', -18, 12) + lbl(235, 268, '∠', '#1B4F8C', 20, 700)
+      )
+    },
+    'I.Def.9': {
+      title_cs: 'Definice I.9 · Přímkový úhel',
+      svg: wrap(
+        ln(140, 290, 430, 290, '#1B1A17', 3) + ln(140, 290, 380, 130, '#1B1A17', 3) +
+        `<path d="M140,290 L210,290 A70,70 0 0,0 198,251 Z" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` +
+        pt(140, 290, 'B', -16, 16) + pt(380, 130, 'A', 12, -10) + pt(430, 290, 'C', 14, 10) +
+        lbl(232, 272, '∠ABC', '#0D7A56', 16, 700)
+      )
+    },
+    'I.Def.10': {
+      title_cs: 'Definice I.10 · Pravý úhel a kolmice',
+      svg: wrap(
+        ln(95, 290, 465, 290, '#1B1A17', 3) + ln(280, 290, 280, 110, '#1B4F8C', 3) +
+        `<rect x="280" y="252" width="38" height="38" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` +
+        `<rect x="242" y="252" width="38" height="38" fill="rgba(13,122,86,0.16)" stroke="#0D7A56" stroke-width="2"/>` +
+        pt(280, 290, 'C', 0, 26) + lbl(225, 238, '90°', '#0D7A56', 16, 700) + lbl(335, 238, '90°', '#1B4F8C', 16, 700)
+      )
+    },
+    'I.Def.11': {
+      title_cs: 'Definice I.11 · Tupý úhel (> 90°)',
+      svg: wrap(
+        ln(260, 295, 455, 295, '#1B1A17', 3) + ln(260, 295, 135, 155, '#1B1A17', 3) +
+        ln(260, 295, 260, 130, '#8E826E', 1.8, '6 5') +
+        `<path d="M260,295 L325,295 A65,65 0 0,0 216,246 Z" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2"/>` +
+        pt(260, 295, 'B', 0, 26) + lbl(295, 222, 'α > 90°', '#B06A12', 18, 700)
+      )
+    },
+    'I.Def.12': {
+      title_cs: 'Definice I.12 · Ostrý úhel (< 90°)',
+      svg: wrap(
+        ln(155, 295, 425, 295, '#1B1A17', 3) + ln(155, 295, 335, 135, '#1B1A17', 3) +
+        ln(155, 295, 155, 130, '#8E826E', 1.8, '6 5') +
+        `<path d="M155,295 L230,295 A75,75 0 0,0 211,245 Z" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2"/>` +
+        pt(155, 295, 'B', -14, 24) + lbl(265, 265, 'α < 90°', '#0D7A56', 18, 700)
+      )
+    },
+    'I.Def.13': {
+      title_cs: 'Definice I.13 · Hranice (zakončení útvaru)',
+      svg: wrap(
+        circ(280, 215, 115, '#B06A12', 4, 'rgba(27,79,140,0.06)') +
+        lbl(280, 220, 'Vnitřek', '#4A4338', 16) + lbl(280, 365, 'Hranice (obvod) uzavírá útvar', '#B06A12', 15, 700)
+      )
+    },
+    'I.Def.14': {
+      title_cs: 'Definice I.14 · Útvar ohraničený hranicemi',
+      svg: wrap(
+        circ(180, 220, 82, '#1B4F8C', 2.6, 'rgba(27,79,140,0.12)') +
+        poly([[310, 295], [345, 145], [465, 175], [440, 295]], 'rgba(13,122,86,0.14)', '#0D7A56', 2.6) +
+        lbl(180, 335, '1 hranice', '#1B4F8C', 15, 600) + lbl(390, 335, 'více hranic', '#0D7A56', 15, 600)
+      )
+    },
+    'I.Def.15': {
+      title_cs: 'Definice I.15 · Kruh a rovnost poloměrů',
+      svg: wrap(
+        circ(280, 215, 125, '#1B4F8C', 2.8, 'rgba(27,79,140,0.06)') +
+        ln(280, 215, 388, 152, '#0D7A56', 2.4) + ln(280, 215, 172, 152, '#0D7A56', 2.4) + ln(280, 215, 280, 340, '#0D7A56', 2.4) +
+        pt(280, 215, 'O', 0, -14) + pt(388, 152, 'A', 14, -6, '#0D7A56') + pt(172, 152, 'B', -14, -6, '#0D7A56') + pt(280, 340, 'C', 0, 22, '#0D7A56') +
+        lbl(340, 172, 'r', '#0D7A56', 16, 700) + lbl(220, 172, 'r', '#0D7A56', 16, 700)
+      )
+    },
+    'I.Def.16': {
+      title_cs: 'Definice I.16 · Střed kružnice',
+      svg: wrap(
+        circ(280, 215, 125, '#8E826E', 2.2, 'rgba(27,79,140,0.04)') +
+        circ(280, 215, 16, '#B06A12', 1.8, 'rgba(176,106,18,0.16)') +
+        pt(280, 215, 'O (střed)', 0, -24, '#B06A12')
+      )
+    },
+    'I.Def.17': {
+      title_cs: 'Definice I.17 · Průměr kružnice (půlí kruh)',
+      svg: wrap(
+        circ(280, 215, 125, '#1B4F8C', 2.6, 'rgba(27,79,140,0.05)') +
+        ln(155, 215, 405, 215, '#0D7A56', 3.4) +
+        pt(155, 215, 'A', -18, 6, '#0D7A56') + pt(280, 215, 'O', 0, -14) + pt(405, 215, 'B', 18, 6, '#0D7A56') +
+        lbl(280, 250, 'Průměr AB = 2r', '#0D7A56', 16, 700)
+      )
+    },
+    'I.Def.18': {
+      title_cs: 'Definice I.18 · Půlkruh',
+      svg: wrap(
+        `<path d="M145,265 A135,135 0 0,1 415,265 Z" fill="rgba(27,79,140,0.15)" stroke="#1B4F8C" stroke-width="2.8"/>` +
+        pt(145, 265, 'A', -16, 8) + pt(280, 265, 'O', 0, 24) + pt(415, 265, 'B', 16, 8) +
+        lbl(280, 200, 'Půlkruh', '#1B4F8C', 18, 700)
+      )
+    },
+    'I.Def.19': {
+      title_cs: 'Definice I.19 · Trojúhelník, čtyřúhelník a mnohoúhelník',
+      svg: wrap(
+        poly([[65, 285], [125, 155], [185, 285]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.4) +
+        poly([[220, 285], [235, 155], [335, 170], [320, 285]], 'rgba(13,122,86,0.14)', '#0D7A56', 2.4) +
+        poly([[435, 150], [495, 195], [472, 280], [398, 280], [375, 195]], 'rgba(176,106,18,0.14)', '#B06A12', 2.4) +
+        lbl(125, 325, '3-úhelník', '#1B4F8C', 14, 700) + lbl(278, 325, '4-úhelník', '#0D7A56', 14, 700) + lbl(435, 325, 'mnohoúhelník', '#B06A12', 14, 700)
+      )
+    },
+    'I.Def.20': {
+      title_cs: 'Definice I.20 · Rovnostranný, rovnoramenný a různoramenný △',
+      svg: wrap(
+        poly([[60, 285], [120, 181], [180, 285]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.4) +
+        poly([[230, 285], [280, 145], [330, 285]], 'rgba(13,122,86,0.14)', '#0D7A56', 2.4) +
+        poly([[375, 285], [420, 165], [510, 285]], 'rgba(176,106,18,0.14)', '#B06A12', 2.4) +
+        lbl(120, 322, 'Rovnostranný', '#1B4F8C', 13, 700) + lbl(280, 322, 'Rovnoramenný', '#0D7A56', 13, 700) + lbl(442, 322, 'Různoramenný', '#B06A12', 13, 700)
+      )
+    },
+    'I.Def.21': {
+      title_cs: 'Definice I.21 · Pravoúhlý, tupoúhlý a ostroúhlý △',
+      svg: wrap(
+        poly([[65, 285], [65, 165], [175, 285]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.4) +
+        `<rect x="65" y="263" width="22" height="22" fill="none" stroke="#1B4F8C" stroke-width="1.8"/>` +
+        poly([[215, 285], [250, 285], [340, 285], [200, 175]].slice(0, 0), 'none', 'none', 0) +
+        poly([[215, 285], [345, 285], [195, 175]], 'rgba(176,106,18,0.14)', '#B06A12', 2.4) +
+        poly([[390, 285], [450, 160], [505, 285]], 'rgba(13,122,86,0.14)', '#0D7A56', 2.4) +
+        lbl(115, 322, 'Pravoúhlý', '#1B4F8C', 13, 700) + lbl(275, 322, 'Tupoúhlý', '#B06A12', 13, 700) + lbl(448, 322, 'Ostroúhlý', '#0D7A56', 13, 700)
+      )
+    },
+    'I.Def.22': {
+      title_cs: 'Definice I.22 · Čtverec, obdélník, kosočtverec a kosodélník',
+      svg: wrap(
+        poly([[65, 145], [155, 145], [155, 235], [65, 235]], 'rgba(27,79,140,0.15)', '#1B4F8C', 2.4) + lbl(110, 265, 'Čtverec', '#1B4F8C', 13, 700) +
+        poly([[195, 155], [315, 155], [315, 235], [195, 235]], 'rgba(13,122,86,0.15)', '#0D7A56', 2.4) + lbl(255, 265, 'Obdélník', '#0D7A56', 13, 700) +
+        poly([[395, 135], [445, 190], [395, 245], [345, 190]], 'rgba(176,106,18,0.15)', '#B06A12', 2.4) + lbl(395, 272, 'Kosočtverec', '#B06A12', 13, 700) +
+        poly([[175, 365], [205, 305], [345, 305], [315, 365]], 'rgba(91,107,124,0.15)', '#5B6B7C', 2.4) + lbl(260, 395, 'Kosodélník (rovnoběžník)', '#5B6B7C', 13, 700)
+      )
+    },
+    'I.Def.23': {
+      title_cs: 'Definice I.23 · Rovnoběžky',
+      svg: wrap(
+        ln(85, 175, 475, 175, '#1B4F8C', 3.2) + ln(85, 265, 475, 265, '#0D7A56', 3.2) +
+        lbl(280, 155, 'p', '#1B4F8C', 18, 700) + lbl(280, 298, 'q   (p ∥ q — neprotnou se)', '#0D7A56', 16, 700)
+      )
+    },
+
+    // === BOOK II · DEFINITIONS (1–2) ===
+    'II.Def.1': {
+      title_cs: 'Definice II.1 · Obdélník sevřený dvěma stranami (a · b)',
+      svg: wrap(
+        poly([[140, 130], [420, 130], [420, 300], [140, 300]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.8) +
+        `<rect x="140" y="274" width="26" height="26" fill="none" stroke="#0D7A56" stroke-width="2"/>` +
+        lbl(280, 330, 'a', '#1B4F8C', 19, 700) + lbl(118, 220, 'b', '#0D7A56', 19, 700) + lbl(280, 222, 'a · b', '#1B1A17', 22, 700)
+      )
+    },
+    'II.Def.2': {
+      title_cs: 'Definice II.2 · Gnómon (soudélník)',
+      svg: wrap(
+        poly([[150, 95], [410, 95], [410, 355], [150, 355]], 'rgba(176,106,18,0.18)', '#B06A12', 2.4) +
+        poly([[150, 95], [310, 95], [310, 255], [150, 255]], '#FDFBF4', '#1B4F8C', 2.4) +
+        ln(150, 95, 410, 355, '#8E826E', 1.8, '6 4') +
+        lbl(230, 180, 'Vyňatý čtverec', '#1B4F8C', 14, 600) + lbl(295, 315, 'Gnómon (tvar L)', '#B06A12', 17, 700)
+      )
+    },
+
+    // === BOOK III · DEFINITIONS (1–11) ===
+    'Def.III.1': {
+      title_cs: 'Definice III.1 · Shodné kružnice (stejné poloměry)',
+      svg: wrap(
+        circ(170, 220, 95, '#1B4F8C', 2.6, 'rgba(27,79,140,0.06)') + ln(170, 220, 265, 220, '#0D7A56', 2.4) + pt(170, 220, 'O₁', 0, -14) + lbl(218, 210, 'r', '#0D7A56', 16, 700) +
+        circ(390, 220, 95, '#1B4F8C', 2.6, 'rgba(27,79,140,0.06)') + ln(390, 220, 485, 220, '#0D7A56', 2.4) + pt(390, 220, 'O₂', 0, -14) + lbl(438, 210, 'r', '#0D7A56', 16, 700) +
+        lbl(280, 360, 'r₁ = r₂  ⇒  shodné kružnice', '#4A4338', 15, 600)
+      )
+    },
+    'Def.III.2': {
+      title_cs: 'Definice III.2 · Tečna ke kružnici',
+      svg: wrap(
+        circ(280, 240, 110, '#1B4F8C', 2.6, 'rgba(27,79,140,0.05)') +
+        ln(95, 130, 465, 130, '#0D7A56', 3.2) +
+        ln(280, 240, 280, 130, '#8E826E', 2, '5 4') +
+        pt(280, 240, 'O', 0, 24) + pt(280, 130, 'T', 0, -14, '#0D7A56') +
+        lbl(405, 118, 'tečna', '#0D7A56', 15, 700)
+      )
+    },
+    'Def.III.3': {
+      title_cs: 'Definice III.3 · Dotýkající se kružnice (vnitřní i vnější dotyk)',
+      svg: wrap(
+        circ(150, 220, 88, '#1B4F8C', 2.4, 'rgba(27,79,140,0.05)') + circ(122, 220, 60, '#0D7A56', 2.4) + pt(62, 220, 'T₁', -14, 18, '#B06A12') +
+        circ(350, 220, 68, '#1B4F8C', 2.4, 'rgba(27,79,140,0.05)') + circ(468, 220, 50, '#0D7A56', 2.4) + pt(418, 220, 'T₂', 0, -14, '#B06A12') +
+        lbl(150, 345, 'Vnitřní dotyk', '#4A4338', 14, 600) + lbl(410, 345, 'Vnější dotyk', '#4A4338', 14, 600)
+      )
+    },
+    'Def.III.4': {
+      title_cs: 'Definice III.4 · Tětivy stejně vzdálené od středu',
+      svg: wrap(
+        circ(280, 220, 125, '#1B4F8C', 2.4, 'rgba(27,79,140,0.04)') +
+        ln(210, 117, 210, 323, '#1B1A17', 2.8) + ln(350, 117, 350, 323, '#1B1A17', 2.8) +
+        ln(280, 220, 210, 220, '#0D7A56', 2.4) + ln(280, 220, 350, 220, '#0D7A56', 2.4) +
+        pt(280, 220, 'O', 0, -14) + lbl(245, 210, 'd', '#0D7A56', 16, 700) + lbl(315, 210, 'd', '#0D7A56', 16, 700)
+      )
+    },
+    'Def.III.5': {
+      title_cs: 'Definice III.5 · Vzdálenější tětiva (delší kolmice)',
+      svg: wrap(
+        circ(280, 220, 125, '#1B4F8C', 2.4, 'rgba(27,79,140,0.04)') +
+        ln(235, 103, 235, 337, '#0D7A56', 2.8) + ln(375, 139, 375, 301, '#B06A12', 2.8) +
+        ln(280, 220, 235, 220, '#0D7A56', 2.2, '5 3') + ln(280, 220, 375, 220, '#B06A12', 2.2, '5 3') +
+        pt(280, 220, 'O', 0, -14) + lbl(258, 244, 'd₁', '#0D7A56', 15, 700) + lbl(328, 244, 'd₂ > d₁', '#B06A12', 15, 700)
+      )
+    },
+    'Def.III.6': {
+      title_cs: 'Definice III.6 · Kruhová úseč',
+      svg: wrap(
+        circ(280, 225, 125, '#8E826E', 1.8, 'none', '5 4') +
+        `<path d="M178,154 A125,125 0 0,1 382,154 Z" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2.8"/>` +
+        pt(178, 154, 'A', -16, 4, '#0D7A56') + pt(382, 154, 'B', 16, 4, '#0D7A56') +
+        lbl(280, 134, 'Kruhová úseč', '#0D7A56', 16, 700)
+      )
+    },
+    'Def.III.7': {
+      title_cs: 'Definice III.7 · Úhel úseče (tětiva a oblouk)',
+      svg: wrap(
+        circ(280, 230, 120, '#1B4F8C', 2.4, 'rgba(27,79,140,0.04)') +
+        ln(175, 172, 385, 172, '#1B1A17', 2.8) +
+        `<path d="M175,172 L222,172 A47,47 0 0,0 198,132 Z" fill="rgba(176,106,18,0.28)" stroke="#B06A12" stroke-width="1.8"/>` +
+        pt(175, 172, 'A', -16, 8) + pt(385, 172, 'B', 16, 8) + lbl(255, 146, 'smíšený úhel', '#B06A12', 14, 700)
+      )
+    },
+    'Def.III.8': {
+      title_cs: 'Definice III.8 · Obvodový úhel v úseči',
+      svg: wrap(
+        circ(280, 225, 125, '#1B4F8C', 2.4, 'rgba(27,79,140,0.04)') +
+        ln(178, 296, 382, 296, '#8E826E', 2, '5 4') +
+        ln(245, 105, 178, 296, '#0D7A56', 2.8) + ln(245, 105, 382, 296, '#0D7A56', 2.8) +
+        `<path d="M245,105 L233,139 A36,36 0 0,0 266,134 Z" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="1.8"/>` +
+        pt(245, 105, 'C', 0, -14, '#0D7A56') + pt(178, 296, 'A', -16, 12) + pt(382, 296, 'B', 16, 12)
+      )
+    },
+    'Def.III.9': {
+      title_cs: 'Definice III.9 · Úhel stojící na oblouku',
+      svg: wrap(
+        circ(280, 225, 125, '#8E826E', 1.8) +
+        `<path d="M192,313 A125,125 0 0,0 368,313" fill="none" stroke="#B06A12" stroke-width="5" stroke-linecap="round"/>` +
+        ln(280, 100, 192, 313, '#1B4F8C', 2.6) + ln(280, 100, 368, 313, '#1B4F8C', 2.6) +
+        pt(280, 100, 'A', 0, -14) + pt(192, 313, 'B', -16, 14, '#B06A12') + pt(368, 313, 'C', 16, 14, '#B06A12') +
+        lbl(280, 378, 'úhel ∠BAC stojí na oblouku BC', '#B06A12', 15, 700)
+      )
+    },
+    'Def.III.10': {
+      title_cs: 'Definice III.10 · Kruhová výseč',
+      svg: wrap(
+        circ(280, 225, 125, '#8E826E', 1.8, 'none', '5 4') +
+        `<path d="M280,225 L368,137 A125,125 0 0,1 398,266 Z" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2.8"/>` +
+        pt(280, 225, 'O', -16, 10) + pt(368, 137, 'A', 14, -8) + pt(398, 266, 'B', 16, 10) +
+        lbl(348, 222, 'Výseč', '#1B4F8C', 15, 700)
+      )
+    },
+    'Def.III.11': {
+      title_cs: 'Definice III.11 · Podobné kruhové úseče (shodné obvodové úhly)',
+      svg: wrap(
+        `<path d="M85,260 A95,95 0 0,1 245,260 Z" fill="rgba(27,79,140,0.12)" stroke="#1B4F8C" stroke-width="2.4"/>` +
+        ln(165, 165, 85, 260, '#0D7A56', 2.2) + ln(165, 165, 245, 260, '#0D7A56', 2.2) + lbl(165, 205, 'α', '#0D7A56', 17, 700) +
+        `<path d="M310,275 A125,125 0 0,1 515,275 Z" fill="rgba(27,79,140,0.12)" stroke="#1B4F8C" stroke-width="2.4"/>` +
+        ln(412, 150, 310, 275, '#0D7A56', 2.2) + ln(412, 150, 515, 275, '#0D7A56', 2.2) + lbl(412, 198, 'α', '#0D7A56', 17, 700) +
+        lbl(280, 345, 'Stejný obvodový úhel α  ⇒  podobné úseče', '#4A4338', 15, 600)
+      )
+    },
+
+    // === BOOK IV · DEFINITIONS (1–7) ===
+    'Def.IV.1': {
+      title_cs: 'Definice IV.1 · Mnohoúhelník vepsaný do mnohoúhelníku',
+      svg: wrap(
+        poly([[140, 100], [420, 100], [420, 340], [140, 340]], 'rgba(27,79,140,0.06)', '#1B1A17', 2.4) +
+        poly([[280, 100], [420, 220], [280, 340], [140, 220]], 'rgba(13,122,86,0.18)', '#0D7A56', 2.8) +
+        pt(280, 100, '', 0, 0, '#0D7A56') + pt(420, 220, '', 0, 0, '#0D7A56') + pt(280, 340, '', 0, 0, '#0D7A56') + pt(140, 220, '', 0, 0, '#0D7A56') +
+        lbl(280, 385, 'Vrcholy vnitřního leží na stranách vnějšího', '#0D7A56', 14, 600)
+      )
+    },
+    'Def.IV.2': {
+      title_cs: 'Definice IV.2 · Mnohoúhelník opsaný kolem mnohoúhelníku',
+      svg: wrap(
+        poly([[140, 100], [420, 100], [420, 340], [140, 340]], 'rgba(176,106,18,0.10)', '#B06A12', 3.0) +
+        poly([[280, 100], [420, 220], [280, 340], [140, 220]], 'rgba(27,79,140,0.10)', '#1B4F8C', 2.2) +
+        lbl(280, 385, 'Strany vnějšího procházejí vrcholy vnitřního', '#B06A12', 14, 600)
+      )
+    },
+    'Def.IV.3': {
+      title_cs: 'Definice IV.3 · Mnohoúhelník vepsaný do kružnice',
+      svg: wrap(
+        circ(280, 215, 125, '#1B4F8C', 2.4, 'rgba(27,79,140,0.04)') +
+        poly([[280, 90], [399, 176], [353, 316], [207, 316], [161, 176]], 'rgba(13,122,86,0.15)', '#0D7A56', 2.8) +
+        pt(280, 90, 'A', 0, -12, '#0D7A56') + pt(399, 176, 'B', 14, 4, '#0D7A56') + pt(353, 316, 'C', 12, 16, '#0D7A56') + pt(207, 316, 'D', -12, 16, '#0D7A56') + pt(161, 176, 'E', -14, 4, '#0D7A56')
+      )
+    },
+    'Def.IV.4': {
+      title_cs: 'Definice IV.4 · Mnohoúhelník opsaný kolem kružnice',
+      svg: wrap(
+        poly([[170, 105], [390, 105], [390, 325], [170, 325]], 'rgba(176,106,18,0.10)', '#B06A12', 2.8) +
+        circ(280, 215, 110, '#1B4F8C', 2.4, 'rgba(27,79,140,0.06)') +
+        pt(280, 105, '', 0, 0, '#0D7A56') + pt(390, 215, '', 0, 0, '#0D7A56') + pt(280, 325, '', 0, 0, '#0D7A56') + pt(170, 215, '', 0, 0, '#0D7A56') +
+        lbl(280, 370, 'Každá strana mnohoúhelníku je tečnou kružnice', '#B06A12', 14, 600)
+      )
+    },
+    'Def.IV.5': {
+      title_cs: 'Definice IV.5 · Kružnice vepsaná do mnohoúhelníku',
+      svg: wrap(
+        poly([[280, 80], [135, 325], [425, 325]], 'rgba(27,79,140,0.06)', '#1B1A17', 2.4) +
+        circ(280, 248, 77, '#0D7A56', 3.0, 'rgba(13,122,86,0.14)') +
+        pt(280, 248, 'I', 0, -10, '#0D7A56') + lbl(280, 370, 'Vepsaná kružnice se dotýká všech stran', '#0D7A56', 14, 600)
+      )
+    },
+    'Def.IV.6': {
+      title_cs: 'Definice IV.6 · Kružnice opsaná kolem mnohoúhelníku',
+      svg: wrap(
+        circ(280, 215, 125, '#1B4F8C', 3.0, 'rgba(27,79,140,0.08)') +
+        poly([[280, 90], [172, 278], [388, 278]], 'rgba(176,106,18,0.10)', '#1B1A17', 2.4) +
+        pt(280, 90, 'A', 0, -12) + pt(172, 278, 'B', -16, 12) + pt(388, 278, 'C', 16, 12) +
+        lbl(280, 375, 'Opsaná kružnice prochází všemi vrcholy', '#1B4F8C', 14, 600)
+      )
+    },
+    'Def.IV.7': {
+      title_cs: 'Definice IV.7 · Úsečka zapuštěná do kružnice (tětiva)',
+      svg: wrap(
+        circ(280, 215, 125, '#1B4F8C', 2.4, 'rgba(27,79,140,0.04)') +
+        ln(178, 144, 392, 270, '#0D7A56', 3.4) +
+        pt(178, 144, 'A', -16, -6, '#0D7A56') + pt(392, 270, 'B', 16, 12, '#0D7A56') +
+        lbl(280, 375, 'Oba krajní body A, B leží na kružnici', '#0D7A56', 15, 600)
+      )
+    },
+  };
+}

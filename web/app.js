@@ -280,8 +280,11 @@
     circleTfs: {},
     dragging: null,
     currentScene: null,
+    canvasZoom: { x: 0, y: 0, w: 560, h: 440 },
     dagFilter: 'all',
     dagSelectedId: null,
+    dagZoom: 1,
+    dagBaseSize: { w: 700, h: 400 },
     playTimer: null
   };
 
@@ -622,6 +625,7 @@
     state.propIdx = idx;
     state.step = targetStep !== null ? targetStep : maxStep(bkObj.propositions[idx]);
     state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
+    resetCanvasZoom();
     if (window.location.hash !== '#' + targetId) history.replaceState(null, '', '#' + targetId);
     renderAll();
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -637,6 +641,7 @@
     state.bookNum = 0;
     state.activeSection = 'all';
     state.selectedFoundId = fid;
+    resetCanvasZoom();
     if (item.book === 2) state.introChapter = 'defs2';
     else if (item.book === 3) state.introChapter = 'defs3';
     else if (item.book === 4) state.introChapter = 'defs4';
@@ -744,6 +749,7 @@
           state.propIdx = idx;
           state.step = maxStep(p);
           state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
+          resetCanvasZoom();
           history.replaceState(null, '', '#' + p.id);
           renderAll();
           window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1532,7 +1538,15 @@
 
     const container = document.getElementById('dag-body');
     container.innerHTML = '';
-    const dsvg = svgEl('svg', { width: svgW, height: svgH, viewBox: `0 0 ${svgW} ${svgH}` });
+    state.dagBaseSize = { w: svgW, h: svgH };
+    const dsvg = svgEl('svg', {
+      id: 'dag-svg',
+      width: Math.round(svgW * state.dagZoom),
+      height: Math.round(svgH * state.dagZoom),
+      viewBox: `0 0 ${svgW} ${svgH}`
+    });
+    const dagResetBtn = document.getElementById('dag-zoom-reset');
+    if (dagResetBtn) dagResetBtn.textContent = Math.round(state.dagZoom * 100) + '%';
     const gEdges = svgEl('g'), gNodes = svgEl('g');
     dsvg.appendChild(gEdges); dsvg.appendChild(gNodes);
 
@@ -1676,6 +1690,7 @@
     state.propIdx = 0;
     state.step = state.bookNum === 0 ? 0 : maxStep(getProp());
     state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
+    resetCanvasZoom();
     renderAll();
     window.scrollTo({ top: 0, behavior: 'instant' });
   });
@@ -1749,12 +1764,114 @@
     });
   })();
 
+  // Zoom & pan helpers for main geometry canvas (#geom-svg) and DAG modal (#dag-svg)
   const svg = document.getElementById('geom-svg');
+  function applyCanvasViewBox() {
+    const z = state.canvasZoom;
+    svg.setAttribute('viewBox', `${z.x.toFixed(1)} ${z.y.toFixed(1)} ${z.w.toFixed(1)} ${z.h.toFixed(1)}`);
+    const btn = document.getElementById('btn-zoom-reset');
+    if (btn) btn.textContent = Math.round((560 / z.w) * 100) + '%';
+  }
+  function clampCanvasPan(z) {
+    z.x = Math.max(-z.w * 0.55, Math.min(560 - z.w * 0.45, z.x));
+    z.y = Math.max(-z.h * 0.55, Math.min(440 - z.h * 0.45, z.y));
+  }
+  function zoomCanvas(factor, pivotX, pivotY) {
+    const z = state.canvasZoom;
+    const curScale = 560 / z.w;
+    const newScale = Math.max(0.45, Math.min(4.0, curScale * factor));
+    const newW = 560 / newScale;
+    const newH = 440 / newScale;
+    const px = pivotX !== undefined ? pivotX : z.x + z.w / 2;
+    const py = pivotY !== undefined ? pivotY : z.y + z.h / 2;
+    const rx = (px - z.x) / z.w;
+    const ry = (py - z.y) / z.h;
+    z.w = newW; z.h = newH;
+    z.x = px - rx * newW;
+    z.y = py - ry * newH;
+    clampCanvasPan(z);
+    applyCanvasViewBox();
+  }
+  function resetCanvasZoom() {
+    state.canvasZoom = { x: 0, y: 0, w: 560, h: 440 };
+    applyCanvasViewBox();
+  }
+
+  function setDagZoom(newZoom, clientX, clientY) {
+    const body = document.getElementById('dag-body');
+    const dsvg = document.getElementById('dag-svg');
+    if (!body || !dsvg) return;
+    const oldZoom = state.dagZoom || 1;
+    const clamped = Math.max(0.35, Math.min(3.0, newZoom));
+    const rect = body.getBoundingClientRect();
+    const ox = clientX !== undefined ? (clientX - rect.left) : rect.width / 2;
+    const oy = clientY !== undefined ? (clientY - rect.top) : rect.height / 2;
+    const contentX = (body.scrollLeft + ox) / oldZoom;
+    const contentY = (body.scrollTop + oy) / oldZoom;
+    state.dagZoom = clamped;
+    dsvg.setAttribute('width', Math.round(state.dagBaseSize.w * clamped));
+    dsvg.setAttribute('height', Math.round(state.dagBaseSize.h * clamped));
+    body.scrollLeft = contentX * clamped - ox;
+    body.scrollTop = contentY * clamped - oy;
+    const btnR = document.getElementById('dag-zoom-reset');
+    if (btnR) btnR.textContent = Math.round(clamped * 100) + '%';
+  }
+
+  // Wheel zoom & background drag-to-pan on main geometry SVG
+  svg.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    const rect = svg.getBoundingClientRect();
+    const z = state.canvasZoom;
+    const px = z.x + ((e.clientX - rect.left) / rect.width) * z.w;
+    const py = z.y + ((e.clientY - rect.top) / rect.height) * z.h;
+    zoomCanvas(e.deltaY < 0 ? 1.15 : 1 / 1.15, px, py);
+  }, { passive: false });
+
+  let canvasPan = null, canvasDidPan = false;
+  svg.addEventListener('pointerdown', (e) => {
+    if (state.dragging || e.target.closest('.g-pt-dot.draggable')) return;
+    canvasDidPan = false;
+    canvasPan = { sx: e.clientX, sy: e.clientY, vx: state.canvasZoom.x, vy: state.canvasZoom.y };
+    svg.classList.add('is-panning');
+  });
+  window.addEventListener('pointermove', (e) => {
+    if (!canvasPan) return;
+    const dx = e.clientX - canvasPan.sx, dy = e.clientY - canvasPan.sy;
+    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) canvasDidPan = true;
+    const rect = svg.getBoundingClientRect();
+    const z = state.canvasZoom;
+    z.x = canvasPan.vx - dx * (z.w / rect.width);
+    z.y = canvasPan.vy - dy * (z.h / rect.height);
+    clampCanvasPan(z);
+    applyCanvasViewBox();
+  });
+  window.addEventListener('pointerup', () => {
+    if (canvasPan) {
+      canvasPan = null;
+      svg.classList.remove('is-panning');
+      setTimeout(() => { canvasDidPan = false; }, 30);
+    }
+  });
+
+  // Wheel zoom on Dependency DAG modal
+  document.getElementById('dag-body').addEventListener('wheel', (e) => {
+    e.preventDefault();
+    setDagZoom((state.dagZoom || 1) * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX, e.clientY);
+  }, { passive: false });
+  document.getElementById('dag-zoom-in').onclick = () => setDagZoom((state.dagZoom || 1) * 1.25);
+  document.getElementById('dag-zoom-out').onclick = () => setDagZoom((state.dagZoom || 1) / 1.25);
+  document.getElementById('dag-zoom-reset').onclick = () => setDagZoom(1);
+
+  document.getElementById('btn-zoom-in').onclick = () => zoomCanvas(1.25);
+  document.getElementById('btn-zoom-out').onclick = () => zoomCanvas(1 / 1.25);
+  document.getElementById('btn-zoom-reset').onclick = () => resetCanvasZoom();
+
   svg.addEventListener('pointermove', (e) => {
     if (!state.dragging) return;
     const rect = svg.getBoundingClientRect();
-    const x = Math.max(25, Math.min(535, ((e.clientX - rect.left) / rect.width) * 560));
-    const y = Math.max(25, Math.min(415, ((e.clientY - rect.top) / rect.height) * 440));
+    const z = state.canvasZoom;
+    const x = Math.max(25, Math.min(535, z.x + ((e.clientX - rect.left) / rect.width) * z.w));
+    const y = Math.max(25, Math.min(415, z.y + ((e.clientY - rect.top) / rect.height) * z.h));
     const ctf = state.currentScene && state.currentScene._circleTf;
     if (state.dragging.mode === 'circle-center' && ctf) {
       const tf = state.circleTfs[state.dragging.propId] || (state.circleTfs[state.dragging.propId] = { dx: 0, dy: 0, scale: 1, handleAngle: -Math.PI / 6 });
@@ -1787,7 +1904,7 @@
     }
   });
   window.addEventListener('pointerup', () => { state.dragging = null; });
-  svg.addEventListener('click', () => { if (state.lockedGeom) { state.lockedGeom = null; applyHighlights(); } });
+  svg.addEventListener('click', () => { if (!canvasDidPan && state.lockedGeom) { state.lockedGeom = null; applyHighlights(); } });
 
   document.getElementById('ui-cs').onclick = () => { state.uiLang = 'cs'; document.getElementById('ui-cs').classList.add('active'); document.getElementById('ui-en').classList.remove('active'); renderAll(); };
   document.getElementById('ui-en').onclick = () => { state.uiLang = 'en'; document.getElementById('ui-en').classList.add('active'); document.getElementById('ui-cs').classList.remove('active'); renderAll(); };
@@ -1817,7 +1934,10 @@
   document.getElementById('btn-next').onclick = () => { stopPlayback(); state.step = Math.min(maxStep(getProp()), state.step + 1); renderAll(); scrollToActiveSegment(); };
   document.getElementById('btn-all').onclick = () => { stopPlayback(); state.step = maxStep(getProp()); renderAll(); };
   document.getElementById('btn-areas').onclick = (e) => { state.showAreaColors = !state.showAreaColors; e.target.classList.toggle('active', state.showAreaColors); renderGeometry(); };
-  document.getElementById('btn-reset').onclick = () => { if (getProp()) { delete state.freePoints[getProp().id]; delete state.circleTfs[getProp().id]; renderGeometry(); } };
+  document.getElementById('btn-reset').onclick = () => {
+    resetCanvasZoom();
+    if (getProp()) { delete state.freePoints[getProp().id]; delete state.circleTfs[getProp().id]; renderGeometry(); }
+  };
 
   // SVG & PNG Downloads via standalone `EuclidGeom` library!
   const exportBaseName = () => state.bookNum === 0
