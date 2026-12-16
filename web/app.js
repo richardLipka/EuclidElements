@@ -463,19 +463,19 @@
       return bySet ? 'tri:' + bySet : null;
     };
     const findCircle = (lat, allowSubset = false) => {
-      if (!circList.length || lat.length < 2) return null;
+      if (!circList.length || lat.length < 3) return null;
       const ck = canonKey(lat);
       // 1. Exact canonical letter-set match (works for 3, 4, 5, 6+ letter circle names in any permutation)
       const exact = circList.find(c => c.key === ck);
       if (exact) return exact.id;
-      if (allowSubset && lat.length >= 2) {
-        // 2. All letters of token are subset of a circle's label (e.g. 'circle ABC' or 'arc BC' on circle ABCD)
+      if (allowSubset && lat.length >= 3) {
+        // 2. All letters of token are subset of a circle's label (only for >=3 letters, never 2-letter chords/arcs!)
         const subMatches = circList.filter(c => lat.split('').every(ch => c.set.has(ch)));
         if (subMatches.length === 1) return subMatches[0].id;
         // 3. Or circle's label is subset of token (e.g. 'circle ABCD' when builder named it ABC)
         const supMatches = circList.filter(c => [...c.set].every(ch => lat.includes(ch)));
         if (supMatches.length === 1) return supMatches[0].id;
-        // 4. Single circle in scene with explicit circle/arc/segment keyword
+        // 4. Single circle in scene with explicit circle keyword
         if (circList.length === 1 && lat.length >= 3) return circList[0].id;
       }
       return null;
@@ -489,6 +489,12 @@
     const allInPts = (lat) => lat.length >= 3 && new Set(lat.split('')).size === lat.length && lat.split('').every(ch => ptSet.has(ch));
     const findDynAngle = (lat) => (lat.length === 3 && allInPts(lat)) ? 'angle:' + lat : null;
     const findDynPoly = (lat) => (lat.length >= 3 && lat.length <= 6 && allInPts(lat)) ? 'tri:' + lat : null;
+    const findDynArc = (lat) => {
+      if (!circList.length || lat.length < 2 || lat.length > 3) return null;
+      if (new Set(lat.split('')).size !== lat.length) return null;
+      if (!lat.split('').every(ch => ptSet.has(ch))) return null;
+      return 'arc:' + lat;
+    };
 
     // Phase 2: Distance-weighted multilingual shape-context detector (uses open EuclidGeom.SHAPE_REGISTRY)
     const SHAPE_RULES = GEOM.getShapeRules ? GEOM.getShapeRules() : [];
@@ -522,6 +528,10 @@
     function resolveRef(rawLetters, ctxHint) {
       const lat = lang === 'grc' ? toLatFromGrc(rawLetters) : (lang === 'grc_lat' ? toLatFromTranslit(rawLetters) : rawLetters);
       if (ctxHint === 'angle') { const am = angMap[lat] || findDynAngle(lat); if (am) return am; }
+      if (ctxHint === 'arc') {
+        const arc = findDynArc(lat); if (arc) return arc;
+        const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm;
+      }
       if (ctxHint === 'circle') {
         const cm = findCircle(lat, true); if (cm) return cm;
         if (lat.length === 2) { const sm = findSeg(lat) || findDynSeg(lat); if (sm) return sm; }
@@ -1378,7 +1388,7 @@
     if (active) expandId(active);
     else if (scene) { const curSeg = prop.segments.find(s => s.step === state.step); if (curSeg && curSeg.focus) curSeg.focus.forEach(expandId); }
 
-    document.querySelectorAll('#geom-svg .g-dyn-seg, #geom-svg .g-dyn-poly, #geom-svg .g-dyn-angle').forEach(n => n.remove());
+    document.querySelectorAll('#geom-svg .g-dyn-seg, #geom-svg .g-dyn-poly, #geom-svg .g-dyn-angle, #geom-svg .g-dyn-angle-arc, #geom-svg .g-dyn-arc').forEach(n => n.remove());
     if (scene) {
       const staticSegs = new Set((scene.segments || []).map(s => s.id));
       const staticPolys = new Set((scene.polygons || []).map(p => p.id));
@@ -1405,6 +1415,29 @@
             lAngles.appendChild(svgEl('line', { class: 'g-dyn-seg', x1: v.x, y1: v.y, x2: p1.x, y2: p1.y }));
             lAngles.appendChild(svgEl('line', { class: 'g-dyn-seg', x1: v.x, y1: v.y, x2: p2.x, y2: p2.y }));
             svgSet.add('pt:' + raw[0]); svgSet.add('pt:' + raw[1]); svgSet.add('pt:' + raw[2]);
+          }
+        } else if (gid.startsWith('arc:')) {
+          const raw = gid.slice(4);
+          const pts = raw.split('').map(ch => ptByKey[ch]).filter(Boolean);
+          const circ = (scene.circles || []).find(c => pts.every(p => Math.abs(Math.hypot(p.x - c.cx, p.y - c.cy) - c.r) < 12));
+          if (circ && pts.length >= 2) {
+            const pStart = pts[0], pEnd = pts[pts.length - 1];
+            const a1 = Math.atan2(pStart.y - circ.cy, pStart.x - circ.cx);
+            const a2 = Math.atan2(pEnd.y - circ.cy, pEnd.x - circ.cx);
+            let cw = ((a2 - a1) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI);
+            let sweep = 1, large = 0;
+            if (pts.length === 3) {
+              const aMid = Math.atan2(pts[1].y - circ.cy, pts[1].x - circ.cx);
+              const cwMid = ((aMid - a1) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI);
+              if (cwMid <= cw) { sweep = 1; large = cw > Math.PI ? 1 : 0; }
+              else { sweep = 0; large = (2 * Math.PI - cw) > Math.PI ? 1 : 0; }
+            } else {
+              if (cw <= Math.PI) { sweep = 1; large = 0; }
+              else { sweep = 0; large = 0; }
+            }
+            const d = `M ${pStart.x.toFixed(1)} ${pStart.y.toFixed(1)} A ${circ.r.toFixed(1)} ${circ.r.toFixed(1)} 0 ${large} ${sweep} ${pEnd.x.toFixed(1)} ${pEnd.y.toFixed(1)}`;
+            lAngles.appendChild(svgEl('path', { class: 'g-dyn-arc', d }));
+            raw.split('').forEach(ch => svgSet.add('pt:' + ch));
           }
         } else if (gid.startsWith('tri:') && !staticPolys.has(gid)) {
           const raw = gid.slice(4);

@@ -234,10 +234,15 @@
     labelEn: 'Angle (object + arms)',
     re: /(?:∠|\bangles?|\búhel|\búhl[^\s,.;:()]*|γωνί[^\s,.;:()]*|gōni[^\s,.;:()]*|ὑπὸ|\bhypo\b)/gi
   });
+  registerShape('arc', {
+    labelCs: 'Oblouk',
+    labelEn: 'Arc',
+    re: /(?:\bcircumferences?|\barcs?|\boblouk[^\s,.;:()]*|\bobl\.|περιφέρ[^\s,.;:()]*|peripher[^\s,.;:()]*)/gi
+  });
   registerShape('circle', {
     labelCs: 'Kružnice',
     labelEn: 'Circle',
-    re: /(?:\bcircles?|\bsemicircles?|\bcircumferences?|\bsegments?|\bsectors?|\barcs?|\bkruh[^\s,.;:()]*|\bkružnic[^\s,.;:()]*|\bpůlkružnic[^\s,.;:()]*|\bpolokruž[^\s,.;:()]*|\boblouk[^\s,.;:()]*|\bobl\.|\búseč[^\s,.;:()]*|\bvýseč[^\s,.;:()]*|κύκλ[^\s,.;:()]*|kykl[^\s,.;:()]*|ἡμικύκλ[^\s,.;:()]*|περιφέρ[^\s,.;:()]*|peripher[^\s,.;:()]*|τμῆμ[^\s,.;:()]*|τμήμ[^\s,.;:()]*|tmēm[^\s,.;:()]*|τομ[εέ][^\s,.;:()]*)/gi
+    re: /(?:\bcircles?|\bsemicircles?|\bsegments?|\bsectors?|\bkruh[^\s,.;:()]*|\bkružnic[^\s,.;:()]*|\bpůlkružnic[^\s,.;:()]*|\bpolokruž[^\s,.;:()]*|\búseč[^\s,.;:()]*|\bvýseč[^\s,.;:()]*|κύκλ[^\s,.;:()]*|kykl[^\s,.;:()]*|ἡμικύκλ[^\s,.;:()]*|τμῆμ[^\s,.;:()]*|τμήμ[^\s,.;:()]*|tmēm[^\s,.;:()]*|τομ[εέ][^\s,.;:()]*)/gi
   });
   registerShape('poly', {
     labelCs: 'Mnohoúhelník / plocha',

@@ -78,6 +78,16 @@ assert(annotateText('hexagon ABCDEF', 'en', p15).includes('data-geom="tri:ABCDEF
 assert(annotateText('κύκλον τὸν ΑΒΓΔΕΖ', 'grc', p15).includes('data-geom="circle:G,A|ABCDEF"'), 'IV.15 grc circle ABCDEF');
 assert(annotateText('ἑξάγωνον τὸ ΑΒΓΔΕΖ', 'grc', p15).includes('data-geom="tri:ABCDEF"'), 'IV.15 grc hexagon ABCDEF');
 
+// 3b. IV.16: circle ABCD, chord AB, arc AB, arc BC, arc ABC MUST NEVER merge into the same data-geom ID!
+const p16 = findProp('IV.16');
+state.currentScene = B['IV.16'].build(B['IV.16'].defaults);
+const iv16Out = annotateText('kruh ABCD, strana AB, oblouk AB, oblouk BC a oblouk ABC', 'cs_mod', p16);
+assert(iv16Out.includes('data-geom="circle:O,A|ABCD">ABCD'), 'IV.16 kruh ABCD -> circle');
+assert(iv16Out.includes('data-geom="seg:AB">AB'), 'IV.16 strana AB -> seg:AB');
+assert(iv16Out.includes('data-geom="arc:AB">AB'), 'IV.16 oblouk AB -> arc:AB (NOT circle!)');
+assert(iv16Out.includes('data-geom="arc:BC">BC'), 'IV.16 oblouk BC -> arc:BC (NOT circle!)');
+assert(iv16Out.includes('data-geom="arc:ABC">ABC'), 'IV.16 oblouk ABC -> arc:ABC (NOT circle!)');
+
 // 4. Draggable center + radius on EVERY given circle (Books III & IV, incl. IV.6 & IV.1)
 let givenCircleCount = 0;
 for (const bkNum of ['3', '4']) {

@@ -539,3 +539,10 @@ footer.app-footer a:hover { text-decoration: underline; }
   border-left: 3px solid #5B6B7C;
 }
 .tool-chip.tier-3 .tool-chip-icon { color: #5B6B7C; }
+.g-dyn-arc {
+  fill: none;
+  stroke: #0D7A56;
+  stroke-width: 4;
+  stroke-linecap: round;
+  pointer-events: none;
+}
