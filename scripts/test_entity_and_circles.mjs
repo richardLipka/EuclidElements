@@ -54,6 +54,9 @@ assert(annotateText('v kruhu ABCD', 'cs', p35).includes('data-geom="circle:F,A|A
 assert(annotateText('v kružnici ABCD', 'cs_mod', p35).includes('data-geom="circle:F,A|ABCD"'), 'III.35 cs_mod kružnice ABCD');
 assert(annotateText('in the circle ABCD', 'en', p35).includes('data-geom="circle:F,A|ABCD"'), 'III.35 en circle ABCD');
 assert(annotateText('ἐν κύκλῳ τῷ ΑΒΓΔ', 'grc', p35).includes('data-geom="circle:F,A|ABCD"'), 'III.35 grc κύκλῳ ΑΒΓΔ');
+// Q. E. D. / Q. E. F. must NEVER be linked as geometric points E, D, F
+const qefOut = annotateText('at the point D. Q. E. F. and Q.E.D.', 'en', p35);
+assert(qefOut.includes('Q. E. F.') && qefOut.includes('Q.E.D.') && !qefOut.includes('data-geom="pt:F">F</span>.'), 'Q.E.F./Q.E.D. must not link letters as points');
 
 // 2. IV.14: homonymy pentagon ABCDE vs circle ABCDE in CS, EN, GRC
 const p14 = findProp('IV.14');

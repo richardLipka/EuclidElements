@@ -542,8 +542,13 @@
     }
 
     const refPlaceholders = [];
+    const litPlaceholders = [];
     let work = escaped;
     if (lang !== 'grc' && lang !== 'grc_lat') {
+      // Protect Latin conclusion abbreviations (Q. E. D. / Q. E. F.) so E, D, F are never linked as points
+      work = work.replace(/\bQ\.\s*E\.\s*[DF]\.?/g, (m) => {
+        const idx = litPlaceholders.length; litPlaceholders.push(m); return `@@LIT${idx}@@`;
+      });
       work = work.replace(new RegExp(`\\b(?:(?:${BOOK_ROM_RE})\\.\\s*)?(?:Post|C\\.\\s*N|Def)\\.?\\s*(?:(?:${BOOK_ROM_RE})\\.\\s*)?\\d{1,2}\\b|\\b(?:${BOOK_ROM_RE})\\.\\s*(?:\\d{1,2}|[IVXL]{1,6})\\.?`, 'gi'), (m) => {
         const idx = refPlaceholders.length; refPlaceholders.push(m); return `@@REF${idx}@@`;
       });
@@ -569,6 +574,7 @@
       });
     }
     if (refPlaceholders.length) work = work.replace(/@@REF(\d+)@@/g, (_, i) => linkifyRefs(refPlaceholders[Number(i)]));
+    if (litPlaceholders.length) work = work.replace(/@@LIT(\d+)@@/g, (_, i) => litPlaceholders[Number(i)]);
     return work;
   }
 
