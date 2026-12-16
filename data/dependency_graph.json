@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_nodes": 129,
-    "total_edges": 514,
+    "total_nodes": 177,
+    "total_edges": 633,
     "max_layer": 29
   },
   "nodes": [
@@ -39,7 +39,7 @@
       "title_en": "If equals be added to equals, the wholes are equal.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 7
+      "out_degree": 8
     },
     {
       "id": "I.Post.2",
@@ -63,7 +63,7 @@
       "title_en": "If equals be subtracted from equals, the remainders are equal.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 8
+      "out_degree": 9
     },
     {
       "id": "I.Post.3",
@@ -159,7 +159,7 @@
       "title_en": "A circle is a plane figure contained by one line such that all the straight lines falling upon it from one point among those lying within the figure are equal to one another;",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 5
+      "out_degree": 6
     },
     {
       "id": "I.Def.22",
@@ -171,7 +171,7 @@
       "title_en": "Of quadrilateral figures, a square is that which is both equilateral and right-angled; an oblong that which is right-angled but not equilateral; a rhombus that which is equilateral but not right-angled; and a rhomboid that which has its opposite sides and angles equal to one another but is neither equilateral nor right-angled. And let quadrilaterals other than these be called trapezia.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "I.Def.23",
@@ -186,6 +186,282 @@
       "out_degree": 1
     },
     {
+      "id": "Def.III.1",
+      "short_id": "Def.III.1",
+      "book": 3,
+      "number": 1,
+      "kind": "definition",
+      "title_cs": "Shodné (stejné) kružnice jsou ty, jejichž průměry jsou stejné, tedy i jejichž poloměry jsou stejné.",
+      "title_en": "Equal circles are those the diameters of which are equal, or the radii of which are equal.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.III.2",
+      "short_id": "Def.III.2",
+      "book": 3,
+      "number": 2,
+      "kind": "definition",
+      "title_cs": "Přímka se nazývá tečnou kružnice, jestliže má s kružnicí společný bod a ani po prodloužení kružnici neprotíná.",
+      "title_en": "A straight line is said to touch a circle which, meeting the circle and being produced, does not cut the circle.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "Def.III.3",
+      "short_id": "Def.III.3",
+      "book": 3,
+      "number": 3,
+      "kind": "definition",
+      "title_cs": "Dvě kružnice se navzájem dotýkají, jestliže mají společný bod, avšak neprotínají se.",
+      "title_en": "Circles are said to touch one another which, meeting one another, do not cut one another.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 4
+    },
+    {
+      "id": "Def.III.4",
+      "short_id": "Def.III.4",
+      "book": 3,
+      "number": 4,
+      "kind": "definition",
+      "title_cs": "Tětivy v kružnici jsou stejně vzdáleny od středu, jestliže kolmice spuštěné na ně ze středu mají stejnou délku.",
+      "title_en": "In a circle straight lines are said to be equally distant from the centre when the perpendiculars drawn to them from the centre are equal.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.III.5",
+      "short_id": "Def.III.5",
+      "book": 3,
+      "number": 5,
+      "kind": "definition",
+      "title_cs": "Vzdálenější od středu je ta tětiva, na kterou ze středu dopadá delší kolmice.",
+      "title_en": "And that straight line is said to be at a greater distance on which the greater perpendicular falls.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.III.7",
+      "short_id": "Def.III.7",
+      "book": 3,
+      "number": 7,
+      "kind": "definition",
+      "title_cs": "Úhel úseče (smíšený úhel) je úhel sevřený tětivou a kruhovým obloukem.",
+      "title_en": "An angle of a segment is that contained by a straight line and a circumference of a circle.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.III.8",
+      "short_id": "Def.III.8",
+      "book": 3,
+      "number": 8,
+      "kind": "definition",
+      "title_cs": "Obvodový úhel v kruhové úseči je úhel sevřený úsečkami vedoucími z libovolného bodu na oblouku úseče ke koncovým bodům její tětivy.",
+      "title_en": "An angle in a segment is the angle which, when a point is taken on the circumference of the segment and straight lines are joined from it to the extremities of the straight line which is the base of the segment, is contained by the straight lines so joined.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.III.9",
+      "short_id": "Def.III.9",
+      "book": 3,
+      "number": 9,
+      "kind": "definition",
+      "title_cs": "Jestliže ramena úhlu vytínají na kružnici určitý oblouk, říkáme, že tento úhel přísluší danému oblouku (stojí na něm).",
+      "title_en": "And, when the straight lines containing the angle cut off a circumference, the angle is said to stand upon that circumference.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.III.11",
+      "short_id": "Def.III.11",
+      "book": 3,
+      "number": 11,
+      "kind": "definition",
+      "title_cs": "Podobné kruhové úseče jsou takové úseče, do nichž lze vepsat shodné obvodové úhly.",
+      "title_en": "Similar segments of circles are those which admit equal angles, or in which the angles are equal to one another.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 3
+    },
+    {
+      "id": "Def.IV.3",
+      "short_id": "Def.IV.3",
+      "book": 4,
+      "number": 3,
+      "kind": "definition",
+      "title_cs": "Mnohoúhelník je vepsán do kružnice, jestliže všechny jeho vrcholy leží na kružnici.",
+      "title_en": "A rectilineal figure is said to be inscribed in a circle when each angle of the inscribed figure lies on the circumference of the circle.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 4
+    },
+    {
+      "id": "Def.IV.4",
+      "short_id": "Def.IV.4",
+      "book": 4,
+      "number": 4,
+      "kind": "definition",
+      "title_cs": "Mnohoúhelník je opsán kolem kružnice, jestliže každá jeho strana je tečnou této kružnice.",
+      "title_en": "A rectilineal figure is said to be circumscribed about a circle, when each side of the circumscribed figure touches the circumference of the circle.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 3
+    },
+    {
+      "id": "Def.IV.5",
+      "short_id": "Def.IV.5",
+      "book": 4,
+      "number": 5,
+      "kind": "definition",
+      "title_cs": "Kružnice je vepsána do mnohoúhelníku, jestliže se dotýká každé jeho strany.",
+      "title_en": "Similarly a circle is said to be inscribed in a figure when the circumference of the circle touches each side of the figure in which it is inscribed.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 3
+    },
+    {
+      "id": "Def.IV.6",
+      "short_id": "Def.IV.6",
+      "book": 4,
+      "number": 6,
+      "kind": "definition",
+      "title_cs": "Kružnice je opsána kolem mnohoúhelníku, jestliže prochází všemi jeho vrcholy.",
+      "title_en": "A circle is said to be circumscribed about a figure when the circumference of the circle passes through each angle of the figure about which it is circumscribed.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 3
+    },
+    {
+      "id": "Def.IV.7",
+      "short_id": "Def.IV.7",
+      "book": 4,
+      "number": 7,
+      "kind": "definition",
+      "title_cs": "Úsečka je zapuštěna (vložena) do kružnice jako tětiva, jestliže oba její krajní body leží na kružnici.",
+      "title_en": "A straight line is said to be fitted into a circle when its extremities are on the circumference of the circle.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.V.2",
+      "short_id": "Def. V.2",
+      "book": 5,
+      "number": 2,
+      "kind": "definition",
+      "title_cs": "Větší veličina je násobkem menší veličiny, jestliže ji menší veličina beze zbytku měří.",
+      "title_en": "The greater is a multiple of the less when it is measured by the less.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "Def.V.4",
+      "short_id": "Def. V.4",
+      "book": 5,
+      "number": 4,
+      "kind": "definition",
+      "title_cs": "Dvě veličiny mají k sobě poměr, jestliže každá z nich může po vhodném celočíselném znásobení převýšit druhou (Archimedův axiom).",
+      "title_en": "Magnitudes are said to have a ratio to one another which are capable, when multiplied, of exceeding one another.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.V.5",
+      "short_id": "Def. V.5",
+      "book": 5,
+      "number": 5,
+      "kind": "definition",
+      "title_cs": "První veličina má ke druhé stejný poměr jako třetí ke čtvrté (A : B = C : D), jestliže pro libovolná přirozená čísla m, n platí současně: m·A > n·B ⇔ m·C > n·D, m·A = n·B ⇔ m·C = n·D a m·A < n·B ⇔ m·C < n·D (Eudoxovo kritérium rovnosti poměrů).",
+      "title_en": "Magnitudes are said to be in the same ratio, the first to the second and the third to the fourth, when, if any equimultiples whatever be taken of the first and third, and any equimultiples whatever of the second and fourth, the former equimultiples alike exceed, are alike equal to, or alike fall short of, the latter equimultiples respectively taken in corresponding order.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 9
+    },
+    {
+      "id": "Def.V.7",
+      "short_id": "Def. V.7",
+      "book": 5,
+      "number": 7,
+      "kind": "definition",
+      "title_cs": "Existují-li přirozená čísla m, n taková, že m·A > n·B, avšak současně m·C ≤ n·D, říkáme, že první veličina má ke druhé větší poměr než třetí ke čtvrté (A : B > C : D).",
+      "title_en": "When, of the equimultiples, the multiple of the first magnitude exceeds the multiple of the second, but the multiple of the third does not exceed the multiple of the fourth, then the first is said to have a greater ratio to the second than the third has to the fourth.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "Def.V.12",
+      "short_id": "Def. V.12",
+      "book": 5,
+      "number": 12,
+      "kind": "definition",
+      "title_cs": "Střídavý poměr (alternando) vznikne z úměry A : B = C : D spojením předního členu s předním a zadního se zadním: A : C = B : D.",
+      "title_en": "Alternate ratio means taking the antecedent in relation to the antecedent and the consequent in relation to the consequent.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.V.14",
+      "short_id": "Def. V.14",
+      "book": 5,
+      "number": 14,
+      "kind": "definition",
+      "title_cs": "Součtový poměr (componendo) spojuje součet předního a zadního členu se zadním členem: (A + B) : B = (C + D) : D.",
+      "title_en": "Composition of a ratio means taking the antecedent together with the consequent as one in relation to the consequent by itself.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.V.15",
+      "short_id": "Def. V.15",
+      "book": 5,
+      "number": 15,
+      "kind": "definition",
+      "title_cs": "Rozdílový poměr (separando) spojuje přebytek předního členu nad zadním se zadním členem: (A − B) : B = (C − D) : D.",
+      "title_en": "Separation of a ratio means taking the excess by which the antecedent exceeds the consequent in relation to the consequent by itself.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.V.17",
+      "short_id": "Def. V.17",
+      "book": 5,
+      "number": 17,
+      "kind": "definition",
+      "title_cs": "Poměr krajních členů (ex aequali): máme-li dvě řady stejně mnoha veličin A, B, C a D, E, F se stejnými poměry sousedních dvojic (A : B = D : E, B : C = E : F), vyjadřuje poměr prvního členu k poslednímu v obou řadách (A : C = D : F).",
+      "title_en": "A ratio ex aequali arises when, there being several magnitudes and another set equal to them in multitude which taken two and two are in the same proportion, as the first is to the last among the first magnitudes, so is the first to the last among the second magnitudes; Or, in other words, it means taking the extreme terms by virtue of the removal of the intermediate terms.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "Def.V.18",
+      "short_id": "Def. V.18",
+      "book": 5,
+      "number": 18,
+      "kind": "definition",
+      "title_cs": "Překřížená (nestejnořadná) úměra nastává u dvou trojic A, B, C a D, E, F tehdy, když A : B = E : F a B : C = D : E.",
+      "title_en": "A perturbed proportion arises when, there being three magnitudes and another set equal to them in multitude, as antecedent is to consequent among the first magnitudes, so is antecedent to consequent among the second magnitudes, while, as the consequent is to a third among the first magnitudes, so is a third to the antecedent among the second magnitudes.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
       "id": "I.1",
       "short_id": "I.1",
       "book": 1,
@@ -196,6 +472,18 @@
       "layer": 1,
       "in_degree": 4,
       "out_degree": 5
+    },
+    {
+      "id": "V.2",
+      "short_id": "V.2",
+      "book": 5,
+      "number": 2,
+      "kind": "theorem",
+      "title_cs": "Je-li první veličina týmž násobkem druhé jako třetí čtvrté a pátá týmž násobkem druhé jako šestá čtvrté, je i součet první a páté týmž násobkem druhé jako součet třetí a šesté čtvrté.",
+      "title_en": "If a first magnitude be the same multiple of a second that a third is of a fourth, and a fifth also be the same multiple of the second that a sixth is of the fourth, the sum of the first and fifth will also be the same multiple of the second that the sum of the third and sixth is of the fourth.",
+      "layer": 1,
+      "in_degree": 1,
+      "out_degree": 4
     },
     {
       "id": "I.2",
@@ -210,6 +498,42 @@
       "out_degree": 1
     },
     {
+      "id": "V.1",
+      "short_id": "V.1",
+      "book": 5,
+      "number": 1,
+      "kind": "theorem",
+      "title_cs": "Jsou-li jakékoli veličiny stejnými násobky stejně mnoha jiných veličin, je jejich součet týmž násobkem součtu těchto veličin (distributivita m·E + m·F = m·(E + F)).",
+      "title_en": "If any number of magnitudes be equimultiples of as many other magnitudes, their sum is the same multiple of the sum of the others.",
+      "layer": 2,
+      "in_degree": 3,
+      "out_degree": 4
+    },
+    {
+      "id": "V.3",
+      "short_id": "V.3",
+      "book": 5,
+      "number": 3,
+      "kind": "theorem",
+      "title_cs": "Je-li první veličina týmž násobkem druhé jako třetí čtvrté a vezmeme-li stejné násobky první a třetí, jsou tyto nové násobky opět stejnými násobky druhé a čtvrté.",
+      "title_en": "If a first magnitude be the same multiple of a second that a third is of a fourth, and if equimultiples be taken of the first and third, then also ex aequali the magnitudes taken will be equimultiples respectively, the one of the second and the other of the fourth.",
+      "layer": 2,
+      "in_degree": 1,
+      "out_degree": 1
+    },
+    {
+      "id": "V.6",
+      "short_id": "V.6",
+      "book": 5,
+      "number": 6,
+      "kind": "theorem",
+      "title_cs": "Jsou-li dvě veličiny stejnými násobky dvou jiných veličin a odečtené části jsou rovněž stejnými násobky týchž veličin, jsou zbytky buď rovny těmto veličinám, nebo jsou jejich stejnými násobky.",
+      "title_en": "If two magnitudes be equimultiples of two magnitudes, and any magnitudes subtracted from them be equimultiples of the same, the remainders also are either equal to the same or equimultiples of them.",
+      "layer": 2,
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
       "id": "I.3",
       "short_id": "I.3",
       "book": 1,
@@ -220,6 +544,18 @@
       "layer": 3,
       "in_degree": 5,
       "out_degree": 19
+    },
+    {
+      "id": "V.5",
+      "short_id": "V.5",
+      "book": 5,
+      "number": 5,
+      "kind": "theorem",
+      "title_cs": "Je-li veličina týmž násobkem druhé veličiny jako odečtená část odečtené části, je i zbytek týmž násobkem zbytku (m·CD − m·CF = m·(CD − CF)).",
+      "title_en": "If a magnitude be the same multiple of a magnitude that a part subtracted is of a part subtracted, the remainder will also be the same multiple of the remainder that the whole is of the whole.",
+      "layer": 3,
+      "in_degree": 2,
+      "out_degree": 9
     },
     {
       "id": "I.5",
@@ -246,6 +582,54 @@
       "out_degree": 7
     },
     {
+      "id": "V.4",
+      "short_id": "V.4",
+      "book": 5,
+      "number": 4,
+      "kind": "theorem",
+      "title_cs": "Platí-li A : B = C : D, mají i libovolné stejné násobky předních členů ke stejným násobkům zadních členů týž poměr (m·A : n·B = m·C : n·D).",
+      "title_en": "If a first magnitude have to a second the same ratio as a third to a fourth, any equimultiples whatever of the first and third will also have the same ratio to any equimultiples whatever of the second and fourth respectively.",
+      "layer": 4,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "V.7",
+      "short_id": "V.7",
+      "book": 5,
+      "number": 7,
+      "kind": "theorem",
+      "title_cs": "Rovné veličiny mají k téže veličině týž poměr a táž veličina má k rovným veličinám týž poměr (A = B ⇒ A : C = B : C a C : A = C : B).",
+      "title_en": "Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.",
+      "layer": 4,
+      "in_degree": 2,
+      "out_degree": 8
+    },
+    {
+      "id": "V.11",
+      "short_id": "V.11",
+      "book": 5,
+      "number": 11,
+      "kind": "theorem",
+      "title_cs": "Poměry, které jsou stejné s týmž poměrem, jsou si navzájem rovny (tranzitivita rovnosti poměrů).",
+      "title_en": "Ratios which are the same with the same ratio are also the same with one another.",
+      "layer": 4,
+      "in_degree": 2,
+      "out_degree": 4
+    },
+    {
+      "id": "V.12",
+      "short_id": "V.12",
+      "book": 5,
+      "number": 12,
+      "kind": "theorem",
+      "title_cs": "Je-li několik veličin úměrných, má se jeden přední člen ke svému zadnímu jako součet všech předních členů k součtu všech zadních členů.",
+      "title_en": "If any number of magnitudes be proportional, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents.",
+      "layer": 4,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
       "id": "I.7",
       "short_id": "I.7",
       "book": 1,
@@ -258,6 +642,42 @@
       "out_degree": 1
     },
     {
+      "id": "V.8",
+      "short_id": "V.8",
+      "book": 5,
+      "number": 8,
+      "kind": "theorem",
+      "title_cs": "Ze dvou nerovných veličin má větší k téže třetí veličině větší poměr než menší; a táž třetí veličina má k menší větší poměr než k větší.",
+      "title_en": "Of unequal magnitudes, the greater has to the same a greater ratio than the less has; and the same has to the less a greater ratio than it has to the greater.",
+      "layer": 5,
+      "in_degree": 5,
+      "out_degree": 5
+    },
+    {
+      "id": "V.13",
+      "short_id": "V.13",
+      "book": 5,
+      "number": 13,
+      "kind": "theorem",
+      "title_cs": "Platí-li A : B = C : D a C : D > E : F, pak také A : B > E : F (substituce rovného poměru do nerovnosti).",
+      "title_en": "If a first magnitude have to a second the same ratio as a third to a fourth, and the third have to the fourth a greater ratio than a fifth has to a sixth, the first will also have to the second a greater ratio than the fifth to the sixth.",
+      "layer": 5,
+      "in_degree": 4,
+      "out_degree": 3
+    },
+    {
+      "id": "V.15",
+      "short_id": "V.15",
+      "book": 5,
+      "number": 15,
+      "kind": "theorem",
+      "title_cs": "Části mají týž poměr jako jejich stejné násobky (C : F = m·C : m·F).",
+      "title_en": "Parts have the same ratio as the same multiples of them taken in corresponding order.",
+      "layer": 5,
+      "in_degree": 2,
+      "out_degree": 3
+    },
+    {
       "id": "I.8",
       "short_id": "I.8",
       "book": 1,
@@ -268,6 +688,30 @@
       "layer": 6,
       "in_degree": 1,
       "out_degree": 12
+    },
+    {
+      "id": "V.9",
+      "short_id": "V.9",
+      "book": 5,
+      "number": 9,
+      "kind": "theorem",
+      "title_cs": "Veličiny, které mají k téže veličině týž poměr, jsou si rovny; a veličiny, ke kterým má táž veličina týž poměr, jsou si rovny.",
+      "title_en": "Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.",
+      "layer": 6,
+      "in_degree": 1,
+      "out_degree": 2
+    },
+    {
+      "id": "V.10",
+      "short_id": "V.10",
+      "book": 5,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Z veličin majících poměr k téže veličině je větší ta, která má větší poměr; a ke které má táž veličina větší poměr, ta je menší.",
+      "title_en": "Of magnitudes which have a ratio to the same, that which has a greater ratio is greater; and that to which the same has a greater ratio is less.",
+      "layer": 6,
+      "in_degree": 2,
+      "out_degree": 3
     },
     {
       "id": "I.9",
@@ -294,6 +738,30 @@
       "out_degree": 17
     },
     {
+      "id": "V.14",
+      "short_id": "V.14",
+      "book": 5,
+      "number": 14,
+      "kind": "theorem",
+      "title_cs": "Platí-li A : B = C : D (u stejnorodých veličin), pak z A > C plyne B > D, z A = C plyne B = D a z A < C plyne B < D.",
+      "title_en": "If a first magnitude have to a second the same ratio as a third has to a fourth, and the first be greater than the third, the second will also be greater than the fourth; if equal, equal; and if less, less.",
+      "layer": 7,
+      "in_degree": 5,
+      "out_degree": 4
+    },
+    {
+      "id": "V.20",
+      "short_id": "V.20",
+      "book": 5,
+      "number": 20,
+      "kind": "theorem",
+      "title_cs": "Mají-li dvě trojice veličin stejné poměry po dvou (A : B = D : E, B : C = E : F), pak z A > C plyne D > F (a obdobně pro = a <).",
+      "title_en": "If there be three magnitudes, and others equal to them in multitude, which taken two and two are in the same ratio, and if ex aequali the first be greater than the third, the fourth will also be greater than the sixth; if equal, equal; and if less, less.",
+      "layer": 7,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
       "id": "I.10",
       "short_id": "I.10",
       "book": 1,
@@ -316,6 +784,30 @@
       "layer": 8,
       "in_degree": 4,
       "out_degree": 9
+    },
+    {
+      "id": "V.16",
+      "short_id": "V.16",
+      "book": 5,
+      "number": 16,
+      "kind": "theorem",
+      "title_cs": "Jsou-li čtyři stejnorodé veličiny úměrné, jsou úměrné také střídavě (alternando: A : B = C : D ⇒ A : C = B : D).",
+      "title_en": "If four magnitudes be proportional, they will also be proportional alternately.",
+      "layer": 8,
+      "in_degree": 7,
+      "out_degree": 2
+    },
+    {
+      "id": "V.17",
+      "short_id": "V.17",
+      "book": 5,
+      "number": 17,
+      "kind": "theorem",
+      "title_cs": "Jsou-li veličiny úměrné součtově, jsou úměrné i rozdílově (separando: AB : BE = CD : DF ⇒ AE : EB = CF : FD).",
+      "title_en": "If magnitudes be proportional componendo, they will also be proportional separando.",
+      "layer": 8,
+      "in_degree": 8,
+      "out_degree": 3
     },
     {
       "id": "I.12",
@@ -366,6 +858,42 @@
       "out_degree": 22
     },
     {
+      "id": "V.18",
+      "short_id": "V.18",
+      "book": 5,
+      "number": 18,
+      "kind": "theorem",
+      "title_cs": "Jsou-li veličiny úměrné rozdílově, jsou úměrné i součtově (componendo: AE : EB = CF : FD ⇒ AB : BE = CD : DF).",
+      "title_en": "If magnitudes be proportional separando, they will also be proportional componendo.",
+      "layer": 9,
+      "in_degree": 3,
+      "out_degree": 3
+    },
+    {
+      "id": "V.19",
+      "short_id": "V.19",
+      "book": 5,
+      "number": 19,
+      "kind": "theorem",
+      "title_cs": "Má-li se celek k celku jako odečtená část k odečtené části, má se i zbytek ke zbytku jako celek k celku (a důsledek: zvratná úměra — convertendo).",
+      "title_en": "If, as a whole is to a whole, so is a part subtracted to a part subtracted, the remainder will also be to the remainder as whole to whole.",
+      "layer": 9,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "V.22",
+      "short_id": "V.22",
+      "book": 5,
+      "number": 22,
+      "kind": "theorem",
+      "title_cs": "Mají-li dvě řady stejně mnoha veličin stejné poměry po dvou, mají stejný poměr i krajní členy (ex aequali: A : B = D : E, B : C = E : F ⇒ A : C = D : F).",
+      "title_en": "If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali.",
+      "layer": 9,
+      "in_degree": 6,
+      "out_degree": 1
+    },
+    {
       "id": "I.16",
       "short_id": "I.16",
       "book": 1,
@@ -412,6 +940,42 @@
       "layer": 10,
       "in_degree": 4,
       "out_degree": 2
+    },
+    {
+      "id": "V.21",
+      "short_id": "V.21",
+      "book": 5,
+      "number": 21,
+      "kind": "theorem",
+      "title_cs": "Tvoří-li dvě trojice veličin překříženou úměru (A : B = E : F, B : C = D : E), pak z A > C plyne D > F (a obdobně pro = a <).",
+      "title_en": "If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, then, if ex aequali the first magnitude is greater than the third, the fourth will also be greater than the sixth; if equal, equal; and if less, less.",
+      "layer": 10,
+      "in_degree": 6,
+      "out_degree": 1
+    },
+    {
+      "id": "V.24",
+      "short_id": "V.24",
+      "book": 5,
+      "number": 24,
+      "kind": "theorem",
+      "title_cs": "Platí-li AB : C = DE : F a BG : C = EH : F, pak platí i pro součty (AB + BG) : C = (DE + EH) : F.",
+      "title_en": "If a first magnitude have to a second the same ratio as a third has to a fourth, and also a fifth have to the second the same ratio as a sixth to the fourth, the first and fifth added together will have to the second the same ratio as the third and sixth have to the fourth.",
+      "layer": 10,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "V.25",
+      "short_id": "V.25",
+      "book": 5,
+      "number": 25,
+      "kind": "theorem",
+      "title_cs": "Jsou-li čtyři stejnorodé veličiny úměrné, je součet největší a nejmenší z nich větší než součet zbývajících dvou.",
+      "title_en": "If four magnitudes be proportional, the greatest and the least are greater than the remaining two.",
+      "layer": 10,
+      "in_degree": 2,
+      "out_degree": 0
     },
     {
       "id": "I.17",
@@ -472,6 +1036,18 @@
       "layer": 11,
       "in_degree": 4,
       "out_degree": 2
+    },
+    {
+      "id": "V.23",
+      "short_id": "V.23",
+      "book": 5,
+      "number": 23,
+      "kind": "theorem",
+      "title_cs": "Tvoří-li dvě trojice veličin překříženou úměru (A : B = E : F, B : C = D : E), mají stejný poměr i krajní členy (A : C = D : F).",
+      "title_en": "If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, they will also be in the same ratio ex aequali.",
+      "layer": 11,
+      "in_degree": 8,
+      "out_degree": 0
     },
     {
       "id": "I.19",
@@ -614,7 +1190,7 @@
       "title_cs": "Dotýkají-li se dvě kružnice, nemají společný střed.",
       "title_en": "If two circles touch one another, they will not have the same centre.",
       "layer": 13,
-      "in_degree": 3,
+      "in_degree": 5,
       "out_degree": 1
     },
     {
@@ -662,7 +1238,7 @@
       "title_cs": "Dotýkají-li se dvě kružnice zevnitř, prochází prodloužená spojnice jejich středů bodem dotyku.",
       "title_en": "If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.",
       "layer": 14,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 4
     },
     {
@@ -674,7 +1250,7 @@
       "title_cs": "Dotýkají-li se dvě kružnice zvenčí, prochází spojnice jejich středů bodem dotyku.",
       "title_en": "If two circles touch one another externally, the straight line joining their centres will pass through the point of contact.",
       "layer": 14,
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 0
     },
     {
@@ -686,7 +1262,7 @@
       "title_cs": "Kolmice vztyčená na konci průměru padne celá mimo kružnici; mezi ni a oblouk nevložíš žádnou jinou přímku a rohovinový úhel je menší než jakýkoli ostrý úhel.",
       "title_en": "The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle, and into the space between the straight line and the circumference another straight line cannot be interposed; further the angle of the semicircle is greater, and the remaining angle less, than any acute rectilineal angle.",
       "layer": 14,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 11
     },
     {
@@ -698,7 +1274,7 @@
       "title_cs": "Dotýká-li se přímka kružnice, je poloměr do bodu dotyku kolmý na tuto tečnu.",
       "title_en": "If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.",
       "layer": 14,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 6
     },
     {
@@ -722,7 +1298,7 @@
       "title_cs": "Kružnice se nedotýká kružnice ve více než jednom bodě, ať se dotýká zevnitř, nebo zvenčí.",
       "title_en": "A circle does not touch a circle at more points than one, whether it touch it internally or externally.",
       "layer": 15,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 0
     },
     {
@@ -758,7 +1334,7 @@
       "title_cs": "Na téže úsečce a na téže straně nelze sestrojit dvě podobné a neshodné kruhové úseče.",
       "title_en": "On the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.",
       "layer": 15,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 1
     },
     {
@@ -794,7 +1370,7 @@
       "title_cs": "Podobné kruhové úseče nad shodnými úsečkami jsou si navzájem rovny.",
       "title_en": "Similar segments of circles on equal straight lines are equal to one another.",
       "layer": 16,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 1
     },
     {
@@ -914,7 +1490,7 @@
       "title_cs": "Ve shodných kružnicích stojí shodné úhly (středové i obvodové) na shodných obloucích.",
       "title_en": "In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.",
       "layer": 17,
-      "in_degree": 4,
+      "in_degree": 6,
       "out_degree": 4
     },
     {
@@ -998,7 +1574,7 @@
       "title_cs": "Středový úhel v kružnici je dvakrát větší než obvodový úhel stojící na témže oblouku.",
       "title_en": "In a circle the angle at the centre is double of the angle at the circumference, when the angles have the same circumference as base.",
       "layer": 18,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 2
     },
     {
@@ -1022,7 +1598,7 @@
       "title_cs": "Kolem dané kružnice opsat trojúhelník shodných úhlů s daným trojúhelníkem.",
       "title_en": "About a given circle to circumscribe a triangle equiangular with a given triangle.",
       "layer": 18,
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 4
     },
     {
@@ -1106,7 +1682,7 @@
       "title_cs": "Obvodové úhly v téže kruhové úseči jsou si navzájem rovny.",
       "title_en": "In a circle the angles in the same segment are equal to one another.",
       "layer": 19,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 1
     },
     {
@@ -1226,7 +1802,7 @@
       "title_cs": "V kružnici jsou shodné tětivy stejně vzdáleny od středu; a tětivy stejně vzdálené od středu jsou shodné.",
       "title_en": "In a circle equal straight lines are equally distant from the centre, and those which are equally distant from the centre are equal to one another.",
       "layer": 20,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 1
     },
     {
@@ -1298,7 +1874,7 @@
       "title_cs": "Ze všech tětiv v kružnici je nejdelší průměr a z ostatních je bližší středu vždy delší než vzdálenější.",
       "title_en": "Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.",
       "layer": 21,
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 1
     },
     {
@@ -1310,7 +1886,7 @@
       "title_cs": "Obvodový úhel v půlkruhu je pravý (Thaletova věta), ve větší úseči ostrý a v menší tupý.",
       "title_en": "In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.",
       "layer": 21,
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 4
     },
     {
@@ -1370,7 +1946,7 @@
       "title_cs": "Do dané kružnice vepsat čtverec.",
       "title_en": "In a given circle to inscribe a square.",
       "layer": 22,
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 3
     },
     {
@@ -1406,7 +1982,7 @@
       "title_cs": "Do dané kružnice vepsat trojúhelník shodných úhlů s daným trojúhelníkem.",
       "title_en": "In a given circle to inscribe a triangle equiangular with a given triangle.",
       "layer": 23,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 2
     },
     {
@@ -1418,7 +1994,7 @@
       "title_cs": "Kolem daného trojúhelníku opsat kružnici.",
       "title_en": "About a given triangle to circumscribe a circle.",
       "layer": 23,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 4
     },
     {
@@ -1430,7 +2006,7 @@
       "title_cs": "Kolem daného čtverce opsat kružnici.",
       "title_en": "About a given square to circumscribe a circle.",
       "layer": 23,
-      "in_degree": 4,
+      "in_degree": 6,
       "out_degree": 0
     },
     {
@@ -1442,7 +2018,7 @@
       "title_cs": "Do daného trojúhelníku vepsat kružnici.",
       "title_en": "In a given triangle to inscribe a circle.",
       "layer": 24,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 3
     },
     {
@@ -1454,7 +2030,7 @@
       "title_cs": "Do daného čtverce vepsat kružnici.",
       "title_en": "In a given square to inscribe a circle.",
       "layer": 24,
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 0
     },
     {
@@ -1466,7 +2042,7 @@
       "title_cs": "Do daného pravidelného pětiúhelníku vepsat kružnici.",
       "title_en": "In a given pentagon, which is equilateral and equiangular, to inscribe a circle.",
       "layer": 24,
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 1
     },
     {
@@ -1478,7 +2054,7 @@
       "title_cs": "Kolem dané kružnice opsat čtverec.",
       "title_en": "About a given circle to circumscribe a square.",
       "layer": 25,
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 1
     },
     {
@@ -1490,7 +2066,7 @@
       "title_cs": "Kolem daného pravidelného pětiúhelníku opsat kružnici.",
       "title_en": "About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.",
       "layer": 25,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 0
     },
     {
@@ -1502,7 +2078,7 @@
       "title_cs": "Do dané kružnice zapustit tětivu rovnou dané úsečce, která není delší než průměr kružnice.",
       "title_en": "Into a given circle to fit a straight line equal to a given straight line which is not greater than the diameter of the circle.",
       "layer": 26,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 2
     },
     {
@@ -1526,7 +2102,7 @@
       "title_cs": "Do dané kružnice vepsat pravidelný pětiúhelník.",
       "title_en": "In a given circle to inscribe an equilateral and equiangular pentagon.",
       "layer": 28,
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 2
     },
     {
@@ -1538,7 +2114,7 @@
       "title_cs": "Kolem dané kružnice opsat pravidelný pětiúhelník.",
       "title_en": "About a given circle to circumscribe an equilateral and equiangular pentagon.",
       "layer": 29,
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 0
     },
     {
@@ -1550,7 +2126,7 @@
       "title_cs": "Do dané kružnice vepsat pravidelný patnáctiúhelník.",
       "title_en": "In a given circle to inscribe a fifteen-angled figure which shall be both equilateral and equiangular.",
       "layer": 29,
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 0
     }
   ],
@@ -2656,11 +3232,19 @@
       "to": "III.5"
     },
     {
+      "from": "Def.III.3",
+      "to": "III.6"
+    },
+    {
       "from": "I.15",
       "to": "III.6"
     },
     {
       "from": "I.C.N.1",
+      "to": "III.6"
+    },
+    {
+      "from": "I.Def.15",
       "to": "III.6"
     },
     {
@@ -2740,6 +3324,10 @@
       "to": "III.10"
     },
     {
+      "from": "Def.III.3",
+      "to": "III.11"
+    },
+    {
       "from": "I.20",
       "to": "III.11"
     },
@@ -2752,12 +3340,20 @@
       "to": "III.11"
     },
     {
+      "from": "Def.III.3",
+      "to": "III.12"
+    },
+    {
       "from": "I.20",
       "to": "III.12"
     },
     {
       "from": "III.3",
       "to": "III.12"
+    },
+    {
+      "from": "Def.III.3",
+      "to": "III.13"
     },
     {
       "from": "III.1",
@@ -2770,6 +3366,10 @@
     {
       "from": "III.2",
       "to": "III.13"
+    },
+    {
+      "from": "Def.III.4",
+      "to": "III.14"
     },
     {
       "from": "I.12",
@@ -2790,6 +3390,10 @@
     {
       "from": "III.4",
       "to": "III.14"
+    },
+    {
+      "from": "Def.III.5",
+      "to": "III.15"
     },
     {
       "from": "I.11",
@@ -2818,6 +3422,10 @@
     {
       "from": "III.5",
       "to": "III.15"
+    },
+    {
+      "from": "Def.III.2",
+      "to": "III.16"
     },
     {
       "from": "I.12",
@@ -2860,6 +3468,10 @@
       "to": "III.17"
     },
     {
+      "from": "Def.III.2",
+      "to": "III.18"
+    },
+    {
       "from": "I.12",
       "to": "III.18"
     },
@@ -2884,6 +3496,10 @@
       "to": "III.19"
     },
     {
+      "from": "Def.III.9",
+      "to": "III.20"
+    },
+    {
       "from": "I.32",
       "to": "III.20"
     },
@@ -2894,6 +3510,10 @@
     {
       "from": "III.9",
       "to": "III.20"
+    },
+    {
+      "from": "Def.III.8",
+      "to": "III.21"
     },
     {
       "from": "III.1",
@@ -2916,6 +3536,10 @@
       "to": "III.22"
     },
     {
+      "from": "Def.III.11",
+      "to": "III.23"
+    },
+    {
       "from": "I.16",
       "to": "III.23"
     },
@@ -2926,6 +3550,10 @@
     {
       "from": "III.11",
       "to": "III.23"
+    },
+    {
+      "from": "Def.III.11",
+      "to": "III.24"
     },
     {
       "from": "III.10",
@@ -2962,6 +3590,14 @@
     {
       "from": "III.9",
       "to": "III.25"
+    },
+    {
+      "from": "Def.III.1",
+      "to": "III.26"
+    },
+    {
+      "from": "Def.III.11",
+      "to": "III.26"
     },
     {
       "from": "I.4",
@@ -3034,6 +3670,10 @@
     {
       "from": "III.28",
       "to": "III.30"
+    },
+    {
+      "from": "Def.III.7",
+      "to": "III.31"
     },
     {
       "from": "I.10",
@@ -3204,6 +3844,10 @@
       "to": "III.37"
     },
     {
+      "from": "Def.IV.7",
+      "to": "IV.1"
+    },
+    {
       "from": "I.3",
       "to": "IV.1"
     },
@@ -3224,6 +3868,10 @@
       "to": "IV.1"
     },
     {
+      "from": "Def.IV.3",
+      "to": "IV.2"
+    },
+    {
       "from": "I.23",
       "to": "IV.2"
     },
@@ -3242,6 +3890,10 @@
     {
       "from": "IV.3",
       "to": "IV.2"
+    },
+    {
+      "from": "Def.IV.4",
+      "to": "IV.3"
     },
     {
       "from": "I.13",
@@ -3272,6 +3924,10 @@
       "to": "IV.3"
     },
     {
+      "from": "Def.IV.5",
+      "to": "IV.4"
+    },
+    {
       "from": "I.12",
       "to": "IV.4"
     },
@@ -3292,6 +3948,10 @@
       "to": "IV.4"
     },
     {
+      "from": "Def.IV.6",
+      "to": "IV.5"
+    },
+    {
       "from": "I.10",
       "to": "IV.5"
     },
@@ -3310,6 +3970,10 @@
     {
       "from": "IV.6",
       "to": "IV.5"
+    },
+    {
+      "from": "Def.IV.3",
+      "to": "IV.6"
     },
     {
       "from": "I.11",
@@ -3338,6 +4002,10 @@
     {
       "from": "IV.3",
       "to": "IV.6"
+    },
+    {
+      "from": "Def.IV.4",
+      "to": "IV.7"
     },
     {
       "from": "I.11",
@@ -3372,6 +4040,10 @@
       "to": "IV.7"
     },
     {
+      "from": "Def.IV.5",
+      "to": "IV.8"
+    },
+    {
       "from": "I.10",
       "to": "IV.8"
     },
@@ -3396,6 +4068,10 @@
       "to": "IV.8"
     },
     {
+      "from": "Def.IV.6",
+      "to": "IV.9"
+    },
+    {
       "from": "I.22",
       "to": "IV.9"
     },
@@ -3405,6 +4081,10 @@
     },
     {
       "from": "I.8",
+      "to": "IV.9"
+    },
+    {
+      "from": "I.Def.22",
       "to": "IV.9"
     },
     {
@@ -3444,6 +4124,10 @@
       "to": "IV.10"
     },
     {
+      "from": "Def.IV.3",
+      "to": "IV.11"
+    },
+    {
       "from": "I.9",
       "to": "IV.11"
     },
@@ -3470,6 +4154,10 @@
     {
       "from": "IV.3",
       "to": "IV.11"
+    },
+    {
+      "from": "Def.IV.4",
+      "to": "IV.12"
     },
     {
       "from": "I.26",
@@ -3508,6 +4196,10 @@
       "to": "IV.12"
     },
     {
+      "from": "Def.IV.5",
+      "to": "IV.13"
+    },
+    {
       "from": "I.12",
       "to": "IV.13"
     },
@@ -3530,6 +4222,10 @@
     {
       "from": "IV.5",
       "to": "IV.13"
+    },
+    {
+      "from": "Def.IV.6",
+      "to": "IV.14"
     },
     {
       "from": "I.4",
@@ -3588,6 +4284,10 @@
       "to": "IV.15"
     },
     {
+      "from": "Def.IV.3",
+      "to": "IV.16"
+    },
+    {
       "from": "III.30",
       "to": "IV.16"
     },
@@ -3610,6 +4310,358 @@
     {
       "from": "IV.3",
       "to": "IV.16"
+    },
+    {
+      "from": "Def.V.2",
+      "to": "V.1"
+    },
+    {
+      "from": "I.C.N.2",
+      "to": "V.1"
+    },
+    {
+      "from": "V.2",
+      "to": "V.1"
+    },
+    {
+      "from": "Def.V.2",
+      "to": "V.2"
+    },
+    {
+      "from": "V.2",
+      "to": "V.3"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.4"
+    },
+    {
+      "from": "V.3",
+      "to": "V.4"
+    },
+    {
+      "from": "V.5",
+      "to": "V.4"
+    },
+    {
+      "from": "I.C.N.3",
+      "to": "V.5"
+    },
+    {
+      "from": "V.1",
+      "to": "V.5"
+    },
+    {
+      "from": "V.2",
+      "to": "V.6"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.7"
+    },
+    {
+      "from": "V.5",
+      "to": "V.7"
+    },
+    {
+      "from": "Def.V.4",
+      "to": "V.8"
+    },
+    {
+      "from": "Def.V.7",
+      "to": "V.8"
+    },
+    {
+      "from": "V.1",
+      "to": "V.8"
+    },
+    {
+      "from": "V.4",
+      "to": "V.8"
+    },
+    {
+      "from": "V.7",
+      "to": "V.8"
+    },
+    {
+      "from": "V.8",
+      "to": "V.9"
+    },
+    {
+      "from": "V.7",
+      "to": "V.10"
+    },
+    {
+      "from": "V.8",
+      "to": "V.10"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.11"
+    },
+    {
+      "from": "V.5",
+      "to": "V.11"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.12"
+    },
+    {
+      "from": "V.1",
+      "to": "V.12"
+    },
+    {
+      "from": "V.5",
+      "to": "V.12"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.13"
+    },
+    {
+      "from": "Def.V.7",
+      "to": "V.13"
+    },
+    {
+      "from": "V.5",
+      "to": "V.13"
+    },
+    {
+      "from": "V.7",
+      "to": "V.13"
+    },
+    {
+      "from": "V.10",
+      "to": "V.14"
+    },
+    {
+      "from": "V.13",
+      "to": "V.14"
+    },
+    {
+      "from": "V.7",
+      "to": "V.14"
+    },
+    {
+      "from": "V.8",
+      "to": "V.14"
+    },
+    {
+      "from": "V.9",
+      "to": "V.14"
+    },
+    {
+      "from": "V.12",
+      "to": "V.15"
+    },
+    {
+      "from": "V.7",
+      "to": "V.15"
+    },
+    {
+      "from": "Def.V.12",
+      "to": "V.16"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.16"
+    },
+    {
+      "from": "V.11",
+      "to": "V.16"
+    },
+    {
+      "from": "V.12",
+      "to": "V.16"
+    },
+    {
+      "from": "V.14",
+      "to": "V.16"
+    },
+    {
+      "from": "V.15",
+      "to": "V.16"
+    },
+    {
+      "from": "V.5",
+      "to": "V.16"
+    },
+    {
+      "from": "Def.V.14",
+      "to": "V.17"
+    },
+    {
+      "from": "Def.V.15",
+      "to": "V.17"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.17"
+    },
+    {
+      "from": "V.1",
+      "to": "V.17"
+    },
+    {
+      "from": "V.14",
+      "to": "V.17"
+    },
+    {
+      "from": "V.15",
+      "to": "V.17"
+    },
+    {
+      "from": "V.2",
+      "to": "V.17"
+    },
+    {
+      "from": "V.5",
+      "to": "V.17"
+    },
+    {
+      "from": "V.11",
+      "to": "V.18"
+    },
+    {
+      "from": "V.14",
+      "to": "V.18"
+    },
+    {
+      "from": "V.17",
+      "to": "V.18"
+    },
+    {
+      "from": "V.11",
+      "to": "V.19"
+    },
+    {
+      "from": "V.16",
+      "to": "V.19"
+    },
+    {
+      "from": "V.17",
+      "to": "V.19"
+    },
+    {
+      "from": "V.10",
+      "to": "V.20"
+    },
+    {
+      "from": "V.13",
+      "to": "V.20"
+    },
+    {
+      "from": "V.7",
+      "to": "V.20"
+    },
+    {
+      "from": "V.8",
+      "to": "V.20"
+    },
+    {
+      "from": "V.9",
+      "to": "V.20"
+    },
+    {
+      "from": "Def.V.18",
+      "to": "V.21"
+    },
+    {
+      "from": "V.10",
+      "to": "V.21"
+    },
+    {
+      "from": "V.13",
+      "to": "V.21"
+    },
+    {
+      "from": "V.18",
+      "to": "V.21"
+    },
+    {
+      "from": "V.7",
+      "to": "V.21"
+    },
+    {
+      "from": "V.8",
+      "to": "V.21"
+    },
+    {
+      "from": "Def.V.17",
+      "to": "V.22"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.22"
+    },
+    {
+      "from": "V.17",
+      "to": "V.22"
+    },
+    {
+      "from": "V.20",
+      "to": "V.22"
+    },
+    {
+      "from": "V.4",
+      "to": "V.22"
+    },
+    {
+      "from": "V.5",
+      "to": "V.22"
+    },
+    {
+      "from": "Def.V.18",
+      "to": "V.23"
+    },
+    {
+      "from": "Def.V.5",
+      "to": "V.23"
+    },
+    {
+      "from": "V.11",
+      "to": "V.23"
+    },
+    {
+      "from": "V.15",
+      "to": "V.23"
+    },
+    {
+      "from": "V.16",
+      "to": "V.23"
+    },
+    {
+      "from": "V.18",
+      "to": "V.23"
+    },
+    {
+      "from": "V.21",
+      "to": "V.23"
+    },
+    {
+      "from": "V.5",
+      "to": "V.23"
+    },
+    {
+      "from": "V.18",
+      "to": "V.24"
+    },
+    {
+      "from": "V.22",
+      "to": "V.24"
+    },
+    {
+      "from": "V.7",
+      "to": "V.24"
+    },
+    {
+      "from": "V.14",
+      "to": "V.25"
+    },
+    {
+      "from": "V.19",
+      "to": "V.25"
     }
   ]
 }

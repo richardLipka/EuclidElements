@@ -503,5 +503,183 @@ export function buildAllFoundationPreviews() {
         lbl(280, 375, 'Oba krajní body A, B leží na kružnici', '#0D7A56', 15, 600)
       )
     },
+
+    // ---- BOOK V DEFINITIONS (Def.V.1–18: Eudoxus' Theory of Proportions) ----
+    'Def.V.1': {
+      title_cs: 'Definice V.1 · Díl (dělitel) větší veličiny',
+      svg: wrap(
+        `<rect x="85" y="135" width="110" height="24" rx="3" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2.2"/>` +
+        lbl(140, 124, 'díl a', '#0D7A56', 15, 700) +
+        `<rect x="85" y="215" width="330" height="24" rx="3" fill="rgba(27,79,140,0.14)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        ln(195, 212, 195, 242, '#0D7A56', 2, '4,3') + ln(305, 212, 305, 242, '#0D7A56', 2, '4,3') +
+        lbl(250, 275, 'veličina A = 3·a (a měří A beze zbytku)', '#1B4F8C', 15, 600)
+      )
+    },
+    'Def.V.2': {
+      title_cs: 'Definice V.2 · Násobek menší veličiny',
+      svg: wrap(
+        `<rect x="85" y="135" width="360" height="26" rx="3" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2.4"/>` +
+        ln(175, 132, 175, 164, '#1B4F8C', 1.8, '4,3') + ln(265, 132, 265, 164, '#1B4F8C', 1.8, '4,3') + ln(355, 132, 355, 164, '#1B4F8C', 1.8, '4,3') +
+        lbl(265, 122, 'násobek M = 4·u', '#1B4F8C', 16, 700) +
+        `<rect x="85" y="235" width="90" height="24" rx="3" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2.2"/>` +
+        lbl(130, 285, 'jednotka u', '#B06A12', 15, 700)
+      )
+    },
+    'Def.V.3': {
+      title_cs: 'Definice V.3 · Poměr dvou stejnorodých veličin',
+      svg: wrap(
+        `<rect x="90" y="135" width="240" height="24" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        lbl(355, 152, 'A', '#1B4F8C', 18, 700) +
+        `<rect x="90" y="195" width="160" height="24" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2.2"/>` +
+        lbl(275, 212, 'B', '#0D7A56', 18, 700) +
+        lbl(280, 295, 'Poměr A : B (vztah velikosti stejnorodých veličin)', '#1B1A17', 15, 600)
+      )
+    },
+    'Def.V.4': {
+      title_cs: 'Definice V.4 · Archimedův axiom',
+      svg: wrap(
+        `<rect x="75" y="120" width="46" height="22" rx="3" fill="rgba(13,122,86,0.24)" stroke="#0D7A56" stroke-width="2.2"/>` +
+        lbl(145, 136, 'a (malá)', '#0D7A56', 14, 700) +
+        `<rect x="75" y="185" width="290" height="22" rx="3" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        lbl(390, 201, 'B', '#1B4F8C', 16, 700) +
+        `<rect x="75" y="250" width="322" height="22" rx="3" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2.4"/>` +
+        lbl(435, 266, '7·a > B', '#B06A12', 16, 700) +
+        lbl(280, 330, 'Existuje přirozené n takové, že n·a > B', '#1B1A17', 15, 600)
+      )
+    },
+    'Def.V.5': {
+      title_cs: 'Definice V.5 · Eudoxovo kritérium stejného poměru',
+      svg: wrap(
+        `<rect x="70" y="95" width="150" height="20" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(245, 110, 'm·A', '#1B4F8C', 14, 700) +
+        `<rect x="70" y="130" width="120" height="20" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(215, 145, 'n·B', '#0D7A56', 14, 700) +
+        `<rect x="70" y="205" width="225" height="20" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(320, 220, 'm·C', '#1B4F8C', 14, 700) +
+        `<rect x="70" y="240" width="180" height="20" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(275, 255, 'n·D', '#0D7A56', 14, 700) +
+        lbl(280, 325, '∀m,n ∈ ℕ :  m·A ⋚ n·B  ⇔  m·C ⋚ n·D', '#B06A12', 16, 700) +
+        lbl(280, 355, '⇒  A : B = C : D', '#1B4F8C', 16, 700)
+      )
+    },
+    'Def.V.6': {
+      title_cs: 'Definice V.6 · Úměrné veličiny (úměra)',
+      svg: wrap(
+        `<rect x="80" y="130" width="140" height="22" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(150, 120, 'A', '#1B4F8C', 15, 700) +
+        `<rect x="80" y="170" width="90" height="22" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(125, 212, 'B', '#0D7A56', 15, 700) +
+        lbl(265, 165, '=', '#B06A12', 26, 700) +
+        `<rect x="310" y="130" width="210" height="22" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(415, 120, 'C', '#1B4F8C', 15, 700) +
+        `<rect x="310" y="170" width="135" height="22" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(377, 212, 'D', '#0D7A56', 15, 700) +
+        lbl(280, 300, 'A : B = C : D  (úměrné veličiny)', '#1B1A17', 16, 700)
+      )
+    },
+    'Def.V.7': {
+      title_cs: 'Definice V.7 · Větší poměr',
+      svg: wrap(
+        `<rect x="75" y="105" width="215" height="22" rx="3" fill="rgba(176,106,18,0.24)" stroke="#B06A12" stroke-width="2.2"/>` + lbl(320, 121, 'm·A > n·B', '#B06A12', 14, 700) +
+        `<rect x="75" y="140" width="180" height="22" rx="3" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(280, 156, 'n·B', '#1B4F8C', 14, 700) +
+        `<rect x="75" y="215" width="165" height="22" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(275, 231, 'm·C ≤ n·D', '#0D7A56', 14, 700) +
+        `<rect x="75" y="250" width="205" height="22" rx="3" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(305, 266, 'n·D', '#1B4F8C', 14, 700) +
+        lbl(280, 335, '∃m,n : m·A > n·B ∧ m·C ≤ n·D  ⇒  A : B > C : D', '#B06A12', 15, 700)
+      )
+    },
+    'Def.V.8': {
+      title_cs: 'Definice V.8 · Nejmenší úměra (3 členy)',
+      svg: wrap(
+        `<rect x="90" y="110" width="270" height="22" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(385, 126, 'A (9)', '#1B4F8C', 15, 700) +
+        `<rect x="90" y="175" width="180" height="22" rx="3" fill="rgba(176,106,18,0.24)" stroke="#B06A12" stroke-width="2.4"/>` + lbl(295, 191, 'B (6)', '#B06A12', 15, 700) +
+        `<rect x="90" y="240" width="120" height="22" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(235, 256, 'C (4)', '#0D7A56', 15, 700) +
+        lbl(280, 325, 'Spojitá úměra o 3 členech: A : B = B : C', '#1B1A17', 15, 700)
+      )
+    },
+    'Def.V.9': {
+      title_cs: 'Definice V.9 · Dvojnásobný (kvadratický) poměr',
+      svg: wrap(
+        `<rect x="90" y="105" width="320" height="22" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(435, 121, 'A', '#1B4F8C', 15, 700) +
+        `<rect x="90" y="165" width="160" height="22" rx="3" fill="rgba(176,106,18,0.20)" stroke="#B06A12" stroke-width="2"/>` + lbl(275, 181, 'B', '#B06A12', 15, 700) +
+        `<rect x="90" y="225" width="80" height="22" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2"/>` + lbl(195, 241, 'C', '#0D7A56', 15, 700) +
+        lbl(280, 315, 'A : B = B : C  ⇒  A : C = (A : B)² = A² : B²', '#1B4F8C', 16, 700)
+      )
+    },
+    'Def.V.10': {
+      title_cs: 'Definice V.10 · Trojnásobný (kubický) poměr',
+      svg: wrap(
+        `<rect x="85" y="95" width="360" height="20" rx="3" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(465, 110, 'A', '#1B4F8C', 14, 700) +
+        `<rect x="85" y="145" width="180" height="20" rx="3" fill="rgba(27,79,140,0.14)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(285, 160, 'B', '#1B4F8C', 14, 700) +
+        `<rect x="85" y="195" width="90" height="20" rx="3" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2"/>` + lbl(195, 210, 'C', '#0D7A56', 14, 700) +
+        `<rect x="85" y="245" width="45" height="20" rx="3" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2"/>` + lbl(150, 260, 'D', '#B06A12', 14, 700) +
+        lbl(280, 330, 'A : B = B : C = C : D  ⇒  A : D = (A : B)³', '#B06A12', 16, 700)
+      )
+    },
+    'Def.V.11': {
+      title_cs: 'Definice V.11 · Souhlasné (odpovídající) členy',
+      svg: wrap(
+        lbl(150, 175, 'A', '#1B4F8C', 28, 700) + lbl(205, 175, ':', '#4A4338', 24) + lbl(255, 175, 'B', '#0D7A56', 28, 700) +
+        lbl(305, 175, '=', '#4A4338', 24) +
+        lbl(355, 175, 'C', '#1B4F8C', 28, 700) + lbl(405, 175, ':', '#4A4338', 24) + lbl(455, 175, 'D', '#0D7A56', 28, 700) +
+        `<path d="M150,138 Q252,85 355,138" fill="none" stroke="#1B4F8C" stroke-width="2.4"/>` +
+        lbl(252, 98, 'přední členy (antecedenty)', '#1B4F8C', 14, 700) +
+        `<path d="M255,195 Q355,250 455,195" fill="none" stroke="#0D7A56" stroke-width="2.4"/>` +
+        lbl(355, 252, 'zadní členy (konsekventy)', '#0D7A56', 14, 700)
+      )
+    },
+    'Def.V.12': {
+      title_cs: 'Definice V.12 · Střídavý poměr (alternando)',
+      svg: wrap(
+        lbl(280, 140, 'A : B  =  C : D', '#1B4F8C', 24, 700) +
+        lbl(280, 210, '↓  střídavě (alternando)', '#B06A12', 16, 700) +
+        lbl(280, 280, 'A : C  =  B : D', '#0D7A56', 26, 700)
+      )
+    },
+    'Def.V.13': {
+      title_cs: 'Definice V.13 · Obrácený poměr (invertendo)',
+      svg: wrap(
+        lbl(280, 140, 'A : B  =  C : D', '#1B4F8C', 24, 700) +
+        lbl(280, 210, '↓  obráceně (invertendo)', '#B06A12', 16, 700) +
+        lbl(280, 280, 'B : A  =  D : C', '#0D7A56', 26, 700)
+      )
+    },
+    'Def.V.14': {
+      title_cs: 'Definice V.14 · Součtový poměr (componendo)',
+      svg: wrap(
+        `<rect x="90" y="110" width="150" height="22" rx="2" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2"/>` +
+        `<rect x="240" y="110" width="90" height="22" rx="2" fill="rgba(13,122,86,0.22)" stroke="#0D7A56" stroke-width="2"/>` +
+        lbl(165, 100, 'A', '#1B4F8C', 14, 700) + lbl(285, 100, 'B', '#0D7A56', 14, 700) +
+        lbl(280, 210, 'A : B = C : D  ⇒  (A + B) : B = (C + D) : D', '#B06A12', 17, 700) +
+        lbl(280, 255, 'součtový poměr (componendo)', '#4A4338', 14)
+      )
+    },
+    'Def.V.15': {
+      title_cs: 'Definice V.15 · Rozdílový poměr (separando)',
+      svg: wrap(
+        `<rect x="90" y="110" width="150" height="22" rx="2" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2"/>` +
+        `<rect x="240" y="110" width="90" height="22" rx="2" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` +
+        lbl(165, 100, 'A − B', '#B06A12', 14, 700) + lbl(285, 100, 'B', '#1B4F8C', 14, 700) +
+        lbl(280, 210, 'A : B = C : D  ⇒  (A − B) : B = (C − D) : D', '#0D7A56', 17, 700) +
+        lbl(280, 255, 'rozdílový poměr (separando)', '#4A4338', 14)
+      )
+    },
+    'Def.V.16': {
+      title_cs: 'Definice V.16 · Zvratný poměr (convertendo)',
+      svg: wrap(
+        `<rect x="90" y="110" width="240" height="22" rx="2" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>` +
+        `<rect x="90" y="148" width="150" height="22" rx="2" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2"/>` +
+        lbl(350, 126, 'A', '#1B4F8C', 15, 700) + lbl(275, 164, 'A − B', '#B06A12', 15, 700) +
+        lbl(280, 240, 'A : B = C : D  ⇒  A : (A − B) = C : (C − D)', '#0D7A56', 17, 700) +
+        lbl(280, 280, 'zvratný poměr (convertendo)', '#4A4338', 14)
+      )
+    },
+    'Def.V.17': {
+      title_cs: 'Definice V.17 · Stejnořadný poměr (ex aequali)',
+      svg: wrap(
+        lbl(280, 120, 'A : B = D : E   a   B : C = E : F', '#1B4F8C', 19, 700) +
+        lbl(280, 195, '↓  vynechání středních členů (ex aequali)', '#B06A12', 15, 700) +
+        lbl(280, 265, 'A : C  =  D : F', '#0D7A56', 25, 700)
+      )
+    },
+    'Def.V.18': {
+      title_cs: 'Definice V.18 · Překřížená (nestejnořadná) úměra',
+      svg: wrap(
+        lbl(280, 120, 'A : B = E : F   a   B : C = D : E', '#1B4F8C', 19, 700) +
+        lbl(280, 195, '↓  překřížená úměra (V.21, V.23)', '#B06A12', 15, 700) +
+        lbl(280, 265, 'A : C  =  D : F', '#0D7A56', 25, 700)
+      )
+    },
   };
 }

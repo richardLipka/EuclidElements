@@ -34,7 +34,7 @@ const ROMAN = /^(?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV|XVI|XVII|XV
 
 let grandLinked = 0, grandTotal = 0, grandTools = 0, grandSteps = 0, grandEmptyFocus = 0;
 
-for (const bkNum of ['1', '2', '3', '4']) {
+for (const bkNum of Object.keys(win.EUCLID_BUNDLE.books).sort((a, b) => Number(a) - Number(b))) {
   const bk = win.EUCLID_BUNDLE.books[bkNum];
   let totalToks = 0, linkedToks = 0, unlinkedExamples = new Map();
   let stepsWithTools = 0, constrProofSteps = 0, emptyFocusSteps = 0;

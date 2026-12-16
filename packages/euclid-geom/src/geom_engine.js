@@ -257,7 +257,18 @@
   registerShape('seg', {
     labelCs: 'Úsečka / přímka',
     labelEn: 'Line / segment',
-    re: /(?:\blines?|\bsides?|\bbases?|\bchords?|\btangents?|\bsecants?|\bdiameters?|\bradi(?:us|i)|\bperpendiculars?|\bmagnitudes?|\bpřímk[^\s,.;:()]*|\bpolopřímk[^\s,.;:()]*|\búsečk[^\s,.;:()]*|\btětiv[^\s,.;:()]*|\btečn[^\s,.;:()]*|\bsečn[^\s,.;:()]*|\bprůměr[^\s,.;:()]*|\bkolmic[^\s,.;:()]*|\bstran[^\s,.;:()]*|\bzákladn[^\s,.;:()]*|\bspojnic[^\s,.;:()]*|\bramen[^\s,.;:()]*|\bpoloměr[^\s,.;:()]*|\búhlopříčk[^\s,.;:()]*|\bpřepon[^\s,.;:()]*|\bodvěsn[^\s,.;:()]*|\bveličin[^\s,.;:()]*|εὐθεῖ[^\s,.;:()]*|εὐθεί[^\s,.;:()]*|διάμετρ[^\s,.;:()]*|diametr[^\s,.;:()]*|πλευρ[^\s,.;:()]*|βάσι[^\s,.;:()]*|μεγέθ[^\s,.;:()]*)/gi
+    re: /(?:\blines?|\bsides?|\bbases?|\bchords?|\btangents?|\bsecants?|\bdiameters?|\bradi(?:us|i)|\bperpendiculars?|\bmagnitudes?|\bmultiples?|\bequimultiples?|\bparts?|\bremainders?|\bpřímk[^\s,.;:()]*|\bpolopřímk[^\s,.;:()]*|\búsečk[^\s,.;:()]*|\btětiv[^\s,.;:()]*|\btečn[^\s,.;:()]*|\bsečn[^\s,.;:()]*|\bprůměr[^\s,.;:()]*|\bkolmic[^\s,.;:()]*|\bstran[^\s,.;:()]*|\bzákladn[^\s,.;:()]*|\bspojnic[^\s,.;:()]*|\bramen[^\s,.;:()]*|\bpoloměr[^\s,.;:()]*|\búhlopříčk[^\s,.;:()]*|\bpřepon[^\s,.;:()]*|\bodvěsn[^\s,.;:()]*|\bveličin[^\s,.;:()]*|\bnásobk[^\s,.;:()]*|\bnásobek|\bčást[^\s,.;:()]*|\bdíl[^\s,.;:()]*|\bzbyt[^\s,.;:()]*|εὐθεῖ[^\s,.;:()]*|εὐθεί[^\s,.;:()]*|διάμετρ[^\s,.;:()]*|diametr[^\s,.;:()]*|πλευρ[^\s,.;:()]*|βάσι[^\s,.;:()]*|μέγεθ[^\s,.;:()]*|μεγέθ[^\s,.;:()]*|πολλαπλάσι[^\s,.;:()]*|μέρος|μερ[ῶω][^\s,.;:()]*|λοιπ[^\s,.;:()]*)/gi
+  });
+  // Book V: General magnitudes, multiples & ratios (Eudoxus' Theory of Proportions)
+  registerShape('magnitude', {
+    labelCs: 'Veličina / násobek',
+    labelEn: 'Magnitude / multiple',
+    re: /(?:\bmagnitudes?|\bmultiples?|\bequimultiples?|\bparts?|\bremainders?|\bveličin[^\s,.;:()]*|\bnásobk[^\s,.;:()]*|\bnásobek|\bdíl[^\s,.;:()]*|\bzbyt[^\s,.;:()]*|μέγεθ[^\s,.;:()]*|μεγέθ[^\s,.;:()]*|πολλαπλάσι[^\s,.;:()]*|ἰσάκις|μέρος|λοιπ[^\s,.;:()]*)/gi
+  });
+  registerShape('ratio', {
+    labelCs: 'Poměr / úměra',
+    labelEn: 'Ratio / proportion',
+    re: /(?:\bratios?|\bproportions?|\bproportionals?|\bantecedents?|\bconsequents?|\bpoměr[^\s,.;:()]*|\búměr[^\s,.;:()]*|λόγο[^\s,.;:()]*|λόγω[^\s,.;:()]*|ἀνάλογ[^\s,.;:()]*)/gi
   });
   // Ready for Books XI–XIII solids
   registerShape('solid', {
@@ -506,6 +517,64 @@
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="2" y1="16" x2="18" y2="16" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="16" x2="15" y2="6" stroke="currentColor" stroke-width="1.5"/></svg>'
   });
 
+  // Tier 2/3: Book V Theory of Proportions Tools (Eudoxus)
+  registerTool('equimultiple', {
+    tier: 2, ref: 'Def.V.5',
+    nameCs: 'Stejné násobky', nameEn: 'Equimultiples',
+    descCs: 'Vytvoření násobků m·A, m·B, n·C, n·D (Def. V.5)', descEn: 'Take equimultiples m·A, m·B, n·C, n·D',
+    builtFrom: ['transferSeg'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="6" x2="10" y2="6" stroke="currentColor" stroke-width="1.8"/><line x1="2" y1="13" x2="18" y2="13" stroke="currentColor" stroke-width="1.8"/><line x1="10" y1="10.5" x2="10" y2="15.5" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('ratioDef5', {
+    tier: 3, ref: 'Def.V.5',
+    nameCs: 'Eudoxovo kritérium', nameEn: "Eudoxus' criterion",
+    descCs: 'Stejný poměr: m·A ⋚ n·B ⇔ m·C ⋚ n·D (Def. V.5)', descEn: 'Same ratio: m·A ⋚ n·B ⇔ m·C ⋚ n·D',
+    builtFrom: ['equimultiple'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="5" cy="7" r="1.5" fill="currentColor"/><circle cx="5" cy="13" r="1.5" fill="currentColor"/><line x1="8" y1="8.5" x2="12" y2="8.5" stroke="currentColor" stroke-width="1.6"/><line x1="8" y1="11.5" x2="12" y2="11.5" stroke="currentColor" stroke-width="1.6"/><circle cx="15" cy="7" r="1.5" fill="currentColor"/><circle cx="15" cy="13" r="1.5" fill="currentColor"/></svg>'
+  });
+  registerTool('ratioDef7', {
+    tier: 3, ref: 'Def.V.7',
+    nameCs: 'Větší poměr', nameEn: 'Greater ratio',
+    descCs: 'A:B > C:D ⇔ ∃m,n: m·A > n·B ∧ m·C ≤ n·D (Def. V.7)', descEn: 'Greater ratio witness (Def. V.7)',
+    builtFrom: ['equimultiple'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polyline points="5,5 15,10 5,15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+  });
+  registerTool('ratioTrans', {
+    tier: 3, ref: 'V.11',
+    nameCs: 'Tranzitivita poměrů', nameEn: 'Ratio transitivity',
+    descCs: 'Poměry rovné témuž jsou si rovny (V.11)', descEn: 'Ratios same with the same are same (V.11)',
+    builtFrom: ['ratioDef5'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="7" x2="17" y2="7" stroke="currentColor" stroke-width="1.6"/><line x1="3" y1="13" x2="17" y2="13" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('alternando', {
+    tier: 3, ref: 'V.16',
+    nameCs: 'Střídavá úměra', nameEn: 'Alternando',
+    descCs: 'A:B = C:D ⇒ A:C = B:D (V.16)', descEn: 'A:B = C:D ⇒ A:C = B:D (V.16)',
+    builtFrom: ['ratioDef5'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M4,6 L16,14 M16,6 L4,14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>'
+  });
+  registerTool('separando', {
+    tier: 3, ref: 'V.17',
+    nameCs: 'Rozdílová úměra', nameEn: 'Separando',
+    descCs: '(A+B):B = (C+D):D ⇒ A:B = C:D (V.17)', descEn: '(A+B):B = (C+D):D ⇒ A:B = C:D (V.17)',
+    builtFrom: ['ratioDef5'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.8"/><line x1="11" y1="5" x2="11" y2="15" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('componendo', {
+    tier: 3, ref: 'V.18',
+    nameCs: 'Součtová úměra', nameEn: 'Componendo',
+    descCs: 'A:B = C:D ⇒ (A+B):B = (C+D):D (V.18)', descEn: 'A:B = C:D ⇒ (A+B):B = (C+D):D (V.18)',
+    builtFrom: ['separando'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.8"/><line x1="10" y1="5" x2="10" y2="15" stroke="currentColor" stroke-width="1.8"/></svg>'
+  });
+  registerTool('exAequali', {
+    tier: 3, ref: 'V.22',
+    nameCs: 'Poměr krajních členů', nameEn: 'Ex aequali',
+    descCs: 'A:B = D:E, B:C = E:F ⇒ A:C = D:F (V.22–23)', descEn: 'Chain ratios ex aequali (V.22–23)',
+    builtFrom: ['ratioDef5'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M3,14 Q10,3 17,14" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="3" cy="14" r="1.8" fill="currentColor"/><circle cx="17" cy="14" r="1.8" fill="currentColor"/></svg>'
+  });
+
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
     'I.Post.1': 'ruler', 'I.Post.2': 'ruler', 'Post.1': 'ruler', 'Post.2': 'ruler',
@@ -518,7 +587,15 @@
     'I.46': 'squareOn', 'I.47': 'pythagoras',
     'II.11': 'goldenCut', 'III.1': 'findCenter', 'III.16': 'tangentAt',
     'III.17': 'tangentFrom', 'III.30': 'bisectArc', 'III.31': 'thales', 'III.32': 'altSegment',
-    'IV.1': 'fitChord', 'IV.5': 'circumcircle', 'IV.10': 'goldenTri', 'IV.11': 'pentagon'
+    'IV.1': 'fitChord', 'IV.5': 'circumcircle', 'IV.10': 'goldenTri', 'IV.11': 'pentagon',
+    'Def.V.5': 'ratioDef5', 'V.Def.5': 'ratioDef5', 'Def.V.7': 'ratioDef7', 'V.Def.7': 'ratioDef7',
+    'V.1': 'equimultiple', 'V.2': 'equimultiple', 'V.3': 'equimultiple', 'V.4': 'ratioDef5',
+    'V.5': 'equimultiple', 'V.6': 'equimultiple', 'V.7': 'ratioDef5', 'V.8': 'ratioDef7',
+    'V.9': 'ratioDef5', 'V.10': 'ratioDef7', 'V.11': 'ratioTrans', 'V.12': 'ratioDef5',
+    'V.13': 'ratioDef7', 'V.14': 'ratioDef5', 'V.15': 'equimultiple',
+    'V.16': 'alternando', 'V.17': 'separando', 'V.18': 'componendo', 'V.19': 'separando',
+    'V.20': 'exAequali', 'V.21': 'exAequali', 'V.22': 'exAequali', 'V.23': 'exAequali',
+    'V.24': 'componendo', 'V.25': 'separando'
   };
 
   function inferStepTools(prop, scene, curStep) {
@@ -537,7 +614,7 @@
     // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:IV|III|II|I)\.\s*\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*V\.?\s*\d{1,2}|V\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');
@@ -551,6 +628,9 @@
         if (/\b(?:parallel|rovnoběžk|rovnoběžn)\b/.test(low) && /\b(?:draw|veďme|sestroj)\b/.test(low)) addTool('parallel');
         if (/\b(?:bisect|rozpůl)\b/.test(low)) addTool(/\b(?:angle|úhl|úhel)\b/.test(low) ? 'bisectAngle' : 'bisectSeg');
         if (/\b(?:perpendicular|at right angles|kolmic)\b/.test(low) && /\b(?:draw|vztyč|spusť|veď)\b/.test(low)) addTool(/\b(?:drop|spusť)\b/.test(low) ? 'perpDrop' : 'perpAt');
+        if (/\b(?:equimultiple|násobk|stejn\w*\s+násob|multipl)\b/.test(low)) addTool('equimultiple');
+        if (/\b(?:same ratio|stejný poměr|úměrn|eudox)\b/.test(low)) addTool('ratioDef5');
+        if (/\b(?:greater ratio|větší poměr)\b/.test(low)) addTool('ratioDef7');
       }
     }
 

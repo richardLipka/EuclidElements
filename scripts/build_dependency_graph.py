@@ -43,12 +43,13 @@ def extract_citations(text: str, valid_ids: set, self_id: str):
         if cid in valid_ids:
             refs.add(cid)
 
-    # Definitions: [Def. 15], [I. Def. 15], [II. Def. 2], [III. Def. 1]
-    for m in re.finditer(rf"\b(?:({BOOK_ROM_RE})\.\s*)?Def\.?\s*(\d{{1,2}})\b", text, re.I):
-        bk = (m.group(1) or "I").upper()
-        cid = f"{bk}.Def.{int(m.group(2))}"
-        if cid in valid_ids:
-            refs.add(cid)
+    # Definitions: [Def. 15], [I. Def. 15], [II. Def. 2], [Def. III. 1], [Def.V.5]
+    for m in re.finditer(rf"\b(?:({BOOK_ROM_RE})\.\s*)?Def\.?\s*(?:({BOOK_ROM_RE})\.\s*)?(\d{{1,2}})\b", text, re.I):
+        bk = (m.group(1) or m.group(2) or "I").upper()
+        n = int(m.group(3))
+        for cid in (f"{bk}.Def.{n}", f"Def.{bk}.{n}"):
+            if cid in valid_ids:
+                refs.add(cid)
 
     return refs
 

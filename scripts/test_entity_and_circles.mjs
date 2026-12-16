@@ -148,4 +148,14 @@ for (const [id, spec] of Object.entries(B)) {
 }
 assert(staticProps.length === 0, 'Every proposition must have draggable control points! Static: ' + staticProps.join(', '));
 
-console.log(`ALL TESTS PASSED! 115/115 propositions (100%) have movable control points (${givenCircleCount} given-circle props + all given squares/pentagons/segments/triangles)!`);
+// 7. Book V regression: magnitude linking (A:B = C:D -> seg:A) & proportion tools
+const pV16 = findProp('V.16');
+const scV16 = B['V.16'].build(B['V.16'].defaults);
+state.currentScene = scV16;
+const htmlV16 = annotateText('Nechť A : B = C : D; tvrdím, že také A : C = B : D.', 'cs_mod', pV16);
+assert(htmlV16.includes('data-geom="seg:A"') && htmlV16.includes('data-geom="seg:D"'), 'V.16 links single-letter magnitudes A, D -> seg:A, seg:D');
+const toolsV16 = G.inferStepTools(pV16, scV16, 3).map(t => t.id);
+assert(toolsV16.includes('alternando') && toolsV16.includes('ratioDef5'), 'V.16 step 3 infers alternando + ratioDef5, got: ' + toolsV16);
+
+const totalProps = Object.keys(B).length;
+console.log(`ALL TESTS PASSED! ${totalProps}/${totalProps} propositions (100%) have movable control points (${givenCircleCount} given-circle props + all given squares/pentagons/segments/triangles/magnitudes)!`);
