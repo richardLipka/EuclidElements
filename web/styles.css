@@ -425,3 +425,93 @@ footer.app-footer a:hover { text-decoration: underline; }
 .dag-legend { display: flex; flex-wrap: wrap; gap: 12px; padding: 8px 16px; border-top: 1px solid var(--parchment-border); background: var(--parchment-card); font-family: var(--font-ui); font-size: 0.72rem; color: var(--ink-muted); }
 .dag-leg-item { display: inline-flex; align-items: center; gap: 5px; }
 .dag-swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+/* === Side Euclidean Tool Palette (Ruler, Compass & Composite Tools) === */
+.canvas-stage {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+.canvas-stage .canvas-frame {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.tools-rail {
+  flex: 0 0 132px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px 2px;
+  font-size: 11.5px;
+  color: var(--ink);
+}
+.tools-rail:empty {
+  display: none;
+}
+.tools-rail-head {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  padding: 0 4px 2px;
+  border-bottom: 1px solid rgba(139, 115, 85, 0.2);
+}
+.tool-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 5px 7px;
+  border-radius: 6px;
+  background: rgba(253, 251, 244, 0.85);
+  border: 1px solid rgba(139, 115, 85, 0.24);
+  transition: border-color 0.15s, background 0.15s;
+}
+.tool-chip.tier-0 {
+  border-left: 3px solid var(--blue);
+}
+.tool-chip.tier-1 {
+  border-left: 3px solid #0D7A56;
+}
+.tool-chip.tier-2 {
+  border-left: 3px solid #B06A12;
+}
+.tool-chip-top {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.tool-chip-icon {
+  display: inline-flex;
+  color: var(--blue);
+  flex-shrink: 0;
+}
+.tool-chip.tier-1 .tool-chip-icon { color: #0D7A56; }
+.tool-chip.tier-2 .tool-chip-icon { color: #B06A12; }
+.tool-chip-ref {
+  font-size: 10px;
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+.tool-chip-ref:hover { text-decoration: underline; }
+.tool-chip-built {
+  font-size: 9.5px;
+  color: var(--muted);
+  line-height: 1.25;
+}
+.tools-rail-empty {
+  font-size: 10.5px;
+  color: var(--muted);
+  font-style: italic;
+  padding: 4px;
+}
+@media (max-width: 1180px) {
+  .canvas-stage { flex-direction: column; }
+  .tools-rail { flex: none; flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .tools-rail-head { width: 100%; }
+  .tool-chip { min-width: 118px; }
+}

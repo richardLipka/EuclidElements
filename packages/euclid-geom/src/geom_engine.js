@@ -220,10 +220,381 @@
     img.src = url;
   }
 
+  // =========================================================================
+  // 5. Extensible Shape Registry (open for Books V–XIII: ratios, solids, ...)
+  // =========================================================================
+  const SHAPE_REGISTRY = new Map();
+
+  function registerShape(kind, spec) {
+    SHAPE_REGISTRY.set(kind, { kind, ...spec });
+  }
+
+  registerShape('angle', {
+    labelCs: 'Úhel (objekt + ramena)',
+    labelEn: 'Angle (object + arms)',
+    re: /(?:∠|\bangles?|\búhel|\búhl[^\s,.;:()]*|γωνί[^\s,.;:()]*|gōni[^\s,.;:()]*|ὑπὸ|\bhypo\b)/gi
+  });
+  registerShape('circle', {
+    labelCs: 'Kružnice',
+    labelEn: 'Circle',
+    re: /(?:\bcircles?|\bsemicircles?|\bcircumferences?|\bsegments?|\bsectors?|\barcs?|\bkruh[^\s,.;:()]*|\bkružnic[^\s,.;:()]*|\bpůlkružnic[^\s,.;:()]*|\bpolokruž[^\s,.;:()]*|\boblouk[^\s,.;:()]*|\bobl\.|\búseč[^\s,.;:()]*|\bvýseč[^\s,.;:()]*|κύκλ[^\s,.;:()]*|kykl[^\s,.;:()]*|ἡμικύκλ[^\s,.;:()]*|περιφέρ[^\s,.;:()]*|peripher[^\s,.;:()]*|τμῆμ[^\s,.;:()]*|τμήμ[^\s,.;:()]*|tmēm[^\s,.;:()]*|τομ[εέ][^\s,.;:()]*)/gi
+  });
+  registerShape('poly', {
+    labelCs: 'Mnohoúhelník / plocha',
+    labelEn: 'Polygon / area',
+    re: /(?:△|\btriangles?|\bsquares?|\bquadrilaterals?|\bpentagons?|\bhexagons?|\bpolygons?|\bparallelograms?|\brectangles?|\btrapezium|\bgnomons?|\bfigures?|\btrojúhelník[^\s,.;:()]*|\bčtverec|\bčtverc[^\s,.;:]*|\bčtyřúhelník[^\s,.;:]*|\bpětiúhelník[^\s,.;:]*|\bšestiúhelník[^\s,.;:]*|\bpatnáctiúhelník[^\s,.;:]*|\bobdélník[^\s,.;:]*|\bpravoúhelník[^\s,.;:]*|\brovnoběžník[^\s,.;:]*|\bgnóm[^\s,.;:]*|\bsoudélník[^\s,.;:]*|\bdoplněk|\bdoplňk[^\s,.;:]*|\blichoběžník[^\s,.;:]*|\bmnohoúhelník[^\s,.;:]*|\bútvar[^\s,.;:]*|\bobrazec|\bobrazc[^\s,.;:]*|τρίγων[^\s,.;:()]*|τριγών[^\s,.;:()]*|trigōn[^\s,.;:()]*|τετράγων[^\s,.;:()]*|τετραγών[^\s,.;:()]*|tetragōn[^\s,.;:()]*|τετράπλευρ[^\s,.;:()]*|tetrapleur[^\s,.;:()]*|πεντάγων[^\s,.;:()]*|πενταγών[^\s,.;:()]*|pentagōn[^\s,.;:()]*|ἑξάγων[^\s,.;:()]*|ἑξαγών[^\s,.;:()]*|hexagōn[^\s,.;:()]*|πολύγων[^\s,.;:()]*|παραλληλόγραμμ[^\s,.;:()]*|παραλληλογράμμ[^\s,.;:()]*|parallēlogram[^\s,.;:()]*|γνώμ[^\s,.;:()]*|γνωμ[^\s,.;:()]*|gnōm[^\s,.;:()]*|παραπλήρωμ[^\s,.;:()]*)/gi
+  });
+  registerShape('pt', {
+    labelCs: 'Bod',
+    labelEn: 'Point',
+    re: /(?:\bpoints?|\bcentres?|\bcenters?|\bvertices|\bvertex|\bbod[^\s,.;:()]*|\bstřed[^\s,.;:()]*|\bvrchol[^\s,.;:()]*|\bpat[aěuy][^\s,.;:()]*|σημεῖ[^\s,.;:()]*|σημεί[^\s,.;:()]*|sēmei[^\s,.;:()]*|κέντρ[^\s,.;:()]*|kentr[^\s,.;:()]*)/gi
+  });
+  registerShape('seg', {
+    labelCs: 'Úsečka / přímka',
+    labelEn: 'Line / segment',
+    re: /(?:\blines?|\bsides?|\bbases?|\bchords?|\btangents?|\bsecants?|\bdiameters?|\bradi(?:us|i)|\bperpendiculars?|\bmagnitudes?|\bpřímk[^\s,.;:()]*|\bpolopřímk[^\s,.;:()]*|\búsečk[^\s,.;:()]*|\btětiv[^\s,.;:()]*|\btečn[^\s,.;:()]*|\bsečn[^\s,.;:()]*|\bprůměr[^\s,.;:()]*|\bkolmic[^\s,.;:()]*|\bstran[^\s,.;:()]*|\bzákladn[^\s,.;:()]*|\bspojnic[^\s,.;:()]*|\bramen[^\s,.;:()]*|\bpoloměr[^\s,.;:()]*|\búhlopříčk[^\s,.;:()]*|\bpřepon[^\s,.;:()]*|\bodvěsn[^\s,.;:()]*|\bveličin[^\s,.;:()]*|εὐθεῖ[^\s,.;:()]*|εὐθεί[^\s,.;:()]*|διάμετρ[^\s,.;:()]*|diametr[^\s,.;:()]*|πλευρ[^\s,.;:()]*|βάσι[^\s,.;:()]*|μεγέθ[^\s,.;:()]*)/gi
+  });
+  // Ready for Books XI–XIII solids
+  registerShape('solid', {
+    labelCs: 'Těleso',
+    labelEn: 'Solid',
+    re: /(?:\bprisms?|\bpyramids?|\bcylinders?|\bcones?|\bspheres?|\bcubes?|\bhranol[^\s,.;:()]*|\bjehlan[^\s,.;:()]*|\bválc[^\s,.;:()]*|\bkužel[^\s,.;:()]*|\bkoul[^\s,.;:()]*|\bkrychl[^\s,.;:()]*|πρίσμ[^\s,.;:()]*|πυραμίδ[^\s,.;:()]*|κύλινδρ[^\s,.;:()]*|κῶν[^\s,.;:()]*|σφαῖρ[^\s,.;:()]*|κύβ[^\s,.;:()]*)/gi
+  });
+
+  function getShapeRules() {
+    return Array.from(SHAPE_REGISTRY.values());
+  }
+
+  function describeShape(kind, raw, uiLang = 'cs') {
+    const en = uiLang === 'en';
+    if (kind === 'tri') {
+      if (['NOP', 'KLM', 'STU'].includes(raw)) return en ? 'Gnomon (area)' : 'Gnómon / soudélník (plocha)';
+      if (raw === 'P15') return en ? '15-gon' : 'Patnáctiúhelník';
+      if (raw.length === 3) return en ? 'Triangle' : 'Trojúhelník';
+      if (raw.length === 4) return en ? 'Quadrilateral / square' : 'Čtyřúhelník / čtverec';
+      if (raw.length === 5) return en ? 'Pentagon' : 'Pětiúhelník';
+      if (raw.length === 6) return en ? 'Hexagon' : 'Šestiúhelník';
+      if (raw.length > 6) return en ? `${raw.length}-gon` : `${raw.length}-úhelník`;
+    }
+    const entry = SHAPE_REGISTRY.get(kind);
+    return entry ? (en ? entry.labelEn : entry.labelCs) : kind;
+  }
+
+  // =========================================================================
+  // 6. Euclidean Ruler & Compass Tool Hierarchy (Axiomatic -> Composite)
+  // =========================================================================
+  const EUCLID_TOOLS = {};
+  function registerTool(id, spec) {
+    EUCLID_TOOLS[id] = { id, ...spec };
+  }
+
+  // Tier 0: Axiomatic Postulates (Straightedge & Compass)
+  registerTool('ruler', {
+    tier: 0, ref: 'I.Post.1',
+    nameCs: 'Pravítko', nameEn: 'Straightedge',
+    descCs: 'Spojení bodů / prodloužení přímky (Post. 1–2)',
+    descEn: 'Join points / extend line (Post. 1–2)',
+    builtFrom: [],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="17" x2="17" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="4" cy="16" r="1.8" fill="currentColor"/><circle cx="16" cy="4" r="1.8" fill="currentColor"/></svg>'
+  });
+  registerTool('compass', {
+    tier: 0, ref: 'I.Post.3',
+    nameCs: 'Kružítko', nameEn: 'Compass',
+    descCs: 'Kružnice ze středu a poloměru (Post. 3)',
+    descEn: 'Circle from centre & radius (Post. 3)',
+    builtFrom: [],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10" r="1.6" fill="currentColor"/><line x1="10" y1="10" x2="16" y2="6" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2,1.5"/></svg>'
+  });
+
+  // Tier 1: Composite tools built in Book I from Straightedge & Compass
+  registerTool('equilateral', {
+    tier: 1, ref: 'I.1',
+    nameCs: 'Rovnostranný △', nameEn: 'Equilateral △',
+    descCs: 'Dvě kružnice a pravítko', descEn: 'Two circles & straightedge',
+    builtFrom: ['compass', 'ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,3 3,16 17,16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>'
+  });
+  registerTool('transferSeg', {
+    tier: 1, ref: 'I.3',
+    nameCs: 'Přenesení délky', nameEn: 'Transfer length',
+    descCs: 'Odříznutí úsečky dané délky (I.2–I.3)', descEn: 'Cut off equal segment (I.2–I.3)',
+    builtFrom: ['compass', 'ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="13" x2="17" y2="13" stroke="currentColor" stroke-width="1.8"/><path d="M5,7 L12,7" stroke="currentColor" stroke-width="1.6"/><circle cx="5" cy="13" r="1.6" fill="currentColor"/><circle cx="12" cy="13" r="1.6" fill="currentColor"/></svg>'
+  });
+  registerTool('bisectAngle', {
+    tier: 1, ref: 'I.9',
+    nameCs: 'Osa úhlu', nameEn: 'Angle bisector',
+    descCs: 'Rozpůlení daného úhlu', descEn: 'Bisect a given angle',
+    builtFrom: ['compass', 'equilateral', 'ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M16,4 L4,16 L17,16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="4" y1="16" x2="16" y2="10" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.5,1.5"/></svg>'
+  });
+  registerTool('bisectSeg', {
+    tier: 1, ref: 'I.10',
+    nameCs: 'Střed úsečky', nameEn: 'Midpoint',
+    descCs: 'Rozpůlení dané úsečky', descEn: 'Bisect a given segment',
+    builtFrom: ['equilateral', 'bisectAngle'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.8"/><line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2,1.5"/><circle cx="10" cy="10" r="2" fill="currentColor"/></svg>'
+  });
+  registerTool('perpAt', {
+    tier: 1, ref: 'I.11',
+    nameCs: 'Kolmice v bodě', nameEn: 'Perpendicular at pt',
+    descCs: 'Vztyčení kolmice na přímku', descEn: 'Erect perpendicular on line',
+    builtFrom: ['compass', 'equilateral', 'ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="15" x2="17" y2="15" stroke="currentColor" stroke-width="1.7"/><line x1="10" y1="15" x2="10" y2="3" stroke="currentColor" stroke-width="1.7"/><polyline points="10,11 14,11 14,15" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('perpDrop', {
+    tier: 1, ref: 'I.12',
+    nameCs: 'Kolmice z bodu', nameEn: 'Drop perpendicular',
+    descCs: 'Spuštění kolmice na přímku', descEn: 'Drop perpendicular to line',
+    builtFrom: ['compass', 'bisectSeg', 'ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="15" x2="17" y2="15" stroke="currentColor" stroke-width="1.7"/><line x1="10" y1="4" x2="10" y2="15" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="4" r="1.8" fill="currentColor"/><polyline points="10,11 14,11 14,15" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('copyAngle', {
+    tier: 1, ref: 'I.23',
+    nameCs: 'Přenesení úhlu', nameEn: 'Copy angle',
+    descCs: 'Sestrojení shodného úhlu', descEn: 'Construct equal angle',
+    builtFrom: ['compass', 'ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M15,5 L4,15 L17,15" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9,10.5 A6,6 0 0 1 11,15" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('parallel', {
+    tier: 1, ref: 'I.31',
+    nameCs: 'Rovnoběžka', nameEn: 'Parallel line',
+    descCs: 'Přímka rovnoběžná daným bodem', descEn: 'Parallel through a point',
+    builtFrom: ['copyAngle', 'ruler'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="3" y1="7" x2="17" y2="7" stroke="currentColor" stroke-width="1.7"/><line x1="3" y1="13" x2="17" y2="13" stroke="currentColor" stroke-width="1.7"/></svg>'
+  });
+  registerTool('squareOn', {
+    tier: 1, ref: 'I.46',
+    nameCs: 'Čtverec nad úsečkou', nameEn: 'Square on segment',
+    descCs: 'Sestrojení čtverce nad stranou', descEn: 'Describe square on line',
+    builtFrom: ['perpAt', 'transferSeg', 'parallel'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="4" y="4" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+
+  // Tier 2: Higher geometric tools built in Books II–IV
+  registerTool('goldenCut', {
+    tier: 2, ref: 'II.11',
+    nameCs: 'Zlatý řez', nameEn: 'Golden cut',
+    descCs: 'Rozdělení úsečky (AB·BC = AC²)', descEn: 'Extreme & mean ratio',
+    builtFrom: ['squareOn', 'bisectSeg', 'compass'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="1.8"/><circle cx="11.9" cy="10" r="2.2" fill="currentColor"/></svg>'
+  });
+  registerTool('findCenter', {
+    tier: 2, ref: 'III.1',
+    nameCs: 'Střed kružnice', nameEn: 'Circle centre',
+    descCs: 'Nalezení středu dané kružnice', descEn: 'Find centre of circle',
+    builtFrom: ['bisectSeg', 'perpAt'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="2.1" fill="currentColor"/></svg>'
+  });
+  registerTool('tangentAt', {
+    tier: 2, ref: 'III.16',
+    nameCs: 'Tečna v bodě', nameEn: 'Tangent at point',
+    descCs: 'Kolmice na poloměr v bodě dotyku', descEn: 'Perpendicular to radius',
+    builtFrom: ['findCenter', 'perpAt'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="9" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="2" y1="6.5" x2="18" y2="6.5" stroke="currentColor" stroke-width="1.7"/></svg>'
+  });
+  registerTool('tangentFrom', {
+    tier: 2, ref: 'III.17',
+    nameCs: 'Tečna z bodu', nameEn: 'Tangent from pt',
+    descCs: 'Tečna z vnějšího bodu ke kružnici', descEn: 'Tangent from external pt',
+    builtFrom: ['findCenter', 'compass', 'perpAt'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="7" cy="11" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="18" y1="7" x2="5" y2="6.3" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="1.7" fill="currentColor"/></svg>'
+  });
+  registerTool('bisectArc', {
+    tier: 2, ref: 'III.30',
+    nameCs: 'Půlení oblouku', nameEn: 'Bisect arc',
+    descCs: 'Osa tětivy půlí kruhový oblouk', descEn: 'Bisect circumference',
+    builtFrom: ['bisectSeg', 'perpAt'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M3,14 A8,8 0 0 1 17,14" fill="none" stroke="currentColor" stroke-width="1.7"/><line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2,1.5"/></svg>'
+  });
+  registerTool('fitChord', {
+    tier: 2, ref: 'IV.1',
+    nameCs: 'Zapuštění tětivy', nameEn: 'Fit chord',
+    descCs: 'Vložení tětivy dané délky do kruhu', descEn: 'Fit segment into circle',
+    builtFrom: ['ruler', 'transferSeg', 'compass'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="4" y1="7" x2="15" y2="14" stroke="currentColor" stroke-width="1.8"/></svg>'
+  });
+  registerTool('circumcircle', {
+    tier: 2, ref: 'IV.5',
+    nameCs: 'Opsaná kružnice', nameEn: 'Circumcircle',
+    descCs: 'Kružnice opsaná trojúhelníku', descEn: 'Circumscribe circle',
+    builtFrom: ['bisectSeg', 'perpAt', 'compass'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="10,3.2 4.2,13.5 15.8,13.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('goldenTri', {
+    tier: 2, ref: 'IV.10',
+    nameCs: 'Zlatý trojúhelník', nameEn: 'Golden triangle',
+    descCs: 'Trojúhelník 36°–72°–72°', descEn: 'Isosceles 36°–72°–72° △',
+    builtFrom: ['goldenCut', 'fitChord', 'circumcircle'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2.5 5.5,16.5 14.5,16.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('pentagon', {
+    tier: 2, ref: 'IV.11',
+    nameCs: 'Pravidelný 5-úhelník', nameEn: 'Regular pentagon',
+    descCs: 'Vepsání pravidelného pětiúhelníku', descEn: 'Inscribe regular pentagon',
+    builtFrom: ['goldenTri', 'bisectAngle'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,3 17,8 14.5,16 5.5,16 3,8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+
+  // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
+  const REF_TO_TOOL = {
+    'I.Post.1': 'ruler', 'I.Post.2': 'ruler', 'Post.1': 'ruler', 'Post.2': 'ruler',
+    'I.Post.3': 'compass', 'Post.3': 'compass',
+    'I.1': 'equilateral', 'I.2': 'transferSeg', 'I.3': 'transferSeg',
+    'I.9': 'bisectAngle', 'I.10': 'bisectSeg', 'I.11': 'perpAt', 'I.12': 'perpDrop',
+    'I.23': 'copyAngle', 'I.31': 'parallel', 'I.46': 'squareOn',
+    'II.11': 'goldenCut', 'III.1': 'findCenter', 'III.16': 'tangentAt',
+    'III.17': 'tangentFrom', 'III.30': 'bisectArc', 'IV.1': 'fitChord',
+    'IV.5': 'circumcircle', 'IV.10': 'goldenTri', 'IV.11': 'pentagon'
+  };
+
+  function inferStepTools(prop, scene, curStep) {
+    const found = [];
+    const addTool = (tid) => { if (EUCLID_TOOLS[tid] && !found.includes(tid)) found.push(tid); };
+
+    // 1. Explicit tools recorded by Construction engine
+    if (scene && scene.stepTools && Array.isArray(scene.stepTools[curStep])) {
+      scene.stepTools[curStep].forEach(addTool);
+    }
+
+    // 2. Parse cited constructive propositions in current segment (op_label, claim, en, cs_mod)
+    const seg = prop && (prop.segments || []).find(s => s.step === curStep);
+    if (seg) {
+      const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
+      const refRe = /\b((?:IV|III|II|I)\.\d{1,2}|Post\.?\s*[123])\b/g;
+      let m;
+      while ((m = refRe.exec(text)) !== null) {
+        const key = m[1].replace(/\s+/g, '');
+        if (REF_TO_TOOL[key]) addTool(REF_TO_TOOL[key]);
+      }
+    }
+
+    // 3. Infer primitive Straightedge / Compass from geometry elements newly introduced at curStep
+    if (scene && curStep > 0) {
+      const hasNewCircle = (scene.circles || []).some(c => c.step === curStep);
+      const hasNewSeg = (scene.segments || []).some(s => s.step === curStep && !s.id.startsWith('seg:_'));
+      if (hasNewCircle) addTool('compass');
+      if (hasNewSeg && found.length === 0) addTool('ruler');
+      else if (hasNewSeg && !found.includes('ruler')) addTool('ruler');
+    }
+
+    return found.map(id => EUCLID_TOOLS[id]);
+  }
+
+  // =========================================================================
+  // 7. Constructive Ruler-and-Compass Builder (auto-derives control points!)
+  // =========================================================================
+  function createConstruction(freePts = {}) {
+    const pts = {};
+    const points = [];
+    const circles = [];
+    const segments = [];
+    const angles = [];
+    const polygons = [];
+    const stepTools = {};
+    const recordTool = (step, tid) => {
+      if (!stepTools[step]) stepTools[step] = [];
+      if (!stepTools[step].includes(tid)) stepTools[step].push(tid);
+    };
+
+    const api = {
+      pts,
+      freePoint(name, defPos, opts = {}) {
+        const p = freePts[name] ? { x: freePts[name].x, y: freePts[name].y } : { x: defPos.x, y: defPos.y };
+        pts[name] = p;
+        points.push({ id: `pt:${name}`, key: name, ...p, draggable: true, step: opts.step || 1, dx: opts.dx || 0, dy: opts.dy || -12, ...opts });
+        return p;
+      },
+      givenCircle(centerName, radName, defCenter, defRad, opts = {}) {
+        const O = api.freePoint(centerName, defCenter, { step: 1, dx: -12, dy: 14 });
+        const R = api.freePoint(radName, defRad, { step: 1, dx: 12, dy: -8 });
+        const r = Math.max(30, dist(O, R));
+        const label = opts.label || `${centerName}${radName}`;
+        circles.push({ id: `circle:${centerName},${radName}|${label}`, label, cx: O.x, cy: O.y, r, step: 1 });
+        recordTool(1, 'compass');
+        return { O, R, r };
+      },
+      ruler(aName, bName, step = 2, opts = {}) {
+        const a = pts[aName], b = pts[bName];
+        segments.push({ id: opts.id || `seg:${aName}${bName}`, a, b, step, cls: opts.cls });
+        recordTool(step, 'ruler');
+        return { a, b };
+      },
+      compass(cName, throughName, step = 2, opts = {}) {
+        const c = pts[cName], t = pts[throughName];
+        const r = opts.r !== undefined ? opts.r : dist(c, t);
+        const label = opts.label || `${cName}${throughName}`;
+        circles.push({ id: opts.id || `circle:${cName},${throughName}|${label}`, label, cx: c.x, cy: c.y, r, step, cls: opts.cls });
+        recordTool(step, 'compass');
+        return { cx: c.x, cy: c.y, r };
+      },
+      bisectSeg(aName, bName, outName, step = 2, opts = {}) {
+        const a = pts[aName], b = pts[bName];
+        const m = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+        pts[outName] = m;
+        points.push({ id: `pt:${outName}`, key: outName, ...m, step, dx: opts.dx || 8, dy: opts.dy || -10 });
+        recordTool(step, 'bisectSeg');
+        return m;
+      },
+      perpAt(aName, bName, atName, outName, len = 100, step = 2, opts = {}) {
+        const a = pts[aName], b = pts[bName], at = pts[atName];
+        const u = norm(sub(b, a));
+        const perp = { x: -u.y, y: u.x };
+        const p = add(at, scale(perp, len));
+        pts[outName] = p;
+        points.push({ id: `pt:${outName}`, key: outName, ...p, step, dx: opts.dx || 0, dy: opts.dy || -12 });
+        segments.push({ id: `seg:${atName}${outName}`, a: at, b: p, step, cls: opts.cls });
+        recordTool(step, 'perpAt');
+        return p;
+      },
+      perpDrop(fromName, aName, bName, outName, step = 2, opts = {}) {
+        const f = footOfPerp(pts[fromName], pts[aName], pts[bName]);
+        pts[outName] = f;
+        points.push({ id: `pt:${outName}`, key: outName, ...f, step, dx: opts.dx || 0, dy: opts.dy || 14 });
+        segments.push({ id: `seg:${fromName}${outName}`, a: pts[fromName], b: f, step, cls: opts.cls });
+        recordTool(step, 'perpDrop');
+        return f;
+      },
+      bisectAngle(p1Name, vName, p2Name, outName, len = 100, step = 2, opts = {}) {
+        const v = pts[vName];
+        const u1 = norm(sub(pts[p1Name], v)), u2 = norm(sub(pts[p2Name], v));
+        const dir = norm(add(u1, u2));
+        const p = add(v, scale(dir, len));
+        pts[outName] = p;
+        points.push({ id: `pt:${outName}`, key: outName, ...p, step, dx: opts.dx || 8, dy: opts.dy || -8 });
+        segments.push({ id: `seg:${vName}${outName}`, a: v, b: p, step, cls: opts.cls || 'construction' });
+        recordTool(step, 'bisectAngle');
+        return p;
+      },
+      parallel(throughName, refA, refB, outName, len = 120, step = 2, opts = {}) {
+        const t = pts[throughName];
+        const dir = norm(sub(pts[refB], pts[refA]));
+        const p = add(t, scale(dir, len));
+        pts[outName] = p;
+        points.push({ id: `pt:${outName}`, key: outName, ...p, step, dx: opts.dx || 8, dy: opts.dy || -8 });
+        segments.push({ id: `seg:${throughName}${outName}`, a: t, b: p, step, cls: opts.cls });
+        recordTool(step, 'parallel');
+        return p;
+      },
+      addAngle(id, vName, p1Name, p2Name, step = 2, opts = {}) {
+        angles.push({ id, vertex: pts[vName], p1: pts[p1Name], p2: pts[p2Name], r: opts.r || 20, right: !!opts.right, arcs: opts.arcs || 1, step });
+      },
+      addPolygon(id, names, step = 2, opts = {}) {
+        polygons.push({ id, pts: names.map(n => pts[n]), step, ...opts });
+      },
+      toScene(extra = {}) {
+        return { broken: false, warnings: [], points, circles, segments, angles, polygons, stepTools, ...extra };
+      }
+    };
+    return api;
+  }
+
   return {
     dist, sub, add, scale, norm, rot, cross, triArea,
     circleIntersections, equilateralThird, footOfPerp,
     anglePaths, buildSceneFromDSL,
+    SHAPE_REGISTRY, registerShape, getShapeRules, describeShape,
+    EUCLID_TOOLS, registerTool, inferStepTools, createConstruction,
     exportStyledSvg, downloadSvg, downloadPng
   };
 });

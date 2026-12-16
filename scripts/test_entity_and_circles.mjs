@@ -23,7 +23,7 @@ const fakeEl = () => ({
   getBoundingClientRect: () => ({ left: 0, top: 0, width: 560, height: 440 }),
   innerHTML: '', textContent: '', value: '', dataset: {}, options: []
 });
-const win = { location: { hash: '' }, addEventListener() {}, history: { replaceState() {} }, EuclidGeom: {} };
+const win = { location: { hash: '' }, addEventListener() {}, history: { replaceState() {} } };
 const doc = {
   getElementById: () => fakeEl(),
   querySelectorAll: () => [],
@@ -34,7 +34,7 @@ const doc = {
   documentElement: fakeEl()
 };
 
-new Function('window', 'document', geom + '\n' + builders + '\n' + bundle + '\n' + fnBody)(win, doc);
+new Function('window', 'document', geom + '\nwindow.EuclidGeom = globalThis.EuclidGeom || window.EuclidGeom;\n' + builders + '\n' + bundle + '\n' + fnBody).call(win, win, doc);
 const { state, annotateText, applyGivenCircleTransform } = win.__TEST;
 const B = win.EUCLID_BUILDERS;
 const books = win.EUCLID_BUNDLE.books;
@@ -92,4 +92,33 @@ for (const bkNum of ['3', '4']) {
   }
 }
 
-console.log(`ALL ENTITY-LINKING & GIVEN-CIRCLE TESTS PASSED! (${givenCircleCount} given-circle propositions verified, incl. III.35, IV.1, IV.6, IV.14, IV.15)`);
+// 5. Test extensible Shape Registry, Ruler-Compass Construction Engine, and Step Tool Inference
+const G = win.EuclidGeom;
+assert(G.getShapeRules().length >= 6, 'SHAPE_REGISTRY should have 6+ built-in shapes');
+G.registerShape('ratio', { labelCs: 'Poměr', labelEn: 'Ratio', re: /\bpoměr|\bratio/gi });
+assert(G.getShapeRules().some(r => r.kind === 'ratio'), 'registerShape should extend registry dynamically');
+
+const con = G.createConstruction({});
+con.freePoint('A', { x: 150, y: 250 });
+con.freePoint('B', { x: 350, y: 250 });
+con.ruler('A', 'B', 1);
+con.bisectSeg('A', 'B', 'M', 2);
+con.perpAt('A', 'B', 'M', 'C', -120, 2);
+con.parallel('C', 'A', 'B', 'D', 150, 3);
+const cScene = con.toScene();
+assert(cScene.points.filter(p => p.draggable).length === 2, 'freePoint auto-derives 2 control points');
+assert(cScene.stepTools[2].includes('bisectSeg') && cScene.stepTools[2].includes('perpAt'), 'stepTools tracks bisectSeg + perpAt');
+assert(cScene.stepTools[3].includes('parallel'), 'stepTools tracks parallel');
+
+// Test automatic tool inference on IV.6 (circle + perpendicular diameters) and IV.11 (golden triangle + angle bisector)
+const pIV6 = findProp('IV.6');
+const scIV6 = B['IV.6'].build(B['IV.6'].defaults);
+const toolsIV6 = G.inferStepTools(pIV6, scIV6, 2).map(t => t.id);
+assert(toolsIV6.includes('findCenter') && toolsIV6.includes('perpAt'), 'IV.6 step 2 should infer findCenter + perpAt, got: ' + toolsIV6);
+
+const pIV11 = findProp('IV.11');
+const scIV11 = B['IV.11'].build(B['IV.11'].defaults);
+const toolsIV11 = G.inferStepTools(pIV11, scIV11, 2).map(t => t.id);
+assert(toolsIV11.includes('goldenTri') && toolsIV11.includes('bisectAngle'), 'IV.11 step 2 should infer goldenTri + bisectAngle, got: ' + toolsIV11);
+
+console.log(`ALL ENTITY-LINKING, GIVEN-CIRCLE & EUCLIDEAN-TOOLS TESTS PASSED! (${givenCircleCount} given-circle props, open SHAPE_REGISTRY, createConstruction & inferStepTools verified)`);

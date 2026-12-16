@@ -487,14 +487,8 @@
     };
     const findDynSeg = (lat) => (lat.length === 2 && lat[0] !== lat[1] && ptSet.has(lat[0]) && ptSet.has(lat[1])) ? 'seg:' + lat : null;
 
-    // Phase 2: Distance-weighted multilingual shape-context detector (CS / CS-MOD / EN / GRC / GRC-LAT)
-    const SHAPE_RULES = [
-      { kind: 'angle', re: /(?:∠|\bangles?|\búhel|\búhl[^\s,.;:()]*|γωνί[^\s,.;:()]*|gōni[^\s,.;:()]*|ὑπὸ|\bhypo\b)/gi },
-      { kind: 'circle', re: /(?:\bcircles?|\bsemicircles?|\bcircumferences?|\bsegments?|\bsectors?|\barcs?|\bkruh[^\s,.;:()]*|\bkružnic[^\s,.;:()]*|\bpůlkružnic[^\s,.;:()]*|\bpolokruž[^\s,.;:()]*|\boblouk[^\s,.;:()]*|\bobl\.|\búseč[^\s,.;:()]*|\bvýseč[^\s,.;:()]*|κύκλ[^\s,.;:()]*|kykl[^\s,.;:()]*|ἡμικύκλ[^\s,.;:()]*|περιφέρ[^\s,.;:()]*|peripher[^\s,.;:()]*|τμῆμ[^\s,.;:()]*|τμήμ[^\s,.;:()]*|tmēm[^\s,.;:()]*|τομ[εέ][^\s,.;:()]*)/gi },
-      { kind: 'poly', re: /(?:△|\btriangles?|\bsquares?|\bquadrilaterals?|\bpentagons?|\bhexagons?|\bparallelograms?|\brectangles?|\btrapezium|\bgnomons?|\bfigures?|\btrojúhelník[^\s,.;:()]*|\bčtverec|\bčtverc[^\s,.;:()]*|\bčtyřúhelník[^\s,.;:()]*|\bpětiúhelník[^\s,.;:()]*|\bšestiúhelník[^\s,.;:()]*|\bpatnáctiúhelník[^\s,.;:()]*|\bobdélník[^\s,.;:()]*|\bpravoúhelník[^\s,.;:()]*|\brovnoběžník[^\s,.;:()]*|\bgnóm[^\s,.;:()]*|\bsoudélník[^\s,.;:()]*|\bdoplněk|\bdoplňk[^\s,.;:()]*|\blichoběžník[^\s,.;:()]*|\bmnohoúhelník[^\s,.;:()]*|\bútvar[^\s,.;:()]*|\bobrazec|\bobrazc[^\s,.;:()]*|τρίγων[^\s,.;:()]*|τριγών[^\s,.;:()]*|trigōn[^\s,.;:()]*|τετράγων[^\s,.;:()]*|τετραγών[^\s,.;:()]*|tetragōn[^\s,.;:()]*|τετράπλευρ[^\s,.;:()]*|tetrapleur[^\s,.;:()]*|πεντάγων[^\s,.;:()]*|πενταγών[^\s,.;:()]*|pentagōn[^\s,.;:()]*|ἑξάγων[^\s,.;:()]*|ἑξαγών[^\s,.;:()]*|hexagōn[^\s,.;:()]*|παραλληλόγραμμ[^\s,.;:()]*|παραλληλογράμμ[^\s,.;:()]*|parallēlogram[^\s,.;:()]*|γνώμ[^\s,.;:()]*|γνωμ[^\s,.;:()]*|gnōm[^\s,.;:()]*|παραπλήρωμ[^\s,.;:()]*)/gi },
-      { kind: 'pt', re: /(?:\bpoints?|\bcentres?|\bcenters?|\bvertices|\bvertex|\bbod[^\s,.;:()]*|\bstřed[^\s,.;:()]*|\bvrchol[^\s,.;:()]*|\bpat[aěuy][^\s,.;:()]*|σημεῖ[^\s,.;:()]*|σημεί[^\s,.;:()]*|sēmei[^\s,.;:()]*|κέντρ[^\s,.;:()]*|kentr[^\s,.;:()]*)/gi },
-      { kind: 'seg', re: /(?:\blines?|\bsides?|\bbases?|\bchords?|\btangents?|\bsecants?|\bdiameters?|\bradi(?:us|i)|\bperpendiculars?|\bpřímk[^\s,.;:()]*|\bpolopřímk[^\s,.;:()]*|\búsečk[^\s,.;:()]*|\btětiv[^\s,.;:()]*|\btečn[^\s,.;:()]*|\bsečn[^\s,.;:()]*|\bprůměr[^\s,.;:()]*|\bkolmic[^\s,.;:()]*|\bstran[^\s,.;:()]*|\bzákladn[^\s,.;:()]*|\bspojnic[^\s,.;:()]*|\bramen[^\s,.;:()]*|\bpoloměr[^\s,.;:()]*|\búhlopříčk[^\s,.;:()]*|\bpřepon[^\s,.;:()]*|\bodvěsn[^\s,.;:()]*|εὐθεῖ[^\s,.;:()]*|εὐθεί[^\s,.;:()]*|διάμετρ[^\s,.;:()]*|diametr[^\s,.;:()]*|πλευρ[^\s,.;:()]*|βάσι[^\s,.;:()]*)/gi }
-    ];
+    // Phase 2: Distance-weighted multilingual shape-context detector (uses open EuclidGeom.SHAPE_REGISTRY)
+    const SHAPE_RULES = GEOM.getShapeRules ? GEOM.getShapeRules() : [];
 
     function detectContext(beforeStr, afterStr) {
       // Stop at sentence/clause boundaries (. ; · :) so we only inspect the local phrase
@@ -577,16 +571,7 @@
     const [kind, rest] = id.split(':');
     const raw = rest.split('|')[1] || rest;
     const grc = latToGrc(raw, prop);
-    const gk = T().geomKind;
-    let label = gk[kind] || kind;
-    if (kind === 'tri') {
-      if (['NOP', 'KLM', 'STU'].includes(raw)) label = gk.gnomon;
-      else if (raw.length === 3) label = gk.tri;
-      else if (raw.length === 5) label = state.uiLang === 'en' ? 'Pentagon' : 'Pětiúhelník';
-      else if (raw.length === 6) label = state.uiLang === 'en' ? 'Hexagon' : 'Šestiúhelník';
-      else if (raw === 'P15') label = state.uiLang === 'en' ? '15-gon' : 'Patnáctiúhelník';
-      else label = gk.poly;
-    }
+    const label = GEOM.describeShape ? GEOM.describeShape(kind, raw, state.uiLang) : (T().geomKind[kind] || kind);
     return `<strong>${label} ${raw}</strong> &nbsp;·&nbsp; GRC: <span style="font-family:var(--font-grc)">${grc}</span>`;
   }
 
@@ -761,6 +746,7 @@
     document.getElementById('step-timeline').innerHTML = '';
     document.getElementById('area-legend').classList.remove('visible');
     document.getElementById('live-metrics').classList.remove('visible');
+    const rail0 = document.getElementById('step-tools-rail'); if (rail0) rail0.innerHTML = '';
     document.getElementById('step-controls-left').style.display = 'none';
     document.getElementById('btn-areas').style.display = 'none';
     document.getElementById('btn-reset').style.display = 'none';
@@ -869,6 +855,37 @@
       dot.title = sObj ? `${T().stepFull(sIdx, maxS)}: ${sObj.op_label || T().parts[sObj.part] || sObj.part}` : `${sIdx}`;
       dot.onclick = () => { stopPlayback(); state.step = sIdx; renderAll(); scrollToActiveSegment(); };
       timeline.appendChild(dot);
+    }
+
+    const railEl = document.getElementById('step-tools-rail');
+    if (railEl) {
+      const tools = (GEOM.inferStepTools ? GEOM.inferStepTools(prop, scene, curStep) : []);
+      const isEn = state.uiLang === 'en';
+      if (tools.length) {
+        const head = `<div class="tools-rail-head">${isEn ? 'Step Tools' : 'Nástroje kroku'}</div>`;
+        const chips = tools.map(tl => {
+          const nm = isEn ? tl.nameEn : tl.nameCs;
+          const desc = isEn ? tl.descEn : tl.descCs;
+          const built = (tl.builtFrom || []).map(bid => {
+            const bt = GEOM.EUCLID_TOOLS && GEOM.EUCLID_TOOLS[bid];
+            return bt ? (isEn ? bt.nameEn : bt.nameCs) : bid;
+          }).join(' + ');
+          const isFound = tl.ref && (tl.ref.includes('Post') || tl.ref.includes('Def'));
+          const refAttr = isFound ? `data-found-jump="${tl.ref}"` : `data-prop-jump="${tl.ref}"`;
+          const refHtml = tl.ref ? `<a class="tool-chip-ref" href="#${tl.ref}" ${refAttr}>${tl.ref}</a>` : '';
+          const builtHtml = built ? `<div class="tool-chip-built">← ${built}</div>` : `<div class="tool-chip-built">${isEn ? 'Axiomatic' : 'Základní'}</div>`;
+          return `<div class="tool-chip tier-${tl.tier || 0}" title="${desc}"><div class="tool-chip-top"><span class="tool-chip-icon">${tl.icon || ''}</span><span>${nm}</span></div>${refHtml}${builtHtml}</div>`;
+        }).join('');
+        railEl.innerHTML = head + chips;
+        railEl.querySelectorAll('[data-prop-jump]').forEach(a => {
+          a.onclick = (e) => { e.preventDefault(); jumpToPropById(a.dataset.propJump); };
+        });
+        railEl.querySelectorAll('[data-found-jump]').forEach(a => {
+          a.onclick = (e) => { e.preventDefault(); jumpToFoundation(a.dataset.foundJump); };
+        });
+      } else {
+        railEl.innerHTML = `<div class="tools-rail-head">${isEn ? 'Step Tools' : 'Nástroje kroku'}</div><div class="tools-rail-empty">${isEn ? 'Statement / reasoning' : 'Zadání / úsudek'}</div>`;
+      }
     }
 
     const metricsEl = document.getElementById('live-metrics');
