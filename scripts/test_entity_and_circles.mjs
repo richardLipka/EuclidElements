@@ -121,4 +121,18 @@ const scIV11 = B['IV.11'].build(B['IV.11'].defaults);
 const toolsIV11 = G.inferStepTools(pIV11, scIV11, 2).map(t => t.id);
 assert(toolsIV11.includes('goldenTri') && toolsIV11.includes('bisectAngle'), 'IV.11 step 2 should infer goldenTri + bisectAngle, got: ' + toolsIV11);
 
-console.log(`ALL ENTITY-LINKING, GIVEN-CIRCLE & EUCLIDEAN-TOOLS TESTS PASSED! (${givenCircleCount} given-circle props, open SHAPE_REGISTRY, createConstruction & inferStepTools verified)`);
+// 6. Enforce 100% movable given shapes across ALL 115 propositions (Books I–IV) + parametric constructors
+const sq = G.squareFromEdge({ x: 100, y: 100 }, { x: 200, y: 100 });
+assert(Math.abs(sq.side - 100) < 1e-6 && Math.abs(G.dist(sq.C, sq.D) - 100) < 1e-6, 'squareFromEdge exact');
+const pent = G.regularPolygonFromEdge({ x: 200, y: 300 }, { x: 300, y: 300 }, 5);
+assert(pent.verts.length === 5 && Math.abs(G.dist(pent.verts[0], pent.verts[4]) - 100) < 1e-4, 'regularPolygonFromEdge(5) exact');
+
+const staticProps = [];
+for (const [id, spec] of Object.entries(B)) {
+  const sc = spec.build(spec.defaults || {});
+  applyGivenCircleTransform(id, sc);
+  if (!(sc.points || []).some(p => p.draggable)) staticProps.push(id);
+}
+assert(staticProps.length === 0, 'Every proposition must have draggable control points! Static: ' + staticProps.join(', '));
+
+console.log(`ALL TESTS PASSED! 115/115 propositions (100%) have movable control points (${givenCircleCount} given-circle props + all given squares/pentagons/segments/triangles)!`);

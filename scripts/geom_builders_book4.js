@@ -312,19 +312,25 @@
       },
 
       'IV.8': {
-        defaults: {},
+        defaults: { A: { x: 170, y: 105 }, B: { x: 170, y: 325 } },
         build(f) {
-          const G = { x: 280, y: 215 }, s = 110;
-          const A = { x: G.x - s, y: G.y - s }, D = { x: G.x + s, y: G.y - s };
-          const C = { x: G.x + s, y: G.y + s }, B = { x: G.x - s, y: G.y + s };
-          const E = { x: G.x, y: G.y - s }, K = { x: G.x, y: G.y + s };
-          const F = { x: G.x - s, y: G.y }, H = { x: G.x + s, y: G.y };
+          const A = f.A, B = f.B;
+          const v = sub(B, A);
+          const side = dist(A, B);
+          const broken = side < 30;
+          const p = { x: v.y, y: -v.x }; // perpendicular to the right of A->B
+          const C = add(B, p), D = add(A, p);
+          const mid = (P, Q) => ({ x: (P.x + Q.x) / 2, y: (P.y + Q.y) / 2 });
+          const E = mid(A, D), K = mid(B, C), F = mid(A, B), H = mid(D, C);
+          const G = mid(A, C);
+          const r = side / 2;
           return {
-            broken: false, warnings: [],
-            metrics: `Vepsaná kružnice EFHK do čtverce ABCD: střed G = průsečík středních příček EK, FH, r = ½a = ${s}`,
+            broken,
+            warnings: broken ? ['Porušena podmínka IV.8: body A a B strany čtverce splývají.'] : [],
+            metrics: `Daný čtverec ABCD (řídící strana AB = ${side.toFixed(0)}) ⇒ vepsaná kružnice EFHK má r = ½a = ${r.toFixed(1)}`,
             points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: -10 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: -14, dy: 14 },
+              { id: 'pt:A', key: 'A', ...A, draggable: true, step: 1, dx: -14, dy: -10 },
+              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: -14, dy: 14 },
               { id: 'pt:C', key: 'C', ...C, step: 1, dx: 12, dy: 14 },
               { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: -10 },
               { id: 'pt:E', key: 'E', ...E, step: 2, dx: 0, dy: -12 },
@@ -333,7 +339,7 @@
               { id: 'pt:K', key: 'K', ...K, step: 2, dx: 0, dy: 16 },
               { id: 'pt:G', key: 'G', ...G, step: 2, dx: 10, dy: 14 }
             ],
-            circles: [{ id: 'circle:G,E|EFHK', label: 'EFHK', cx: G.x, cy: G.y, r: s, step: 3 }],
+            circles: [{ id: 'circle:G,E|EFHK', label: 'EFHK', cx: G.x, cy: G.y, r, step: 3 }],
             segments: [
               { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:BC', a: B, b: C, step: 1 },
               { id: 'seg:CD', a: C, b: D, step: 1 }, { id: 'seg:DA', a: D, b: A, step: 1 },
@@ -346,17 +352,23 @@
       },
 
       'IV.9': {
-        defaults: {},
+        defaults: { A: { x: 188, y: 123 }, B: { x: 188, y: 307 } },
         build(f) {
-          const E = { x: 280, y: 215 }, s = 92, r = s * Math.SQRT2;
-          const A = { x: E.x - s, y: E.y - s }, D = { x: E.x + s, y: E.y - s };
-          const C = { x: E.x + s, y: E.y + s }, B = { x: E.x - s, y: E.y + s };
+          const A = f.A, B = f.B;
+          const v = sub(B, A);
+          const side = dist(A, B);
+          const broken = side < 30;
+          const p = { x: v.y, y: -v.x };
+          const C = add(B, p), D = add(A, p);
+          const E = { x: (A.x + C.x) / 2, y: (A.y + C.y) / 2 };
+          const r = dist(E, A);
           return {
-            broken: false, warnings: [],
-            metrics: `Opsaná kružnice kolem čtverce ABCD: střed E = průsečík úhlopříček AC, BD, R = ½a√2 = ${r.toFixed(1)}`,
+            broken,
+            warnings: broken ? ['Porušena podmínka IV.9: body A a B strany čtverce splývají.'] : [],
+            metrics: `Daný čtverec ABCD (řídící strana AB = ${side.toFixed(0)}) ⇒ opsaná kružnice má R = ½a√2 = ${r.toFixed(1)}`,
             points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: -10 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: -14, dy: 14 },
+              { id: 'pt:A', key: 'A', ...A, draggable: true, step: 1, dx: -14, dy: -10 },
+              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: -14, dy: 14 },
               { id: 'pt:C', key: 'C', ...C, step: 1, dx: 12, dy: 14 },
               { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: -10 },
               { id: 'pt:E', key: 'E', ...E, step: 2, dx: 0, dy: -14 }
@@ -377,26 +389,26 @@
       },
 
       'IV.10': {
-        defaults: {},
+        defaults: { A: { x: 255, y: 185 }, B: { x: 390, y: 185 } },
         build(f) {
-          const A = { x: 255, y: 185 }, r = 135;
+          const A = f.A, B = f.B;
+          const r = dist(A, B);
+          const broken = r < 30;
           const phi = (Math.sqrt(5) - 1) / 2;
-          const B = { x: A.x + r, y: A.y };
-          const C = { x: A.x + r * phi, y: A.y };
-          // D on circle(A, r) at distance AC from B -> angle 36° = pi/5
-          const ang = Math.PI / 5;
-          const D = { x: A.x + r * Math.cos(ang), y: A.y + r * Math.sin(ang) };
-          // Circumcircle of ACD
-          const d = 2 * (A.x*(C.y-D.y) + C.x*(D.y-A.y) + D.x*(A.y-C.y));
-          const ux = ((A.x*A.x+A.y*A.y)*(C.y-D.y) + (C.x*C.x+C.y*C.y)*(D.y-A.y) + (D.x*D.x+D.y*D.y)*(A.y-C.y)) / d;
-          const uy = ((A.x*A.x+A.y*A.y)*(D.x-C.x) + (C.x*C.x+C.y*C.y)*(A.x-D.x) + (D.x*D.x+D.y*D.y)*(C.x-A.x)) / d;
+          const u = sub(B, A);
+          const C = add(A, scale(u, phi));
+          const D = add(A, rot(u, Math.PI / 5)); // 36° from AB
+          const det = 2 * (A.x*(C.y-D.y) + C.x*(D.y-A.y) + D.x*(A.y-C.y));
+          const ux = Math.abs(det) < 1 ? A.x : ((A.x*A.x+A.y*A.y)*(C.y-D.y) + (C.x*C.x+C.y*C.y)*(D.y-A.y) + (D.x*D.x+D.y*D.y)*(A.y-C.y)) / det;
+          const uy = Math.abs(det) < 1 ? A.y : ((A.x*A.x+A.y*A.y)*(D.x-C.x) + (C.x*C.x+C.y*C.y)*(A.x-D.x) + (D.x*D.x+D.y*D.y)*(C.x-A.x)) / det;
           const O2 = { x: ux, y: uy }, r2 = dist(O2, A);
           return {
-            broken: false, warnings: [],
-            metrics: 'Zlatý trojúhelník △ABD: ∠A = 36°, ∠B = ∠D = 72° (AB·BC = AC² = BD² podle II.11 & III.37)',
+            broken,
+            warnings: broken ? ['Porušena podmínka IV.10: body A a B dané úsečky splývají.'] : [],
+            metrics: `Zlatý trojúhelník △ABD nad AB (${r.toFixed(0)}): ∠A = 36°, ∠B = ∠D = 72° (|AC| = |BD| = ${(r*phi).toFixed(1)})`,
             points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -16, dy: -8 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: 12, dy: -4 },
+              { id: 'pt:A', key: 'A', ...A, draggable: true, step: 1, dx: -16, dy: -8 },
+              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 12, dy: -4 },
               { id: 'pt:C', key: 'C', ...C, step: 2, dx: 0, dy: -14 },
               { id: 'pt:D', key: 'D', ...D, step: 2, dx: 12, dy: 12 }
             ],
@@ -500,20 +512,30 @@
       },
 
       'IV.13': {
-        defaults: {},
+        defaults: { C: { x: 204, y: 320 }, D: { x: 356, y: 320 } },
         build(f) {
-          const F = { x: 280, y: 215 }, R = 130, r = R * Math.cos(Math.PI / 5);
-          const pt = (k, rad, off) => { const a = -Math.PI / 2 + off + k * 2 * Math.PI / 5; return { x: F.x + rad * Math.cos(a), y: F.y + rad * Math.sin(a) }; };
-          const A = pt(0, R, 0), E = pt(1, R, 0), D = pt(2, R, 0), C = pt(3, R, 0), B = pt(4, R, 0);
-          const H = pt(2, r, Math.PI / 5), G = pt(3, r, Math.PI / 5), K = pt(1, r, Math.PI / 5), L = pt(0, r, Math.PI / 5), M = pt(4, r, Math.PI / 5);
+          const C = f.C, D = f.D;
+          const side = dist(C, D);
+          const broken = side < 25;
+          // Construct regular pentagon C -> D -> E -> A -> B counterclockwise (upwards in SVG)
+          let e = sub(D, C);
+          const turn = -2 * Math.PI / 5;
+          e = rot(e, turn); const E = add(D, e);
+          e = rot(e, turn); const A = add(E, e);
+          e = rot(e, turn); const B = add(A, e);
+          const F = { x: (A.x + B.x + C.x + D.x + E.x) / 5, y: (A.y + B.y + C.y + D.y + E.y) / 5 };
+          const mid = (P, Q) => ({ x: (P.x + Q.x) / 2, y: (P.y + Q.y) / 2 });
+          const G = mid(B, C), H = mid(C, D), K = mid(D, E), L = mid(E, A), M = mid(A, B);
+          const r = dist(F, H);
           return {
-            broken: false, warnings: [],
-            metrics: 'Vepsaná kružnice GHKLM do pravidelného pětiúhelníku ABCDE (střed F = průsečík os úhlů ∠C, ∠D)',
+            broken,
+            warnings: broken ? ['Porušena podmínka IV.13: body C a D strany pětiúhelníku splývají.'] : [],
+            metrics: `Daný pravidelný 5-úhelník ABCDE (řídící strana CD = ${side.toFixed(0)}) ⇒ vepsaná kružnice r = ${r.toFixed(1)}`,
             points: [
               { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: -14 },
               { id: 'pt:B', key: 'B', ...B, step: 1, dx: -16, dy: -4 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 14 },
-              { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: 14 },
+              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: -14, dy: 14 },
+              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 12, dy: 14 },
               { id: 'pt:E', key: 'E', ...E, step: 1, dx: 14, dy: -4 },
               { id: 'pt:F', key: 'F', ...F, step: 2, dx: 0, dy: -14 },
               { id: 'pt:G', key: 'G', ...G, step: 2, dx: -14, dy: 8 },
@@ -539,19 +561,27 @@
       },
 
       'IV.14': {
-        defaults: {},
+        defaults: { C: { x: 204, y: 320 }, D: { x: 356, y: 320 } },
         build(f) {
-          const F = { x: 280, y: 215 }, R = 130;
-          const pt = (k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return { x: F.x + R * Math.cos(a), y: F.y + R * Math.sin(a) }; };
-          const A = pt(0), E = pt(1), D = pt(2), C = pt(3), B = pt(4);
+          const C = f.C, D = f.D;
+          const side = dist(C, D);
+          const broken = side < 25;
+          let e = sub(D, C);
+          const turn = -2 * Math.PI / 5;
+          e = rot(e, turn); const E = add(D, e);
+          e = rot(e, turn); const A = add(E, e);
+          e = rot(e, turn); const B = add(A, e);
+          const F = { x: (A.x + B.x + C.x + D.x + E.x) / 5, y: (A.y + B.y + C.y + D.y + E.y) / 5 };
+          const R = dist(F, A);
           return {
-            broken: false, warnings: [],
-            metrics: 'Opsaná kružnice kolem pravidelného pětiúhelníku ABCDE: FA = FB = FC = FD = FE = R',
+            broken,
+            warnings: broken ? ['Porušena podmínka IV.14: body C a D strany pětiúhelníku splývají.'] : [],
+            metrics: `Daný pravidelný 5-úhelník ABCDE (řídící strana CD = ${side.toFixed(0)}) ⇒ opsaná kružnice R = ${R.toFixed(1)}`,
             points: [
               { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: -14 },
               { id: 'pt:B', key: 'B', ...B, step: 1, dx: -16, dy: -4 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 14 },
-              { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: 14 },
+              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: -14, dy: 14 },
+              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 12, dy: 14 },
               { id: 'pt:E', key: 'E', ...E, step: 1, dx: 14, dy: -4 },
               { id: 'pt:F', key: 'F', ...F, step: 2, dx: 0, dy: -14 }
             ],

@@ -967,24 +967,28 @@
       },
 
       'III.25': {
-        defaults: { B: { x: 280, y: 115 } },
+        defaults: { A: { x: 178, y: 173 }, B: { x: 280, y: 110 }, C: { x: 382, y: 173 } },
         build(f) {
-          const O = { x: 280, y: 225 }, r = 115;
-          const A = { x: O.x - 102, y: O.y - 52 }, C = { x: O.x + 102, y: O.y - 52 };
-          const B = { x: O.x, y: O.y - r };
-          const D = { x: O.x, y: O.y - 52 };
-          const E = O;
+          const A = f.A, B = f.B, C = f.C;
+          const D = { x: (A.x + C.x) / 2, y: (A.y + C.y) / 2 };
+          const det = 2 * (A.x * (B.y - C.y) + B.x * (C.y - A.y) + C.x * (A.y - B.y));
+          const broken = Math.abs(det) < 250;
+          const ux = broken ? 280 : ((A.x*A.x + A.y*A.y)*(B.y - C.y) + (B.x*B.x + B.y*B.y)*(C.y - A.y) + (C.x*C.x + C.y*C.y)*(A.y - B.y)) / det;
+          const uy = broken ? 225 : ((A.x*A.x + A.y*A.y)*(C.x - B.x) + (B.x*B.x + B.y*B.y)*(A.x - C.x) + (C.x*C.x + C.y*C.y)*(B.x - A.x)) / det;
+          const E = { x: ux, y: uy };
+          const r = Math.min(220, dist(E, A));
           return {
-            broken: false, warnings: [],
-            metrics: 'Z kruhové úseče ABC najdeme střed E pomocí osy BD a úhlu ∠BAE = ∠ABD',
+            broken,
+            warnings: broken ? ['Porušena podmínka III.25: body A, B, C leží téměř na jedné přímce — kruhová úseč degeneruje!'] : [],
+            metrics: `Doplněná kružnice ze středu E: |EA| = |EB| = |EC| = r = ${r.toFixed(1)}`,
             points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: -6 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: 0, dy: -14 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: 12, dy: -6 },
+              { id: 'pt:A', key: 'A', ...A, draggable: true, step: 1, dx: -14, dy: -6 },
+              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: -14 },
+              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 12, dy: -6 },
               { id: 'pt:D', key: 'D', ...D, step: 2, dx: 10, dy: -10 },
               { id: 'pt:E', key: 'E', ...E, step: 3, dx: 12, dy: 6 }
             ],
-            circles: [{ id: 'circle:E,A|ABC', label: 'ABC', cx: E.x, cy: E.y, r, step: 3 }],
+            circles: [{ id: 'circle:E,A|ABC', label: 'ABC', cx: E.x, cy: E.y, r, step: 3, broken }],
             segments: [
               { id: 'seg:AC', a: A, b: C, step: 1 },
               { id: 'seg:BD', a: B, b: D, step: 2 },
@@ -1300,24 +1304,35 @@
       },
 
       'III.33': {
-        defaults: { C: { x: 280, y: 110 } },
+        defaults: { A: { x: 185, y: 270 }, B: { x: 375, y: 270 }, G: { x: 280, y: 195 } },
         build(f) {
-          const A = { x: 185, y: 270 }, B = { x: 375, y: 270 };
-          const F = { x: 280, y: 270 };
-          const G = { x: 280, y: 195 };
+          const A = f.A, B = f.B;
+          const ab = dist(A, B);
+          const broken = ab < 30;
+          const F = { x: (A.x + B.x) / 2, y: (A.y + B.y) / 2 };
+          const u = norm(sub(B, A));
+          const perp = { x: u.y, y: -u.x };
+          // Project draggable G onto perpendicular bisector of AB to control inscribed angle smoothly
+          const h = Math.max(-110, Math.min(130, (f.G.x - F.x) * perp.x + (f.G.y - F.y) * perp.y));
+          const G = add(F, scale(perp, h));
           const r = dist(G, A);
-          const E = { x: A.x - 75, y: A.y + 60 };
-          const D = { x: A.x + 120, y: A.y - 95 };
-          const H = { x: G.x, y: G.y - r };
-          const K = { x: G.x + r * Math.cos(-0.6), y: G.y + r * Math.sin(-0.6) };
+          const radA = norm(sub(A, G));
+          const tanDir = { x: -radA.y, y: radA.x };
+          const D = add(A, scale(tanDir, 130));
+          const E = add(A, scale(tanDir, -90));
+          const H = add(G, scale(perp, r));
+          const K = add(G, scale(rot(perp, 0.55), r));
+          const v1 = norm(sub(A, K)), v2 = norm(sub(B, K));
+          const angDeg = Math.acos(Math.max(-1, Math.min(1, v1.x * v2.x + v1.y * v2.y))) * 180 / Math.PI;
           return {
-            broken: false, warnings: [],
-            metrics: 'Úseč AHB nad AB pojme obvodový úhel ∠AKB = daný úhel C (podle III.32)',
+            broken,
+            warnings: broken ? ['Porušena podmínka III.33: body A a B dané úsečky splývají.'] : [],
+            metrics: `Úseč AHB nad AB pojme obvodový úhel ∠AKB = ${angDeg.toFixed(1)}° (táhněte A, B nebo střed G)`,
             points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -16, dy: 8 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: 12, dy: 8 },
+              { id: 'pt:A', key: 'A', ...A, draggable: true, step: 1, dx: -16, dy: 8 },
+              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 12, dy: 8 },
               { id: 'pt:F', key: 'F', ...F, step: 2, dx: 0, dy: 18 },
-              { id: 'pt:G', key: 'G', ...G, step: 2, dx: 12, dy: 4 },
+              { id: 'pt:G', key: 'G', ...G, draggable: true, step: 2, dx: 12, dy: 4 },
               { id: 'pt:D', key: 'D', ...D, step: 2, dx: 10, dy: -10 },
               { id: 'pt:E', key: 'E', ...E, step: 2, dx: -14, dy: 10 },
               { id: 'pt:H', key: 'H', ...H, step: 3, dx: 0, dy: -14 },

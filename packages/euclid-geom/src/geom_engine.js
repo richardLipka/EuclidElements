@@ -589,11 +589,65 @@
     return api;
   }
 
+  // =========================================================================
+  // 8. Parametric Given-Shape Constructors (minimal degrees-of-freedom controls)
+  // =========================================================================
+  const SHAPE_CONTROL_SPEC = {
+    pt:            { controls: 1, dof: 2, descCs: '1 řídící bod (x, y)', descEn: '1 control point (x, y)' },
+    seg:           { controls: 2, dof: 4, descCs: '2 koncové body (A, B)', descEn: '2 endpoints (A, B)' },
+    angle:         { controls: 3, dof: 6, descCs: 'vrchol + 2 body na ramenech', descEn: 'vertex + 2 arm points' },
+    tri:           { controls: 3, dof: 6, descCs: '3 vrcholy (A, B, C)', descEn: '3 vertices (A, B, C)' },
+    square:        { controls: 2, dof: 4, descCs: '2 body jedné strany (A, B)', descEn: '2 endpoints of one side (A, B)' },
+    regPoly:       { controls: 2, dof: 4, descCs: '2 sousední vrcholy jedné strany (A, B)', descEn: '2 adjacent vertices of one side (A, B)' },
+    parallelogram: { controls: 3, dof: 6, descCs: '3 vrcholy (A, B, D)', descEn: '3 vertices (A, B, D)' },
+    circle:        { controls: 2, dof: 4, descCs: 'střed O + poloměrový bod r', descEn: 'centre O + radius point r' },
+    arc:           { controls: 3, dof: 6, descCs: '2 konce tětivy + 1 bod oblouku', descEn: '2 chord ends + 1 arc point' }
+  };
+
+  /** Construct a square [A, B, C, D] from two control points of one side AB. */
+  function squareFromEdge(A, B, sign = 1) {
+    const v = sub(B, A);
+    const p = { x: -v.y * sign, y: v.x * sign };
+    const C = add(B, p);
+    const D = add(A, p);
+    const center = { x: (A.x + C.x) / 2, y: (A.y + C.y) / 2 };
+    return { A, B, C, D, center, side: dist(A, B) };
+  }
+
+  /** Construct a regular n-gon [V0, V1, ..., V_{n-1}] from one side V0->V1. */
+  function regularPolygonFromEdge(V0, V1, n, sign = -1) {
+    const verts = [{ x: V0.x, y: V0.y }, { x: V1.x, y: V1.y }];
+    let edge = sub(V1, V0);
+    const turn = sign * (2 * Math.PI / n);
+    for (let i = 2; i < n; i++) {
+      edge = rot(edge, turn);
+      verts.push(add(verts[i - 1], edge));
+    }
+    const cx = verts.reduce((s, p) => s + p.x, 0) / n;
+    const cy = verts.reduce((s, p) => s + p.y, 0) / n;
+    const center = { x: cx, y: cy };
+    const R = dist(center, verts[0]);
+    const side = dist(V0, V1);
+    const r = R * Math.cos(Math.PI / n);
+    return { verts, center, side, R, r };
+  }
+
+  /** Circumcenter & radius of 3 non-collinear points A, B, C. */
+  function circumcenter(A, B, C) {
+    const d = 2 * (A.x * (B.y - C.y) + B.x * (C.y - A.y) + C.x * (A.y - B.y));
+    if (Math.abs(d) < 1e-3) return null;
+    const ux = ((A.x * A.x + A.y * A.y) * (B.y - C.y) + (B.x * B.x + B.y * B.y) * (C.y - A.y) + (C.x * C.x + C.y * C.y) * (A.y - B.y)) / d;
+    const uy = ((A.x * A.x + A.y * A.y) * (C.x - B.x) + (B.x * B.x + B.y * B.y) * (A.x - C.x) + (C.x * C.x + C.y * C.y) * (B.x - A.x)) / d;
+    const O = { x: ux, y: uy };
+    return { center: O, r: dist(O, A) };
+  }
+
   return {
     dist, sub, add, scale, norm, rot, cross, triArea,
     circleIntersections, equilateralThird, footOfPerp,
     anglePaths, buildSceneFromDSL,
     SHAPE_REGISTRY, registerShape, getShapeRules, describeShape,
+    SHAPE_CONTROL_SPEC, squareFromEdge, regularPolygonFromEdge, circumcenter,
     EUCLID_TOOLS, registerTool, inferStepTools, createConstruction,
     exportStyledSvg, downloadSvg, downloadPng
   };
