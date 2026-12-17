@@ -60,6 +60,27 @@ function renderFinalSvg(scene, maxStep) {
     parts.push(`<line x1="${r1(s.a.x)}" y1="${r1(s.a.y)}" x2="${r1(s.b.x)}" y2="${r1(s.b.y)}" stroke="${stroke}" stroke-width="${sw}" stroke-linecap="round"${dash}/>`);
   }
 
+  // 4b. Number-line jump arcs, dots & labels (Books VII–IX)
+  for (const arc of (scene.arcs || []).filter(inFinal)) {
+    const xm = (arc.x1 + arc.x2) / 2;
+    const sign = arc.dir === 'down' ? 1 : -1;
+    const h = arc.h || 28;
+    const cy = arc.y + sign * h * 1.45;
+    const col = arc.color || '#1B4F8C';
+    const dash = arc.dash ? ` stroke-dasharray="${arc.dash}"` : '';
+    parts.push(`<path d="M${r1(arc.x1)},${r1(arc.y)} Q${r1(xm)},${r1(cy)} ${r1(arc.x2)},${r1(arc.y)}" fill="none" stroke="${col}" stroke-width="${arc.width || 1.8}" stroke-linecap="round"${dash}/>`);
+    if (arc.label) {
+      const ly = arc.y + sign * (h * 0.85 + 8);
+      parts.push(`<text x="${r1(xm)}" y="${r1(ly)}" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="700" fill="${col}">${arc.label}</text>`);
+    }
+  }
+  for (const dt of (scene.dots || []).filter(inFinal)) {
+    parts.push(`<circle cx="${r1(dt.x)}" cy="${r1(dt.y)}" r="${r1(dt.r || 3.4)}" fill="${dt.color || '#1B4F8C'}" opacity="${dt.opacity || 0.85}"/>`);
+  }
+  for (const lb of (scene.labels || []).filter(inFinal)) {
+    parts.push(`<text x="${r1(lb.x)}" y="${r1(lb.y)}" text-anchor="${lb.anchor || 'middle'}" font-family="Georgia,serif" font-size="${lb.size || 11}" font-weight="${lb.weight || 500}" fill="${lb.color || '#5A5041'}">${lb.text}</text>`);
+  }
+
   // 5. Points & labels
   for (const p of (scene.points || []).filter(inFinal)) {
     if (!p.labelOnly) {

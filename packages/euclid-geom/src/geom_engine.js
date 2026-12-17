@@ -1546,6 +1546,86 @@
     return { verts, faces, edges: edgesFromFaces(faces) };
   }
 
+  /** Build an explicit integer number line (axis, arrowhead, ticks, numeric labels) for Books VII–IX. */
+  function numberLine(opts = {}) {
+    const x0 = opts.x0 !== undefined ? opts.x0 : 58;
+    const y = opts.y !== undefined ? opts.y : 250;
+    const maxVal = Math.max(2, Math.round(opts.maxVal || 16));
+    const width = opts.width || 442;
+    const unitPx = opts.unitPx || (width / maxVal);
+    const step = opts.step !== undefined ? opts.step : 0;
+    const pref = opts.prefix || 'nl';
+    const xOf = (v) => x0 + v * unitPx;
+    const xEnd = x0 + maxVal * unitPx + 14;
+    const segments = [
+      { id: `seg:_${pref}_axis`, a: { x: x0 - 6, y }, b: { x: xEnd, y }, step, cls: 'construction' },
+      { id: `seg:_${pref}_ah1`, a: { x: xEnd, y }, b: { x: xEnd - 7, y: y - 4 }, step, cls: 'construction' },
+      { id: `seg:_${pref}_ah2`, a: { x: xEnd, y }, b: { x: xEnd - 7, y: y + 4 }, step, cls: 'construction' }
+    ];
+    const labels = [];
+    const labelEvery = opts.labelEvery || (maxVal <= 18 ? 1 : (maxVal <= 36 ? 2 : (maxVal <= 75 ? 5 : (maxVal <= 150 ? 10 : Math.ceil(maxVal / 12)))));
+    const tickEvery = maxVal <= 40 ? 1 : (maxVal <= 100 ? 2 : Math.max(1, Math.round(labelEvery / 2)));
+    for (let v = 0; v <= maxVal; v += tickEvery) {
+      const xv = xOf(v);
+      const isMajor = (v % labelEvery === 0) || v === 0 || v === maxVal;
+      const th = isMajor ? 6 : 3.5;
+      segments.push({ id: `seg:_${pref}_t${v}`, a: { x: xv, y: y - th }, b: { x: xv, y: y + th }, step, cls: 'construction' });
+      if (isMajor) {
+        labels.push({ x: xv, y: y + (opts.labelDy !== undefined ? opts.labelDy : 18), text: String(v), size: 11, color: '#5A5041', step });
+      }
+    }
+    if (opts.title) {
+      labels.push({ x: x0 - 10, y: y + 4, text: opts.title, size: 11, anchor: 'end', color: '#1B4F8C', weight: 700, step });
+    }
+    return { segments, labels, xOf, unitPx, y, x0, maxVal };
+  }
+
+  /** Build curved jump arcs along a number line to visualize measuring, Euclid's algorithm, LCM, and multiples. */
+  function jumpArcs(opts = {}) {
+    const xOf = opts.xOf || ((v) => (opts.x0 || 58) + v * (opts.unitPx || 24));
+    const y = opts.y !== undefined ? opts.y : 250;
+    const startVal = opts.startVal || 0;
+    const jumpLen = opts.jumpLen || 1;
+    const count = Math.max(0, Math.min(24, opts.count || 0));
+    const dir = opts.dir || 'up';
+    const color = opts.color || '#1B4F8C';
+    const dash = opts.dash || '';
+    const step = opts.step !== undefined ? opts.step : 1;
+    const arcs = [];
+    for (let i = 0; i < count; i++) {
+      const v1 = startVal + i * jumpLen;
+      const v2 = v1 + jumpLen;
+      const x1 = xOf(v1), x2 = xOf(v2);
+      const span = Math.abs(x2 - x1);
+      const h = opts.h !== undefined ? opts.h : Math.max(16, Math.min(54, span * 0.42));
+      const lbl = typeof opts.labelFn === 'function' ? opts.labelFn(i, v1, v2) : (opts.label || '');
+      arcs.push({
+        x1, x2, y, h, dir, color, dash, label: lbl,
+        step: opts.stepStride ? step + i * opts.stepStride : step,
+        arrow: opts.arrow !== false
+      });
+    }
+    return arcs;
+  }
+
+  /** Build a compact 2D dot/cell grid (m x n) for plane, square, and similar numbers (Book IX). */
+  function dotGrid(opts = {}) {
+    const x0 = opts.x0 || 80, y0 = opts.y0 || 65;
+    const cols = Math.max(1, Math.min(12, Math.round(opts.cols || 3)));
+    const rows = Math.max(1, Math.min(8, Math.round(opts.rows || 2)));
+    const cell = opts.cell || 16;
+    const color = opts.color || '#1B4F8C';
+    const step = opts.step !== undefined ? opts.step : 1;
+    const dots = [];
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        dots.push({ x: x0 + c * cell + cell / 2, y: y0 + r * cell + cell / 2, r: Math.max(2.6, cell * 0.24), color, step });
+      }
+    }
+    const labels = opts.caption ? [{ x: x0 + (cols * cell) / 2, y: y0 + rows * cell + 14, text: opts.caption, size: 11, color: '#3E362B', weight: 600, step }] : [];
+    return { dots, labels, w: cols * cell, h: rows * cell };
+  }
+
   return {
     dist, sub, add, scale, norm, rot, cross, triArea,
     circleIntersections, equilateralThird, footOfPerp,
@@ -1553,6 +1633,7 @@
     SHAPE_REGISTRY, registerShape, getShapeRules, describeShape,
     SHAPE_CONTROL_SPEC, squareFromEdge, regularPolygonFromEdge, circumcenter,
     DEFAULT_CAM3D, project3D, sortFaces3D, ring3D, platonic3D,
+    numberLine, jumpArcs, dotGrid,
     EUCLID_TOOLS, registerTool, inferStepTools, createConstruction,
     exportStyledSvg, downloadSvg, downloadPng
   };

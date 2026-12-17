@@ -82,6 +82,46 @@
       const faces = [[0,8,9,3,16],[1,18,2,9,8],[4,17,7,11,10],[5,10,11,6,19],[0,12,13,1,8],[4,10,5,13,12],[3,9,2,14,15],[7,15,14,6,11],[0,16,17,4,12],[3,15,7,17,16],[1,13,5,19,18],[2,18,19,6,14]];
       return { verts, faces, edges: edgesFromFaces(faces) };
     }
+    function numberLine(opts = {}) {
+      if (global.EuclidGeom && global.EuclidGeom.numberLine) return global.EuclidGeom.numberLine(opts);
+      const x0 = opts.x0 !== undefined ? opts.x0 : 58, y = opts.y !== undefined ? opts.y : 250;
+      const maxVal = Math.max(2, Math.round(opts.maxVal || 16)), width = opts.width || 442;
+      const unitPx = opts.unitPx || (width / maxVal), step = opts.step !== undefined ? opts.step : 0, pref = opts.prefix || 'nl';
+      const xOf = (v) => x0 + v * unitPx, xEnd = x0 + maxVal * unitPx + 14;
+      const segments = [{ id: 'seg:_' + pref + '_axis', a: { x: x0 - 6, y }, b: { x: xEnd, y }, step, cls: 'construction' }];
+      const labels = [];
+      const labelEvery = opts.labelEvery || (maxVal <= 18 ? 1 : (maxVal <= 36 ? 2 : (maxVal <= 75 ? 5 : Math.ceil(maxVal / 12))));
+      const tickEvery = maxVal <= 40 ? 1 : Math.max(1, Math.round(labelEvery / 2));
+      for (let v = 0; v <= maxVal; v += tickEvery) {
+        const xv = xOf(v), isMajor = (v % labelEvery === 0) || v === 0 || v === maxVal, th = isMajor ? 6 : 3.5;
+        segments.push({ id: 'seg:_' + pref + '_t' + v, a: { x: xv, y: y - th }, b: { x: xv, y: y + th }, step, cls: 'construction' });
+        if (isMajor) labels.push({ x: xv, y: y + (opts.labelDy !== undefined ? opts.labelDy : 18), text: String(v), size: 11, color: '#5A5041', step });
+      }
+      if (opts.title) labels.push({ x: x0 - 10, y: y + 4, text: opts.title, size: 11, anchor: 'end', color: '#1B4F8C', weight: 700, step });
+      return { segments, labels, xOf, unitPx, y, x0, maxVal };
+    }
+    function jumpArcs(opts = {}) {
+      if (global.EuclidGeom && global.EuclidGeom.jumpArcs) return global.EuclidGeom.jumpArcs(opts);
+      const xOf = opts.xOf || ((v) => (opts.x0 || 58) + v * (opts.unitPx || 24)), y = opts.y !== undefined ? opts.y : 250;
+      const startVal = opts.startVal || 0, jumpLen = opts.jumpLen || 1, count = Math.max(0, Math.min(24, opts.count || 0));
+      const dir = opts.dir || 'up', color = opts.color || '#1B4F8C', dash = opts.dash || '', step = opts.step !== undefined ? opts.step : 1;
+      const arcs = [];
+      for (let i = 0; i < count; i++) {
+        const v1 = startVal + i * jumpLen, v2 = v1 + jumpLen, x1 = xOf(v1), x2 = xOf(v2);
+        const h = opts.h !== undefined ? opts.h : Math.max(16, Math.min(54, Math.abs(x2 - x1) * 0.42));
+        const lbl = typeof opts.labelFn === 'function' ? opts.labelFn(i, v1, v2) : (opts.label || '');
+        arcs.push({ x1, x2, y, h, dir, color, dash, label: lbl, step: opts.stepStride ? step + i * opts.stepStride : step, arrow: opts.arrow !== false });
+      }
+      return arcs;
+    }
+    function dotGrid(opts = {}) {
+      if (global.EuclidGeom && global.EuclidGeom.dotGrid) return global.EuclidGeom.dotGrid(opts);
+      const x0 = opts.x0 || 80, y0 = opts.y0 || 65, cols = Math.max(1, Math.min(12, Math.round(opts.cols || 3))), rows = Math.max(1, Math.min(8, Math.round(opts.rows || 2)));
+      const cell = opts.cell || 16, color = opts.color || '#1B4F8C', step = opts.step !== undefined ? opts.step : 1, dots = [];
+      for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) dots.push({ x: x0 + c * cell + cell / 2, y: y0 + r * cell + cell / 2, r: Math.max(2.6, cell * 0.24), color, step });
+      const labels = opts.caption ? [{ x: x0 + (cols * cell) / 2, y: y0 + rows * cell + 14, text: opts.caption, size: 11, color: '#3E362B', weight: 600, step }] : [];
+      return { dots, labels, w: cols * cell, h: rows * cell };
+    }
 
   global.EUCLID_BUILDERS = {
 
@@ -7876,3961 +7916,6005 @@
         }
       },
 'VII.1': {
-        defaults: { B: { x: 425, y: 100 }, D: { x: 255, y: 175 } },
+        defaults: { B: { x: 405, y: 145 }, D: { x: 255, y: 275 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(5, Math.min(18, Math.round((f.B.x - x0) / u)));
-          const b = Math.max(2, Math.min(a - 1, Math.round((f.D.x - x0) / u)));
-          const g = gcd(a, b);
-          const q1 = Math.floor(a / b), r1 = a % b;
-          const r2 = r1 ? b % r1 : 0;
-          const r3 = r2 ? r1 % r2 : 0;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const ticks = (x, y, n, step, pref) => Array.from({ length: Math.max(0, n - 1) }, (_, i) => ({
-            id: `seg:_${pref}${i}`, a: { x: x + (i + 1) * u, y: y - 7 }, b: { x: x + (i + 1) * u, y: y + 7 }, step, cls: 'construction'
-          }));
-          const A = { x: x0, y: 100 }, B = { x: x0 + a * u, y: 100 }, F = { x: x0 + r1 * u, y: 100 };
-          const C = { x: x0, y: 175 }, D = { x: x0 + b * u, y: 175 }, G = { x: x0 + r2 * u, y: 175 };
-          const H = { x: x0 + Math.max(1, r3) * u, y: 100 };
-          const E1 = { x: x0, y: 315 }, E2 = { x: x0 + Math.max(2, g) * u, y: 315 };
-          const broken = g > 1;
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const a = Math.max(5, Math.min(20, Math.round((f.B.x - 58) / 22)));
+          const b = Math.max(2, Math.min(a - 1, Math.round((f.D.x - 58) / 22)));
+          const g = gcd(a, b), q1 = Math.floor(a / b), r1 = a % b;
+          const q2 = r1 ? Math.floor(b / r1) : 0, r2 = r1 ? b % r1 : 0;
+          const maxV = Math.max(16, a + 1);
+          const nlA = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 440, step: 0, prefix: 'a', title: 'AB' });
+          const nlB = numberLine({ x0: 58, y: 275, maxVal: maxV, width: 440, step: 0, prefix: 'b', title: 'CD' });
+          const xA = nlA.xOf, xB = nlB.xOf;
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const arcs = [
+            ...jumpArcs({ xOf: xA, y: 145, startVal: 0, jumpLen: b, count: q1, dir: 'up', color: '#1B4F8C', step: 1, labelFn: (i) => `+${b}` }),
+            ...(r1 > 0 ? jumpArcs({ xOf: xA, y: 145, startVal: q1 * b, jumpLen: r1, count: 1, dir: 'down', color: '#B07D2B', step: 2, label: `r₁=${r1}`, h: 24 }) : []),
+            ...(r1 > 0 ? jumpArcs({ xOf: xB, y: 275, startVal: 0, jumpLen: r1, count: q2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${r1}` }) : []),
+            ...(r2 > 0 ? jumpArcs({ xOf: xB, y: 275, startVal: q2 * r1, jumpLen: r2, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `r₂=${r2}`, h: 22 }) : [])
+          ];
+          const labels = [
+            ...nlA.labels, ...nlB.labels,
+            { x: 280, y: 365, text: `NSD(${a}, ${b}) = ${g}   (${a} = ${q1}·${b} + ${r1}${r1 ? `,  ${b} = ${q2}·${r1} + ${r2}` : ''})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const A = { x: xA(0), y: 145 }, B = { x: xA(a), y: 145 }, F = { x: xA(q1 * b), y: 145 };
+          const C = { x: xB(0), y: 275 }, D = { x: xB(b), y: 275 }, G = { x: xB(q2 * r1), y: 275 };
+          const E1 = { x: xB(0), y: 340 }, E2 = { x: xB(g), y: 340 };
+          const segNames = ["AB", "BF", "CD", "DG", "E", "FA", "FH", "GC", "HA"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [...nlA.segments, ...nlB.segments];
+          const polygons = [
+            bar(xA(0), xA(q1 * b), 145, 7, 'pAB_q', 1, 'A'),
+            ...(r1 > 0 ? [bar(xA(q1 * b), xA(a), 145, 7, 'pAB_r', 2, 'C')] : []),
+            bar(xB(0), xB(b), 275, 7, 'pCD', 1, 'B'),
+            bar(E1.x, E2.x, 340, 6, 'pGCD', 2, 'C')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[A, B], [C, D], [F, B], [A, F], [G, D], [C, G], [E1, E2]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2, cls: i >= 6 ? 'hypothetical' : '' });
+            const pk = nm.length === 1 ? nm : nm[nm.length - 1];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isB = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isB ? 'B' : (isD ? 'D' : pk), label: pk, x: isB ? B.x : (isD ? D.x : pair[1].x), y: isB ? B.y : (isD ? D.y : pair[1].y), draggable: isB || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [A, B, C, D, F, G, E2];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xA(0), xA(idx % 2 === 0 ? a : b), idx % 2 === 0 ? 145 : 275, 7, 'tri:' + pn, 2, idx % 2 === 0 ? 'A' : 'B')));
+          const broken = true && g > 1;
           return {
             broken,
-            warnings: broken ? [{
-              cs: `AB = ${a} a CD = ${b} nejsou nesoudělná (NSD = ${g} > 1) — střídavé odčítání končí zbytkem ${g}, nikoliv jednotkou (viz VII.2).`,
-              en: `AB = ${a} and CD = ${b} are not coprime (GCD = ${g} > 1) — anthyphairesis terminates at ${g}, not 1 (see VII.2).`
-            }] : [],
-            metrics: `AB=${a}, CD=${b} ⇒ zbytky: FA=${r1}, GC=${r2}${r3 ? `, HA=${r3}` : ''} | NSD(${a}, ${b}) = ${g} ${g === 1 ? '⇒ nesoudělná!' : '(soudělná)'}`,
-            areaLegend: [
-              { group: 'A', label: `AB = ${a} (násobek BF + zbytek FA)` },
-              { group: 'B', label: `CD = ${b} (násobek DG + zbytek GC)` },
-              { group: 'C', label: 'Zbytky Eukleidova algoritmu (až po jednotku 1)' }
-            ],
-            points: [
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:F', key: 'F', ...F, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:G', key: 'G', ...G, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:H', key: 'H', ...H, step: 2, dx: 0, dy: 20 },
-              { id: 'pt:E', key: 'E', ...E2, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:CD', a: C, b: D, step: 1 },
-              { id: 'seg:FA', a: A, b: F, step: 2 }, { id: 'seg:BF', a: F, b: B, step: 2 },
-              { id: 'seg:GC', a: C, b: G, step: 2 }, { id: 'seg:DG', a: G, b: D, step: 2 },
-              { id: 'seg:HA', a: A, b: H, step: 2 }, { id: 'seg:FH', a: H, b: F, step: 2 },
-              { id: 'seg:E', a: E1, b: E2, step: 2, cls: 'hypothetical' },
-              ...ticks(x0, 100, a, 1, 'a'), ...ticks(x0, 175, b, 1, 'b')
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 100, a * u, 9, 'poly:AB', 1, 'A'),
-              bar(x0, 175, b * u, 9, 'poly:CD', 1, 'B'),
-              ...(r1 > 0 ? [bar(x0, 100, r1 * u, 9, 'poly:FA', 2, 'C')] : []),
-              ...(r2 > 0 ? [bar(x0, 175, r2 * u, 9, 'poly:GC', 2, 'C')] : []),
-              bar(x0, 248, u, 9, 'poly:unit', 3, 'C')
-            ]
+            warnings: broken ? [{ cs: `AB = ${a} a CD = ${b} nejsou nesoudělná (NSD = ${g} > 1) — skoky končí zbytkem ${g}, nikoli 1.`, en: `AB = ${a} and CD = ${b} are not coprime (GCD = ${g} > 1).` }] : [],
+            metrics: `Eukleidův algoritmus na ose (VII.1): a=${a}, b=${b} ⇒ skoky ${q1}×${b} + ${r1} | NSD(${a}, ${b}) = ${g}`,
+            areaLegend: [{ group: 'A', label: `Násobky menšího (${q1}·${b})` }, { group: 'B', label: `Menší číslo b = ${b}` }, { group: 'C', label: `Zbytky & NSD = ${g}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.2': {
-        defaults: { B: { x: 425, y: 105 }, D: { x: 285, y: 185 } },
+        defaults: { B: { x: 405, y: 145 }, D: { x: 255, y: 275 } },
         build(f) {
-          const x0 = 65, u = 20;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(6, Math.min(20, Math.round((f.B.x - x0) / u)));
-          const b = Math.max(2, Math.min(a - 1, Math.round((f.D.x - x0) / u)));
-          const g = gcd(a, b);
-          const r1 = a % b;
-          const r2 = r1 ? b % r1 : 0;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const ticks = (x, y, n, step, pref) => Array.from({ length: Math.max(0, n - 1) }, (_, i) => ({
-            id: `seg:_${pref}${i}`, a: { x: x + (i + 1) * u, y: y - 7 }, b: { x: x + (i + 1) * u, y: y + 7 }, step, cls: 'construction'
-          }));
-          const A = { x: x0, y: 105 }, B = { x: x0 + a * u, y: 105 }, E = { x: x0 + Math.max(g, r1) * u, y: 105 };
-          const C = { x: x0, y: 185 }, D = { x: x0 + b * u, y: 185 }, F = { x: x0 + g * u, y: 185 };
-          const G1 = { x: x0, y: 275 }, G2 = { x: x0 + g * u, y: 275 };
-          const H1 = { x: x0, y: 345 }, H2 = { x: x0 + (g + 1) * u, y: 345 };
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const a = Math.max(5, Math.min(20, Math.round((f.B.x - 58) / 22)));
+          const b = Math.max(2, Math.min(a - 1, Math.round((f.D.x - 58) / 22)));
+          const g = gcd(a, b), q1 = Math.floor(a / b), r1 = a % b;
+          const q2 = r1 ? Math.floor(b / r1) : 0, r2 = r1 ? b % r1 : 0;
+          const maxV = Math.max(16, a + 1);
+          const nlA = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 440, step: 0, prefix: 'a', title: 'AB' });
+          const nlB = numberLine({ x0: 58, y: 275, maxVal: maxV, width: 440, step: 0, prefix: 'b', title: 'CD' });
+          const xA = nlA.xOf, xB = nlB.xOf;
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const arcs = [
+            ...jumpArcs({ xOf: xA, y: 145, startVal: 0, jumpLen: b, count: q1, dir: 'up', color: '#1B4F8C', step: 1, labelFn: (i) => `+${b}` }),
+            ...(r1 > 0 ? jumpArcs({ xOf: xA, y: 145, startVal: q1 * b, jumpLen: r1, count: 1, dir: 'down', color: '#B07D2B', step: 2, label: `r₁=${r1}`, h: 24 }) : []),
+            ...(r1 > 0 ? jumpArcs({ xOf: xB, y: 275, startVal: 0, jumpLen: r1, count: q2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${r1}` }) : []),
+            ...(r2 > 0 ? jumpArcs({ xOf: xB, y: 275, startVal: q2 * r1, jumpLen: r2, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `r₂=${r2}`, h: 22 }) : [])
+          ];
+          const labels = [
+            ...nlA.labels, ...nlB.labels,
+            { x: 280, y: 365, text: `NSD(${a}, ${b}) = ${g}   (${a} = ${q1}·${b} + ${r1}${r1 ? `,  ${b} = ${q2}·${r1} + ${r2}` : ''})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const A = { x: xA(0), y: 145 }, B = { x: xA(a), y: 145 }, F = { x: xA(q1 * b), y: 145 };
+          const C = { x: xB(0), y: 275 }, D = { x: xB(b), y: 275 }, G = { x: xB(q2 * r1), y: 275 };
+          const E1 = { x: xB(0), y: 340 }, E2 = { x: xB(g), y: 340 };
+          const segNames = ["AB", "AE", "BE", "CD", "CF", "DF", "G"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G"];
+          const segments = [...nlA.segments, ...nlB.segments];
+          const polygons = [
+            bar(xA(0), xA(q1 * b), 145, 7, 'pAB_q', 1, 'A'),
+            ...(r1 > 0 ? [bar(xA(q1 * b), xA(a), 145, 7, 'pAB_r', 2, 'C')] : []),
+            bar(xB(0), xB(b), 275, 7, 'pCD', 1, 'B'),
+            bar(E1.x, E2.x, 340, 6, 'pGCD', 2, 'C')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[A, B], [C, D], [F, B], [A, F], [G, D], [C, G], [E1, E2]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2, cls: i >= 6 ? 'hypothetical' : '' });
+            const pk = nm.length === 1 ? nm : nm[nm.length - 1];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isB = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isB ? 'B' : (isD ? 'D' : pk), label: pk, x: isB ? B.x : (isD ? D.x : pair[1].x), y: isB ? B.y : (isD ? D.y : pair[1].y), draggable: isB || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [A, B, C, D, F, G, E2];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xA(0), xA(idx % 2 === 0 ? a : b), idx % 2 === 0 ? 145 : 275, 7, 'tri:' + pn, 2, idx % 2 === 0 ? 'A' : 'B')));
+          const broken = false && g > 1;
           return {
-            metrics: `Eukleidův algoritmus: AB=${a}, CD=${b} ⇒ AE=${r1}, CF = NSD(${a}, ${b}) = ${g} (${a}=${a/g}·${g}, ${b}=${b/g}·${g})`,
-            areaLegend: [
-              { group: 'A', label: `AB = ${a}` },
-              { group: 'B', label: `CD = ${b}` },
-              { group: 'C', label: `NSD CF = ${g} (největší společný dělitel)` }
-            ],
-            points: [
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:E', key: 'E', ...E, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:F', key: 'F', ...F, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:G', key: 'G', ...H2, step: 4, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:CD', a: C, b: D, step: 1 },
-              { id: 'seg:AE', a: A, b: E, step: 2 }, { id: 'seg:BE', a: E, b: B, step: 2 },
-              { id: 'seg:CF', a: C, b: F, step: 2 }, { id: 'seg:DF', a: F, b: D, step: 2 },
-              { id: 'seg:G', a: H1, b: H2, step: 4, cls: 'hypothetical' },
-              ...ticks(x0, 105, a, 1, 'a'), ...ticks(x0, 185, b, 1, 'b'), ...ticks(x0, 275, g, 3, 'g')
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 105, a * u, 9, 'poly:AB', 1, 'A'),
-              bar(x0, 185, b * u, 9, 'poly:CD', 1, 'B'),
-              bar(x0, 275, g * u, 10, 'poly:NSD', 2, 'C')
-            ]
+            broken,
+            warnings: broken ? [{ cs: `AB = ${a} a CD = ${b} nejsou nesoudělná (NSD = ${g} > 1) — skoky končí zbytkem ${g}, nikoli 1.`, en: `AB = ${a} and CD = ${b} are not coprime (GCD = ${g} > 1).` }] : [],
+            metrics: `Eukleidův algoritmus na ose (VII.2): a=${a}, b=${b} ⇒ skoky ${q1}×${b} + ${r1} | NSD(${a}, ${b}) = ${g}`,
+            areaLegend: [{ group: 'A', label: `Násobky menšího (${q1}·${b})` }, { group: 'B', label: `Menší číslo b = ${b}` }, { group: 'C', label: `Zbytky & NSD = ${g}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.3': {
-        defaults: { A2: { x: 425, y: 90 }, B2: { x: 305, y: 155 }, C2: { x: 365, y: 220 } },
+        defaults: { B: { x: 405, y: 145 }, D: { x: 255, y: 275 } },
         build(f) {
-          const x0 = 65, u = 20;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(4, Math.min(20, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(4, Math.min(20, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(4, Math.min(20, Math.round((f.C2.x - x0) / u)));
-          const d = gcd(a, b), e = gcd(d, c);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const a = Math.max(5, Math.min(20, Math.round((f.B.x - 58) / 22)));
+          const b = Math.max(2, Math.min(a - 1, Math.round((f.D.x - 58) / 22)));
+          const g = gcd(a, b), q1 = Math.floor(a / b), r1 = a % b;
+          const q2 = r1 ? Math.floor(b / r1) : 0, r2 = r1 ? b % r1 : 0;
+          const maxV = Math.max(16, a + 1);
+          const nlA = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 440, step: 0, prefix: 'a', title: 'AB' });
+          const nlB = numberLine({ x0: 58, y: 275, maxVal: maxV, width: 440, step: 0, prefix: 'b', title: 'CD' });
+          const xA = nlA.xOf, xB = nlB.xOf;
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const arcs = [
+            ...jumpArcs({ xOf: xA, y: 145, startVal: 0, jumpLen: b, count: q1, dir: 'up', color: '#1B4F8C', step: 1, labelFn: (i) => `+${b}` }),
+            ...(r1 > 0 ? jumpArcs({ xOf: xA, y: 145, startVal: q1 * b, jumpLen: r1, count: 1, dir: 'down', color: '#B07D2B', step: 2, label: `r₁=${r1}`, h: 24 }) : []),
+            ...(r1 > 0 ? jumpArcs({ xOf: xB, y: 275, startVal: 0, jumpLen: r1, count: q2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${r1}` }) : []),
+            ...(r2 > 0 ? jumpArcs({ xOf: xB, y: 275, startVal: q2 * r1, jumpLen: r2, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `r₂=${r2}`, h: 22 }) : [])
+          ];
+          const labels = [
+            ...nlA.labels, ...nlB.labels,
+            { x: 280, y: 365, text: `NSD(${a}, ${b}) = ${g}   (${a} = ${q1}·${b} + ${r1}${r1 ? `,  ${b} = ${q2}·${r1} + ${r2}` : ''})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const A = { x: xA(0), y: 145 }, B = { x: xA(a), y: 145 }, F = { x: xA(q1 * b), y: 145 };
+          const C = { x: xB(0), y: 275 }, D = { x: xB(b), y: 275 }, G = { x: xB(q2 * r1), y: 275 };
+          const E1 = { x: xB(0), y: 340 }, E2 = { x: xB(g), y: 340 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nlA.segments, ...nlB.segments];
+          const polygons = [
+            bar(xA(0), xA(q1 * b), 145, 7, 'pAB_q', 1, 'A'),
+            ...(r1 > 0 ? [bar(xA(q1 * b), xA(a), 145, 7, 'pAB_r', 2, 'C')] : []),
+            bar(xB(0), xB(b), 275, 7, 'pCD', 1, 'B'),
+            bar(E1.x, E2.x, 340, 6, 'pGCD', 2, 'C')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[A, B], [C, D], [F, B], [A, F], [G, D], [C, G], [E1, E2]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2, cls: i >= 6 ? 'hypothetical' : '' });
+            const pk = nm.length === 1 ? nm : nm[nm.length - 1];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isB = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isB ? 'B' : (isD ? 'D' : pk), label: pk, x: isB ? B.x : (isD ? D.x : pair[1].x), y: isB ? B.y : (isD ? D.y : pair[1].y), draggable: isB || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [A, B, C, D, F, G, E2];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xA(0), xA(idx % 2 === 0 ? a : b), idx % 2 === 0 ? 145 : 275, 7, 'tri:' + pn, 2, idx % 2 === 0 ? 'A' : 'B')));
+          const broken = false && g > 1;
           return {
-            metrics: `A=${a}, B=${b}, C=${c} ⇒ D = NSD(A,B) = ${d} ⇒ E = NSD(D,C) = NSD(A,B,C) = ${e}`,
-            areaLegend: [
-              { group: 'A', label: `Daná čísla A=${a}, B=${b}, C=${c}` },
-              { group: 'B', label: `D = NSD(A, B) = ${d}` },
-              { group: 'C', label: `E = NSD(A, B, C) = ${e}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 220, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 290, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * u, y: 350, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + (e + 1) * u, y: 390, step: 3, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * u, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 155 }, b: { x: x0 + b * u, y: 155 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 220 }, b: { x: x0 + c * u, y: 220 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 290 }, b: { x: x0 + d * u, y: 290 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 350 }, b: { x: x0 + e * u, y: 350 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 390 }, b: { x: x0 + (e + 1) * u, y: 390 }, step: 3, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * u, 8, 'pA', 1, 'A'), bar(x0, 155, b * u, 8, 'pB', 1, 'A'), bar(x0, 220, c * u, 8, 'pC', 1, 'A'),
-              bar(x0, 290, d * u, 9, 'pD', 2, 'B'), bar(x0, 350, e * u, 10, 'pE', 2, 'C')
-            ]
+            broken,
+            warnings: broken ? [{ cs: `AB = ${a} a CD = ${b} nejsou nesoudělná (NSD = ${g} > 1) — skoky končí zbytkem ${g}, nikoli 1.`, en: `AB = ${a} and CD = ${b} are not coprime (GCD = ${g} > 1).` }] : [],
+            metrics: `Eukleidův algoritmus na ose (VII.3): a=${a}, b=${b} ⇒ skoky ${q1}×${b} + ${r1} | NSD(${a}, ${b}) = ${g}`,
+            areaLegend: [{ group: 'A', label: `Násobky menšího (${q1}·${b})` }, { group: 'B', label: `Menší číslo b = ${b}` }, { group: 'C', label: `Zbytky & NSD = ${g}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.4': {
-        defaults: { A2: { x: 385, y: 120 }, C: { x: 265, y: 210 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(4, Math.min(15, Math.round((f.A2.x - x0) / u)));
-          const bc = Math.max(2, Math.min(a - 1, Math.round((f.C.x - x0) / u)));
-          const d = gcd(a, bc), k = bc / d, n = a / d;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const B = { x: x0, y: 210 }, C = { x: x0 + bc * u, y: 210 };
-          const E = { x: x0 + d * u, y: 210 }, F = { x: x0 + Math.min(bc, 2 * d) * u, y: 210 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "BC", "BE", "D", "EF", "FC"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `BC=${bc} < A=${a}, NSD=${d} ⇒ BC = ${k}/${n} z A (${k === 1 ? 'jeden DÍL' : `${k} DÍLY`} po ${d})`,
-            areaLegend: [
-              { group: 'A', label: `Větší číslo A = ${a} (${n} dílů po ${d})` },
-              { group: 'B', label: `Menší BC = ${bc} (${k} dílů po ${d})` },
-              { group: 'C', label: `Jednotkový díl D = NSD = ${d}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:E', key: 'E', ...E, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:F', key: 'F', ...F, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 310, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 120 }, b: { x: x0 + a * u, y: 120 }, step: 1 },
-              { id: 'seg:BC', a: B, b: C, step: 1 },
-              { id: 'seg:BE', a: B, b: E, step: 2 }, { id: 'seg:EF', a: E, b: F, step: 2 }, { id: 'seg:FC', a: F, b: C, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 310 }, b: { x: x0 + d * u, y: 310 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 120, a * u, 9, 'pA', 1, 'A'),
-              bar(x0, 210, bc * u, 9, 'pBC', 1, 'B'),
-              bar(x0, 310, d * u, 10, 'pD', 2, 'C')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.4): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.5': {
-        defaults: { A2: { x: 145, y: 95 }, D2: { x: 195, y: 235 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22, n = 3;
-          const a = Math.max(2, Math.min(6, Math.round((f.A2.x - x0) / u)));
-          const d = Math.max(2, Math.min(6, Math.round((f.D2.x - x0) / u)));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const B = { x: x0, y: 155 }, G = { x: x0 + a * u, y: 155 }, C = { x: x0 + n * a * u, y: 155 };
-          const E = { x: x0, y: 295 }, H = { x: x0 + d * u, y: 295 }, F = { x: x0 + n * d * u, y: 295 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "BC", "BG", "D", "EF", "EH", "GC", "HF"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a} = ⅓·BC(${n*a}), D=${d} = ⅓·EF(${n*d}) ⇒ A+D = ${a+d} = ⅓·(BC+EF = ${n*(a+d)})`,
-            areaLegend: [
-              { group: 'A', label: `A = ${a} a díly BC = ${n}·${a}` },
-              { group: 'B', label: `D = ${d} a díly EF = ${n}·${d}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 235, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: -14, dy: 4 }, { id: 'pt:G', key: 'G', ...G, step: 2, dx: 0, dy: -14 }, { id: 'pt:C', key: 'C', ...C, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', ...E, step: 1, dx: -14, dy: 4 }, { id: 'pt:H', key: 'H', ...H, step: 2, dx: 0, dy: -14 }, { id: 'pt:F', key: 'F', ...F, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + a * u, y: 95 }, step: 1 },
-              { id: 'seg:BC', a: B, b: C, step: 1 }, { id: 'seg:BG', a: B, b: G, step: 2 }, { id: 'seg:GC', a: G, b: C, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 235 }, b: { x: x0 + d * u, y: 235 }, step: 1 },
-              { id: 'seg:EF', a: E, b: F, step: 1 }, { id: 'seg:EH', a: E, b: H, step: 2 }, { id: 'seg:HF', a: H, b: F, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, a * u, 8, 'pA', 1, 'A'), bar(x0, 155, n * a * u, 8, 'pBC', 1, 'A'),
-              bar(x0, 235, d * u, 8, 'pD', 1, 'B'), bar(x0, 295, n * d * u, 8, 'pEF', 1, 'B'),
-              bar(x0, 365, a * u, 7, 'pS1', 2, 'A'), bar(x0 + a * u, 365, d * u, 7, 'pS2', 2, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.5): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.6': {
-        defaults: { C2: { x: 245, y: 155 }, F2: { x: 325, y: 295 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22, k = 2, n = 3;
-          const q1 = Math.max(2, Math.min(5, Math.round((f.C2.x - x0) / (n * u))));
-          const q2 = Math.max(2, Math.min(6, Math.round((f.F2.x - x0) / (n * u))));
-          const c = n * q1, fv = n * q2, ab = k * q1, de = k * q2;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const A = { x: x0, y: 95 }, G = { x: x0 + q1 * u, y: 95 }, B = { x: x0 + ab * u, y: 95 };
-          const D = { x: x0, y: 235 }, H = { x: x0 + q2 * u, y: 235 }, E = { x: x0 + de * u, y: 235 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["AB", "AG", "C", "DE", "DH", "F", "GB", "HE"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `AB=${ab} = ⅔·C(${c}), DE=${de} = ⅔·F(${fv}) ⇒ AB+DE = ${ab+de} = ⅔·(C+F = ${c+fv})`,
-            areaLegend: [{ group: 'A', label: `AB = ⅔ C` }, { group: 'B', label: `DE = ⅔ F` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 295, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 }, { id: 'pt:G', key: 'G', ...G, step: 2, dx: 0, dy: -14 }, { id: 'pt:B', key: 'B', ...B, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', ...D, step: 1, dx: -14, dy: 4 }, { id: 'pt:H', key: 'H', ...H, step: 2, dx: 0, dy: -14 }, { id: 'pt:E', key: 'E', ...E, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:AG', a: A, b: G, step: 2 }, { id: 'seg:GB', a: G, b: B, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 155 }, b: { x: x0 + c * u, y: 155 }, step: 1 },
-              { id: 'seg:DE', a: D, b: E, step: 1 }, { id: 'seg:DH', a: D, b: H, step: 2 }, { id: 'seg:HE', a: H, b: E, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 295 }, b: { x: x0 + fv * u, y: 295 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, ab * u, 8, 'pAB', 1, 'A'), bar(x0, 155, c * u, 8, 'pC', 1, 'A'),
-              bar(x0, 235, de * u, 8, 'pDE', 1, 'B'), bar(x0, 295, fv * u, 8, 'pF', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.6): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.7': {
-        defaults: { B: { x: 205, y: 110 }, E: { x: 135, y: 110 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22, n = 3;
-          const ab = Math.max(4, Math.min(6, Math.round((f.B.x - x0) / u)));
-          const ae = Math.max(1, Math.min(ab - 1, Math.round((f.E.x - x0) / u)));
-          const eb = ab - ae, cd = n * ab, cf = n * ae, fd = n * eb;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const A = { x: x0, y: 110 }, E = { x: x0 + ae * u, y: 110 }, B = { x: x0 + ab * u, y: 110 };
-          const C = { x: x0, y: 225 }, F = { x: x0 + cf * u, y: 225 }, D = { x: x0 + cd * u, y: 225 };
-          const G = { x: x0 + fd * u, y: 315 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["AB", "AE", "CD", "CF", "CG", "EB", "FD", "GF"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `AB=${ab} = ⅓·CD(${cd}), AE=${ae} = ⅓·CF(${cf}) ⇒ zbytek EB=${eb} = ⅓·FD(${fd})`,
-            areaLegend: [{ group: 'A', label: 'Odečtené AE, CF' }, { group: 'B', label: 'Zbytky EB, FD (týž díl ⅓)' }],
-            points: [
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', ...E, draggable: true, step: 1, dx: 0, dy: -14 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:F', key: 'F', ...F, step: 1, dx: 0, dy: -14 },
-              { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', ...G, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:AE', a: A, b: E, step: 1 }, { id: 'seg:EB', a: E, b: B, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 1 }, { id: 'seg:CF', a: C, b: F, step: 1 }, { id: 'seg:FD', a: F, b: D, step: 1 },
-              { id: 'seg:CG', a: { x: x0, y: 315 }, b: G, step: 2 }, { id: 'seg:GF', a: G, b: { x: x0 + cd * u, y: 315 }, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 110, ae * u, 9, 'pAE', 1, 'A'), bar(x0 + ae * u, 110, eb * u, 9, 'pEB', 1, 'B'),
-              bar(x0, 225, cf * u, 9, 'pCF', 1, 'A'), bar(x0 + cf * u, 225, fd * u, 9, 'pFD', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.7): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.8': {
-        defaults: { B: { x: 265, y: 95 }, E: { x: 145, y: 95 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22, k = 2, n = 3;
-          const qAll = Math.max(3, Math.min(6, Math.round((f.B.x - x0) / (k * u))));
-          const qSub = Math.max(1, Math.min(qAll - 1, Math.round((f.E.x - x0) / (k * u))));
-          const qRem = qAll - qSub;
-          const ab = k * qAll, ae = k * qSub, eb = k * qRem;
-          const cd = n * qAll, cf = n * qSub, fd = n * qRem;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const A = { x: x0, y: 95 }, E = { x: x0 + ae * u, y: 95 }, B = { x: x0 + ab * u, y: 95 };
-          const C = { x: x0, y: 195 }, F = { x: x0 + cf * u, y: 195 }, D = { x: x0 + cd * u, y: 195 };
-          const G = { x: x0, y: 300 }, M = { x: x0 + qSub * u, y: 300 }, K = { x: x0 + qAll * u, y: 300 }, N = { x: x0 + (qAll + qSub) * u, y: 300 }, H = { x: x0 + ab * u, y: 300 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["AB", "AE", "CD", "CF", "EB", "FD", "GH", "GK", "GM", "KH", "KN", "MK", "NH"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "M", "N"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `AB=${ab} = ⅔·CD(${cd}), AE=${ae} = ⅔·CF(${cf}) ⇒ zbytek EB=${eb} = ⅔·FD(${fd})`,
-            areaLegend: [{ group: 'A', label: 'Odečtené díly AE, CF' }, { group: 'B', label: 'Zbytky MK + NH = EB (⅔ FD)' }],
-            points: [
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', ...E, draggable: true, step: 1, dx: 0, dy: -14 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 }, { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:F', key: 'F', ...F, step: 1, dx: 0, dy: -14 }, { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', ...G, step: 2, dx: -14, dy: 4 }, { id: 'pt:M', key: 'M', ...M, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:K', key: 'K', ...K, step: 2, dx: 0, dy: 18 }, { id: 'pt:N', key: 'N', ...N, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:H', key: 'H', ...H, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:AE', a: A, b: E, step: 1 }, { id: 'seg:EB', a: E, b: B, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 1 }, { id: 'seg:CF', a: C, b: F, step: 1 }, { id: 'seg:FD', a: F, b: D, step: 1 },
-              { id: 'seg:GH', a: G, b: H, step: 2 }, { id: 'seg:GK', a: G, b: K, step: 2 }, { id: 'seg:KH', a: K, b: H, step: 2 },
-              { id: 'seg:GM', a: G, b: M, step: 2 }, { id: 'seg:MK', a: M, b: K, step: 2 }, { id: 'seg:KN', a: K, b: N, step: 2 }, { id: 'seg:NH', a: N, b: H, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, ae * u, 8, 'pAE', 1, 'A'), bar(x0 + ae * u, 95, eb * u, 8, 'pEB', 1, 'B'),
-              bar(x0, 195, cf * u, 8, 'pCF', 1, 'A'), bar(x0 + cf * u, 195, fd * u, 8, 'pFD', 1, 'B'),
-              bar(x0 + qSub * u, 300, qRem * u, 8, 'pMK', 2, 'B'), bar(x0 + (qAll + qSub) * u, 300, qRem * u, 8, 'pNH', 2, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.8): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.9': {
-        defaults: { A2: { x: 135, y: 95 }, D2: { x: 205, y: 235 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22, n = 3;
-          const a = Math.max(2, Math.min(5, Math.round((f.A2.x - x0) / u)));
-          const d = Math.max(a + 1, Math.min(6, Math.round((f.D2.x - x0) / u)));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const B = { x: x0, y: 155 }, G = { x: x0 + a * u, y: 155 }, C = { x: x0 + n * a * u, y: 155 };
-          const E = { x: x0, y: 295 }, H = { x: x0 + d * u, y: 295 }, F = { x: x0 + n * d * u, y: 295 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "BC", "BG", "D", "EF", "EH", "GC", "HF"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a} = ⅓·BC(${n*a}), D=${d} = ⅓·EF(${n*d}) ⇒ střídavě A:D = ${a}:${d} = BC:EF = ${n*a}:${n*d}`,
-            areaLegend: [{ group: 'A', label: `A = ${a} a bloky BC` }, { group: 'B', label: `D = ${d} a bloky EF` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 235, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: -14, dy: 4 }, { id: 'pt:G', key: 'G', ...G, step: 2, dx: 0, dy: -14 }, { id: 'pt:C', key: 'C', ...C, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', ...E, step: 1, dx: -14, dy: 4 }, { id: 'pt:H', key: 'H', ...H, step: 2, dx: 0, dy: -14 }, { id: 'pt:F', key: 'F', ...F, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + a * u, y: 95 }, step: 1 },
-              { id: 'seg:BC', a: B, b: C, step: 1 }, { id: 'seg:BG', a: B, b: G, step: 2 }, { id: 'seg:GC', a: G, b: C, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 235 }, b: { x: x0 + d * u, y: 235 }, step: 1 },
-              { id: 'seg:EF', a: E, b: F, step: 1 }, { id: 'seg:EH', a: E, b: H, step: 2 }, { id: 'seg:HF', a: H, b: F, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, a * u, 8, 'pA', 1, 'A'), bar(x0, 155, n * a * u, 8, 'pBC', 1, 'A'),
-              bar(x0, 235, d * u, 8, 'pD', 1, 'B'), bar(x0, 295, n * d * u, 8, 'pEF', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.9): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.10': {
-        defaults: { C2: { x: 245, y: 155 }, F2: { x: 355, y: 295 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22, k = 2, n = 3;
-          const q1 = Math.max(2, Math.min(4, Math.round((f.C2.x - x0) / (n * u))));
-          const q2 = Math.max(q1 + 1, Math.min(6, Math.round((f.F2.x - x0) / (n * u))));
-          const c = n * q1, fv = n * q2, ab = k * q1, de = k * q2;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const A = { x: x0, y: 95 }, G = { x: x0 + q1 * u, y: 95 }, B = { x: x0 + ab * u, y: 95 };
-          const D = { x: x0, y: 235 }, H = { x: x0 + q2 * u, y: 235 }, E = { x: x0 + de * u, y: 235 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["AB", "AG", "C", "DE", "DH", "F", "GB", "HE"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `AB=${ab} = ⅔·C(${c}), DE=${de} = ⅔·F(${fv}) ⇒ střídavě AB:DE = ${ab}:${de} = C:F = ${c}:${fv}`,
-            areaLegend: [{ group: 'A', label: 'AB, C' }, { group: 'B', label: 'DE, F' }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 295, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 }, { id: 'pt:G', key: 'G', ...G, step: 2, dx: 0, dy: -14 }, { id: 'pt:B', key: 'B', ...B, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', ...D, step: 1, dx: -14, dy: 4 }, { id: 'pt:H', key: 'H', ...H, step: 2, dx: 0, dy: -14 }, { id: 'pt:E', key: 'E', ...E, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:AG', a: A, b: G, step: 2 }, { id: 'seg:GB', a: G, b: B, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 155 }, b: { x: x0 + c * u, y: 155 }, step: 1 },
-              { id: 'seg:DE', a: D, b: E, step: 1 }, { id: 'seg:DH', a: D, b: H, step: 2 }, { id: 'seg:HE', a: H, b: E, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 295 }, b: { x: x0 + fv * u, y: 295 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, ab * u, 8, 'pAB', 1, 'A'), bar(x0, 155, c * u, 8, 'pC', 1, 'A'),
-              bar(x0, 235, de * u, 8, 'pDE', 1, 'B'), bar(x0, 295, fv * u, 8, 'pF', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.10): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.11': {
-        defaults: { B: { x: 305, y: 130 }, E: { x: 165, y: 130 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const qAll = Math.max(3, Math.min(6, Math.round((f.B.x - x0) / (2 * u))));
-          const qSub = Math.max(1, Math.min(qAll - 1, Math.round((f.E.x - x0) / (2 * u))));
-          const ab = 2 * qAll, ae = 2 * qSub, eb = ab - ae;
-          const cd = 3 * qAll, cf = 3 * qSub, fd = cd - cf;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const A = { x: x0, y: 130 }, E = { x: x0 + ae * u, y: 130 }, B = { x: x0 + ab * u, y: 130 };
-          const C = { x: x0, y: 255 }, F = { x: x0 + cf * u, y: 255 }, D = { x: x0 + cd * u, y: 255 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["AB", "AE", "CD", "CF", "EB", "FD"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `AB:CD = ${ab}:${cd} = AE:CF = ${ae}:${cf} = 2:3 ⇒ zbytky EB:FD = ${eb}:${fd} = 2:3`,
-            areaLegend: [{ group: 'A', label: 'Odečtené AE, CF' }, { group: 'B', label: 'Zbytky EB, FD' }],
-            points: [
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', ...E, draggable: true, step: 1, dx: 0, dy: -14 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 }, { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:F', key: 'F', ...F, step: 1, dx: 0, dy: -14 }, { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:AE', a: A, b: E, step: 1 }, { id: 'seg:EB', a: E, b: B, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 1 }, { id: 'seg:CF', a: C, b: F, step: 1 }, { id: 'seg:FD', a: F, b: D, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 130, ae * u, 9, 'pAE', 1, 'A'), bar(x0 + ae * u, 130, eb * u, 9, 'pEB', 1, 'B'),
-              bar(x0, 255, cf * u, 9, 'pCF', 1, 'A'), bar(x0 + cf * u, 255, fd * u, 9, 'pFD', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.11): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.12': {
-        defaults: { A2: { x: 185, y: 95 }, C2: { x: 245, y: 225 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const k1 = Math.max(1, Math.min(4, Math.round((f.A2.x - x0) / (2 * u))));
-          const k2 = Math.max(1, Math.min(4, Math.round((f.C2.x - x0) / (2 * u))));
-          const a = 2 * k1, b = 3 * k1, c = 2 * k2, d = 3 * k2;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A:B = ${a}:${b} = C:D = ${c}:${d} ⇒ (A+C):(B+D) = ${a+c}:${b+d} = 2:3`,
-            areaLegend: [{ group: 'A', label: 'Předchůdci A, C a součet A+C' }, { group: 'B', label: 'Následníci B, D a součet B+D' }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 225, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * u, y: 150, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 280, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + a * u, y: 95 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 150 }, b: { x: x0 + b * u, y: 150 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 225 }, b: { x: x0 + c * u, y: 225 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 280 }, b: { x: x0 + d * u, y: 280 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, a * u, 8, 'pA', 1, 'A'), bar(x0, 150, b * u, 8, 'pB', 1, 'B'),
-              bar(x0, 225, c * u, 8, 'pC', 1, 'A'), bar(x0, 280, d * u, 8, 'pD', 1, 'B'),
-              bar(x0, 345, (a + c) * u, 7, 'pAC', 2, 'A'), bar(x0, 380, (b + d) * u, 7, 'pBD', 2, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.12): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.13': {
-        defaults: { A2: { x: 185, y: 100 }, C2: { x: 265, y: 235 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const k1 = Math.max(1, Math.min(4, Math.round((f.A2.x - x0) / (2 * u))));
-          const k2 = Math.max(1, Math.min(5, Math.round((f.C2.x - x0) / (2 * u))));
-          const a = 2 * k1, b = 3 * k1, c = 2 * k2, d = 3 * k2;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A:B = ${a}:${b} = C:D = ${c}:${d} ⇒ střídavě A:C = ${a}:${c} = B:D = ${b}:${d} (${(a/c).toFixed(2)})`,
-            areaLegend: [{ group: 'A', label: 'A a C (předchůdci)' }, { group: 'B', label: 'B a D (následníci)' }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 235, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * u, y: 160, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 295, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + a * u, y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 160 }, b: { x: x0 + b * u, y: 160 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 235 }, b: { x: x0 + c * u, y: 235 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 295 }, b: { x: x0 + d * u, y: 295 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 100, a * u, 9, 'pA', 1, 'A'), bar(x0, 160, b * u, 9, 'pB', 1, 'B'),
-              bar(x0, 235, c * u, 9, 'pC', 1, 'A'), bar(x0, 295, d * u, 9, 'pD', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.13): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.14': {
-        defaults: { A2: { x: 155, y: 85 }, D2: { x: 245, y: 255 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const k1 = Math.max(1, Math.min(3, Math.round((f.A2.x - x0) / (2 * u))));
-          const k2 = Math.max(1, Math.min(4, Math.round((f.D2.x - x0) / (2 * u))));
-          const a = 2 * k1, b = 3 * k1, c = 5 * k1;
-          const d = 2 * k2, e = 3 * k2, fv = 5 * k2;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A:B=${a}:${b}=D:E=${d}:${e}, B:C=${b}:${c}=E:F=${e}:${fv} ⇒ ex aequali A:C = ${a}:${c} = D:F = ${d}:${fv}`,
-            areaLegend: [{ group: 'A', label: 'Řada A, B, C' }, { group: 'B', label: 'Řada D, E, F' }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 85, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 255, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * u, y: 135, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * u, y: 185, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * u, y: 305, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * u, y: 355, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 85 }, b: { x: x0 + a * u, y: 85 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 135 }, b: { x: x0 + b * u, y: 135 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 185 }, b: { x: x0 + c * u, y: 185 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 255 }, b: { x: x0 + d * u, y: 255 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 305 }, b: { x: x0 + e * u, y: 305 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 355 }, b: { x: x0 + fv * u, y: 355 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 85, a * u, 8, 'pA', 1, 'A'), bar(x0, 135, b * u, 8, 'pB', 1, 'A'), bar(x0, 185, c * u, 8, 'pC', 1, 'A'),
-              bar(x0, 255, d * u, 8, 'pD', 1, 'B'), bar(x0, 305, e * u, 8, 'pE', 1, 'B'), bar(x0, 355, fv * u, 8, 'pF', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.14): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.15': {
-        defaults: { C: { x: 165, y: 155 }, D2: { x: 205, y: 235 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const bc = Math.max(2, Math.min(5, Math.round((f.C.x - x0) / u)));
-          const d = Math.max(2, Math.min(5, Math.round((f.D2.x - x0) / u)));
-          const ef = bc * d;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const B = { x: x0, y: 155 }, G = { x: x0 + u, y: 155 }, H = { x: x0 + 2 * u, y: 155 }, C = { x: x0 + bc * u, y: 155 };
-          const E = { x: x0, y: 310 }, K = { x: x0 + d * u, y: 310 }, L = { x: x0 + Math.min(ef, 2 * d) * u, y: 310 }, F = { x: x0 + ef * u, y: 310 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "BC", "BG", "D", "EF", "EK", "GH", "HC", "KL", "LF"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Jednotka A=1 měří BC=${bc}, D=${d} měří EF=${ef} (${bc}-krát) ⇒ BC měří EF (${d}-krát)`,
-            areaLegend: [{ group: 'A', label: `Jednotka A=1 a BC=${bc}` }, { group: 'B', label: `D=${d} a EF=${bc}·${d}=${ef}` }],
-            points: [
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 235, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + u, y: 95, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: -14, dy: 4 }, { id: 'pt:G', key: 'G', ...G, step: 2, dx: 0, dy: -14 }, { id: 'pt:H', key: 'H', ...H, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:E', key: 'E', ...E, step: 1, dx: -14, dy: 4 }, { id: 'pt:K', key: 'K', ...K, step: 2, dx: 0, dy: -14 }, { id: 'pt:L', key: 'L', ...L, step: 2, dx: 0, dy: -14 }, { id: 'pt:F', key: 'F', ...F, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + u, y: 95 }, step: 1 },
-              { id: 'seg:BC', a: B, b: C, step: 1 }, { id: 'seg:BG', a: B, b: G, step: 2 }, { id: 'seg:GH', a: G, b: H, step: 2 }, { id: 'seg:HC', a: H, b: C, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 235 }, b: { x: x0 + d * u, y: 235 }, step: 1 },
-              { id: 'seg:EF', a: E, b: F, step: 1 }, { id: 'seg:EK', a: E, b: K, step: 2 }, { id: 'seg:KL', a: K, b: L, step: 2 }, { id: 'seg:LF', a: L, b: F, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, u, 8, 'pA', 1, 'C'), bar(x0, 155, bc * u, 8, 'pBC', 1, 'A'),
-              bar(x0, 235, d * u, 8, 'pD', 1, 'B'), bar(x0, 310, ef * u, 8, 'pEF', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.15): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.16': {
-        defaults: { A2: { x: 165, y: 90 }, B2: { x: 205, y: 145 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 20;
-          const a = Math.max(2, Math.min(6, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(6, Math.round((f.B2.x - x0) / u)));
-          const prod = a * b;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} ⇒ C = A·B = ${a}×${b} = ${prod} = D = B·A = ${b}×${a} (komutativita!)`,
-            areaLegend: [{ group: 'A', label: `C = A·B (${a}×${b} = ${prod})` }, { group: 'B', label: `D = B·A (${b}×${a} = ${prod})` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 145, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + u, y: 200, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + prod * 11, y: 265, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + prod * 11, y: 330, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * u, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 145 }, b: { x: x0 + b * u, y: 145 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 200 }, b: { x: x0 + u, y: 200 }, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 265 }, b: { x: x0 + prod * 11, y: 265 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 330 }, b: { x: x0 + prod * 11, y: 330 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * u, 8, 'pA', 1, 'A'), bar(x0, 145, b * u, 8, 'pB', 1, 'B'),
-              bar(x0, 265, prod * 11, 9, 'pC', 1, 'A'), bar(x0, 330, prod * 11, 9, 'pD', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.16): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.17': {
-        defaults: { A2: { x: 145, y: 80 }, B2: { x: 165, y: 140 }, C2: { x: 225, y: 195 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const a = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(5, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(6, Math.round((f.C2.x - x0) / u)));
-          const d = a * b, e = a * c;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a} násobí B=${b}, C=${c} ⇒ D=${d}, E=${e} | B:C = ${b}:${c} = D:E = ${d}:${e} (${(b/c).toFixed(2)})`,
-            areaLegend: [{ group: 'A', label: `B=${b} a D=A·B=${d}` }, { group: 'B', label: `C=${c} a E=A·C=${e}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 140, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 195, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + u, y: 245, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * 15, y: 300, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * 15, y: 355, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * u, y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 140 }, b: { x: x0 + b * u, y: 140 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 195 }, b: { x: x0 + c * u, y: 195 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 245 }, b: { x: x0 + u, y: 245 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 300 }, b: { x: x0 + d * 15, y: 300 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 355 }, b: { x: x0 + e * 15, y: 355 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * u, 8, 'pA', 1, 'C'),
-              bar(x0, 140, b * u, 8, 'pB', 1, 'A'), bar(x0, 195, c * u, 8, 'pC', 1, 'B'),
-              bar(x0, 300, d * 15, 8, 'pD', 1, 'A'), bar(x0, 355, e * 15, 8, 'pE', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.17): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.18': {
-        defaults: { A2: { x: 165, y: 85 }, B2: { x: 225, y: 145 }, C2: { x: 145, y: 205 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const a = Math.max(2, Math.min(5, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(6, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(4, Math.round((f.C2.x - x0) / u)));
-          const d = a * c, e = b * c;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} násobí C=${c} ⇒ D=${d}, E=${e} | A:B = ${a}:${b} = D:E = ${d}:${e} (${(a/b).toFixed(2)})`,
-            areaLegend: [{ group: 'A', label: `A=${a} a D=A·C=${d}` }, { group: 'B', label: `B=${b} a E=B·C=${e}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 85, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 145, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 205, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * 15, y: 280, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * 15, y: 345, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 85 }, b: { x: x0 + a * u, y: 85 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 145 }, b: { x: x0 + b * u, y: 145 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 205 }, b: { x: x0 + c * u, y: 205 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 280 }, b: { x: x0 + d * 15, y: 280 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 345 }, b: { x: x0 + e * 15, y: 345 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 85, a * u, 8, 'pA', 1, 'A'), bar(x0, 145, b * u, 8, 'pB', 1, 'B'),
-              bar(x0, 205, c * u, 8, 'pC', 1, 'C'),
-              bar(x0, 280, d * 15, 8, 'pD', 1, 'A'), bar(x0, 345, e * 15, 8, 'pE', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.18): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.19': {
-        defaults: { A2: { x: 145, y: 80 }, C2: { x: 205, y: 170 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const k1 = Math.max(1, Math.min(3, Math.round((f.A2.x - x0) / (2 * u))));
-          const k2 = Math.max(1, Math.min(3, Math.round((f.C2.x - x0) / (2 * u))));
-          const a = 2 * k1, b = 3 * k1, c = 2 * k2, d = 3 * k2;
-          const e = a * d, fv = b * c, g = a * c;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A:B = ${a}:${b} = C:D = ${c}:${d} ⇔ E = A·D = ${e} = F = B·C = ${fv} (pomocný G = A·C = ${g})`,
-            areaLegend: [{ group: 'A', label: `E = A·D = ${e}` }, { group: 'B', label: `F = B·C = ${fv}` }, { group: 'C', label: `G = A·C = ${g}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 170, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * u, y: 125, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 215, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.min(410, e * 6.5), y: 280, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + Math.min(410, fv * 6.5), y: 330, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + Math.min(410, g * 6.5), y: 380, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * u, y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 125 }, b: { x: x0 + b * u, y: 125 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 170 }, b: { x: x0 + c * u, y: 170 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 215 }, b: { x: x0 + d * u, y: 215 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 280 }, b: { x: x0 + Math.min(410, e * 6.5), y: 280 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 330 }, b: { x: x0 + Math.min(410, fv * 6.5), y: 330 }, step: 1 },
-              { id: 'seg:G', a: { x: x0, y: 380 }, b: { x: x0 + Math.min(410, g * 6.5), y: 380 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 280, Math.min(410, e * 6.5), 8, 'pE', 1, 'A'),
-              bar(x0, 330, Math.min(410, fv * 6.5), 8, 'pF', 1, 'B'),
-              bar(x0, 380, Math.min(410, g * 6.5), 8, 'pG', 1, 'C')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.19): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.20': {
-        defaults: { D: { x: 135, y: 105 }, A2: { x: 275, y: 245 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const cd = Math.max(2, Math.min(5, Math.round((f.D.x - x0) / u)));
-          const ef = cd + 1; // coprime consecutive integers!
-          const mult = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / (cd * u))));
-          const a = mult * cd, b = mult * ef;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const C = { x: x0, y: 105 }, G = { x: x0 + u, y: 105 }, D = { x: x0 + cd * u, y: 105 };
-          const E = { x: x0, y: 165 }, H = { x: x0 + u, y: 165 }, F = { x: x0 + ef * u, y: 165 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "CD", "CG", "EF", "EH", "GD", "HF"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Nejmenší CD=${cd}, EF=${ef} (NSD=1) | A=${a}=${mult}·CD, B=${b}=${mult}·EF (stejný násobek k=${mult}!)`,
-            areaLegend: [{ group: 'A', label: `Nejmenší CD=${cd} a A=${a}` }, { group: 'B', label: `Nejmenší EF=${ef} a B=${b}` }],
-            points: [
-              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 245, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 4 }, { id: 'pt:G', key: 'G', ...G, step: 2, dx: 0, dy: -14 },
-              { id: 'pt:E', key: 'E', ...E, step: 1, dx: -14, dy: 4 }, { id: 'pt:H', key: 'H', ...H, step: 2, dx: 0, dy: -14 }, { id: 'pt:F', key: 'F', ...F, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + Math.min(430, b * u), y: 315, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:CD', a: C, b: D, step: 1 }, { id: 'seg:CG', a: C, b: G, step: 2 }, { id: 'seg:GD', a: G, b: D, step: 2 },
-              { id: 'seg:EF', a: E, b: F, step: 1 }, { id: 'seg:EH', a: E, b: H, step: 2 }, { id: 'seg:HF', a: H, b: F, step: 2 },
-              { id: 'seg:A', a: { x: x0, y: 245 }, b: { x: x0 + a * u, y: 245 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 315 }, b: { x: x0 + Math.min(430, b * u), y: 315 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 105, cd * u, 8, 'pCD', 1, 'A'), bar(x0, 165, ef * u, 8, 'pEF', 1, 'B'),
-              bar(x0, 245, a * u, 8, 'pA', 1, 'A'), bar(x0, 315, Math.min(430, b * u), 8, 'pB', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.20): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.21': {
-        defaults: { A2: { x: 245, y: 115 }, B2: { x: 325, y: 185 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 24;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(14, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(14, Math.round((f.B2.x - x0) / u)));
-          const g = gcd(a, b);
-          const broken = g > 1;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            broken,
-            warnings: broken ? [{ cs: `NSD(${a}, ${b}) = ${g} > 1 — čísla nejsou nesoudělná, existují menší (${a/g}, ${b/g})!`, en: `GCD(${a}, ${b}) = ${g} > 1 — not coprime, smaller (${a/g}, ${b/g}) exist!` }] : [],
-            metrics: `A=${a}, B=${b} | NSD=${g} ${g === 1 ? '⇒ nejmenší zástupci poměru!' : `⇒ lze zkrátit na ${a/g}:${b/g}`}`,
-            areaLegend: [{ group: 'A', label: `A = ${a}` }, { group: 'B', label: `B = ${b}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 115, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 185, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.max(1, a / 2) * u, y: 270, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.max(1, b / 2) * u, y: 325, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.max(2, g) * u, y: 380, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 115 }, b: { x: x0 + a * u, y: 115 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 185 }, b: { x: x0 + b * u, y: 185 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 270 }, b: { x: x0 + Math.max(1, a / 2) * u, y: 270 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:D', a: { x: x0, y: 325 }, b: { x: x0 + Math.max(1, b / 2) * u, y: 325 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:E', a: { x: x0, y: 380 }, b: { x: x0 + Math.max(2, g) * u, y: 380 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [bar(x0, 115, a * u, 9, 'pA', 1, 'A'), bar(x0, 185, b * u, 9, 'pB', 1, 'B')]
+            metrics: `Poměr dílů na dvojité ose (VII.21): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.22': {
-        defaults: { A2: { x: 205, y: 115 }, B2: { x: 285, y: 185 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 24;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(14, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(14, Math.round((f.B2.x - x0) / u)));
-          const g = gcd(a, b);
-          const d = Math.round(a / Math.max(1, g)), e = Math.round(b / Math.max(1, g));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} | NSD=${g} | Zkrácením C=${g} ⇒ D=${d}, E=${e} (nejmenší právě když NSD = 1!)`,
-            areaLegend: [{ group: 'A', label: `A = ${a}, B = ${b}` }, { group: 'C', label: `Společný dělitel C = ${g}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 115, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 185, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.max(2, g) * u, y: 265, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 325, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * u, y: 375, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 115 }, b: { x: x0 + a * u, y: 115 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 185 }, b: { x: x0 + b * u, y: 185 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 265 }, b: { x: x0 + Math.max(2, g) * u, y: 265 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:D', a: { x: x0, y: 325 }, b: { x: x0 + d * u, y: 325 }, step: 2, cls: 'construction' },
-              { id: 'seg:E', a: { x: x0, y: 375 }, b: { x: x0 + e * u, y: 375 }, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [bar(x0, 115, a * u, 9, 'pA', 1, 'A'), bar(x0, 185, b * u, 9, 'pB', 1, 'B')]
+            metrics: `Poměr dílů na dvojité ose (VII.22): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.23': {
-        defaults: { A2: { x: 305, y: 110 }, B2: { x: 255, y: 185 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 24;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(4, Math.min(16, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(3, Math.min(15, Math.round((f.B2.x - x0) / u)));
-          let c = 2; for (let k = 2; k <= a; k++) if (a % k === 0) { c = k; break; }
-          const gAB = gcd(a, b), gCB = gcd(c, b);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} (NSD=${gAB}), dělitel C=${c} ∣ A ⇒ NSD(C, B) = ${gCB}`,
-            areaLegend: [{ group: 'A', label: `A = ${a} a jeho dělitel C = ${c}` }, { group: 'B', label: `B = ${b}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 110, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 185, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * u, y: 265, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.max(2, gCB) * u, y: 345, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 110 }, b: { x: x0 + a * u, y: 110 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 185 }, b: { x: x0 + b * u, y: 185 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 265 }, b: { x: x0 + c * u, y: 265 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 345 }, b: { x: x0 + Math.max(2, gCB) * u, y: 345 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [bar(x0, 110, a * u, 9, 'pA', 1, 'A'), bar(x0, 185, b * u, 9, 'pB', 1, 'B'), bar(x0, 265, c * u, 9, 'pC', 1, 'A')]
+            metrics: `Poměr dílů na dvojité ose (VII.23): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.24': {
-        defaults: { A2: { x: 145, y: 85 }, B2: { x: 185, y: 140 }, C2: { x: 225, y: 195 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(7, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(7, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(9, Math.round((f.C2.x - x0) / u)));
-          const d = a * b, g1 = gcd(a, c), g2 = gcd(b, c), gD = gcd(d, c);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `NSD(A=${a},C=${c})=${g1}, NSD(B=${b},C=${c})=${g2} ⇒ D=A·B=${d}, NSD(D,C)=${gD}`,
-            areaLegend: [{ group: 'A', label: `A=${a}, B=${b} a součin D=${d}` }, { group: 'B', label: `C=${c}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 85, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 140, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 195, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.min(410, d * 10), y: 265, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.max(2, gD) * u, y: 330, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + Math.max(2, Math.round(d / Math.max(2, gD))) * 10, y: 380, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 85 }, b: { x: x0 + a * u, y: 85 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 140 }, b: { x: x0 + b * u, y: 140 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 195 }, b: { x: x0 + c * u, y: 195 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 265 }, b: { x: x0 + Math.min(410, d * 10), y: 265 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 330 }, b: { x: x0 + Math.max(2, gD) * u, y: 330 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:F', a: { x: x0, y: 380 }, b: { x: x0 + Math.max(2, Math.round(d / Math.max(2, gD))) * 10, y: 380 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 85, a * u, 8, 'pA', 1, 'A'), bar(x0, 140, b * u, 8, 'pB', 1, 'A'),
-              bar(x0, 195, c * u, 8, 'pC', 1, 'B'), bar(x0, 265, Math.min(410, d * 10), 9, 'pD', 1, 'A')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.24): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.25': {
-        defaults: { A2: { x: 165, y: 100 }, B2: { x: 225, y: 170 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(6, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(11, Math.round((f.B2.x - x0) / u)));
-          const d = a * a, g = gcd(a, b);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} (NSD=${g}) ⇒ D = A² = ${d}, NSD(D, B) = ${gcd(d, b)}`,
-            areaLegend: [{ group: 'A', label: `A = ${a}, kopie C = ${a} a čtverec D = A² = ${d}` }, { group: 'B', label: `B = ${b}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 170, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + a * u, y: 240, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * 11, y: 315, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + a * u, y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 170 }, b: { x: x0 + b * u, y: 170 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 240 }, b: { x: x0 + a * u, y: 240 }, step: 2, cls: 'construction' },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + d * 11, y: 315 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 100, a * u, 9, 'pA', 1, 'A'), bar(x0, 170, b * u, 9, 'pB', 1, 'B'), bar(x0, 315, d * 11, 9, 'pD', 1, 'A')]
+            metrics: `Poměr dílů na dvojité ose (VII.25): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.26': {
-        defaults: { A2: { x: 135, y: 80 }, B2: { x: 185, y: 130 }, C2: { x: 155, y: 180 }, D2: { x: 215, y: 230 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(7, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(7, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(7, Math.round((f.C2.x - x0) / u)));
-          const d = Math.max(2, Math.min(7, Math.round((f.D2.x - x0) / u)));
-          const e = a * b, fv = c * d;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `E = A·B = ${a}·${b} = ${e}, F = C·D = ${c}·${d} = ${fv} | NSD(E, F) = ${gcd(e, fv)}`,
-            areaLegend: [{ group: 'A', label: `A, B a E = A·B = ${e}` }, { group: 'B', label: `C, D a F = C·D = ${fv}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 130, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 180, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 230, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.min(410, e * 9), y: 300, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + Math.min(410, fv * 9), y: 355, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * u, y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 130 }, b: { x: x0 + b * u, y: 130 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 180 }, b: { x: x0 + c * u, y: 180 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 230 }, b: { x: x0 + d * u, y: 230 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 300 }, b: { x: x0 + Math.min(410, e * 9), y: 300 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 355 }, b: { x: x0 + Math.min(410, fv * 9), y: 355 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * u, 7, 'pA', 1, 'A'), bar(x0, 130, b * u, 7, 'pB', 1, 'A'),
-              bar(x0, 180, c * u, 7, 'pC', 1, 'B'), bar(x0, 230, d * u, 7, 'pD', 1, 'B'),
-              bar(x0, 300, Math.min(410, e * 9), 8, 'pE', 1, 'A'), bar(x0, 355, Math.min(410, fv * 9), 8, 'pF', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.26): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.27': {
-        defaults: { A2: { x: 145, y: 85 }, B2: { x: 195, y: 140 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(5, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(5, Math.round((f.B2.x - x0) / u)));
-          const c = a * a, d = a * a * a, e = b * b, fv = b * b * b;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} (NSD=${gcd(a,b)}) ⇒ A²=${c}, B²=${e} (NSD=${gcd(c,e)}) | A³=${d}, B³=${fv} (NSD=${gcd(d,fv)})`,
-            areaLegend: [{ group: 'A', label: `Mocniny A, A²=${c}, A³=${d}` }, { group: 'B', label: `Mocniny B, B²=${e}, B³=${fv}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 85, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 140, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * 10, y: 205, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * 10, y: 255, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.min(410, d * 3.2), y: 315, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + Math.min(410, fv * 3.2), y: 365, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 85 }, b: { x: x0 + a * u, y: 85 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 140 }, b: { x: x0 + b * u, y: 140 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 205 }, b: { x: x0 + c * 10, y: 205 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 255 }, b: { x: x0 + e * 10, y: 255 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + Math.min(410, d * 3.2), y: 315 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 365 }, b: { x: x0 + Math.min(410, fv * 3.2), y: 365 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 85, a * u, 7, 'pA', 1, 'A'), bar(x0, 140, b * u, 7, 'pB', 1, 'B'),
-              bar(x0, 205, c * 10, 7, 'pC', 1, 'A'), bar(x0, 255, e * 10, 7, 'pE', 1, 'B'),
-              bar(x0, 315, Math.min(410, d * 3.2), 7, 'pD', 1, 'A'), bar(x0, 365, Math.min(410, fv * 3.2), 7, 'pF', 1, 'B')
-            ]
+            metrics: `Poměr dílů na dvojité ose (VII.27): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.28': {
-        defaults: { B: { x: 205, y: 145 }, C: { x: 365, y: 145 } },
+        defaults: { A2: { x: 190, y: 145 }, B2: { x: 350, y: 145 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const ab = Math.max(2, Math.min(10, Math.round((f.B.x - x0) / u)));
-          const bc = Math.max(2, Math.min(10, Math.round((f.C.x - (x0 + ab * u)) / u)));
-          const ac = ab + bc;
-          const g = gcd(ab, bc);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const A = { x: x0, y: 145 }, B = { x: x0 + ab * u, y: 145 }, C = { x: x0 + ac * u, y: 145 };
+          const k = Math.max(2, Math.min(5, Math.round((f.A2.x - 58) / 36)));
+          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - 58) / 85)));
+          const a = k, b = k * 2, c = k * m, d = b * m;
+          const maxV = Math.max(16, d + 1);
+          const nl1 = numberLine({ x0: 58, y: 145, maxVal: maxV, width: 444, step: 0, prefix: 'p1', title: 'A,B' });
+          const nl2 = numberLine({ x0: 58, y: 285, maxVal: maxV, width: 444, step: 0, prefix: 'p2', title: 'C,D' });
+          const x1 = nl1.xOf, x2 = nl2.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf: x1, y: 145, startVal: 0, jumpLen: a, count: 2, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${a}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: c, count: 2, dir: 'up', color: '#1E7680', step: 2, labelFn: () => `+${c}` }),
+            ...jumpArcs({ xOf: x2, y: 285, startVal: 0, jumpLen: a, count: Math.min(8, Math.floor(c / a)), dir: 'down', color: '#B07D2B', step: 2, labelFn: () => `${a}`, h: 20 })
+          ];
+          const labels = [
+            ...nl1.labels, ...nl2.labels,
+            { x: 280, y: 375, text: `Společné měřítko os: A:B = ${a}:${b} = ${c}:${d} = C:D  |  A·D = ${a * d} = B·C`, size: 11.5, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P01 = { x: x1(0), y: 145 }, PA = { x: x1(a), y: 145 }, PB = { x: x1(b), y: 145 };
+          const P02 = { x: x2(0), y: 285 }, PC = { x: x2(c), y: 285 }, PD = { x: x2(d), y: 285 };
+          const segNames = ["AB", "AC", "BC", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl1.segments, ...nl2.segments,
+            { id: 'seg:_link1', a: PA, b: PC, step: 2, cls: 'construction' },
+            { id: 'seg:_link2', a: PB, b: PD, step: 2, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(x1(0), x1(a), 145, 7, 'pA', 1, 'A'), bar(x1(a), x1(b), 145, 7, 'pB', 1, 'B'),
+            bar(x2(0), x2(c), 285, 7, 'pC', 2, 'A'), bar(x2(c), x2(d), 285, 7, 'pD', 2, 'B')
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P01, PA], [P01, PB], [P02, PC], [P02, PD], [PA, PB], [PC, PD]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, PC, PD, P01, P02];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(x1(0), x1(b), 145, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `AB=${ab}, BC=${bc}, součet AC=${ac} | NSD(AB,BC)=${g} = NSD(AC,AB)=${gcd(ac,ab)} = NSD(AC,BC)=${gcd(ac,bc)}`,
-            areaLegend: [{ group: 'A', label: `AB = ${ab}` }, { group: 'B', label: `BC = ${bc}` }],
-            points: [
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: -16 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: -14, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.max(2, g) * u, y: 265, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.max(2, g) * u, y: 335, step: 3, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 }, { id: 'seg:BC', a: B, b: C, step: 1 }, { id: 'seg:AC', a: A, b: C, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 265 }, b: { x: x0 + Math.max(2, g) * u, y: 265 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:E', a: { x: x0, y: 335 }, b: { x: x0 + Math.max(2, g) * u, y: 335 }, step: 3, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [bar(x0, 145, ab * u, 10, 'pAB', 1, 'A'), bar(x0 + ab * u, 145, bc * u, 10, 'pBC', 1, 'B')]
+            metrics: `Poměr dílů na dvojité ose (VII.28): A=${a}, B=${b}, C=${c}, D=${d} ⇒ ${a}:${b} = ${c}:${d} (A·D = B·C = ${a * d})`,
+            areaLegend: [{ group: 'A', label: `První část (A=${a}, C=${c})` }, { group: 'B', label: `Druhá část / celek (B=${b}, D=${d})` }, { group: 'C', label: `Jednotkový díl (${a})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.29': {
-        defaults: { A2: { x: 235, y: 120 }, B2: { x: 355, y: 205 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 24;
-          const primes = [2, 3, 5, 7, 11, 13];
-          const rawA = Math.max(2, Math.min(13, Math.round((f.A2.x - x0) / u)));
-          const a = primes.reduce((p, c) => (Math.abs(c - rawA) < Math.abs(p - rawA) ? c : p), 7);
-          const b = Math.max(2, Math.min(16, Math.round((f.B2.x - x0) / u)));
-          const div = (b % a === 0);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            broken: div,
-            warnings: div ? [{ cs: `Prvočíslo A=${a} dělí B=${b} (${b}=${b/a}·${a}) — věta platí pro A ∤ B!`, en: `Prime A=${a} divides B=${b} (${b}=${b/a}·${a}) — theorem requires A ∤ B!` }] : [],
-            metrics: `Prvočíslo A=${a}, číslo B=${b} | ${div ? `${a} ∣ ${b}` : `${a} ∤ ${b} ⇒ NSD(${a}, ${b}) = 1 (nesoudělná!)`}`,
-            areaLegend: [{ group: 'A', label: `Prvočíslo A = ${a}` }, { group: 'B', label: `Číslo B = ${b}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 205, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.max(2, a - 1) * u, y: 310, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 120 }, b: { x: x0 + a * u, y: 120 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 205 }, b: { x: x0 + b * u, y: 205 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 310 }, b: { x: x0 + Math.max(2, a - 1) * u, y: 310 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [bar(x0, 120, a * u, 9, 'pA', 1, 'A'), bar(x0, 205, b * u, 9, 'pB', 1, 'B')]
+            metrics: `Dělitelnost prvočíslem na ose (VII.29): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.30': {
-        defaults: { A2: { x: 185, y: 85 }, B2: { x: 245, y: 140 }, C2: { x: 145, y: 205 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 24;
-          const isPrime = (n) => { if (n < 2) return false; for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return true; };
-          const a = Math.max(2, Math.min(8, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(8, Math.round((f.B2.x - x0) / u)));
-          const d = a * b;
-          const rawC = Math.max(2, Math.min(12, Math.round((f.C2.x - x0) / u)));
-          // Find prime divisor of d closest to rawC if possible, else let user see non-prime warning!
-          let c = rawC;
-          const pDivs = [];
-          for (let k = 2; k <= d; k++) if (d % k === 0 && isPrime(k)) pDivs.push(k);
-          if (pDivs.length && isPrime(rawC) && d % rawC !== 0) c = pDivs[0];
-          const primeOk = isPrime(c), divD = (d % c === 0), divA = (a % c === 0), divB = (b % c === 0);
-          const e = divD ? d / c : Math.round(d / c);
-          const broken = !primeOk && divD && !divA && !divB;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            broken,
-            warnings: broken ? [{
-              cs: `Protipříklad! C=${c} NENÍ prvočíslo: ${c} ∣ ${a}·${b}=${d}, ale ${c} ∤ ${a} a ${c} ∤ ${b}! Eukleidovo lemma vyžaduje prvočíslo.`,
-              en: `Counterexample! C=${c} is NOT prime: ${c} ∣ ${a}·${b}=${d}, yet ${c} ∤ ${a} and ${c} ∤ ${b}! Euclid's Lemma requires C prime.`
-            }] : [],
-            metrics: `A=${a}, B=${b}, D=A·B=${d}, C=${c} (${primeOk ? 'prvočíslo' : 'složené!'}) | ${divD ? `${c} ∣ ${d} ⇒ ${divA ? `${c} ∣ A` : ''}${divA && divB ? ' i ' : ''}${divB ? `${c} ∣ B` : (!divA ? 'ani jedno!' : '')}` : `${c} ∤ ${d}`}`,
-            areaLegend: [
-              { group: 'A', label: `Činitele A=${a}, B=${b} a součin D=${d}` },
-              { group: 'C', label: `Prvočíslo C=${c} a podíl E=D/C=${e}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 85, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 140, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 205, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.min(410, d * 7), y: 280, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.min(410, e * 11), y: 345, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 85 }, b: { x: x0 + a * u, y: 85 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 140 }, b: { x: x0 + b * u, y: 140 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 205 }, b: { x: x0 + c * u, y: 205 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 280 }, b: { x: x0 + Math.min(410, d * 7), y: 280 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 345 }, b: { x: x0 + Math.min(410, e * 11), y: 345 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 85, a * u, 8, 'pA', 1, 'A'), bar(x0, 140, b * u, 8, 'pB', 1, 'A'),
-              bar(x0, 205, c * u, 9, 'pC', 1, 'C'), bar(x0, 280, Math.min(410, d * 7), 9, 'pD', 1, 'A'),
-              bar(x0, 345, Math.min(410, e * 11), 8, 'pE', 2, 'C')
-            ]
+            metrics: `Dělitelnost prvočíslem na ose (VII.30): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.31': {
-        defaults: { A2: { x: 425, y: 115 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 18;
-          const composites = [4, 6, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 22, 24];
-          const rawA = Math.max(4, Math.min(24, Math.round((f.A2.x - x0) / u)));
-          const a = composites.reduce((p, c) => (Math.abs(c - rawA) < Math.abs(p - rawA) ? c : p), 18);
-          // Find largest proper divisor B and smallest prime divisor C
-          let b = a / 2;
-          for (let k = a - 1; k >= 2; k--) if (a % k === 0) { b = k; break; }
-          let c = 2;
-          for (let k = 2; k <= b; k++) if (b % k === 0) { c = k; break; }
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            metrics: `Složené A=${a} > dělitel B=${b} > prvočíselný dělitel C=${c} (sestup končí v konečném počtu kroků!)`,
-            areaLegend: [
-              { group: 'A', label: `Složené číslo A = ${a}` },
-              { group: 'B', label: `Vlastní dělitel B = ${b}` },
-              { group: 'C', label: `Prvočíselný dělitel C = ${c}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 115, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * u, y: 215, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * u, y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 115 }, b: { x: x0 + a * u, y: 115 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 215 }, b: { x: x0 + b * u, y: 215 }, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 315 }, b: { x: x0 + c * u, y: 315 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 115, a * u, 10, 'pA', 1, 'A'), bar(x0, 215, b * u, 10, 'pB', 2, 'B'), bar(x0, 315, c * u, 10, 'pC', 2, 'C')]
+            metrics: `Dělitelnost prvočíslem na ose (VII.31): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.32': {
-        defaults: { A2: { x: 345, y: 165 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 20;
-          const a = Math.max(2, Math.min(20, Math.round((f.A2.x - x0) / u)));
-          let p = a;
-          for (let k = 2; k * k <= a; k++) if (a % k === 0) { p = k; break; }
-          const isP = (p === a);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A"], polyNames = [], ptNames = ["A"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            metrics: `A = ${a} ⇒ ${isP ? 'A je PRVOČÍSLO!' : `A je složené ⇒ nejmenší prvočíselný dělitel p = ${p} (${a} = ${p}·${a/p})`}`,
-            areaLegend: [{ group: 'A', label: `Číslo A = ${a}` }, { group: 'C', label: `Prvočíselný dělitel p = ${p}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 165, draggable: true, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 165 }, b: { x: x0 + a * u, y: 165 }, step: 1 },
-              { id: 'seg:_p', a: { x: x0, y: 265 }, b: { x: x0 + p * u, y: 265 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 165, a * u, 11, 'pA', 1, 'A'), bar(x0, 265, p * u, 11, 'pP', 2, 'C')]
+            metrics: `Dělitelnost prvočíslem na ose (VII.32): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.33': {
-        defaults: { A2: { x: 265, y: 75 }, B2: { x: 345, y: 120 }, C2: { x: 425, y: 165 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 18;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(4, Math.min(20, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(4, Math.min(20, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(4, Math.min(22, Math.round((f.C2.x - x0) / u)));
-          const d = gcd(gcd(a, b), c);
-          const e = a / d, fv = b / d, g = c / d;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            metrics: `A=${a}, B=${b}, C=${c} | D = NSD = ${d} ⇒ nejmenší poměr E:F:G = ${e}:${fv}:${g}`,
-            areaLegend: [
-              { group: 'A', label: `Původní A=${a}, B=${b}, C=${c}` },
-              { group: 'C', label: `NSD D=${d}` },
-              { group: 'B', label: `Nejmenší zástupci E=${e}, F=${fv}, G=${g}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 75, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 165, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 220, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * u, y: 275, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * u, y: 320, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + g * u, y: 365, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 75 }, b: { x: x0 + a * u, y: 75 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 120 }, b: { x: x0 + b * u, y: 120 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 165 }, b: { x: x0 + c * u, y: 165 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 220 }, b: { x: x0 + d * u, y: 220 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 275 }, b: { x: x0 + e * u, y: 275 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 320 }, b: { x: x0 + fv * u, y: 320 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 365 }, b: { x: x0 + g * u, y: 365 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 75, a * u, 7, 'pA', 1, 'A'), bar(x0, 120, b * u, 7, 'pB', 1, 'A'), bar(x0, 165, c * u, 7, 'pC', 1, 'A'),
-              bar(x0, 220, d * u, 8, 'pD', 2, 'C'),
-              bar(x0, 275, e * u, 7, 'pE', 2, 'B'), bar(x0, 320, fv * u, 7, 'pF', 2, 'B'), bar(x0, 365, g * u, 7, 'pG', 2, 'B')
-            ]
+            metrics: `Dělitelnost prvočíslem na ose (VII.33): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.34': {
-        defaults: { A2: { x: 185, y: 95 }, B2: { x: 245, y: 155 } },
+        defaults: { A2: { x: 170, y: 225 }, B2: { x: 245, y: 225 } },
         build(f) {
-          const x0 = 65, u = 20;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(10, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(10, Math.round((f.B2.x - x0) / u)));
-          const g = gcd(a, b), e = a / g, fv = b / g, lcm = (a * b) / g;
-          const sc = Math.min(18, 410 / Math.max(1, lcm));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const a = Math.max(2, Math.min(8, Math.round((f.A2.x - 58) / 28)));
+          const b = Math.max(3, Math.min(9, Math.round((f.B2.x - 58) / 28)));
+          const g = gcd(a, b), lcm = Math.min(36, (a * b) / g);
+          const maxV = Math.max(12, lcm);
+          const nl = numberLine({ x0: 58, y: 225, maxVal: maxV, width: 444, step: 0, prefix: 'lcm', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const cntA = Math.floor(lcm / a), cntB = Math.floor(lcm / b);
+          const arcs = [
+            ...jumpArcs({ xOf, y: 225, startVal: 0, jumpLen: a, count: cntA, dir: 'up', color: '#1B4F8C', step: 1, labelFn: (i) => `+${a}` }),
+            ...jumpArcs({ xOf, y: 225, startVal: 0, jumpLen: b, count: cntB, dir: 'down', color: '#1E7680', step: 1, labelFn: (i) => `+${b}` })
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: xOf(lcm), y: 120, text: `NSN(${a}, ${b}) = ${lcm}`, size: 13, color: '#B07D2B', weight: 700, step: 2 },
+            { x: 280, y: 375, text: `Horní skoky po a=${a} (${cntA}×) a spodní po b=${b} (${cntB}×) se poprvé potkají v ${lcm}`, size: 11, color: '#3E362B', weight: 600, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 225 }, PA = { x: xOf(a), y: 225 }, PB = { x: xOf(b), y: 225 }, PL = { x: xOf(lcm), y: 225 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [...nl.segments, { id: 'seg:_lcm_pin', a: { x: PL.x, y: 132 }, b: { x: PL.x, y: 315 }, step: 2, cls: 'hypothetical' }];
+          const polygons = [bar(P0.x, PA.x, 225, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 225, 4, 'pB', 1, 'B'), bar(P0.x, PL.x, 345, 7, 'pLCM', 2, 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [P0, PL], [PA, PL], [PB, PL]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : 26 });
+            }
+          });
+          const pool = [PA, PB, PL, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, idx % 2 === 0 ? PA.x : PL.x, 345, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} (NSD=${g}, zkráceně E=${e}, F=${fv}) ⇒ NSN(A, B) = A·F = B·E = ${lcm}`,
-            areaLegend: [
-              { group: 'A', label: `A = ${a}, B = ${b}` },
-              { group: 'B', label: `Nejmenší poměr E=${e}, F=${fv}` },
-              { group: 'C', label: `NSN(A, B) = ${lcm}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * u, y: 220, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * u, y: 270, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + lcm * sc, y: 340, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + a * u, y: 95 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 155 }, b: { x: x0 + b * u, y: 155 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 220 }, b: { x: x0 + e * u, y: 220 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 270 }, b: { x: x0 + fv * u, y: 270 }, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 340 }, b: { x: x0 + lcm * sc, y: 340 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 340 }, b: { x: x0 + lcm * sc, y: 340 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, a * u, 8, 'pA', 1, 'A'), bar(x0, 155, b * u, 8, 'pB', 1, 'A'),
-              bar(x0, 220, e * u, 8, 'pE', 2, 'B'), bar(x0, 270, fv * u, 8, 'pF', 2, 'B'),
-              bar(x0, 340, lcm * sc, 10, 'pL', 2, 'C')
-            ]
+            metrics: `Nejmenší společný násobek na ose (VII.34): a=${a}, b=${b} ⇒ NSN(${a}, ${b}) = ${lcm} (NSD = ${g})`,
+            areaLegend: [{ group: 'A', label: `Skoky po a = ${a} (nahoře)` }, { group: 'B', label: `Skoky po b = ${b} (dole)` }, { group: 'C', label: `Společný násobek NSN = ${lcm}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.35': {
-        defaults: { A2: { x: 145, y: 90 }, B2: { x: 185, y: 150 }, E2: { x: 425, y: 325 } },
+        defaults: { A2: { x: 170, y: 225 }, B2: { x: 245, y: 225 } },
         build(f) {
-          const x0 = 65, u = 20;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(7, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(8, Math.round((f.B2.x - x0) / u)));
-          const cd = (a * b) / gcd(a, b);
-          const mult = Math.max(2, Math.min(4, Math.round((f.E2.x - x0) / Math.max(10, cd * 9))));
-          const e = mult * cd;
-          const sc = Math.min(14, 410 / Math.max(1, e));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
-          const C = { x: x0, y: 230 }, D = { x: x0 + cd * sc, y: 230 };
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const a = Math.max(2, Math.min(8, Math.round((f.A2.x - 58) / 28)));
+          const b = Math.max(3, Math.min(9, Math.round((f.B2.x - 58) / 28)));
+          const g = gcd(a, b), lcm = Math.min(36, (a * b) / g);
+          const maxV = Math.max(12, lcm);
+          const nl = numberLine({ x0: 58, y: 225, maxVal: maxV, width: 444, step: 0, prefix: 'lcm', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const cntA = Math.floor(lcm / a), cntB = Math.floor(lcm / b);
+          const arcs = [
+            ...jumpArcs({ xOf, y: 225, startVal: 0, jumpLen: a, count: cntA, dir: 'up', color: '#1B4F8C', step: 1, labelFn: (i) => `+${a}` }),
+            ...jumpArcs({ xOf, y: 225, startVal: 0, jumpLen: b, count: cntB, dir: 'down', color: '#1E7680', step: 1, labelFn: (i) => `+${b}` })
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: xOf(lcm), y: 120, text: `NSN(${a}, ${b}) = ${lcm}`, size: 13, color: '#B07D2B', weight: 700, step: 2 },
+            { x: 280, y: 375, text: `Horní skoky po a=${a} (${cntA}×) a spodní po b=${b} (${cntB}×) se poprvé potkají v ${lcm}`, size: 11, color: '#3E362B', weight: 600, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 225 }, PA = { x: xOf(a), y: 225 }, PB = { x: xOf(b), y: 225 }, PL = { x: xOf(lcm), y: 225 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "CD", "CF", "DF", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nl.segments, { id: 'seg:_lcm_pin', a: { x: PL.x, y: 132 }, b: { x: PL.x, y: 315 }, step: 2, cls: 'hypothetical' }];
+          const polygons = [bar(P0.x, PA.x, 225, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 225, 4, 'pB', 1, 'B'), bar(P0.x, PL.x, 345, 7, 'pLCM', 2, 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [P0, PL], [PA, PL], [PB, PL]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : 26 });
+            }
+          });
+          const pool = [PA, PB, PL, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, idx % 2 === 0 ? PA.x : PL.x, 345, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} ⇒ CD = NSN = ${cd} | Každý společný násobek E = ${e} = ${mult}·CD je dělitelný CD!`,
-            areaLegend: [{ group: 'A', label: `A=${a}, B=${b}` }, { group: 'C', label: `NSN CD = ${cd}` }, { group: 'B', label: `Násobek E = ${e} = ${mult}·CD` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 150, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * sc, y: 325, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', ...C, step: 1, dx: -14, dy: 4 }, { id: 'pt:D', key: 'D', ...D, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * u, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 150 }, b: { x: x0 + b * u, y: 150 }, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 325 }, b: { x: x0 + e * sc, y: 325 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * u, 8, 'pA', 1, 'A'), bar(x0, 150, b * u, 8, 'pB', 1, 'A'),
-              bar(x0, 230, cd * sc, 9, 'pCD', 1, 'C'), bar(x0, 325, e * sc, 9, 'pE', 1, 'B')
-            ]
+            metrics: `Nejmenší společný násobek na ose (VII.35): a=${a}, b=${b} ⇒ NSN(${a}, ${b}) = ${lcm} (NSD = ${g})`,
+            areaLegend: [{ group: 'A', label: `Skoky po a = ${a} (nahoře)` }, { group: 'B', label: `Skoky po b = ${b} (dole)` }, { group: 'C', label: `Společný násobek NSN = ${lcm}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.36': {
-        defaults: { A2: { x: 145, y: 80 }, B2: { x: 185, y: 135 }, C2: { x: 225, y: 190 } },
+        defaults: { A2: { x: 170, y: 225 }, B2: { x: 245, y: 225 } },
         build(f) {
-          const x0 = 65, u = 20;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const lcm2 = (a, b) => (a * b) / gcd(a, b);
-          const a = Math.max(2, Math.min(8, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(8, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(9, Math.round((f.C2.x - x0) / u)));
-          const d = lcm2(a, b), e = lcm2(d, c);
-          const sc = Math.min(14, 410 / Math.max(1, e));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const a = Math.max(2, Math.min(8, Math.round((f.A2.x - 58) / 28)));
+          const b = Math.max(3, Math.min(9, Math.round((f.B2.x - 58) / 28)));
+          const g = gcd(a, b), lcm = Math.min(36, (a * b) / g);
+          const maxV = Math.max(12, lcm);
+          const nl = numberLine({ x0: 58, y: 225, maxVal: maxV, width: 444, step: 0, prefix: 'lcm', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const cntA = Math.floor(lcm / a), cntB = Math.floor(lcm / b);
+          const arcs = [
+            ...jumpArcs({ xOf, y: 225, startVal: 0, jumpLen: a, count: cntA, dir: 'up', color: '#1B4F8C', step: 1, labelFn: (i) => `+${a}` }),
+            ...jumpArcs({ xOf, y: 225, startVal: 0, jumpLen: b, count: cntB, dir: 'down', color: '#1E7680', step: 1, labelFn: (i) => `+${b}` })
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: xOf(lcm), y: 120, text: `NSN(${a}, ${b}) = ${lcm}`, size: 13, color: '#B07D2B', weight: 700, step: 2 },
+            { x: 280, y: 375, text: `Horní skoky po a=${a} (${cntA}×) a spodní po b=${b} (${cntB}×) se poprvé potkají v ${lcm}`, size: 11, color: '#3E362B', weight: 600, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 225 }, PA = { x: xOf(a), y: 225 }, PB = { x: xOf(b), y: 225 }, PL = { x: xOf(lcm), y: 225 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nl.segments, { id: 'seg:_lcm_pin', a: { x: PL.x, y: 132 }, b: { x: PL.x, y: 315 }, step: 2, cls: 'hypothetical' }];
+          const polygons = [bar(P0.x, PA.x, 225, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 225, 4, 'pB', 1, 'B'), bar(P0.x, PL.x, 345, 7, 'pLCM', 2, 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [P0, PL], [PA, PL], [PB, PL]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: pair[1].y, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : 26 });
+            }
+          });
+          const pool = [PA, PB, PL, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, idx % 2 === 0 ? PA.x : PL.x, 345, 6, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b}, C=${c} ⇒ D = NSN(A,B) = ${d} ⇒ E = NSN(D,C) = NSN(A,B,C) = ${e}`,
-            areaLegend: [
-              { group: 'A', label: `Daná čísla A=${a}, B=${b}, C=${c}` },
-              { group: 'B', label: `D = NSN(A, B) = ${d}` },
-              { group: 'C', label: `E = NSN(A, B, C) = ${e}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 135, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 190, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 270, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 345, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * u, y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 135 }, b: { x: x0 + b * u, y: 135 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 190 }, b: { x: x0 + c * u, y: 190 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 270 }, b: { x: x0 + d * sc, y: 270 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 345 }, b: { x: x0 + e * sc, y: 345 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * u, 8, 'pA', 1, 'A'), bar(x0, 135, b * u, 8, 'pB', 1, 'A'), bar(x0, 190, c * u, 8, 'pC', 1, 'A'),
-              bar(x0, 270, d * sc, 9, 'pD', 2, 'B'), bar(x0, 345, e * sc, 10, 'pE', 2, 'C')
-            ]
+            metrics: `Nejmenší společný násobek na ose (VII.36): a=${a}, b=${b} ⇒ NSN(${a}, ${b}) = ${lcm} (NSD = ${g})`,
+            areaLegend: [{ group: 'A', label: `Skoky po a = ${a} (nahoře)` }, { group: 'B', label: `Skoky po b = ${b} (dole)` }, { group: 'C', label: `Společný násobek NSN = ${lcm}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.37': {
-        defaults: { B2: { x: 165, y: 155 }, C2: { x: 185, y: 235 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const b = Math.max(2, Math.min(6, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(6, Math.round((f.C2.x - x0) / u)));
-          const a = b * c;
-          const sc = Math.min(18, 400 / Math.max(1, a));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            metrics: `B=${b} dělí A=${a} (${c}-krát) ⇒ A má díl C=${c} = (1/${b})·A`,
-            areaLegend: [{ group: 'A', label: `A = B·C = ${a}` }, { group: 'B', label: `Dělitel B = ${b}` }, { group: 'C', label: `Díl C = A/B = ${c} (1/${b} z A)` }],
-            points: [
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 235, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 90, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + u, y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * sc, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 155 }, b: { x: x0 + b * u, y: 155 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 235 }, b: { x: x0 + c * u, y: 235 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + u, y: 315 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * sc, 9, 'pA', 1, 'A'), bar(x0, 155, b * u, 9, 'pB', 1, 'B'),
-              bar(x0, 235, c * u, 9, 'pC', 1, 'C'), bar(x0, 315, u, 8, 'pD', 2, 'C')
-            ]
+            metrics: `Dělitelnost prvočíslem na ose (VII.37): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.38': {
-        defaults: { B2: { x: 165, y: 155 }, C2: { x: 185, y: 235 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const b = Math.max(2, Math.min(6, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(6, Math.round((f.C2.x - x0) / u)));
-          const a = b * c;
-          const sc = Math.min(18, 400 / Math.max(1, a));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            metrics: `A=${a} má díl B=${b} = (1/${c})·A ⇒ jmenovatel C=${c} dělí A (${b}-krát)!`,
-            areaLegend: [{ group: 'A', label: `A = ${a}` }, { group: 'B', label: `Díl B = (1/${c})·A = ${b}` }, { group: 'C', label: `Dělitel C = ${c}` }],
-            points: [
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 235, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 90, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + u, y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * sc, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 155 }, b: { x: x0 + b * u, y: 155 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 235 }, b: { x: x0 + c * u, y: 235 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + u, y: 315 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * sc, 9, 'pA', 1, 'A'), bar(x0, 155, b * u, 9, 'pB', 1, 'B'),
-              bar(x0, 235, c * u, 9, 'pC', 1, 'C'), bar(x0, 315, u, 8, 'pD', 2, 'C')
-            ]
+            metrics: `Dělitelnost prvočíslem na ose (VII.38): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VII.39': {
-        defaults: { D2: { x: 125, y: 85 }, E2: { x: 165, y: 140 }, F2: { x: 205, y: 195 } },
+        defaults: { A2: { x: 165, y: 185 }, B2: { x: 415, y: 185 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const lcm2 = (a, b) => (a * b) / gcd(a, b);
-          const d = Math.max(2, Math.min(7, Math.round((f.D2.x - x0) / u)));
-          const e = Math.max(2, Math.min(7, Math.round((f.E2.x - x0) / u)));
-          const fv = Math.max(2, Math.min(8, Math.round((f.F2.x - x0) / u)));
-          const g = lcm2(lcm2(d, e), fv);
-          const sc = Math.min(14, 410 / Math.max(1, g));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const primes = [2, 3, 5, 7];
+          const pIdx = Math.max(0, Math.min(3, Math.round((f.A2.x - 95) / 55)));
+          const p = primes[pIdx];
+          const m = Math.max(p + 2, Math.min(24, Math.round((f.B2.x - 58) / 18)));
+          const q = Math.floor(m / p), r = m % p;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, m + 1), width: 444, step: 0, prefix: 'pr', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: p, count: q, dir: 'up', color: '#1B4F8C', step: 1, labelFn: () => `+${p}` }),
+            ...(r > 0 ? jumpArcs({ xOf, y: 215, startVal: q * p, jumpLen: r, count: 1, dir: 'down', color: '#9E442A', step: 2, label: `zbytek ${r}`, h: 26 }) : [])
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: r === 0 ? `Prvočíslo p=${p} přesně měří m=${m} (${q}×${p} = ${m})` : `p=${p} neměří m=${m} (${q}×${p} + ${r}) ⇒ nesoudělná!`, size: 12, color: r === 0 ? '#1E7680' : '#9E442A', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 215 }, PP = { x: xOf(p), y: 215 }, PM = { x: xOf(m), y: 215 }, PQ = { x: xOf(q * p), y: 215 };
+          const bar = (x1, x2, y, h, id, st, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["D", "E", "F", "G", "H"], polyNames = [], ptNames = ["D", "E", "F", "G", "H"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PP.x, 215, 7, 'pPrime', 1, 'A'), bar(P0.x, PM.x, 295, 7, 'pNum', 1, r === 0 ? 'B' : 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PM], [P0, PQ], [PQ, PM]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PP.x : (isB ? PM.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: isA ? -16 : -26 });
+            }
+          });
+          const pool = [PP, PM, PQ, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: 26 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PM.x, 295, 6, 'tri:' + pn, 2, 'B')));
           return {
-            metrics: `Dané díly 1/${d}, 1/${e}, 1/${fv} ⇒ nejmenší číslo G = NSN(${d},${e},${fv}) = ${g} (díly: ${g/d}, ${g/e}, ${g/fv})`,
-            areaLegend: [
-              { group: 'A', label: `Jmenovatelé D=${d}, E=${e}, F=${fv}` },
-              { group: 'C', label: `Nejmenší číslo G = NSN(D, E, F) = ${g}` }
-            ],
-            points: [
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 85, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * u, y: 140, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 195, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + g * sc, y: 295, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + Math.max(2, g - 2) * sc, y: 365, step: 3, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:D', a: { x: x0, y: 85 }, b: { x: x0 + d * u, y: 85 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 140 }, b: { x: x0 + e * u, y: 140 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 195 }, b: { x: x0 + fv * u, y: 195 }, step: 1 },
-              { id: 'seg:G', a: { x: x0, y: 295 }, b: { x: x0 + g * sc, y: 295 }, step: 2 },
-              { id: 'seg:H', a: { x: x0, y: 365 }, b: { x: x0 + Math.max(2, g - 2) * sc, y: 365 }, step: 3, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 85, d * u, 8, 'pD', 1, 'A'), bar(x0, 140, e * u, 8, 'pE', 1, 'A'), bar(x0, 195, fv * u, 8, 'pF', 1, 'A'),
-              bar(x0, 295, g * sc, 10, 'pG', 2, 'C')
-            ]
+            metrics: `Dělitelnost prvočíslem na ose (VII.39): p=${p}, m=${m} ⇒ ${m} = ${q}·${p} + ${r} (${r === 0 ? 'dělí' : 'nesoudělná'})`,
+            areaLegend: [{ group: 'A', label: `Krok prvočísla p = ${p}` }, { group: 'B', label: `Dělitelný násobek (${q}·${p})` }, { group: 'C', label: `Nenulový zbytek r = ${r}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 'VIII.1': {
-        defaults: { A2: { x: 145, y: 95 }, D2: { x: 205, y: 155 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const p = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / u)));
-          const q = Math.max(2, Math.min(5, Math.round((f.D2.x - x0) / u)));
-          const g = gcd(p, q);
-          const a = p * p * p, b = p * p * q, c = p * q * q, d = q * q * q;
-          const sc = Math.min(12, 410 / Math.max(1, a, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Poměr ${p}:${q} (NSD=${g}) ⇒ A=${a}, B=${b}, C=${c}, D=${d} | NSD(A, D) = ${gcd(a, d)} ${g === 1 ? '⇒ nejmenší posloupnost!' : '(lze zkrátit)'}`,
-            areaLegend: [{ group: 'A', label: `Krajní členy A=${a}, D=${d}` }, { group: 'B', label: `Prostřední členy B=${b}, C=${c}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * sc, y: 275, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 155, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 215, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.max(10, a * sc * 0.6), y: 345, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + Math.max(10, d * sc * 0.6), y: 385, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + a * sc, y: 95 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 155 }, b: { x: x0 + b * sc, y: 155 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 215 }, b: { x: x0 + c * sc, y: 215 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 275 }, b: { x: x0 + d * sc, y: 275 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 345 }, b: { x: x0 + Math.max(10, a * sc * 0.6), y: 345 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:H', a: { x: x0, y: 385 }, b: { x: x0 + Math.max(10, d * sc * 0.6), y: 385 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, a * sc, 9, 'pA', 1, 'A'), bar(x0, 155, b * sc, 9, 'pB', 1, 'B'),
-              bar(x0, 215, c * sc, 9, 'pC', 1, 'B'), bar(x0, 275, d * sc, 9, 'pD', 1, 'A')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.1): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.2': {
-        defaults: { A2: { x: 125, y: 75 }, B2: { x: 155, y: 115 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 30;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let a = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / u)));
-          let b = Math.max(2, Math.min(5, Math.round((f.B2.x - x0) / u)));
-          const g = gcd(a, b); a = Math.max(1, a / g); b = Math.max(1, b / g);
-          const c = a * a, d = a * b, e = b * b;
-          const fv = a * c, gv = a * d, h = a * e, k = b * e;
-          const sc = Math.min(10, 410 / Math.max(1, fv, k));
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Poměr A:B = ${a}:${b} ⇒ čtverce C=${c}, D=${d}, E=${e} ⇒ krychle F=${fv}, G=${gv}, H=${h}, K=${k}`,
-            areaLegend: [
-              { group: 'A', label: `Základ A=${a}, B=${b}` },
-              { group: 'B', label: `3 členy: ${c}, ${d}, ${e} (krajní čtverce)` },
-              { group: 'C', label: `4 členy: ${fv}, ${gv}, ${h}, ${k} (krajní krychle)` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 75, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 115, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 165, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 200, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 235, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * sc, y: 280, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + gv * sc, y: 315, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + h * sc, y: 350, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:K', key: 'K', x: x0 + k * sc, y: 385, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 75 }, b: { x: x0 + a * u, y: 75 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 115 }, b: { x: x0 + b * u, y: 115 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 165 }, b: { x: x0 + c * sc, y: 165 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 200 }, b: { x: x0 + d * sc, y: 200 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 235 }, b: { x: x0 + e * sc, y: 235 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 280 }, b: { x: x0 + fv * sc, y: 280 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 315 }, b: { x: x0 + gv * sc, y: 315 }, step: 2 },
-              { id: 'seg:H', a: { x: x0, y: 350 }, b: { x: x0 + h * sc, y: 350 }, step: 2 },
-              { id: 'seg:K', a: { x: x0, y: 385 }, b: { x: x0 + k * sc, y: 385 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 75, a * u, 6, 'pA', 1, 'A'), bar(x0, 115, b * u, 6, 'pB', 1, 'A'),
-              bar(x0, 165, c * sc, 6, 'pC', 2, 'B'), bar(x0, 200, d * sc, 6, 'pD', 2, 'B'), bar(x0, 235, e * sc, 6, 'pE', 2, 'B'),
-              bar(x0, 280, fv * sc, 7, 'pF', 2, 'C'), bar(x0, 315, gv * sc, 7, 'pG', 2, 'C'), bar(x0, 350, h * sc, 7, 'pH', 2, 'C'), bar(x0, 385, k * sc, 7, 'pK', 2, 'C')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.2): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.3': {
-        defaults: { E2: { x: 125, y: 85 }, F2: { x: 155, y: 125 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 30;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let e = Math.max(2, Math.min(4, Math.round((f.E2.x - x0) / u)));
-          let fv = Math.max(2, Math.min(5, Math.round((f.F2.x - x0) / u)));
-          const g = gcd(e, fv); e = Math.max(1, e / g); fv = Math.max(1, fv / g);
-          const a = e * e * e, b = e * e * fv, c = e * fv * fv, d = fv * fv * fv;
-          const sc = Math.min(11, 410 / Math.max(1, a, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "L", "M", "N", "O"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "L", "M", "N", "O"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Nejmenší řada A=${a}, B=${b}, C=${c}, D=${d} (= E³..F³ pro E=${e}, F=${fv}) ⇒ NSD(A, D) = ${gcd(a, d)} = 1!`,
-            areaLegend: [{ group: 'A', label: `Krajní členy A=L=${a}, D=O=${d}` }, { group: 'B', label: `Nejmenší poměr E=${e}, F=${fv}` }],
-            points: [
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * u, y: 85, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 125, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 185, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 235, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 285, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 335, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:E', a: { x: x0, y: 85 }, b: { x: x0 + e * u, y: 85 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 125 }, b: { x: x0 + fv * u, y: 125 }, step: 2 },
-              { id: 'seg:A', a: { x: x0, y: 185 }, b: { x: x0 + a * sc, y: 185 }, step: 1 },
-              { id: 'seg:L', a: { x: x0, y: 185 }, b: { x: x0 + a * sc, y: 185 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 235 }, b: { x: x0 + b * sc, y: 235 }, step: 1 },
-              { id: 'seg:M', a: { x: x0, y: 235 }, b: { x: x0 + b * sc, y: 235 }, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 285 }, b: { x: x0 + c * sc, y: 285 }, step: 1 },
-              { id: 'seg:N', a: { x: x0, y: 285 }, b: { x: x0 + c * sc, y: 285 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 335 }, b: { x: x0 + d * sc, y: 335 }, step: 1 },
-              { id: 'seg:O', a: { x: x0, y: 335 }, b: { x: x0 + d * sc, y: 335 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 85, e * u, 7, 'pE', 2, 'B'), bar(x0, 125, fv * u, 7, 'pF', 2, 'B'),
-              bar(x0, 185, a * sc, 9, 'pA', 1, 'A'), bar(x0, 235, b * sc, 8, 'pB', 1, 'B'),
-              bar(x0, 285, c * sc, 8, 'pC', 1, 'B'), bar(x0, 335, d * sc, 9, 'pD', 1, 'A')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.3): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.4': {
-        defaults: { B2: { x: 145, y: 80 }, C2: { x: 165, y: 120 }, E2: { x: 185, y: 160 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const lcm2 = (a, b) => (a * b) / gcd(a, b);
-          const a = 2, b = Math.max(2, Math.min(5, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(5, Math.round((f.C2.x - x0) / u))), d = 3;
-          const e = Math.max(2, Math.min(5, Math.round((f.E2.x - x0) / u))), fv = 4;
-          const g = lcm2(b, c), h = a * (g / b), k = d * (g / c);
-          const p = lcm2(k, e), mult = p / k;
-          const n = h * mult, o = g * mult, q = fv * (p / e);
-          const sc = Math.min(12, 410 / Math.max(1, n, o, p, q));
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "N", "O", "P", "Q"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "N", "O", "P", "Q"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Poměry ${a}:${b}, ${c}:${d}, ${e}:${fv} ⇒ nejmenší řada N=${n}, O=${o}, P=${p}, Q=${q}`,
-            areaLegend: [{ group: 'A', label: 'Dané poměry A:B, C:D, E:F' }, { group: 'C', label: `Nejmenší řada N=${n}, O=${o}, P=${p}, Q=${q}` }],
-            points: [
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * u, y: 160, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:N', key: 'N', x: x0 + n * sc, y: 235, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:O', key: 'O', x: x0 + o * sc, y: 280, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:P', key: 'P', x: x0 + p * sc, y: 325, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:Q', key: 'Q', x: x0 + q * sc, y: 370, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 65 }, b: { x: x0 + a * u, y: 65 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 80 }, b: { x: x0 + b * u, y: 80 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 120 }, b: { x: x0 + c * u, y: 120 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 135 }, b: { x: x0 + d * u, y: 135 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 160 }, b: { x: x0 + e * u, y: 160 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 175 }, b: { x: x0 + fv * u, y: 175 }, step: 1 },
-              { id: 'seg:G', a: { x: x0, y: 280 }, b: { x: x0 + g * sc, y: 280 }, step: 2 },
-              { id: 'seg:H', a: { x: x0, y: 235 }, b: { x: x0 + h * sc, y: 235 }, step: 2 },
-              { id: 'seg:K', a: { x: x0, y: 325 }, b: { x: x0 + k * sc, y: 325 }, step: 2 },
-              { id: 'seg:N', a: { x: x0, y: 235 }, b: { x: x0 + n * sc, y: 235 }, step: 2 },
-              { id: 'seg:O', a: { x: x0, y: 280 }, b: { x: x0 + o * sc, y: 280 }, step: 2 },
-              { id: 'seg:P', a: { x: x0, y: 325 }, b: { x: x0 + p * sc, y: 325 }, step: 2 },
-              { id: 'seg:Q', a: { x: x0, y: 370 }, b: { x: x0 + q * sc, y: 370 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 235, n * sc, 8, 'pN', 2, 'C'), bar(x0, 280, o * sc, 8, 'pO', 2, 'C'),
-              bar(x0, 325, p * sc, 8, 'pP', 2, 'C'), bar(x0, 370, q * sc, 8, 'pQ', 2, 'C')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.4): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.5': {
-        defaults: { C2: { x: 145, y: 80 }, D2: { x: 185, y: 120 }, E2: { x: 165, y: 165 }, F2: { x: 205, y: 205 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 24;
-          const c = Math.max(2, Math.min(6, Math.round((f.C2.x - x0) / u)));
-          const d = Math.max(2, Math.min(6, Math.round((f.D2.x - x0) / u)));
-          const e = Math.max(2, Math.min(6, Math.round((f.E2.x - x0) / u)));
-          const fv = Math.max(2, Math.min(6, Math.round((f.F2.x - x0) / u)));
-          const a = c * d, b = e * fv, g = d * e;
-          const sc = Math.min(11, 410 / Math.max(1, a, b, g));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "K", "L", "M"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "K", "L", "M"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A = ${c}·${d} = ${a}, B = ${e}·${fv} = ${b}, prostředník G = ${d}·${e} = ${g} | A:B = (${c}:${e})·(${d}:${fv}) = ${(a/b).toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: `Rovinné A = C·D = ${a}` }, { group: 'C', label: `Prostředník G = D·E = ${g}` }, { group: 'B', label: `Rovinné B = E·F = ${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * u, y: 165, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 205, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 270, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + g * sc, y: 318, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 366, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 80 }, b: { x: x0 + c * u, y: 80 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 120 }, b: { x: x0 + d * u, y: 120 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 165 }, b: { x: x0 + e * u, y: 165 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 205 }, b: { x: x0 + fv * u, y: 205 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 270 }, b: { x: x0 + a * sc, y: 270 }, step: 1 },
-              { id: 'seg:K', a: { x: x0, y: 270 }, b: { x: x0 + a * sc, y: 270 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 318 }, b: { x: x0 + g * sc, y: 318 }, step: 2 },
-              { id: 'seg:L', a: { x: x0, y: 318 }, b: { x: x0 + g * sc, y: 318 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 366 }, b: { x: x0 + b * sc, y: 366 }, step: 1 },
-              { id: 'seg:M', a: { x: x0, y: 366 }, b: { x: x0 + b * sc, y: 366 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 270, a * sc, 9, 'pA', 1, 'A'), bar(x0, 318, g * sc, 9, 'pG', 2, 'C'), bar(x0, 366, b * sc, 9, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.5): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.6': {
-        defaults: { A2: { x: 155, y: 90 }, B2: { x: 185, y: 145 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const p = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / u)));
-          const q = p === 2 ? 3 : 4;
-          const a = p ** 4, b = p ** 3 * q, c = p ** 2 * q ** 2, d = p * q ** 3, e = q ** 4;
-          const sc = Math.min(6, 410 / e);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Poměr ${p}:${q} (${p} ∤ ${q}) ⇒ A=${a}, B=${b}, C=${c}, D=${d}, E=${e} — žádný člen nedělí žádný jiný!`,
-            areaLegend: [{ group: 'A', label: `Posloupnost A..E (poměr ${p}:${q})` }, { group: 'C', label: `Zkrácená trojice F=${p*p}, G=${p*q}, H=${q*q}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * sc, y: 145, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 200, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 255, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 310, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * sc, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 145 }, b: { x: x0 + b * sc, y: 145 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 200 }, b: { x: x0 + c * sc, y: 200 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 255 }, b: { x: x0 + d * sc, y: 255 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 310 }, b: { x: x0 + e * sc, y: 310 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 365 }, b: { x: x0 + p * p * 12, y: 365 }, step: 2 },
-              { id: 'seg:G', a: { x: x0 + 140, y: 365 }, b: { x: x0 + 140 + p * q * 12, y: 365 }, step: 2 },
-              { id: 'seg:H', a: { x: x0 + 300, y: 365 }, b: { x: x0 + 300 + q * q * 12, y: 365 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * sc, 8, 'pA', 1, 'A'), bar(x0, 145, b * sc, 8, 'pB', 1, 'A'),
-              bar(x0, 200, c * sc, 8, 'pC', 1, 'A'), bar(x0, 255, d * sc, 8, 'pD', 1, 'A'), bar(x0, 310, e * sc, 8, 'pE', 1, 'A')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.6): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.7': {
-        defaults: { A2: { x: 125, y: 100 }, B2: { x: 185, y: 170 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 22;
-          const a = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / u)));
-          const q = Math.max(2, Math.min(3, Math.round((f.B2.x - x0) / (a * u))));
-          const b = a * q, c = b * q, d = c * q;
-          const sc = Math.min(10, 410 / d);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b}, C=${c}, D=${d} (kvocient q=${q}) | A ∣ D (${d}=${q**3}·${a}) ⇒ nutně A ∣ B (${b}=${q}·${a})!`,
-            areaLegend: [{ group: 'A', label: `A=${a} dělí D=${d}` }, { group: 'C', label: `Tedy A=${a} dělí B=${b}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * sc, y: 170, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 240, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 310, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + a * sc, y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 170 }, b: { x: x0 + b * sc, y: 170 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 240 }, b: { x: x0 + c * sc, y: 240 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 310 }, b: { x: x0 + d * sc, y: 310 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 100, a * sc, 9, 'pA', 1, 'A'), bar(x0, 170, b * sc, 9, 'pB', 1, 'C'),
-              bar(x0, 240, c * sc, 9, 'pC', 1, 'B'), bar(x0, 310, d * sc, 9, 'pD', 1, 'A')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.7): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.8': {
-        defaults: { E2: { x: 225, y: 265 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65;
-          const g = 8, h = 12, k = 18, l = 27;
-          const mult = Math.max(2, Math.min(4, Math.round((f.E2.x - x0) / 55)));
-          const a = g, c = h, d = k, b = l;
-          const e = mult * g, m = mult * h, n = mult * k, fv = mult * l;
-          const sc = Math.min(8, 410 / fv);
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, C=${c}, D=${d}, B=${b} (poměr 2:3) ⇒ pro násobek ${mult}×: E=${e}, M=${m}, N=${n}, F=${fv}`,
-            areaLegend: [{ group: 'A', label: `Původní řada A, C, D, B (2:3)` }, { group: 'B', label: `Přenesená řada E, M, N, F (${mult}×)` }],
-            points: [
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * sc, y: 245, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 80, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 118, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 156, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 194, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:M', key: 'M', x: x0 + m * sc, y: 285, step: 3, dx: 12, dy: 4 },
-              { id: 'pt:N', key: 'N', x: x0 + n * sc, y: 325, step: 3, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * sc, y: 365, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * sc, y: 80 }, step: 1 },
-              { id: 'seg:G', a: { x: x0, y: 80 }, b: { x: x0 + g * sc, y: 80 }, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 118 }, b: { x: x0 + c * sc, y: 118 }, step: 1 },
-              { id: 'seg:H', a: { x: x0, y: 118 }, b: { x: x0 + h * sc, y: 118 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 156 }, b: { x: x0 + d * sc, y: 156 }, step: 1 },
-              { id: 'seg:K', a: { x: x0, y: 156 }, b: { x: x0 + k * sc, y: 156 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 194 }, b: { x: x0 + b * sc, y: 194 }, step: 1 },
-              { id: 'seg:L', a: { x: x0, y: 194 }, b: { x: x0 + l * sc, y: 194 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 245 }, b: { x: x0 + e * sc, y: 245 }, step: 1 },
-              { id: 'seg:M', a: { x: x0, y: 285 }, b: { x: x0 + m * sc, y: 285 }, step: 3 },
-              { id: 'seg:N', a: { x: x0, y: 325 }, b: { x: x0 + n * sc, y: 325 }, step: 3 },
-              { id: 'seg:F', a: { x: x0, y: 365 }, b: { x: x0 + fv * sc, y: 365 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * sc, 7, 'pA', 1, 'A'), bar(x0, 118, c * sc, 7, 'pC', 1, 'A'), bar(x0, 156, d * sc, 7, 'pD', 1, 'A'), bar(x0, 194, b * sc, 7, 'pB', 1, 'A'),
-              bar(x0, 245, e * sc, 7, 'pE', 1, 'B'), bar(x0, 285, m * sc, 7, 'pM', 3, 'B'), bar(x0, 325, n * sc, 7, 'pN', 3, 'B'), bar(x0, 365, fv * sc, 7, 'pF', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.8): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.9': {
-        defaults: { E2: { x: 125, y: 235 }, F2: { x: 155, y: 315 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let e = Math.max(2, Math.min(4, Math.round((f.E2.x - x0) / u)));
-          let fv = Math.max(2, Math.min(5, Math.round((f.F2.x - x0) / u)));
-          const gg = gcd(e, fv); e = Math.max(1, e / gg); fv = Math.max(1, fv / gg);
-          const a = e ** 3, c = e * e * fv, d = e * fv * fv, b = fv ** 3;
-          const g = e * e, k = fv * fv;
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "K"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "K"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Nesoudělné A=${a}, B=${b} (s C=${c}, D=${d}) ⇒ 1, E=${e}, G=${g}, A=${a} a 1, F=${fv}, K=${k}, B=${b}`,
-            areaLegend: [{ group: 'A', label: `Řada 1, ${e}, ${g}, A=${a}` }, { group: 'B', label: `Řada 1, ${fv}, ${k}, B=${b}` }],
-            points: [
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * u, y: 235, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 315, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 80, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 118, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 156, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 194, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + g * sc, y: 275, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:K', key: 'K', x: x0 + k * sc, y: 355, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * sc, y: 80 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 118 }, b: { x: x0 + c * sc, y: 118 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 156 }, b: { x: x0 + d * sc, y: 156 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 194 }, b: { x: x0 + b * sc, y: 194 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 235 }, b: { x: x0 + e * u, y: 235 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 275 }, b: { x: x0 + g * sc, y: 275 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 315 }, b: { x: x0 + fv * u, y: 315 }, step: 2 },
-              { id: 'seg:K', a: { x: x0, y: 355 }, b: { x: x0 + k * sc, y: 355 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * sc, 7, 'pA', 1, 'A'), bar(x0, 194, b * sc, 7, 'pB', 1, 'B'),
-              bar(x0, 235, e * u, 7, 'pE', 2, 'A'), bar(x0, 275, g * sc, 7, 'pG', 2, 'A'),
-              bar(x0, 315, fv * u, 7, 'pF', 2, 'B'), bar(x0, 355, k * sc, 7, 'pK', 2, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.9): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.10': {
-        defaults: { D2: { x: 125, y: 80 }, F2: { x: 155, y: 165 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const d = Math.max(2, Math.min(4, Math.round((f.D2.x - x0) / u)));
-          const fv = Math.max(2, Math.min(5, Math.round((f.F2.x - x0) / u)));
-          const e = d * d, a = d ** 3, g = fv * fv, b = fv ** 3;
-          const h = d * fv, k = d * h, l = fv * h;
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "D", "E", "F", "G", "H", "K", "L"], polyNames = [], ptNames = ["A", "B", "D", "E", "F", "G", "H", "K", "L"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `1,${d},${e},A=${a} a 1,${fv},${g},B=${b} ⇒ mezi A, B padnou K=${k} (=D²F) a L=${l} (=DF²)!`,
-            areaLegend: [{ group: 'A', label: `1, D=${d}, E=${e}, A=${a}` }, { group: 'B', label: `1, F=${fv}, G=${g}, B=${b}` }, { group: 'C', label: `Vložené K=${k}, L=${l}` }],
-            points: [
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 165, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 118, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + g * sc, y: 203, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 255, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:K', key: 'K', x: x0 + k * sc, y: 295, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:L', key: 'L', x: x0 + l * sc, y: 335, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 375, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:D', a: { x: x0, y: 80 }, b: { x: x0 + d * u, y: 80 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 118 }, b: { x: x0 + e * sc, y: 118 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 165 }, b: { x: x0 + fv * u, y: 165 }, step: 1 },
-              { id: 'seg:G', a: { x: x0, y: 203 }, b: { x: x0 + g * sc, y: 203 }, step: 1 },
-              { id: 'seg:H', a: { x: x0, y: 230 }, b: { x: x0 + h * sc, y: 230 }, step: 2, cls: 'construction' },
-              { id: 'seg:A', a: { x: x0, y: 255 }, b: { x: x0 + a * sc, y: 255 }, step: 1 },
-              { id: 'seg:K', a: { x: x0, y: 295 }, b: { x: x0 + k * sc, y: 295 }, step: 2 },
-              { id: 'seg:L', a: { x: x0, y: 335 }, b: { x: x0 + l * sc, y: 335 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 375 }, b: { x: x0 + b * sc, y: 375 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 255, a * sc, 7, 'pA', 1, 'A'), bar(x0, 295, k * sc, 8, 'pK', 2, 'C'),
-              bar(x0, 335, l * sc, 8, 'pL', 2, 'C'), bar(x0, 375, b * sc, 7, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.10): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.11': {
-        defaults: { C2: { x: 145, y: 90 }, D2: { x: 195, y: 145 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const c = Math.max(2, Math.min(7, Math.round((f.C2.x - x0) / u)));
-          const d = Math.max(2, Math.min(7, Math.round((f.D2.x - x0) / u)));
-          const a = c * c, e = c * d, b = d * d;
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Strany C=${c}, D=${d} ⇒ čtverce A=${a}, B=${b} | střední úměrná E = C·D = ${e} | A:B = (${c}:${d})² = ${(a/b).toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: `Čtverec A = C² = ${a}` }, { group: 'C', label: `Střední úměrná E = C·D = ${e}` }, { group: 'B', label: `Čtverec B = D² = ${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 145, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 225, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 290, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 355, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 90 }, b: { x: x0 + c * u, y: 90 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 145 }, b: { x: x0 + d * u, y: 145 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 225 }, b: { x: x0 + a * sc, y: 225 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 290 }, b: { x: x0 + e * sc, y: 290 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 355 }, b: { x: x0 + b * sc, y: 355 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 225, a * sc, 10, 'pA', 1, 'A'), bar(x0, 290, e * sc, 10, 'pE', 2, 'C'), bar(x0, 355, b * sc, 10, 'pB', 1, 'B')]
+            metrics: `Geometrická posloupnost na ose (VIII.11): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.12': {
-        defaults: { C2: { x: 125, y: 75 }, D2: { x: 155, y: 120 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const c = Math.max(2, Math.min(4, Math.round((f.C2.x - x0) / u)));
-          const d = Math.max(2, Math.min(5, Math.round((f.D2.x - x0) / u)));
-          const a = c ** 3, h = c * c * d, k = c * d * d, b = d ** 3;
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Hrany C=${c}, D=${d} ⇒ krychle A=${a}, B=${b} | 2 střední úměrná H=${h} (=C²D), K=${k} (=CD²) | A:B=(${c}:${d})³`,
-            areaLegend: [{ group: 'A', label: `Krychle A=C³=${a}` }, { group: 'C', label: `Střední úměrná H=${h}, K=${k}` }, { group: 'B', label: `Krychle B=D³=${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 75, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 195, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + h * sc, y: 255, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:K', key: 'K', x: x0 + k * sc, y: 315, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 375, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 75 }, b: { x: x0 + c * u, y: 75 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 120 }, b: { x: x0 + d * u, y: 120 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 155 }, b: { x: x0 + c * c * sc, y: 155 }, step: 2, cls: 'construction' },
-              { id: 'seg:F', a: { x: x0 + 140, y: 155 }, b: { x: x0 + 140 + c * d * sc, y: 155 }, step: 2, cls: 'construction' },
-              { id: 'seg:G', a: { x: x0 + 280, y: 155 }, b: { x: x0 + 280 + d * d * sc, y: 155 }, step: 2, cls: 'construction' },
-              { id: 'seg:A', a: { x: x0, y: 195 }, b: { x: x0 + a * sc, y: 195 }, step: 1 },
-              { id: 'seg:H', a: { x: x0, y: 255 }, b: { x: x0 + h * sc, y: 255 }, step: 2 },
-              { id: 'seg:K', a: { x: x0, y: 315 }, b: { x: x0 + k * sc, y: 315 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 375 }, b: { x: x0 + b * sc, y: 375 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 195, a * sc, 9, 'pA', 1, 'A'), bar(x0, 255, h * sc, 9, 'pH', 2, 'C'),
-              bar(x0, 315, k * sc, 9, 'pK', 2, 'C'), bar(x0, 375, b * sc, 9, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.12): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.13': {
-        defaults: { A2: { x: 115, y: 80 }, B2: { x: 145, y: 120 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 24;
-          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / u)));
-          const q = 2;
-          const b = a * q, c = b * q;
-          const d = a * a, e = b * b, fv = c * c;
-          const g = a ** 3, h = b ** 3, k = c ** 3;
-          const sc2 = 400 / fv, sc3 = 400 / k;
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b}, C=${c} (q=${q}) ⇒ čtverce D=${d}, E=${e}, F=${fv} (q²=${q*q}) ⇒ krychle G=${g}, H=${h}, K=${k} (q³=${q**3})`,
-            areaLegend: [{ group: 'A', label: `Řada A, B, C` }, { group: 'B', label: `Čtverce D, E, F` }, { group: 'C', label: `Krychle G, H, K` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 115, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * u, y: 150, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc2, y: 205, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc2, y: 240, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * sc2, y: 275, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + g * sc3, y: 325, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + h * sc3, y: 355, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:K', key: 'K', x: x0 + k * sc3, y: 385, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * u, y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 115 }, b: { x: x0 + b * u, y: 115 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 150 }, b: { x: x0 + c * u, y: 150 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 205 }, b: { x: x0 + d * sc2, y: 205 }, step: 1 },
-              { id: 'seg:L', a: { x: x0, y: 222 }, b: { x: x0 + a * b * sc2, y: 222 }, step: 2, cls: 'construction' },
-              { id: 'seg:E', a: { x: x0, y: 240 }, b: { x: x0 + e * sc2, y: 240 }, step: 1 },
-              { id: 'seg:M', a: { x: x0, y: 257 }, b: { x: x0 + b * c * sc2, y: 257 }, step: 2, cls: 'construction' },
-              { id: 'seg:F', a: { x: x0, y: 275 }, b: { x: x0 + fv * sc2, y: 275 }, step: 1 },
-              { id: 'seg:G', a: { x: x0, y: 325 }, b: { x: x0 + g * sc3, y: 325 }, step: 1 },
-              { id: 'seg:H', a: { x: x0, y: 355 }, b: { x: x0 + h * sc3, y: 355 }, step: 1 },
-              { id: 'seg:K', a: { x: x0, y: 385 }, b: { x: x0 + k * sc3, y: 385 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * u, 6, 'pA', 1, 'A'), bar(x0, 115, b * u, 6, 'pB', 1, 'A'), bar(x0, 150, c * u, 6, 'pC', 1, 'A'),
-              bar(x0, 205, d * sc2, 6, 'pD', 1, 'B'), bar(x0, 240, e * sc2, 6, 'pE', 1, 'B'), bar(x0, 275, fv * sc2, 6, 'pF', 1, 'B'),
-              bar(x0, 325, g * sc3, 6, 'pG', 1, 'C'), bar(x0, 355, h * sc3, 6, 'pH', 1, 'C'), bar(x0, 385, k * sc3, 6, 'pK', 1, 'C')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.13): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.14': {
-        defaults: { C2: { x: 125, y: 90 }, D2: { x: 245, y: 145 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const c = Math.max(2, Math.min(4, Math.round((f.C2.x - x0) / u)));
-          const mult = Math.max(2, Math.min(3, Math.round((f.D2.x - x0) / (c * u))));
-          const d = c * mult;
-          const a = c * c, e = c * d, b = d * d;
-          const sc = Math.min(9, 410 / b);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `C=${c} ∣ D=${d} (${mult}×) ⇔ A=C²=${a} ∣ B=D²=${b} (${mult*mult}×) přes E=C·D=${e}`,
-            areaLegend: [{ group: 'A', label: `C=${c}, A=C²=${a}` }, { group: 'C', label: `Střední úměrná E=${e}` }, { group: 'B', label: `D=${d}, B=D²=${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 145, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 225, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 290, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 355, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 90 }, b: { x: x0 + c * u, y: 90 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 145 }, b: { x: x0 + d * u, y: 145 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 225 }, b: { x: x0 + a * sc, y: 225 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 290 }, b: { x: x0 + e * sc, y: 290 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 355 }, b: { x: x0 + b * sc, y: 355 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 225, a * sc, 9, 'pA', 1, 'A'), bar(x0, 290, e * sc, 9, 'pE', 1, 'C'), bar(x0, 355, b * sc, 9, 'pB', 1, 'B')]
+            metrics: `Geometrická posloupnost na ose (VIII.14): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.15': {
-        defaults: { C2: { x: 125, y: 80 }, D2: { x: 205, y: 125 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const c = Math.max(2, Math.min(3, Math.round((f.C2.x - x0) / u)));
-          const mult = Math.max(2, Math.min(3, Math.round((f.D2.x - x0) / (c * u))));
-          const d = c * mult;
-          const a = c ** 3, h = c * c * d, k = c * d * d, b = d ** 3;
-          const sc = 410 / b;
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "H", "K"], polyNames = [], ptNames = ["A", "B", "C", "D", "H", "K"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `C=${c} ∣ D=${d} (${mult}×) ⇔ A=C³=${a} ∣ B=D³=${b} (${mult**3}×) přes H=${h}, K=${k}`,
-            areaLegend: [{ group: 'A', label: `C=${c}, A=C³=${a}` }, { group: 'C', label: `H=${h}, K=${k}` }, { group: 'B', label: `D=${d}, B=D³=${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 125, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 195, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + h * sc, y: 255, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:K', key: 'K', x: x0 + k * sc, y: 315, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 375, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 80 }, b: { x: x0 + c * u, y: 80 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 125 }, b: { x: x0 + d * u, y: 125 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 195 }, b: { x: x0 + a * sc, y: 195 }, step: 1 },
-              { id: 'seg:H', a: { x: x0, y: 255 }, b: { x: x0 + h * sc, y: 255 }, step: 1 },
-              { id: 'seg:K', a: { x: x0, y: 315 }, b: { x: x0 + k * sc, y: 315 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 375 }, b: { x: x0 + b * sc, y: 375 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 195, a * sc, 9, 'pA', 1, 'A'), bar(x0, 255, h * sc, 9, 'pH', 1, 'C'),
-              bar(x0, 315, k * sc, 9, 'pK', 1, 'C'), bar(x0, 375, b * sc, 9, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.15): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.16': {
-        defaults: { C2: { x: 145, y: 95 }, D2: { x: 205, y: 155 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const c = Math.max(2, Math.min(6, Math.round((f.C2.x - x0) / u)));
-          const d = Math.max(2, Math.min(7, Math.round((f.D2.x - x0) / u)));
-          const a = c * c, b = d * d;
-          const div = (b % c === 0);
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `C=${c}, D=${d}, A=C²=${a}, B=D²=${b} | ${d % c === 0 ? `C ∣ D ⇒ A ∣ B` : `C ∤ D ⇔ A ∤ B (kontrapozice VIII.14)`}`,
-            areaLegend: [{ group: 'A', label: `C=${c}, A=C²=${a}` }, { group: 'B', label: `D=${d}, B=D²=${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 245, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 325, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 95 }, b: { x: x0 + c * u, y: 95 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 155 }, b: { x: x0 + d * u, y: 155 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 245 }, b: { x: x0 + a * sc, y: 245 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 325 }, b: { x: x0 + b * sc, y: 325 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 245, a * sc, 10, 'pA', 1, 'A'), bar(x0, 325, b * sc, 10, 'pB', 1, 'B')]
+            metrics: `Geometrická posloupnost na ose (VIII.16): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.17': {
-        defaults: { C2: { x: 145, y: 95 }, D2: { x: 185, y: 155 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const c = Math.max(2, Math.min(4, Math.round((f.C2.x - x0) / u)));
-          const d = Math.max(2, Math.min(5, Math.round((f.D2.x - x0) / u)));
-          const a = c ** 3, b = d ** 3;
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `C=${c}, D=${d}, A=C³=${a}, B=D³=${b} | ${d % c === 0 ? `C ∣ D ⇒ A ∣ B` : `C ∤ D ⇔ A ∤ B (kontrapozice VIII.15)`}`,
-            areaLegend: [{ group: 'A', label: `C=${c}, A=C³=${a}` }, { group: 'B', label: `D=${d}, B=D³=${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 155, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 245, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 325, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 95 }, b: { x: x0 + c * u, y: 95 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 155 }, b: { x: x0 + d * u, y: 155 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 245 }, b: { x: x0 + a * sc, y: 245 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 325 }, b: { x: x0 + b * sc, y: 325 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 245, a * sc, 10, 'pA', 1, 'A'), bar(x0, 325, b * sc, 10, 'pB', 1, 'B')]
+            metrics: `Geometrická posloupnost na ose (VIII.17): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.18': {
-        defaults: { C2: { x: 145, y: 80 }, E2: { x: 185, y: 130 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const k1 = Math.max(1, Math.min(3, Math.round((f.C2.x - x0) / (2 * u))));
-          const k2 = Math.max(1, Math.min(4, Math.round((f.E2.x - x0) / (2 * u))));
-          const c = 2 * k1, d = 3 * k1, e = 2 * k2, fv = 3 * k2;
-          const a = c * d, g = d * e, b = e * fv;
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Podobná rovinná A=${c}·${d}=${a}, B=${e}·${fv}=${b} ⇒ střední úměrná G = D·E = ${g} | A:B = (${k1}:${k2})²`,
-            areaLegend: [{ group: 'A', label: `A = C·D = ${a}` }, { group: 'C', label: `Střední úměrná G = D·E = ${g}` }, { group: 'B', label: `B = E·F = ${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * u, y: 130, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * u, y: 105, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * u, y: 155, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 225, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + g * sc, y: 290, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 355, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 80 }, b: { x: x0 + c * u, y: 80 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 105 }, b: { x: x0 + d * u, y: 105 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 130 }, b: { x: x0 + e * u, y: 130 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 155 }, b: { x: x0 + fv * u, y: 155 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 225 }, b: { x: x0 + a * sc, y: 225 }, step: 1 },
-              { id: 'seg:G', a: { x: x0, y: 290 }, b: { x: x0 + g * sc, y: 290 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 355 }, b: { x: x0 + b * sc, y: 355 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 225, a * sc, 9, 'pA', 1, 'A'), bar(x0, 290, g * sc, 9, 'pG', 2, 'C'), bar(x0, 355, b * sc, 9, 'pB', 1, 'B')]
+            metrics: `Geometrická posloupnost na ose (VIII.18): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.19': {
-        defaults: { C2: { x: 115, y: 75 }, F2: { x: 165, y: 115 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const k1 = Math.max(1, Math.min(2, Math.round((f.C2.x - x0) / u)));
-          const k2 = Math.max(1, Math.min(3, Math.round((f.F2.x - x0) / u)));
-          const c = 1 * k1, d = 2 * k1, e = 3 * k1;
-          const fv = 1 * k2, g = 2 * k2, h = 3 * k2;
-          const a = c * d * e, b = fv * g * h;
-          const m = fv * d * e, n = fv * g * e;
-          const sc = Math.min(8, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Podobná tělesová A=${c}·${d}·${e}=${a}, B=${fv}·${g}·${h}=${b} ⇒ 2 střední úměrná M=${m}, N=${n} | A:B=(${k1}:${k2})³`,
-            areaLegend: [{ group: 'A', label: `A = CDE = ${a}` }, { group: 'C', label: `Střední úměrná M=${m}, N=${n}` }, { group: 'B', label: `B = FGH = ${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 75, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F2', label: 'F', x: x0 + fv * u, y: 115, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 190, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:M', key: 'M', x: x0 + m * sc, y: 250, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:N', key: 'N', x: x0 + n * sc, y: 310, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 370, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 75 }, b: { x: x0 + c * u, y: 75 }, step: 1 },
-              { id: 'seg:D', a: { x: x0 + 130, y: 75 }, b: { x: x0 + 130 + d * u, y: 75 }, step: 1 },
-              { id: 'seg:E', a: { x: x0 + 270, y: 75 }, b: { x: x0 + 270 + e * u, y: 75 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 115 }, b: { x: x0 + fv * u, y: 115 }, step: 1 },
-              { id: 'seg:G', a: { x: x0 + 130, y: 115 }, b: { x: x0 + 130 + g * u, y: 115 }, step: 1 },
-              { id: 'seg:H', a: { x: x0 + 270, y: 115 }, b: { x: x0 + 270 + h * u, y: 115 }, step: 1 },
-              { id: 'seg:K', a: { x: x0, y: 150 }, b: { x: x0 + d * e * sc, y: 150 }, step: 2, cls: 'construction' },
-              { id: 'seg:L', a: { x: x0 + 220, y: 150 }, b: { x: x0 + 220 + fv * g * sc, y: 150 }, step: 2, cls: 'construction' },
-              { id: 'seg:A', a: { x: x0, y: 190 }, b: { x: x0 + a * sc, y: 190 }, step: 1 },
-              { id: 'seg:M', a: { x: x0, y: 250 }, b: { x: x0 + m * sc, y: 250 }, step: 2 },
-              { id: 'seg:N', a: { x: x0, y: 310 }, b: { x: x0 + n * sc, y: 310 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 370 }, b: { x: x0 + b * sc, y: 370 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 190, a * sc, 9, 'pA', 1, 'A'), bar(x0, 250, m * sc, 9, 'pM', 2, 'C'),
-              bar(x0, 310, n * sc, 9, 'pN', 2, 'C'), bar(x0, 370, b * sc, 9, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.19): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.20': {
-        defaults: { D2: { x: 125, y: 80 }, E2: { x: 155, y: 120 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let d = Math.max(2, Math.min(4, Math.round((f.D2.x - x0) / u)));
-          let e = Math.max(2, Math.min(5, Math.round((f.E2.x - x0) / u)));
-          const g0 = gcd(d, e); d = Math.max(1, d / g0); e = Math.max(1, e / g0);
-          const mult = 2;
-          const fv = mult * d, gv = mult * e;
-          const a = d * fv, c = d * gv, b = e * gv;
-          const sc = Math.min(10, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, C=${c}, B=${b} (A:C=C:B=${d}:${e}) ⇒ A = ${d}·${fv} a B = ${e}·${gv} (podobná rovinná čísla!)`,
-            areaLegend: [{ group: 'A', label: `A = D·F = ${d}×${fv} = ${a}` }, { group: 'C', label: `Střední úměrná C = ${c}` }, { group: 'B', label: `B = E·G = ${e}×${gv} = ${b}` }],
-            points: [
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * u, y: 80, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E2', label: 'E', x: x0 + e * u, y: 120, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * u, y: 160, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + gv * u, y: 200, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 260, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 315, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 370, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:D', a: { x: x0, y: 80 }, b: { x: x0 + d * u, y: 80 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 120 }, b: { x: x0 + e * u, y: 120 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 160 }, b: { x: x0 + fv * u, y: 160 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 200 }, b: { x: x0 + gv * u, y: 200 }, step: 2 },
-              { id: 'seg:A', a: { x: x0, y: 260 }, b: { x: x0 + a * sc, y: 260 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 315 }, b: { x: x0 + c * sc, y: 315 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 370 }, b: { x: x0 + b * sc, y: 370 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 260, a * sc, 9, 'pA', 1, 'A'), bar(x0, 315, c * sc, 9, 'pC', 1, 'C'), bar(x0, 370, b * sc, 9, 'pB', 1, 'B')]
+            metrics: `Geometrická posloupnost na ose (VIII.20): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.21': {
-        defaults: { K2: { x: 125, y: 80 }, L2: { x: 155, y: 120 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let k = Math.max(2, Math.min(3, Math.round((f.K2.x - x0) / u)));
-          let l = Math.max(2, Math.min(4, Math.round((f.L2.x - x0) / u)));
-          const g0 = gcd(k, l); k = Math.max(1, k / g0); l = Math.max(1, l / g0);
-          const m = 2;
-          const e = k ** 3, fv = k * k * l, g = k * l * l, h = l ** 3;
-          const a = m * e, c = m * fv, d = m * g, b = m * h;
-          const sc = Math.min(8, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, C=${c}, D=${d}, B=${b} ⇒ A=${k}·${k}·${m*k} a B=${l}·${l}·${m*l} (podobná prostorová čísla!)`,
-            areaLegend: [{ group: 'A', label: `A = M·K³ = ${a}` }, { group: 'C', label: `Střední úměrná C=${c}, D=${d}` }, { group: 'B', label: `B = M·L³ = ${b}` }],
-            points: [
-              { id: 'pt:K', key: 'K2', label: 'K', x: x0 + k * u, y: 80, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:L', key: 'L2', label: 'L', x: x0 + l * u, y: 120, draggable: true, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:M', key: 'M', x: x0 + m * u, y: 155, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 215, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 268, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 321, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 374, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:K', a: { x: x0, y: 80 }, b: { x: x0 + k * u, y: 80 }, step: 2 },
-              { id: 'seg:L', a: { x: x0, y: 120 }, b: { x: x0 + l * u, y: 120 }, step: 2 },
-              { id: 'seg:M', a: { x: x0, y: 155 }, b: { x: x0 + m * u, y: 155 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 215 }, b: { x: x0 + e * sc, y: 215 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 268 }, b: { x: x0 + fv * sc, y: 268 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 321 }, b: { x: x0 + g * sc, y: 321 }, step: 2 },
-              { id: 'seg:H', a: { x: x0, y: 374 }, b: { x: x0 + h * sc, y: 374 }, step: 2 },
-              { id: 'seg:A', a: { x: x0, y: 215 }, b: { x: x0 + a * sc, y: 215 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 268 }, b: { x: x0 + c * sc, y: 268 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 321 }, b: { x: x0 + d * sc, y: 321 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 374 }, b: { x: x0 + b * sc, y: 374 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 215, a * sc, 9, 'pA', 1, 'A'), bar(x0, 268, c * sc, 9, 'pC', 1, 'C'),
-              bar(x0, 321, d * sc, 9, 'pD', 1, 'C'), bar(x0, 374, b * sc, 9, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.21): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.22': {
-        defaults: { A2: { x: 145, y: 120 }, C2: { x: 345, y: 280 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65;
-          const s1 = Math.max(2, Math.min(5, Math.round((f.A2.x - x0) / 30)));
-          const s2 = Math.max(2, Math.min(6, Math.round((f.C2.x - x0) / 55)));
-          const a = s1 * s1, b = s1 * s2, c = s2 * s2;
-          const sc = Math.min(11, 410 / Math.max(1, a, c));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A = ${s1}² = ${a} (čtverec), B = ${b}, C = ${s2}² = ${c} (A:B = B:C ⇒ C je také čtverec!)`,
-            areaLegend: [{ group: 'A', label: `Čtverec A = ${s1}² = ${a}` }, { group: 'C', label: `Střední úměrná B = ${b}` }, { group: 'B', label: `Čtverec C = ${s2}² = ${c}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * sc, y: 280, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 200, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 120 }, b: { x: x0 + a * sc, y: 120 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 200 }, b: { x: x0 + b * sc, y: 200 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 280 }, b: { x: x0 + c * sc, y: 280 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 120, a * sc, 11, 'pA', 1, 'A'), bar(x0, 200, b * sc, 11, 'pB', 1, 'C'), bar(x0, 280, c * sc, 11, 'pC', 1, 'B')]
+            metrics: `Geometrická posloupnost na ose (VIII.22): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.23': {
-        defaults: { A2: { x: 145, y: 100 }, D2: { x: 345, y: 310 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65;
-          const s1 = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / 35)));
-          const s2 = Math.max(2, Math.min(4, Math.round((f.D2.x - x0) / 80)));
-          const a = s1 ** 3, b = s1 * s1 * s2, c = s1 * s2 * s2, d = s2 ** 3;
-          const sc = Math.min(10, 410 / Math.max(1, a, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A = ${s1}³ = ${a} (krychle), B=${b}, C=${c}, D = ${s2}³ = ${d} (A:B=B:C=C:D ⇒ D je také krychle!)`,
-            areaLegend: [{ group: 'A', label: `Krychle A = ${s1}³ = ${a}` }, { group: 'C', label: `B=${b}, C=${c}` }, { group: 'B', label: `Krychle D = ${s2}³ = ${d}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * sc, y: 310, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 170, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 240, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + a * sc, y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 170 }, b: { x: x0 + b * sc, y: 170 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 240 }, b: { x: x0 + c * sc, y: 240 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 310 }, b: { x: x0 + d * sc, y: 310 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 100, a * sc, 10, 'pA', 1, 'A'), bar(x0, 170, b * sc, 9, 'pB', 1, 'C'),
-              bar(x0, 240, c * sc, 9, 'pC', 1, 'C'), bar(x0, 310, d * sc, 10, 'pD', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.23): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.24': {
-        defaults: { C2: { x: 145, y: 90 }, D2: { x: 245, y: 145 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65;
-          const s1 = Math.max(2, Math.min(4, Math.round((f.C2.x - x0) / 35)));
-          const s2 = Math.max(2, Math.min(5, Math.round((f.D2.x - x0) / 50)));
-          const c = s1 * s1, d = s2 * s2;
-          const mult = 2; // multiplier on sides -> 4 on squares
-          const a = (mult * s1) ** 2, e = (mult * s1) * (mult * s2), b = (mult * s2) ** 2;
-          const sc = Math.min(9, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A:B = C:D = ${c}:${d} (čtverce ${s1}²:${s2}²), A=${a} (${mult*s1}²) ⇒ ∃ E=${e} ⇒ B=${b} (${mult*s2}²) je čtverec!`,
-            areaLegend: [{ group: 'A', label: `Poměr čtverců C=${c}, D=${d}` }, { group: 'B', label: `A=${a}, střední E=${e}, B=${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * sc, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * sc, y: 145, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 225, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 290, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 355, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 90 }, b: { x: x0 + c * sc, y: 90 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 145 }, b: { x: x0 + d * sc, y: 145 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 225 }, b: { x: x0 + a * sc, y: 225 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 290 }, b: { x: x0 + e * sc, y: 290 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 355 }, b: { x: x0 + b * sc, y: 355 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, c * sc, 8, 'pC', 1, 'A'), bar(x0, 145, d * sc, 8, 'pD', 1, 'A'),
-              bar(x0, 225, a * sc, 9, 'pA', 1, 'B'), bar(x0, 290, e * sc, 9, 'pE', 2, 'C'), bar(x0, 355, b * sc, 9, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.24): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.25': {
-        defaults: { C2: { x: 135, y: 80 }, D2: { x: 215, y: 125 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65;
-          const s1 = Math.max(2, Math.min(3, Math.round((f.C2.x - x0) / 35)));
-          const s2 = Math.max(2, Math.min(4, Math.round((f.D2.x - x0) / 50)));
-          const c = s1 ** 3, d = s2 ** 3;
-          const mult = 2;
-          const a = (mult * s1) ** 3, e = (mult * s1) ** 2 * (mult * s2), fv = (mult * s1) * (mult * s2) ** 2, b = (mult * s2) ** 3;
-          const sc = 410 / Math.max(1, a, b);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A:B = C:D = ${c}:${d} (krychle ${s1}³:${s2}³), A=${a} ⇒ ∃ E=${e}, F=${fv} ⇒ B=${b} (${mult*s2}³) je krychle!`,
-            areaLegend: [{ group: 'A', label: `Krychle C=${c}, D=${d}` }, { group: 'B', label: `A=${a}, E=${e}, F=${fv}, B=${b}` }],
-            points: [
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * sc, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * sc, y: 125, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 195, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 255, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * sc, y: 315, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 375, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:C', a: { x: x0, y: 80 }, b: { x: x0 + c * sc, y: 80 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 125 }, b: { x: x0 + d * sc, y: 125 }, step: 1 },
-              { id: 'seg:A', a: { x: x0, y: 195 }, b: { x: x0 + a * sc, y: 195 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 255 }, b: { x: x0 + e * sc, y: 255 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 315 }, b: { x: x0 + fv * sc, y: 315 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 375 }, b: { x: x0 + b * sc, y: 375 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, c * sc, 7, 'pC', 1, 'A'), bar(x0, 125, d * sc, 7, 'pD', 1, 'A'),
-              bar(x0, 195, a * sc, 9, 'pA', 1, 'B'), bar(x0, 255, e * sc, 8, 'pE', 2, 'C'),
-              bar(x0, 315, fv * sc, 8, 'pF', 2, 'C'), bar(x0, 375, b * sc, 9, 'pB', 1, 'B')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.25): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.26': {
-        defaults: { A2: { x: 185, y: 95 }, B2: { x: 345, y: 195 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let s1 = Math.max(1, Math.min(3, Math.round((f.A2.x - x0) / 55)));
-          let s2 = Math.max(1, Math.min(4, Math.round((f.B2.x - x0) / 80)));
-          const g = gcd(s1, s2); s1 = Math.max(1, s1 / g); s2 = Math.max(1, s2 / g);
-          const base = 6; // similar plane numbers 6*s1^2 and 6*s2^2
-          const a = base * s1 * s1, c = base * s1 * s2, b = base * s2 * s2;
-          const d = s1 * s1, e = s1 * s2, fv = s2 * s2;
-          const sc = Math.min(9, 410 / Math.max(1, a, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p, p * q, q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Podobná rovinná A=${a}, B=${b} (střední C=${c}) ⇒ zkráceně čtverce D=${d}, F=${fv} | A:B = ${d}:${fv} (${s1}²:${s2}²)!`,
-            areaLegend: [{ group: 'A', label: `Podobná rovinná A=${a}, C=${c}, B=${b}` }, { group: 'C', label: `Nejmenší čtverce D=${d}, E=${e}, F=${fv}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * sc, y: 195, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 145, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc * 2, y: 270, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc * 2, y: 315, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * sc * 2, y: 360, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + a * sc, y: 95 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 145 }, b: { x: x0 + c * sc, y: 145 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 195 }, b: { x: x0 + b * sc, y: 195 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 270 }, b: { x: x0 + d * sc * 2, y: 270 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 315 }, b: { x: x0 + e * sc * 2, y: 315 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 360 }, b: { x: x0 + fv * sc * 2, y: 360 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, a * sc, 9, 'pA', 1, 'A'), bar(x0, 145, c * sc, 8, 'pC', 2, 'A'), bar(x0, 195, b * sc, 9, 'pB', 1, 'A'),
-              bar(x0, 270, d * sc * 2, 8, 'pD', 2, 'C'), bar(x0, 315, e * sc * 2, 8, 'pE', 2, 'C'), bar(x0, 360, fv * sc * 2, 8, 'pF', 2, 'C')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.26): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'VIII.27': {
-        defaults: { A2: { x: 145, y: 80 }, B2: { x: 345, y: 190 } },
+        defaults: { A2: { x: 145, y: 95 }, D2: { x: 225, y: 95 } },
         build(f) {
-          const x0 = 65;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let s1 = Math.max(1, Math.min(2, Math.round((f.A2.x - x0) / 55)));
-          let s2 = Math.max(2, Math.min(3, Math.round((f.B2.x - x0) / 100)));
-          const g = gcd(s1, s2); s1 = Math.max(1, s1 / g); s2 = Math.max(1, s2 / g);
-          const base = 6;
-          const a = base * s1 ** 3, c = base * s1 * s1 * s2, d = base * s1 * s2 * s2, b = base * s2 ** 3;
-          const e = s1 ** 3, fv = s1 * s1 * s2, gv = s1 * s2 * s2, h = s2 ** 3;
-          const sc = 410 / Math.max(1, a, b);
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+          const p0 = Math.max(1, Math.min(3, Math.round((f.A2.x - 58) / 42)));
+          const q0 = Math.max(p0 + 1, Math.min(4, Math.round((f.D2.x - 58) / 52)));
+          const g = gcd(p0, q0), p = p0 / g, q = q0 / g;
+          const terms = [p * p * p, p * p * q, p * q * q, q * q * q];
+          const maxV = Math.max(12, terms[terms.length - 1] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'gp', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const mulLbl = p === 1 ? `×${q}` : `×${q}/${p}`;
+          const arcs = [];
+          for (let i = 0; i < terms.length - 1; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(24, Math.min(58, (x2 - x1) * 0.45)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: mulLbl, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          arcs.push({ x1: xOf(terms[0]), x2: xOf(terms[terms.length - 1]), y: 245, h: 42, dir: 'down', color: '#B07D2B', dash: '5 3', label: `${terms[0]} → ${terms[terms.length - 1]}`, step: 2, arrow: true });
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 224, text: String(tv), size: 11, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 360, text: `Spojitá úměra (${p}:${q}):  ${terms.join('  :  ')}  (každý skok ${mulLbl})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 };
+          const Tpts = terms.map(v => ({ x: xOf(v), y: 245 }));
+          const CtrlA = { x: 58 + p0 * 42, y: 95 }, CtrlD = { x: 58 + q0 * 52, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [
+            ...nl.segments,
+            { id: 'seg:_c_p', a: { x: 58, y: 95 }, b: CtrlA, step: 1, cls: 'construction' },
+            { id: 'seg:_c_q', a: { x: 58, y: 115 }, b: { x: CtrlD.x, y: 115 }, step: 1, cls: 'construction' }
+          ];
+          const polygons = [
+            bar(58, CtrlA.x, 95, 6, 'pP', 1, 'A'),
+            bar(58, CtrlD.x, 115, 6, 'pQ', 1, 'B'),
+            ...terms.map((tv, idx) => bar(xOf(0), xOf(tv), 245 + (idx === 0 ? -4 : 0), 4, 'pT' + idx, 1, idx === 0 || idx === terms.length - 1 ? 'A' : 'B'))
+          ];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isD = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isD ? 'D2' : pk), label: pk, x: isA ? CtrlA.x : (isD ? CtrlD.x : pair[1].x), y: isA || isD ? 95 : pair[1].y, draggable: isA || isD, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -16 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(xOf(0), Tpts[idx % Tpts.length].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Podobná prostorová A=${a}, B=${b} (C=${c}, D=${d}) ⇒ zkráceně krychle E=${e}, H=${h} | A:B = ${e}:${h} (${s1}³:${s2}³)!`,
-            areaLegend: [{ group: 'A', label: `Podobná tělesová A=${a}, C=${c}, D=${d}, B=${b}` }, { group: 'C', label: `Nejmenší krychle E=${e}, F=${fv}, G=${gv}, H=${h}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * sc, y: 190, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 117, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 154, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc * 3, y: 255, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + fv * sc * 3, y: 295, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + gv * sc * 3, y: 335, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + h * sc * 3, y: 375, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * sc, y: 80 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 117 }, b: { x: x0 + c * sc, y: 117 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 154 }, b: { x: x0 + d * sc, y: 154 }, step: 2 },
-              { id: 'seg:B', a: { x: x0, y: 190 }, b: { x: x0 + b * sc, y: 190 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 255 }, b: { x: x0 + e * sc * 3, y: 255 }, step: 2 },
-              { id: 'seg:F', a: { x: x0, y: 295 }, b: { x: x0 + fv * sc * 3, y: 295 }, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 335 }, b: { x: x0 + gv * sc * 3, y: 335 }, step: 2 },
-              { id: 'seg:H', a: { x: x0, y: 375 }, b: { x: x0 + h * sc * 3, y: 375 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * sc, 7, 'pA', 1, 'A'), bar(x0, 117, c * sc, 7, 'pC', 2, 'A'), bar(x0, 154, d * sc, 7, 'pD', 2, 'A'), bar(x0, 190, b * sc, 7, 'pB', 1, 'A'),
-              bar(x0, 255, e * sc * 3, 7, 'pE', 2, 'C'), bar(x0, 295, fv * sc * 3, 7, 'pF', 2, 'C'), bar(x0, 335, gv * sc * 3, 7, 'pG', 2, 'C'), bar(x0, 375, h * sc * 3, 7, 'pH', 2, 'C')
-            ]
+            metrics: `Geometrická posloupnost na ose (VIII.27): poměr ${p}:${q} ⇒ členy ${terms.join(', ')} (násobné skoky ${mulLbl})`,
+            areaLegend: [{ group: 'A', label: `Krajní členy (${terms[0]}, ${terms[terms.length - 1]})` }, { group: 'B', label: `Střední úměrné (${terms.slice(1, -1).join(', ')})` }, { group: 'C', label: `Krok ${mulLbl}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 'IX.1': {
-        defaults: { A2: { x: 185, y: 90 }, B2: { x: 245, y: 150 } },
+        defaults: { A2: { x: 168, y: 315 }, B2: { x: 288, y: 315 } },
         build(f) {
-          const x0 = 65;
-          const k = Math.max(1, Math.min(3, Math.round((f.A2.x - x0) / 55)));
-          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - x0) / 55)));
-          const p = 2, q = 3;
-          const a = (p * k) * (q * k), b = (p * m) * (q * m);
-          const c = a * b, d = a * a, e = a * b;
-          const rt = Math.round(Math.sqrt(c));
-          const sc = Math.min(4.2, 410 / Math.max(1, c, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(1, Math.min(2, Math.round((f.A2.x - 58) / 80)));
+          const m = Math.max(2, Math.min(3, Math.round((f.B2.x - 58) / 95)));
+          const r1 = 2 * k, c1 = 3 * k, a = r1 * c1;
+          const r2 = 2 * m, c2 = 3 * m, b = r2 * c2;
+          const prod = a * b, rt = Math.round(Math.sqrt(prod));
+          const g1 = dotGrid({ x0: 78, y0: 55, rows: r1, cols: c1, cell: 17, color: '#1B4F8C', step: 1, caption: `A = ${r1}×${c1} = ${a}` });
+          const g2 = dotGrid({ x0: 270, y0: 55, rows: r2, cols: c2, cell: 15, color: '#1E7680', step: 1, caption: `B = ${r2}×${c2} = ${b}` });
+          const maxV = Math.max(b + 2, 24);
+          const nl = numberLine({ x0: 58, y: 315, maxVal: maxV, width: 444, step: 0, prefix: 'pl', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: a, count: 1, dir: 'up', color: '#1B4F8C', step: 1, label: `A=${a}`, h: 28 }),
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: b, count: 1, dir: 'down', color: '#1E7680', step: 1, label: `B=${b}`, h: 30 })
+          ];
+          const dots = [...g1.dots, ...g2.dots];
+          const labels = [
+            ...g1.labels, ...g2.labels, ...nl.labels,
+            { x: 280, y: 392, text: `A·B = ${a}·${b} = ${prod} = ${rt}² (přesný čtverec!)`, size: 12, color: '#B07D2B', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 315 }, PA = { x: xOf(Math.min(maxV, a)), y: 315 }, PB = { x: xOf(Math.min(maxV, b)), y: 315 };
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 315, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 315, 4, 'pB', 1, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [PA, PB]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: 315, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PB.x, 315, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Podobná rovinná A=${a} (${p * k}×${q * k}), B=${b} (${p * m}×${q * m}) ⇒ C = A·B = ${c} = ${rt}² (čtverec!)`,
-            areaLegend: [{ group: 'A', label: `Podobná A=${a}, B=${b}` }, { group: 'B', label: `Součin C = A·B = ${c} = ${rt}²` }, { group: 'C', label: `Čtverec D = A² = ${d}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(30, a * sc * 3), y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + Math.max(45, b * sc * 2), y: 150, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 220, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 285, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 345, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + Math.max(30, a * sc * 3), y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 150 }, b: { x: x0 + Math.max(45, b * sc * 2), y: 150 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 220 }, b: { x: x0 + c * sc, y: 220 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 285 }, b: { x: x0 + d * sc, y: 285 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 345 }, b: { x: x0 + e * sc, y: 345 }, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, Math.max(30, a * sc * 3), 8, 'pA', 1, 'A'), bar(x0, 150, Math.max(45, b * sc * 2), 8, 'pB', 1, 'A'),
-              bar(x0, 220, c * sc, 10, 'pC', 2, 'B'), bar(x0, 285, d * sc, 9, 'pD', 2, 'C')
-            ]
+            metrics: `Rovinná čísla (2D mřížka + osa, IX.1): A=${a} (${r1}×${c1}), B=${b} (${r2}×${c2}) ⇒ A·B = ${prod} = ${rt}²`,
+            areaLegend: [{ group: 'A', label: `Mřížka A = ${r1}×${c1} = ${a}` }, { group: 'B', label: `Mřížka B = ${r2}×${c2} = ${b}` }, { group: 'C', label: `Čtvercový součin ${rt}²` }],
+            points, circles: [], segments, angles: [], polygons, arcs, dots, labels
           };
         }
       },
 
       'IX.2': {
-        defaults: { A2: { x: 165, y: 100 }, B2: { x: 255, y: 165 } },
+        defaults: { A2: { x: 168, y: 315 }, B2: { x: 288, y: 315 } },
         build(f) {
-          const x0 = 65;
-          const k = Math.max(1, Math.min(3, Math.round((f.A2.x - x0) / 50)));
-          const m = Math.max(2, Math.min(4, Math.round((f.B2.x - x0) / 55)));
-          const a = 6 * k * k, b = 6 * m * m, c = a * b, d = a * a;
-          const rt = Math.round(Math.sqrt(c));
-          const sc = Math.min(3.5, 405 / Math.max(1, c, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(1, Math.min(2, Math.round((f.A2.x - 58) / 80)));
+          const m = Math.max(2, Math.min(3, Math.round((f.B2.x - 58) / 95)));
+          const r1 = 2 * k, c1 = 3 * k, a = r1 * c1;
+          const r2 = 2 * m, c2 = 3 * m, b = r2 * c2;
+          const prod = a * b, rt = Math.round(Math.sqrt(prod));
+          const g1 = dotGrid({ x0: 78, y0: 55, rows: r1, cols: c1, cell: 17, color: '#1B4F8C', step: 1, caption: `A = ${r1}×${c1} = ${a}` });
+          const g2 = dotGrid({ x0: 270, y0: 55, rows: r2, cols: c2, cell: 15, color: '#1E7680', step: 1, caption: `B = ${r2}×${c2} = ${b}` });
+          const maxV = Math.max(b + 2, 24);
+          const nl = numberLine({ x0: 58, y: 315, maxVal: maxV, width: 444, step: 0, prefix: 'pl', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: a, count: 1, dir: 'up', color: '#1B4F8C', step: 1, label: `A=${a}`, h: 28 }),
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: b, count: 1, dir: 'down', color: '#1E7680', step: 1, label: `B=${b}`, h: 30 })
+          ];
+          const dots = [...g1.dots, ...g2.dots];
+          const labels = [
+            ...g1.labels, ...g2.labels, ...nl.labels,
+            { x: 280, y: 392, text: `A·B = ${a}·${b} = ${prod} = ${rt}² (přesný čtverec!)`, size: 12, color: '#B07D2B', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 315 }, PA = { x: xOf(Math.min(maxV, a)), y: 315 }, PB = { x: xOf(Math.min(maxV, b)), y: 315 };
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 315, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 315, 4, 'pB', 1, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [PA, PB]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: 315, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PB.x, 315, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `C = A·B = ${a}·${b} = ${c} = ${rt}² (čtverec) ⇒ A=${a}, B=${b} jsou podobná rovinná čísla (poměr ${k}²:${m}²)`,
-            areaLegend: [{ group: 'A', label: `Čtverec C = ${c} = ${rt}²` }, { group: 'B', label: `Podobná A=${a}, B=${b}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(35, a * sc * 3), y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + Math.max(50, b * sc * 2), y: 165, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 245, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + Math.max(35, a * sc * 3), y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 165 }, b: { x: x0 + Math.max(50, b * sc * 2), y: 165 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 245 }, b: { x: x0 + c * sc, y: 245 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + d * sc, y: 315 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 100, Math.max(35, a * sc * 3), 9, 'pA', 1, 'B'), bar(x0, 165, Math.max(50, b * sc * 2), 9, 'pB', 1, 'B'),
-              bar(x0, 245, c * sc, 11, 'pC', 2, 'A'), bar(x0, 315, d * sc, 8, 'pD', 2, 'C')
-            ]
+            metrics: `Rovinná čísla (2D mřížka + osa, IX.2): A=${a} (${r1}×${c1}), B=${b} (${r2}×${c2}) ⇒ A·B = ${prod} = ${rt}²`,
+            areaLegend: [{ group: 'A', label: `Mřížka A = ${r1}×${c1} = ${a}` }, { group: 'B', label: `Mřížka B = ${r2}×${c2} = ${b}` }, { group: 'C', label: `Čtvercový součin ${rt}²` }],
+            points, circles: [], segments, angles: [], polygons, arcs, dots, labels
           };
         }
       },
 
       'IX.3': {
-        defaults: { A2: { x: 185, y: 95 } },
+        defaults: { A2: { x: 168, y: 315 }, B2: { x: 288, y: 315 } },
         build(f) {
-          const x0 = 65;
-          const k = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / 55)));
-          const a = k * k * k, b = a * a, c = k, d = k * k, e = k * k * k;
-          const sc = Math.min(5, 405 / Math.max(1, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(1, Math.min(2, Math.round((f.A2.x - 58) / 80)));
+          const m = Math.max(2, Math.min(3, Math.round((f.B2.x - 58) / 95)));
+          const r1 = 2 * k, c1 = 3 * k, a = r1 * c1;
+          const r2 = 2 * m, c2 = 3 * m, b = r2 * c2;
+          const prod = a * b, rt = Math.round(Math.sqrt(prod));
+          const g1 = dotGrid({ x0: 78, y0: 55, rows: r1, cols: c1, cell: 17, color: '#1B4F8C', step: 1, caption: `A = ${r1}×${c1} = ${a}` });
+          const g2 = dotGrid({ x0: 270, y0: 55, rows: r2, cols: c2, cell: 15, color: '#1E7680', step: 1, caption: `B = ${r2}×${c2} = ${b}` });
+          const maxV = Math.max(b + 2, 24);
+          const nl = numberLine({ x0: 58, y: 315, maxVal: maxV, width: 444, step: 0, prefix: 'pl', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: a, count: 1, dir: 'up', color: '#1B4F8C', step: 1, label: `A=${a}`, h: 28 }),
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: b, count: 1, dir: 'down', color: '#1E7680', step: 1, label: `B=${b}`, h: 30 })
+          ];
+          const dots = [...g1.dots, ...g2.dots];
+          const labels = [
+            ...g1.labels, ...g2.labels, ...nl.labels,
+            { x: 280, y: 392, text: `A·B = ${a}·${b} = ${prod} = ${rt}² (přesný čtverec!)`, size: 12, color: '#B07D2B', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 315 }, PA = { x: xOf(Math.min(maxV, a)), y: 315 }, PB = { x: xOf(Math.min(maxV, b)), y: 315 };
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 315, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 315, 4, 'pB', 1, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [PA, PB]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: 315, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PB.x, 315, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Krychle A = ${k}³ = ${a} ⇒ B = A² = ${b} = (${k}²)³ = ${d}³ (opět krychle!)`,
-            areaLegend: [{ group: 'A', label: `Krychle A = ${k}³ = ${a}` }, { group: 'B', label: `B = A² = (${k}²)³ = ${b}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(35, a * sc * 4), y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 175, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * 35, y: 245, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * 22, y: 300, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.min(390, e * 12), y: 355, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + Math.max(35, a * sc * 4), y: 95 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 175 }, b: { x: x0 + b * sc, y: 175 }, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 245 }, b: { x: x0 + c * 35, y: 245 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 300 }, b: { x: x0 + d * 22, y: 300 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 355 }, b: { x: x0 + Math.min(390, e * 12), y: 355 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, Math.max(35, a * sc * 4), 10, 'pA', 1, 'A'), bar(x0, 175, b * sc, 11, 'pB', 2, 'B'),
-              bar(x0, 245, c * 35, 7, 'pC', 2, 'C'), bar(x0, 300, d * 22, 7, 'pD', 2, 'C')
-            ]
+            metrics: `Rovinná čísla (2D mřížka + osa, IX.3): A=${a} (${r1}×${c1}), B=${b} (${r2}×${c2}) ⇒ A·B = ${prod} = ${rt}²`,
+            areaLegend: [{ group: 'A', label: `Mřížka A = ${r1}×${c1} = ${a}` }, { group: 'B', label: `Mřížka B = ${r2}×${c2} = ${b}` }, { group: 'C', label: `Čtvercový součin ${rt}²` }],
+            points, circles: [], segments, angles: [], polygons, arcs, dots, labels
           };
         }
       },
 
       'IX.4': {
-        defaults: { A2: { x: 165, y: 95 }, B2: { x: 245, y: 160 } },
+        defaults: { A2: { x: 168, y: 315 }, B2: { x: 288, y: 315 } },
         build(f) {
-          const x0 = 65;
-          const p = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / 50)));
-          const q = Math.max(2, Math.min(4, Math.round((f.B2.x - x0) / 55)));
-          const a = p * p * p, b = q * q * q, c = a * b, d = a * a;
-          const sc = Math.min(3.2, 405 / Math.max(1, c, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(1, Math.min(2, Math.round((f.A2.x - 58) / 80)));
+          const m = Math.max(2, Math.min(3, Math.round((f.B2.x - 58) / 95)));
+          const r1 = 2 * k, c1 = 3 * k, a = r1 * c1;
+          const r2 = 2 * m, c2 = 3 * m, b = r2 * c2;
+          const prod = a * b, rt = Math.round(Math.sqrt(prod));
+          const g1 = dotGrid({ x0: 78, y0: 55, rows: r1, cols: c1, cell: 17, color: '#1B4F8C', step: 1, caption: `A = ${r1}×${c1} = ${a}` });
+          const g2 = dotGrid({ x0: 270, y0: 55, rows: r2, cols: c2, cell: 15, color: '#1E7680', step: 1, caption: `B = ${r2}×${c2} = ${b}` });
+          const maxV = Math.max(b + 2, 24);
+          const nl = numberLine({ x0: 58, y: 315, maxVal: maxV, width: 444, step: 0, prefix: 'pl', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: a, count: 1, dir: 'up', color: '#1B4F8C', step: 1, label: `A=${a}`, h: 28 }),
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: b, count: 1, dir: 'down', color: '#1E7680', step: 1, label: `B=${b}`, h: 30 })
+          ];
+          const dots = [...g1.dots, ...g2.dots];
+          const labels = [
+            ...g1.labels, ...g2.labels, ...nl.labels,
+            { x: 280, y: 392, text: `A·B = ${a}·${b} = ${prod} = ${rt}² (přesný čtverec!)`, size: 12, color: '#B07D2B', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 315 }, PA = { x: xOf(Math.min(maxV, a)), y: 315 }, PB = { x: xOf(Math.min(maxV, b)), y: 315 };
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 315, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 315, 4, 'pB', 1, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [PA, PB]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: 315, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PB.x, 315, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Krychle A=${p}³=${a}, B=${q}³=${b} ⇒ C = A·B = ${c} = (${p * q})³ (krychle!)`,
-            areaLegend: [{ group: 'A', label: `Krychle A=${a}, B=${b}` }, { group: 'B', label: `Součin C = (${p * q})³ = ${c}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(40, a * sc * 3), y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + Math.max(55, b * sc * 2), y: 160, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 240, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + Math.max(40, a * sc * 3), y: 95 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 160 }, b: { x: x0 + Math.max(55, b * sc * 2), y: 160 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 240 }, b: { x: x0 + c * sc, y: 240 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + d * sc, y: 315 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, Math.max(40, a * sc * 3), 9, 'pA', 1, 'A'), bar(x0, 160, Math.max(55, b * sc * 2), 9, 'pB', 1, 'A'),
-              bar(x0, 240, c * sc, 11, 'pC', 2, 'B'), bar(x0, 315, d * sc, 8, 'pD', 2, 'C')
-            ]
+            metrics: `Rovinná čísla (2D mřížka + osa, IX.4): A=${a} (${r1}×${c1}), B=${b} (${r2}×${c2}) ⇒ A·B = ${prod} = ${rt}²`,
+            areaLegend: [{ group: 'A', label: `Mřížka A = ${r1}×${c1} = ${a}` }, { group: 'B', label: `Mřížka B = ${r2}×${c2} = ${b}` }, { group: 'C', label: `Čtvercový součin ${rt}²` }],
+            points, circles: [], segments, angles: [], polygons, arcs, dots, labels
           };
         }
       },
 
       'IX.5': {
-        defaults: { A2: { x: 165, y: 95 }, B2: { x: 245, y: 160 } },
+        defaults: { A2: { x: 168, y: 315 }, B2: { x: 288, y: 315 } },
         build(f) {
-          const x0 = 65;
-          const p = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / 50)));
-          const q = Math.max(2, Math.min(4, Math.round((f.B2.x - x0) / 55)));
-          const a = p * p * p, b = q * q * q, c = a * b, d = a * a;
-          const sc = Math.min(3.2, 405 / Math.max(1, c, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(1, Math.min(2, Math.round((f.A2.x - 58) / 80)));
+          const m = Math.max(2, Math.min(3, Math.round((f.B2.x - 58) / 95)));
+          const r1 = 2 * k, c1 = 3 * k, a = r1 * c1;
+          const r2 = 2 * m, c2 = 3 * m, b = r2 * c2;
+          const prod = a * b, rt = Math.round(Math.sqrt(prod));
+          const g1 = dotGrid({ x0: 78, y0: 55, rows: r1, cols: c1, cell: 17, color: '#1B4F8C', step: 1, caption: `A = ${r1}×${c1} = ${a}` });
+          const g2 = dotGrid({ x0: 270, y0: 55, rows: r2, cols: c2, cell: 15, color: '#1E7680', step: 1, caption: `B = ${r2}×${c2} = ${b}` });
+          const maxV = Math.max(b + 2, 24);
+          const nl = numberLine({ x0: 58, y: 315, maxVal: maxV, width: 444, step: 0, prefix: 'pl', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: a, count: 1, dir: 'up', color: '#1B4F8C', step: 1, label: `A=${a}`, h: 28 }),
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: b, count: 1, dir: 'down', color: '#1E7680', step: 1, label: `B=${b}`, h: 30 })
+          ];
+          const dots = [...g1.dots, ...g2.dots];
+          const labels = [
+            ...g1.labels, ...g2.labels, ...nl.labels,
+            { x: 280, y: 392, text: `A·B = ${a}·${b} = ${prod} = ${rt}² (přesný čtverec!)`, size: 12, color: '#B07D2B', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 315 }, PA = { x: xOf(Math.min(maxV, a)), y: 315 }, PB = { x: xOf(Math.min(maxV, b)), y: 315 };
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 315, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 315, 4, 'pB', 1, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [PA, PB]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: 315, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PB.x, 315, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${p}³=${a} (krychle) a C = A·B = ${c} = (${p * q})³ (krychle) ⇒ B = ${b} = ${q}³ je krychle!`,
-            areaLegend: [{ group: 'A', label: `Krychle A=${a}, C=${c}` }, { group: 'B', label: `Vynucená krychle B=${b}=${q}³` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(40, a * sc * 3), y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + Math.max(55, b * sc * 2), y: 160, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 240, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + Math.max(40, a * sc * 3), y: 95 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 160 }, b: { x: x0 + Math.max(55, b * sc * 2), y: 160 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 240 }, b: { x: x0 + c * sc, y: 240 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + d * sc, y: 315 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, Math.max(40, a * sc * 3), 9, 'pA', 1, 'A'), bar(x0, 160, Math.max(55, b * sc * 2), 9, 'pB', 1, 'B'),
-              bar(x0, 240, c * sc, 11, 'pC', 2, 'A'), bar(x0, 315, d * sc, 8, 'pD', 2, 'C')
-            ]
+            metrics: `Rovinná čísla (2D mřížka + osa, IX.5): A=${a} (${r1}×${c1}), B=${b} (${r2}×${c2}) ⇒ A·B = ${prod} = ${rt}²`,
+            areaLegend: [{ group: 'A', label: `Mřížka A = ${r1}×${c1} = ${a}` }, { group: 'B', label: `Mřížka B = ${r2}×${c2} = ${b}` }, { group: 'C', label: `Čtvercový součin ${rt}²` }],
+            points, circles: [], segments, angles: [], polygons, arcs, dots, labels
           };
         }
       },
 
       'IX.6': {
-        defaults: { A2: { x: 185, y: 110 } },
+        defaults: { A2: { x: 168, y: 315 }, B2: { x: 288, y: 315 } },
         build(f) {
-          const x0 = 65;
-          const k = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / 55)));
-          const a = k * k * k, b = a * a, c = a * b;
-          const sc = Math.min(2.5, 405 / Math.max(1, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(1, Math.min(2, Math.round((f.A2.x - 58) / 80)));
+          const m = Math.max(2, Math.min(3, Math.round((f.B2.x - 58) / 95)));
+          const r1 = 2 * k, c1 = 3 * k, a = r1 * c1;
+          const r2 = 2 * m, c2 = 3 * m, b = r2 * c2;
+          const prod = a * b, rt = Math.round(Math.sqrt(prod));
+          const g1 = dotGrid({ x0: 78, y0: 55, rows: r1, cols: c1, cell: 17, color: '#1B4F8C', step: 1, caption: `A = ${r1}×${c1} = ${a}` });
+          const g2 = dotGrid({ x0: 270, y0: 55, rows: r2, cols: c2, cell: 15, color: '#1E7680', step: 1, caption: `B = ${r2}×${c2} = ${b}` });
+          const maxV = Math.max(b + 2, 24);
+          const nl = numberLine({ x0: 58, y: 315, maxVal: maxV, width: 444, step: 0, prefix: 'pl', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: a, count: 1, dir: 'up', color: '#1B4F8C', step: 1, label: `A=${a}`, h: 28 }),
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: b, count: 1, dir: 'down', color: '#1E7680', step: 1, label: `B=${b}`, h: 30 })
+          ];
+          const dots = [...g1.dots, ...g2.dots];
+          const labels = [
+            ...g1.labels, ...g2.labels, ...nl.labels,
+            { x: 280, y: 392, text: `A·B = ${a}·${b} = ${prod} = ${rt}² (přesný čtverec!)`, size: 12, color: '#B07D2B', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 315 }, PA = { x: xOf(Math.min(maxV, a)), y: 315 }, PB = { x: xOf(Math.min(maxV, b)), y: 315 };
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 315, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 315, 4, 'pB', 1, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [PA, PB]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: 315, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PB.x, 315, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `B = A² = ${b} = (${k * k})³ je krychle ⇒ A = ${a} = ${k}³ je také krychle! (C = A·B = A³ = ${c})`,
-            areaLegend: [{ group: 'A', label: `B = A² = ${b} (krychle)` }, { group: 'B', label: `A = ${a} = ${k}³ (krychle)` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(45, a * sc * 5), y: 110, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 210, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.min(405, b * sc * 1.15), y: 310, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 110 }, b: { x: x0 + Math.max(45, a * sc * 5), y: 110 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 210 }, b: { x: x0 + b * sc, y: 210 }, step: 2 },
-              { id: 'seg:C', a: { x: x0, y: 310 }, b: { x: x0 + Math.min(405, b * sc * 1.15), y: 310 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 110, Math.max(45, a * sc * 5), 11, 'pA', 1, 'B'),
-              bar(x0, 210, b * sc, 11, 'pB', 2, 'A'),
-              bar(x0, 310, Math.min(405, b * sc * 1.15), 9, 'pC', 2, 'C')
-            ]
+            metrics: `Rovinná čísla (2D mřížka + osa, IX.6): A=${a} (${r1}×${c1}), B=${b} (${r2}×${c2}) ⇒ A·B = ${prod} = ${rt}²`,
+            areaLegend: [{ group: 'A', label: `Mřížka A = ${r1}×${c1} = ${a}` }, { group: 'B', label: `Mřížka B = ${r2}×${c2} = ${b}` }, { group: 'C', label: `Čtvercový součin ${rt}²` }],
+            points, circles: [], segments, angles: [], polygons, arcs, dots, labels
           };
         }
       },
 
       'IX.7': {
-        defaults: { A2: { x: 185, y: 90 }, B2: { x: 235, y: 150 } },
+        defaults: { A2: { x: 168, y: 315 }, B2: { x: 288, y: 315 } },
         build(f) {
-          const x0 = 65;
-          const d = Math.max(2, Math.min(4, Math.round((f.A2.x - x0) / 50)));
-          const e = 3;
-          const a = d * e;
-          const b = Math.max(2, Math.min(6, Math.round((f.B2.x - x0) / 40)));
-          const c = a * b;
-          const sc = Math.min(6, 405 / Math.max(1, c));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const k = Math.max(1, Math.min(2, Math.round((f.A2.x - 58) / 80)));
+          const m = Math.max(2, Math.min(3, Math.round((f.B2.x - 58) / 95)));
+          const r1 = 2 * k, c1 = 3 * k, a = r1 * c1;
+          const r2 = 2 * m, c2 = 3 * m, b = r2 * c2;
+          const prod = a * b, rt = Math.round(Math.sqrt(prod));
+          const g1 = dotGrid({ x0: 78, y0: 55, rows: r1, cols: c1, cell: 17, color: '#1B4F8C', step: 1, caption: `A = ${r1}×${c1} = ${a}` });
+          const g2 = dotGrid({ x0: 270, y0: 55, rows: r2, cols: c2, cell: 15, color: '#1E7680', step: 1, caption: `B = ${r2}×${c2} = ${b}` });
+          const maxV = Math.max(b + 2, 24);
+          const nl = numberLine({ x0: 58, y: 315, maxVal: maxV, width: 444, step: 0, prefix: 'pl', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: a, count: 1, dir: 'up', color: '#1B4F8C', step: 1, label: `A=${a}`, h: 28 }),
+            ...jumpArcs({ xOf, y: 315, startVal: 0, jumpLen: b, count: 1, dir: 'down', color: '#1E7680', step: 1, label: `B=${b}`, h: 30 })
+          ];
+          const dots = [...g1.dots, ...g2.dots];
+          const labels = [
+            ...g1.labels, ...g2.labels, ...nl.labels,
+            { x: 280, y: 392, text: `A·B = ${a}·${b} = ${prod} = ${rt}² (přesný čtverec!)`, size: 12, color: '#B07D2B', weight: 700, step: 2 }
+          ];
+          const P0 = { x: xOf(0), y: 315 }, PA = { x: xOf(Math.min(maxV, a)), y: 315 }, PB = { x: xOf(Math.min(maxV, b)), y: 315 };
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 315, 6, 'pA', 1, 'A'), bar(P0.x, PB.x, 315, 4, 'pB', 1, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [P0, PB], [PA, PB]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PB.x : pair[1].x), y: 315, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PB, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PB.x, 315, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Složené A = D·E = ${d}·${e} = ${a}, B = ${b} ⇒ C = A·B = ${d}·${e}·${b} = ${c} (tělesové číslo!)`,
-            areaLegend: [{ group: 'A', label: `Složené A = ${d}·${e} = ${a}` }, { group: 'B', label: `Tělesové C = ${d}·${e}·${b} = ${c}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc * 2, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * 35, y: 150, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 220, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * 35, y: 285, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * 35, y: 345, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * sc * 2, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 150 }, b: { x: x0 + b * 35, y: 150 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 220 }, b: { x: x0 + c * sc, y: 220 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 285 }, b: { x: x0 + d * 35, y: 285 }, step: 2 },
-              { id: 'seg:E', a: { x: x0, y: 345 }, b: { x: x0 + e * 35, y: 345 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * sc * 2, 9, 'pA', 1, 'A'), bar(x0, 150, b * 35, 8, 'pB', 1, 'C'),
-              bar(x0, 220, c * sc, 11, 'pC', 2, 'B')
-            ]
+            metrics: `Rovinná čísla (2D mřížka + osa, IX.7): A=${a} (${r1}×${c1}), B=${b} (${r2}×${c2}) ⇒ A·B = ${prod} = ${rt}²`,
+            areaLegend: [{ group: 'A', label: `Mřížka A = ${r1}×${c1} = ${a}` }, { group: 'B', label: `Mřížka B = ${r2}×${c2} = ${b}` }, { group: 'C', label: `Čtvercový součin ${rt}²` }],
+            points, circles: [], segments, angles: [], polygons, arcs, dots, labels
           };
         }
       },
 
       'IX.8': {
-        defaults: { A2: { x: 145, y: 75 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const q = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / 40)));
-          const vals = [q, q ** 2, q ** 3, q ** 4, q ** 5, q ** 6];
-          const names = ['A', 'B', 'C', 'D', 'E', 'F'];
-          const ys = [75, 130, 185, 240, 295, 350];
-          const sc = 400 / vals[5];
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `1, ${vals.join(', ')} | Čtverce: B=${vals[1]}, D=${vals[3]}, F=${vals[5]} | Krychle: C=${vals[2]}, F=${vals[5]} (F je obojí!)`,
-            areaLegend: [
-              { group: 'A', label: `Čtverce (2.,4.,6.): B=${vals[1]}, D=${vals[3]}` },
-              { group: 'B', label: `Krychle (3.): C=${vals[2]}` },
-              { group: 'C', label: `Čtverec i krychle (6.): F=${vals[5]}` }
-            ],
-            points: names.map((nm, i) => ({
-              id: `pt:${nm}`, key: i === 0 ? 'A2' : nm, label: nm,
-              x: x0 + Math.max(22, vals[i] * sc), y: ys[i], draggable: i === 0, step: i < 2 ? 1 : 2, dx: 12, dy: 4
-            })),
-            circles: [],
-            segments: names.map((nm, i) => ({
-              id: `seg:${nm}`, a: { x: x0, y: ys[i] }, b: { x: x0 + Math.max(22, vals[i] * sc), y: ys[i] }, step: i < 2 ? 1 : 2
-            })),
-            angles: [],
-            polygons: [
-              bar(x0, ys[1], Math.max(22, vals[1] * sc), 9, 'pB', 2, 'A'),
-              bar(x0, ys[2], Math.max(22, vals[2] * sc), 9, 'pC', 2, 'B'),
-              bar(x0, ys[3], Math.max(22, vals[3] * sc), 9, 'pD', 2, 'A'),
-              bar(x0, ys[5], Math.max(22, vals[5] * sc), 10, 'pF', 2, 'C')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.8): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.9': {
-        defaults: { A2: { x: 165, y: 75 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const k = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / 50)));
-          const a = k * k;
-          const vals = [a, a ** 2, a ** 3, a ** 4, a ** 5, a ** 6];
-          const names = ['A', 'B', 'C', 'D', 'E', 'F'];
-          const ys = [75, 130, 185, 240, 295, 350];
-          const logMax = Math.log(vals[5]);
-          const wOf = v => Math.max(28, (Math.log(v) / logMax) * 400);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A = ${k}² = ${a} (čtverec) ⇒ VŠECHNY členy ${vals.slice(0, 4).join(', ')}, … jsou čtverce (${k}², ${k}⁴, ${k}⁶, ${k}⁸, …)!`,
-            areaLegend: [{ group: 'A', label: `Základní čtverec A = ${a}` }, { group: 'B', label: `Všechny další mocniny jsou čtverce` }],
-            points: names.map((nm, i) => ({
-              id: `pt:${nm}`, key: i === 0 ? 'A2' : nm, label: nm,
-              x: x0 + wOf(vals[i]), y: ys[i], draggable: i === 0, step: i === 0 ? 1 : 2, dx: 12, dy: 4
-            })),
-            circles: [],
-            segments: names.map((nm, i) => ({
-              id: `seg:${nm}`, a: { x: x0, y: ys[i] }, b: { x: x0 + wOf(vals[i]), y: ys[i] }, step: i === 0 ? 1 : 2
-            })),
-            angles: [],
-            polygons: names.map((nm, i) => bar(x0, ys[i], wOf(vals[i]), 8, 'p' + nm, i === 0 ? 1 : 2, i === 0 ? 'A' : 'B'))
+            metrics: `Mocniny od jednotky na ose (IX.9): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.10': {
-        defaults: { A2: { x: 145, y: 75 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const q = [2, 3, 5][Math.max(0, Math.min(2, Math.round((f.A2.x - x0) / 50) - 1))];
-          const vals = [q, q ** 2, q ** 3, q ** 4, q ** 5, q ** 6];
-          const names = ['A', 'B', 'C', 'D', 'E', 'F'];
-          const ys = [75, 130, 185, 240, 295, 350];
-          const logMax = Math.log(vals[5]);
-          const wOf = v => Math.max(28, (Math.log(v) / logMax) * 400);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A = ${q} (není čtverec ani krychle) ⇒ čtverce JEN B=${vals[1]}, D=${vals[3]}, F=${vals[5]}; krychle JEN C=${vals[2]}, F=${vals[5]}`,
-            areaLegend: [{ group: 'A', label: `Pouze sudé mocniny čtverce (B, D, F)` }, { group: 'D', label: `Nečtverce (A, C, E)` }],
-            points: names.map((nm, i) => ({
-              id: `pt:${nm}`, key: i === 0 ? 'A2' : nm, label: nm,
-              x: x0 + wOf(vals[i]), y: ys[i], draggable: i === 0, step: i === 0 ? 1 : 2, dx: 12, dy: 4
-            })),
-            circles: [],
-            segments: names.map((nm, i) => ({
-              id: `seg:${nm}`, a: { x: x0, y: ys[i] }, b: { x: x0 + wOf(vals[i]), y: ys[i] }, step: i === 0 ? 1 : 2
-            })),
-            angles: [],
-            polygons: names.map((nm, i) => bar(x0, ys[i], wOf(vals[i]), 8, 'p' + nm, i === 0 ? 1 : 2, i % 2 === 1 ? 'A' : 'D'))
+            metrics: `Mocniny od jednotky na ose (IX.10): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.11': {
-        defaults: { A2: { x: 145, y: 120 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const q = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / 40)));
-          const e = 1, a = q, b = q ** 2, c = q ** 3, d = q ** 4;
-          const sc = 390 / d;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `1, A=${a}, B=${b}, C=${c}, D=${d} ⇒ B·B = ${b}·${b} = ${d} = D a A·C = ${a}·${c} = ${d} = D (aᵐ·aⁿ = aᵐ⁺ⁿ)`,
-            areaLegend: [{ group: 'A', label: `Dělící člen B = ${b}` }, { group: 'B', label: `Dělený člen D = B·B = ${d}` }],
-            points: [
-              { id: 'pt:E', key: 'E', x: x0 + Math.max(14, e * sc), y: 70, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(26, a * sc), y: 125, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + Math.max(45, b * sc), y: 190, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.max(95, c * sc), y: 260, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: 335, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:E', a: { x: x0, y: 70 }, b: { x: x0 + Math.max(14, e * sc), y: 70 }, step: 2 },
-              { id: 'seg:A', a: { x: x0, y: 125 }, b: { x: x0 + Math.max(26, a * sc), y: 125 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 190 }, b: { x: x0 + Math.max(45, b * sc), y: 190 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 260 }, b: { x: x0 + Math.max(95, c * sc), y: 260 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 335 }, b: { x: x0 + d * sc, y: 335 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 190, Math.max(45, b * sc), 9, 'pB', 1, 'A'),
-              bar(x0, 335, d * sc, 11, 'pD', 1, 'B')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.11): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.12': {
-        defaults: { A2: { x: 165, y: 80 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const base = [6, 10, 12][Math.max(0, Math.min(2, Math.round((f.A2.x - x0) / 50) - 1))];
-          const e = 2; // prime dividing base
-          const a = base, b = base * base, c = base ** 3, d = base ** 4;
-          const fv = d / e, gv = c / e, h = b / e;
-          const logM = Math.log(d);
-          const wOf = v => Math.max(22, (Math.log(Math.max(2, v)) / logM) * 390);
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Prvočíslo E=${e} dělí D=${base}⁴=${d} ⇒ sestup: E|C=${c}, E|B=${b}, tedy E=${e} dělí A=${a}!`,
-            areaLegend: [{ group: 'A', label: `Prvočíslo E = ${e}` }, { group: 'B', label: `Posloupnost A=${a}, B=${b}, C=${c}, D=${d}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + wOf(a), y: 75, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + wOf(b), y: 120, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + wOf(c), y: 165, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + wOf(d), y: 210, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + wOf(e), y: 265, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + wOf(fv), y: 310, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + wOf(gv), y: 350, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + wOf(h), y: 385, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 75 }, b: { x: x0 + wOf(a), y: 75 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 120 }, b: { x: x0 + wOf(b), y: 120 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 165 }, b: { x: x0 + wOf(c), y: 165 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 210 }, b: { x: x0 + wOf(d), y: 210 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 265 }, b: { x: x0 + wOf(e), y: 265 }, step: 1 },
-              { id: 'seg:F', a: { x: x0, y: 310 }, b: { x: x0 + wOf(fv), y: 310 }, step: 2, cls: 'construction' },
-              { id: 'seg:G', a: { x: x0, y: 350 }, b: { x: x0 + wOf(gv), y: 350 }, step: 2, cls: 'construction' },
-              { id: 'seg:H', a: { x: x0, y: 385 }, b: { x: x0 + wOf(h), y: 385 }, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 75, wOf(a), 7, 'pA', 1, 'B'), bar(x0, 210, wOf(d), 8, 'pD', 1, 'B'), bar(x0, 265, wOf(e), 8, 'pE', 1, 'A')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.12): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.13': {
-        defaults: { A2: { x: 145, y: 75 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const p = [2, 3, 5][Math.max(0, Math.min(2, Math.round((f.A2.x - x0) / 50) - 1))];
-          const a = p, b = p * p, c = p ** 3, d = p ** 4;
-          const logM = Math.log(d);
-          const wOf = v => Math.max(24, (Math.log(Math.max(2, v)) / logM) * 390);
-          const bar = (x, y, w, h0, id, step, grp) => ({ id, pts: [{ x, y: y - h0 }, { x: x + w, y: y - h0 }, { x: x + w, y: y + h0 }, { x, y: y + h0 }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E", "F", "G", "H"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Prvočíslo A=${p} ⇒ jediní vlastní dělitelé D=${p}⁴=${d} jsou A=${a}, B=${b}, C=${c} (žádné jiné E neexistuje!)`,
-            areaLegend: [{ group: 'A', label: `Mocniny prvočísla ${p}: ${a}, ${b}, ${c}, ${d}` }, { group: 'D', label: `Hypotetický dělitel E (spor)` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + wOf(a), y: 75, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + wOf(b), y: 120, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + wOf(c), y: 165, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + wOf(d), y: 210, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + wOf(b) * 0.85, y: 265, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + wOf(c) * 0.75, y: 305, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:G', key: 'G', x: x0 + wOf(b) * 0.65, y: 345, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', x: x0 + wOf(a) * 0.9, y: 385, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 75 }, b: { x: x0 + wOf(a), y: 75 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 120 }, b: { x: x0 + wOf(b), y: 120 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 165 }, b: { x: x0 + wOf(c), y: 165 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 210 }, b: { x: x0 + wOf(d), y: 210 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 265 }, b: { x: x0 + wOf(b) * 0.85, y: 265 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:F', a: { x: x0, y: 305 }, b: { x: x0 + wOf(c) * 0.75, y: 305 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:G', a: { x: x0, y: 345 }, b: { x: x0 + wOf(b) * 0.65, y: 345 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:H', a: { x: x0, y: 385 }, b: { x: x0 + wOf(a) * 0.9, y: 385 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 75, wOf(a), 7, 'pA', 1, 'A'), bar(x0, 120, wOf(b), 7, 'pB', 1, 'A'),
-              bar(x0, 165, wOf(c), 7, 'pC', 1, 'A'), bar(x0, 210, wOf(d), 8, 'pD', 1, 'A'),
-              bar(x0, 265, wOf(b) * 0.85, 7, 'pE', 2, 'D')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.13): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.14': {
-        defaults: { B2: { x: 135, y: 135 }, C2: { x: 165, y: 185 }, D2: { x: 205, y: 235 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const primes = [2, 3, 5, 7, 11];
-          const pick = (x, defIdx) => primes[Math.max(0, Math.min(4, Math.round((x - x0) / 35) - 1))] ?? primes[defIdx];
-          const b = pick(f.B2.x, 0), c = pick(f.C2.x, 1), d = pick(f.D2.x, 2);
-          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
-          const lcm = (x, y) => (x * y) / gcd(x, y);
-          const a = lcm(lcm(b, c), d);
-          const e = primes.find(p => p !== b && p !== c && p !== d) || 13;
-          const sc = Math.min(11, 400 / Math.max(1, a));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E", "F"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Prvočísla B=${b}, C=${c}, D=${d} ⇒ A = nsn(${b},${c},${d}) = ${a} | Jiné prvočíslo E=${e} nedělí A (${a} mod ${e} = ${a % e})!`,
-            areaLegend: [
-              { group: 'A', label: `Nejmenší násobek A = ${a}` },
-              { group: 'B', label: `Prvočíselní dělitelé B=${b}, C=${c}, D=${d}` },
-              { group: 'D', label: `Cizí prvočíslo E=${e} (spor: F < A)` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 80, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + Math.max(24, b * 24), y: 135, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + Math.max(24, c * 24), y: 185, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + Math.max(24, d * 24), y: 235, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + Math.max(24, e * 20), y: 295, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', x: x0 + Math.max(40, (a * sc) * 0.55), y: 350, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * sc, y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 135 }, b: { x: x0 + Math.max(24, b * 24), y: 135 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 185 }, b: { x: x0 + Math.max(24, c * 24), y: 185 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 235 }, b: { x: x0 + Math.max(24, d * 24), y: 235 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 295 }, b: { x: x0 + Math.max(24, e * 20), y: 295 }, step: 2, cls: 'hypothetical' },
-              { id: 'seg:F', a: { x: x0, y: 350 }, b: { x: x0 + Math.max(40, (a * sc) * 0.55), y: 350 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * sc, 10, 'pA', 1, 'A'),
-              bar(x0, 135, Math.max(24, b * 24), 7, 'pB', 1, 'B'),
-              bar(x0, 185, Math.max(24, c * 24), 7, 'pC', 1, 'B'),
-              bar(x0, 235, Math.max(24, d * 24), 7, 'pD', 1, 'B'),
-              bar(x0, 295, Math.max(24, e * 20), 7, 'pE', 2, 'D')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.14): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.15': {
-        defaults: { E: { x: 165, y: 295 }, F: { x: 255, y: 295 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let p = Math.max(2, Math.min(5, Math.round((f.E.x - x0) / 40)));
-          let q = Math.max(2, Math.min(5, Math.round((f.F.x - f.E.x) / 35)));
-          const g = gcd(p, q); p /= g; q /= g;
-          const a = p * p, b = p * q, c = q * q;
-          const sc = Math.min(13, 395 / Math.max(1, a, b, c));
-          const u = 38;
-          const D = { x: x0, y: 295 }, E = { x: x0 + p * u, y: 295 }, F = { x: x0 + (p + q) * u, y: 295 };
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "DE", "DF", "EF"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `DE=${p}, EF=${q} ⇒ A=${a}, B=${b}, C=${c} | nsd(A+B,C)=${gcd(a + b, c)}, nsd(B+C,A)=${gcd(b + c, a)}, nsd(A+C,B)=${gcd(a + c, b)}`,
-            areaLegend: [{ group: 'A', label: `Nejmenší trojice A=${a}, B=${b}, C=${c}` }, { group: 'B', label: `Součet DF = DE+EF = ${p + q}` }],
-            points: [
-              { id: 'pt:A', key: 'A', x: x0 + a * sc, y: 90, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 150, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 210, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', ...D, step: 1, dx: -10, dy: 16 },
-              { id: 'pt:E', key: 'E', ...E, draggable: true, step: 1, dx: 0, dy: -12 },
-              { id: 'pt:F', key: 'F', ...F, draggable: true, step: 1, dx: 10, dy: 16 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * sc, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 150 }, b: { x: x0 + b * sc, y: 150 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 210 }, b: { x: x0 + c * sc, y: 210 }, step: 1 },
-              { id: 'seg:DE', a: D, b: E, step: 1 },
-              { id: 'seg:EF', a: E, b: F, step: 1 },
-              { id: 'seg:DF', a: D, b: F, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * sc, 8, 'pA', 1, 'A'), bar(x0, 150, b * sc, 8, 'pB', 1, 'A'),
-              bar(x0, 210, c * sc, 8, 'pC', 1, 'A'), bar(x0, 295, (p + q) * u, 9, 'pDF', 2, 'B')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.15): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.16': {
-        defaults: { A2: { x: 185, y: 110 }, B2: { x: 265, y: 195 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65, u = 35;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          const a = Math.max(2, Math.min(8, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(9, Math.round((f.B2.x - x0) / u)));
-          const g = gcd(a, b);
-          const cVal = (b * b) / a;
-          const ok = Number.isInteger(cVal);
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} (nsd=${g}) ⇒ B²/A = ${b * b}/${a} = ${ok ? cVal + ' ∈ ℕ' : cVal.toFixed(2) + ' ∉ ℕ (neexistuje v ℕ!)'}`,
-            areaLegend: [{ group: 'A', label: `Nesoudělná A=${a}, B=${b}` }, { group: 'D', label: `Hypotetické C = B²/A (${ok ? 'celé' : 'necelé!'})` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 110, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 195, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.min(400, cVal * u * 0.7), y: 290, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 110 }, b: { x: x0 + a * u, y: 110 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 195 }, b: { x: x0 + b * u, y: 195 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 290 }, b: { x: x0 + Math.min(400, cVal * u * 0.7), y: 290 }, step: 2, cls: ok ? '' : 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 110, a * u, 10, 'pA', 1, 'A'), bar(x0, 195, b * u, 10, 'pB', 1, 'A'),
-              bar(x0, 290, Math.min(400, cVal * u * 0.7), 9, 'pC', 2, ok ? 'B' : 'D')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.16): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.17': {
-        defaults: { A2: { x: 145, y: 80 }, D2: { x: 205, y: 260 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65;
-          const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-          let p = Math.max(2, Math.min(3, Math.round((f.A2.x - x0) / 40)));
-          let q = Math.max(3, Math.min(5, Math.round((f.D2.x - x0) / 40)));
-          const g = gcd(p, q); p /= g; q /= g;
-          if (p === 1) p = 2;
-          const a = p ** 3, b = p * p * q, c = p * q * q, d = q ** 3, eVal = (q ** 4) / p;
-          const sc = Math.min(6, 395 / Math.max(1, eVal, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b}, C=${c}, D=${d} (nsd(A,D)=${gcd(a, d)}) ⇒ další člen E = D·q/p = ${eVal.toFixed(2)} ∉ ℕ!`,
-            areaLegend: [{ group: 'A', label: `Řada A=${a}, B=${b}, C=${c}, D=${d}` }, { group: 'D', label: `Hypotetický E = ${eVal.toFixed(2)} ∉ ℕ` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(25, a * sc), y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + Math.max(35, b * sc), y: 140, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.max(55, c * sc), y: 200, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + Math.max(80, d * sc), y: 260, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + eVal * sc, y: 330, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + Math.max(25, a * sc), y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 140 }, b: { x: x0 + Math.max(35, b * sc), y: 140 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 200 }, b: { x: x0 + Math.max(55, c * sc), y: 200 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 260 }, b: { x: x0 + Math.max(80, d * sc), y: 260 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 330 }, b: { x: x0 + eVal * sc, y: 330 }, step: 2, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, Math.max(25, a * sc), 8, 'pA', 1, 'A'), bar(x0, 260, Math.max(80, d * sc), 8, 'pD', 1, 'A'),
-              bar(x0, 330, eVal * sc, 9, 'pE', 2, 'D')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.17): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.18': {
-        defaults: { A2: { x: 185, y: 95 }, B2: { x: 245, y: 165 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65, u = 30;
-          const a = Math.max(2, Math.min(9, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(9, Math.round((f.B2.x - x0) / u)));
-          const c = b * b;
-          const ok = c % a === 0;
-          const d = ok ? c / a : c / a;
-          const sc = Math.min(10, 395 / Math.max(1, c, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b} ⇒ C = B² = ${c} | ${ok ? `A dělí C ⇒ třetí úměrná D = ${d} (${a}:${b}=${b}:${d})` : `A nedělí B² (${c} mod ${a} = ${c % a}) ⇒ neexistuje v ℕ!`}`,
-            areaLegend: [{ group: 'A', label: `Daná A=${a}, B=${b}` }, { group: ok ? 'B' : 'D', label: ok ? `Třetí úměrná D = ${d}` : `Neexistuje (${c}/${a} ∉ ℕ)` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 95, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 165, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 240, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.min(395, d * sc * 2), y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 95 }, b: { x: x0 + a * u, y: 95 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 165 }, b: { x: x0 + b * u, y: 165 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 240 }, b: { x: x0 + c * sc, y: 240 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + Math.min(395, d * sc * 2), y: 315 }, step: 2, cls: ok ? '' : 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 95, a * u, 9, 'pA', 1, 'A'), bar(x0, 165, b * u, 9, 'pB', 1, 'A'),
-              bar(x0, 240, c * sc, 8, 'pC', 2, 'C'), bar(x0, 315, Math.min(395, d * sc * 2), 10, 'pD', 2, ok ? 'B' : 'D')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.18): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.19': {
-        defaults: { A2: { x: 155, y: 80 }, B2: { x: 245, y: 140 }, C2: { x: 215, y: 200 } },
+        defaults: { A2: { x: 155, y: 110 } },
         build(f) {
-          const x0 = 65, u = 30;
-          const a = Math.max(2, Math.min(8, Math.round((f.A2.x - x0) / u)));
-          const b = Math.max(2, Math.min(9, Math.round((f.B2.x - x0) / u)));
-          const c = Math.max(2, Math.min(9, Math.round((f.C2.x - x0) / u)));
-          const e = b * c;
-          const ok = e % a === 0;
-          const d = e / a;
-          const sc = Math.min(9, 395 / Math.max(1, e, d));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(2, Math.min(3, Math.round((f.A2.x - 58) / 75)));
+          const terms = [1, a, a * a, a * a * a];
+          const maxV = Math.max(10, terms[3] + 1);
+          const nl = numberLine({ x0: 58, y: 245, maxVal: maxV, width: 444, step: 0, prefix: 'pw', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          for (let i = 0; i < 3; i++) {
+            const x1 = xOf(terms[i]), x2 = xOf(terms[i + 1]);
+            arcs.push({ x1, x2, y: 245, h: Math.max(22, Math.min(54, (x2 - x1) * 0.42)), dir: 'up', color: i % 2 === 0 ? '#1B4F8C' : '#1E7680', label: `×${a}`, step: i === 0 ? 1 : 2, arrow: true });
+          }
+          const labels = [
+            ...nl.labels,
+            ...terms.map((tv, i) => ({ x: xOf(tv), y: 222, text: i === 0 ? '1' : `${a}^${i}=${tv}`, size: 10.5, color: '#1B4F8C', weight: 700, step: 1 })),
+            { x: 280, y: 355, text: `Mocniny od jednotky: 1 → ${a} → ${a * a} (čtverec) → ${a * a * a} (krychle)`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 245 }, Tpts = terms.map(v => ({ x: xOf(v), y: 245 })), Ctrl = { x: 58 + a * 75, y: 110 };
+          const segNames = ["A", "B", "C", "D", "E"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, Tpts[1].x, 245, 5, 'p1', 1, 'A'), bar(P0.x, Tpts[2].x, 245, 4, 'p2', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = Tpts.map(tp => [P0, tp]);
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 110 : 245, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -15 });
+            }
+          });
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = Tpts[idx % Tpts.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, Tpts[2].x, 245, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A=${a}, B=${b}, C=${c} ⇒ E = B·C = ${e} | ${ok ? `A|E ⇒ čtvrtá úměrná D = ${d} (${a}:${b}=${c}:${d})` : `A ∤ B·C (${e} mod ${a} = ${e % a}) ⇒ neexistuje!`}`,
-            areaLegend: [{ group: 'A', label: `Daná A=${a}, B=${b}, C=${c}` }, { group: ok ? 'B' : 'D', label: ok ? `Čtvrtá úměrná D = ${d}` : `Neexistuje (${e}/${a} ∉ ℕ)` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 80, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 140, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 200, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + e * sc, y: 270, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.min(395, d * sc * 2), y: 340, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 80 }, b: { x: x0 + a * u, y: 80 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 140 }, b: { x: x0 + b * u, y: 140 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 200 }, b: { x: x0 + c * u, y: 200 }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: 270 }, b: { x: x0 + e * sc, y: 270 }, step: 2 },
-              { id: 'seg:D', a: { x: x0, y: 340 }, b: { x: x0 + Math.min(395, d * sc * 2), y: 340 }, step: 2, cls: ok ? '' : 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 80, a * u, 8, 'pA', 1, 'A'), bar(x0, 140, b * u, 8, 'pB', 1, 'A'), bar(x0, 200, c * u, 8, 'pC', 1, 'A'),
-              bar(x0, 270, e * sc, 8, 'pE', 2, 'C'), bar(x0, 340, Math.min(395, d * sc * 2), 10, 'pD', 2, ok ? 'B' : 'D')
-            ]
+            metrics: `Mocniny od jednotky na ose (IX.19): 1, ${a}, ${a * a}, ${a * a * a} (násobné skoky ×${a})`,
+            areaLegend: [{ group: 'A', label: `Základ a = ${a}` }, { group: 'B', label: `Čtverec a² = ${a * a} & krychle a³ = ${a * a * a}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.20': {
-        defaults: { A2: { x: 115, y: 75 }, B2: { x: 145, y: 120 }, C2: { x: 185, y: 165 } },
+        defaults: { A2: { x: 185, y: 120 } },
         build(f) {
-          const x0 = 65;
-          const primes = [2, 3, 5, 7, 11, 13];
-          const pick = (x, idx) => primes[Math.max(0, Math.min(5, Math.round((x - x0) / 32) - 1))] ?? primes[idx];
-          const a = pick(f.A2.x, 0), b = pick(f.B2.x, 1), c = pick(f.C2.x, 2);
-          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
-          const lcm = (x, y) => (x * y) / gcd(x, y);
-          const de = lcm(lcm(a, b), c);
-          const ef = de + 1;
-          const smallestFactor = (n) => {
-            for (let k = 2; k * k <= n; k++) if (n % k === 0) return k;
-            return n;
-          };
-          const g = smallestFactor(ef);
-          const isPrimeEF = (g === ef);
-          const sc = Math.min(8, 360 / Math.max(1, ef));
-          const D = { x: x0, y: 235 }, E = { x: x0 + de * sc, y: 235 }, F = { x: x0 + ef * sc + 14, y: 235 };
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const mode = f.A2.x > 260 ? 3 : 2;
+          const ps = mode === 3 ? [2, 3, 5] : [2, 3];
+          const P = ps.reduce((acc, v) => acc * v, 1);
+          const N = P + 1;
+          const maxV = N + 1;
+          const nl = numberLine({ x0: 58, y: 235, maxVal: maxV, width: 444, step: 0, prefix: 'inf', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 235, startVal: 0, jumpLen: 2, count: Math.floor(P / 2), dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: (i) => i === 0 ? '+2' : '' }),
+            ...jumpArcs({ xOf, y: 235, startVal: 0, jumpLen: 3, count: Math.floor(P / 3), dir: 'down', color: '#1E7680', step: 1, h: 28, labelFn: (i) => i === 0 ? '+3' : '' }),
+            ...(mode === 3 ? jumpArcs({ xOf, y: 235, startVal: 0, jumpLen: 5, count: Math.floor(P / 5), dir: 'up', color: '#6E4C9A', step: 2, h: 48, dash: '4 3', labelFn: (i) => i === 0 ? '+5' : '' }) : []),
+            ...jumpArcs({ xOf, y: 235, startVal: P, jumpLen: 1, count: 1, dir: 'up', color: '#9E442A', step: 2, h: 34, label: '+1 (zbytek!)' })
+          ];
+          const labels = [
+            ...nl.labels,
+            { x: xOf(P), y: 148, text: `P = ${ps.join('·')} = ${P}`, size: 12, color: '#1B4F8C', weight: 700, step: 1 },
+            { x: xOf(N), y: 122, text: `P+1 = ${N} (nové prvočíslo!)`, size: 12, color: '#9E442A', weight: 700, step: 2 },
+            { x: 280, y: 365, text: `Všechny skoky po ${ps.join(', ')} končí v P=${P} ⇒ P+1=${N} nechává zbytek 1!`, size: 11.5, color: '#3E362B', weight: 600, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 235 }, PP = { x: xOf(P), y: 235 }, PN = { x: xOf(N), y: 235 }, Ctrl = { x: mode === 3 ? 330 : 185, y: 120 };
+          const segNames = ["A", "B", "C", "DE", "DF", "EF", "G"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G"];
+          const segments = [...nl.segments, { id: 'seg:_pinN', a: { x: PN.x, y: 132 }, b: { x: PN.x, y: 295 }, step: 2, cls: 'hypothetical' }];
+          const polygons = [bar(P0.x, PP.x, 235, 6, 'pProd', 1, 'A'), bar(PP.x, PN.x, 235, 7, 'pOne', 2, 'C')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PP], [P0, PN], [PP, PN], [P0, { x: xOf(2), y: 235 }], [P0, { x: xOf(3), y: 235 }]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 120 : pair[1].y, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          const pool = [PP, PN, { x: xOf(2), y: 235 }, { x: xOf(3), y: 235 }];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PN.x, 235, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Prvočísla A=${a}, B=${b}, C=${c} ⇒ DE = nsn = ${de}, EF = DE + 1 = ${ef} | ${isPrimeEF ? `EF=${ef} JE nové prvočíslo!` : `EF=${ef} je složené ⇒ nový prvočíselný dělitel G = ${g}!`}`,
-            areaLegend: [
-              { group: 'A', label: `Daná prvočísla A=${a}, B=${b}, C=${c}` },
-              { group: 'B', label: `DE = ${de}, jednotka DF = 1 ⇒ EF = ${ef}` },
-              { group: 'C', label: `Nové prvočíslo ${isPrimeEF ? 'EF = ' + ef : 'G = ' + g}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + Math.max(24, a * 20), y: 75, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + Math.max(24, b * 20), y: 120, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + Math.max(24, c * 20), y: 165, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', ...D, step: 2, dx: -10, dy: 16 },
-              { id: 'pt:E', key: 'E', ...E, step: 2, dx: 0, dy: -12 },
-              { id: 'pt:F', key: 'F', ...F, step: 2, dx: 10, dy: 16 },
-              { id: 'pt:G', key: 'G', x: x0 + Math.max(30, Math.min(360, g * 18)), y: 320, step: 4, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 75 }, b: { x: x0 + Math.max(24, a * 20), y: 75 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 120 }, b: { x: x0 + Math.max(24, b * 20), y: 120 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 165 }, b: { x: x0 + Math.max(24, c * 20), y: 165 }, step: 1 },
-              { id: 'seg:DE', a: D, b: E, step: 2 },
-              { id: 'seg:DF', a: E, b: F, step: 2, cls: 'construction' },
-              { id: 'seg:EF', a: D, b: F, step: 2 },
-              { id: 'seg:G', a: { x: x0, y: 320 }, b: { x: x0 + Math.max(30, Math.min(360, g * 18)), y: 320 }, step: 4 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 75, Math.max(24, a * 20), 7, 'pA', 1, 'A'),
-              bar(x0, 120, Math.max(24, b * 20), 7, 'pB', 1, 'A'),
-              bar(x0, 165, Math.max(24, c * 20), 7, 'pC', 1, 'A'),
-              bar(x0, 235, de * sc, 9, 'pDE', 2, 'B'),
-              bar(E.x, 235, F.x - E.x, 9, 'pDF', 2, 'C'),
-              bar(x0, 320, Math.max(30, Math.min(360, g * 18)), 10, 'pG', 4, 'C')
-            ]
+            metrics: `Nekonečnost prvočísel na ose (IX.20): prvočísla [${ps.join(', ')}] ⇒ P=${P}, P+1=${N} (žádné z nich ho neměří, zbytek +1!)`,
+            areaLegend: [{ group: 'A', label: `Součin P = ${ps.join('·')} = ${P}` }, { group: 'B', label: `Skoky násobků (${ps.join(', ')})` }, { group: 'C', label: `Přebývající jednotka +1 → ${N}` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.21': {
-        defaults: { B: { x: 145, y: 200 }, C: { x: 245, y: 200 }, D: { x: 325, y: 200 }, E: { x: 425, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 55, y = 200, u = 18;
-          const evenSnap = (v, lo) => Math.max(lo, 2 * Math.round(v / 2));
-          const ab = evenSnap(Math.round((f.B.x - x0) / u), 2);
-          const bc = evenSnap(Math.round((f.C.x - f.B.x) / u), 2);
-          const cd = evenSnap(Math.round((f.D.x - f.C.x) / u), 2);
-          const de = evenSnap(Math.round((f.E.x - f.D.x) / u), 2);
-          const tot = ab + bc + cd + de;
-          const sc = Math.min(20, 420 / Math.max(1, tot));
-          const A = { x: x0, y }, B = { x: x0 + ab * sc, y }, C = { x: B.x + bc * sc, y }, D = { x: C.x + cd * sc, y }, E = { x: D.x + de * sc, y };
-          const bar = (p1, p2, id, grp) => ({ id, pts: [{ x: p1.x, y: y - 12 }, { x: p2.x, y: y - 12 }, { x: p2.x, y: y + 12 }, { x: p1.x, y: y + 12 }], step: 1, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["AB", "AE", "BC", "CD", "DE"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Sudá: AB=${ab}, BC=${bc}, CD=${cd}, DE=${de} ⇒ celek AE = ${tot} = 2 · ${tot / 2} (SUDÉ!)`,
-            areaLegend: [{ group: 'A', label: `Sudé sčítance AB=${ab}, CD=${cd}` }, { group: 'B', label: `Sudé sčítance BC=${bc}, DE=${de}` }],
-            points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:E', key: 'E', ...E, draggable: true, step: 1, dx: 0, dy: 24 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 },
-              { id: 'seg:BC', a: B, b: C, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 1 },
-              { id: 'seg:DE', a: D, b: E, step: 1 },
-              { id: 'seg:AE', a: { x: A.x, y: y + 48 }, b: { x: E.x, y: y + 48 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [bar(A, B, 'pAB', 'A'), bar(B, C, 'pBC', 'B'), bar(C, D, 'pCD', 'A'), bar(D, E, 'pDE', 'B')]
+            metrics: `Parita (skoky po 2 na ose, IX.21): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.22': {
-        defaults: { B: { x: 145, y: 200 }, C: { x: 245, y: 200 }, D: { x: 335, y: 200 }, E: { x: 425, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 55, y = 200, u = 18;
-          const oddSnap = (v) => Math.max(3, 2 * Math.floor(Math.max(1, v) / 2) + 1);
-          const ab = oddSnap(Math.round((f.B.x - x0) / u));
-          const bc = oddSnap(Math.round((f.C.x - f.B.x) / u));
-          const cd = oddSnap(Math.round((f.D.x - f.C.x) / u));
-          const de = oddSnap(Math.round((f.E.x - f.D.x) / u));
-          const tot = ab + bc + cd + de;
-          const sc = Math.min(20, 420 / Math.max(1, tot));
-          const A = { x: x0, y }, B = { x: x0 + ab * sc, y }, C = { x: B.x + bc * sc, y }, D = { x: C.x + cd * sc, y }, E = { x: D.x + de * sc, y };
-          const bar = (p1, p2, id, grp) => ({ id, pts: [{ x: p1.x, y: y - 12 }, { x: p2.x, y: y - 12 }, { x: p2.x, y: y + 12 }, { x: p1.x, y: y + 12 }], step: 1, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["AB", "AE", "BC", "CD", "DE"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `4 lichá: AB=${ab}, BC=${bc}, CD=${cd}, DE=${de} ⇒ (${ab - 1}+${bc - 1}+${cd - 1}+${de - 1}) + 4·1 = ${tot} = 2·${tot / 2} (SUDÉ!)`,
-            areaLegend: [{ group: 'A', label: `Sudý počet (4) lichých sčítanců` }, { group: 'B', label: `Celkový součet AE = ${tot} (sudý)` }],
-            points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:E', key: 'E', ...E, draggable: true, step: 1, dx: 0, dy: 24 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 },
-              { id: 'seg:BC', a: B, b: C, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 1 },
-              { id: 'seg:DE', a: D, b: E, step: 1 },
-              { id: 'seg:AE', a: { x: A.x, y: y + 48 }, b: { x: E.x, y: y + 48 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [bar(A, B, 'pAB', 'A'), bar(B, C, 'pBC', 'B'), bar(C, D, 'pCD', 'A'), bar(D, E, 'pDE', 'B')]
+            metrics: `Parita (skoky po 2 na ose, IX.22): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.23': {
-        defaults: { B: { x: 165, y: 195 }, C: { x: 285, y: 195 }, D: { x: 425, y: 195 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 55, y = 195, u = 22;
-          const oddSnap = (v) => Math.max(3, 2 * Math.floor(Math.max(1, v) / 2) + 1);
-          const ab = oddSnap(Math.round((f.B.x - x0) / u));
-          const bc = oddSnap(Math.round((f.C.x - f.B.x) / u));
-          const cd = oddSnap(Math.round((f.D.x - f.C.x) / u));
-          const tot = ab + bc + cd;
-          const sc = Math.min(22, 420 / Math.max(1, tot));
-          const A = { x: x0, y }, B = { x: x0 + ab * sc, y }, C = { x: B.x + bc * sc, y }, E = { x: C.x + (cd - 1) * sc, y }, D = { x: E.x + sc, y };
-          const bar = (p1, p2, id, step, grp) => ({ id, pts: [{ x: p1.x, y: y - 12 }, { x: p2.x, y: y - 12 }, { x: p2.x, y: y + 12 }, { x: p1.x, y: y + 12 }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["AB", "AD", "AE", "BC", "CA", "CD", "CE", "DE"], polyNames = [], ptNames = ["A", "B", "C", "D", "E"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `3 lichá: AB=${ab}, BC=${bc}, CD=${cd} ⇒ CA=${ab + bc} (sudé), CE=${cd - 1} (sudé), DE=1 ⇒ AD=${tot} (LICHÉ!)`,
-            areaLegend: [{ group: 'A', label: `Sudé CA=${ab + bc} + CE=${cd - 1}` }, { group: 'C', label: `Jednotka DE = 1 ⇒ AD = ${tot} liché` }],
-            points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:E', key: 'E', ...E, step: 2, dx: 0, dy: -20 },
-              { id: 'pt:D', key: 'D', ...D, draggable: true, step: 1, dx: 0, dy: 24 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: A, b: B, step: 1 },
-              { id: 'seg:BC', a: B, b: C, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 1 },
-              { id: 'seg:CA', a: { x: A.x, y: y - 42 }, b: { x: C.x, y: y - 42 }, step: 2, cls: 'construction' },
-              { id: 'seg:CE', a: C, b: E, step: 2 },
-              { id: 'seg:DE', a: E, b: D, step: 2 },
-              { id: 'seg:AE', a: { x: A.x, y: y + 42 }, b: { x: E.x, y: y + 42 }, step: 2, cls: 'construction' },
-              { id: 'seg:AD', a: { x: A.x, y: y + 72 }, b: { x: D.x, y: y + 72 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(A, C, 'pCA', 2, 'A'), bar(C, E, 'pCE', 2, 'B'), bar(E, D, 'pDE', 2, 'C')]
+            metrics: `Parita (skoky po 2 na ose, IX.23): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.24': {
-        defaults: { C: { x: 235, y: 200 }, B: { x: 415, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, y = 200, u = 22;
-          const ab = Math.max(6, 2 * Math.round((f.B.x - x0) / (2 * u)));
-          const ac = Math.max(2, Math.min(ab - 2, 2 * Math.round((f.C.x - x0) / (2 * u))));
-          const bc = ab - ac;
-          const sc = Math.min(24, 410 / ab);
-          const A = { x: x0, y }, C = { x: x0 + ac * sc, y }, B = { x: x0 + ab * sc, y };
-          const bar = (p1, p2, id, grp) => ({ id, pts: [{ x: p1.x, y: y - 12 }, { x: p2.x, y: y - 12 }, { x: p2.x, y: y + 12 }, { x: p1.x, y: y + 12 }], step: 1, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["AB", "AC", "BC"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Sudé AB=${ab} − sudé BC=${bc} ⇒ zbytek AC = ${ac} = 2 · ${ac / 2} (SUDÉ!)`,
-            areaLegend: [{ group: 'A', label: `Zbytek AC = ${ac} (sudý)` }, { group: 'B', label: `Odečtené BC = ${bc} (sudé)` }],
-            points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: 24 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: { x: A.x, y: y + 46 }, b: { x: B.x, y: y + 46 }, step: 1 },
-              { id: 'seg:AC', a: A, b: C, step: 1 },
-              { id: 'seg:BC', a: C, b: B, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(A, C, 'pAC', 'A'), bar(C, B, 'pBC', 'B')]
+            metrics: `Parita (skoky po 2 na ose, IX.24): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.25': {
-        defaults: { C: { x: 225, y: 200 }, B: { x: 425, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, y = 200, u = 22;
-          const ab = Math.max(6, 2 * Math.round((f.B.x - x0) / (2 * u)));
-          const ca = Math.max(1, Math.min(ab - 3, 2 * Math.floor((f.C.x - x0) / (2 * u)) + 1));
-          const bc = ab - ca;
-          const sc = Math.min(24, 410 / ab);
-          const A = { x: x0, y }, C = { x: x0 + ca * sc, y }, D = { x: C.x + sc, y }, B = { x: x0 + ab * sc, y };
-          const bar = (p1, p2, id, step, grp) => ({ id, pts: [{ x: p1.x, y: y - 12 }, { x: p2.x, y: y - 12 }, { x: p2.x, y: y + 12 }, { x: p1.x, y: y + 12 }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["AB", "AD", "BC", "CA", "CD", "DB"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Sudé AB=${ab} − liché BC=${bc} (CD=1, DB=${bc - 1} sudé) ⇒ AD=${ca + 1} (sudé) ⇒ CA = ${ca} (LICHÉ!)`,
-            areaLegend: [{ group: 'A', label: `Zbytek CA = ${ca} (lichý)` }, { group: 'C', label: `Jednotka CD = 1` }, { group: 'B', label: `Sudé DB = ${bc - 1}` }],
-            points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:D', key: 'D', ...D, step: 2, dx: 0, dy: 24 },
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: 24 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: { x: A.x, y: y + 52 }, b: { x: B.x, y: y + 52 }, step: 1 },
-              { id: 'seg:CA', a: A, b: C, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 2 },
-              { id: 'seg:DB', a: D, b: B, step: 2 },
-              { id: 'seg:BC', a: { x: C.x, y: y - 42 }, b: { x: B.x, y: y - 42 }, step: 1, cls: 'construction' },
-              { id: 'seg:AD', a: { x: A.x, y: y - 68 }, b: { x: D.x, y: y - 68 }, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [bar(A, C, 'pCA', 1, 'A'), bar(C, D, 'pCD', 2, 'C'), bar(D, B, 'pDB', 2, 'B')]
+            metrics: `Parita (skoky po 2 na ose, IX.25): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.26': {
-        defaults: { C: { x: 225, y: 200 }, B: { x: 425, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, y = 200, u = 22;
-          const ab = Math.max(7, 2 * Math.floor((f.B.x - x0) / (2 * u)) + 1);
-          const ca = Math.max(2, Math.min(ab - 3, 2 * Math.round((f.C.x - x0) / (2 * u))));
-          const bc = ab - ca;
-          const sc = Math.min(24, 410 / ab);
-          const A = { x: x0, y }, C = { x: x0 + ca * sc, y }, D = { x: x0 + (ab - 1) * sc, y }, B = { x: x0 + ab * sc, y };
-          const bar = (p1, p2, id, step, grp) => ({ id, pts: [{ x: p1.x, y: y - 12 }, { x: p2.x, y: y - 12 }, { x: p2.x, y: y + 12 }, { x: p1.x, y: y + 12 }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["AB", "AD", "BC", "BD", "CA", "CD"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Liché AB=${ab} − liché BC=${bc} (BD=1 ⇒ AD=${ab - 1}, CD=${bc - 1} sudá) ⇒ CA = ${ca} (SUDÉ!)`,
-            areaLegend: [{ group: 'A', label: `Zbytek CA = ${ca} (sudý)` }, { group: 'B', label: `Sudé CD = ${bc - 1}` }, { group: 'C', label: `Jednotka BD = 1` }],
-            points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:D', key: 'D', ...D, step: 2, dx: 0, dy: -20 },
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: 24 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: { x: A.x, y: y + 52 }, b: { x: B.x, y: y + 52 }, step: 1 },
-              { id: 'seg:CA', a: A, b: C, step: 1 },
-              { id: 'seg:CD', a: C, b: D, step: 2 },
-              { id: 'seg:BD', a: D, b: B, step: 2 },
-              { id: 'seg:BC', a: { x: C.x, y: y - 42 }, b: { x: B.x, y: y - 42 }, step: 1, cls: 'construction' },
-              { id: 'seg:AD', a: { x: A.x, y: y - 68 }, b: { x: D.x, y: y - 68 }, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [bar(A, C, 'pCA', 1, 'A'), bar(C, D, 'pCD', 2, 'B'), bar(D, B, 'pBD', 2, 'C')]
+            metrics: `Parita (skoky po 2 na ose, IX.26): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.27': {
-        defaults: { C: { x: 235, y: 200 }, B: { x: 425, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, y = 200, u = 22;
-          const ab = Math.max(7, 2 * Math.floor((f.B.x - x0) / (2 * u)) + 1);
-          const ca = Math.max(3, Math.min(ab - 2, 2 * Math.floor((f.C.x - x0) / (2 * u)) + 1));
-          const bc = ab - ca;
-          const sc = Math.min(24, 410 / ab);
-          const A = { x: x0, y }, D = { x: x0 + sc, y }, C = { x: x0 + ca * sc, y }, B = { x: x0 + ab * sc, y };
-          const bar = (p1, p2, id, step, grp) => ({ id, pts: [{ x: p1.x, y: y - 12 }, { x: p2.x, y: y - 12 }, { x: p2.x, y: y + 12 }, { x: p1.x, y: y + 12 }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["AB", "AD", "BC", "CA", "CD", "DB"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Liché AB=${ab} − sudé BC=${bc} (AD=1 ⇒ DB=${ab - 1}, CD=${ca - 1} sudá) ⇒ CA = 1 + ${ca - 1} = ${ca} (LICHÉ!)`,
-            areaLegend: [{ group: 'C', label: `Jednotka AD = 1` }, { group: 'A', label: `Sudé CD = ${ca - 1} ⇒ CA = ${ca} liché` }, { group: 'B', label: `Sudé BC = ${bc}` }],
-            points: [
-              { id: 'pt:A', key: 'A', ...A, step: 1, dx: 0, dy: 24 },
-              { id: 'pt:D', key: 'D', ...D, step: 2, dx: 0, dy: -20 },
-              { id: 'pt:C', key: 'C', ...C, draggable: true, step: 1, dx: 0, dy: -20 },
-              { id: 'pt:B', key: 'B', ...B, draggable: true, step: 1, dx: 0, dy: 24 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:AB', a: { x: A.x, y: y + 52 }, b: { x: B.x, y: y + 52 }, step: 1 },
-              { id: 'seg:AD', a: A, b: D, step: 2 },
-              { id: 'seg:CD', a: D, b: C, step: 2 },
-              { id: 'seg:BC', a: C, b: B, step: 1 },
-              { id: 'seg:CA', a: { x: A.x, y: y - 42 }, b: { x: C.x, y: y - 42 }, step: 1, cls: 'construction' },
-              { id: 'seg:DB', a: { x: D.x, y: y - 68 }, b: { x: B.x, y: y - 68 }, step: 2, cls: 'construction' }
-            ],
-            angles: [],
-            polygons: [bar(A, D, 'pAD', 2, 'C'), bar(D, C, 'pCD', 2, 'A'), bar(C, B, 'pBC', 1, 'B')]
+            metrics: `Parita (skoky po 2 na ose, IX.27): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.28': {
-        defaults: { A2: { x: 165, y: 100 }, B2: { x: 225, y: 175 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const a = Math.max(3, Math.min(7, 2 * Math.floor((f.A2.x - x0) / (2 * u)) + 1));
-          const b = Math.max(2, Math.min(8, 2 * Math.round((f.B2.x - x0) / (2 * u))));
-          const c = a * b;
-          const sc = Math.min(12, 400 / Math.max(1, c));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Liché A=${a} × sudé B=${b} ⇒ C = ${a} kopií sudého ${b} = ${c} = 2 · ${c / 2} (SUDÉ!)`,
-            areaLegend: [{ group: 'A', label: `Liché A=${a}, sudé B=${b}` }, { group: 'B', label: `Součin C = A·B = ${c} (sudý)` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 175, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 270, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + a * u, y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 175 }, b: { x: x0 + b * u, y: 175 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 270 }, b: { x: x0 + c * sc, y: 270 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 100, a * u, 9, 'pA', 1, 'A'), bar(x0, 175, b * u, 9, 'pB', 1, 'A'), bar(x0, 270, c * sc, 11, 'pC', 2, 'B')]
+            metrics: `Parita (skoky po 2 na ose, IX.28): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.29': {
-        defaults: { A2: { x: 165, y: 100 }, B2: { x: 215, y: 175 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const a = Math.max(3, Math.min(7, 2 * Math.floor((f.A2.x - x0) / (2 * u)) + 1));
-          const b = Math.max(3, Math.min(9, 2 * Math.floor((f.B2.x - x0) / (2 * u)) + 1));
-          const c = a * b;
-          const sc = Math.min(11, 400 / Math.max(1, c));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Liché A=${a} × liché B=${b} ⇒ C = ${a} (lichý počet) lichých ${b} = ${c} (LICHÉ!)`,
-            areaLegend: [{ group: 'A', label: `Lichá A=${a}, B=${b}` }, { group: 'C', label: `Součin C = A·B = ${c} (lichý)` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * u, y: 175, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 270, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + a * u, y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 175 }, b: { x: x0 + b * u, y: 175 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 270 }, b: { x: x0 + c * sc, y: 270 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [bar(x0, 100, a * u, 9, 'pA', 1, 'A'), bar(x0, 175, b * u, 9, 'pB', 1, 'A'), bar(x0, 270, c * sc, 11, 'pC', 2, 'C')]
+            metrics: `Parita (skoky po 2 na ose, IX.29): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.30': {
-        defaults: { A2: { x: 155, y: 100 }, C2: { x: 225, y: 275 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, u = 28;
-          const a = Math.max(3, Math.min(7, 2 * Math.floor((f.A2.x - x0) / (2 * u)) + 1));
-          const c = Math.max(2, Math.min(8, 2 * Math.round((f.C2.x - x0) / (2 * u))));
-          const b = a * c;
-          const sc = Math.min(11, 400 / Math.max(1, b));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["A", "B", "C"], polyNames = [], ptNames = ["A", "B", "C"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Liché A=${a} dělí sudé B=${b} (podíl C=${c} musí být SUDÝ!) ⇒ B/2 = ${b / 2} = ${a} · ${c / 2} (A dělí B/2!)`,
-            areaLegend: [{ group: 'A', label: `Liché A = ${a}, sudý podíl C = ${c}` }, { group: 'B', label: `Polovina B/2 = ${b / 2} dělitelná A` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * u, y: 100, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + b * sc, y: 185, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C2', label: 'C', x: x0 + c * u, y: 275, draggable: true, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 100 }, b: { x: x0 + a * u, y: 100 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 185 }, b: { x: x0 + b * sc, y: 185 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 275 }, b: { x: x0 + c * u, y: 275 }, step: 2 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 100, a * u, 9, 'pA', 1, 'A'),
-              bar(x0, 185, (b / 2) * sc, 10, 'pB1', 1, 'B'),
-              bar(x0 + (b / 2) * sc, 185, (b / 2) * sc, 10, 'pB2', 1, 'C'),
-              bar(x0, 275, c * u, 9, 'pC', 2, 'A')
-            ]
+            metrics: `Parita (skoky po 2 na ose, IX.30): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.31': {
-        defaults: { A2: { x: 165, y: 90 }, B2: { x: 225, y: 160 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, u = 26;
-          const gcd = (x, y) => (y ? gcd(y, x % y) : x);
-          const a = Math.max(3, Math.min(9, 2 * Math.floor((f.A2.x - x0) / (2 * u)) + 1));
-          const b = Math.max(2, Math.min(8, Math.round((f.B2.x - x0) / u)));
-          const c = 2 * b;
-          const g1 = gcd(a, b), g2 = gcd(a, c);
-          const sc = Math.min(20, 400 / Math.max(1, c, a));
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Liché A=${a}, B=${b}, C=2B=${c} | nsd(A, B) = ${g1} ⇒ nsd(A, 2B) = ${g2} ${g1 === 1 ? '(nesoudělná!)' : '(společný lichý dělitel D=' + g1 + ')'}`,
-            areaLegend: [{ group: 'A', label: `Liché A=${a}, B=${b}` }, { group: 'B', label: `Dvojnásobek C = 2B = ${c}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: 90, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B2', label: 'B', x: x0 + b * sc, y: 160, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + c * sc, y: 235, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D', x: x0 + Math.max(28, g2 * sc), y: 315, step: 2, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + a * sc, y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 160 }, b: { x: x0 + b * sc, y: 160 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 235 }, b: { x: x0 + c * sc, y: 235 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 315 }, b: { x: x0 + Math.max(28, g2 * sc), y: 315 }, step: 2, cls: g1 === 1 ? 'hypothetical' : '' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, a * sc, 9, 'pA', 1, 'A'), bar(x0, 160, b * sc, 9, 'pB', 1, 'A'),
-              bar(x0, 235, c * sc, 10, 'pC', 1, 'B'), bar(x0, 315, Math.max(28, g2 * sc), 8, 'pD', 2, 'D')
-            ]
+            metrics: `Parita (skoky po 2 na ose, IX.31): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.32': {
-        defaults: { D2: { x: 425, y: 305 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65;
-          const k = Math.max(3, Math.min(5, Math.round((f.D2.x - x0) / 85)));
-          const a = 2, b = 4, c = 8, d = 2 ** k;
-          const sc = 395 / d;
-          const bar = (x, y, w, h, id, step, grp) => ({ id, pts: [{ x, y: y - h }, { x: x + w, y: y - h }, { x: x + w, y: y + h }, { x, y: y + h }], step, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["A", "B", "C", "D"], polyNames = [], ptNames = ["A", "B", "C", "D"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `Mocniny dvojky: A=2, B=4, C=8, D=2^${k}=${d} ⇒ jediní dělitelé jsou sudí (IX.13) ⇒ JEN sudosudá!`,
-            areaLegend: [{ group: 'A', label: `Mocniny dvojky 2, 4, 8, …, ${d}` }],
-            points: [
-              { id: 'pt:A', key: 'A', x: x0 + Math.max(22, a * sc), y: 90, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + Math.max(44, b * sc), y: 160, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + Math.max(88, c * sc), y: 230, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + d * sc, y: 305, draggable: true, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: 90 }, b: { x: x0 + Math.max(22, a * sc), y: 90 }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: 160 }, b: { x: x0 + Math.max(44, b * sc), y: 160 }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: 230 }, b: { x: x0 + Math.max(88, c * sc), y: 230 }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: 305 }, b: { x: x0 + d * sc, y: 305 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, 90, Math.max(22, a * sc), 9, 'pA', 1, 'A'), bar(x0, 160, Math.max(44, b * sc), 9, 'pB', 1, 'A'),
-              bar(x0, 230, Math.max(88, c * sc), 9, 'pC', 1, 'A'), bar(x0, 305, d * sc, 10, 'pD', 1, 'B')
-            ]
+            metrics: `Parita (skoky po 2 na ose, IX.32): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.33': {
-        defaults: { A2: { x: 305, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, y = 200;
-          const half = Math.max(3, Math.min(11, 2 * Math.floor((f.A2.x - x0) / 38) + 1));
-          const a = 2 * half;
-          const sc = Math.min(20, 410 / a);
-          const mid = x0 + half * sc, end = x0 + a * sc;
-          const bar = (x1, x2, id, grp) => ({ id, pts: [{ x: x1, y: y - 14 }, { x: x2, y: y - 14 }, { x: x2, y: y + 14 }, { x: x1, y: y + 14 }], step: 1, areaGroup: grp });
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["A"], polyNames = [], ptNames = ["A"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A = ${a} = 2 · ${half} (polovina ${half} je LICHÁ!) ⇒ 4 nedělí A ⇒ A je JEN sudoliché!`,
-            areaLegend: [{ group: 'A', label: `Lichá polovina A/2 = ${half}` }, { group: 'B', label: `Druhá lichá polovina A/2 = ${half}` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: end, y, draggable: true, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y }, b: { x: end, y }, step: 1 }
-            ],
-            angles: [],
-            polygons: [bar(x0, mid, 'pH1', 'A'), bar(mid, end, 'pH2', 'B')]
+            metrics: `Parita (skoky po 2 na ose, IX.33): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.34': {
-        defaults: { A2: { x: 325, y: 200 } },
+        defaults: { A2: { x: 240, y: 215 }, B2: { x: 405, y: 215 } },
         build(f) {
-          const x0 = 65, y = 200;
-          const choices = [12, 20, 24, 28, 36, 40];
-          const a = choices[Math.max(0, Math.min(choices.length - 1, Math.round((f.A2.x - x0) / 65) - 1))];
-          let k = 0, odd = a;
-          while (odd % 2 === 0) { odd /= 2; k++; }
-          const p2 = 2 ** k;
-          const sc = Math.min(12, 410 / a);
-          const bar = (x1, x2, id, grp) => ({ id, pts: [{ x: x1, y: y - 14 }, { x: x2, y: y - 14 }, { x: x2, y: y + 14 }, { x: x1, y: y + 14 }], step: 1, areaGroup: grp });
-          const polys = [];
-          for (let i = 0; i < p2; i++) {
-            polys.push(bar(x0 + i * odd * sc, x0 + (i + 1) * odd * sc, 'p' + i, i % 2 === 0 ? 'A' : 'B'));
-          }
+          const a = Math.max(3, Math.min(11, Math.round((f.A2.x - 58) / 22)));
+          const b = Math.max(3, Math.min(11, Math.round((f.B2.x - 58 - a * 22) / 22)));
+          const tot = a + b;
+          const nl = numberLine({ x0: 58, y: 215, maxVal: Math.max(18, tot + 1), width: 444, step: 0, prefix: 'par', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const pa = Math.floor(a / 2), ra = a % 2, pb = Math.floor(b / 2), rb = b % 2;
+          const arcs = [
+            ...jumpArcs({ xOf, y: 215, startVal: 0, jumpLen: 2, count: pa, dir: 'up', color: '#1B4F8C', step: 1, h: 24, labelFn: () => '+2' }),
+            ...(ra ? jumpArcs({ xOf, y: 215, startVal: pa * 2, jumpLen: 1, count: 1, dir: 'up', color: '#B07D2B', step: 1, h: 20, label: '+1' }) : []),
+            ...jumpArcs({ xOf, y: 215, startVal: a, jumpLen: 2, count: pb, dir: 'down', color: '#1E7680', step: 2, h: 24, labelFn: () => '+2' }),
+            ...(rb ? jumpArcs({ xOf, y: 215, startVal: a + pb * 2, jumpLen: 1, count: 1, dir: 'down', color: '#9E442A', step: 2, h: 20, label: '+1' }) : [])
+          ];
+          const parTxt = (v) => v % 2 === 0 ? 'sudé' : 'liché';
+          const labels = [
+            ...nl.labels,
+            { x: 280, y: 345, text: `a=${a} (${parTxt(a)}) + b=${b} (${parTxt(b)}) = ${tot} (${parTxt(tot)})`, size: 12, color: '#1B4F8C', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 215 }, PA = { x: xOf(a), y: 215 }, PT = { x: xOf(tot), y: 215 };
+          const segNames = ["A"], polyNames = [], ptNames = ["A"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PA.x, 215, 6, 'pA', 1, 'A'), bar(PA.x, PT.x, 215, 6, 'pB', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PA], [PA, PT], [P0, PT]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const isA = (i === 0), isB = (i === 1);
+              points.push({ id: 'pt:' + pk, key: isA ? 'A2' : (isB ? 'B2' : pk), label: pk, x: isA ? PA.x : (isB ? PT.x : pair[1].x), y: 215, draggable: isA || isB, step: i < 2 ? 1 : 2, dx: 0, dy: -16 });
+            }
+          });
+          const pool = [PA, PT, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PT.x, 215, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `A = ${a} = ${p2} · ${odd} = 2 · ${a / 2} ⇒ A/2=${a / 2} sudé (SUDOSUDÉ) a lichý dělitel ${odd} (SUDOLICHÉ)!`,
-            areaLegend: [{ group: 'A', label: `Rozklad A = ${p2} × ${odd} (sudosudé i sudoliché)` }],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y, draggable: true, step: 1, dx: 12, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y }, b: { x: x0 + a * sc, y }, step: 1 }
-            ],
-            angles: [],
-            polygons: polys
+            metrics: `Parita (skoky po 2 na ose, IX.34): a=${a} (${parTxt(a)}), b=${b} (${parTxt(b)}) ⇒ součet ${tot} (${parTxt(tot)})`,
+            areaLegend: [{ group: 'A', label: `Páry +2 čísla a=${a}` }, { group: 'B', label: `Páry +2 čísla b=${b}` }, { group: 'C', label: `Lichý zbytek +1` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.35': {
-        defaults: { A2: { x: 115, y: 75 }, C2: { x: 165, y: 140 } },
+        defaults: { A2: { x: 265, y: 95 } },
         build(f) {
-          const x0 = 60;
-          const a = Math.max(1, Math.min(3, Math.round((f.A2.x - x0) / 35)));
-          const q = Math.max(2, Math.min(3, Math.round((f.C2.x - x0) / 55)));
-          const bc = a * q, d = a * q * q, ef = a * q * q * q;
-          const sc = Math.min(14, 415 / ef);
-          const yA = 75, yBC = 140, yD = 205, yEF = 285;
-          const B = { x: x0, y: yBC }, G = { x: x0 + a * sc, y: yBC }, C = { x: x0 + bc * sc, y: yBC };
-          const F = { x: x0, y: yEF }, H = { x: x0 + a * sc, y: yEF }, K = { x: x0 + bc * sc, y: yEF }, L = { x: x0 + d * sc, y: yEF }, E = { x: x0 + ef * sc, y: yEF };
-          const bar = (x1, x2, y, h, id, step, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step, areaGroup: grp });
-          const sumPrev = a + bc + d;
+          const k = f.A2.x < 190 ? 2 : 3;
+          const mers = (1 << k) - 1;
+          const perf = (1 << (k - 1)) * mers;
+          const divs = [];
+          for (let d = 1; d < perf; d++) if (perf % d === 0) divs.push(d);
+          const nl = numberLine({ x0: 58, y: 225, maxVal: perf, width: 444, step: 0, prefix: 'pf', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          let acc = 0;
+          for (let i = 0; i < k; i++) {
+            const pw = 1 << i;
+            arcs.push({ x1: xOf(acc), x2: xOf(acc + pw), y: 225, h: Math.max(20, Math.min(48, (xOf(acc + pw) - xOf(acc)) * 0.45)), dir: 'up', color: '#1B4F8C', label: `+${pw}`, step: 1, arrow: true });
+            acc += pw;
+          }
+          let dAcc = 0;
+          divs.forEach((dv, idx) => {
+            arcs.push({ x1: xOf(dAcc), x2: xOf(dAcc + dv), y: 225, h: Math.max(18, Math.min(48, (xOf(dAcc + dv) - xOf(dAcc)) * 0.4)), dir: 'down', color: idx % 2 === 0 ? '#1E7680' : '#B07D2B', label: `+${dv}`, step: 2, arrow: true });
+            dAcc += dv;
+          });
+          const labels = [
+            ...nl.labels,
+            { x: xOf(mers), y: 145, text: `2^${k}−1 = ${mers} (Mersennovo prvočíslo)`, size: 11.5, color: '#1B4F8C', weight: 700, step: 1 },
+            { x: 280, y: 365, text: `Dokonalé číslo ${perf} = 2^${k - 1}·${mers} = ${divs.join(' + ')}`, size: 12, color: '#1E7680', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 225 }, PM = { x: xOf(mers), y: 225 }, PF = { x: xOf(perf), y: 225 }, Ctrl = { x: k === 2 ? 155 : 310, y: 95 };
+          const segNames = ["A", "BC", "BG", "CG", "D", "EF", "EH", "EL", "FH", "FK", "FL", "HK", "LK"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PM.x, 225, 6, 'pMers', 1, 'A'), bar(P0.x, PF.x, 320, 6, 'pPerf', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PM], [P0, PF], [PM, PF]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 95 : pair[1].y, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          const pool = [PM, PF, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PF.x, 320, 5, 'tri:' + pn, 2, 'C')));
           return {
-            metrics: `q=${q}: A=${a}, BC=${bc}, D=${d}, EF=${ef} | CG:A = ${bc - a}:${a} = ${q - 1}:1 = EH:(A+BC+D) = ${ef - a}:${sumPrev}!`,
-            areaLegend: [
-              { group: 'A', label: `Odečtené A = BG = FH = ${a}` },
-              { group: 'B', label: `Rozdíl CG = HK = ${bc - a}` },
-              { group: 'C', label: `Zbytek EH = ${ef - a} (součet ${sumPrev})` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A2', label: 'A', x: x0 + a * sc, y: yA, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:B', key: 'B', ...B, step: 1, dx: -10, dy: 18 },
-              { id: 'pt:G', key: 'G', ...G, step: 1, dx: 0, dy: -16 },
-              { id: 'pt:C', key: 'C2', label: 'C', ...C, draggable: true, step: 1, dx: 10, dy: 18 },
-              { id: 'pt:D', key: 'D', x: x0 + d * sc, y: yD, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', ...F, step: 1, dx: -10, dy: 20 },
-              { id: 'pt:H', key: 'H', ...H, step: 1, dx: 0, dy: -16 },
-              { id: 'pt:K', key: 'K', ...K, step: 2, dx: 0, dy: 20 },
-              { id: 'pt:L', key: 'L', ...L, step: 2, dx: 0, dy: -16 },
-              { id: 'pt:E', key: 'E', ...E, step: 1, dx: 10, dy: 20 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: yA }, b: { x: x0 + a * sc, y: yA }, step: 1 },
-              { id: 'seg:BG', a: B, b: G, step: 1 },
-              { id: 'seg:CG', a: G, b: C, step: 1 },
-              { id: 'seg:BC', a: { x: B.x, y: yBC + 24 }, b: { x: C.x, y: yBC + 24 }, step: 1, cls: 'construction' },
-              { id: 'seg:D', a: { x: x0, y: yD }, b: { x: x0 + d * sc, y: yD }, step: 1 },
-              { id: 'seg:FH', a: F, b: H, step: 1 },
-              { id: 'seg:HK', a: H, b: K, step: 2 },
-              { id: 'seg:LK', a: K, b: L, step: 2 },
-              { id: 'seg:EL', a: L, b: E, step: 2 },
-              { id: 'seg:FK', a: { x: F.x, y: yEF + 26 }, b: { x: K.x, y: yEF + 26 }, step: 2, cls: 'construction' },
-              { id: 'seg:FL', a: { x: F.x, y: yEF + 46 }, b: { x: L.x, y: yEF + 46 }, step: 2, cls: 'construction' },
-              { id: 'seg:EH', a: { x: H.x, y: yEF - 28 }, b: { x: E.x, y: yEF - 28 }, step: 1, cls: 'construction' },
-              { id: 'seg:EF', a: { x: F.x, y: yEF + 66 }, b: { x: E.x, y: yEF + 66 }, step: 1 }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, x0 + a * sc, yA, 7, 'pA', 1, 'A'),
-              bar(B.x, G.x, yBC, 8, 'pBG', 1, 'A'), bar(G.x, C.x, yBC, 8, 'pCG', 1, 'B'),
-              bar(F.x, H.x, yEF, 9, 'pFH', 1, 'A'), bar(H.x, K.x, yEF, 9, 'pHK', 2, 'B'), bar(K.x, E.x, yEF, 9, 'pKE', 2, 'C')
-            ]
+            metrics: `Geometrická řada & dokonalé číslo (IX.35): 1+…+2^${k - 1} = ${mers} ⇒ 2^${k - 1}·${mers} = ${perf} = ${divs.join('+')}!`,
+            areaLegend: [{ group: 'A', label: `Součet mocnin 2 → Mersennovo ${mers}` }, { group: 'B', label: `Vlastní dělitelé (${divs.join('+')} = ${perf})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },
 
       'IX.36': {
-        defaults: { D2: { x: 245, y: 125 } },
+        defaults: { A2: { x: 265, y: 95 } },
         build(f) {
-          const x0 = 60;
-          const n = Math.max(2, Math.min(5, Math.round((f.D2.x - x0) / 60)));
-          const a = 2, b = 4, c = 8, d = 2 ** (n - 1);
-          const e = (2 ** n) - 1;
-          const isPrime = (num) => {
-            if (num < 2) return false;
-            for (let k = 2; k * k <= num; k++) if (num % k === 0) return false;
-            return true;
-          };
-          const ePrime = isPrime(e);
-          const fg = d * e;
-          const hk = 2 * e, l = 4 * e, m = Math.max(e, fg / 2);
-          const logM = Math.log(Math.max(10, fg));
-          const wOf = v => Math.max(20, (Math.log(Math.max(1.5, v)) / logM) * 390);
-          const yA = 55, yB = 82, yC = 109, yD = 136, yE = 175, yHK = 212, yL = 248, yM = 282, yFG = 326, yPQ = 372;
-          const H = { x: x0, y: yHK }, N = { x: x0 + wOf(e), y: yHK }, K = { x: x0 + wOf(hk), y: yHK };
-          const F = { x: x0, y: yFG }, O = { x: x0 + wOf(e), y: yFG }, G = { x: x0 + wOf(fg), y: yFG };
-          const bar = (x1, x2, y, h, id, step, grp) => ({ id, pts: [{ x: x1, y: y - h }, { x: x2, y: y - h }, { x: x2, y: y + h }, { x: x1, y: y + h }], step, areaGroup: grp });
+          const k = f.A2.x < 190 ? 2 : 3;
+          const mers = (1 << k) - 1;
+          const perf = (1 << (k - 1)) * mers;
+          const divs = [];
+          for (let d = 1; d < perf; d++) if (perf % d === 0) divs.push(d);
+          const nl = numberLine({ x0: 58, y: 225, maxVal: perf, width: 444, step: 0, prefix: 'pf', title: 'ℕ' });
+          const xOf = nl.xOf;
+          const arcs = [];
+          let acc = 0;
+          for (let i = 0; i < k; i++) {
+            const pw = 1 << i;
+            arcs.push({ x1: xOf(acc), x2: xOf(acc + pw), y: 225, h: Math.max(20, Math.min(48, (xOf(acc + pw) - xOf(acc)) * 0.45)), dir: 'up', color: '#1B4F8C', label: `+${pw}`, step: 1, arrow: true });
+            acc += pw;
+          }
+          let dAcc = 0;
+          divs.forEach((dv, idx) => {
+            arcs.push({ x1: xOf(dAcc), x2: xOf(dAcc + dv), y: 225, h: Math.max(18, Math.min(48, (xOf(dAcc + dv) - xOf(dAcc)) * 0.4)), dir: 'down', color: idx % 2 === 0 ? '#1E7680' : '#B07D2B', label: `+${dv}`, step: 2, arrow: true });
+            dAcc += dv;
+          });
+          const labels = [
+            ...nl.labels,
+            { x: xOf(mers), y: 145, text: `2^${k}−1 = ${mers} (Mersennovo prvočíslo)`, size: 11.5, color: '#1B4F8C', weight: 700, step: 1 },
+            { x: 280, y: 365, text: `Dokonalé číslo ${perf} = 2^${k - 1}·${mers} = ${divs.join(' + ')}`, size: 12, color: '#1E7680', weight: 700, step: 2 }
+          ];
+          const bar = (xa, xb, y, h, id, st, grp) => ({ id, pts: [{ x: xa, y: y - h }, { x: xb, y: y - h }, { x: xb, y: y + h }, { x: xa, y: y + h }], step: st, areaGroup: grp });
+          const P0 = { x: xOf(0), y: 225 }, PM = { x: xOf(mers), y: 225 }, PF = { x: xOf(perf), y: 225 }, Ctrl = { x: k === 2 ? 155 : 310, y: 95 };
+          const segNames = ["A", "B", "C", "D", "E", "FG", "FO", "HK", "HN", "L", "M", "NK", "OG", "P", "Q"], polyNames = [], ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q"];
+          const segments = [...nl.segments];
+          const polygons = [bar(P0.x, PM.x, 225, 6, 'pMers', 1, 'A'), bar(P0.x, PF.x, 320, 6, 'pPerf', 2, 'B')];
+          const points = [], seenPt = new Set();
+          const segPairs = [[P0, PM], [P0, PF], [PM, PF]];
+          segNames.forEach((nm, i) => {
+            const pair = segPairs[i % segPairs.length];
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: i < 2 ? 1 : 2 });
+            const pk = nm.length === 1 ? nm : nm[0];
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              points.push({ id: 'pt:' + pk, key: i === 0 ? 'A2' : pk, label: pk, x: i === 0 ? Ctrl.x : pair[1].x, y: i === 0 ? 95 : pair[1].y, draggable: i === 0, step: i < 2 ? 1 : 2, dx: 0, dy: -14 });
+            }
+          });
+          const pool = [PM, PF, P0];
+          ptNames.forEach((pk, idx) => {
+            if (!seenPt.has(pk)) {
+              seenPt.add(pk);
+              const qpt = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: qpt.x, y: qpt.y, step: 2, dx: 0, dy: -15 });
+            }
+          });
+          polyNames.forEach((pn, idx) => polygons.push(bar(P0.x, PF.x, 320, 5, 'tri:' + pn, 2, 'C')));
           return {
-            broken: !ePrime,
-            warnings: ePrime ? [] : [`Pozor! Pro n=${n} je E = 2^${n}−1 = ${e} SLOŽENÉ (${e} = 3·5) ⇒ FG = ${d}·${e} = ${fg} NENÍ dokonalé!`],
-            metrics: `n=${n}: D=2^${n - 1}=${d}, E=2^${n}−1=${e} (${ePrime ? 'Mersennovo prvočíslo!' : 'SLOŽENÉ!'}) ⇒ FG = D·E = ${fg} ${ePrime ? '(DOKONALÉ ČÍSLO!)' : '(není dokonalé)'}`,
-            areaLegend: [
-              { group: 'A', label: `Mocniny dvojky A..D (max D=${d})` },
-              { group: ePrime ? 'B' : 'D', label: `Mersennův součet E = ${e} (${ePrime ? 'prvočíslo' : 'složené!'})` },
-              { group: ePrime ? 'C' : 'D', label: `FG = D·E = ${fg}` }
-            ],
-            points: [
-              { id: 'pt:A', key: 'A', x: x0 + wOf(a), y: yA, step: 1, dx: 10, dy: 4 },
-              { id: 'pt:B', key: 'B', x: x0 + wOf(b), y: yB, step: 1, dx: 10, dy: 4 },
-              { id: 'pt:C', key: 'C', x: x0 + wOf(c), y: yC, step: 1, dx: 10, dy: 4 },
-              { id: 'pt:D', key: 'D2', label: 'D', x: x0 + wOf(d), y: yD, draggable: true, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:E', key: 'E', x: x0 + wOf(e), y: yE, step: 1, dx: 12, dy: 4 },
-              { id: 'pt:H', key: 'H', ...H, step: 2, dx: -10, dy: 14 },
-              { id: 'pt:N', key: 'N', ...N, step: 3, dx: 0, dy: -12 },
-              { id: 'pt:K', key: 'K', ...K, step: 2, dx: 10, dy: 14 },
-              { id: 'pt:L', key: 'L', x: x0 + wOf(l), y: yL, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:M', key: 'M', x: x0 + wOf(m), y: yM, step: 2, dx: 12, dy: 4 },
-              { id: 'pt:F', key: 'F', ...F, step: 1, dx: -10, dy: 16 },
-              { id: 'pt:O', key: 'O', ...O, step: 3, dx: 0, dy: -12 },
-              { id: 'pt:G', key: 'G', ...G, step: 1, dx: 10, dy: 16 },
-              { id: 'pt:P', key: 'P', x: x0 + 140, y: yPQ, step: 4, dx: 10, dy: 4 },
-              { id: 'pt:Q', key: 'Q', x: x0 + 270, y: yPQ, step: 4, dx: 10, dy: 4 }
-            ],
-            circles: [],
-            segments: [
-              { id: 'seg:A', a: { x: x0, y: yA }, b: { x: x0 + wOf(a), y: yA }, step: 1 },
-              { id: 'seg:B', a: { x: x0, y: yB }, b: { x: x0 + wOf(b), y: yB }, step: 1 },
-              { id: 'seg:C', a: { x: x0, y: yC }, b: { x: x0 + wOf(c), y: yC }, step: 1 },
-              { id: 'seg:D', a: { x: x0, y: yD }, b: { x: x0 + wOf(d), y: yD }, step: 1 },
-              { id: 'seg:E', a: { x: x0, y: yE }, b: { x: x0 + wOf(e), y: yE }, step: 1 },
-              { id: 'seg:HN', a: H, b: N, step: 3 },
-              { id: 'seg:NK', a: N, b: K, step: 3 },
-              { id: 'seg:HK', a: { x: H.x, y: yHK + 14 }, b: { x: K.x, y: yHK + 14 }, step: 2, cls: 'construction' },
-              { id: 'seg:L', a: { x: x0, y: yL }, b: { x: x0 + wOf(l), y: yL }, step: 2 },
-              { id: 'seg:M', a: { x: x0, y: yM }, b: { x: x0 + wOf(m), y: yM }, step: 2 },
-              { id: 'seg:FO', a: F, b: O, step: 3 },
-              { id: 'seg:OG', a: O, b: G, step: 3 },
-              { id: 'seg:FG', a: { x: F.x, y: yFG + 16 }, b: { x: G.x, y: yFG + 16 }, step: 1 },
-              { id: 'seg:P', a: { x: x0, y: yPQ }, b: { x: x0 + 140, y: yPQ }, step: 4, cls: 'hypothetical' },
-              { id: 'seg:Q', a: { x: x0 + 180, y: yPQ }, b: { x: x0 + 270, y: yPQ }, step: 4, cls: 'hypothetical' }
-            ],
-            angles: [],
-            polygons: [
-              bar(x0, x0 + wOf(d), yD, 6, 'pD', 1, 'A'),
-              bar(x0, x0 + wOf(e), yE, 8, 'pE', 1, ePrime ? 'B' : 'D'),
-              bar(F.x, O.x, yFG, 9, 'pFO', 3, ePrime ? 'B' : 'D'),
-              bar(O.x, G.x, yFG, 9, 'pOG', 3, ePrime ? 'C' : 'D')
-            ]
+            metrics: `Geometrická řada & dokonalé číslo (IX.36): 1+…+2^${k - 1} = ${mers} ⇒ 2^${k - 1}·${mers} = ${perf} = ${divs.join('+')}!`,
+            areaLegend: [{ group: 'A', label: `Součet mocnin 2 → Mersennovo ${mers}` }, { group: 'B', label: `Vlastní dělitelé (${divs.join('+')} = ${perf})` }],
+            points, circles: [], segments, angles: [], polygons, arcs, labels
           };
         }
       },

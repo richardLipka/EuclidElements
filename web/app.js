@@ -1330,6 +1330,67 @@
       });
     }
 
+    // Render explicit number-line jump arcs (Books VII–IX)
+    if (lMarks && scene.arcs && scene.arcs.length) {
+      scene.arcs.filter(inStep).forEach(arc => {
+        const xm = (arc.x1 + arc.x2) / 2;
+        const sign = arc.dir === 'down' ? 1 : -1;
+        const h = arc.h || 28;
+        const cy = arc.y + sign * h * 1.45;
+        const d = `M ${arc.x1.toFixed(1)},${arc.y.toFixed(1)} Q ${xm.toFixed(1)},${cy.toFixed(1)} ${arc.x2.toFixed(1)},${arc.y.toFixed(1)}`;
+        const pEl = svgEl('path', {
+          d, fill: 'none', stroke: arc.color || '#1B4F8C',
+          'stroke-width': arc.width || 1.8, 'stroke-linecap': 'round',
+          ...(arc.dash ? { 'stroke-dasharray': arc.dash } : {})
+        });
+        lMarks.appendChild(pEl);
+        if (arc.arrow !== false && Math.abs(arc.x2 - arc.x1) > 10) {
+          const dirX = arc.x2 >= arc.x1 ? 1 : -1;
+          const ax = arc.x2, ay = arc.y;
+          const tip = `M ${(ax - dirX * 6).toFixed(1)},${(ay + sign * 5.5).toFixed(1)} L ${ax.toFixed(1)},${ay.toFixed(1)} L ${(ax - dirX * 2).toFixed(1)},${(ay + sign * 7.5).toFixed(1)}`;
+          lMarks.appendChild(svgEl('path', { d: tip, fill: 'none', stroke: arc.color || '#1B4F8C', 'stroke-width': 1.6, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+        }
+        if (arc.label) {
+          const ly = arc.y + sign * (h * 0.85 + 8);
+          const tx = svgEl('text', {
+            x: xm.toFixed(1), y: ly.toFixed(1),
+            'text-anchor': 'middle', 'font-family': 'Georgia, serif',
+            'font-size': 11, 'font-weight': 700, fill: arc.color || '#1B4F8C',
+            'pointer-events': 'none'
+          });
+          tx.textContent = arc.label;
+          lMarks.appendChild(tx);
+        }
+      });
+    }
+
+    // Render 2D dot grids (Book IX plane/square/cube numbers)
+    if (lMarks && scene.dots && scene.dots.length) {
+      scene.dots.filter(inStep).forEach(dt => {
+        lMarks.appendChild(svgEl('circle', {
+          cx: dt.x.toFixed(1), cy: dt.y.toFixed(1), r: dt.r || 3.4,
+          fill: dt.color || '#1B4F8C', opacity: dt.opacity || 0.85
+        }));
+      });
+    }
+
+    // Render numeric axis tick & diagram labels
+    if (lPts && scene.labels && scene.labels.length) {
+      scene.labels.filter(inStep).forEach(lb => {
+        const tx = svgEl('text', {
+          x: lb.x.toFixed(1), y: lb.y.toFixed(1),
+          'text-anchor': lb.anchor || 'middle',
+          'font-family': 'Georgia, serif',
+          'font-size': lb.size || 11,
+          'font-weight': lb.weight || 500,
+          fill: lb.color || '#5A5041',
+          'pointer-events': 'none'
+        });
+        tx.textContent = lb.text;
+        lPts.appendChild(tx);
+      });
+    }
+
     visPts.forEach(p => {
       const bindId = p.bindGeom || p.id;
       if (!p.labelOnly) {
