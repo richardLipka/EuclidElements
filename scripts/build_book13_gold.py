@@ -137,7 +137,7 @@ def sanitize_cs(text: str) -> str:
     t = re.sub(r" X ([A-Z]{3})\b", r" ∠\1", t)
     t = re.sub(r"\bNA ([A-Z]{3})\b", r"△\1", t)
     t = re.sub(r"\bAX([A-Z]{3})\b", r"∠\1", t)
-    t = re.sub(r"\bX([A-Z]{3})\b", r"∠\1", t)
+    t = re.sub(r"\bX(?!(?:II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX)\b)([A-Z]{3})\b", r"∠\1", t)
     def fix_rom_cite(m):
         bk, tail = m.group(1), m.group(2)
         fixed = tail.lower().replace("1", "i").replace("r", "i").replace("m", "iii").replace("n", "ii")
