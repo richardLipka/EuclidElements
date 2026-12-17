@@ -1,8 +1,8 @@
 {
   "meta": {
-    "total_nodes": 529,
-    "total_edges": 2284,
-    "max_layer": 34
+    "total_nodes": 549,
+    "total_edges": 2457,
+    "max_layer": 35
   },
   "nodes": [
     {
@@ -78,6 +78,18 @@
       "out_degree": 9
     },
     {
+      "id": "I.Def.3",
+      "short_id": "Def.3",
+      "book": 1,
+      "number": 3,
+      "kind": "definition",
+      "title_cs": "Krajními prvky čáry jsou body.",
+      "title_en": "The extremities of a line are points.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
       "id": "I.Post.3",
       "short_id": "Post.3",
       "book": 1,
@@ -99,7 +111,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have the angles contained by the equal straight lines equal, they will also have the base equal to the base, the triangle will be equal to the triangle, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 36
+      "out_degree": 41
     },
     {
       "id": "I.Def.4",
@@ -207,7 +219,7 @@
       "title_en": "And when the lines containing the angle are straight, the angle is called rectilineal.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "I.Def.10",
@@ -220,6 +232,18 @@
       "layer": 0,
       "in_degree": 0,
       "out_degree": 10
+    },
+    {
+      "id": "I.Def.11",
+      "short_id": "Def.11",
+      "book": 1,
+      "number": 11,
+      "kind": "definition",
+      "title_cs": "Tupý úhel je úhel větší než pravý.",
+      "title_en": "An obtuse angle is an angle greater than a right angle.",
+      "layer": 0,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "I.Def.12",
@@ -507,7 +531,7 @@
       "title_en": "When three magnitudes are proportional, the first is said to have to the third the duplicate ratio of that which it has to the second.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 7
+      "out_degree": 12
     },
     {
       "id": "Def.V.10",
@@ -579,7 +603,7 @@
       "title_en": "Conversion of a ratio means taking the antecedent in relation to the excess by which the antecedent exceeds the consequent.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "Def.V.17",
@@ -627,7 +651,7 @@
       "title_en": "A straight line is said to have been cut in extreme and mean ratio when, as the whole line is to the greater segment, so is the greater to the less.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 5
     },
     {
       "id": "Def.VII.1",
@@ -903,7 +927,7 @@
       "title_en": "And let the square on the assigned straight line be called rational and those areas which are commensurable with it rational, but those which are incommensurable with it irrational, and the straight lines which produce them irrational, that is, in case the areas are squares, the sides themselves, but in case they are any other rectilineal figures, the straight lines on which are described squares equal to them.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 17
+      "out_degree": 18
     },
     {
       "id": "Def.X.9",
@@ -927,7 +951,7 @@
       "title_en": "A straight line is at right angles to a plane, when it makes right angles with all the straight lines which meet it and are in the plane.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 13
+      "out_degree": 15
     },
     {
       "id": "Def.XI.4",
@@ -1107,7 +1131,7 @@
       "title_en": "If two planes cut one another, their common section is a straight line.",
       "layer": 1,
       "in_degree": 1,
-      "out_degree": 13
+      "out_degree": 15
     },
     {
       "id": "I.2",
@@ -1158,6 +1182,18 @@
       "out_degree": 0
     },
     {
+      "id": "VII.6",
+      "short_id": "VII.6",
+      "book": 7,
+      "number": 6,
+      "kind": "theorem",
+      "title_cs": "Je-li jedno číslo díly druhého a třetí týmiž díly čtvrtého, pak součet prvního a třetího je týmiž díly součtu druhého a čtvrtého.",
+      "title_en": "If a number be parts of a number, and another be the same parts of another, the sum will also be the same parts of the sum that the one is of the one.",
+      "layer": 2,
+      "in_degree": 3,
+      "out_degree": 3
+    },
+    {
       "id": "VII.8",
       "short_id": "VII.8",
       "book": 7,
@@ -1168,18 +1204,6 @@
       "layer": 2,
       "in_degree": 1,
       "out_degree": 1
-    },
-    {
-      "id": "VII.9",
-      "short_id": "VII.9",
-      "book": 7,
-      "number": 9,
-      "kind": "theorem",
-      "title_cs": "Je-li první číslo týmž dílem druhého jako třetí čtvrtého, pak střídavě první je týmž dílem (nebo díly) třetího jako druhé čtvrtého.",
-      "title_en": "If a number be a part of a number, and another be the same part of another, alternately also, whatever part or parts the first is of the third, the same part, or the same parts, will the second also be of the fourth.",
-      "layer": 2,
-      "in_degree": 3,
-      "out_degree": 3
     },
     {
       "id": "IX.22",
@@ -1251,7 +1275,7 @@
       "title_en": "A part of a straight line cannot be in the plane of reference and a part in a plane more elevated.",
       "layer": 2,
       "in_degree": 2,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "XI.7",
@@ -1302,16 +1326,16 @@
       "out_degree": 13
     },
     {
-      "id": "VII.10",
-      "short_id": "VII.10",
+      "id": "VII.9",
+      "short_id": "VII.9",
       "book": 7,
-      "number": 10,
+      "number": 9,
       "kind": "theorem",
-      "title_cs": "Je-li první číslo týmiž díly druhého jako třetí čtvrtého, pak střídavě první je týmž dílem (nebo díly) třetího jako druhé čtvrtého.",
-      "title_en": "If a number be parts of a number, and another be the same parts of another, alternately also, whatever parts or part the first is of the third, the same parts, or the same part, will the second also be of the fourth.",
+      "title_cs": "Je-li první číslo týmž dílem druhého jako třetí čtvrtého, pak střídavě první je týmž dílem (nebo díly) třetího jako druhé čtvrtého.",
+      "title_en": "If a number be a part of a number, and another be the same part of another, alternately also, whatever part or parts the first is of the third, the same part, or the same parts, will the second also be of the fourth.",
       "layer": 3,
       "in_degree": 3,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
       "id": "VII.11",
@@ -1371,7 +1395,7 @@
       "title_en": "In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further, the angles under the base will be equal to one another.",
       "layer": 4,
       "in_degree": 4,
-      "out_degree": 17
+      "out_degree": 21
     },
     {
       "id": "I.6",
@@ -1383,7 +1407,7 @@
       "title_en": "If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.",
       "layer": 4,
       "in_degree": 3,
-      "out_degree": 8
+      "out_degree": 10
     },
     {
       "id": "V.4",
@@ -1432,6 +1456,18 @@
       "layer": 4,
       "in_degree": 3,
       "out_degree": 11
+    },
+    {
+      "id": "VII.10",
+      "short_id": "VII.10",
+      "book": 7,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Je-li první číslo týmiž díly druhého jako třetí čtvrtého, pak střídavě první je týmž dílem (nebo díly) třetího jako druhé čtvrtého.",
+      "title_en": "If a number be parts of a number, and another be the same parts of another, alternately also, whatever parts or part the first is of the third, the same parts, or the same part, will the second also be of the fourth.",
+      "layer": 4,
+      "in_degree": 3,
+      "out_degree": 1
     },
     {
       "id": "VII.20",
@@ -1503,7 +1539,7 @@
       "title_en": "Parts have the same ratio as the same multiples of them taken in corresponding order.",
       "layer": 5,
       "in_degree": 2,
-      "out_degree": 5
+      "out_degree": 6
     },
     {
       "id": "VII.13",
@@ -1551,7 +1587,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.",
       "layer": 6,
       "in_degree": 1,
-      "out_degree": 20
+      "out_degree": 22
     },
     {
       "id": "V.9",
@@ -1563,7 +1599,7 @@
       "title_en": "Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.",
       "layer": 6,
       "in_degree": 1,
-      "out_degree": 22
+      "out_degree": 27
     },
     {
       "id": "V.10",
@@ -1635,7 +1671,7 @@
       "title_en": "If two commensurable magnitudes be added together, the whole will also be commensurable with each of them; and, if the whole be commensurable with one of them, the original magnitudes will also be commensurable.",
       "layer": 6,
       "in_degree": 2,
-      "out_degree": 20
+      "out_degree": 21
     },
     {
       "id": "X.16",
@@ -1695,7 +1731,7 @@
       "title_en": "If a first magnitude have to a second the same ratio as a third has to a fourth, and the first be greater than the third, the second will also be greater than the fourth; if equal, equal; and if less, less.",
       "layer": 7,
       "in_degree": 5,
-      "out_degree": 6
+      "out_degree": 8
     },
     {
       "id": "V.20",
@@ -1779,7 +1815,7 @@
       "title_en": "If four magnitudes be proportional, they will also be proportional alternately.",
       "layer": 8,
       "in_degree": 7,
-      "out_degree": 25
+      "out_degree": 26
     },
     {
       "id": "V.17",
@@ -1815,7 +1851,7 @@
       "title_en": "Given three commensurable magnitudes, to find their greatest common measure.",
       "layer": 8,
       "in_degree": 1,
-      "out_degree": 17
+      "out_degree": 18
     },
     {
       "id": "I.12",
@@ -1863,7 +1899,7 @@
       "title_en": "To find the centre of a given circle.",
       "layer": 9,
       "in_degree": 4,
-      "out_degree": 27
+      "out_degree": 32
     },
     {
       "id": "V.18",
@@ -1875,7 +1911,7 @@
       "title_en": "If magnitudes be proportional separando, they will also be proportional componendo.",
       "layer": 9,
       "in_degree": 3,
-      "out_degree": 9
+      "out_degree": 10
     },
     {
       "id": "V.19",
@@ -1887,7 +1923,7 @@
       "title_en": "If, as a whole is to a whole, so is a part subtracted to a part subtracted, the remainder will also be to the remainder as whole to whole.",
       "layer": 9,
       "in_degree": 3,
-      "out_degree": 16
+      "out_degree": 17
     },
     {
       "id": "V.22",
@@ -1947,7 +1983,7 @@
       "title_en": "If two circles cut one another, they will not have the same centre.",
       "layer": 10,
       "in_degree": 3,
-      "out_degree": 6
+      "out_degree": 8
     },
     {
       "id": "III.9",
@@ -1959,7 +1995,7 @@
       "title_en": "If a point be taken within a circle, and more than two equal straight lines fall from the point on the circle, the point taken is the centre of the circle.",
       "layer": 10,
       "in_degree": 4,
-      "out_degree": 2
+      "out_degree": 5
     },
     {
       "id": "V.21",
@@ -1998,16 +2034,16 @@
       "out_degree": 0
     },
     {
-      "id": "VII.6",
-      "short_id": "VII.6",
+      "id": "VII.12",
+      "short_id": "VII.12",
       "book": 7,
-      "number": 6,
+      "number": 12,
       "kind": "theorem",
-      "title_cs": "Je-li jedno číslo díly druhého a třetí týmiž díly čtvrtého, pak součet prvního a třetího je týmiž díly součtu druhého a čtvrtého.",
-      "title_en": "If a number be parts of a number, and another be the same parts of another, the sum will also be the same parts of the sum that the one is of the one.",
+      "title_cs": "Je-li libovolný počet čísel v úměře, pak jeden z předchůdců k svému následníku má týž poměr jako součet všech předchůdců k součtu všech následníků.",
+      "title_en": "If there be as many numbers as we please in proportion, then, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents.",
       "layer": 10,
-      "in_degree": 3,
-      "out_degree": 3
+      "in_degree": 4,
+      "out_degree": 10
     },
     {
       "id": "X.5",
@@ -2055,7 +2091,7 @@
       "title_en": "If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.",
       "layer": 11,
       "in_degree": 4,
-      "out_degree": 9
+      "out_degree": 10
     },
     {
       "id": "I.27",
@@ -2079,7 +2115,7 @@
       "title_en": "A circle does not cut a circle at more points than two.",
       "layer": 11,
       "in_degree": 4,
-      "out_degree": 2
+      "out_degree": 5
     },
     {
       "id": "V.23",
@@ -2094,16 +2130,64 @@
       "out_degree": 0
     },
     {
-      "id": "VII.12",
-      "short_id": "VII.12",
+      "id": "VII.1",
+      "short_id": "VII.1",
       "book": 7,
-      "number": 12,
+      "number": 1,
       "kind": "theorem",
-      "title_cs": "Je-li libovolný počet čísel v úměře, pak jeden z předchůdců k svému následníku má týž poměr jako součet všech předchůdců k součtu všech následníků.",
-      "title_en": "If there be as many numbers as we please in proportion, then, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents.",
+      "title_cs": "Když ze dvou nestejných čísel střídavě odčítáme menší od většího a žádný zbytek nedělí předchozí, až zbude jednotka, jsou počáteční čísla nesoudělná.",
+      "title_en": "Two unequal numbers being set out, and the less being continually subtracted in turn from the greater, if the number which is left never measures the one before it until an unit is left, the original numbers will be prime to one another.",
+      "layer": 11,
+      "in_degree": 2,
+      "out_degree": 2
+    },
+    {
+      "id": "VII.23",
+      "short_id": "VII.23",
+      "book": 7,
+      "number": 23,
+      "kind": "theorem",
+      "title_cs": "Jsou-li dvě čísla nesoudělná, pak každý dělitel jednoho z nich je nesoudělný s druhým.",
+      "title_en": "If two numbers be prime to one another, the number which measures the one of them will be prime to the remaining number.",
       "layer": 11,
       "in_degree": 4,
-      "out_degree": 10
+      "out_degree": 1
+    },
+    {
+      "id": "VII.28",
+      "short_id": "VII.28",
+      "book": 7,
+      "number": 28,
+      "kind": "theorem",
+      "title_cs": "Jsou-li dvě čísla nesoudělná, je i jejich součet nesoudělný s každým z nich; a obráceně.",
+      "title_en": "If two numbers be prime to one another, the sum will also be prime to each of them; and, if the sum of two numbers be prime to any one of them, the original numbers will also be prime to one another.",
+      "layer": 11,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
+      "id": "VII.29",
+      "short_id": "VII.29",
+      "book": 7,
+      "number": 29,
+      "kind": "theorem",
+      "title_cs": "Každé prvočíslo je nesoudělné s každým číslem, které nedělí.",
+      "title_en": "Any prime number is prime to any number which it does not measure.",
+      "layer": 11,
+      "in_degree": 4,
+      "out_degree": 3
+    },
+    {
+      "id": "IX.35",
+      "short_id": "IX.35",
+      "book": 9,
+      "number": 35,
+      "kind": "theorem",
+      "title_cs": "Součet geometrické řady: v geometrické posloupnosti (a₂ − a₁) : a₁ = (aₙ − a₁) : (a₁ + a₂ + … + aₙ₋₁).",
+      "title_en": "If as many numbers as we please be in continued proportion, and there be subtracted from the second and the last numbers equal to the first, then, as the excess of the second is to the first, so will the excess of the last be to all those before it.",
+      "layer": 11,
+      "in_degree": 3,
+      "out_degree": 1
     },
     {
       "id": "X.8",
@@ -2163,7 +2247,7 @@
       "title_en": "The straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are themselves also equal and parallel.",
       "layer": 12,
       "in_degree": 3,
-      "out_degree": 5
+      "out_degree": 6
     },
     {
       "id": "I.34",
@@ -2187,67 +2271,19 @@
       "title_en": "If in a circle a straight line through the centre bisect a straight line not through the centre, it also cuts it at right angles; and if it cut it at right angles, it also bisects it.",
       "layer": 12,
       "in_degree": 5,
-      "out_degree": 13
+      "out_degree": 15
     },
     {
-      "id": "VII.1",
-      "short_id": "VII.1",
+      "id": "VII.15",
+      "short_id": "VII.15",
       "book": 7,
-      "number": 1,
+      "number": 15,
       "kind": "theorem",
-      "title_cs": "Když ze dvou nestejných čísel střídavě odčítáme menší od většího a žádný zbytek nedělí předchozí, až zbude jednotka, jsou počáteční čísla nesoudělná.",
-      "title_en": "Two unequal numbers being set out, and the less being continually subtracted in turn from the greater, if the number which is left never measures the one before it until an unit is left, the original numbers will be prime to one another.",
+      "title_cs": "Měří-li jednotka číslo a jiné číslo měří jiné tolikrát, pak střídavě jednotka měří třetí číslo tolikrát, kolikrát druhé měří čtvrté.",
+      "title_en": "If an unit measure any number, and another number measure any other number the same number of times, alternately also, the unit will measure the third number the same number of times that the second measures the fourth.",
       "layer": 12,
-      "in_degree": 2,
-      "out_degree": 2
-    },
-    {
-      "id": "VII.23",
-      "short_id": "VII.23",
-      "book": 7,
-      "number": 23,
-      "kind": "theorem",
-      "title_cs": "Jsou-li dvě čísla nesoudělná, pak každý dělitel jednoho z nich je nesoudělný s druhým.",
-      "title_en": "If two numbers be prime to one another, the number which measures the one of them will be prime to the remaining number.",
-      "layer": 12,
-      "in_degree": 4,
-      "out_degree": 1
-    },
-    {
-      "id": "VII.28",
-      "short_id": "VII.28",
-      "book": 7,
-      "number": 28,
-      "kind": "theorem",
-      "title_cs": "Jsou-li dvě čísla nesoudělná, je i jejich součet nesoudělný s každým z nich; a obráceně.",
-      "title_en": "If two numbers be prime to one another, the sum will also be prime to each of them; and, if the sum of two numbers be prime to any one of them, the original numbers will also be prime to one another.",
-      "layer": 12,
-      "in_degree": 5,
-      "out_degree": 1
-    },
-    {
-      "id": "VII.29",
-      "short_id": "VII.29",
-      "book": 7,
-      "number": 29,
-      "kind": "theorem",
-      "title_cs": "Každé prvočíslo je nesoudělné s každým číslem, které nedělí.",
-      "title_en": "Any prime number is prime to any number which it does not measure.",
-      "layer": 12,
-      "in_degree": 4,
-      "out_degree": 3
-    },
-    {
-      "id": "IX.35",
-      "short_id": "IX.35",
-      "book": 9,
-      "number": 35,
-      "kind": "theorem",
-      "title_cs": "Součet geometrické řady: v geometrické posloupnosti (a₂ − a₁) : a₁ = (aₙ − a₁) : (a₁ + a₂ + … + aₙ₋₁).",
-      "title_en": "If as many numbers as we please be in continued proportion, and there be subtracted from the second and the last numbers equal to the first, then, as the excess of the second is to the first, so will the excess of the last be to all those before it.",
-      "layer": 12,
-      "in_degree": 3,
-      "out_degree": 1
+      "in_degree": 6,
+      "out_degree": 11
     },
     {
       "id": "XI.4",
@@ -2307,7 +2343,7 @@
       "title_en": "If on the circumference of a circle two points be taken at random, the straight line joining the points will fall within the circle.",
       "layer": 13,
       "in_degree": 4,
-      "out_degree": 7
+      "out_degree": 8
     },
     {
       "id": "III.4",
@@ -2319,7 +2355,7 @@
       "title_en": "If in a circle two straight lines cut one another which are not through the centre, they do not bisect one another.",
       "layer": 13,
       "in_degree": 2,
-      "out_degree": 5
+      "out_degree": 8
     },
     {
       "id": "III.6",
@@ -2331,19 +2367,67 @@
       "title_en": "If two circles touch one another, they will not have the same centre.",
       "layer": 13,
       "in_degree": 5,
-      "out_degree": 5
+      "out_degree": 7
     },
     {
-      "id": "VII.15",
-      "short_id": "VII.15",
+      "id": "VII.16",
+      "short_id": "VII.16",
       "book": 7,
-      "number": 15,
+      "number": 16,
       "kind": "theorem",
-      "title_cs": "Měří-li jednotka číslo a jiné číslo měří jiné tolikrát, pak střídavě jednotka měří třetí číslo tolikrát, kolikrát druhé měří čtvrté.",
-      "title_en": "If an unit measure any number, and another number measure any other number the same number of times, alternately also, the unit will measure the third number the same number of times that the second measures the fourth.",
+      "title_cs": "Násobí-li se dvě čísla navzájem, vzniklé součiny si jsou rovny (komutativita násobení: A·B = B·A).",
+      "title_en": "If two numbers by multiplying one another make certain numbers, the numbers so produced will be equal to one another.",
       "layer": 13,
-      "in_degree": 6,
-      "out_degree": 11
+      "in_degree": 2,
+      "out_degree": 6
+    },
+    {
+      "id": "VII.17",
+      "short_id": "VII.17",
+      "book": 7,
+      "number": 17,
+      "kind": "theorem",
+      "title_cs": "Násobí-li jedno číslo dvě jiná čísla, mají vzniklé součiny týž poměr jako násobená čísla (A·B : A·C = B : C).",
+      "title_en": "If a number by multiplying two numbers make certain numbers, the numbers so produced will have the same ratio as the numbers multiplied.",
+      "layer": 13,
+      "in_degree": 5,
+      "out_degree": 23
+    },
+    {
+      "id": "VII.37",
+      "short_id": "VII.37",
+      "book": 7,
+      "number": 37,
+      "kind": "theorem",
+      "title_cs": "Je-li číslo dělitelné nějakým číslem, pak má díl stejnojmenný s tímto dělitelem (B | A ⇒ A má díl 1/B).",
+      "title_en": "If a number be measured by any number, the number which is measured will have a part called by the same name as the measuring number.",
+      "layer": 13,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "VII.38",
+      "short_id": "VII.38",
+      "book": 7,
+      "number": 38,
+      "kind": "theorem",
+      "title_cs": "Má-li číslo libovolný díl, pak je dělitelné číslem stejnojmenným s tímto dílem (obrácená věta k VII.37).",
+      "title_en": "If a number have any part whatever, it will be measured by a number called by the same name as the part.",
+      "layer": 13,
+      "in_degree": 3,
+      "out_degree": 1
+    },
+    {
+      "id": "IX.11",
+      "short_id": "IX.11",
+      "book": 9,
+      "number": 11,
+      "kind": "theorem",
+      "title_cs": "V geometrické posloupnosti od jednotky každý menší člen dělí každý větší člen podle některého z členů posloupnosti (aᵐ · aⁿ = aᵐ⁺ⁿ).",
+      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, the less measures the greater according to some one of the numbers which have place among the proportional numbers.",
+      "layer": 13,
+      "in_degree": 3,
+      "out_degree": 2
     },
     {
       "id": "XI.5",
@@ -2427,7 +2511,7 @@
       "title_en": "If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.",
       "layer": 14,
       "in_degree": 4,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "III.12",
@@ -2439,7 +2523,7 @@
       "title_en": "If two circles touch one another externally, the straight line joining their centres will pass through the point of contact.",
       "layer": 14,
       "in_degree": 3,
-      "out_degree": 0
+      "out_degree": 2
     },
     {
       "id": "III.16",
@@ -2451,7 +2535,7 @@
       "title_en": "The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle, and into the space between the straight line and the circumference another straight line cannot be interposed; further the angle of the semicircle is greater, and the remaining angle less, than any acute rectilineal angle.",
       "layer": 14,
       "in_degree": 6,
-      "out_degree": 12
+      "out_degree": 14
     },
     {
       "id": "III.18",
@@ -2463,67 +2547,55 @@
       "title_en": "If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.",
       "layer": 14,
       "in_degree": 6,
-      "out_degree": 6
+      "out_degree": 7
     },
     {
-      "id": "VII.16",
-      "short_id": "VII.16",
+      "id": "VII.18",
+      "short_id": "VII.18",
       "book": 7,
-      "number": 16,
+      "number": 18,
       "kind": "theorem",
-      "title_cs": "Násobí-li se dvě čísla navzájem, vzniklé součiny si jsou rovny (komutativita násobení: A·B = B·A).",
-      "title_en": "If two numbers by multiplying one another make certain numbers, the numbers so produced will be equal to one another.",
+      "title_cs": "Násobí-li dvě čísla totéž číslo, mají vzniklé součiny týž poměr jako násobící čísla (A·C : B·C = A : B).",
+      "title_en": "If two numbers by multiplying any number make certain numbers, the numbers so produced will have the same ratio as the multipliers.",
       "layer": 14,
       "in_degree": 2,
-      "out_degree": 6
+      "out_degree": 12
     },
     {
-      "id": "VII.17",
-      "short_id": "VII.17",
+      "id": "VII.21",
+      "short_id": "VII.21",
       "book": 7,
-      "number": 17,
+      "number": 21,
       "kind": "theorem",
-      "title_cs": "Násobí-li jedno číslo dvě jiná čísla, mají vzniklé součiny týž poměr jako násobená čísla (A·B : A·C = B : C).",
-      "title_en": "If a number by multiplying two numbers make certain numbers, the numbers so produced will have the same ratio as the numbers multiplied.",
+      "title_cs": "Nesoudělná čísla jsou nejmenší ze všech čísel, která mají týž poměr.",
+      "title_en": "Numbers prime to one another are the least of those which have the same ratio with them.",
       "layer": 14,
-      "in_degree": 5,
-      "out_degree": 23
+      "in_degree": 4,
+      "out_degree": 15
     },
     {
-      "id": "VII.37",
-      "short_id": "VII.37",
+      "id": "VII.22",
+      "short_id": "VII.22",
       "book": 7,
-      "number": 37,
+      "number": 22,
       "kind": "theorem",
-      "title_cs": "Je-li číslo dělitelné nějakým číslem, pak má díl stejnojmenný s tímto dělitelem (B | A ⇒ A má díl 1/B).",
-      "title_en": "If a number be measured by any number, the number which is measured will have a part called by the same name as the measuring number.",
+      "title_cs": "Nejmenší čísla z těch, jež mají týž poměr, jsou navzájem nesoudělná.",
+      "title_en": "The least numbers of those which have the same ratio with them are prime to one another.",
       "layer": 14,
-      "in_degree": 3,
-      "out_degree": 1
+      "in_degree": 6,
+      "out_degree": 3
     },
     {
-      "id": "VII.38",
-      "short_id": "VII.38",
-      "book": 7,
-      "number": 38,
-      "kind": "theorem",
-      "title_cs": "Má-li číslo libovolný díl, pak je dělitelné číslem stejnojmenným s tímto dílem (obrácená věta k VII.37).",
-      "title_en": "If a number have any part whatever, it will be measured by a number called by the same name as the part.",
-      "layer": 14,
-      "in_degree": 3,
-      "out_degree": 1
-    },
-    {
-      "id": "IX.11",
-      "short_id": "IX.11",
+      "id": "IX.7",
+      "short_id": "IX.7",
       "book": 9,
-      "number": 11,
+      "number": 7,
       "kind": "theorem",
-      "title_cs": "V geometrické posloupnosti od jednotky každý menší člen dělí každý větší člen podle některého z členů posloupnosti (aᵐ · aⁿ = aᵐ⁺ⁿ).",
-      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, the less measures the greater according to some one of the numbers which have place among the proportional numbers.",
+      "title_cs": "Násobí-li se složené číslo jakýmkoli jiným číslem, je výsledkem prostorové (tělesové) číslo.",
+      "title_en": "If a composite number by multiplying any number make some number, the product will be solid.",
       "layer": 14,
-      "in_degree": 3,
-      "out_degree": 2
+      "in_degree": 6,
+      "out_degree": 0
     },
     {
       "id": "XI.6",
@@ -2535,7 +2607,7 @@
       "title_en": "If two straight lines be at right angles to the same plane, the straight lines will be parallel.",
       "layer": 14,
       "in_degree": 7,
-      "out_degree": 2
+      "out_degree": 4
     },
     {
       "id": "XI.14",
@@ -2583,7 +2655,7 @@
       "title_en": "A circle does not touch a circle at more points than one, whether it touch it internally or externally.",
       "layer": 15,
       "in_degree": 5,
-      "out_degree": 0
+      "out_degree": 2
     },
     {
       "id": "III.17",
@@ -2595,7 +2667,7 @@
       "title_en": "From a given point to draw a straight line touching a given circle.",
       "layer": 15,
       "in_degree": 5,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
       "id": "III.19",
@@ -2622,52 +2694,76 @@
       "out_degree": 1
     },
     {
-      "id": "VII.18",
-      "short_id": "VII.18",
+      "id": "VII.19",
+      "short_id": "VII.19",
       "book": 7,
-      "number": 18,
+      "number": 19,
       "kind": "theorem",
-      "title_cs": "Násobí-li dvě čísla totéž číslo, mají vzniklé součiny týž poměr jako násobící čísla (A·C : B·C = A : B).",
-      "title_en": "If two numbers by multiplying any number make certain numbers, the numbers so produced will have the same ratio as the multipliers.",
-      "layer": 15,
-      "in_degree": 2,
-      "out_degree": 12
-    },
-    {
-      "id": "VII.21",
-      "short_id": "VII.21",
-      "book": 7,
-      "number": 21,
-      "kind": "theorem",
-      "title_cs": "Nesoudělná čísla jsou nejmenší ze všech čísel, která mají týž poměr.",
-      "title_en": "Numbers prime to one another are the least of those which have the same ratio with them.",
+      "title_cs": "Čtyři čísla jsou úměrná právě tehdy, když součin krajních členů se rovná součinu středních (A : B = C : D ⇔ A·D = B·C).",
+      "title_en": "If four numbers be proportional, the number produced from the first and fourth will be equal to the number produced from the second and third; and, if the number produced from the first and fourth be equal to that produced from the second and third, the four numbers will be proportional.",
       "layer": 15,
       "in_degree": 4,
       "out_degree": 15
     },
     {
-      "id": "VII.22",
-      "short_id": "VII.22",
-      "book": 7,
-      "number": 22,
+      "id": "VIII.11",
+      "short_id": "VIII.11",
+      "book": 8,
+      "number": 11,
       "kind": "theorem",
-      "title_cs": "Nejmenší čísla z těch, jež mají týž poměr, jsou navzájem nesoudělná.",
-      "title_en": "The least numbers of those which have the same ratio with them are prime to one another.",
+      "title_cs": "Mezi dvěma čtvercovými čísly leží právě jedno střední úměrné číslo a čtverec má ke čtverci podvojný (druhý mocninný) poměr než strana ke straně.",
+      "title_en": "Between two square numbers there is one mean proportional number, and the square has to the square the ratio duplicate of that which the side has to the side.",
       "layer": 15,
-      "in_degree": 6,
-      "out_degree": 3
+      "in_degree": 5,
+      "out_degree": 5
     },
     {
-      "id": "IX.7",
-      "short_id": "IX.7",
-      "book": 9,
-      "number": 7,
+      "id": "VIII.13",
+      "short_id": "VIII.13",
+      "book": 8,
+      "number": 13,
       "kind": "theorem",
-      "title_cs": "Násobí-li se složené číslo jakýmkoli jiným číslem, je výsledkem prostorové (tělesové) číslo.",
-      "title_en": "If a composite number by multiplying any number make some number, the product will be solid.",
+      "title_cs": "Jsou-li čísla spojitě úměrná, pak i jejich druhé mocniny (čtverce) a třetí mocniny (krychle) jsou spojitě úměrná.",
+      "title_en": "If there be as many numbers as we please in continued proportion, and each by multiplying itself make some number, the products will be proportional; and, if the original numbers by multiplying the products make certain numbers, the latter will also be proportional.",
       "layer": 15,
-      "in_degree": 6,
+      "in_degree": 3,
       "out_degree": 0
+    },
+    {
+      "id": "VIII.18",
+      "short_id": "VIII.18",
+      "book": 8,
+      "number": 18,
+      "kind": "theorem",
+      "title_cs": "Mezi dvěma podobnými rovinnými čísly leží jedno střední úměrné číslo a rovinné číslo má k rovinnému podvojný poměr než odpovídající strana ke straně.",
+      "title_en": "Between two similar plane numbers there is one mean proportional number; and the plane number has to the plane number the ratio duplicate of that which the corresponding side has to the corresponding side.",
+      "layer": 15,
+      "in_degree": 7,
+      "out_degree": 5
+    },
+    {
+      "id": "IX.16",
+      "short_id": "IX.16",
+      "book": 9,
+      "number": 16,
+      "kind": "theorem",
+      "title_cs": "Jsou-li dvě čísla nesoudělná, nemá druhé k žádnému třetímu přirozenému číslu týž poměr jako první ke druhému.",
+      "title_en": "If two numbers be prime to one another, the second will not be to any other number as the first is to the second.",
+      "layer": 15,
+      "in_degree": 2,
+      "out_degree": 1
+    },
+    {
+      "id": "IX.17",
+      "short_id": "IX.17",
+      "book": 9,
+      "number": 17,
+      "kind": "theorem",
+      "title_cs": "Jsou-li krajní členy geometrické posloupnosti nesoudělné, nelze posloupnost v přirozených číslech prodloužit o další člen.",
+      "title_en": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the last will not be to any other number as the first to the second.",
+      "layer": 15,
+      "in_degree": 3,
+      "out_degree": 1
     },
     {
       "id": "XI.9",
@@ -2754,76 +2850,100 @@
       "out_degree": 0
     },
     {
-      "id": "VII.19",
-      "short_id": "VII.19",
+      "id": "VII.24",
+      "short_id": "VII.24",
       "book": 7,
-      "number": 19,
+      "number": 24,
       "kind": "theorem",
-      "title_cs": "Čtyři čísla jsou úměrná právě tehdy, když součin krajních členů se rovná součinu středních (A : B = C : D ⇔ A·D = B·C).",
-      "title_en": "If four numbers be proportional, the number produced from the first and fourth will be equal to the number produced from the second and third; and, if the number produced from the first and fourth be equal to that produced from the second and third, the four numbers will be proportional.",
+      "title_cs": "Jsou-li dvě čísla obě nesoudělná s třetím číslem, pak i jejich součin je nesoudělný s tímto třetím číslem.",
+      "title_en": "If two numbers be prime to any number, their product also will be prime to the same.",
       "layer": 16,
-      "in_degree": 4,
-      "out_degree": 15
+      "in_degree": 9,
+      "out_degree": 3
     },
     {
-      "id": "VIII.11",
-      "short_id": "VIII.11",
-      "book": 8,
-      "number": 11,
+      "id": "VII.30",
+      "short_id": "VII.30",
+      "book": 7,
+      "number": 30,
       "kind": "theorem",
-      "title_cs": "Mezi dvěma čtvercovými čísly leží právě jedno střední úměrné číslo a čtverec má ke čtverci podvojný (druhý mocninný) poměr než strana ke straně.",
-      "title_en": "Between two square numbers there is one mean proportional number, and the square has to the square the ratio duplicate of that which the side has to the side.",
+      "title_cs": "Eukleidovo lemma: dělí-li prvočíslo součin dvou čísel, pak dělí alespoň jedno z nich.",
+      "title_en": "If two numbers by multiplying one another make some number, and any prime number measure the product, it will also measure one of the original numbers.",
+      "layer": 16,
+      "in_degree": 7,
+      "out_degree": 1
+    },
+    {
+      "id": "VII.33",
+      "short_id": "VII.33",
+      "book": 7,
+      "number": 33,
+      "kind": "construction",
+      "title_cs": "K libovolnému počtu daných čísel nalézti nejmenší čísla z těch, která s nimi mají týž poměr.",
+      "title_en": "Given as many numbers as we please, to find the least of those which have the same ratio with them.",
+      "layer": 16,
+      "in_degree": 9,
+      "out_degree": 10
+    },
+    {
+      "id": "VIII.10",
+      "short_id": "VIII.10",
+      "book": 8,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Vloží-li se mezi jednotku a každé ze dvou čísel k spojitě úměrných čísel, pak mezi obě tato čísla lze rovněž vložit k spojitě úměrných čísel.",
+      "title_en": "If numbers fall between each of two numbers and an unit in continued proportion, however many numbers fall between each of them and an unit in continued proportion, so many also will fall in continued proportion between the numbers themselves.",
       "layer": 16,
       "in_degree": 5,
-      "out_degree": 5
-    },
-    {
-      "id": "VIII.13",
-      "short_id": "VIII.13",
-      "book": 8,
-      "number": 13,
-      "kind": "theorem",
-      "title_cs": "Jsou-li čísla spojitě úměrná, pak i jejich druhé mocniny (čtverce) a třetí mocniny (krychle) jsou spojitě úměrná.",
-      "title_en": "If there be as many numbers as we please in continued proportion, and each by multiplying itself make some number, the products will be proportional; and, if the original numbers by multiplying the products make certain numbers, the latter will also be proportional.",
-      "layer": 16,
-      "in_degree": 3,
       "out_degree": 0
     },
     {
-      "id": "VIII.18",
-      "short_id": "VIII.18",
+      "id": "VIII.12",
+      "short_id": "VIII.12",
       "book": 8,
-      "number": 18,
+      "number": 12,
       "kind": "theorem",
-      "title_cs": "Mezi dvěma podobnými rovinnými čísly leží jedno střední úměrné číslo a rovinné číslo má k rovinnému podvojný poměr než odpovídající strana ke straně.",
-      "title_en": "Between two similar plane numbers there is one mean proportional number; and the plane number has to the plane number the ratio duplicate of that which the corresponding side has to the corresponding side.",
+      "title_cs": "Mezi dvěma krychlovými čísly leží dvě střední úměrná čísla a krychle má ke krychli potrojný (třetí mocninný) poměr než strana ke straně.",
+      "title_en": "Between two cube numbers there are two mean proportional numbers, and the cube has to the cube the ratio triplicate of that which the side has to the side.",
       "layer": 16,
-      "in_degree": 7,
+      "in_degree": 6,
+      "out_degree": 3
+    },
+    {
+      "id": "VIII.19",
+      "short_id": "VIII.19",
+      "book": 8,
+      "number": 19,
+      "kind": "theorem",
+      "title_cs": "Mezi dvěma podobnými prostorovými čísly leží dvě střední úměrná čísla a prostorové číslo má k prostorovému potrojný poměr než odpovídající strana ke straně.",
+      "title_en": "Between two similar solid numbers there fall two mean proportional numbers; and the solid number has to the similar solid number the ratio triplicate of that which the corresponding side has to the corresponding side.",
+      "layer": 16,
+      "in_degree": 8,
       "out_degree": 5
     },
     {
-      "id": "IX.16",
-      "short_id": "IX.16",
+      "id": "IX.18",
+      "short_id": "IX.18",
       "book": 9,
-      "number": 16,
-      "kind": "theorem",
-      "title_cs": "Jsou-li dvě čísla nesoudělná, nemá druhé k žádnému třetímu přirozenému číslu týž poměr jako první ke druhému.",
-      "title_en": "If two numbers be prime to one another, the second will not be to any other number as the first is to the second.",
+      "number": 18,
+      "kind": "construction",
+      "title_cs": "Pro dvě daná čísla A, B vyšetřiti, kdy k nim lze v přirozených číslech nalézti třetí úměrné číslo C (právě tehdy, když A | B²).",
+      "title_en": "Given two numbers, to investigate whether it is possible to find a third proportional to them.",
       "layer": 16,
       "in_degree": 2,
-      "out_degree": 1
+      "out_degree": 0
     },
     {
-      "id": "IX.17",
-      "short_id": "IX.17",
+      "id": "IX.19",
+      "short_id": "IX.19",
       "book": 9,
-      "number": 17,
-      "kind": "theorem",
-      "title_cs": "Jsou-li krajní členy geometrické posloupnosti nesoudělné, nelze posloupnost v přirozených číslech prodloužit o další člen.",
-      "title_en": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the last will not be to any other number as the first to the second.",
+      "number": 19,
+      "kind": "construction",
+      "title_cs": "Pro tři daná čísla A, B, C vyšetřiti, kdy k nim lze v přirozených číslech nalézti čtvrté úměrné číslo D (právě tehdy, když A | B·C).",
+      "title_en": "Given three numbers, to investigate when it is possible to find a fourth proportional to them.",
       "layer": 16,
-      "in_degree": 3,
-      "out_degree": 1
+      "in_degree": 5,
+      "out_degree": 0
     },
     {
       "id": "XI.10",
@@ -2859,7 +2979,7 @@
       "title_en": "If the sides of the opposite planes of a cube be bisected, and planes be carried through the points of section, the common section of the planes and the diameter of the cube bisect one another.",
       "layer": 16,
       "in_degree": 7,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "I.25",
@@ -2883,7 +3003,7 @@
       "title_en": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.",
       "layer": 17,
       "in_degree": 4,
-      "out_degree": 19
+      "out_degree": 23
     },
     {
       "id": "I.37",
@@ -2943,7 +3063,7 @@
       "title_en": "If on the diameter of a circle a point be taken which is not the centre of the circle, and from the point straight lines fall upon the circle, that will be greatest on which the centre is, the remainder of the same diameter will be least, and of the rest the nearer to the straight line through the centre is always greater than the more remote, and only two equal straight lines will fall from the point on the circle, one on each side of the least straight line.",
       "layer": 17,
       "in_degree": 4,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
       "id": "III.8",
@@ -2955,7 +3075,7 @@
       "title_en": "If a point be taken outside a circle and from the point straight lines be drawn through to the circle, one of which is through the centre and the others are drawn at random, then, of the straight lines which fall on the concave circumference, that through the centre is greatest, while of the rest the nearer to that through the centre is always greater than the more remote, but, of the straight lines falling on the convex circumference, that between the point and the diameter is least, while of the rest the nearer to the least is always less than the more remote, and only two equal straight lines will fall on the circle from the point, one on each side of the least.",
       "layer": 17,
       "in_degree": 6,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
       "id": "III.26",
@@ -2967,103 +3087,55 @@
       "title_en": "In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.",
       "layer": 17,
       "in_degree": 6,
-      "out_degree": 4
-    },
-    {
-      "id": "VII.24",
-      "short_id": "VII.24",
-      "book": 7,
-      "number": 24,
-      "kind": "theorem",
-      "title_cs": "Jsou-li dvě čísla obě nesoudělná s třetím číslem, pak i jejich součin je nesoudělný s tímto třetím číslem.",
-      "title_en": "If two numbers be prime to any number, their product also will be prime to the same.",
-      "layer": 17,
-      "in_degree": 9,
-      "out_degree": 3
-    },
-    {
-      "id": "VII.30",
-      "short_id": "VII.30",
-      "book": 7,
-      "number": 30,
-      "kind": "theorem",
-      "title_cs": "Eukleidovo lemma: dělí-li prvočíslo součin dvou čísel, pak dělí alespoň jedno z nich.",
-      "title_en": "If two numbers by multiplying one another make some number, and any prime number measure the product, it will also measure one of the original numbers.",
-      "layer": 17,
-      "in_degree": 7,
-      "out_degree": 1
-    },
-    {
-      "id": "VII.33",
-      "short_id": "VII.33",
-      "book": 7,
-      "number": 33,
-      "kind": "construction",
-      "title_cs": "K libovolnému počtu daných čísel nalézti nejmenší čísla z těch, která s nimi mají týž poměr.",
-      "title_en": "Given as many numbers as we please, to find the least of those which have the same ratio with them.",
-      "layer": 17,
-      "in_degree": 9,
-      "out_degree": 10
-    },
-    {
-      "id": "VIII.10",
-      "short_id": "VIII.10",
-      "book": 8,
-      "number": 10,
-      "kind": "theorem",
-      "title_cs": "Vloží-li se mezi jednotku a každé ze dvou čísel k spojitě úměrných čísel, pak mezi obě tato čísla lze rovněž vložit k spojitě úměrných čísel.",
-      "title_en": "If numbers fall between each of two numbers and an unit in continued proportion, however many numbers fall between each of them and an unit in continued proportion, so many also will fall in continued proportion between the numbers themselves.",
-      "layer": 17,
-      "in_degree": 5,
-      "out_degree": 0
-    },
-    {
-      "id": "VIII.12",
-      "short_id": "VIII.12",
-      "book": 8,
-      "number": 12,
-      "kind": "theorem",
-      "title_cs": "Mezi dvěma krychlovými čísly leží dvě střední úměrná čísla a krychle má ke krychli potrojný (třetí mocninný) poměr než strana ke straně.",
-      "title_en": "Between two cube numbers there are two mean proportional numbers, and the cube has to the cube the ratio triplicate of that which the side has to the side.",
-      "layer": 17,
-      "in_degree": 6,
-      "out_degree": 3
-    },
-    {
-      "id": "VIII.19",
-      "short_id": "VIII.19",
-      "book": 8,
-      "number": 19,
-      "kind": "theorem",
-      "title_cs": "Mezi dvěma podobnými prostorovými čísly leží dvě střední úměrná čísla a prostorové číslo má k prostorovému potrojný poměr než odpovídající strana ke straně.",
-      "title_en": "Between two similar solid numbers there fall two mean proportional numbers; and the solid number has to the similar solid number the ratio triplicate of that which the corresponding side has to the corresponding side.",
-      "layer": 17,
-      "in_degree": 8,
       "out_degree": 5
     },
     {
-      "id": "IX.18",
-      "short_id": "IX.18",
-      "book": 9,
-      "number": 18,
-      "kind": "construction",
-      "title_cs": "Pro dvě daná čísla A, B vyšetřiti, kdy k nim lze v přirozených číslech nalézti třetí úměrné číslo C (právě tehdy, když A | B²).",
-      "title_en": "Given two numbers, to investigate whether it is possible to find a third proportional to them.",
+      "id": "VII.25",
+      "short_id": "VII.25",
+      "book": 7,
+      "number": 25,
+      "kind": "theorem",
+      "title_cs": "Jsou-li dvě čísla nesoudělná, pak čtverec jednoho z nich je nesoudělný s druhým.",
+      "title_en": "If two numbers be prime to one another, the product of one of them into itself will be prime to the remaining one.",
       "layer": 17,
-      "in_degree": 2,
-      "out_degree": 0
+      "in_degree": 1,
+      "out_degree": 2
     },
     {
-      "id": "IX.19",
-      "short_id": "IX.19",
-      "book": 9,
-      "number": 19,
-      "kind": "construction",
-      "title_cs": "Pro tři daná čísla A, B, C vyšetřiti, kdy k nim lze v přirozených číslech nalézti čtvrté úměrné číslo D (právě tehdy, když A | B·C).",
-      "title_en": "Given three numbers, to investigate when it is possible to find a fourth proportional to them.",
+      "id": "VII.26",
+      "short_id": "VII.26",
+      "book": 7,
+      "number": 26,
+      "kind": "theorem",
+      "title_cs": "Jsou-li dvě čísla každé s každým nesoudělná se dvěma jinými čísly, pak i jejich součiny jsou navzájem nesoudělné.",
+      "title_en": "If two numbers be prime to two numbers, both to each, their products also will be prime to one another.",
       "layer": 17,
-      "in_degree": 5,
-      "out_degree": 0
+      "in_degree": 1,
+      "out_degree": 1
+    },
+    {
+      "id": "VII.34",
+      "short_id": "VII.34",
+      "book": 7,
+      "number": 34,
+      "kind": "construction",
+      "title_cs": "K dvěma daným číslům nalézti jejich nejmenší společný násobek (NSN).",
+      "title_en": "Given two numbers, to find the least number which they measure.",
+      "layer": 17,
+      "in_degree": 8,
+      "out_degree": 3
+    },
+    {
+      "id": "VIII.1",
+      "short_id": "VIII.1",
+      "book": 8,
+      "number": 1,
+      "kind": "theorem",
+      "title_cs": "Jsou-li čísla spojitě úměrná a jejich krajní členy jsou nesoudělné, pak tato čísla jsou nejmenší ze všech, která mají týž poměr.",
+      "title_en": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the numbers are the least of those which have the same ratio with them.",
+      "layer": 17,
+      "in_degree": 4,
+      "out_degree": 3
     },
     {
       "id": "XI.11",
@@ -3159,7 +3231,7 @@
       "title_en": "If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.",
       "layer": 18,
       "in_degree": 2,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "II.3",
@@ -3183,7 +3255,7 @@
       "title_en": "If a straight line be cut at random, the square on the whole is equal to the squares on the segments and twice the rectangle contained by the segments.",
       "layer": 18,
       "in_degree": 7,
-      "out_degree": 18
+      "out_degree": 19
     },
     {
       "id": "III.20",
@@ -3207,7 +3279,7 @@
       "title_en": "In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater and the less to the less.",
       "layer": 18,
       "in_degree": 4,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "IV.3",
@@ -3222,51 +3294,27 @@
       "out_degree": 4
     },
     {
-      "id": "VII.25",
-      "short_id": "VII.25",
+      "id": "VII.27",
+      "short_id": "VII.27",
       "book": 7,
-      "number": 25,
+      "number": 27,
       "kind": "theorem",
-      "title_cs": "Jsou-li dvě čísla nesoudělná, pak čtverec jednoho z nich je nesoudělný s druhým.",
-      "title_en": "If two numbers be prime to one another, the product of one of them into itself will be prime to the remaining one.",
+      "title_cs": "Jsou-li dvě čísla nesoudělná, pak i jejich libovolné mocniny (čtverce, krychle, …) jsou navzájem nesoudělné.",
+      "title_en": "If two numbers be prime to one another, and each by multiplying itself make a certain number, the products will be prime to one another; and, if the original numbers by multiplying the products make certain numbers, the latter will also be prime to one another (and this is always the case with the extremes).",
       "layer": 18,
-      "in_degree": 1,
+      "in_degree": 2,
       "out_degree": 2
     },
     {
-      "id": "VII.26",
-      "short_id": "VII.26",
+      "id": "VII.35",
+      "short_id": "VII.35",
       "book": 7,
-      "number": 26,
+      "number": 35,
       "kind": "theorem",
-      "title_cs": "Jsou-li dvě čísla každé s každým nesoudělná se dvěma jinými čísly, pak i jejich součiny jsou navzájem nesoudělné.",
-      "title_en": "If two numbers be prime to two numbers, both to each, their products also will be prime to one another.",
+      "title_cs": "Dělí-li dvě čísla nějaké číslo, pak toto číslo dělí i jejich nejmenší společný násobek.",
+      "title_en": "If two numbers measure any number, the least number measured by them will also measure the same.",
       "layer": 18,
       "in_degree": 1,
-      "out_degree": 1
-    },
-    {
-      "id": "VII.34",
-      "short_id": "VII.34",
-      "book": 7,
-      "number": 34,
-      "kind": "construction",
-      "title_cs": "K dvěma daným číslům nalézti jejich nejmenší společný násobek (NSN).",
-      "title_en": "Given two numbers, to find the least number which they measure.",
-      "layer": 18,
-      "in_degree": 8,
-      "out_degree": 3
-    },
-    {
-      "id": "VIII.1",
-      "short_id": "VIII.1",
-      "book": 8,
-      "number": 1,
-      "kind": "theorem",
-      "title_cs": "Jsou-li čísla spojitě úměrná a jejich krajní členy jsou nesoudělné, pak tato čísla jsou nejmenší ze všech, která mají týž poměr.",
-      "title_en": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the numbers are the least of those which have the same ratio with them.",
-      "layer": 18,
-      "in_degree": 4,
       "out_degree": 3
     },
     {
@@ -3279,7 +3327,7 @@
       "title_en": "To set up a straight line at right angles to a given plane from a given point in it.",
       "layer": 18,
       "in_degree": 3,
-      "out_degree": 2
+      "out_degree": 4
     },
     {
       "id": "XI.15",
@@ -3318,6 +3366,18 @@
       "out_degree": 3
     },
     {
+      "id": "XIII.7",
+      "short_id": "XIII.7",
+      "book": 13,
+      "number": 7,
+      "kind": "theorem",
+      "title_cs": "Jsou-li tři úhly rovnostranného pětiúhelníku sobě rovny, je pětiúhelník pravidelný (rovnoúhlý).",
+      "title_en": "If three angles of an equilateral pentagon, taken either in order or not in order, be equal, the pentagon will be equiangular.",
+      "layer": 18,
+      "in_degree": 5,
+      "out_degree": 1
+    },
+    {
       "id": "I.42",
       "short_id": "I.42",
       "book": 1,
@@ -3339,7 +3399,7 @@
       "title_en": "In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.",
       "layer": 19,
       "in_degree": 6,
-      "out_degree": 20
+      "out_degree": 24
     },
     {
       "id": "II.5",
@@ -3435,31 +3495,55 @@
       "title_en": "Triangles and parallelograms which are under the same height are to one another as their bases.",
       "layer": 19,
       "in_degree": 9,
-      "out_degree": 55
+      "out_degree": 58
     },
     {
-      "id": "VII.27",
-      "short_id": "VII.27",
+      "id": "VII.36",
+      "short_id": "VII.36",
       "book": 7,
-      "number": 27,
-      "kind": "theorem",
-      "title_cs": "Jsou-li dvě čísla nesoudělná, pak i jejich libovolné mocniny (čtverce, krychle, …) jsou navzájem nesoudělné.",
-      "title_en": "If two numbers be prime to one another, and each by multiplying itself make a certain number, the products will be prime to one another; and, if the original numbers by multiplying the products make certain numbers, the latter will also be prime to one another (and this is always the case with the extremes).",
+      "number": 36,
+      "kind": "construction",
+      "title_cs": "K třem daným číslům nalézti jejich nejmenší společný násobek.",
+      "title_en": "Given three numbers, to find the least number which they measure.",
       "layer": 19,
       "in_degree": 2,
       "out_degree": 2
     },
     {
-      "id": "VII.35",
-      "short_id": "VII.35",
-      "book": 7,
-      "number": 35,
-      "kind": "theorem",
-      "title_cs": "Dělí-li dvě čísla nějaké číslo, pak toto číslo dělí i jejich nejmenší společný násobek.",
-      "title_en": "If two numbers measure any number, the least number measured by them will also measure the same.",
+      "id": "VIII.2",
+      "short_id": "VIII.2",
+      "book": 8,
+      "number": 2,
+      "kind": "construction",
+      "title_cs": "Sestrojiti nejmenší posloupnost daného počtu spojitě úměrných čísel v zadaném poměru (aⁿ⁻¹, aⁿ⁻²b, …, bⁿ⁻¹).",
+      "title_en": "To find numbers in continued proportion, as many as may be prescribed, and the least that are in a given ratio.",
       "layer": 19,
-      "in_degree": 1,
-      "out_degree": 3
+      "in_degree": 6,
+      "out_degree": 8
+    },
+    {
+      "id": "VIII.4",
+      "short_id": "VIII.4",
+      "book": 8,
+      "number": 4,
+      "kind": "construction",
+      "title_cs": "K libovolnému počtu daných poměrů v základním tvaru nalézti nejmenší spojitě úměrná čísla v těchto daných poměrech.",
+      "title_en": "Given as many ratios as we please in least numbers, to find numbers in continued proportion which are the least in the given ratios.",
+      "layer": 19,
+      "in_degree": 8,
+      "out_degree": 2
+    },
+    {
+      "id": "IX.14",
+      "short_id": "IX.14",
+      "book": 9,
+      "number": 14,
+      "kind": "theorem",
+      "title_cs": "Základní věta aritmetiky (bezčtvercový případ): nejmenší číslo dělitelné danými prvočísly není dělitelné žádným jiným prvočíslem.",
+      "title_en": "If a number be the least that is measured by prime numbers, it will not be measured by any other prime number except those originally measuring it.",
+      "layer": 19,
+      "in_degree": 3,
+      "out_degree": 0
     },
     {
       "id": "XI.21",
@@ -3471,7 +3555,7 @@
       "title_en": "Any solid angle is contained by plane angles less than four right angles.",
       "layer": 19,
       "in_degree": 2,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "XI.26",
@@ -3591,7 +3675,7 @@
       "title_en": "In a circle equal straight lines are equally distant from the centre, and those which are equally distant from the centre are equal to one another.",
       "layer": 20,
       "in_degree": 7,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
       "id": "III.22",
@@ -3699,52 +3783,112 @@
       "title_en": "In equal circles angles have the same ratio as the circumferences on which they stand, whether they stand at the centres or at the circumferences.",
       "layer": 20,
       "in_degree": 6,
+      "out_degree": 3
+    },
+    {
+      "id": "VII.39",
+      "short_id": "VII.39",
+      "book": 7,
+      "number": 39,
+      "kind": "construction",
+      "title_cs": "Nalézti nejmenší číslo, které má dané díly (např. 1/D, 1/E, 1/F ⇒ NSN(D, E, F)).",
+      "title_en": "To find the number which is the least that will have given parts.",
+      "layer": 20,
+      "in_degree": 3,
       "out_degree": 0
     },
     {
-      "id": "VII.36",
-      "short_id": "VII.36",
-      "book": 7,
-      "number": 36,
-      "kind": "construction",
-      "title_cs": "K třem daným číslům nalézti jejich nejmenší společný násobek.",
-      "title_en": "Given three numbers, to find the least number which they measure.",
+      "id": "VIII.3",
+      "short_id": "VIII.3",
+      "book": 8,
+      "number": 3,
+      "kind": "theorem",
+      "title_cs": "Jsou-li spojitě úměrná čísla nejmenší ze všech v témže poměru, pak jejich krajní členy jsou nesoudělné.",
+      "title_en": "If as many numbers as we please in continued proportion be the least of those which have the same ratio with them, the extremes of them are prime to one another.",
       "layer": 20,
-      "in_degree": 2,
-      "out_degree": 2
+      "in_degree": 5,
+      "out_degree": 3
     },
     {
-      "id": "VIII.2",
-      "short_id": "VIII.2",
+      "id": "VIII.5",
+      "short_id": "VIII.5",
       "book": 8,
-      "number": 2,
-      "kind": "construction",
-      "title_cs": "Sestrojiti nejmenší posloupnost daného počtu spojitě úměrných čísel v zadaném poměru (aⁿ⁻¹, aⁿ⁻²b, …, bⁿ⁻¹).",
-      "title_en": "To find numbers in continued proportion, as many as may be prescribed, and the least that are in a given ratio.",
+      "number": 5,
+      "kind": "theorem",
+      "title_cs": "Rovinná čísla mají mezi sebou poměr složený z poměrů svých stran (A : B = (C : E) · (D : F)).",
+      "title_en": "Plane numbers have to one another the ratio compounded of the ratios of their sides.",
       "layer": 20,
       "in_degree": 6,
-      "out_degree": 8
+      "out_degree": 0
     },
     {
-      "id": "VIII.4",
-      "short_id": "VIII.4",
+      "id": "VIII.9",
+      "short_id": "VIII.9",
       "book": 8,
-      "number": 4,
-      "kind": "construction",
-      "title_cs": "K libovolnému počtu daných poměrů v základním tvaru nalézti nejmenší spojitě úměrná čísla v těchto daných poměrech.",
-      "title_en": "Given as many ratios as we please in least numbers, to find numbers in continued proportion which are the least in the given ratios.",
+      "number": 9,
+      "kind": "theorem",
+      "title_cs": "Vloží-li se mezi dvě nesoudělná čísla k spojitě úměrných čísel, pak mezi každé z nich a jednotku lze rovněž vložit k spojitě úměrných čísel.",
+      "title_en": "If two numbers be prime to one another, and numbers fall between them in continued proportion, then, however many numbers fall between them in continued proportion, so many will also fall between each of them and an unit in continued proportion.",
+      "layer": 20,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "VIII.20",
+      "short_id": "VIII.20",
+      "book": 8,
+      "number": 20,
+      "kind": "theorem",
+      "title_cs": "Leží-li mezi dvěma čísly jedno střední úměrné číslo, pak tato dvě čísla jsou podobná rovinná čísla (obrácená věta k VIII.18).",
+      "title_en": "If one mean proportional number fall between two numbers, the numbers will be similar plane numbers.",
       "layer": 20,
       "in_degree": 8,
+      "out_degree": 3
+    },
+    {
+      "id": "VIII.26",
+      "short_id": "VIII.26",
+      "book": 8,
+      "number": 26,
+      "kind": "theorem",
+      "title_cs": "Podobná rovinná čísla mají mezi sebou poměr dvou čtvercových čísel.",
+      "title_en": "Similar plane numbers have to one another the ratio which a square number has to a square number.",
+      "layer": 20,
+      "in_degree": 4,
       "out_degree": 2
     },
     {
-      "id": "IX.14",
-      "short_id": "IX.14",
-      "book": 9,
-      "number": 14,
+      "id": "VIII.27",
+      "short_id": "VIII.27",
+      "book": 8,
+      "number": 27,
       "kind": "theorem",
-      "title_cs": "Základní věta aritmetiky (bezčtvercový případ): nejmenší číslo dělitelné danými prvočísly není dělitelné žádným jiným prvočíslem.",
-      "title_en": "If a number be the least that is measured by prime numbers, it will not be measured by any other prime number except those originally measuring it.",
+      "title_cs": "Podobná prostorová čísla mají mezi sebou poměr dvou krychlových čísel.",
+      "title_en": "Similar solid numbers have to one another the ratio which a cube number has to a cube number.",
+      "layer": 20,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "IX.15",
+      "short_id": "IX.15",
+      "book": 9,
+      "number": 15,
+      "kind": "theorem",
+      "title_cs": "Jsou-li tři spojitě úměrná čísla nejmenší v témže poměru, pak součet kterýchkoli dvou z nich je nesoudělný se zbývajícím třetím.",
+      "title_en": "If three numbers in continued proportion be the least of those which have the same ratio with them, any two whatever added together will be prime to the remaining number.",
+      "layer": 20,
+      "in_degree": 7,
+      "out_degree": 0
+    },
+    {
+      "id": "IX.20",
+      "short_id": "IX.20",
+      "book": 9,
+      "number": 20,
+      "kind": "theorem",
+      "title_cs": "Prvočísel je více než jakékoliv dané konečné množství prvočísel (nekonečnost prvočísel).",
+      "title_en": "Prime numbers are more than any assigned multitude of prime numbers.",
       "layer": 20,
       "in_degree": 3,
       "out_degree": 0
@@ -3774,6 +3918,18 @@
       "out_degree": 2
     },
     {
+      "id": "XIII.2",
+      "short_id": "XIII.2",
+      "book": 13,
+      "number": 2,
+      "kind": "theorem",
+      "title_cs": "Obrácení XIII.1: rovná-li se čtverec úsečky pětinásobku čtverce její části, rozdělí dvojnásobek této části úsečku vnějším a středním poměrem.",
+      "title_en": "If the square on a straight line be five times the square on a segment of it, then, when the double of the said segment is cut in extreme and mean ratio, the greater segment is the remaining part of the original straight line.",
+      "layer": 20,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
       "id": "I.45",
       "short_id": "I.45",
       "book": 1,
@@ -3795,7 +3951,7 @@
       "title_en": "Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.",
       "layer": 21,
       "in_degree": 9,
-      "out_degree": 1
+      "out_degree": 4
     },
     {
       "id": "III.31",
@@ -3807,7 +3963,7 @@
       "title_en": "In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.",
       "layer": 21,
       "in_degree": 8,
-      "out_degree": 13
+      "out_degree": 17
     },
     {
       "id": "III.37",
@@ -3831,7 +3987,7 @@
       "title_en": "In a given circle to inscribe an equilateral and equiangular hexagon.",
       "layer": 21,
       "in_degree": 9,
-      "out_degree": 1
+      "out_degree": 6
     },
     {
       "id": "VI.3",
@@ -3843,7 +3999,7 @@
       "title_en": "If an angle of a triangle be bisected and the straight line cutting the angle cut the base also, the segments of the base will have the same ratio as the remaining sides of the triangle; and, if the segments of the base have the same ratio as the remaining sides of the triangle, the straight line joined from the vertex to the point of section will bisect the angle of the triangle.",
       "layer": 21,
       "in_degree": 7,
-      "out_degree": 1
+      "out_degree": 5
     },
     {
       "id": "VI.4",
@@ -3855,7 +4011,7 @@
       "title_en": "In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.",
       "layer": 21,
       "in_degree": 7,
-      "out_degree": 10
+      "out_degree": 15
     },
     {
       "id": "VI.9",
@@ -3918,112 +4074,52 @@
       "out_degree": 5
     },
     {
-      "id": "VII.39",
-      "short_id": "VII.39",
-      "book": 7,
-      "number": 39,
-      "kind": "construction",
-      "title_cs": "Nalézti nejmenší číslo, které má dané díly (např. 1/D, 1/E, 1/F ⇒ NSN(D, E, F)).",
-      "title_en": "To find the number which is the least that will have given parts.",
-      "layer": 21,
-      "in_degree": 3,
-      "out_degree": 0
-    },
-    {
-      "id": "VIII.3",
-      "short_id": "VIII.3",
+      "id": "VIII.6",
+      "short_id": "VIII.6",
       "book": 8,
-      "number": 3,
+      "number": 6,
       "kind": "theorem",
-      "title_cs": "Jsou-li spojitě úměrná čísla nejmenší ze všech v témže poměru, pak jejich krajní členy jsou nesoudělné.",
-      "title_en": "If as many numbers as we please in continued proportion be the least of those which have the same ratio with them, the extremes of them are prime to one another.",
+      "title_cs": "Nedělí-li v geometrické posloupnosti první člen druhý, pak žádný člen nedělí žádný jiný.",
+      "title_en": "If there be as many numbers as we please in continued proportion, and the first do not measure the second, neither will any other measure any other.",
       "layer": 21,
       "in_degree": 5,
-      "out_degree": 3
+      "out_degree": 1
     },
     {
-      "id": "VIII.5",
-      "short_id": "VIII.5",
+      "id": "VIII.8",
+      "short_id": "VIII.8",
       "book": 8,
-      "number": 5,
+      "number": 8,
       "kind": "theorem",
-      "title_cs": "Rovinná čísla mají mezi sebou poměr složený z poměrů svých stran (A : B = (C : E) · (D : F)).",
-      "title_en": "Plane numbers have to one another the ratio compounded of the ratios of their sides.",
-      "layer": 21,
-      "in_degree": 6,
-      "out_degree": 0
-    },
-    {
-      "id": "VIII.9",
-      "short_id": "VIII.9",
-      "book": 8,
-      "number": 9,
-      "kind": "theorem",
-      "title_cs": "Vloží-li se mezi dvě nesoudělná čísla k spojitě úměrných čísel, pak mezi každé z nich a jednotku lze rovněž vložit k spojitě úměrných čísel.",
-      "title_en": "If two numbers be prime to one another, and numbers fall between them in continued proportion, then, however many numbers fall between them in continued proportion, so many will also fall between each of them and an unit in continued proportion.",
-      "layer": 21,
-      "in_degree": 4,
-      "out_degree": 0
-    },
-    {
-      "id": "VIII.20",
-      "short_id": "VIII.20",
-      "book": 8,
-      "number": 20,
-      "kind": "theorem",
-      "title_cs": "Leží-li mezi dvěma čísly jedno střední úměrné číslo, pak tato dvě čísla jsou podobná rovinná čísla (obrácená věta k VIII.18).",
-      "title_en": "If one mean proportional number fall between two numbers, the numbers will be similar plane numbers.",
-      "layer": 21,
-      "in_degree": 8,
-      "out_degree": 3
-    },
-    {
-      "id": "VIII.26",
-      "short_id": "VIII.26",
-      "book": 8,
-      "number": 26,
-      "kind": "theorem",
-      "title_cs": "Podobná rovinná čísla mají mezi sebou poměr dvou čtvercových čísel.",
-      "title_en": "Similar plane numbers have to one another the ratio which a square number has to a square number.",
-      "layer": 21,
-      "in_degree": 4,
-      "out_degree": 2
-    },
-    {
-      "id": "VIII.27",
-      "short_id": "VIII.27",
-      "book": 8,
-      "number": 27,
-      "kind": "theorem",
-      "title_cs": "Podobná prostorová čísla mají mezi sebou poměr dvou krychlových čísel.",
-      "title_en": "Similar solid numbers have to one another the ratio which a cube number has to a cube number.",
-      "layer": 21,
-      "in_degree": 4,
-      "out_degree": 0
-    },
-    {
-      "id": "IX.15",
-      "short_id": "IX.15",
-      "book": 9,
-      "number": 15,
-      "kind": "theorem",
-      "title_cs": "Jsou-li tři spojitě úměrná čísla nejmenší v témže poměru, pak součet kterýchkoli dvou z nich je nesoudělný se zbývajícím třetím.",
-      "title_en": "If three numbers in continued proportion be the least of those which have the same ratio with them, any two whatever added together will be prime to the remaining number.",
+      "title_cs": "Vloží-li se mezi dvě čísla spojitě úměrná čísla, pak mezi každá jiná dvě čísla v témže poměru lze vložit stejný počet spojitě úměrných čísel.",
+      "title_en": "If between two numbers there fall numbers in continued proportion with them, then, however many numbers fall between them in continued proportion, so many will also fall in continued proportion between the numbers which have the same ratio with the original numbers.",
       "layer": 21,
       "in_degree": 7,
-      "out_degree": 0
+      "out_degree": 8
     },
     {
-      "id": "IX.20",
-      "short_id": "IX.20",
-      "book": 9,
-      "number": 20,
+      "id": "VIII.21",
+      "short_id": "VIII.21",
+      "book": 8,
+      "number": 21,
       "kind": "theorem",
-      "title_cs": "Prvočísel je více než jakékoliv dané konečné množství prvočísel (nekonečnost prvočísel).",
-      "title_en": "Prime numbers are more than any assigned multitude of prime numbers.",
+      "title_cs": "Leží-li mezi dvěma čísly dvě střední úměrná čísla, pak tato dvě čísla jsou podobná prostorová čísla (obrácená věta k VIII.19).",
+      "title_en": "If two mean proportional numbers fall between two numbers, the numbers are similar solid numbers.",
       "layer": 21,
-      "in_degree": 3,
-      "out_degree": 0
+      "in_degree": 10,
+      "out_degree": 1
+    },
+    {
+      "id": "VIII.22",
+      "short_id": "VIII.22",
+      "book": 8,
+      "number": 22,
+      "kind": "theorem",
+      "title_cs": "Jsou-li tři čísla spojitě úměrná a první je čtverec, pak i třetí je čtverec.",
+      "title_en": "If three numbers be in continued proportion, and the first be square, the third will also be square.",
+      "layer": 21,
+      "in_degree": 2,
+      "out_degree": 5
     },
     {
       "id": "XI.17",
@@ -4143,7 +4239,7 @@
       "title_en": "If in a right-angled triangle a perpendicular be drawn from the right angle to the base, the triangles adjoining the perpendicular are similar both to the whole and to one another.",
       "layer": 22,
       "in_degree": 5,
-      "out_degree": 4
+      "out_degree": 7
     },
     {
       "id": "VI.17",
@@ -4155,7 +4251,7 @@
       "title_en": "If three straight lines be proportional, the rectangle contained by the extremes is equal to the square on the mean; and, if the rectangle contained by the extremes be equal to the square on the mean, the three straight lines will be proportional.",
       "layer": 22,
       "in_degree": 1,
-      "out_degree": 13
+      "out_degree": 19
     },
     {
       "id": "VI.18",
@@ -4206,52 +4302,64 @@
       "out_degree": 2
     },
     {
-      "id": "VIII.6",
-      "short_id": "VIII.6",
+      "id": "VIII.7",
+      "short_id": "VIII.7",
       "book": 8,
-      "number": 6,
+      "number": 7,
       "kind": "theorem",
-      "title_cs": "Nedělí-li v geometrické posloupnosti první člen druhý, pak žádný člen nedělí žádný jiný.",
-      "title_en": "If there be as many numbers as we please in continued proportion, and the first do not measure the second, neither will any other measure any other.",
+      "title_cs": "Dělí-li v geometrické posloupnosti první člen poslední, pak dělí i druhý.",
+      "title_en": "If there be as many numbers as we please in continued proportion, and the first measure the last, it will measure the second also.",
       "layer": 22,
-      "in_degree": 5,
-      "out_degree": 1
+      "in_degree": 1,
+      "out_degree": 2
     },
     {
-      "id": "VIII.8",
-      "short_id": "VIII.8",
+      "id": "VIII.23",
+      "short_id": "VIII.23",
       "book": 8,
-      "number": 8,
+      "number": 23,
       "kind": "theorem",
-      "title_cs": "Vloží-li se mezi dvě čísla spojitě úměrná čísla, pak mezi každá jiná dvě čísla v témže poměru lze vložit stejný počet spojitě úměrných čísel.",
-      "title_en": "If between two numbers there fall numbers in continued proportion with them, then, however many numbers fall between them in continued proportion, so many will also fall in continued proportion between the numbers which have the same ratio with the original numbers.",
+      "title_cs": "Jsou-li čtyři čísla spojitě úměrná a první je krychle, pak i čtvrté je krychle.",
+      "title_en": "If four numbers be in continued proportion, and the first be cube, the fourth will also be cube.",
       "layer": 22,
-      "in_degree": 7,
+      "in_degree": 1,
       "out_degree": 8
     },
     {
-      "id": "VIII.21",
-      "short_id": "VIII.21",
+      "id": "VIII.24",
+      "short_id": "VIII.24",
       "book": 8,
-      "number": 21,
+      "number": 24,
       "kind": "theorem",
-      "title_cs": "Leží-li mezi dvěma čísly dvě střední úměrná čísla, pak tato dvě čísla jsou podobná prostorová čísla (obrácená věta k VIII.19).",
-      "title_en": "If two mean proportional numbers fall between two numbers, the numbers are similar solid numbers.",
+      "title_cs": "Mají-li dvě čísla poměr dvou čtverců a první je čtverec, pak i druhé je čtverec.",
+      "title_en": "If two numbers have to one another the ratio which a square number has to a square number, and the first be square, the second will also be square.",
       "layer": 22,
-      "in_degree": 10,
+      "in_degree": 4,
+      "out_degree": 0
+    },
+    {
+      "id": "IX.1",
+      "short_id": "IX.1",
+      "book": 9,
+      "number": 1,
+      "kind": "theorem",
+      "title_cs": "Násobí-li se dvě podobná rovinná čísla, je jejich součin čtvercovým číslem.",
+      "title_en": "If two similar plane numbers by multiplying one another make some number, the product will be square.",
+      "layer": 22,
+      "in_degree": 4,
       "out_degree": 1
     },
     {
-      "id": "VIII.22",
-      "short_id": "VIII.22",
-      "book": 8,
-      "number": 22,
+      "id": "IX.2",
+      "short_id": "IX.2",
+      "book": 9,
+      "number": 2,
       "kind": "theorem",
-      "title_cs": "Jsou-li tři čísla spojitě úměrná a první je čtverec, pak i třetí je čtverec.",
-      "title_en": "If three numbers be in continued proportion, and the first be square, the third will also be square.",
+      "title_cs": "Je-li součin dvou čísel čtvercovým číslem, jsou tato dvě čísla podobnými rovinnými čísly (obrácená věta k IX.1).",
+      "title_en": "If two numbers by multiplying one another make a square number, they are similar plane numbers.",
       "layer": 22,
-      "in_degree": 2,
-      "out_degree": 5
+      "in_degree": 5,
+      "out_degree": 0
     },
     {
       "id": "XI.27",
@@ -4290,6 +4398,54 @@
       "out_degree": 0
     },
     {
+      "id": "XIII.9",
+      "short_id": "XIII.9",
+      "book": 13,
+      "number": 9,
+      "kind": "theorem",
+      "title_cs": "Složí-li se strana pravidelného šestiúhelníku a desetiúhelníku vepsaných do téhož kruhu, je celek rozdělen zlatým řezem a větší částí je strana šestiúhelníku.",
+      "title_en": "If the side of the hexagon and that of the decagon inscribed in the same circle be added together, the whole straight line has been cut in extreme and mean ratio, and its greater segment is the side of the hexagon.",
+      "layer": 22,
+      "in_degree": 6,
+      "out_degree": 2
+    },
+    {
+      "id": "XIII.12",
+      "short_id": "XIII.12",
+      "book": 13,
+      "number": 12,
+      "kind": "theorem",
+      "title_cs": "Čtverec strany rovnostranného trojúhelníku vepsaného do kruhu se rovná trojnásobku čtverce poloměru kruhu (s₃² = 3R²).",
+      "title_en": "If an equilateral triangle be inscribed in a circle, the square on the side of the triangle is triple of the square on the radius of the circle.",
+      "layer": 22,
+      "in_degree": 4,
+      "out_degree": 1
+    },
+    {
+      "id": "XIII.14",
+      "short_id": "XIII.14",
+      "book": 13,
+      "number": 14,
+      "kind": "construction",
+      "title_cs": "Sestrojiti pravidelný osmistěn (oktaedr), opsati mu danou kouli a dokázati, že čtverec průměru koule je dvojnásobkem čtverce hrany (d² = 2 · a₈²).",
+      "title_en": "To construct an octahedron and comprehend it in a sphere, as in the preceding case; and to prove that the square on the diameter of the sphere is double of the square on the side of the octahedron.",
+      "layer": 22,
+      "in_degree": 7,
+      "out_degree": 1
+    },
+    {
+      "id": "XIII.15",
+      "short_id": "XIII.15",
+      "book": 13,
+      "number": 15,
+      "kind": "construction",
+      "title_cs": "Sestrojiti krychli (pravidelný šestistěn), opsati jí danou kouli a dokázati, že čtverec průměru koule je trojnásobkem čtverce hrany (d² = 3 · a₆²).",
+      "title_en": "To construct a cube and comprehend it in a sphere, like the pyramid; and to prove that the square on the diameter of the sphere is triple of the square on the side of the cube.",
+      "layer": 22,
+      "in_degree": 6,
+      "out_degree": 2
+    },
+    {
       "id": "III.33",
       "short_id": "III.33",
       "book": 3,
@@ -4323,7 +4479,7 @@
       "title_en": "In a given circle to inscribe a triangle equiangular with a given triangle.",
       "layer": 23,
       "in_degree": 6,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "IV.5",
@@ -4371,7 +4527,7 @@
       "title_en": "Similar polygons are divided into similar triangles, and into triangles equal in multitude and in the same ratio as the wholes, and the polygon has to the polygon a ratio duplicate of that which the corresponding side has to the corresponding side.",
       "layer": 23,
       "in_degree": 9,
-      "out_degree": 7
+      "out_degree": 8
     },
     {
       "id": "VI.26",
@@ -4395,67 +4551,67 @@
       "title_en": "If two triangles having two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining sides of the triangles will be in a straight line.",
       "layer": 23,
       "in_degree": 4,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
-      "id": "VIII.7",
-      "short_id": "VIII.7",
+      "id": "VIII.14",
+      "short_id": "VIII.14",
       "book": 8,
-      "number": 7,
+      "number": 14,
       "kind": "theorem",
-      "title_cs": "Dělí-li v geometrické posloupnosti první člen poslední, pak dělí i druhý.",
-      "title_en": "If there be as many numbers as we please in continued proportion, and the first measure the last, it will measure the second also.",
-      "layer": 23,
-      "in_degree": 1,
-      "out_degree": 2
-    },
-    {
-      "id": "VIII.23",
-      "short_id": "VIII.23",
-      "book": 8,
-      "number": 23,
-      "kind": "theorem",
-      "title_cs": "Jsou-li čtyři čísla spojitě úměrná a první je krychle, pak i čtvrté je krychle.",
-      "title_en": "If four numbers be in continued proportion, and the first be cube, the fourth will also be cube.",
-      "layer": 23,
-      "in_degree": 1,
-      "out_degree": 8
-    },
-    {
-      "id": "VIII.24",
-      "short_id": "VIII.24",
-      "book": 8,
-      "number": 24,
-      "kind": "theorem",
-      "title_cs": "Mají-li dvě čísla poměr dvou čtverců a první je čtverec, pak i druhé je čtverec.",
-      "title_en": "If two numbers have to one another the ratio which a square number has to a square number, and the first be square, the second will also be square.",
-      "layer": 23,
-      "in_degree": 4,
-      "out_degree": 0
-    },
-    {
-      "id": "IX.1",
-      "short_id": "IX.1",
-      "book": 9,
-      "number": 1,
-      "kind": "theorem",
-      "title_cs": "Násobí-li se dvě podobná rovinná čísla, je jejich součin čtvercovým číslem.",
-      "title_en": "If two similar plane numbers by multiplying one another make some number, the product will be square.",
+      "title_cs": "Dělí-li čtverec čtverec, pak i strana dělí stranu; a obráceně, dělí-li strana stranu, pak čtverec dělí čtverec (C² | D² ⇔ C | D).",
+      "title_en": "If a square measure a square, the side will also measure the side; and, if the side measure the side, the square will also measure the square.",
       "layer": 23,
       "in_degree": 4,
       "out_degree": 1
     },
     {
-      "id": "IX.2",
-      "short_id": "IX.2",
-      "book": 9,
-      "number": 2,
+      "id": "VIII.15",
+      "short_id": "VIII.15",
+      "book": 8,
+      "number": 15,
       "kind": "theorem",
-      "title_cs": "Je-li součin dvou čísel čtvercovým číslem, jsou tato dvě čísla podobnými rovinnými čísly (obrácená věta k IX.1).",
-      "title_en": "If two numbers by multiplying one another make a square number, they are similar plane numbers.",
+      "title_cs": "Dělí-li krychle krychli, pak i strana dělí stranu; a obráceně, dělí-li strana stranu, pak krychle dělí krychli (C³ | D³ ⇔ C | D).",
+      "title_en": "If a cube number measure a cube number, the side will also measure the side; and, if the side measure the side, the cube will also measure the cube.",
       "layer": 23,
       "in_degree": 5,
-      "out_degree": 0
+      "out_degree": 1
+    },
+    {
+      "id": "VIII.25",
+      "short_id": "VIII.25",
+      "book": 8,
+      "number": 25,
+      "kind": "theorem",
+      "title_cs": "Mají-li dvě čísla poměr dvou krychlí a první je krychle, pak i druhé je krychle.",
+      "title_en": "If two numbers have to one another the ratio which a cube number has to a cube number, and the first be cube, the second will also be cube.",
+      "layer": 23,
+      "in_degree": 4,
+      "out_degree": 2
+    },
+    {
+      "id": "IX.3",
+      "short_id": "IX.3",
+      "book": 9,
+      "number": 3,
+      "kind": "theorem",
+      "title_cs": "Násobí-li se krychlové číslo samo sebou, je výsledkem opět krychlové číslo ((C³)² = (C²)³).",
+      "title_en": "If a cube number by multiplying itself make some number, the product will be cube.",
+      "layer": 23,
+      "in_degree": 7,
+      "out_degree": 3
+    },
+    {
+      "id": "IX.8",
+      "short_id": "IX.8",
+      "book": 9,
+      "number": 8,
+      "kind": "theorem",
+      "title_cs": "V geometrické posloupnosti začínající jednotkou (1, A, B, C, D, E, …) je třetí člen čtverec (a každý druhý po něm), čtvrtý krychle (a každý třetí po něm) a sedmý současně čtverec i krychle.",
+      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, the third from the unit will be square, as will also those which successively leave out one; the fourth will be cube, as will also all those which leave out two; and the seventh will be at once cube and square, as will also those which leave out five.",
+      "layer": 23,
+      "in_degree": 8,
+      "out_degree": 4
     },
     {
       "id": "X.6",
@@ -4467,7 +4623,7 @@
       "title_en": "If two magnitudes have to one another the ratio which a number has to a number, the magnitudes will be commensurable.",
       "layer": 23,
       "in_degree": 7,
-      "out_degree": 30
+      "out_degree": 31
     },
     {
       "id": "XI.33",
@@ -4492,6 +4648,54 @@
       "layer": 23,
       "in_degree": 7,
       "out_degree": 1
+    },
+    {
+      "id": "XIII.1",
+      "short_id": "XIII.1",
+      "book": 13,
+      "number": 1,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena vnějším a středním poměrem (zlatý řez), rovná se čtverec větší části zvětšené o polovinu celé pětinásobku čtverce poloviny celé.",
+      "title_en": "If a straight line be cut in extreme and mean ratio, the square on the greater segment added to the half of the whole is five times the square on the half.",
+      "layer": 23,
+      "in_degree": 5,
+      "out_degree": 2
+    },
+    {
+      "id": "XIII.4",
+      "short_id": "XIII.4",
+      "book": 13,
+      "number": 4,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena zlatým řezem, rovná se součet čtverců celé úsečky a menší části trojnásobku čtverce větší části (a² + b² = 3x²).",
+      "title_en": "If a straight line be cut in extreme and mean ratio, the square on the whole and the square on the lesser segment together are triple of the square on the greater segment.",
+      "layer": 23,
+      "in_degree": 4,
+      "out_degree": 1
+    },
+    {
+      "id": "XIII.5",
+      "short_id": "XIII.5",
+      "book": 13,
+      "number": 5,
+      "kind": "theorem",
+      "title_cs": "Připojí-li se k úsečce rozdělené zlatým řezem úsečka rovná větší části, je celá nová úsečka rovněž rozdělena zlatým řezem.",
+      "title_en": "If a straight line be cut in extreme and mean ratio, and there be added to it a straight line equal to the greater segment, the whole straight line has been cut in extreme and mean ratio, and the original straight line is the greater segment.",
+      "layer": 23,
+      "in_degree": 6,
+      "out_degree": 1
+    },
+    {
+      "id": "XIII.10",
+      "short_id": "XIII.10",
+      "book": 13,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Čtverec strany pravidelného pětiúhelníku vepsaného do kruhu se rovná součtu čtverců stran šestiúhelníku a desetiúhelníku vepsaných do téhož kruhu (s₅² = s₆² + s₁₀²).",
+      "title_en": "If an equilateral pentagon be inscribed in a circle, the square on the side of the pentagon is equal to the squares on the side of the hexagon and on that of the decagon inscribed in the same circle.",
+      "layer": 23,
+      "in_degree": 11,
+      "out_degree": 2
     },
     {
       "id": "IV.4",
@@ -4578,64 +4782,64 @@
       "out_degree": 0
     },
     {
-      "id": "VIII.14",
-      "short_id": "VIII.14",
+      "id": "VIII.16",
+      "short_id": "VIII.16",
       "book": 8,
-      "number": 14,
+      "number": 16,
       "kind": "theorem",
-      "title_cs": "Dělí-li čtverec čtverec, pak i strana dělí stranu; a obráceně, dělí-li strana stranu, pak čtverec dělí čtverec (C² | D² ⇔ C | D).",
-      "title_en": "If a square measure a square, the side will also measure the side; and, if the side measure the side, the square will also measure the square.",
+      "title_cs": "Nedělí-li čtverec čtverec, ani strana nedělí stranu; a nedělí-li strana stranu, ani čtverec nedělí čtverec.",
+      "title_en": "If a square number do not measure a square number, neither will the side measure the side; and, if the side do not measure the side, neither will the square measure the square.",
       "layer": 24,
-      "in_degree": 4,
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "VIII.17",
+      "short_id": "VIII.17",
+      "book": 8,
+      "number": 17,
+      "kind": "theorem",
+      "title_cs": "Nedělí-li krychle krychli, ani strana nedělí stranu; a nedělí-li strana stranu, ani krychle nedělí krychli.",
+      "title_en": "If a cube number do not measure a cube number, neither will the side measure the side; and, if the side do not measure the side, neither will the cube measure the cube.",
+      "layer": 24,
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "IX.4",
+      "short_id": "IX.4",
+      "book": 9,
+      "number": 4,
+      "kind": "theorem",
+      "title_cs": "Součin dvou krychlových čísel je opět krychlovým číslem (A³ · B³ = (AB)³).",
+      "title_en": "If a cube number by multiplying a cube number make some number, the product will be cube.",
+      "layer": 24,
+      "in_degree": 6,
       "out_degree": 1
     },
     {
-      "id": "VIII.15",
-      "short_id": "VIII.15",
-      "book": 8,
-      "number": 15,
+      "id": "IX.5",
+      "short_id": "IX.5",
+      "book": 9,
+      "number": 5,
       "kind": "theorem",
-      "title_cs": "Dělí-li krychle krychli, pak i strana dělí stranu; a obráceně, dělí-li strana stranu, pak krychle dělí krychli (C³ | D³ ⇔ C | D).",
-      "title_en": "If a cube number measure a cube number, the side will also measure the side; and, if the side measure the side, the cube will also measure the cube.",
+      "title_cs": "Vznikne-li násobením krychlového čísla jiným číslem opět krychlové číslo, pak i toto druhé číslo je krychlí.",
+      "title_en": "If a cube number by multiplying any number make a cube number, the multiplied number will also be cube.",
       "layer": 24,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 1
     },
     {
-      "id": "VIII.25",
-      "short_id": "VIII.25",
-      "book": 8,
-      "number": 25,
-      "kind": "theorem",
-      "title_cs": "Mají-li dvě čísla poměr dvou krychlí a první je krychle, pak i druhé je krychle.",
-      "title_en": "If two numbers have to one another the ratio which a cube number has to a cube number, and the first be cube, the second will also be cube.",
-      "layer": 24,
-      "in_degree": 4,
-      "out_degree": 2
-    },
-    {
-      "id": "IX.3",
-      "short_id": "IX.3",
+      "id": "IX.12",
+      "short_id": "IX.12",
       "book": 9,
-      "number": 3,
+      "number": 12,
       "kind": "theorem",
-      "title_cs": "Násobí-li se krychlové číslo samo sebou, je výsledkem opět krychlové číslo ((C³)² = (C²)³).",
-      "title_en": "If a cube number by multiplying itself make some number, the product will be cube.",
-      "layer": 24,
-      "in_degree": 7,
-      "out_degree": 3
-    },
-    {
-      "id": "IX.8",
-      "short_id": "IX.8",
-      "book": 9,
-      "number": 8,
-      "kind": "theorem",
-      "title_cs": "V geometrické posloupnosti začínající jednotkou (1, A, B, C, D, E, …) je třetí člen čtverec (a každý druhý po něm), čtvrtý krychle (a každý třetí po něm) a sedmý současně čtverec i krychle.",
-      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, the third from the unit will be square, as will also those which successively leave out one; the fourth will be cube, as will also all those which leave out two; and the seventh will be at once cube and square, as will also those which leave out five.",
+      "title_cs": "Dělí-li prvočíslo poslední člen geometrické posloupnosti od jednotky (1, A, B, C, D), pak dělí i první člen A po jednotce (p | aⁿ ⇒ p | a).",
+      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, by however many prime numbers the last is measured, the next to the unit will also be measured by the same.",
       "layer": 24,
       "in_degree": 8,
-      "out_degree": 4
+      "out_degree": 1
     },
     {
       "id": "X.7",
@@ -4659,7 +4863,7 @@
       "title_en": "The squares on straight lines commensurable in length have to one another the ratio which a square number has to a square number; and squares which have to one another the ratio which a square number has to a square number will also have their sides commensurable in length. But the squares on straight lines incommensurable in length have not to one another the ratio which a square number has to a square number; and squares which have not to one another the ratio which a square number has to a square number will not have their sides commensurable in length either.",
       "layer": 24,
       "in_degree": 5,
-      "out_degree": 16
+      "out_degree": 18
     },
     {
       "id": "X.12",
@@ -4671,7 +4875,7 @@
       "title_en": "Magnitudes commensurable with the same magnitude are commensurable with one another also.",
       "layer": 24,
       "in_degree": 5,
-      "out_degree": 13
+      "out_degree": 14
     },
     {
       "id": "XI.37",
@@ -4710,6 +4914,18 @@
       "out_degree": 0
     },
     {
+      "id": "XIII.13",
+      "short_id": "XIII.13",
+      "book": 13,
+      "number": 13,
+      "kind": "construction",
+      "title_cs": "Sestrojiti pravidelný čtyřstěn (jehlan), opsati mu danou kouli a dokázati, že čtverec průměru koule je půldruhanásobkem čtverce hrany (d² = 3/2 · a₄²).",
+      "title_en": "To construct a pyramid, to comprehend it in a given sphere, and to prove that the square on the diameter of the sphere is one and a half times the square on the side of the pyramid.",
+      "layer": 24,
+      "in_degree": 16,
+      "out_degree": 1
+    },
+    {
       "id": "IV.7",
       "short_id": "IV.7",
       "book": 4,
@@ -4731,7 +4947,7 @@
       "title_en": "About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.",
       "layer": 25,
       "in_degree": 6,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "VI.28",
@@ -4758,64 +4974,28 @@
       "out_degree": 1
     },
     {
-      "id": "VIII.16",
-      "short_id": "VIII.16",
-      "book": 8,
-      "number": 16,
-      "kind": "theorem",
-      "title_cs": "Nedělí-li čtverec čtverec, ani strana nedělí stranu; a nedělí-li strana stranu, ani čtverec nedělí čtverec.",
-      "title_en": "If a square number do not measure a square number, neither will the side measure the side; and, if the side do not measure the side, neither will the square measure the square.",
-      "layer": 25,
-      "in_degree": 1,
-      "out_degree": 0
-    },
-    {
-      "id": "VIII.17",
-      "short_id": "VIII.17",
-      "book": 8,
-      "number": 17,
-      "kind": "theorem",
-      "title_cs": "Nedělí-li krychle krychli, ani strana nedělí stranu; a nedělí-li strana stranu, ani krychle nedělí krychli.",
-      "title_en": "If a cube number do not measure a cube number, neither will the side measure the side; and, if the side do not measure the side, neither will the cube measure the cube.",
-      "layer": 25,
-      "in_degree": 1,
-      "out_degree": 0
-    },
-    {
-      "id": "IX.4",
-      "short_id": "IX.4",
+      "id": "IX.6",
+      "short_id": "IX.6",
       "book": 9,
-      "number": 4,
+      "number": 6,
       "kind": "theorem",
-      "title_cs": "Součin dvou krychlových čísel je opět krychlovým číslem (A³ · B³ = (AB)³).",
-      "title_en": "If a cube number by multiplying a cube number make some number, the product will be cube.",
-      "layer": 25,
-      "in_degree": 6,
-      "out_degree": 1
-    },
-    {
-      "id": "IX.5",
-      "short_id": "IX.5",
-      "book": 9,
-      "number": 5,
-      "kind": "theorem",
-      "title_cs": "Vznikne-li násobením krychlového čísla jiným číslem opět krychlové číslo, pak i toto druhé číslo je krychlí.",
-      "title_en": "If a cube number by multiplying any number make a cube number, the multiplied number will also be cube.",
-      "layer": 25,
-      "in_degree": 6,
-      "out_degree": 1
-    },
-    {
-      "id": "IX.12",
-      "short_id": "IX.12",
-      "book": 9,
-      "number": 12,
-      "kind": "theorem",
-      "title_cs": "Dělí-li prvočíslo poslední člen geometrické posloupnosti od jednotky (1, A, B, C, D), pak dělí i první člen A po jednotce (p | aⁿ ⇒ p | a).",
-      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, by however many prime numbers the last is measured, the next to the unit will also be measured by the same.",
+      "title_cs": "Je-li druhá mocnina čísla krychlí, pak už samo toto číslo je krychlí (A² = krychle ⇒ A = krychle).",
+      "title_en": "If a number by multiplying itself make a cube number, it will itself also be cube.",
       "layer": 25,
       "in_degree": 8,
       "out_degree": 1
+    },
+    {
+      "id": "IX.9",
+      "short_id": "IX.9",
+      "book": 9,
+      "number": 9,
+      "kind": "theorem",
+      "title_cs": "Je-li v geometrické posloupnosti od jednotky první člen po jednotce čtverec (resp. krychle), pak všechny ostatní členy jsou čtverce (resp. krychle).",
+      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be square, all the rest will also be square. And, if the number after the unit be cube, all the rest will also be cube.",
+      "layer": 25,
+      "in_degree": 5,
+      "out_degree": 0
     },
     {
       "id": "X.11",
@@ -4923,30 +5103,18 @@
       "title_en": "To cut a given finite straight line in extreme and mean ratio.",
       "layer": 26,
       "in_degree": 5,
-      "out_degree": 0
-    },
-    {
-      "id": "IX.6",
-      "short_id": "IX.6",
-      "book": 9,
-      "number": 6,
-      "kind": "theorem",
-      "title_cs": "Je-li druhá mocnina čísla krychlí, pak už samo toto číslo je krychlí (A² = krychle ⇒ A = krychle).",
-      "title_en": "If a number by multiplying itself make a cube number, it will itself also be cube.",
-      "layer": 26,
-      "in_degree": 8,
       "out_degree": 1
     },
     {
-      "id": "IX.9",
-      "short_id": "IX.9",
+      "id": "IX.10",
+      "short_id": "IX.10",
       "book": 9,
-      "number": 9,
+      "number": 10,
       "kind": "theorem",
-      "title_cs": "Je-li v geometrické posloupnosti od jednotky první člen po jednotce čtverec (resp. krychle), pak všechny ostatní členy jsou čtverce (resp. krychle).",
-      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be square, all the rest will also be square. And, if the number after the unit be cube, all the rest will also be cube.",
+      "title_cs": "Není-li v geometrické posloupnosti od jednotky první člen po jednotce čtverec (resp. krychle), pak jedinými čtverci (resp. krychlemi) jsou ty určené větou IX.8.",
+      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be not square, neither will any other be square except the third from the unit and all those which leave out one. And, if the number after the unit be not cube, neither will any other be cube except the fourth from the unit and all those which leave out two.",
       "layer": 26,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 0
     },
     {
@@ -5022,6 +5190,18 @@
       "out_degree": 2
     },
     {
+      "id": "XIII.8",
+      "short_id": "XIII.8",
+      "book": 13,
+      "number": 8,
+      "kind": "theorem",
+      "title_cs": "Úhlopříčky pravidelného pětiúhelníku se navzájem protínají ve zlatém řezu a jejich větší části se rovnají straně pětiúhelníku.",
+      "title_en": "If in an equilateral and equiangular pentagon straight lines subtend two angles taken in order, they cut one another in extreme and mean ratio, and their greater segments are equal to the side of the pentagon.",
+      "layer": 26,
+      "in_degree": 10,
+      "out_degree": 1
+    },
+    {
       "id": "IV.10",
       "short_id": "IV.10",
       "book": 4,
@@ -5032,18 +5212,6 @@
       "layer": 27,
       "in_degree": 8,
       "out_degree": 1
-    },
-    {
-      "id": "IX.10",
-      "short_id": "IX.10",
-      "book": 9,
-      "number": 10,
-      "kind": "theorem",
-      "title_cs": "Není-li v geometrické posloupnosti od jednotky první člen po jednotce čtverec (resp. krychle), pak jedinými čtverci (resp. krychlemi) jsou ty určené větou IX.8.",
-      "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be not square, neither will any other be square except the third from the unit and all those which leave out one. And, if the number after the unit be not cube, neither will any other be cube except the fourth from the unit and all those which leave out two.",
-      "layer": 27,
-      "in_degree": 6,
-      "out_degree": 0
     },
     {
       "id": "X.13",
@@ -5092,6 +5260,18 @@
       "layer": 27,
       "in_degree": 3,
       "out_degree": 2
+    },
+    {
+      "id": "XIII.3",
+      "short_id": "XIII.3",
+      "book": 13,
+      "number": 3,
+      "kind": "theorem",
+      "title_cs": "Je-li úsečka rozdělena zlatým řezem, rovná se čtverec menší části zvětšené o polovinu větší části pětinásobku čtverce poloviny větší části.",
+      "title_en": "If a straight line be cut in extreme and mean ratio, the square on the lesser segment added to the half of the greater segment is five times the square on the half of the greater segment.",
+      "layer": 27,
+      "in_degree": 2,
+      "out_degree": 1
     },
     {
       "id": "IV.11",
@@ -5151,7 +5331,7 @@
       "title_en": "If from a rational straight line there be subtracted a rational straight line commensurable with the whole in square only, the remainder is irrational; and let it be called an apotome.",
       "layer": 28,
       "in_degree": 8,
-      "out_degree": 26
+      "out_degree": 28
     },
     {
       "id": "XII.8",
@@ -5439,7 +5619,7 @@
       "title_en": "The square on an apotome applied to a rational straight line produces as breadth a first apotome.",
       "layer": 29,
       "in_degree": 9,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "X.98",
@@ -5802,6 +5982,18 @@
       "out_degree": 0
     },
     {
+      "id": "XIII.6",
+      "short_id": "XIII.6",
+      "book": 13,
+      "number": 6,
+      "kind": "theorem",
+      "title_cs": "Je-li racionální úsečka rozdělena zlatým řezem, každá z obou jejích částí je iracionální úsečnice (apotoma).",
+      "title_en": "If a rational straight line be cut in extreme and mean ratio, each of the segments is the irrational straight line called apotome.",
+      "layer": 30,
+      "in_degree": 13,
+      "out_degree": 1
+    },
+    {
       "id": "IX.32",
       "short_id": "IX.32",
       "book": 9,
@@ -5895,7 +6087,7 @@
       "title_en": "If from a straight line there be subtracted a straight line which is incommensurable in square with the whole and which with the whole makes the squares on them added together rational, but the rectangle contained by them medial, the remainder is irrational; and let it be called minor.",
       "layer": 31,
       "in_degree": 3,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "X.111",
@@ -5932,6 +6124,18 @@
       "layer": 31,
       "in_degree": 6,
       "out_degree": 0
+    },
+    {
+      "id": "XIII.17",
+      "short_id": "XIII.17",
+      "book": 13,
+      "number": 17,
+      "kind": "construction",
+      "title_cs": "Sestrojiti pravidelný dvanáctistěn (dodekaedr), opsati mu danou kouli a dokázati, že jeho hrana je iracionální úsečnice (apotoma).",
+      "title_en": "To construct a dodecahedron and comprehend it in a sphere, like the aforesaid figures, and to prove that the side of the dodecahedron is the irrational straight line called apotome.",
+      "layer": 31,
+      "in_degree": 18,
+      "out_degree": 1
     },
     {
       "id": "X.40",
@@ -6075,7 +6279,7 @@
       "title_en": "If an area be contained by a rational straight line and a fourth apotome, the side of the area is minor.",
       "layer": 32,
       "in_degree": 10,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "X.99",
@@ -6306,6 +6510,18 @@
       "out_degree": 0
     },
     {
+      "id": "XIII.11",
+      "short_id": "XIII.11",
+      "book": 13,
+      "number": 11,
+      "kind": "theorem",
+      "title_cs": "Strana pravidelného pětiúhelníku vepsaného do kruhu o racionálním průměru je iracionální menší úsečka (minor, X.76).",
+      "title_en": "If in a circle which has its diameter rational an equilateral pentagon be inscribed, the side of the pentagon is the irrational straight line called minor.",
+      "layer": 33,
+      "in_degree": 17,
+      "out_degree": 1
+    },
+    {
       "id": "X.71",
       "short_id": "X.71",
       "book": 10,
@@ -6351,6 +6567,30 @@
       "title_en": "If from a medial area there be subtracted a medial area incommensurable with the whole, the two remaining irrational straight lines arise, either a second apotome of a medial straight line or a straight line which produces with a medial area a medial whole.",
       "layer": 34,
       "in_degree": 8,
+      "out_degree": 0
+    },
+    {
+      "id": "XIII.16",
+      "short_id": "XIII.16",
+      "book": 13,
+      "number": 16,
+      "kind": "construction",
+      "title_cs": "Sestrojiti pravidelný dvacetistěn (ikosaedr), opsati mu danou kouli a dokázati, že jeho hrana je iracionální menší úsečka (minor).",
+      "title_en": "To construct an icosahedron and comprehend it in a sphere, like the aforesaid figures; and to prove that the side of the icosahedron is the irrational straight line called minor.",
+      "layer": 34,
+      "in_degree": 15,
+      "out_degree": 1
+    },
+    {
+      "id": "XIII.18",
+      "short_id": "XIII.18",
+      "book": 13,
+      "number": 18,
+      "kind": "construction",
+      "title_cs": "Porovnati hrany všech pěti Platónských těles vepsaných do téže koule (v jediném půlkruhu) a dokázati, že kromě těchto pěti neexistuje žádný jiný pravidelný mnohostěn.",
+      "title_en": "To set out the sides of the five figures and to compare them with one another.",
+      "layer": 35,
+      "in_degree": 24,
       "out_degree": 0
     }
   ],
@@ -15490,6 +15730,698 @@
     {
       "from": "XII.2",
       "to": "XII.18"
+    },
+    {
+      "from": "Def.VI.3",
+      "to": "XIII.1"
+    },
+    {
+      "from": "III.1",
+      "to": "XIII.1"
+    },
+    {
+      "from": "VI.1",
+      "to": "XIII.1"
+    },
+    {
+      "from": "VI.17",
+      "to": "XIII.1"
+    },
+    {
+      "from": "VI.3",
+      "to": "XIII.1"
+    },
+    {
+      "from": "II.4",
+      "to": "XIII.2"
+    },
+    {
+      "from": "III.1",
+      "to": "XIII.2"
+    },
+    {
+      "from": "III.2",
+      "to": "XIII.2"
+    },
+    {
+      "from": "VI.1",
+      "to": "XIII.2"
+    },
+    {
+      "from": "III.3",
+      "to": "XIII.3"
+    },
+    {
+      "from": "VI.30",
+      "to": "XIII.3"
+    },
+    {
+      "from": "Def.VI.3",
+      "to": "XIII.4"
+    },
+    {
+      "from": "III.4",
+      "to": "XIII.4"
+    },
+    {
+      "from": "VI.17",
+      "to": "XIII.4"
+    },
+    {
+      "from": "VI.3",
+      "to": "XIII.4"
+    },
+    {
+      "from": "Def.VI.3",
+      "to": "XIII.5"
+    },
+    {
+      "from": "I.Def.3",
+      "to": "XIII.5"
+    },
+    {
+      "from": "III.5",
+      "to": "XIII.5"
+    },
+    {
+      "from": "V.14",
+      "to": "XIII.5"
+    },
+    {
+      "from": "VI.17",
+      "to": "XIII.5"
+    },
+    {
+      "from": "VI.3",
+      "to": "XIII.5"
+    },
+    {
+      "from": "Def.VI.3",
+      "to": "XIII.6"
+    },
+    {
+      "from": "Def.X.4",
+      "to": "XIII.6"
+    },
+    {
+      "from": "I.Def.3",
+      "to": "XIII.6"
+    },
+    {
+      "from": "III.1",
+      "to": "XIII.6"
+    },
+    {
+      "from": "III.6",
+      "to": "XIII.6"
+    },
+    {
+      "from": "VI.17",
+      "to": "XIII.6"
+    },
+    {
+      "from": "VI.3",
+      "to": "XIII.6"
+    },
+    {
+      "from": "X.4",
+      "to": "XIII.6"
+    },
+    {
+      "from": "X.6",
+      "to": "XIII.6"
+    },
+    {
+      "from": "X.73",
+      "to": "XIII.6"
+    },
+    {
+      "from": "X.9",
+      "to": "XIII.6"
+    },
+    {
+      "from": "X.97",
+      "to": "XIII.6"
+    },
+    {
+      "from": "XIII.1",
+      "to": "XIII.6"
+    },
+    {
+      "from": "I.4",
+      "to": "XIII.7"
+    },
+    {
+      "from": "I.5",
+      "to": "XIII.7"
+    },
+    {
+      "from": "I.6",
+      "to": "XIII.7"
+    },
+    {
+      "from": "I.8",
+      "to": "XIII.7"
+    },
+    {
+      "from": "III.7",
+      "to": "XIII.7"
+    },
+    {
+      "from": "I.32",
+      "to": "XIII.8"
+    },
+    {
+      "from": "I.4",
+      "to": "XIII.8"
+    },
+    {
+      "from": "I.5",
+      "to": "XIII.8"
+    },
+    {
+      "from": "I.6",
+      "to": "XIII.8"
+    },
+    {
+      "from": "III.28",
+      "to": "XIII.8"
+    },
+    {
+      "from": "III.8",
+      "to": "XIII.8"
+    },
+    {
+      "from": "IV.14",
+      "to": "XIII.8"
+    },
+    {
+      "from": "V.14",
+      "to": "XIII.8"
+    },
+    {
+      "from": "VI.33",
+      "to": "XIII.8"
+    },
+    {
+      "from": "VI.4",
+      "to": "XIII.8"
+    },
+    {
+      "from": "I.32",
+      "to": "XIII.9"
+    },
+    {
+      "from": "I.5",
+      "to": "XIII.9"
+    },
+    {
+      "from": "III.9",
+      "to": "XIII.9"
+    },
+    {
+      "from": "IV.15",
+      "to": "XIII.9"
+    },
+    {
+      "from": "VI.33",
+      "to": "XIII.9"
+    },
+    {
+      "from": "VI.4",
+      "to": "XIII.9"
+    },
+    {
+      "from": "I.26",
+      "to": "XIII.10"
+    },
+    {
+      "from": "I.32",
+      "to": "XIII.10"
+    },
+    {
+      "from": "I.4",
+      "to": "XIII.10"
+    },
+    {
+      "from": "I.5",
+      "to": "XIII.10"
+    },
+    {
+      "from": "II.2",
+      "to": "XIII.10"
+    },
+    {
+      "from": "III.10",
+      "to": "XIII.10"
+    },
+    {
+      "from": "III.26",
+      "to": "XIII.10"
+    },
+    {
+      "from": "IV.15",
+      "to": "XIII.10"
+    },
+    {
+      "from": "VI.17",
+      "to": "XIII.10"
+    },
+    {
+      "from": "VI.33",
+      "to": "XIII.10"
+    },
+    {
+      "from": "VI.4",
+      "to": "XIII.10"
+    },
+    {
+      "from": "Def.V.16",
+      "to": "XIII.11"
+    },
+    {
+      "from": "I.32",
+      "to": "XIII.11"
+    },
+    {
+      "from": "III.1",
+      "to": "XIII.11"
+    },
+    {
+      "from": "III.11",
+      "to": "XIII.11"
+    },
+    {
+      "from": "III.4",
+      "to": "XIII.11"
+    },
+    {
+      "from": "III.8",
+      "to": "XIII.11"
+    },
+    {
+      "from": "V.16",
+      "to": "XIII.11"
+    },
+    {
+      "from": "V.18",
+      "to": "XIII.11"
+    },
+    {
+      "from": "V.19",
+      "to": "XIII.11"
+    },
+    {
+      "from": "X.12",
+      "to": "XIII.11"
+    },
+    {
+      "from": "X.15",
+      "to": "XIII.11"
+    },
+    {
+      "from": "X.73",
+      "to": "XIII.11"
+    },
+    {
+      "from": "X.76",
+      "to": "XIII.11"
+    },
+    {
+      "from": "X.9",
+      "to": "XIII.11"
+    },
+    {
+      "from": "X.94",
+      "to": "XIII.11"
+    },
+    {
+      "from": "XIII.1",
+      "to": "XIII.11"
+    },
+    {
+      "from": "XIII.8",
+      "to": "XIII.11"
+    },
+    {
+      "from": "I.47",
+      "to": "XIII.12"
+    },
+    {
+      "from": "III.12",
+      "to": "XIII.12"
+    },
+    {
+      "from": "III.31",
+      "to": "XIII.12"
+    },
+    {
+      "from": "IV.15",
+      "to": "XIII.12"
+    },
+    {
+      "from": "Def.V.9",
+      "to": "XIII.13"
+    },
+    {
+      "from": "Def.XI.3",
+      "to": "XIII.13"
+    },
+    {
+      "from": "I.4",
+      "to": "XIII.13"
+    },
+    {
+      "from": "III.1",
+      "to": "XIII.13"
+    },
+    {
+      "from": "III.12",
+      "to": "XIII.13"
+    },
+    {
+      "from": "III.13",
+      "to": "XIII.13"
+    },
+    {
+      "from": "III.31",
+      "to": "XIII.13"
+    },
+    {
+      "from": "IV.2",
+      "to": "XIII.13"
+    },
+    {
+      "from": "V.9",
+      "to": "XIII.13"
+    },
+    {
+      "from": "VI.1",
+      "to": "XIII.13"
+    },
+    {
+      "from": "VI.17",
+      "to": "XIII.13"
+    },
+    {
+      "from": "VI.4",
+      "to": "XIII.13"
+    },
+    {
+      "from": "VI.8",
+      "to": "XIII.13"
+    },
+    {
+      "from": "XI.12",
+      "to": "XIII.13"
+    },
+    {
+      "from": "XI.3",
+      "to": "XIII.13"
+    },
+    {
+      "from": "XIII.12",
+      "to": "XIII.13"
+    },
+    {
+      "from": "Def.V.9",
+      "to": "XIII.14"
+    },
+    {
+      "from": "I.4",
+      "to": "XIII.14"
+    },
+    {
+      "from": "I.47",
+      "to": "XIII.14"
+    },
+    {
+      "from": "III.14",
+      "to": "XIII.14"
+    },
+    {
+      "from": "III.31",
+      "to": "XIII.14"
+    },
+    {
+      "from": "V.9",
+      "to": "XIII.14"
+    },
+    {
+      "from": "XI.12",
+      "to": "XIII.14"
+    },
+    {
+      "from": "Def.V.9",
+      "to": "XIII.15"
+    },
+    {
+      "from": "Def.XI.3",
+      "to": "XIII.15"
+    },
+    {
+      "from": "I.47",
+      "to": "XIII.15"
+    },
+    {
+      "from": "III.15",
+      "to": "XIII.15"
+    },
+    {
+      "from": "V.9",
+      "to": "XIII.15"
+    },
+    {
+      "from": "XI.3",
+      "to": "XIII.15"
+    },
+    {
+      "from": "Def.V.9",
+      "to": "XIII.16"
+    },
+    {
+      "from": "I.33",
+      "to": "XIII.16"
+    },
+    {
+      "from": "III.10",
+      "to": "XIII.16"
+    },
+    {
+      "from": "III.16",
+      "to": "XIII.16"
+    },
+    {
+      "from": "III.3",
+      "to": "XIII.16"
+    },
+    {
+      "from": "III.31",
+      "to": "XIII.16"
+    },
+    {
+      "from": "III.9",
+      "to": "XIII.16"
+    },
+    {
+      "from": "IV.15",
+      "to": "XIII.16"
+    },
+    {
+      "from": "V.9",
+      "to": "XIII.16"
+    },
+    {
+      "from": "VI.8",
+      "to": "XIII.16"
+    },
+    {
+      "from": "XI.6",
+      "to": "XIII.16"
+    },
+    {
+      "from": "XIII.10",
+      "to": "XIII.16"
+    },
+    {
+      "from": "XIII.11",
+      "to": "XIII.16"
+    },
+    {
+      "from": "XIII.3",
+      "to": "XIII.16"
+    },
+    {
+      "from": "XIII.9",
+      "to": "XIII.16"
+    },
+    {
+      "from": "I.47",
+      "to": "XIII.17"
+    },
+    {
+      "from": "I.8",
+      "to": "XIII.17"
+    },
+    {
+      "from": "III.15",
+      "to": "XIII.17"
+    },
+    {
+      "from": "III.17",
+      "to": "XIII.17"
+    },
+    {
+      "from": "III.4",
+      "to": "XIII.17"
+    },
+    {
+      "from": "III.5",
+      "to": "XIII.17"
+    },
+    {
+      "from": "III.6",
+      "to": "XIII.17"
+    },
+    {
+      "from": "III.7",
+      "to": "XIII.17"
+    },
+    {
+      "from": "V.15",
+      "to": "XIII.17"
+    },
+    {
+      "from": "VI.32",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XI.1",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XI.38",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XI.6",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XIII.15",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XIII.4",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XIII.5",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XIII.6",
+      "to": "XIII.17"
+    },
+    {
+      "from": "XIII.7",
+      "to": "XIII.17"
+    },
+    {
+      "from": "Def.V.9",
+      "to": "XIII.18"
+    },
+    {
+      "from": "I.Def.11",
+      "to": "XIII.18"
+    },
+    {
+      "from": "I.Def.9",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.10",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.13",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.14",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.15",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.16",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.17",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.18",
+      "to": "XIII.18"
+    },
+    {
+      "from": "III.9",
+      "to": "XIII.18"
+    },
+    {
+      "from": "IV.15",
+      "to": "XIII.18"
+    },
+    {
+      "from": "V.9",
+      "to": "XIII.18"
+    },
+    {
+      "from": "VI.20",
+      "to": "XIII.18"
+    },
+    {
+      "from": "VI.4",
+      "to": "XIII.18"
+    },
+    {
+      "from": "VI.8",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XI.21",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XIII.10",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XIII.13",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XIII.14",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XIII.15",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XIII.16",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XIII.17",
+      "to": "XIII.18"
+    },
+    {
+      "from": "XIII.9",
+      "to": "XIII.18"
     }
   ]
 }

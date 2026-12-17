@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII (I–XVIII)', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII (I–XVIII)', 'XIII (I–XVIII)'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -133,6 +133,13 @@
           { id: 'pyramids', label: 'XII.3–9 · Jehlany (⅓ hranolu & podobnost)', min: 3, max: 9 },
           { id: 'cones', label: 'XII.10–15 · Kužele & válce (⅓ objemu & d³)', min: 10, max: 15 },
           { id: 'spheres', label: 'XII.16–18 · Koule (kubický zákon d³)', min: 16, max: 18 }
+        ],
+        13: [
+          { id: 'all', label: 'Všechny (XIII.1–18)', min: 1, max: 18 },
+          { id: 'gold', label: 'XIII.1–6 · Zlatý řez & úsečnice', min: 1, max: 6 },
+          { id: 'pent', label: 'XIII.7–12 · 5-, 6- & 10-úhelník (s₅²=s₆²+s₁₀²)', min: 7, max: 12 },
+          { id: 'platonic', label: 'XIII.13–17 · Pět Platónských těles v kouli', min: 13, max: 17 },
+          { id: 'classif', label: 'XIII.18 · Srovnání 5 hran & úplná klasifikace', min: 18, max: 18 }
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
@@ -211,7 +218,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII (I–XVIII)', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII (I–XVIII)', 'XIII (I–XVIII)'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -331,6 +338,13 @@
           { id: 'pyramids', label: 'XII.3–9 · Pyramids (⅓ Prism & Similarity)', min: 3, max: 9 },
           { id: 'cones', label: 'XII.10–15 · Cones & Cylinders (⅓ Volume & d³)', min: 10, max: 15 },
           { id: 'spheres', label: 'XII.16–18 · Spheres (Cubic Law d³)', min: 16, max: 18 }
+        ],
+        13: [
+          { id: 'all', label: 'All (XIII.1–18)', min: 1, max: 18 },
+          { id: 'gold', label: 'XIII.1–6 · Golden Ratio & Apotomes', min: 1, max: 6 },
+          { id: 'pent', label: 'XIII.7–12 · 5-, 6- & 10-gon (s₅²=s₆²+s₁₀²)', min: 7, max: 12 },
+          { id: 'platonic', label: 'XIII.13–17 · Five Platonic Solids in a Sphere', min: 13, max: 17 },
+          { id: 'classif', label: 'XIII.18 · Comparison of 5 Edges & Classification', min: 18, max: 18 }
         ]
       },
       dragHint: 'Blue points are draggable',

@@ -1050,6 +1050,34 @@
     builtFrom: ['pyramidVol', 'circleExhaust'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="10" cy="10" rx="7.5" ry="2.6" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 1.5"/></svg>'
   });
+  registerTool('goldenIdent', {
+    tier: 3, ref: 'XIII.1',
+    nameCs: 'Identity zlatého řezu (φ)', nameEn: 'Golden ratio identities (φ)',
+    descCs: 'Kvadratické identity dělení vnějším a středním poměrem a souvislost s úsečnicí (XIII.1–6)', descEn: 'Quadratic identities of extreme & mean ratio and connection to apotomes (XIII.1–6)',
+    builtFrom: ['goldenCut', 'apotome'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="2"/><line x1="11.9" y1="6" x2="11.9" y2="14" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('pentHexDec', {
+    tier: 3, ref: 'XIII.10',
+    nameCs: 'Pětiúhelník, šestiúhelník & desetiúhelník', nameEn: 'Pentagon, hexagon & decagon',
+    descCs: 'Pravidelný 5-, 6- a 10-úhelník v kruhu a Pythagorův vztah s₅² = s₆² + s₁₀² (XIII.7–12)', descEn: 'Regular 5-, 6-, 10-gon in a circle & Pythagorean relation s₅² = s₆² + s₁₀² (XIII.7–12)',
+    builtFrom: ['pentagon', 'goldenIdent'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2.5 17,7.6 14.3,16 5.7,16 3,7.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('platonicSolid', {
+    tier: 3, ref: 'XIII.13',
+    nameCs: 'Platónské těleso vepsané do koule', nameEn: 'Platonic solid inscribed in a sphere',
+    descCs: 'Konstrukce čtyřstěnu, osmistěnu, krychle, dvacetistěnu a dvanáctistěnu v kouli (XIII.13–17)', descEn: 'Construction of tetrahedron, octahedron, cube, icosahedron & dodecahedron in a sphere (XIII.13–17)',
+    builtFrom: ['pentHexDec', 'solidAngle'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2.5 3.5,10 10,17.5 16.5,10" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="3.5" y1="10" x2="16.5" y2="10" stroke="currentColor" stroke-width="1.1"/></svg>'
+  });
+  registerTool('fiveSolids', {
+    tier: 3, ref: 'XIII.18',
+    nameCs: 'Srovnání 5 Platónských hran (úplná klasifikace)', nameEn: 'Comparison of 5 Platonic edges (classification)',
+    descCs: 'Srovnání všech 5 hran v jediném půlkruhu a důkaz, že existuje právě 5 pravidelných mnohostěnů (XIII.18)', descEn: 'Comparison of all 5 edges in one semicircle & proof that only 5 regular polyhedra exist (XIII.18)',
+    builtFrom: ['platonicSolid', 'solidAngle'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M2,15 A8,8 0 0,1 18,15 Z" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="2" y1="15" x2="12" y2="7.3" stroke="currentColor" stroke-width="1.3"/><line x1="2" y1="15" x2="15" y2="9" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -1132,6 +1160,10 @@
   for (let _x = 3; _x <= 9; _x++) REF_TO_TOOL[`XII.${_x}`] = 'pyramidVol';
   for (let _x = 10; _x <= 15; _x++) REF_TO_TOOL[`XII.${_x}`] = 'coneCylinder';
   for (let _x = 16; _x <= 18; _x++) REF_TO_TOOL[`XII.${_x}`] = 'sphereVol';
+  for (let _x = 1; _x <= 6; _x++) REF_TO_TOOL[`XIII.${_x}`] = 'goldenIdent';
+  for (let _x = 7; _x <= 12; _x++) REF_TO_TOOL[`XIII.${_x}`] = 'pentHexDec';
+  for (let _x = 13; _x <= 17; _x++) REF_TO_TOOL[`XIII.${_x}`] = 'platonicSolid';
+  REF_TO_TOOL['XIII.18'] = 'fiveSolids';
 
   function inferStepTools(prop, scene, curStep) {
     const found = [];
