@@ -3299,7 +3299,7 @@
           "grc": "τὸ Δ ἄρα τὰ ΑΒ, ΒΓ μετρήσει· σύμμετρα ἄρα ἐστὶ τὰ ΑΒ, ΒΓ.",
           "grc_lat": "to D ara ta AB, BG metrēsei; symmetra ara esti ta AB, BG.",
           "en": "Since then D measures CA, AB, it will also measure the remainder BC.",
-          "cs": "Jest pak měrou i veličiny AB; tedy D jest měrou veličin AB, BC; pročež AB, BC jsou souměřitelné. Když se tedy sečtou dvě veličiny atd.",
+          "cs": "Jest pak měrou i veličiny AB; tedy D jest měrou veličin AB, BC; pročež AB, BC jsou souměřitelné.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -3319,7 +3319,7 @@
           "grc": "ἐὰν ἄρα δύο μεγέθη, καὶ τὰ ἑξῆς.",
           "grc_lat": "ean ara dyo megethē, kai ta hexēs.",
           "en": "But it measures AB also; therefore D will measure AB, BC; therefore AB, BC are commensurable. [X. Def. 1] Therefore etc.",
-          "cs": "Což právě bylo dokázati.",
+          "cs": "Když se tedy sečtou dvě veličiny atd.",
           "cs_mod": "Tím je věta X.15 dokázána (podle Def.X.1): jsou-li dvě souměřitelné veličiny sečteny, je jejich součet souměřitelný s každou z nich (a obráceně).",
           "geom_step": 4
         }
@@ -4921,7 +4921,7 @@
           "grc": "ἡ τῇ μέσῃ σύμμετρος μέση ἐστίν.",
           "grc_lat": "hē tēi mesēi symmetros mesē estin.",
           "en": "A straight line commensurable with a medial straight line is medial.",
-          "cs": "XXII. Přímka se střední souměřitelná je střední.",
+          "cs": "Přímka se střední souměřitelná je střední.",
           "cs_mod": "Úsečka souměřitelná se střední úsečkou je sama střední úsečkou."
         },
         {
@@ -7073,7 +7073,7 @@
           "grc": "σύμμετρος ἄρα καὶ ἡ Γ τῇ Δ δυνάμει μόνον. καί ἐστι μέση ἡ Γ·",
           "grc_lat": "symmetros ara kai hē G tēi D dynamei monon. kai esti mesē hē G;",
           "en": "therefore C is also commensurable with D in square only. [X. 11] And C is medial; therefore D is also medial. [X. 23, addition]",
-          "cs": "xiv.) Jsou tedy nalezeny dvě přímky střední, jen ve „dvojmoci souměřitelné, C, D, jež objímají útvar změrný, a rozdíl čtverců z přímek Ca D je čtverec přímky s C souměřitelné dle délky. Podobně ovšem dokážeme také, že rozdíl je čtverec přímky nesouměřitelné, když A*?> B? o čtverec přímky s A nesouměřitelné (viz X. xxx.).",
+          "cs": "xiv.) Jsou tedy nalezeny dvě přímky střední, jen ve „dvojmoci souměřitelné, C, D, jež objímají útvar změrný, a rozdíl čtverců z přímek Ca D je čtverec přímky s C souměřitelné dle délky. Podobně ovšem dokážeme také, že rozdíl je čtverec přímky nesouměřitelné, když A*?> B? o čtverec přímky s A nesouměřitelné (viz X.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -13666,7 +13666,7 @@
           "grc": "ἐὰν χωρίον περιέχηται ὑπὸ ῥητῆς καὶ τῆς ἐκ δύο ὀνομάτων ἕκτης, ἡ τὸ χωρίον δυναμένη ἄλογός ἐστιν ἡ καλουμένη δύο μέσα δυναμένη.",
           "grc_lat": "ean chōrion periechētai hypo rhētēs kai tēs ek dyo onomatōn hektēs, hē to chōrion dynamenē alogos estin hē kaloumenē dyo mesa dynamenē.",
           "en": "If an area be contained by a rational straight line and the sixth binomial, the side of the area is the irrational straight line called the side of the sum of two medial areas.",
-          "cs": "Když útvar objímají přímka změrná a dvoučástnice šestá, strana čtverce s útvarem stejného jest nezměrná řečená základnice dvou útvarů středních. Nuže objímejtež útvar 4BCD přímka změrná AB a dvoučástnice šestá AD rozdělena jsouc ve své části v E, tak aby části větší bylo AE; pravím, že strana čtverce s AC stejného jest základnice dvou útvarů středních. Upravme totéž jako v důkazech předešlých. Patrno zajisté, že strana čtverce s AC stejného jest MO a že MN je s NO ve dvojmoci ne1909 souměřitelná. A ježto EW4 jes AZ dle délkyne- 4 GE PF p souměřitelná, tedy EA, AB jsou změrné, jen ve dvojmoci souměřitelné ; pročež AK, t. j. MN* 4 NO\", je střední (X. xxi.). Dále, ježto ED je s AB dle délky nesouměřitelná, ne- 7; HK L C souměřitelná tedy je též šE s EK; pročež R 0 FE, EK jsou změrné, jen ve dvojmoci souměřitelné; tedy EL, t. j. MR, t. j. MN>x NO, M o je střední. A ježto AE je s EF nesouměřitelná, též AK je s EL nesouměřitelné. Avšak AK= MN* 4- NO* a EL — MN X NO, tedy m MN*4+ NO? je s MN × NO nesouměřitelné. P A to i ono je střední, a MN, MNO jsou ve dvojmoci nesouměřitelné. Tedy MO je základnice dvou útvarů středních (X. xli.), a MO × — AC; což právě bylo dokázati.*4) Čtverec přímky dvoučástné přistavený„) ke změrné šířkou činí dvoučástnici první.",
+          "cs": "Když útvar objímají přímka změrná a dvoučástnice šestá, strana čtverce s útvarem stejného jest nezměrná řečená základnice dvou útvarů středních.",
           "cs_mod": "Strana čtverce rovného obdélníku z racionální úsečky a šesté dvojčlenky je strana součtu dvou středních ploch."
         },
         {
@@ -13686,7 +13686,7 @@
           "grc": "χωρίον γὰρ τὸ ΑΒΓΔ περιεχέσθω ὑπὸ ῥητῆς τῆς ΑΒ καὶ τῆς ἐκ δύο ὀνομάτων ἕκτης τῆς ΑΔ διῃρημένης εἰς τὰ ὀνόματα κατὰ τὸ Ε, ὥστε τὸ μεῖζον ὄνομα εἶναι τὸ ΑΕ· λέγω, ὅτι ἡ τὸ ΑΓ δυναμένη ἡ δύο μέσα δυναμένη ἐστίν. Κατεσκευάσθω γὰρ τὰ αὐτὰ τοῖς προδεδειγμένοις. φανερὸν δή, ὅτι ἡ τὸ ΑΓ δυναμένη ἐστὶν ἡ ΜΞ, καὶ ὅτι ἀσύμμετρός ἐστι ἡ ΜΝ τῇ ΝΞ δυνάμει. καὶ ἐπεὶ ἀσύμμετρός ἐστιν ἡ ΕΑ τῇ ΑΒ μήκει, αἱ ΕΑ, ΑΒ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· μέσον ἄρα ἐστὶ τὸ ΑΚ, τουτέστι τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΜΝ, ΝΞ. πάλιν, ἐπεὶ ἀσύμμετρός ἐστιν ἡ ΕΔ τῇ ΑΒ μήκει, ἀσύμμετρος ἄρα ἐστὶ καὶ ἡ ΖΕ τῇ ΕΚ· αἱ ΖΕ, ΕΚ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· μέσον ἄρα ἐστὶ τὸ ΕΛ, τουτέστι τὸ ΜΡ, τουτέστι τὸ ὑπὸ τῶν ΜΝΞ. καὶ ἐπεὶ ἀσύμμετρος ἡ ΑΕ τῇ ΕΖ, καὶ τὸ ΑΚ τῷ ΕΛ ἀσύμμετρόν ἐστιν. ἀλλὰ τὸ μὲν ΑΚ ἐστι τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΜΝ, ΝΞ, τὸ δὲ ΕΛ ἐστι τὸ ὑπὸ τῶν ΜΝΞ· ἀσύμμετρον ἄρα ἐστὶ τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΜΝΞ τῷ ὑπὸ τῶν ΜΝΞ. καί ἐστι μέσον ἑκάτερον αὐτῶν, καὶ αἱ ΜΝ, ΝΞ δυνάμει εἰσὶν ἀσύμμετροι.",
           "grc_lat": "chōrion gar to ABGD periechesthō hypo rhētēs tēs AB kai tēs ek dyo onomatōn hektēs tēs AD diēirēmenēs eis ta onomata kata to E, hōste to meizon onoma einai to AE; legō, hoti hē to AG dynamenē hē dyo mesa dynamenē estin. Kateskeuasthō gar ta auta tois prodedeigmenois. phaneron dē, hoti hē to AG dynamenē estin hē MX, kai hoti asymmetros esti hē MN tēi NX dynamei. kai epei asymmetros estin hē EA tēi AB mēkei, hai EA, AB ara rhētai eisi dynamei monon symmetroi; meson ara esti to AK, toutesti to synkeimenon ek tōn apo tōn MN, NX. palin, epei asymmetros estin hē ED tēi AB mēkei, asymmetros ara esti kai hē ZE tēi EK; hai ZE, EK ara rhētai eisi dynamei monon symmetroi; meson ara esti to EL, toutesti to MR, toutesti to hypo tōn MNX. kai epei asymmetros hē AE tēi EZ, kai to AK tōi EL asymmetron estin. alla to men AK esti to synkeimenon ek tōn apo tōn MN, NX, to de EL esti to hypo tōn MNX; asymmetron ara esti to synkeimenon ek tōn apo tōn MNX tōi hypo tōn MNX. kai esti meson hekateron autōn, kai hai MN, NX dynamei eisin asymmetroi.",
           "en": "For let the area ABCD be contained by the rational straight line AB and the sixth binomial AD, divided into its terms at E, so that AE is the greater term; I say that the side of AC is the side of the sum of two medial areas. Let the same construction be made as before shown. It is then manifest that MO is the side of AC, and that MN is incommensurable in square with NO. Now, since EA is incommensurable in length with AB, therefore EA, AB are rational straight lines commensurable in square only; therefore AK, that is, the sum of the squares on MN, NO, is medial. [X. 21]",
-          "cs": "Dvoučástnicí budiž AB, rozdělena jsouc ve své části v C, tak, aby větší částí bylo AC, a dána buď změrná DE a k DE přistavme útvar DEFG stejný s AB?, šířkou činící DG; pravím, že DE je dvoučástnice první.",
+          "cs": "Nuže objímejtež útvar 4BCD přímka změrná AB a dvoučástnice šestá AD rozdělena jsouc ve své části v E, tak aby části větší bylo AE; pravím, že strana čtverce s AC stejného jest základnice dvou útvarů středních.",
           "cs_mod": "Nechť jsou dány veličiny či úsečky AB, AD, E, AE, AC (podle X.21). Úkolem je dokázat či sestrojit požadovanou souměřitelnost či iracionální vztah podle X.59."
         },
         {
@@ -13714,7 +13714,7 @@
           "grc": "ἡ ΜΞ ἄρα δύο μέσα",
           "grc_lat": "hē MX ara dyo mesa",
           "en": "Again, since ED is incommensurable in length with AB, therefore FE is also incommensurable with EK; [X. 13] therefore FE, EK are rational straight lines commensurable in square only;",
-          "cs": "Nuže budiž k DZ přistaven útvar DH stejný s AC? a KL stejný s BC?, zbývající tedy 2 4AC'X CB= MF. Rozpolme MG v N a veďme s ML, GF rovnoběžku NO. Tedy MO— NF= AC'X CB. A ježto AB jest dvoučástná, rozdělena jsouc ve své části v C, tedy AC, CB jsou změrné, jen ve dvojmoci souměřitelné (X. xxxvi.); proto čtverce AC, CB z jsou změrné a navzájem souměřitelné;?6) pročež i součet AC*4 CB* je změrný, aje stejný s DL; DL tedy je změrné.",
+          "cs": "Upravme totéž jako v důkazech předešlých. Patrno zajisté, že",
           "cs_mod": "Sestrojme pomocné úsečky a obdélníky (MO, MN, NO, AK,"
         },
         {
@@ -13741,7 +13741,7 @@
           "grc": "δυναμένη ἐστὶ καὶ δύναται τὸ",
           "grc_lat": "dynamenē esti kai dynatai to",
           "en": "therefore EL, that is, MR, that is, the rectangle MN, NO, is medial. [X.",
-          "cs": "A jest přistaveno ke změrné n KM N G DE; pročež DM je změrná a s DE E HL [7] P dle délky souměřitelná (X. xx.). Dále, ježto AC, CB jsou změrné, jen ve dvoj- A c B moci souměřitelné, tedy 2A4CX CB, mmt.j. MF, je střední (X. xxi.).",
+          "cs": "strana čtverce s AC stejného jest MO a že",
           "cs_mod": "ED) (podle X.13, X.21, VI.1,"
         },
         {
@@ -13769,7 +13769,7 @@
           "grc": "ΑΓ· ὅπερ ἔδει δεῖξαι. λῆμμα",
           "grc_lat": "AG; hoper edei deixai. lēmma",
           "en": "21] And, since AE is incommensurable with EF, AK is also incommensurable with EL. [VI. 1, X. 11] But AK is the sum of the squares on MN, NO, and EL is the rectangle MN, NO; therefore the sum of the squares on MN, NO is incommensurable with the rectangle MN, NO. And each of them is medial, and MN, NO are incommensurable in square.",
-          "cs": "I jest přistaveno ke změrné MZ; tedy též MG je změrná a s ML, t.j. s DE nesouměřitelná. Jest pak též MD změrná a s DE dle délky souměřitelná; pročež DM je s MG dle délky nesouměřitelná. A jsou změrné; 24) Následuje výtěžek, že (a*-h-b*?) > 2 ab, když ab, nejspíše podvržený (srv. X, XLIV. ke konci). 2 × ) Ve způsobě obdélníku. 2 × ) Mějme a:b = a:b; znásobíce jeden poměr veličinou 4, druhý veličinou S nabudeme úměry a*:ab = ab: bě. proto DM, MG jsou změrné, jen ve dvojmoci souměřitelné; tedy DG je dvoučástnice (X. xxxvi.). Má se ovšem dokázati, že také první.",
+          "cs": "MN je s NO ve dvojmoci ne1909 souměřitelná.",
           "cs_mod": "X.ii). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -13797,7 +13797,7 @@
           "grc": "ἐὰν εὐθεῖα γραμμὴ τμηθῇ εἰς ἄνισα, τὰ ἀπὸ τῶν ἀνίσων τετράγωνα μείζονά ἐστι τοῦ δὶς ὑπὸ τῶν ἀνίσων περιεχομένου ὀρθογωνίου. ἔστω εὐθεῖα ἡ ΑΒ καὶ τετμήσθω εἰς ἄνισα κατὰ τὸ Γ, καὶ ἔστω μείζων ἡ ΑΓ·",
           "grc_lat": "ean eutheia grammē tmēthēi eis anisa, ta apo tōn anisōn tetragōna meizona esti tou dis hypo tōn anisōn periechomenou orthogōniou. estō eutheia hē AB kai tetmēsthō eis anisa kata to G, kai estō meizōn hē AG;",
           "en": "Therefore MO is the side of the sum of two medial areas [X. 41], and is the side of AC. Q. E. D. [LEMMA. If a straight line be cut into unequal parts, the squares on the unequal parts are greater than twice the rectangle contained by the unequal parts.",
-          "cs": "Ježto AC? 'CB* mají za střední úměrnou ACX CB*6), tedy rovněž DH, KL mají za střední úměrnou MO. Pročež DH: MO — MO: KL, t. j. DK:MN= MN: MK; tedy DK X KM= MN*. A ježto AC? je s CB? souměřitelné, také DH jest souměřitelné s KZ; a tak i DK jest souměřitelná s KM. A ježto (AC* + CB) > 2 AC X CB (pozn. 24.), tedy též DL > MF; a taki DM> MG. Také DK X 7 · M = MN = (1 MG', a DK je s KM souměřitelná. Když pak jsou dvě přímky nestejné a přistaví se k delší části útvar rovný čtvrtině čtverce části kratší, tak aby se mu nedostávalo doplňku čtvercového, a dělí ji (delší) v úsečky souměřitelné, rozdíl čtverců jejich (těch přímek) je čtverec přímky s delší souměřitelné (X. xv). Tedy DM × > MČ?. o čtverec přímky s DM souměřitelné. l jsou DM, MG změrné, a DM jsouc částí delší jest dle délky souměřitelná s danou změrnou DZ. Tedy DG je dvoučástnice první (vým. druhých č. 1.); což právě bylo dokázati, LXI. Čtverec dvoustřednice první přistavený × ) ke změrné šířkou činí dvoučástnici druhou. Dvoustřednicí první budiž AB rozdělena jsouc ve své úsečky střední v C, z nichž delší AC, a dána buď změrná DE ak DE přiStavme rovnoběžník stejný s AB*, šířkou pD K M NG Činící DG; pravím, že je DG dvoučástnice druhá. Nuže upravme totéž jako před p tím. A ježto 48 je dvoustřednice první, F HI o P jsouc rozdělena v C, tedy AC, CB jsou střední, jen ve dvojmoci soumy měřitelné, objímajíce útvar změrný A C B (X. xxxvIr); pročež také AC? CB? jsou střední (X. xxi.); tedy DL je střední.",
+          "cs": "A ježto EW4 jes AZ dle délkyne- 4 GE PF p souměřitelná, tedy EA, AB jsou změrné, jen ve dvojmoci souměřitelné ; pročež AK, t. j. MN* 4 NO\", je střední (X. xxi.). Dále, ježto ED je s AB dle délky nesouměřitelná, ne- 7; HK L C souměřitelná tedy je též šE s EK; pročež R 0 FE, EK jsou změrné, jen ve dvojmoci souměřitelné; tedy EL, t. j. MR, t. j. MN>x NO, M o je střední.",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle X.41) plyne, že hledaná relace mezi AB, AD, E, AE, AC platí bez výjimky."
         },
         {
@@ -13821,7 +13821,7 @@
           "grc": "λέγω, ὅτι τὰ ἀπὸ τῶν ΑΓ, ΓΒ μείζονά ἐστι τοῦ δὶς ὑπὸ τῶν ΑΓ, ΓΒ.",
           "grc_lat": "legō, hoti ta apo tōn AG, GB meizona esti tou dis hypo tōn AG, GB.",
           "en": "Let AB be a straight line, and let it be cut into unequal parts at C, and let AC be the greater; I say that the squares on AC, CB are greater than twice the rectangle AC, CB.",
-          "cs": "A jest přistaveno ke změrné DE; tedy MD je změrná a S DP dle délky nesouměřitelná (X. xxii.). Dále, ježto 2 AC X CB je změrné, změrné jest i MP. A přistaveno jest ke změrné ML; pročež také MG je změrná a dle délky souměřitelná s ML, t j. DE; tedy DM je s MG dle délky nesouměřitelná. A jsou změrné; tedy DM, MG jsou změrné, jen ve dvojmoci souměřitelné; pročež DG je dvoučástnice. Třeba ovšem dokázati, že též druhá. Neboť (40? 4+ CB × > 2 AC x CB, tedy též DL > MF, a tak i DM'> MG. A ježto AC? je s CB* souměřitelné, také DH jest souměřitelné s KL; a taki ZK jest souměřitelná s KM. 1 jest DK'X KM = MN*; tedy rozdíl čtverců DW? MG? je čtverec přímky s DM souměřitelné. Také jest MG s DE dle délky souměřitelná. Tedy DG je dvoučástnice druhá (vým. druhých č.",
+          "cs": "A ježto AE je s EF nesouměřitelná, též AK je s EL nesouměřitelné. Avšak AK= MN* 4- NO* a EL — MN X NO, tedy m MN*4+ NO? je s MN × NO nesouměřitelné. P A to i ono je střední, a MN, MNO jsou ve dvojmoci nesouměřitelné. Tedy MO je základnice dvou útvarů středních (X.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -13841,7 +13841,7 @@
           "grc": "τετμήσθω γὰρ ἡ ΑΒ δίχα κατὰ τὸ Δ. ἐπεὶ οὖν εὐθεῖα γραμμὴ τέτμηται εἰς μὲν ἴσα κατὰ τὸ Δ, εἰς δὲ ἄνισα κατὰ τὸ Γ, τὸ ἄρα ὑπὸ τῶν ΑΓ, ΓΒ μετὰ τοῦ ἀπὸ ΓΔ ἴσον ἐστὶ τῷ ἀπὸ ΑΔ· ὥστε τὸ ὑπὸ τῶν ΑΓ, ΓΒ ἔλαττόν ἐστι τοῦ ἀπὸ ΑΔ· τὸ ἄρα δὶς ὑπὸ τῶν ΑΓ, ΓΒ ἔλαττον ἢ διπλάσιόν ἐστι τοῦ ἀπὸ ΑΔ. ἀλλὰ τὰ ἀπὸ τῶν ΑΓ, ΓΒ διπλάσιά [ἐστι] τῶν ἀπὸ τῶν ΑΔ, ΔΓ· τὰ ἄρα ἀπὸ τῶν ΑΓ, ΓΒ μείζονά ἐστι τοῦ δὶς ὑπὸ τῶν ΑΓ, ΓΒ· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "tetmēsthō gar hē AB dicha kata to D. epei oun eutheia grammē tetmētai eis men isa kata to D, eis de anisa kata to G, to ara hypo tōn AG, GB meta tou apo GD ison esti tōi apo AD; hōste to hypo tōn AG, GB elatton esti tou apo AD; to ara dis hypo tōn AG, GB elatton ē diplasion esti tou apo AD. alla ta apo tōn AG, GB diplasia [esti] tōn apo tōn AD, DG; ta ara apo tōn AG, GB meizona esti tou dis hypo tōn AG, GB; hoper edei deixai.",
           "en": "For let AB be bisected at D. Since then a straight line has been cut into equal parts at D, and into unequal parts at C, therefore the rectangle AC, CB together with the square on CD is equal to the square on AD, [II. 5] so that the rectangle AC, CB is less than double of the square on AD. But the squares on AC, CB are double of the squares on AD, DC; [II. 9] therefore the squares on AC, CB are greater than twice the rectangle AC, CB. Q. E. D.]",
-          "cs": "Což právě bylo dokázati.",
+          "cs": "xli.), a MO × — AC; což právě bylo dokázati.*4)",
           "cs_mod": "Tím je věta X.59 dokázána (podle II.5, II.9): strana čtverce rovného obdélníku z racionální úsečky a šesté dvojčlenky je strana součtu dvou středních ploch.",
           "geom_step": 4
         }
@@ -13940,7 +13940,7 @@
           "grc": "τὸ ἀπὸ τῆς ἐκ δύο ὀνομάτων παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ τὴν ἐκ δύο ὀνομάτων πρώτην.",
           "grc_lat": "to apo tēs ek dyo onomatōn para rhētēn paraballomenon platos poiei tēn ek dyo onomatōn prōtēn.",
           "en": "The square on the binomial straight line applied to a rational straight line produces as breadth the first binomial.",
-          "cs": "Ctverec dvoustřednice druhé přistavený*„) ke změrné šířkou činí dvoučástnici třetí.",
+          "cs": "Čtverec přímky dvoučástné přistavený„) ke změrné šířkou činí dvoučástnici první.",
           "cs_mod": "Čtverec nad dvojčlenkou přiložený k racionální úsečce dává jako šířku první dvojčlenku."
         },
         {
@@ -13960,7 +13960,7 @@
           "grc": "ἔστω ἐκ δύο ὀνομάτων ἡ ΑΒ διῃρημένη εἰς τὰ ὀνόματα κατὰ τὸ Γ, ὥστε τὸ μεῖζον ὄνομα εἶναι τὸ ΑΓ, καὶ ἐκκείσθω ῥητὴ ἡ ΔΕ, καὶ τῷ ἀπὸ τῆς ΑΒ ἴσον παρὰ τὴν ΔΕ παραβεβλήσθω τὸ ΔΕΖΗ πλάτος ποιοῦν τὴν ΔΗ· λέγω, ὅτι ἡ ΔΗ ἐκ δύο ὀνομάτων ἐστὶ πρώτη. παραβεβλήσθω γὰρ παρὰ τὴν ΔΕ τῷ μὲν ἀπὸ τῆς ΑΓ ἴσον τὸ ΔΘ, τῷ δὲ ἀπὸ τῆς ΒΓ ἴσον τὸ ΚΛ· λοιπὸν ἄρα τὸ δὶς ὑπὸ τῶν ΑΓ, ΓΒ ἴσον ἐστὶ τῷ ΜΖ. τετμήσθω ἡ ΜΗ δίχα κατὰ τὸ Ν, καὶ παράλληλος ἤχθω ἡ ΝΞ ἑκατέρᾳ τῶν ΜΛ, ΗΖ . ἑκάτερον ἄρα τῶν ΜΞ, ΝΖ ἴσον ἐστὶ τῷ ἅπαξ ὑπὸ τῶν ΑΓΒ. καὶ ἐπεὶ ἐκ δύο ὀνομάτων ἐστὶν ἡ ΑΒ διῃρημένη εἰς τὰ ὀνόματα κατὰ τὸ Γ, αἱ ΑΓ, ΓΒ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· τὰ ἄρα ἀπὸ τῶν ΑΓ, ΓΒ ῥητά ἐστι καὶ σύμμετρα ἀλλήλοις· ὥστε καὶ τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΑΓ, ΓΒ σύμμετρόν ἐστι τοῖς ἀπὸ τῶν ΑΓ, ΓΒ· ῥητὸν ἄρα ἐστὶ τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΑΓ, ΓΒ . καί ἐστιν ἴσον τῷ ΔΛ· ῥητὸν ἄρα ἐστὶ τὸ ΔΛ. καὶ παρὰ ῥητὴν τὴν ΔΕ παράκειται· ῥητὴ ἄρα ἐστὶν ἡ ΔΜ καὶ σύμμετρος τῇ ΔΕ μήκει. πάλιν, ἐπεὶ αἱ ΑΓ, ΓΒ ῥηταί εἰσι δυνάμει μόνον σύμμετροι, μέσον ἄρα ἐστὶ τὸ δὶς ὑπὸ τῶν ΑΓ, ΓΒ, τουτέστι τὸ ΜΖ. καὶ παρὰ ῥητὴν τὴν ΜΛ παράκειται· ῥητὴ ἄρα καὶ ἡ ΜΗ ἐστι καὶ ἀσύμμετρος τῇ ΜΛ, τουτέστι τῇ ΔΕ, μήκει. ἔστι δὲ καὶ ἡ ΜΔ ῥητὴ καὶ τῇ ΔΕ μήκει σύμμετρος· ἀσύμμετρος ἄρα ἐστὶν ἡ ΔΜ τῇ ΜΗ μήκει. καί εἰσι ῥηταί· αἱ ΔΜ, ΜΗ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· ἐκ δύο ἄρα ὀνομάτων ἐστὶν ἡ ΔΗ.",
           "grc_lat": "estō ek dyo onomatōn hē AB diēirēmenē eis ta onomata kata to G, hōste to meizon onoma einai to AG, kai ekkeisthō rhētē hē DE, kai tōi apo tēs AB ison para tēn DE parabeblēsthō to DEZĒ platos poioun tēn DĒ; legō, hoti hē DĒ ek dyo onomatōn esti prōtē. parabeblēsthō gar para tēn DE tōi men apo tēs AG ison to DTH, tōi de apo tēs BG ison to KL; loipon ara to dis hypo tōn AG, GB ison esti tōi MZ. tetmēsthō hē MĒ dicha kata to N, kai parallēlos ēchthō hē NX hekaterai tōn ML, ĒZ . hekateron ara tōn MX, NZ ison esti tōi hapax hypo tōn AGB. kai epei ek dyo onomatōn estin hē AB diēirēmenē eis ta onomata kata to G, hai AG, GB ara rhētai eisi dynamei monon symmetroi; ta ara apo tōn AG, GB rhēta esti kai symmetra allēlois; hōste kai to synkeimenon ek tōn apo tōn AG, GB symmetron esti tois apo tōn AG, GB; rhēton ara esti to synkeimenon ek tōn apo tōn AG, GB . kai estin ison tōi DL; rhēton ara esti to DL. kai para rhētēn tēn DE parakeitai; rhētē ara estin hē DM kai symmetros tēi DE mēkei. palin, epei hai AG, GB rhētai eisi dynamei monon symmetroi, meson ara esti to dis hypo tōn AG, GB, toutesti to MZ. kai para rhētēn tēn ML parakeitai; rhētē ara kai hē MĒ esti kai asymmetros tēi ML, toutesti tēi DE, mēkei. esti de kai hē MD rhētē kai tēi DE mēkei symmetros; asymmetros ara estin hē DM tēi MĒ mēkei. kai eisi rhētai; hai DM, MĒ ara rhētai eisi dynamei monon symmetroi; ek dyo ara onomatōn estin hē DĒ.",
           "en": "Let AB be a binomial straight line divided into its terms at C, so that AC is the greater term; let a rational straight line DE be set out, and let DEFG equal to the square on AB be applied to DE producing DG as its breadth; I say that DG is a first binomial straight line. For let there be applied to DE the rectangle DH equal to the square on AC, and KL equal to the square on BC; therefore the remainder, twice the rectangle AC, CB, is equal to MF. Let MG be bisected at N, and let NO be drawn parallel [to ML or GF]. Therefore each of the rectangles MO, NF is equal to once the rectangle AC, CB. Now, since AB is a binomial divided into its terms at C, therefore AC, CB are rational straight lines commensurable in square only; [X. 36] therefore the squares on AC, CB are rational and commensurable with one another, so that the sum of the squares on AC, CB is also rational. [X. 15]",
-          "cs": "Dvoustřednicí druhou budiž AB, jsouc rozdělena ve své střednice v (C), tak aby delší úsečkou bylo AC, změrnou pak jakousi buď DE, a k DH přistavme rovnoběžník DF stejný s AB?, který šířkou činí DG; prap KM N G vím, že DG je dvoučástnice třetí.",
+          "cs": "Dvoučástnicí budiž AB, rozdělena jsouc ve své části v C, tak, aby větší částí bylo AC, a dána buď změrná DE a k DE přistavme útvar DEFG stejný s AB?, šířkou činící DG; pravím, že DE je dvoučástnice první.",
           "cs_mod": "Nechť jsou dány veličiny či úsečky AB, C, AC, DE, DG (podle X.36, X.15). Úkolem je dokázat či sestrojit požadovanou souměřitelnost či iracionální vztah podle X.60."
         },
         {
@@ -13987,7 +13987,7 @@
           "grc": "δεικτέον δή,",
           "grc_lat": "deikteon dē,",
           "en": "And it is equal to DL; therefore DL is rational. And it is applied to the rational straight line DE; therefore DM is rational and commensurable in length with DE. [X.",
-          "cs": "Upravme totéž",
+          "cs": "Nuže budiž k DZ přistaven útvar DH stejný s AC? a KL stejný s BC?, zbývající tedy 2 4AC'X CB= MF. Rozpolme MG v N a veďme s ML, GF rovnoběžku NO. Tedy MO— NF= AC'X CB. A ježto AB jest dvoučástná, rozdělena jsouc ve své části v C, tedy AC, CB jsou změrné, jen ve dvojmoci souměřitelné (X. xxxvi.);",
           "cs_mod": "Sestrojme pomocné úsečky a obdélníky (DH, KL, BC, MF,"
         },
         {
@@ -14013,7 +14013,7 @@
           "grc": "ὅτι καὶ",
           "grc_lat": "hoti kai",
           "en": "20] Again, since AC, CB are rational straight lines commensurable in square only, therefore twice the rectangle AC, CB, that is MF, is medial. [X.",
-          "cs": "jako v",
+          "cs": "proto čtverce AC, CB z jsou změrné a navzájem souměřitelné;?6) pročež i součet AC*4 CB* je změrný, aje stejný s DL; DL tedy je změrné.",
           "cs_mod": "MG) (podle X.20, X.21, X.22,"
         },
         {
@@ -14037,7 +14037,7 @@
           "grc": "πρώτη.",
           "grc_lat": "prōtē.",
           "en": "21] And it is applied to the rational straight line ML; therefore MG is also rational and incommensurable in length with ML, that is, DE. [X. 22] But MD is also rational and is commensurable in length with DE; therefore DM is incommensurable in length with MG. [X. 13]",
-          "cs": "důkazech předešlých.",
+          "cs": "A jest přistaveno ke změrné n KM N G DE; pročež DM je změrná a s DE E HL [7] P dle délky souměřitelná (X. xx.). Dále, ježto AC, CB jsou změrné, jen ve dvoj- A c B moci souměřitelné, tedy 2A4CX CB, mmt.j. MF, je střední (X. xxi.). I jest přistaveno ke změrné MZ; tedy též MG je změrná a s ML, t.j. s DE nesouměřitelná.",
           "cs_mod": "X.13). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -14061,7 +14061,7 @@
           "grc": "ἐπεὶ τῶν ἀπὸ τῶν ΑΓ, ΓΒ μέσον ἀνάλογόν ἐστι τὸ ὑπὸ τῶν ΑΓΒ, καὶ τῶν ΔΘ, ΚΛ ἄρα μέσον ἀνάλογόν ἐστι τὸ ΜΞ. ἔστιν ἄρα ὡς τὸ ΔΘ πρὸς τὸ ΜΞ, οὕτως τὸ ΜΞ πρὸς τὸ ΚΛ, τουτέστιν ὡς ἡ ΔΚ πρὸς τὴν ΜΝ, ἡ ΜΝ πρὸς τὴν ΜΚ· τὸ ἄρα ὑπὸ τῶν ΔΚ, ΚΜ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΜΝ. καὶ ἐπεὶ σύμμετρόν ἐστι τὸ ἀπὸ τῆς ΑΓ τῷ ἀπὸ τῆς ΓΒ, σύμμετρόν ἐστι καὶ τὸ ΔΘ τῷ ΚΛ·",
           "grc_lat": "epei tōn apo tōn AG, GB meson analogon esti to hypo tōn AGB, kai tōn DTH, KL ara meson analogon esti to MX. estin ara hōs to DTH pros to MX, houtōs to MX pros to KL, toutestin hōs hē DK pros tēn MN, hē MN pros tēn MK; to ara hypo tōn DK, KM ison esti tōi apo tēs MN. kai epei symmetron esti to apo tēs AG tōi apo tēs GB, symmetron esti kai to DTH tōi KL;",
           "en": "And they are rational; therefore DM, MG are rational straight lines commensurable in square only; therefore DG is binomial. [X. 36] It is next to be proved that it is also a first binomial straight line.",
-          "cs": "A ježto 48 je dvoustřednice r druhá, jsouc rozdělena v C,",
+          "cs": "Jest pak též MD změrná a s DE dle délky souměřitelná; pročež DM je s MG dle délky nesouměřitelná. A jsou změrné; 24) Následuje výtěžek, že (a*-h-b*?) > 2 ab, když ab, nejspíše podvržený (srv. X, XLIV. ke konci). 2 × ) Ve způsobě obdélníku. 2 × ) Mějme a:b = a:b; znásobíce jeden poměr veličinou 4, druhý veličinou S nabudeme úměry a*:ab = ab: bě. proto DM, MG jsou změrné, jen ve dvojmoci souměřitelné; tedy DG je dvoučástnice (X. xxxvi.).",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle X.36, X.53, VI.1, VI.17,"
         },
         {
@@ -14089,7 +14089,7 @@
           "grc": "ὥστε καὶ ἡ ΔΚ τῇ ΚΜ σύμμετρός ἐστιν. καὶ ἐπεὶ μείζονά ἐστι τὰ ἀπὸ τῶν ΑΓ, ΓΒ τοῦ δὶς ὑπὸ τῶν ΑΓ, ΓΒ, μεῖζον ἄρα καὶ τὸ ΔΛ τοῦ ΜΖ· ὥστε καὶ ἡ ΔΜ τῆς ΜΗ μείζων ἐστίν.",
           "grc_lat": "hōste kai hē DK tēi KM symmetros estin. kai epei meizona esti ta apo tōn AG, GB tou dis hypo tōn AG, GB, meizon ara kai to DL tou MZ; hōste kai hē DM tēs MĒ meizōn estin.",
           "en": "Since the rectangle AC, CB is a mean proportional between the squares on AC, CB, [cf. Lemma after X. 53] therefore MO is also a mean proportional between DH, KL.",
-          "cs": "tedy AC.CB z HL o jsou střední, jen ve dvojmoci souměřitelné,",
+          "cs": "Má se ovšem dokázati, že také první. Ježto AC? 'CB* mají za střední úměrnou ACX CB*6), tedy rovněž DH, KL mají za střední úměrnou MO. Pročež DH: MO — MO: KL, t. j. DK:MN= MN: MK; tedy DK X KM= MN*. A ježto AC? je s CB? souměřitelné, také DH jest souměřitelné s KZ; a tak i DK jest souměřitelná s KM.",
           "cs_mod": "X.ii) plyne, že hledaná relace mezi AB, C, AC, DE,"
         },
         {
@@ -14117,7 +14117,7 @@
           "grc": "καί ἐστιν ἴσον τὸ ὑπὸ τῶν ΔΚ, ΚΜ τῷ ἀπὸ τῆς ΜΝ, τουτέστι τῷ τετάρτῳ τοῦ ἀπὸ τῆς ΜΗ, καὶ σύμμετρος ἡ ΔΚ τῇ ΚΜ. ἐὰν δὲ ὦσι δύο εὐθεῖαι ἄνισοι, τῷ δὲ τετάρτῳ μέρει τοῦ ἀπὸ τῆς ἐλάσσονος ἴσον παρὰ τὴν μείζονα παραβληθῇ ἐλλεῖπον εἴδει τετραγώνῳ καὶ εἰς σύμμετρα αὐτὴν διαιρῇ, ἡ μείζων τῆς ἐλάσσονος μεῖζον δύναται τῷ ἀπὸ συμμέτρου ἑαυτῇ· ἡ ΔΜ ἄρα τῆς ΜΗ μεῖζον δύναται τῷ ἀπὸ συμμέτρου ἑαυτῇ. καί εἰσι ῥηταὶ αἱ ΔΜ, ΜΗ, καὶ ἡ ΔΜ μεῖζον ὄνομα σύμμετρός ἐστι τῇ ἐκκειμένῃ ῥητῇ τῇ ΔΕ μήκει.",
           "grc_lat": "kai estin ison to hypo tōn DK, KM tōi apo tēs MN, toutesti tōi tetartōi tou apo tēs MĒ, kai symmetros hē DK tēi KM. ean de ōsi dyo eutheiai anisoi, tōi de tetartōi merei tou apo tēs elassonos ison para tēn meizona parablēthēi elleipon eidei tetragōnōi kai eis symmetra autēn diairēi, hē meizōn tēs elassonos meizon dynatai tōi apo symmetrou heautēi; hē DM ara tēs MĒ meizon dynatai tōi apo symmetrou heautēi. kai eisi rhētai hai DM, MĒ, kai hē DM meizon onoma symmetros esti tēi ekkeimenēi rhētēi tēi DE mēkei.",
           "en": "Therefore, as DH is to MO, so is MO to KL, that is, as DK is to MN, so is MN to MK; [VI. 1] therefore the rectangle DK, KM is equal to the square on MN. [VI. 17] And, since the square on AC is commensurable with the square on CB, DH is also commensurable with KL, so that DK is also commensurable with KM. [VI. 1, X. 11]",
-          "cs": "objímajíce útvar střední (X. xxxviiii.); a A c B tak i součet AC*4 CB?",
+          "cs": "A ježto (AC* + CB) > 2 AC X CB (pozn. 24.), tedy též DL > MF; a taki DM> MG. Také DK X 7 · M = MN = (1 MG', a DK je s KM souměřitelná. Když pak jsou dvě přímky nestejné a přistaví se k delší části útvar rovný čtvrtině čtverce části kratší, tak aby se mu nedostávalo doplňku čtvercového, a dělí ji (delší) v úsečky souměřitelné, rozdíl čtverců jejich (těch přímek) je čtverec přímky s delší souměřitelné (X. xv). Tedy DM × > MČ?. o čtverec přímky s DM souměřitelné. l jsou DM, MG změrné, a DM jsouc částí delší jest dle délky souměřitelná s danou změrnou DZ. Tedy DG je dvoučástnice první (vým. druhých č. 1.",
           "cs_mod": "DG platí bez výjimky. Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -14137,7 +14137,7 @@
           "grc": "ἡ ΔΗ ἄρα ἐκ δύο ὀνομάτων ἐστὶ πρώτη· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "hē DĒ ara ek dyo onomatōn esti prōtē; hoper edei deixai.",
           "en": "And, since the squares on AC, CB are greater than twice the rectangle AC, CB, [Lemma] therefore DL is also greater than MF, so that DM is also greater than MG. [VI. 1] And the rectangle DK, KM is equal to the square on MN, that is, to the fourth part of the square on MG, and DK is commensurable with KM. But, if there be two unequal straight lines, and to the greater there be applied a parallelogram equal to the fourth part of the square on the less and deficient by a square figure, and if it divide it into commensurable parts, the square on the greater is greater than the square on the less by the square on a straight line commensurable with the greater; [X. 17] therefore the square on DM is greater than the square on MG by the square on a straight line commensurable with DM. And DM, MG are rational, and DM, which is the greater term, is commensurable in length with the rational straight line DE set out. Therefore DG is a first binomial straight line. [X. Deff. II. 1] Q. E. D.",
-          "cs": "je střední, a jest EEE roven útvaru DL, pročež i DL je střední.",
+          "cs": "); což právě bylo dokázati,",
           "cs_mod": "Tím je věta X.60 dokázána (podle VI.1, X.17, II.1): čtverec nad dvojčlenkou přiložený k racionální úsečce dává jako šířku první dvojčlenku.",
           "geom_step": 4
         }
@@ -14232,7 +14232,7 @@
           "grc": "τὸ ἀπὸ τῆς ἐκ δύο μέσων πρώτης παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ τὴν ἐκ δύο ὀνομάτων δευτέραν.",
           "grc_lat": "to apo tēs ek dyo mesōn prōtēs para rhētēn paraballomenon platos poiei tēn ek dyo onomatōn deuteran.",
           "en": "The square on the first bimedial straight line applied to a rational straight line produces as breadth the second binomial.",
-          "cs": "A přistaven je ke změrné DE; změrná tedy jest i MZ? a dle délky s DZ souměřitelná. Z téže příčiny zajisté i MG je změrná a s ML, t. j. DE, nesouměřitelná; tedy DM i MG jsou změrné a s DE dle délky nesouměřitelné. A ježto AC je dle délky nesouměřitelná s CB a A40:CB = AC*: AC:x CB, také jest AC? s AC'X CB nesouměřitelné. A tak i součet AC* + CB* je nesouměřitelný s 2 AC'X CB, t. j. DL s MF; a tak i DM jest nesouměřitelná s MG. A jsou změrné. Proto DG je dvoučástnice (X. xxxvi.). Má se dokázati, že také třetí. . Podobně ovšem jako dříve při tom uvážíme, že MD > MG a že DX je souměřitelná s KM. A DK>w KM=— MN*; tedy rozdíl čtverců DM? a MG? je čtverec přímky s DM souměřitelné (X. xviii.). A žádná z přímek DM, MG není s DE dle délky souměřitelná. Tedy DG je dvoučástnice třetí (vým. druhých č. 3.); což právě bylo dokázati. LxXni.",
+          "cs": "Čtverec dvoustřednice první přistavený × ) ke změrné šířkou činí dvoučástnici druhou.",
           "cs_mod": "Čtverec nad první dvojstřednou přiložený k racionální úsečce dává jako šířku druhou dvojčlenku."
         },
         {
@@ -14252,7 +14252,7 @@
           "grc": "ἔστω ἐκ δύο μέσων πρώτη ἡ ΑΒ διῃρημένη εἰς τὰς μέσας κατὰ τὸ Γ, ὧν μείζων ἡ ΑΓ, καὶ ἐκκείσθω ῥητὴ ἡ ΔΕ, καὶ παραβεβλήσθω παρὰ τὴν ΔΕ τῷ ἀπὸ τῆς ΑΒ ἴσον παραλληλόγραμμον τὸ ΔΖ πλάτος ποιοῦν τὴν ΔΗ· λέγω, ὅτι ἡ ΔΗ ἐκ δύο ὀνομάτων ἐστὶ δευτέρα. Κατεσκευάσθω γὰρ τὰ αὐτὰ τοῖς πρὸ τούτου. καὶ ἐπεὶ ἡ ΑΒ ἐκ δύο μέσων ἐστὶ πρώτη διῃρημένη κατὰ τὸ Γ, αἱ ΑΓ, ΓΒ ἄρα μέσαι εἰσὶ δυνάμει μόνον σύμμετροι ῥητὸν περιέχουσαι· ὥστε καὶ τὰ ἀπὸ τῶν ΑΓ, ΓΒ μέσα ἐστίν. μέσον ἄρα ἐστὶ τὸ ΔΛ. καὶ παρὰ ῥητὴν τὴν ΔΕ παραβέβληται· ῥητὴ ἄρα ἐστίν ἡ ΜΔ καὶ ἀσύμμετρος τῇ ΔΕ μήκει. πάλιν, ἐπεὶ ῥητόν ἐστι τὸ δὶς ὑπὸ τῶν ΑΓ, ΓΒ, ῥητόν ἐστι καὶ τὸ ΜΖ. καὶ παρὰ ῥητὴν τὴν ΜΛ παράκειται· ῥητὴ ἄρα ἐστὶ καὶ ἡ ΜΗ καὶ μήκει σύμμετρος τῇ ΜΛ, τουτέστι τῇ ΔΕ· ἀσύμμετρος ἄρα ἐστὶν ἡ ΔΜ τῇ ΜΗ μήκει. καί εἰσι ῥηταί· αἱ ΔΜ, ΜΗ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· ἐκ δύο ἄρα ὀνομάτων ἐστὶν ἡ ΔΗ.",
           "grc_lat": "estō ek dyo mesōn prōtē hē AB diēirēmenē eis tas mesas kata to G, hōn meizōn hē AG, kai ekkeisthō rhētē hē DE, kai parabeblēsthō para tēn DE tōi apo tēs AB ison parallēlogrammon to DZ platos poioun tēn DĒ; legō, hoti hē DĒ ek dyo onomatōn esti deutera. Kateskeuasthō gar ta auta tois pro toutou. kai epei hē AB ek dyo mesōn esti prōtē diēirēmenē kata to G, hai AG, GB ara mesai eisi dynamei monon symmetroi rhēton periechousai; hōste kai ta apo tōn AG, GB mesa estin. meson ara esti to DL. kai para rhētēn tēn DE parabeblētai; rhētē ara estin hē MD kai asymmetros tēi DE mēkei. palin, epei rhēton esti to dis hypo tōn AG, GB, rhēton esti kai to MZ. kai para rhētēn tēn ML parakeitai; rhētē ara esti kai hē MĒ kai mēkei symmetros tēi ML, toutesti tēi DE; asymmetros ara estin hē DM tēi MĒ mēkei. kai eisi rhētai; hai DM, MĒ ara rhētai eisi dynamei monon symmetroi; ek dyo ara onomatōn estin hē DĒ.",
           "en": "Let AB be a first bimedial straight line divided into its medials at C, of which medials AC is the greater; let a rational straight line DE be set out, and let there be applied to DE the parallelogram DF equal to the square on AB, producing DG as its breadth; I say that DG is a second binominal straight line. For let the same construction as before be made. Then, since AB is a first bimedial divided at C, therefore AC, CB are medial straight lines commensurable in square only, and containing a rational rectangle, [X. 37] so that the squares on AC, CB are also medial. [X. 21] Therefore DL is medial. [X. 15 and 23, Por.]",
-          "cs": "Čtverec nezměrné větší přistavený„ × ke změrné šířkou činí dvoučástnici čtvrtou.",
+          "cs": "Dvoustřednicí první budiž AB rozdělena jsouc ve své úsečky střední v C, z nichž delší AC, a dána buď změrná DE ak DE přiStavme rovnoběžník stejný s AB*, šířkou pD K M NG Činící DG; pravím, že je DG dvoučástnice druhá.",
           "cs_mod": "Nechť jsou dány veličiny či úsečky AB, C, AC, DE, DF (podle X.37, X.21, X.15). Úkolem je dokázat či sestrojit požadovanou souměřitelnost či iracionální vztah podle X.61."
         },
         {
@@ -14280,7 +14280,7 @@
           "grc": "δεικτέον δή,",
           "grc_lat": "deikteon dē,",
           "en": "And it has been applied to the rational straight line DE; therefore MD is rational and incommensurable in length with DE. [X. 22] Again, since twice the rectangle AC, CB is rational, MF is also rational.",
-          "cs": "Sestrojme pomocné úsečky a plochy DG,",
+          "cs": "Nuže upravme totéž jako před p tím.",
           "cs_mod": "Sestrojme pomocné úsečky a obdélníky (DG, CB, DL, MD,"
         },
         {
@@ -14304,7 +14304,7 @@
           "grc": "ὅτι καὶ",
           "grc_lat": "hoti kai",
           "en": "And it is applied to the rational straight line ML;",
-          "cs": "CB,",
+          "cs": "A ježto 48 je dvoustřednice první, F HI o P jsouc rozdělena v C, tedy AC, CB jsou střední, jen ve dvojmoci soumy měřitelné, objímajíce útvar změrný A C B (X. xxxvIr); pročež také AC? CB? jsou střední (X. xxi.); tedy DL je střední.",
           "cs_mod": "MF) (podle X.22, X.20, X.13,"
         },
         {
@@ -14331,7 +14331,7 @@
           "grc": "δευτέρα.",
           "grc_lat": "deutera.",
           "en": "therefore MG is also rational and commensurable in length with ML, that is, DE; [X. 20] therefore DM is incommensurable in length with MG. [X. 13] And they are rational; therefore DM, MG are rational straight lines commensurable in square only; therefore DG is binomial. [X. 36]",
-          "cs": "DL, MD, MF.",
+          "cs": "A jest přistaveno ke změrné DE; tedy MD je změrná a S DP dle délky nesouměřitelná (X.",
           "cs_mod": "X.36). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -14359,7 +14359,7 @@
           "grc": "ἐπεὶ γὰρ τὰ ἀπὸ τῶν ΑΓ, ΓΒ μείζονά ἐστι τοῦ δὶς ὑπὸ τῶν ΑΓ, ΓΒ, μεῖζον ἄρα καὶ τὸ ΔΛ τοῦ ΜΖ· ὥστε καὶ ἡ ΔΜ τῆς ΜΗ. καὶ ἐπεὶ σύμμετρόν ἐστι τὸ ἀπὸ τῆς ΑΓ τῷ ἀπὸ τῆς ΓΒ, σύμμετρόν ἐστι καὶ τὸ ΔΘ τῷ ΚΛ· ὥστε καὶ ἡ ΔΚ τῇ ΚΜ σύμμετρός ἐστιν.",
           "grc_lat": "epei gar ta apo tōn AG, GB meizona esti tou dis hypo tōn AG, GB, meizon ara kai to DL tou MZ; hōste kai hē DM tēs MĒ. kai epei symmetron esti to apo tēs AG tōi apo tēs GB, symmetron esti kai to DTH tōi KL; hōste kai hē DK tēi KM symmetros estin.",
           "en": "It is next to be proved that it is also a second binomial straight line. For, since the squares on AC, CB are greater than twice the rectangle AC, CB, therefore DL is also greater than MF, so that DM is also greater than MG.",
-          "cs": "Z uvedených úměr a",
+          "cs": "xxii.). Dále, ježto 2 AC X CB je změrné, změrné jest i MP. A přistaveno jest ke změrné ML; pročež také MG je změrná a dle délky souměřitelná s ML, t j. DE; tedy DM je s MG dle délky nesouměřitelná. A jsou změrné; tedy DM, MG jsou změrné, jen ve dvojmoci souměřitelné; pročež DG je dvoučástnice. Třeba ovšem dokázati, že též druhá. Neboť (40? 4+ CB × > 2 AC x CB, tedy též DL > MF, a tak i DM'> MG. A ježto AC?",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle VI.1, X.ii) plyne, že hledaná relace mezi AB, C, AC, DE, DF platí bez výjimky."
         },
         {
@@ -14385,7 +14385,7 @@
           "grc": "καί ἐστι τὸ ὑπὸ τῶν ΔΚΜ ἴσον τῷ ἀπὸ τῆς ΜΝ· ἡ ΔΜ ἄρα τῆς ΜΗ μεῖζον δύναται τῷ ἀπὸ συμμέτρου ἑαυτῇ. καί ἐστιν ἡ ΜΗ σύμμετρος τῇ ΔΕ μήκει.",
           "grc_lat": "kai esti to hypo tōn DKM ison tōi apo tēs MN; hē DM ara tēs MĒ meizon dynatai tōi apo symmetrou heautēi. kai estin hē MĒ symmetros tēi DE mēkei.",
           "en": "[VI. 1] And, since the square on AC is commensurable with the square on CB, DH is also commensurable with KL, so that DK is also commensurable with KM. [VI. 1, X. 11]",
-          "cs": "souměřitelností plyne tvrzení X.61.",
+          "cs": "je s CB* souměřitelné, také DH jest souměřitelné s KL; a taki ZK jest souměřitelná s KM. 1 jest DK'X KM = MN*; tedy rozdíl čtverců DW? MG? je čtverec přímky s DM souměřitelné. Také jest MG s DE dle délky souměřitelná. Tedy DG je dvoučástnice druhá (vým. druhých č.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -14496,7 +14496,7 @@
           "grc": "τὸ ἀπὸ τῆς ἐκ δύο μέσων δευτέρας παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ τὴν ἐκ δύο ὀνομάτων τρίτην.",
           "grc_lat": "to apo tēs ek dyo mesōn deuteras para rhētēn paraballomenon platos poiei tēn ek dyo onomatōn tritēn.",
           "en": "The square on the second bimedial straight line applied to a rational straight line produces as breadth the third binomial.",
-          "cs": "Nezměrnou větší budiž AB, jsouc rozdělena v C, tak, aby byla AC > CB, změrnou pak DF, a k DF přistavme DF stejné s AP?, šířkou činící DC; pravím, že DG jest dvoučástnice čtvrtá.",
+          "cs": "Ctverec dvoustřednice druhé přistavený*„) ke změrné šířkou činí dvoučástnici třetí.",
           "cs_mod": "Čtverec nad druhou dvojstřednou přiložený k racionální úsečce dává jako šířku třetí dvojčlenku."
         },
         {
@@ -14516,7 +14516,7 @@
           "grc": "ἔστω ἐκ δύο μέσων δευτέρα ἡ ΑΒ διῃρημένη εἰς τὰς μέσας κατὰ τὸ Γ, ὥστε τὸ μεῖζον τμῆμα εἶναι τὸ ΑΓ, ῥητὴ δέ τις ἔστω ἡ ΔΕ, καὶ παρὰ τὴν ΔΕ τῷ ἀπὸ τῆς ΑΒ ἴσον παραλληλόγραμμον παραβεβλήσθω τὸ ΔΖ πλάτος ποιοῦν τὴν ΔΗ· λέγω, ὅτι ἡ ΔΗ ἐκ δύο ὀνομάτων ἐστὶ τρίτη. Κατεσκευάσθω τὰ αὐτὰ τοῖς προδεδειγμένοις. καὶ ἐπεὶ ἐκ δύο μέσων δευτέρα ἐστὶν ἡ ΑΒ διῃρημένη κατὰ τὸ Γ, αἱ ΑΓ, ΓΒ ἄρα μέσαι εἰσὶ δυνάμει μόνον σύμμετροι μέσον περιέχουσαι· ὥστε καὶ τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΑΓ, ΓΒ μέσον ἐστίν. καί ἐστιν ἴσον τῷ ΔΛ· μέσον ἄρα καὶ τὸ ΔΛ. καὶ παράκειται παρὰ ῥητὴν τὴν ΔΕ· ῥητὴ ἄρα ἐστὶ καὶ ἡ ΜΔ καὶ ἀσύμμετρος τῇ ΔΕ μήκει. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΜΗ ῥητή ἐστι καὶ ἀσύμμετρος τῇ ΜΛ, τουτέστι τῇ ΔΕ, μήκει· ῥητὴ ἄρα ἐστὶν ἑκατέρα τῶν ΔΜ, ΜΗ καὶ ἀσύμμετρος τῇ ΔΕ μήκει. καὶ ἐπεὶ ἀσύμμετρός ἐστιν ἡ ΑΓ τῇ ΓΒ μήκει, ὡς δὲ ἡ ΑΓ πρὸς τὴν ΓΒ, οὕτως τὸ ἀπὸ τῆς ΑΓ πρὸς τὸ ὑπὸ τῶν ΑΓΒ, ἀσύμμετρον ἄρα καὶ τὸ ἀπὸ τῆς ΑΓ τῷ ὑπὸ τῶν ΑΓΒ. ὥστε καὶ τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΑΓ, ΓΒ τῷ δὶς ὑπὸ τῶν ΑΓΒ ἀσύμμετρόν ἐστιν, τουτέστι τὸ ΔΛ τῷ ΜΖ· ὥστε καὶ ἡ ΔΜ τῇ ΜΗ ἀσύμμετρός ἐστιν. καί εἰσι ῥηταί· ἐκ δύο ἄρα ὀνομάτων ἐστὶν ἡ ΔΗ.",
           "grc_lat": "estō ek dyo mesōn deutera hē AB diēirēmenē eis tas mesas kata to G, hōste to meizon tmēma einai to AG, rhētē de tis estō hē DE, kai para tēn DE tōi apo tēs AB ison parallēlogrammon parabeblēsthō to DZ platos poioun tēn DĒ; legō, hoti hē DĒ ek dyo onomatōn esti tritē. Kateskeuasthō ta auta tois prodedeigmenois. kai epei ek dyo mesōn deutera estin hē AB diēirēmenē kata to G, hai AG, GB ara mesai eisi dynamei monon symmetroi meson periechousai; hōste kai to synkeimenon ek tōn apo tōn AG, GB meson estin. kai estin ison tōi DL; meson ara kai to DL. kai parakeitai para rhētēn tēn DE; rhētē ara esti kai hē MD kai asymmetros tēi DE mēkei. dia ta auta dē kai hē MĒ rhētē esti kai asymmetros tēi ML, toutesti tēi DE, mēkei; rhētē ara estin hekatera tōn DM, MĒ kai asymmetros tēi DE mēkei. kai epei asymmetros estin hē AG tēi GB mēkei, hōs de hē AG pros tēn GB, houtōs to apo tēs AG pros to hypo tōn AGB, asymmetron ara kai to apo tēs AG tōi hypo tōn AGB. hōste kai to synkeimenon ek tōn apo tōn AG, GB tōi dis hypo tōn AGB asymmetron estin, toutesti to DL tōi MZ; hōste kai hē DM tēi MĒ asymmetros estin. kai eisi rhētai; ek dyo ara onomatōn estin hē DĒ.",
           "en": "Let AB be a second bimedial straight line divided into its medials at C, so that AC is the greater segment; let DE be any rational straight line, and to DE let there be applied the parallelogram DF equal to the square on AB and producing DG as its breadth; I say that DG is a third binomial straight line. Let the same construction be made as before shown. Then, since AB is a second bimedial divided at C, therefore AC, CB are medial straight lines commensurable in square only and containing a medial rectangle, [X. 38] so that the sum of the squares on AC, CB is also medial. [X. 15 and 23 Por.] And it is equal to DL; therefore DL is also medial.",
-          "cs": "Upravme totéž jako v předešlých důkazech.",
+          "cs": "Dvoustřednicí druhou budiž AB, jsouc rozdělena ve své střednice v (C), tak aby delší úsečkou bylo AC, změrnou pak jakousi buď DE, a k DH přistavme rovnoběžník DF stejný s AB?, který šířkou činí DG; prap KM N G vím, že DG je dvoučástnice třetí.",
           "cs_mod": "Nechť jsou dány veličiny či úsečky AB, C, AC, DE, DF (podle X.38, X.15). Úkolem je dokázat či sestrojit požadovanou souměřitelnost či iracionální vztah podle X.62."
         },
         {
@@ -14544,7 +14544,7 @@
           "grc": "δεικτέον δή,",
           "grc_lat": "deikteon dē,",
           "en": "And it is applied to the rational straight line DE; therefore MD is also rational and incommensurable in length with DE. [X. 22] For the same reason, MG is also rational and incommensurable in length with ML, that is, with DE;",
-          "cs": "A ježto AB jest nezměrná větší, jsouc rozdělena v C; jsou AC,",
+          "cs": "Upravme totéž jako v důkazech předešlých. A ježto 48 je dvoustřednice r druhá, jsouc rozdělena v C, tedy AC.CB z HL o jsou střední, jen ve dvojmoci souměřitelné, objímajíce útvar střední (X. xxxviiii.);",
           "cs_mod": "Sestrojme pomocné úsečky a obdélníky (DG, CB, DL, MD,"
         },
         {
@@ -14569,7 +14569,7 @@
           "grc": "ὅτι καὶ",
           "grc_lat": "hoti kai",
           "en": "therefore each of the straight lines DM, MG is rational and incommensurable in length with DE.",
-          "cs": "CB ve dvojmoci nesouměřitelné,",
+          "cs": "a A c B tak i součet AC*4 CB?",
           "cs_mod": "MG) (podle X.22, X.ii, X.12,"
         },
         {
@@ -14597,7 +14597,7 @@
           "grc": "τρίτη.",
           "grc_lat": "tritē.",
           "en": "And, since AC is incommensurable in length with CB, and, as AC is to CB, so is the square on AC to the rectangle AC, CB, therefore the square on AC is also incommensurable with the rectangle AC, CB. [X. 11] Hence the sum of the squares on AC, CB is incommensurable with twice the rectangle AC, CB, [X. 12, 13] that is, DL is incommensurable with MF, so that DM is also incommensurable with MG. [VI. 1, X. 11]",
-          "cs": "součet čtverců činíce změrným, pravoúhelník pak středním (X. xxxIx.).",
+          "cs": "je střední, a jest EEE roven útvaru DL, pročež i DL je střední. A přistaven je ke změrné DE; změrná tedy jest i MZ? a dle délky s DZ souměřitelná. Z téže příčiny zajisté i MG je změrná a s ML, t. j. DE, nesouměřitelná; tedy DM i MG jsou změrné a s DE dle délky nesouměřitelné.",
           "cs_mod": "VI.1). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -14625,7 +14625,7 @@
           "grc": "ὁμοίως δὴ τοῖς προτέροις ἐπιλογιούμεθα, ὅτι μείζων ἐστὶν ἡ ΔΜ τῆς ΜΗ, καὶ σύμμετρος ἡ ΔΚ τῇ ΚΜ. καί ἐστι τὸ ὑπὸ τῶν ΔΚΜ ἴσον τῷ ἀπὸ τῆς ΜΝ·",
           "grc_lat": "homoiōs dē tois proterois epilogioumetha, hoti meizōn estin hē DM tēs MĒ, kai symmetros hē DK tēi KM. kai esti to hypo tōn DKM ison tōi apo tēs MN;",
           "en": "And they are rational; therefore DG is binomial. [X. 36] It is to be proved that it is also a third binomial straight line.",
-          "cs": "Ježto tedy součet 4- CB? je změrný, tedy změrné jest i DL; pročež i DM je změrná a s DE dle délky souměřitelná. Dále, ježto 2 AC'X CB, t. j.",
+          "cs": "A ježto AC je dle délky nesouměřitelná s CB a A40:CB = AC*: AC:x CB, také jest AC? s AC'X CB nesouměřitelné. A tak i součet AC* + CB* je nesouměřitelný s 2 AC'X CB, t. j. DL s MF; a tak i DM jest nesouměřitelná s MG. A jsou změrné. Proto DG je dvoučástnice (X. xxxvi.). Má se dokázati, že také třetí. . Podobně ovšem jako dříve při tom uvážíme, že MD > MG a že DX je souměřitelná s KM. A DK>w KM=— MN*; tedy rozdíl čtverců DM? a MG?",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle X.36) plyne, že hledaná relace mezi AB, C, AC, DE, DF platí bez výjimky."
         },
         {
@@ -14651,7 +14651,7 @@
           "grc": "ἡ ΔΜ ἄρα τῆς ΜΗ μεῖζον δύναται τῷ ἀπὸ συμμέτρου ἑαυτῇ. καὶ οὐδετέρα τῶν ΔΜ, ΜΗ σύμμετρός ἐστι τῇ ΔΕ μήκει.",
           "grc_lat": "hē DM ara tēs MĒ meizon dynatai tōi apo symmetrou heautēi. kai oudetera tōn DM, MĒ symmetros esti tēi DE mēkei.",
           "en": "In manner similar to the foregoing we may conclude that DM is greater than MG, and that DK is commensurable with KM.",
-          "cs": "MF, je střední a přistaveno ke změrné ML, změrná tedy jest i MG a s DE dle délky nesouměřitelná (X. xxI1.); pročež i DM je s MG dle délky nesouměřitelná.",
+          "cs": "je čtverec přímky s DM souměřitelné (X. xviii.). A žádná z přímek DM, MG není s DE dle délky souměřitelná. Tedy DG je dvoučástnice třetí (vým. druhých č. 3.); což právě bylo dokázati.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -14671,7 +14671,7 @@
           "grc": "ἡ ΔΗ ἄρα ἐκ δύο ὀνομάτων ἐστὶ τρίτη· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "hē DĒ ara ek dyo onomatōn esti tritē; hoper edei deixai.",
           "en": "And the rectangle DK, KM is equal to the square on MN; therefore the square on DM is greater than the square on MG by the square on a straight line commensurable with DM. And neither of the straight lines DM, MG is commensurable in length with DE. Therefore DG is a third binomial straight line. [X. Deff. II. 3] Q. E. D.",
-          "cs": "Tedy DM, MG jsou změrné, jen ve dvojmoci souměřitelné; pročež DG je dvoučástnice.",
+          "cs": "Což právě bylo dokázati.",
           "cs_mod": "Tím je věta X.62 dokázána (podle II.3): čtverec nad druhou dvojstřednou přiložený k racionální úsečce dává jako šířku třetí dvojčlenku.",
           "geom_step": 4
         }
@@ -14764,7 +14764,7 @@
           "grc": "τὸ ἀπὸ τῆς μείζονος παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ τὴν ἐκ δύο ὀνομάτων τετάρτην.",
           "grc_lat": "to apo tēs meizonos para rhētēn paraballomenon platos poiei tēn ek dyo onomatōn tetartēn.",
           "en": "The square on the major straight line applied to a rational straight line produces as breadth the fourth binomial.",
-          "cs": "Má se dokázati, že také čtvrtá to o to D M N 6 Podobně zajisté jako dříve dokážeme, že DM> NGaDĎDKxKM = MN.",
+          "cs": "Čtverec nezměrné větší přistavený„ × ke změrné šířkou činí dvoučástnici čtvrtou.",
           "cs_mod": "Čtverec nad větší iracionálou (major) přiložený k racionální úsečce dává jako šířku čtvrtou dvojčlenku."
         },
         {
@@ -14784,7 +14784,7 @@
           "grc": "ἔστω μείζων ἡ ΑΒ διῃρημένη κατὰ τὸ Γ, ὥστε μείζονα εἶναι τὴν ΑΓ τῆς ΓΒ, ῥητὴ δὲ ἡ ΔΕ, καὶ τῷ ἀπὸ τῆς ΑΒ ἴσον παρὰ τὴν ΔΕ παραβεβλήσθω τὸ ΔΖ παραλληλόγραμμον πλάτος ποιοῦν τὴν ΔΗ· λέγω, ὅτι ἡ ΔΗ ἐκ δύο ὀνομάτων ἐστὶ τετάρτη. Κατεσκευάσθω τὰ αὐτὰ τοῖς προδεδειγμένοις. καὶ ἐπεὶ μείζων ἐστὶν ἡ ΑΒ διῃρημένη κατὰ τὸ Γ, αἱ ΑΓ, ΓΒ δυνάμει εἰσὶν ἀσύμμετροι ποιοῦσαι τὸ μὲν συγκείμενον ἐκ τῶν ἀπʼ αὐτῶν τετραγώνων ῥητόν, τὸ δὲ ὑπʼ αὐτῶν μέσον. ἐπεὶ οὖν ῥητόν ἐστι τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΑΓ, ΓΒ, ῥητὸν ἄρα ἐστὶ τὸ ΔΛ· ῥητὴ ἄρα καὶ ἡ ΔΜ καὶ σύμμετρος τῇ ΔΕ μήκει. πάλιν, ἐπεὶ μέσον ἐστὶ τὸ δὶς ὑπὸ τῶν ΑΓ, ΓΒ, τουτέστι τὸ ΜΖ, καὶ παρὰ ῥητήν ἐστι τὴν ΜΛ, ῥητὴ ἄρα ἐστὶ καὶ ἡ ΜΗ καὶ ἀσύμμετρος τῇ ΔΕ μήκει· ἀσύμμετρος ἄρα ἐστὶ καὶ ἡ ΔΜ τῇ ΜΗ μήκει. αἱ ΔΜ, ΜΗ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· ἐκ δύο ἄρα ὀνομάτων ἐστὶν ἡ ΔΗ.",
           "grc_lat": "estō meizōn hē AB diēirēmenē kata to G, hōste meizona einai tēn AG tēs GB, rhētē de hē DE, kai tōi apo tēs AB ison para tēn DE parabeblēsthō to DZ parallēlogrammon platos poioun tēn DĒ; legō, hoti hē DĒ ek dyo onomatōn esti tetartē. Kateskeuasthō ta auta tois prodedeigmenois. kai epei meizōn estin hē AB diēirēmenē kata to G, hai AG, GB dynamei eisin asymmetroi poiousai to men synkeimenon ek tōn ap' autōn tetragōnōn rhēton, to de hyp' autōn meson. epei oun rhēton esti to synkeimenon ek tōn apo tōn AG, GB, rhēton ara esti to DL; rhētē ara kai hē DM kai symmetros tēi DE mēkei. palin, epei meson esti to dis hypo tōn AG, GB, toutesti to MZ, kai para rhētēn esti tēn ML, rhētē ara esti kai hē MĒ kai asymmetros tēi DE mēkei; asymmetros ara esti kai hē DM tēi MĒ mēkei. hai DM, MĒ ara rhētai eisi dynamei monon symmetroi; ek dyo ara onomatōn estin hē DĒ.",
           "en": "Let AB be a major straight line divided at C, so that AC is greater than CB; let DE be a rational straight line, and to DE let there be applied the parallelogram DF equal to the square on AB and producing DG as its breadth; I say that DG is a fourth binomial straight line. Let the same construction be made as before shown. Then, since AB is a major straight line divided at C, AC, CB are straight lines incommensurable in square which make the sum of the squares on them rational, but the rectangle contained by them medial. [X. 39]",
-          "cs": "Ježto tedy AC* je s CB* nesouměřitelné, s proto nesouměřitelné jest i DH s KL; F HL 0 F atak i DK je s KM nesouměřitelná.",
+          "cs": "Nezměrnou větší budiž AB, jsouc rozdělena v C, tak, aby byla AC > CB, změrnou pak DF, a k DF přistavme DF stejné s AP?, šířkou činící DC; pravím, že DG jest dvoučástnice čtvrtá.",
           "cs_mod": "Nechť jsou dány veličiny či úsečky AB, C, AC, CB, DE (podle X.39). Úkolem je dokázat či sestrojit požadovanou souměřitelnost či iracionální vztah podle X.63."
         },
         {
@@ -14812,7 +14812,7 @@
           "grc": "δεικτέον δή,",
           "grc_lat": "deikteon dē,",
           "en": "Since then the sum of the squares on AC, CB is rational, therefore DL is rational; therefore DM is also rational and commensurable in length with DE. [X.",
-          "cs": "Když pak jsou dvě přímky nestejné a k větší se přistaví rovnoběžník rovný ACB čtvrtině čtverce přímky menší,",
+          "cs": "Upravme totéž jako v předešlých důkazech. A ježto AB jest nezměrná větší, jsouc rozdělena v C;",
           "cs_mod": "Sestrojme pomocné úsečky a obdélníky (DF, DG, DL, DM,"
         },
         {
@@ -14840,7 +14840,7 @@
           "grc": "ὅτι καὶ",
           "grc_lat": "hoti kai",
           "en": "20] Again, since twice the rectangle AC, CB, that is, MF, is medial, and it is applied to the rational straight line ML, therefore MG is also rational and incommensurable in length with DE; [X.",
-          "cs": "tak aby se mu nedostávalo doplňku čtvercového,",
+          "cs": "jsou AC, CB ve dvojmoci nesouměřitelné, součet čtverců činíce změrným, pravoúhelník pak středním (X. xxxIx.). Ježto tedy součet 4- CB?",
           "cs_mod": "MF) (podle X.20, X.22, X.13,"
         },
         {
@@ -14865,7 +14865,7 @@
           "grc": "τετάρτη.",
           "grc_lat": "tetartē.",
           "en": "22] therefore DM is also incommensurable in length with MG. [X. 13] Therefore DM, MG are rational straight lines commensurable in square only; therefore DG is binomial. [X. 36]",
-          "cs": "a dělí ji v části nesouměřitelné, rozdíl čtverců jejich bude čtverec přímky s delší nesouměřitelné dle délky (X xvm.); tedy DW*> MG? o čtverec přímky s DM nesouměřitelné.",
+          "cs": "je změrný, tedy změrné jest i DL; pročež i DM je změrná a s DE dle délky souměřitelná. Dále, ježto 2 AC'X CB, t.",
           "cs_mod": "X.36). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -14893,7 +14893,7 @@
           "grc": "ὁμοίως δὴ δείξομεν τοῖς πρότερον, ὅτι μείζων ἐστὶν ἡ ΔΜ τῆς ΜΗ, καὶ ὅτι τὸ ὑπὸ ΔΚΜ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΜΝ. ἐπεὶ οὖν ἀσύμμετρόν ἐστι τὸ ἀπὸ τῆς ΑΓ τῷ ἀπὸ τῆς ΓΒ, ἀσύμμετρον ἄρα ἐστὶ καὶ τὸ ΔΘ τῷ ΚΛ· ὥστε ἀσύμμετρος καὶ ἡ ΔΚ τῇ ΚΜ ἐστιν. ἐὰν δὲ ὦσι δύο εὐθεῖαι ἄνισοι, τῷ δὲ τετάρτῳ μέρει τοῦ ἀπὸ τῆς ἐλάσσονος ἴσον παραλληλόγραμμον παρὰ τὴν μείζονα παραβληθῇ ἐλλεῖπον εἴδει τετραγώνῳ καὶ εἰς ἀσύμμετρα αὐτὴν διαιρῇ, ἡ μείζων τῆς ἐλάσσονος μεῖζον δυνήσεται τῷ ἀπὸ ἀσυμμέτρου ἑαυτῇ μήκει·",
           "grc_lat": "homoiōs dē deixomen tois proteron, hoti meizōn estin hē DM tēs MĒ, kai hoti to hypo DKM ison esti tōi apo tēs MN. epei oun asymmetron esti to apo tēs AG tōi apo tēs GB, asymmetron ara esti kai to DTH tōi KL; hōste asymmetros kai hē DK tēi KM estin. ean de ōsi dyo eutheiai anisoi, tōi de tetartōi merei tou apo tēs elassonos ison parallēlogrammon para tēn meizona parablēthēi elleipon eidei tetragōnōi kai eis asymmetra autēn diairēi, hē meizōn tēs elassonos meizon dynēsetai tōi apo asymmetrou heautēi mēkei;",
           "en": "It is to be proved that it is also a fourth binomial straight line. In manner similar to the foregoing we can prove that DM is greater than MG, and that the rectangle DK, KM is equal to the square on MN.",
-          "cs": "Také jsou DM, MG změrné, jen ve dvojmoci souměřitelné, a DM jest souměřitelná s danou změrnou DE.",
+          "cs": "j. MF, je střední a přistaveno ke změrné ML, změrná tedy jest i MG a s DE dle délky nesouměřitelná (X. xxI1.); pročež i DM je s MG dle délky nesouměřitelná. Tedy DM, MG jsou změrné, jen ve dvojmoci souměřitelné; pročež DG je dvoučástnice. Má se dokázati, že také čtvrtá to o to D M N 6 Podobně zajisté jako dříve dokážeme, že DM> NGaDĎDKxKM = MN. Ježto tedy AC* je s CB* nesouměřitelné, s proto nesouměřitelné jest i DH s KL; F HL 0 F atak i DK je s KM nesouměřitelná.",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle VI.1, X.ii) plyne, že hledaná relace mezi AB, C, AC, CB, DE platí bez výjimky."
         },
         {
@@ -14919,7 +14919,7 @@
           "grc": "ἡ ΔΜ ἄρα τῆς ΜΗ μεῖζον δύναται τῷ ἀπὸ ἀσυμμέτρου ἑαυτῇ. καί εἰσιν αἱ ΔΜ, ΜΗ ῥηταὶ δυνάμει μόνον σύμμετροι, καὶ ἡ ΔΜ σύμμετρός ἐστι τῇ ἐκκειμένῃ ῥητῇ τῇ ΔΕ.",
           "grc_lat": "hē DM ara tēs MĒ meizon dynatai tōi apo asymmetrou heautēi. kai eisin hai DM, MĒ rhētai dynamei monon symmetroi, kai hē DM symmetros esti tēi ekkeimenēi rhētēi tēi DE.",
           "en": "Since then the square on AC is incommensurable with the square on CB, therefore DH is also incommensurable with KL, so that DK is also incommensurable with KM. [VI. 1, X. 11]",
-          "cs": "Tedy DG je dvoučástnice čtvrtá (vým. druhých č. 4.",
+          "cs": "Když pak jsou dvě přímky nestejné a k větší se přistaví rovnoběžník rovný ACB čtvrtině čtverce přímky menší, tak aby se mu nedostávalo doplňku čtvercového, a dělí ji v části nesouměřitelné, rozdíl čtverců jejich bude čtverec přímky s delší nesouměřitelné dle délky (X xvm.); tedy DW*> MG? o čtverec přímky s DM nesouměřitelné. Také jsou DM, MG změrné, jen ve dvojmoci souměřitelné, a DM jest souměřitelná s danou změrnou DE. Tedy DG je dvoučástnice čtvrtá (vým. druhých č. 4.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -15261,7 +15261,7 @@
           "grc": "τὸ ἀπὸ τῆς δύο μέσα δυναμένης παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ τὴν ἐκ δύο ὀνομάτων ἕκτην.",
           "grc_lat": "to apo tēs dyo mesa dynamenēs para rhētēn paraballomenon platos poiei tēn ek dyo onomatōn hektēn.",
           "en": "The square on the side of the sum of two medial areas applied to a rational straight line produces as breadth the sixth binomial.",
-          "cs": "LXv.",
+          "cs": "Čtverec základnice dvou útvarů středních přistavený* × ) ke změrné šířkou činí dvoučástnici šestou.",
           "cs_mod": "Čtverec nad stranou součtu dvou středních ploch přiložený k racionální úsečce dává jako šířku šestou dvojčlenku."
         },
         {
@@ -15281,7 +15281,7 @@
           "grc": "ἔστω δύο μέσα δυναμένη ἡ ΑΒ διῃρημένη κατὰ τὸ Γ, ῥητὴ δὲ ἔστω ἡ ΔΕ. καὶ παρὰ τὴν ΔΕ τῷ ἀπὸ τῆς ΑΒ ἴσον παραβεβλήσθω τὸ ΔΖ πλάτος ποιοῦν τὴν ΔΗ· λέγω, ὅτι ἡ ΔΗ ἐκ δύο ὀνομάτων ἐστὶν ἕκτη. Κατεσκευάσθω γὰρ τὰ αὐτὰ τοῖς πρότερον. καὶ ἐπεὶ ἡ ΑΒ δύο μέσα δυναμένη ἐστὶ διῃρημένη κατὰ τὸ Γ, αἱ ΑΓ, ΓΒ ἄρα δυνάμει εἰσὶν ἀσύμμετροι ποιοῦσαι τό τε συγκείμενον ἐκ τῶν ἀπʼ αὐτῶν τετραγώνων μέσον καὶ τὸ ὑπʼ αὐτῶν μέσον καὶ ἔτι ἀσύμμετρον τὸ ἐκ τῶν ἀπʼ αὐτῶν τετραγώνων συγκείμενον τῷ ὑπʼ αὐτῶν· ὥστε κατὰ τὰ προδεδειγμένα μέσον ἐστὶν ἑκάτερον τῶν ΔΛ, ΜΖ. καὶ παρὰ ῥητὴν τὴν ΔΕ παράκειται· ῥητὴ ἄρα ἐστὶν ἑκατέρα τῶν ΔΜ, ΜΗ καὶ ἀσύμμετρος τῇ ΔΕ μήκει. καὶ ἐπεὶ ἀσύμμετρόν ἐστι τὸ συγκείμενον ἐκ τῶν ἀπὸ τῶν ΑΓ, ΓΒ τῷ δὶς ὑπὸ τῶν ΑΓ, ΓΒ, ἀσύμμετρον ἄρα ἐστὶ τὸ ΔΛ τῷ ΜΖ. ἀσύμμετρος ἄρα καὶ ἡ ΔΜ τῇ ΜΗ· αἱ ΔΜ, ΜΗ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· ἐκ δύο ἄρα ὀνομάτων ἐστὶν ἡ ΔΗ.",
           "grc_lat": "estō dyo mesa dynamenē hē AB diēirēmenē kata to G, rhētē de estō hē DE. kai para tēn DE tōi apo tēs AB ison parabeblēsthō to DZ platos poioun tēn DĒ; legō, hoti hē DĒ ek dyo onomatōn estin hektē. Kateskeuasthō gar ta auta tois proteron. kai epei hē AB dyo mesa dynamenē esti diēirēmenē kata to G, hai AG, GB ara dynamei eisin asymmetroi poiousai to te synkeimenon ek tōn ap' autōn tetragōnōn meson kai to hyp' autōn meson kai eti asymmetron to ek tōn ap' autōn tetragōnōn synkeimenon tōi hyp' autōn; hōste kata ta prodedeigmena meson estin hekateron tōn DL, MZ. kai para rhētēn tēn DE parakeitai; rhētē ara estin hekatera tōn DM, MĒ kai asymmetros tēi DE mēkei. kai epei asymmetron esti to synkeimenon ek tōn apo tōn AG, GB tōi dis hypo tōn AG, GB, asymmetron ara esti to DL tōi MZ. asymmetros ara kai hē DM tēi MĒ; hai DM, MĒ ara rhētai eisi dynamei monon symmetroi; ek dyo ara onomatōn estin hē DĒ.",
           "en": "Let AB be the side of the sum of two medial areas, divided at C, let DE be a rational straight line, and let there be applied to DE the parallelogram DF equal to the square on AB, producing DG as its breadth; I say that DG is a sixth binomial straight line. For let the same construction be made as before. Then, since AB is the side of the sum of two medial areas, divided at C, therefore AC, CB are straight lines incommensurable in square which make the sum of the squares on them medial, the rectangle contained by them medial, and moreover the sum of the squares on them incommensurable with the rectangle contained by them, [X. 41] so that, in accordance with what was before proved, each of the rectangles DL, MF is medial.",
-          "cs": "Čtverec základnice dvou útvarů středních přistavený* × ) ke změrné šířkou činí dvoučástnici šestou. Základnicí dvou útvarů středních budiž AB, jsouc rozdělena v C, změrnou pak budiž DE, a k DE přístavme útvar DF stejný s AB\" šířkou činící DG; pravím, že DG je dvoučástnice šestá.",
+          "cs": "Základnicí dvou útvarů středních budiž AB, jsouc rozdělena v C, změrnou pak budiž DE, a k DE přístavme útvar DF stejný s AB\" šířkou činící DG; pravím, že DG je dvoučástnice šestá.",
           "cs_mod": "Nechť jsou dány veličiny či úsečky AB, C, DE, DF, DG (podle X.41). Úkolem je dokázat či sestrojit požadovanou souměřitelnost či iracionální vztah podle X.65."
         },
         {
@@ -15896,7 +15896,7 @@
           "grc": "ἐπεὶ γάρ ἐστιν ὡς ἡ ΑΕ πρὸς ΕΒ, ἡ ΓΖ πρὸς ΖΔ, καὶ ὡς ἄρα τὸ ἀπὸ τῆς ΑΕ πρὸς τὸ ὑπὸ τῶν ΑΕΒ, οὕτως τὸ ἀπὸ τῆς ΓΖ πρὸς τὸ ὑπὸ τῶν ΓΖΔ· ἐναλλὰξ ὡς τὸ ἀπὸ τῆς ΑΕ πρὸς τὸ ἀπὸ τῆς ΓΖ, οὕτως τὸ ὑπὸ τῶν ΑΕΒ πρὸς τὸ ὑπὸ τῶν ΓΖΔ. σύμμετρον δὲ τὸ ἀπὸ τῆς ΑΕ τῷ ἀπὸ τῆς ΓΖ·",
           "grc_lat": "epei gar estin hōs hē AE pros EB, hē GZ pros ZD, kai hōs ara to apo tēs AE pros to hypo tōn AEB, houtōs to apo tēs GZ pros to hypo tōn GZD; enallax hōs to apo tēs AE pros to apo tēs GZ, houtōs to hypo tōn AEB pros to hypo tōn GZD. symmetron de to apo tēs AE tōi apo tēs GZ;",
           "en": "But they were also proved medial; therefore CD is bimedial. I say next that it is also the same in order with AB. For since, as AE is to EB, so is CF to FD, therefore also, as the square on AE is to the rectangle AE, EB, so is the square on CF to the rectangle CF, FD;",
-          "cs": "A ježto AE: EP = CF: FD a jen. ve dvojmoci souměřic V2i D telné jsou AE, EB, také CF, FD jsou jen ve dvojmoci souměřitelné. Bylo pak dokázáno, že také střední; tedy CD je dvoustřednice. Pravím ovšem, že je také v pořadí táž jako AB. Neboť ježto AE: BB = CF : FD, tedy též A? : AE X Eč = CF*:CF>x FD; střídavě AB? :CP = AB>xEB:CF>x FD. Avšak AB, CF* jsou souměřitelné; tedy souměřitelné jsou též součiny AE x EB, CF'X FD(X. xi.).",
+          "cs": "A ježto AE: EP = CF: FD a jen. ve dvojmoci souměřic V2i D telné jsou AE, EB, také CF, FD jsou jen ve dvojmoci souměřitelné. Bylo pak dokázáno, že také střední; tedy CD je dvoustřednice. Pravím ovšem, že je také v pořadí táž jako AB. Neboť ježto AE: BB = CF : FD, tedy též A? : AE X Eč = CF*:CF>x FD; střídavě AB? :CP = AB>xEB:CF>x FD. Avšak AB, CF* jsou souměřitelné;",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle V.16) plyne, že hledaná relace mezi AB, CD, E, AE, EB platí bez výjimky."
         },
         {
@@ -15922,7 +15922,7 @@
           "grc": "σύμμετρον ἄρα καὶ τὸ ὑπὸ τῶν ΑΕΒ τῷ ὑπὸ τῶν ΓΖΔ. εἴτε οὖν ῥητόν ἐστι τὸ ὑπὸ τῶν ΑΕΒ, καὶ τὸ ὑπὸ τῶν ΓΖΔ ῥητόν ἐστιν καὶ διὰ τοῦτό ἐστιν ἐκ δύο μέσων πρώτη. εἴτε μέσον, μέσον, καί ἐστιν ἑκατέρα δευτέρα.",
           "grc_lat": "symmetron ara kai to hypo tōn AEB tōi hypo tōn GZD. eite oun rhēton esti to hypo tōn AEB, kai to hypo tōn GZD rhēton estin kai dia touto estin ek dyo mesōn prōtē. eite meson, meson, kai estin hekatera deutera.",
           "en": "therefore, alternately, as the square on AE is to the square on CF, so is the rectangle AE, EB to the rectangle CF, FD. [V. 16]",
-          "cs": "Jestli tedy AE'X EB změrné, také CF'X FD je změrné (a z té příčiny jest přímka dvoustředníce první); pakli střední, střední; a obě přímky jsou (dvoustřednice) druhé (X. xxxvII. xxxVIII.). A proto CD bude v pořadí táž jako AB; což právě bylo dokázati.",
+          "cs": "tedy souměřitelné jsou též součiny AE x EB, CF'X FD(X. xi.). Jestli tedy AE'X EB změrné, také CF'X FD je změrné (a z té příčiny jest přímka dvoustředníce první); pakli střední, střední; a obě přímky jsou (dvoustřednice) druhé (X. xxxvII. xxxVIII.).",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -15942,7 +15942,7 @@
           "grc": "καὶ διὰ τοῦτο ἔσται ἡ ΓΔ τῇ ΑΒ τῇ τάξει ἡ αὐτή· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "kai dia touto estai hē GD tēi AB tēi taxei hē autē; hoper edei deixai.",
           "en": "But the square on AE is commensurable with the square on CF; therefore the rectangle AE, EB is also commensurable with the rectangle CF, FD. If therefore the rectangle AE, EB is rational, the rectangle CF, FD is also rational, [and for this reason CD is a first bimedial]; [X. 37] but if medial, medial, [X. 23, Por.] and each of the straight lines AB, CD is a second bimedial. [X. 38] And for this reason CD will be the same in order with AB. Q. E. D.",
-          "cs": "Což právě bylo dokázati.",
+          "cs": "A proto CD bude v pořadí táž jako AB; což právě bylo dokázati.",
           "cs_mod": "Tím je věta X.67 dokázána (podle X.37, X.23, X.38): úsečka souměřitelná v délce s dvojstřednou je sama dvojstřednou téhož řádu.",
           "geom_step": 4
         }
@@ -18628,7 +18628,7 @@
           "grc": "τῇ μέσης ἀποτομῇ πρώτῃ μία μόνον προσαρμόζει εὐθεῖα μέση δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ, μετὰ δὲ τῆς ὅλης ῥητὸν περιέχουσα.",
           "grc_lat": "tēi mesēs apotomēi prōtēi mia monon prosarmozei eutheia mesē dynamei monon symmetros ousa tēi holēi, meta de tēs holēs rhēton periechousa.",
           "en": "To a first apotome of a medial straight line only one medial straight line can be annexed which is commensurable with the whole in square only and which contains with the whole a rational rectangle.",
-          "cs": "LXxx.",
+          "cs": "K střednicové úsečnici první pouze jediná přísluší přímka střední, s celou jen ve dvojmoci souměřitelná a objímající s celou útvar změrný.„ Nuže buď střednicovou úsečnicí první 42 a k AB příslušej BC; tedy AC, CB jsou střední, jen ve dvojmoci souměřitelné a objímají útvar změrný AC'X CB (X.",
           "cs_mod": "K první úsečnici střední lze připojit pouze jedinou odpovídající střední úsečku."
         },
         {
@@ -18648,7 +18648,7 @@
           "grc": "ἔστω γὰρ μέσης ἀποτομὴ πρώτη ἡ ΑΒ, καὶ τῇ ΑΒ προσαρμοζέτω ἡ ΒΓ· αἱ ΑΓ, ΓΒ ἄρα μέσαι εἰσὶ δυνάμει μόνον σύμμετροι ῥητὸν περιέχουσαι τὸ ὑπὸ τῶν ΑΓ, ΓΒ· λέγω, ὅτι τῇ ΑΒ ἑτέρα οὐ προσαρμόζει μέση δυνάμει μόνον σύμμετρος οὖσα τῇ ὅλῃ, μετὰ δὲ τῆς ὅλης ῥητὸν περιέχουσα.",
           "grc_lat": "estō gar mesēs apotomē prōtē hē AB, kai tēi AB prosarmozetō hē BG; hai AG, GB ara mesai eisi dynamei monon symmetroi rhēton periechousai to hypo tōn AG, GB; legō, hoti tēi AB hetera ou prosarmozei mesē dynamei monon symmetros ousa tēi holēi, meta de tēs holēs rhēton periechousa.",
           "en": "For let AB be a first apotome of a medial straight line, and let BC be an annex to AB; therefore AC, CB are medial straight lines commensurable in square only and such that the rectangle AC, CB which they contain is rational; [X. 74] I say that no other medial straight line can be annexed to AB which is commensurable with the whole in square only and which contains with the whole a rational area. For, if possible, let DB also be so annexed; therefore AD, DB are medial straight lines commensurable in square only and such that the rectangle AD, DB which they contain is rational. [X. 74]",
-          "cs": "K střednicové úsečnici první pouze jediná přísluší přímka střední, s celou jen ve dvojmoci souměřitelná a objímající s celou útvar změrný.„ Nuže buď střednicovou úsečnicí první 42 a k AB příslušej BC; tedy AC, CB jsou střední, jen ve dvojmoci souměřitelné a objímají útvar změrný AC'X CB (X. LxxIv.); pravím, že k AB jiná neAJ přísluší přímka střední, s celou jen ve dvojmoci souměřitelná a objímající s celou útvar změrný.",
+          "cs": "LxxIv.); pravím, že k AB jiná neAJ přísluší přímka střední, s celou jen ve dvojmoci souměřitelná a objímající s celou útvar změrný.",
           "cs_mod": "Nechť jsou dány veličiny či úsečky AB, BC, AC, DB, AD (podle X.74). Dokážeme požadovanou vlastnost souměřitelnosti či iracionality."
         },
         {
@@ -20714,7 +20714,7 @@
           "grc": "ὁ δὲ ΕΔ πρὸς τὸν ΔΖ λόγον οὐκ ἔχει, ὃν τετράγωνος ἀριθμὸς πρὸς τετράγωνον ἀριθμόν·",
           "grc_lat": "ho de ED pros ton DZ logon ouk echei, hon tetragōnos arithmos pros tetragōnon arithmon;",
           "en": "19, Por.] But ED has not to DF the ratio which a square number has to a square number;",
-          "cs": "pročež ani GB* nemá se k H* jako čtvercové číslo k číslu čtvercovému;",
+          "cs": "pročež ani GB* nemá se k H* jako čtvercové číslo k číslu čtvercovému; tedy BG je s / dle délky nesouměřitelná. I jest BG*Z GC*— A?*;",
           "cs_mod": "že hledaná relace mezi A, BG, DF, FE,"
         },
         {
@@ -20740,7 +20740,7 @@
           "grc": "οὐδʼ ἄρα τὸ ἀπὸ τῆς ΗΒ πρὸς τὸ ἀπὸ τῆς Θ λόγον ἔχει, ὃν τετράγωνος ἀριθμὸς πρὸς τετράγωνον ἀριθμόν· ἀσύμμετρος ἄρα ἐστὶν ἡ ΒΗ τῇ Θ μήκει. καὶ δύναται ἡ ΒΗ τῆς ΗΓ μεῖζον τῷ ἀπὸ τῆς Θ· ἡ ἄρα ΒΗ τῆς ΗΓ μεῖζον δύναται τῷ ἀπὸ ἀσυμμέτρου ἑαυτῇ. καί ἐστιν ὅλη ἡ ΒΗ σύμμετρος τῇ ἐκκειμένῃ ῥητῇ μήκει τῇ α. ἡ ἄρα ΒΓ ἀποτομή ἐστι τετάρτη.",
           "grc_lat": "oud' ara to apo tēs ĒB pros to apo tēs TH logon echei, hon tetragōnos arithmos pros tetragōnon arithmon; asymmetros ara estin hē BĒ tēi TH mēkei. kai dynatai hē BĒ tēs ĒG meizon tōi apo tēs TH; hē ara BĒ tēs ĒG meizon dynatai tōi apo asymmetrou heautēi. kai estin holē hē BĒ symmetros tēi ekkeimenēi rhētēi mēkei tēi a. hē ara BG apotomē esti tetartē.",
           "en": "therefore neither has the square on GB to the square on H the ratio which a square number has to a square number; therefore BG is incommensurable in length with H. [X. 9] And the square on BG is greater than the square on GC by the square on H; therefore the square on BG is greater than the square on GC by the square on a straight line incommensurable with BG.",
-          "cs": "tedy BG je s / dle délky nesouměřitelná. I jest BG*Z GC*— A?*; proto BG jest ve dvojmoci větší než GC o čtverec přímky s BG nesouměřitelné. A celá BG je dle délky s danou změrnou A souměřitelná; pročež BC jest úsečnice čtvrtá (vým. tř. č. 4.).",
+          "cs": "proto BG jest ve dvojmoci větší než GC o čtverec přímky s BG nesouměřitelné. A celá BG je dle délky s danou změrnou A souměřitelná; pročež BC jest úsečnice čtvrtá (vým. tř. č. 4.). Tedy nalezena jest úsečnice čtvrtá; což právě bylo dokázati.",
           "cs_mod": "DE platí bez výjimky. Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -20760,7 +20760,7 @@
           "grc": "εὕρηται ἄρα ἡ τετάρτη ἀποτομή· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "heurētai ara hē tetartē apotomē; hoper edei deixai.",
           "en": "And the whole BG is commensurable in length with the rational straight line A set out. Therefore BC is a fourth apotome. [X. Deff. III. 4] Therefore the fourth apotome has been found. Q. E. D.",
-          "cs": "Tedy nalezena jest úsečnice čtvrtá; což právě bylo dokázati.",
+          "cs": "Což právě bylo dokázati.",
           "cs_mod": "Tím je věta X.88 dokázána (podle III.4): sestrojiti čtvrtou úsečnici (4. apotomu).",
           "geom_step": 4
         }
@@ -20839,7 +20839,7 @@
           "grc": "εὑρεῖν τὴν πέμπτην ἀποτομήν.",
           "grc_lat": "heurein tēn pemptēn apotomēn.",
           "en": "To find the fifth apotome.",
-          "cs": "porjřo pp Najdi úsečnicí pátou.",
+          "cs": "Najdi úsečnicí pátou.",
           "cs_mod": "Sestrojiti pátou úsečnici (5. apotomu)."
         },
         {
@@ -21213,7 +21213,7 @@
           "grc": "ἕκτη.",
           "grc_lat": "hektē.",
           "en": "And, since BC has not to CD the ratio which a square number has to a square number, therefore neither has the square on FG to the square on GH the ratio which a square number has to a square number; therefore FG is incommensurable in length with GH. [X. 9] And both are rational; therefore FG, GH are rational straight lines commensurable in square only; therefore FH is an apotome. [X. 73] I say next that it is also a sixth apotome.",
-          "cs": "pročež FG je s GH dle délky nesouměřitelná. A obě jsou změrné; proto FG, GH jsou změrné, jen ve dvojmoci souměřitelné. Tedy FH jest úsečnice. Era Pravím ovšem, že také šestá. Neboť, ježto E: BC = A?*: FG*a BC:CD = FG*:GH*, stejnořadně tedy E:CD= B DOC A*:GH\".",
+          "cs": "pročež FG je s GH dle délky nesouměřitelná. A obě jsou změrné; proto FG, GH jsou změrné, jen ve dvojmoci souměřitelné. Tedy FH jest úsečnice. Era Pravím ovšem, že také šestá.",
           "cs_mod": "X.73). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -21241,7 +21241,7 @@
           "grc": "ἐπεὶ γάρ ἐστιν ὡς μὲν ὁ Ε πρὸς τὸν ΒΓ, οὕτως τὸ ἀπὸ τῆς Α πρὸς τὸ ἀπὸ τῆς ΖΗ, ὡς δὲ ὁ ΒΓ πρὸς τὸν ΓΔ, οὕτως τὸ ἀπὸ τῆς ΖΗ πρὸς τὸ ἀπὸ τῆς ΗΘ, διʼ ἴσου ἄρα ἐστὶν ὡς ὁ Ε πρὸς τὸν ΓΔ, οὕτως τὸ ἀπὸ τῆς Α πρὸς τὸ ἀπὸ τῆς ΗΘ. ὁ δὲ Ε πρὸς τὸν ΓΔ λόγον οὐκ ἔχει, ὃν τετράγωνος ἀριθμὸς πρὸς τετράγωνον ἀριθμόν· οὐδʼ ἄρα τὸ ἀπὸ τῆς Α πρὸς τὸ ἀπὸ τῆς ΗΘ λόγον ἔχει, ὃν τετράγωνος ἀριθμὸς πρὸς τετράγωνον ἀριθμόν·",
           "grc_lat": "epei gar estin hōs men ho E pros ton BG, houtōs to apo tēs A pros to apo tēs ZĒ, hōs de ho BG pros ton GD, houtōs to apo tēs ZĒ pros to apo tēs ĒTH, di' isou ara estin hōs ho E pros ton GD, houtōs to apo tēs A pros to apo tēs ĒTH. ho de E pros ton GD logon ouk echei, hon tetragōnos arithmos pros tetragōnon arithmon; oud' ara to apo tēs A pros to apo tēs ĒTH logon echei, hon tetragōnos arithmos pros tetragōnon arithmon;",
           "en": "For since, as E is to BC, so is the square on A to the square on FG, and, as BC is to CD, so is the square on FG to the square on GH, therefore, ex aequali, as E is to CD, so is the square on A to the square on GH. [v. 22] But E has not to CD the ratio which a square number has to a square number;",
-          "cs": "Avšak ZE nemá se k CD jako čtvercové číslo k čísiu čtvercovému ; pročež nemá se ani A × ku GH? jako čtvercové číslo k číslu čtvercovému; tedy A je s GH dle délky nesouměřitelná; pročež ani FG ani GM není dle délky se změrnou A souměřitelná. Budiž tedy FG?—-GH*=— K*.",
+          "cs": "Neboť, ježto E: BC = A?*: FG*a BC:CD = FG*:GH*, stejnořadně tedy E:CD= B DOC A*:GH\". Avšak ZE nemá se k CD jako čtvercové číslo k čísiu čtvercovému ; pročež nemá se ani A × ku GH? jako čtvercové číslo k číslu čtvercovému; tedy A je s GH dle délky nesouměřitelná;",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle X.9) plyne,"
         },
         {
@@ -21267,7 +21267,7 @@
           "grc": "ἀσύμμετρος ἄρα ἐστὶν ἡ Α τῇ ΗΘ μήκει· οὐδετέρα ἄρα τῶν ΖΗ, ΗΘ σύμμετρός ἐστι τῇ Α ῥητῇ μήκει. ᾧ οὖν μεῖζόν ἐστι τὸ ἀπὸ τῆς ΖΗ τοῦ ἀπὸ τῆς ΗΘ, ἔστω τὸ ἀπὸ τῆς Κ.",
           "grc_lat": "asymmetros ara estin hē A tēi ĒTH mēkei; oudetera ara tōn ZĒ, ĒTH symmetros esti tēi A rhētēi mēkei. hōi oun meizon esti to apo tēs ZĒ tou apo tēs ĒTH, estō to apo tēs K.",
           "en": "therefore neither has the square on A to the square on GH the ratio which a square number has to a square number; therefore A is incommensurable in length with GH; [X.",
-          "cs": "Ježto tedy BC:CD= FG*:GH*?*, proto zvratně CB:BD = FG?*:K?*. Avšak CB nemá se k BD jako čtvercové číslo k číslu čtvercovému, tedy ani FG? nemá se ku K?",
+          "cs": "pročež ani FG ani GM není dle délky se změrnou A souměřitelná. Budiž tedy FG?—-GH*=— K*. Ježto tedy BC:CD= FG*:GH*?*, proto zvratně CB:BD = FG?*:K?*.",
           "cs_mod": "že hledaná relace mezi A, E, BC,"
         },
         {
@@ -21293,7 +21293,7 @@
           "grc": "ἐπεὶ οὖν ἐστιν ὡς ὁ ΒΓ πρὸς τὸν ΓΔ, οὕτως τὸ ἀπὸ τῆς ΖΗ πρὸς τὸ ἀπὸ τῆς ΗΘ, ἀναστρέψαντι ἄρα ἐστὶν ὡς ὁ ΓΒ πρὸς τὸν ΒΔ, οὕτως τὸ ἀπὸ τῆς ΖΗ πρὸς τὸ ἀπὸ τῆς Κ.",
           "grc_lat": "epei oun estin hōs ho BG pros ton GD, houtōs to apo tēs ZĒ pros to apo tēs ĒTH, anastrepsanti ara estin hōs ho GB pros ton BD, houtōs to apo tēs ZĒ pros to apo tēs K.",
           "en": "9] therefore neither of the straight lines FG, GH is commensurable in length with the rational straight line A.",
-          "cs": "jako čtvercové číslo k číslu čtvercovému;",
+          "cs": "Avšak CB nemá se k BD jako čtvercové číslo k číslu čtvercovému, tedy ani FG? nemá se ku K?",
           "cs_mod": "CD,"
         },
         {
@@ -21321,7 +21321,7 @@
           "grc": "ὁ δὲ ΓΒ πρὸς τὸν ΒΔ λόγον οὐκ ἔχει, ὃν τετράγωνος ἀριθμὸς πρὸς τετράγωνον ἀριθμόν· οὐδʼ ἄρα τὸ ἀπὸ τῆς ΖΗ πρὸς τὸ ἀπὸ τῆς Κ λόγον ἔχει, ὃν τετράγωνος ἀριθμὸς πρὸς τετράγωνον ἀριθμόν· ἀσύμμετρος ἄρα ἐστὶν ἡ ΖΗ τῇ Κ μήκει. καὶ δύναται ἡ ΖΗ τῆς ΗΘ μεῖζον τῷ ἀπὸ τῆς Κ· ἡ ΖΗ ἄρα τῆς ΗΘ μεῖζον δύναται τῷ ἀπὸ ἀσυμμέτρου ἑαυτῇ μήκει. καὶ οὐδετέρα τῶν ΖΗ, ΗΘ σύμμετρός ἐστι τῇ ἐκκειμένῃ ῥητῇ μήκει τῇ Α. ἡ ἄρα ΖΘ ἀποτομή ἐστιν ἕκτη.",
           "grc_lat": "ho de GB pros ton BD logon ouk echei, hon tetragōnos arithmos pros tetragōnon arithmon; oud' ara to apo tēs ZĒ pros to apo tēs K logon echei, hon tetragōnos arithmos pros tetragōnon arithmon; asymmetros ara estin hē ZĒ tēi K mēkei. kai dynatai hē ZĒ tēs ĒTH meizon tōi apo tēs K; hē ZĒ ara tēs ĒTH meizon dynatai tōi apo asymmetrou heautēi mēkei. kai oudetera tōn ZĒ, ĒTH symmetros esti tēi ekkeimenēi rhētēi mēkei tēi A. hē ara ZTH apotomē estin hektē.",
           "en": "Now let the square on K be that by which the square on FG is greater than the square on GH. Since then, as BC is to CD, so is the square on FG to the square on GH, therefore, convertendo, as CB is to BD, so is the square on FG to the square on K. [v. 19, Por.] But CB has not to BD the ratio which a square number has to a square number; therefore neither has the square on FG to the square on K the ratio which a square number has to a square number; therefore FG is incommensurable in length with K. [X. 9]",
-          "cs": "pročež FG je s K dle délky nesouměřitelná. A FG*—-GH*— K*\"; protož FG jest ve dvojmoci větší než GH o čtverec přímky s FG nesouměřitelné dle délky. Také ani FG ani GH není s danou změrnou A dle délky souměřitelná. Pročež F'H jest úsečnice šestá (vým. tř. č. 6.). Tedy nalezena jest úsečnice šestá FH; což právě bylo dokázati.",
+          "cs": "jako čtvercové číslo k číslu čtvercovému; pročež FG je s K dle délky nesouměřitelná. A FG*—-GH*— K*\"; protož FG jest ve dvojmoci větší než GH o čtverec přímky s FG nesouměřitelné dle délky. Také ani FG ani GH není s danou změrnou A dle délky souměřitelná. Pročež F'H jest úsečnice šestá (vým. tř. č. 6.).",
           "cs_mod": "BD platí bez výjimky. Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -21341,7 +21341,7 @@
           "grc": "εὕρηται ἄρα ἡ ἕκτη ἀποτομὴ ἡ ΖΘ· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "heurētai ara hē hektē apotomē hē ZTH; hoper edei deixai.",
           "en": "And the square on FG is greater than the square on GH by the square on K; therefore the square on FG is greater than the square on GH by the square on a straight line incommensurable in length with FG. And neither of the straight lines FG, GH is commensurable with the rational straight line A set out. Therefore FH is a sixth apotome. [X. Deff. III. 6] Therefore the sixth apotome FH has been found. Q. E. D.",
-          "cs": "Což právě bylo dokázati.",
+          "cs": "Tedy nalezena jest úsečnice šestá FH; což právě bylo dokázati.",
           "cs_mod": "Tím je věta X.90 dokázána (podle III.6): sestrojiti šestou úsečnici (6. apotomu).",
           "geom_step": 4
         }
@@ -22602,7 +22602,7 @@
           "grc": "ἐπεὶ γὰρ ῥητόν ἐστι τὸ ΑΚ καί ἐστιν ἴσον τοῖς ἀπὸ τῶν ΛΟ, ΟΝ τετραγώνοις, τὸ ἄρα συγκείμενον ἐκ τῶν ἀπὸ τῶν ΛΟ, ΟΝ ῥητόν ἐστιν.",
           "grc_lat": "epei gar rhēton esti to AK kai estin ison tois apo tōn LO, ON tetragōnois, to ara synkeimenon ek tōn apo tōn LO, ON rhēton estin.",
           "en": "But, as AF is to EG, so is AI to EK, and, as EG is to FG, so is EK to FK; [VI. 1] therefore EK is a mean proportional between AI, FK. [V. 11] But MN is also a mean proportional between the squares LM, NO, and AI is equal to LM, and FK to NO;",
-          "cs": "A jelikož bylo dokázáno, že AT je s FK nesouměřitelné, proto také čtverec ZP* jest nesouměřitelný s PN?",
+          "cs": "A jelikož bylo dokázáno, že AT je s FK nesouměřitelné,",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle VI.1,"
         },
         {
@@ -22627,7 +22627,7 @@
           "grc": "πάλιν, ἐπεὶ τὸ ΔΚ μέσον ἐστίν, καί ἐστιν ἴσον τὸ ΔΚ τῷ δὶς ὑπὸ τῶν ΛΟ, ΟΝ, τὸ ἄρα δὶς ὑπὸ τῶν ΛΟ, ΟΝ μέσον ἐστίν.",
           "grc_lat": "palin, epei to DK meson estin, kai estin ison to DK tōi dis hypo tōn LO, ON, to ara dis hypo tōn LO, ON meson estin.",
           "en": "therefore EK is also equal to MN. But DH is equal to EK, and LO is equal to MN; therefore the whole DK is equal to the gnomon UVW and NO.",
-          "cs": "Tedy ZP, PN jsou ve dvojmoci nesouměřitelné, činíce součet čtverců změrný, dvojnásobný pak pravoúhelník střední.",
+          "cs": "proto také čtverec ZP* jest nesouměřitelný s PN? Tedy ZP, PN jsou ve dvojmoci nesouměřitelné,",
           "cs_mod": "V.ii) plyne, že hledaná relace mezi AB, AC, AD,"
         },
         {
@@ -22651,7 +22651,7 @@
           "grc": "καὶ ἐπεὶ ἀσύμμετρον ἐδείχθη τὸ ΑΙ τῷ ΖΚ, ἀσύμμετρον ἄρα καὶ τὸ ἀπὸ τῆς ΛΟ τετράγωνον τῷ ἀπὸ τῆς ΟΝ τετραγώνῳ.",
           "grc_lat": "kai epei asymmetron edeichthē to AI tōi ZK, asymmetron ara kai to apo tēs LO tetragōnon tōi apo tēs ON tetragōnōi.",
           "en": "Since, then, the whole AK is equal to the squares LM, NO, and, in these, DK is equal to the gnomon UVW and the square NO, therefore the remainder AB is equal to ST, that is, to the square on LN;",
-          "cs": "Pročež ZN jest nezměrná řečená menší (X. lxxvii.), a LN*= AZ.",
+          "cs": "činíce součet čtverců změrný,",
           "cs_mod": "DG,"
         },
         {
@@ -22675,7 +22675,7 @@
           "grc": "αἱ ΛΟ, ΟΝ ἄρα δυνάμει εἰσὶν ἀσύμμετροι ποιοῦσαι τὸ μὲν συγκείμενον ἐκ τῶν ἀπʼ αὐτῶν τετραγώνων ῥητόν, τὸ δὲ δὶς ὑπʼ αὐτῶν μέσον. ἡ ΛΝ ἄρα ἄλογός ἐστιν ἡ καλουμένη ἐλάσσων· καὶ δύναται τὸ ΑΒ χωρίον.",
           "grc_lat": "hai LO, ON ara dynamei eisin asymmetroi poiousai to men synkeimenon ek tōn ap' autōn tetragōnōn rhēton, to de dis hyp' autōn meson. hē LN ara alogos estin hē kaloumenē elassōn; kai dynatai to AB chōrion.",
           "en": "therefore LN is the side of the area AB. I say that LN is the irrational straight line called minor. For, since AK is rational and is equal to the squares on LP, PN, therefore the sum of the squares on LP, PN is rational.",
-          "cs": "Tedy přímka ve dvojmoci stejná s AB jest nezměrná menší; což právě bylo dokázati.",
+          "cs": "dvojnásobný pak pravoúhelník střední. Pročež ZN jest nezměrná řečená menší (X. lxxvii.), a LN*= AZ.",
           "cs_mod": "AG platí bez výjimky. Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -22695,7 +22695,7 @@
           "grc": "ἡ ἄρα τὸ ΑΒ χωρίον δυναμένη ἐλάσσων ἐστίν· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "hē ara to AB chōrion dynamenē elassōn estin; hoper edei deixai.",
           "en": "Again, since DK is medial, and DK is equal to twice the rectangle LP, PN, therefore twice the rectangle LP, PN is medial. And, since AI was proved incommensurable with FK, therefore the square on LP is also incommensurable with the square on PN. Therefore LP, PN are straight lines incommensurable in square which make the sum of the squares on them rational, but twice the rectangle contained by them medial. Therefore LN is the irrational straight line called minor; [X. 76] and it is the side of the area AB. Therefore the side of the area AB is minor. Q. E. D.",
-          "cs": "Což právě bylo dokázati.",
+          "cs": "Tedy přímka ve dvojmoci stejná s AB jest nezměrná menší; což právě bylo dokázati.",
           "cs_mod": "Tím je věta X.94 dokázána (podle X.76): strana čtverce rovného obdélníku z racionální úsečky a čtvrté úsečnice je menší iracionální úsečka (minor).",
           "geom_step": 4
         }
@@ -22889,7 +22889,7 @@
           "grc": "ἐπεὶ γὰρ μέσον ἐδείχθη τὸ ΑΚ καί ἐστιν ἴσον τοῖς ἀπὸ τῶν ΛΟ, ΟΝ, τὸ ἄρα συγκείμενον ἐκ τῶν ἀπὸ τῶν ΛΟ, ΟΝ μέσον ἐστίν. πάλιν, ἐπεὶ ῥητόν ἐστι τὸ ΔΚ καί ἐστιν ἴσον τῷ δὶς ὑπὸ τῶν ΛΟ, ΟΝ, καὶ αὐτὸ ῥητόν ἐστιν. καὶ ἐπεὶ ἀσύμμετρόν ἐστι τὸ ΑΙ τῷ ΖΚ, ἀσύμμετρον ἄρα ἐστὶ καὶ τὸ ἀπὸ τῆς ΛΟ τῷ ἀπὸ τῆς ΟΝ·",
           "grc_lat": "epei gar meson edeichthē to AK kai estin ison tois apo tōn LO, ON, to ara synkeimenon ek tōn apo tōn LO, ON meson estin. palin, epei rhēton esti to DK kai estin ison tōi dis hypo tōn LO, ON, kai auto rhēton estin. kai epei asymmetron esti to AI tōi ZK, asymmetron ara esti kai to apo tēs LO tōi apo tēs ON;",
           "en": "Similarly then we can prove that LN is the side of the area AB. I say that LN is the straight line which produces with a rational area a medial whole. For, since AK was proved medial and is equal to the squares on LP, PN, therefore the sum of the squares on LP, PN is medial.",
-          "cs": "A ježto AI je s FK nesouměřitelné, proto nesouměřitelné jest i LP* s PM; tedy LZ, PN jsou ve dvojmoci nesouměřitelné a činí součet čtverců střední, dvojnásobný pak pravoúhelník změrný. Pročež zbývající ZN jest nezměrná řečená základnice útvaru se změrným celku střednímu rovného (X. LXxVII.); a LN'= AB.",
+          "cs": "A ježto AI je s FK nesouměřitelné, proto nesouměřitelné jest i LP* s PM; tedy LZ, PN jsou ve dvojmoci nesouměřitelné a činí součet čtverců střední, dvojnásobný pak pravoúhelník změrný.",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti plyne, že hledaná relace mezi AB, AC, AD, DG, AG platí bez výjimky."
         },
         {
@@ -22912,7 +22912,7 @@
           "grc": "αἱ ΛΟ, ΟΝ ἄρα δυνάμει εἰσὶν ἀσύμμετροι ποιοῦσαι τὸ μὲν συγκείμενον ἐκ τῶν ἀπʼ αὐτῶν τετραγώνων μέσον, τὸ δὲ δὶς ὑπʼ αὐτῶν ῥητόν. ἡ λοιπὴ ἄρα ἡ ΛΝ ἄλογός ἐστιν ἡ καλουμένη μετὰ ῥητοῦ μέσον τὸ ὅλον ποιοῦσα· καὶ δύναται τὸ ΑΒ χωρίον.",
           "grc_lat": "hai LO, ON ara dynamei eisin asymmetroi poiousai to men synkeimenon ek tōn ap' autōn tetragōnōn meson, to de dis hyp' autōn rhēton. hē loipē ara hē LN alogos estin hē kaloumenē meta rhētou meson to holon poiousa; kai dynatai to AB chōrion.",
           "en": "Again, since DK is rational and is equal to twice the rectangle LP, PN, the latter is itself also rational.",
-          "cs": "Tedy přímka ve dvojmoci s útvarem AB stejná jest základnice útvaru se změrným celku střednímu rovného; což právě bylo dokázati.",
+          "cs": "Pročež zbývající ZN jest nezměrná řečená základnice útvaru se změrným celku střednímu rovného (X. LXxVII.); a LN'= AB.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -22932,7 +22932,7 @@
           "grc": "ἡ τὸ ΑΒ ἄρα χωρίον δυναμένη μετὰ ῥητοῦ μέσον τὸ ὅλον ποιοῦσά ἐστιν· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "hē to AB ara chōrion dynamenē meta rhētou meson to holon poiousa estin; hoper edei deixai.",
           "en": "And, since AI is incommensurable with FK, therefore the square on LP is also incommensurable with the square on PN; therefore LP, PN are straight lines incommensurable in square which make the sum of the squares on them medial but twice the rectangle contained by them rational. Therefore the remainder LN is the irrational straight line called that which produces with a rational area a medial whole; [X. 77] and it is the side of the area AB. Therefore the side of the area AB is a straight line which produces with a rational area a medial whole. Q. E. D.",
-          "cs": "Což právě bylo dokázati.",
+          "cs": "Tedy přímka ve dvojmoci s útvarem AB stejná jest základnice útvaru se změrným celku střednímu rovného; což právě bylo dokázati.",
           "cs_mod": "Tím je věta X.95 dokázána (podle X.77): strana čtverce rovného obdélníku z racionální úsečky a páté úsečnice je strana rozdílu střední a racionální plochy.",
           "geom_step": 4
         }
@@ -23074,7 +23074,7 @@
           "grc": "λέγω, ὅτι ἡ ΛΝ",
           "grc_lat": "legō, hoti hē LN",
           "en": "And, since AG, AC are rational straight lines commensurable in square only, AK is medial. [X. 21] Again, since AC, DG are rational straight lines and incommensurable in length, DK is also medial. [X.",
-          "cs": "Nuže k AD příslušej GD; tedy AG, GD jsou změrné, jen ve dvojmoci souměřitelné, a žádná z nich není dle délky souměřitelná s danou změrnou AC, celá pak AG jest ve dvojmoci větší než příslušná DE o čtverec přímky s AG dle délky nesouměřitelné.",
+          "cs": "Nuže k AD příslušej GD; tedy AG, GD jsou změrné, jen ve dvojmoci souměřitelné,",
           "cs_mod": "Sestrojme pomocné úsečky a obdélníky (E, EG, AF, FG,"
         },
         {
@@ -23099,7 +23099,7 @@
           "grc": "ἡ μετὰ μέσου μέσον",
           "grc_lat": "hē meta mesou meson",
           "en": "21] Now, since AG, GD are commensurable in square only, therefore AG is incommensurable in length with GD.",
-          "cs": "Ježto tedy AAG?*>= GD\" / o čtverec přímky s AG dle délky nev souměřitelné, proto když se k AG přistaví útvar rovný čtvrtině čtverce DG?, p 7 ly tak aby se mu nedostávalo doplňku R : čtvercového, bude ji děliti v části nesouměřitelné (X. xviiiiii.).",
+          "cs": "a žádná z nich není dle délky souměřitelná s danou změrnou AC,",
           "cs_mod": "AI) (podle X.21, VI.1, X.ii,"
         },
         {
@@ -23127,7 +23127,7 @@
           "grc": "τὸ ὅλον ποιοῦσά ἐστιν.",
           "grc_lat": "to holon poiousa estin.",
           "en": "But, as AG is to GD, so is AK to KD; [VI. 1] therefore AK is incommensurable with KD. [X. 11] Now let the square LM be constructed equal to AI, and let NO equal to FK, and about the same angle, be subtracted; therefore the squares LM, NO are about the same diameter. [VI. 26]",
-          "cs": "Rozpolme tedy DG v E a k AG přistavmež útvar stejný s EG?, aby se mu nedostávalo doplňku čtvercového, a budiž to AF>xFG; tedy AF je s FG dle délky nesouměřitelná. A AF:FG = AI:FK; pročež AI je s FK nesouměřitelné. A ježto 46, AC jsou změrné, jen ve dvojmoci souměřitelné, AK je střední (X.",
+          "cs": "celá pak AG jest ve dvojmoci větší než příslušná DE o čtverec přímky s AG dle délky nesouměřitelné.",
           "cs_mod": "VI.26). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -23154,7 +23154,7 @@
           "grc": "ἐπεὶ γὰρ μέσον ἐδείχθη τὸ ΑΚ καί ἐστιν ἴσον τοῖς ἀπὸ τῶν ΛΟ, ΟΝ, τὸ ἄρα συγκείμενον ἐκ τῶν ἀπὸ τῶν ΛΟ, ΟΝ μέσον ἐστίν. πάλιν, ἐπεὶ μέσον ἐδείχθη τὸ ΔΚ καί ἐστιν ἴσον τῷ δὶς ὑπὸ τῶν ΛΟ, ΟΝ, καὶ τὸ δὶς ὑπὸ τῶν ΛΟ, ΟΝ μέσον ἐστίν. καὶ ἐπεὶ ἀσύμμετρον ἐδείχθη τὸ ΑΚ τῷ ΔΚ, ἀσύμμετρα ἄρα ἐστὶ καὶ τὰ ἀπὸ τῶν ΛΟ, ΟΝ τετράγωνα τῷ δὶς ὑπὸ τῶν ΛΟ, ΟΝ. καὶ ἐπεὶ ἀσύμμετρόν ἐστι τὸ ΑΙ τῷ ΖΚ, ἀσύμμετρον ἄρα καὶ τὸ ἀπὸ τῆς ΛΟ τῷ ἀπὸ τῆς ΟΝ·",
           "grc_lat": "epei gar meson edeichthē to AK kai estin ison tois apo tōn LO, ON, to ara synkeimenon ek tōn apo tōn LO, ON meson estin. palin, epei meson edeichthē to DK kai estin ison tōi dis hypo tōn LO, ON, kai to dis hypo tōn LO, ON meson estin. kai epei asymmetron edeichthē to AK tōi DK, asymmetra ara esti kai ta apo tōn LO, ON tetragōna tōi dis hypo tōn LO, ON. kai epei asymmetron esti to AI tōi ZK, asymmetron ara kai to apo tēs LO tōi apo tēs ON;",
           "en": "Let PR be their diameter, and let the figure be drawn. Then in manner similar to the above we can prove that LN is the side of the area AB. I say that LN is a straight line which produces with a medial area a medial whole.",
-          "cs": "xxi.). Dále ježto AC, DG jsou změrné a dle délky nesouměřitelné, také DK je střední. Ježto tedy AG, GD jsou jen ve dvojmoci souměřitelné, jest proto AG s GD dle délky nesouměřitelná. A AG:GD= AK:KD; pročež AK je s KD nesouměřítelné. Zřiďme tedy čtverec LM= AI a oddělmež NO = FK o témž úhlu; tedy LM, NO jsou na téže úhlopříčce. Úhlopříčkou jejich budiž PR a budiž obrazec vyznačen., Podobně zajisté jako svrchu dokážeme, že LN* = AB. Pravím, že ZN jest základnice útvaru se středním celku střednímu rovného. : Neboť, ježto bylo dokázáno, že AX je střední a stejné s LP*-PN*, tedy LP*4- PN* je střední. Ježto dále bylo dokázáno, že DK je střední a stejné s 2LP'X PN, také 2 LPX PN je střední. A ježto shledáno bylo AK s DK nesouměřitelným, také součet LP*4 PN* jest nesouměřitelný s 21,P × PN.",
+          "cs": "Ježto tedy AAG?*>= GD\" / o čtverec přímky s AG dle délky nev souměřitelné, proto když se k AG přistaví útvar rovný čtvrtině čtverce DG?, p 7 ly tak aby se mu nedostávalo doplňku R : čtvercového, bude ji děliti v části nesouměřitelné (X. xviiiiii.). Rozpolme tedy DG v E a k AG přistavmež útvar stejný s EG?, aby se mu nedostávalo doplňku čtvercového, a budiž to AF>xFG; tedy AF je s FG dle délky nesouměřitelná. A AF:FG = AI:FK; pročež AI je s FK nesouměřitelné. A ježto 46, AC jsou změrné, jen ve dvojmoci souměřitelné, AK je střední (X. xxi.). Dále ježto AC, DG jsou změrné a dle délky nesouměřitelné, také DK je střední. Ježto tedy AG, GD jsou jen ve dvojmoci souměřitelné, jest proto AG s GD dle délky nesouměřitelná. A AG:GD= AK:KD; pročež AK je s KD nesouměřítelné. Zřiďme tedy čtverec LM= AI a oddělmež NO = FK o témž úhlu; tedy LM, NO jsou na téže úhlopříčce. Úhlopříčkou jejich budiž PR a budiž obrazec vyznačen., Podobně zajisté jako svrchu dokážeme, že LN* = AB.",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti plyne, že hledaná relace mezi AB, AC, AD, DG, AG platí bez výjimky."
         },
         {
@@ -23178,7 +23178,7 @@
           "grc": "αἱ ΛΟ, ΟΝ ἄρα δυνάμει εἰσὶν ἀσύμμετροι ποιοῦσαι τό τε συγκείμενον ἐκ τῶν ἀπʼ αὐτῶν τετραγώνων μέσον καὶ τὸ δὶς ὑπʼ αὐτῶν μέσον ἔτι τε τὰ ἀπʼ αὐτῶν τετράγωνα ἀσύμμετρα τῷ δὶς ὑπʼ αὐτῶν. ἡ ἄρα ΛΝ ἄλογός ἐστιν ἡ καλουμένη μετὰ μέσου μέσον τὸ ὅλον ποιοῦσα· καὶ δύναται τὸ ΑΒ χωρίον.",
           "grc_lat": "hai LO, ON ara dynamei eisin asymmetroi poiousai to te synkeimenon ek tōn ap' autōn tetragōnōn meson kai to dis hyp' autōn meson eti te ta ap' autōn tetragōna asymmetra tōi dis hyp' autōn. hē ara LN alogos estin hē kaloumenē meta mesou meson to holon poiousa; kai dynatai to AB chōrion.",
           "en": "For, since AK was proved medial and is equal to the squares on LP, PN, therefore the sum of the squares on LP, PN is medial. Again, since DK was proved medial and is equal to twice the rectangle LP, PN, twice the rectangle LP, PN is also medial.",
-          "cs": "A ježto AZ je s FK nesouměřitelné, tedy nesouměřitelné též LP* s PN*; pročež LP, PN jsou ve dvojmoci nesouměřitelné, činíce součet čtverců střední a dvojnásobný pravoúheiník střední a mimo to součet čtverců s dvojnásobným pravoúhelníkem nesouměřitelný. Pročež LN jest nezměrná řečená základnice útvaru se středním celku střednímu rovného (X. LXXVIII.); a LN* = AB. Tedy přímka ve dvojmoci s útvarem stejná jest základnice útvaru se středním celku střednímu rovného; což právě bylo dokázati.",
+          "cs": "Pravím, že ZN jest základnice útvaru se středním celku střednímu rovného. : Neboť, ježto bylo dokázáno, že AX je střední a stejné s LP*-PN*, tedy LP*4- PN* je střední. Ježto dále bylo dokázáno, že DK je střední a stejné s 2LP'X PN, také 2 LPX PN je střední. A ježto shledáno bylo AK s DK nesouměřitelným, také součet LP*4 PN* jest nesouměřitelný s 21,P × PN. A ježto AZ je s FK nesouměřitelné, tedy nesouměřitelné též LP* s PN*; pročež LP, PN jsou ve dvojmoci nesouměřitelné, činíce součet čtverců střední a dvojnásobný pravoúheiník střední a mimo to součet čtverců s dvojnásobným pravoúhelníkem nesouměřitelný. Pročež LN jest nezměrná řečená základnice útvaru se středním celku střednímu rovného (X. LXXVIII.); a LN* = AB.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -23198,7 +23198,7 @@
           "grc": "ἡ ἄρα τὸ χωρίον δυναμένη μετὰ μέσου μέσον τὸ ὅλον ποιοῦσά ἐστιν· ὅπερ ἔδει δεῖξαι.",
           "grc_lat": "hē ara to chōrion dynamenē meta mesou meson to holon poiousa estin; hoper edei deixai.",
           "en": "And, since AK was proved incommensurable with DK, the squares on LP, PN are also incommensurable with twice the rectangle LP, PN. And, since AI is incommensurable with FK, therefore the square on LP is also incommensurable with the square on PN; therefore LP, PN are straight lines incommensurable in square which make the sum of the squares on them medial, twice the rectangle contained by them medial, and further the squares on them incommensurable with twice the rectangle contained by them. Therefore LN is the irrational straight line called that which produces with a medial area a medial whole; [X. 78] and it is the side of the area AB. Therefore the side of the area is a straight line which produces with a medial area a medial whole. Q. E. D.",
-          "cs": "Což právě bylo dokázati.",
+          "cs": "Tedy přímka ve dvojmoci s útvarem stejná jest základnice útvaru se středním celku střednímu rovného; což právě bylo dokázati.",
           "cs_mod": "Tím je věta X.96 dokázána (podle X.78): strana čtverce rovného obdélníku z racionální úsečky a šesté úsečnice je strana rozdílu dvou středních ploch.",
           "geom_step": 4
         }
@@ -24409,7 +24409,7 @@
           "grc": "ὡς ἄρα ἡ ΓΚ πρὸς τὴν ΜΝ, οὕτως ἐστὶν ἡ ΜΝ πρὸς τὴν ΚΜ· τὸ ἄρα ὑπὸ τῶν ΓΚ, ΚΜ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΜΝ, τουτέστι τῷ τετάρτῳ μέρει τοῦ ἀπὸ τῆς ΖΜ. ἐπεὶ οὖν δύο εὐθεῖαι ἄνισοί εἰσιν αἱ ΓΜ, ΜΖ, καὶ τῷ τετάρτῳ μέρει τοῦ ἀπὸ τῆς ΜΖ ἴσον παρὰ τὴν ΓΜ παραβέβληται ἐλλεῖπον εἴδει τετραγώνῳ τὸ ὑπὸ τῶν ΓΚ, ΚΜ καὶ εἰς ἀσύμμετρα αὐτὴν διαιρεῖ, ἡ ἄρα ΓΜ τῆς ΜΖ μεῖζον δύναται τῷ ἀπὸ ἀσυμμέτρου ἑαυτῇ. καί ἐστιν ὅλη ἡ ΓΜ σύμμετρος μήκει τῇ ἐκκειμένῃ ῥητῇ τῇ ΓΔ· ἡ ἄρα ΓΖ ἀποτομή ἐστι τετάρτη.",
           "grc_lat": "hōs ara hē GK pros tēn MN, houtōs estin hē MN pros tēn KM; to ara hypo tōn GK, KM ison esti tōi apo tēs MN, toutesti tōi tetartōi merei tou apo tēs ZM. epei oun dyo eutheiai anisoi eisin hai GM, MZ, kai tōi tetartōi merei tou apo tēs MZ ison para tēn GM parabeblētai elleipon eidei tetragōnōi to hypo tōn GK, KM kai eis asymmetra autēn diairei, hē ara GM tēs MZ meizon dynatai tōi apo asymmetrou heautēi. kai estin holē hē GM symmetros mēkei tēi ekkeimenēi rhētēi tēi GD; hē ara GZ apotomē esti tetartē.",
           "en": "And CH is equal to the square on AG, and KL equal to the square on GB; therefore CH is incommensurable with KL. But, as CH is to KL, so is CK to KM; [VI. 1] therefore CK is incommensurable in length with KM. [X. 11]",
-          "cs": "pročež nesouměřitelné jest CH s KL. Avšak CH:KL= CK: KM; tedy CX je s KM dle délky nesouměřitelná. A ježto AG?, G 5 × mají za střední úměrnou AG x GB a AG\"*= = CH, GB'= KL, AG'X GB= NL, tedy CH, KL mají za střední úměrnou NL; pročež CH: NL = NL: KL. Avšak CH:NL=CK:NM a NL:KL= NM:KM; tedy CK:MN= MN:KM. Pročež CK X KM= MN*— + FM?\". Ježto tedy CM, MF jsou dvě přímky nestejné a k CM jest přistaven útvar CK'X K*M stejný se 4+ MF*, takže se mu nedostává doplňku čtvercového, a dělí ji v části nesouměřitelné, proto CM? > MF* o čtverec přímky s CM nesouměřitelné (X. xviii.). Acelá CM je dle délky souměřitelná se změrnou CD; pročež CF jest úsečnice čtvrtá (vým. tř. č. 4.). Tedy čtverec přímky nezměrné menší atd.",
+          "cs": "pročež nesouměřitelné jest CH s KL. Avšak CH:KL= CK: KM; tedy CX je s KM dle délky nesouměřitelná. A ježto AG?, G 5 × mají za střední úměrnou AG x GB a AG\"*= = CH, GB'= KL, AG'X GB= NL, tedy CH, KL mají za střední úměrnou NL; pročež CH: NL = NL: KL. Avšak CH:NL=CK:NM a NL:KL= NM:KM; tedy CK:MN= MN:KM. Pročež CK X KM= MN*— + FM?\". Ježto tedy CM, MF jsou dvě přímky nestejné a k CM jest přistaven útvar CK'X K*M stejný se 4+ MF*, takže se mu nedostává doplňku čtvercového, a dělí ji v části nesouměřitelné, proto CM? > MF* o čtverec přímky s CM nesouměřitelné (X. xviii.). Acelá CM je dle délky souměřitelná se změrnou CD; pročež CF jest úsečnice čtvrtá (vým. tř. č. 4.).",
           "cs_mod": "BG platí bez výjimky. Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -24429,7 +24429,7 @@
           "grc": "τὸ ἄρα ἀπὸ ἐλάσσονος καὶ τὰ ἑξῆς.",
           "grc_lat": "to ara apo elassonos kai ta hexēs.",
           "en": "And, since the rectangle AG, GB is a mean proportional between the squares on AG, GB, and the square on AG is equal to CH, the square on GB to KL, and the rectangle AG, GB to NL, therefore NL is a mean proportional between CH, KL; therefore, as CH is to NL, so is NL to KL. But, as CH is to NL, so is CK to NM, and, as NL is to KL, so is NM to KM; [VI. 1] therefore, as CK is to MN, so is MN to KM; [V. 11] therefore the rectangle CK, KM is equal to the square on MN [VI. 17], that is, to the fourth part of the square on FM. Since then CM, MF are two unequal straight lines, and the rectangle CK, KM equal to the fourth part of the square on MF and deficient by a square figure has been applied to CM and divides it into incommensurable parts, therefore the square on CM is greater than the square on MF by the square on a straight line incommensurable with CM. [X. 18] And the whole CM is commensurable in length with the rational straight line CD set out; therefore CF is a fourth apotome. [X. Deff. III. 4] Therefore etc. Q. E. D.",
-          "cs": "Ctverec základnice útvaru, se změrným celku",
+          "cs": "Tedy čtverec přímky nezměrné menší atd.",
           "cs_mod": "Tím je věta X.100 dokázána (podle VI.1, V.ii, VI.17, X.18, III.4): čtverec nad menší iracionálou (minor) přiložený k racionální úsečce dává jako šířku čtvrtou úsečnici.",
           "geom_step": 4
         }
@@ -24523,7 +24523,7 @@
           "grc": "τὸ ἀπὸ τῆς μετὰ ῥητοῦ μέσον τὸ ὅλον ποιούσης παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν πέμπτην.",
           "grc_lat": "to apo tēs meta rhētou meson to holon poiousēs para rhētēn paraballomenon platos poiei apotomēn pemptēn.",
           "en": "The square on the straight line which produces with a rational area a medial whole, if applied to a rational straight line, produces as breadth a fifth apotome.",
-          "cs": "střednímu rovného, přistavený ku přímce změrné šířkou činí úsečnici pátou.",
+          "cs": "Ctverec základnice útvaru, se změrným celku střednímu rovného, přistavený ku přímce změrné šířkou činí úsečnici pátou.",
           "cs_mod": "Čtverec nad stranou rozdílu střední a racionální plochy přiložený k racionální úsečce dává jako šířku pátou úsečnici."
         },
         {
@@ -26880,7 +26880,7 @@
           "grc": "τὸ μὲν γὰρ ἀπὸ μέσης παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ῥητὴν καὶ ἀσύμμετρον τῇ, παρʼ ἣν παράκειται, μήκει, τὸ δὲ ἀπὸ ἀποτομῆς παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν πρώτην, τὸ δὲ ἀπὸ μέσης ἀποτομῆς πρώτης παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν δευτέραν, τὸ δὲ ἀπὸ μέσης ἀποτομῆς δευτέρας παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν τρίτην, τὸ δὲ ἀπὸ ἐλάσσονος παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν τετάρτην, τὸ δὲ ἀπὸ τῆς μετὰ ῥητοῦ μέσον τὸ ὅλον ποιούσης παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν πέμπτην, τὸ δὲ ἀπὸ τῆς μετὰ μέσου μέσον τὸ ὅλον ποιούσης παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν ἕκτην.",
           "grc_lat": "to men gar apo mesēs para rhētēn paraballomenon platos poiei rhētēn kai asymmetron tēi, par' hēn parakeitai, mēkei, to de apo apotomēs para rhētēn paraballomenon platos poiei apotomēn prōtēn, to de apo mesēs apotomēs prōtēs para rhētēn paraballomenon platos poiei apotomēn deuteran, to de apo mesēs apotomēs deuteras para rhētēn paraballomenon platos poiei apotomēn tritēn, to de apo elassonos para rhētēn paraballomenon platos poiei apotomēn tetartēn, to de apo tēs meta rhētou meson to holon poiousēs para rhētēn paraballomenon platos poiei apotomēn pemptēn, to de apo tēs meta mesou meson to holon poiousēs para rhētēn paraballomenon platos poiei apotomēn hektēn.",
           "en": "Let EF be the annex to it; therefore DF, FE are rational straight lines commensurable in square only, the square on DF is greater than the square on FE by the square on a straight line commensurable with DF, and DF is commensurable in length with the rational straight line DC set out. [X. Deff.",
-          "cs": "Nuže, možno-li, budiž; i dána buď změrná DC ak CD přístavme pravoúhelník CE stejný s AB?, šířkou činící DE Ježto tedy AB jest úsečnice, DE jest úsečnice první (X. xcvri.). K ní příslušej HF;",
+          "cs": "Nuže, možno-li, budiž; i dána buď změrná DC ak CD přístavme pravoúhelník CE stejný s AB?, šířkou činící DE Ježto tedy AB jest úsečnice, DE jest úsečnice první (X. xcvri.). K ní příslušej HF; tedy DF, FF jsou změrné, jen ve dvojmoci souměřitelné, a DF*> FE?",
           "cs_mod": "Sestrojme pomocné úsečky a obdélníky (DF, G, DG, GE,"
         },
         {
@@ -26905,7 +26905,7 @@
           "grc": "ἐπεὶ οὖν τὰ εἰρημένα πλάτη διαφέρει τοῦ τε πρώτου καὶ ἀλλήλων, τοῦ μὲν πρώτου, ὅτι ῥητή ἐστιν, ἀλλήλων δέ, ἐπεὶ τῇ τάξει οὐκ εἰσὶν αἱ αὐταί, δῆλον, ὡς καὶ αὐταὶ αἱ ἄλογοι διαφέρουσιν ἀλλήλων.",
           "grc_lat": "epei oun ta eirēmena platē diapherei tou te prōtou kai allēlōn, tou men prōtou, hoti rhētē estin, allēlōn de, epei tēi taxei ouk eisin hai autai, dēlon, hōs kai autai hai alogoi diapherousin allēlōn.",
           "en": "III. 1] Again, since AB is binomial, therefore DE is a first binomial straight line. [X.",
-          "cs": "tedy DF, FF jsou změrné, jen ve dvojmoci souměřitelné, a DF*> FE?",
+          "cs": "o čtverec přímky s DF souměřitelné a DF A——————————p je dle délky souměřitelná s danou změrnou DC (vým. tř. č. 1.). Dále, ježto AB je dvouD G EB T částnice, DE je tedy dvoučástnice první (X. lx.).",
           "cs_mod": "GF) (podle III.1, X.60,"
         },
         {
@@ -26931,7 +26931,7 @@
           "grc": "καὶ ἐπεὶ δέδεικται ἡ ἀποτομὴ οὐκ οὖσα ἡ αὐτὴ τῇ ἐκ δύο ὀνομάτων, ποιοῦσι δὲ πλάτη παρὰ ῥητὴν παραβαλλόμεναι αἱ μετὰ τὴν ἀποτομὴν ἀποτομὰς ἀκολούθως ἑκάστη τῇ τάξει τῇ καθʼ αὑτήν, αἱ δὲ μετὰ τὴν ἐκ δύο ὀνομάτων τὰς ἐκ δύο ὀνομάτων καὶ αὐταὶ τῇ τάξει ἀκολούθως, ἕτεραι ἄρα εἰσὶν αἱ μετὰ τὴν ἀποτομὴν καὶ ἕτεραι αἱ μετὰ τὴν ἐκ δύο ὀνομάτων, ὡς εἶναι τῇ τάξει πάσας ἀλόγους ιγ, μέσην, ἐκ δύο ὀνομάτων, ἐκ δύο μέσων πρώτην, ἐκ δύο μέσων δευτέραν,",
           "grc_lat": "kai epei dedeiktai hē apotomē ouk ousa hē autē tēi ek dyo onomatōn, poiousi de platē para rhētēn paraballomenai hai meta tēn apotomēn apotomas akolouthōs hekastē tēi taxei tēi kath' hautēn, hai de meta tēn ek dyo onomatōn tas ek dyo onomatōn kai autai tēi taxei akolouthōs, heterai ara eisin hai meta tēn apotomēn kai heterai hai meta tēn ek dyo onomatōn, hōs einai tēi taxei pasas alogous ig, mesēn, ek dyo onomatōn, ek dyo mesōn prōtēn, ek dyo mesōn deuteran,",
           "en": "60] Let it be divided into its terms at G, and let DG be the greater term; therefore DG, GE are rational straight lines commensurable in square only, the square on DG is greater than the square on GE by the square on a straight line commensurable with DG, and the greater term DG is commensurable in length with the rational straight line DC set out. [X. Deff. II. 1]",
-          "cs": "o čtverec přímky s DF souměřitelné a DF A——————————p je dle délky souměřitelná s danou změrnou DC (vým. tř. č.",
+          "cs": "Rozdělena buď ve své části v G a větší částí buď DG; proto DG, GE jsou změrné, jen ve dvojmoci souměřitelné, a DG*> GE? o čtverec přímky s DG souměřitelné a větší část DG je dle délky souměřitelná s danou změrnou DC (vým. dr. č. 1.). Tedy také DF je d'e délky souměřitelná s DG; pročež i zbývající GF jest souměřitelná dle dělky s DF. (Ježto tedy DP jest souměřitelná s GF a DF je změrná, proto jest i G/' změrná.",
           "cs_mod": "II.1). Pomocí geometrického přiložení a úměr převedeme vztah na předchozí věty."
         },
         {
@@ -26959,7 +26959,7 @@
           "grc": "μείζονα, ῥητὸν καὶ μέσον δυναμένην, δύο μέσα δυναμένην,",
           "grc_lat": "meizona, rhēton kai meson dynamenēn, dyo mesa dynamenēn,",
           "en": "Therefore DF is also commensurable in length with DG; [X. 12] therefore the remainder GF is also commensurable in length with DF. [X. 15] But DF is incommensurable in length with EF; therefore FG is also incommensurable in length with EF. [X.",
-          "cs": "1.). Dále, ježto AB je dvouD G EB T částnice, DE je tedy dvoučástnice první (X. lx.). Rozdělena buď ve své části v G a větší částí buď DG; proto DG, GE jsou změrné, jen ve dvojmoci souměřitelné, a DG*> GE? o čtverec přímky s DG souměřitelné a větší část DG je dle délky souměřitelná s danou změrnou DC (vým. dr. č. 1.). Tedy také DF je d'e délky souměřitelná s DG; pročež i zbývající GF jest souměřitelná dle dělky s DF. (Ježto tedy DP jest souměřitelná s GF a DF je změrná, proto jest i G/' změrná.",
+          "cs": "Ježto tedy DF je dle délky souměřitelná s GF) a DF je dle délky nesouměřitelná s EF; nesouměřitelná tedy dle délky s EF jest i WG. Pročež GF, FE jsou změrné, jen ve dvojmoci souměřitelné; tedy EG jest úsečnice. Avšak i změrná; což právě jest nemožné. Tedy úsečnice není stejná s dvoučástnicí; což bylo dokázati. Úsečnice a přímky nezměrné od ní odvozené nejsou ani se střednicí ani vespolek stejné. Neboť čtverec střednice, přistaven jsa ke změrné, šířkou činí přímku změrnou a s tou, k níž jest přistaven, dle délky nesouměřitelnou (X. xxi.); čtverec pak úsečnice, přistaven jsa ke změrné, šířkou činí úsečnici první (X. xovmm.); a čtverec středm7 nicové úsečnice, přistaven jsa ke změrné, šířkou činí úsečnici druhou (X. xecvmnu.); a čtverec střednicové úsečniíce druhé, přistaven jsa ke změrné, šířkou činí úsečnici třetí (X. xcIx.); čtverec pak nezměrné menší, přistaven jsa ke změrné, šířkou činí úsečnici čtvrtou (X, c.); čtverec pak základnice útvaru se změrným celku střednímu rovného, přistaven jsa ke změrné, šířkou činí úsečnici pátou (X. c1.); a čtverec základnice útvaru se středním celku střednímu rovného, přistaven jsa ke změrné, šířkou činí úsečnici šestou (X. cm.). Ježto tedy řečené šířky jak od první tak i navzájem se liší, od první, jelikož to přímka změrná, navzájem pak, ježto nejsou v.",
           "cs_mod": "Z vlastností souměřitelnosti a úměrnosti (podle X.12, X.15, X.13, X.73) plyne, že hledaná relace mezi AB, DC, CE, DE, EF platí bez výjimky."
         },
         {
@@ -26984,7 +26984,7 @@
           "grc": "ἀποτομήν, μέσης ἀποτομὴν πρώτην,",
           "grc_lat": "apotomēn, mesēs apotomēn prōtēn,",
           "en": "13] Therefore GF, FE are rational straight lines commensurable in square only; therefore EG is an apotome. [X. 73]",
-          "cs": "Ježto tedy DF je dle délky souměřitelná s GF) a DF je dle délky nesouměřitelná s EF; nesouměřitelná tedy dle délky s EF jest i WG. Pročež GF, FE jsou změrné, jen ve dvojmoci souměřitelné; tedy EG jest úsečnice. Avšak i změrná; což právě jest nemožné.",
+          "cs": "pořadí tytéž, patrno, že i samy přímky nezměrné navzájem se liší. A ježto bylo dokázáno, že úsečnice není stejná s dvoučástnicí, a přímky od úsečnice odvozené, přistaveny jsouce ke změrné. šířkami činí úsečnice, každá dle svého pořadí, přímky pak od dvoučástnice odvozené činí dvoučástnice i samy dle svého pořadí; jedny tedy jsou odvozeninami úsečnice a druhé odvozeninami dvoučástnice, takže všech nezměrných přímek je v pořadí třináct : střednice, dvoučástnice, dvoustřednice první, dvoustřednice druhá, nezměrná větší, M základnice útvaru změrného a středního, základnice dvou útvarů středních, úsečnice, střednicová úsečnice první, 10. střednicová úsečnice druhá, 11. nezměrná menší, 12. základnice útvaru se změrným celku střednímu rovného, 13.",
           "cs_mod": "Každý dílčí poměr zachovává charakter souměřitelnosti v délce i ve čtverci."
         },
         {
@@ -27004,7 +27004,7 @@
           "grc": "μέσης ἀποτομὴν δευτέραν, ἐλάσσονα, μετὰ ῥητοῦ μέσον τὸ ὅλον ποιοῦσαν, μετὰ μέσου μέσον τὸ ὅλον ποιοῦσαν.",
           "grc_lat": "mesēs apotomēn deuteran, elassona, meta rhētou meson to holon poiousan, meta mesou meson to holon poiousan.",
           "en": "But it is also rational: which is impossible. Therefore the apotome is not the same with the binomial straight line. Q. E. D.",
-          "cs": "Tedy úsečnice není stejná s dvoučástnicí; což bylo dokázati.",
+          "cs": "základnice útvaru se středním celku střednímu rovného.*) PABrNXNÁMNnNo",
           "cs_mod": "Tím je věta X.111 dokázána: úsečnice (apotoma) není totožná s dvojčlenkou (binomickou úsečkou) — všech 13 druhů iracionál Knihy X je navzájem disjunktních.",
           "geom_step": 4
         }

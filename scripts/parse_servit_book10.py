@@ -35,15 +35,24 @@ EXACT_SEEDS = {
     16: r"Když\s+se\s+sečtou\s+dvě\s+veličiny\s+nesouměřitelné",
     32: r"Najdi\s+dvě\s+přímky\s+střední,\s+jen\s+ve\s+dvojmoci\s+sou-?\s*měřitelné,\s+aby\s+objímaly\s+útvar\s+střední",
     54: r"Když\s+útvar\s+objímají\s+přímka\s+změrná\s+a\s+dvoučást-?\s*nice\s+první",
+    59: r"Když\s+útvar\s+objímají\s+přímka\s+změrná\s+a\s+dvoučást-?\s*nice\s+šestá",
+    60: r"[ČC]tverec\s+přímky\s+dvoučástné\s+přistavený",
+    61: r"[ČC]tverec\s+dvoustřednice\s+první\s+přistavený",
+    62: r"[ČC]tverec\s+dvoustřednice\s+druhé\s+přistavený",
+    63: r"[ČC]tverec\s+nezměrné\s+větší\s+přistavený",
+    64: r"[ČC]tverec\s+základnice\s+útvaru\s+změrného\s+a\s+středního",
+    65: r"[ČC]tverec\s+základnice\s+dvou\s+útvarů\s+středních",
     68: r"Přímka\s+s\s+nezměrnou\s+větší\s+souměřitelná",
+    80: r"K\s+střednicové\s+úsečnici\s+první\s+pouze\s+jediná",
     83: r"K\s+základnici\s+útvaru\s+se\s+změrným\s+celku\s+střednímu",
     85: r"Najdi\s+úsečnici\s+první",
+    89: r"Najdi\s+úsečnic[ií]\s+pátou",
     91: r"Když\s+útvar\s+objímají\s+přímka\s+změrná\s+a\s+úsečnice\s+první",
     95: r"Když\s+útvar\s+objímají\s+přímka\s+změrná\s+a\s+úsečnice\s+pátá",
     96: r"Když\s+útvar\s+objímají\s+přímka\s+změrná\s+a\s+úsečnice\s+šestá",
-    97: r"Čtverec\s+úsečnice\s+přistavený\s+ku\s+přímce\s+změrné",
-    101: r"Čtverec\s+základnice\s+útvaru\s+se\s+změrným\s+celku\s+střednímu|[^\n]*přistavený\s+ku\s+přímce\s+změrné\s+šířkou\s+činí\s+úsečnici\s+pátou",
-    102: r"Čtverec\s+základnice\s+útvaru\s+se\s+středním\s+celku\s+střednímu",
+    97: r"[ČC]tverec\s+úsečnice\s+přistavený\s+ku\s+přímce\s+změrné",
+    101: r"[ČC]tverec\s+základnice\s+útvaru,?\s+se\s+změrným\s+celku\s+střednímu",
+    102: r"[ČC]tverec\s+základnice\s+útvaru\s+se\s+středním\s+celku\s+střednímu",
     103: r"Přímka\s+s\s+úsečnicí.{0,8}dle\s+délky\s+souměřitelná",
 }
 
@@ -54,6 +63,9 @@ def clean_servit_text(t: str) -> str:
     t = re.sub(r"-\s*\n\s*", "", t)
     t = t.replace("|", " ").replace("—=", " = ").replace("==", " = ").replace("><", " × ")
     t = t.replace("“", "„").replace("”", "“")
+    # Strip stray trailing/leading Roman numeral heading lines (e.g. LIX., LXv., LXxx., CI)
+    t = re.sub(r"(?m)^\s*[IVXLCivxlc]{1,8}\.?\s*$", "", t)
+    t = re.sub(r"\n\s*[IVXLCivxlc]{1,8}\.?\s*$", "", t)
     # Strip trailing Výtěžek (Lemma) / Výměry druhé/třetí belonging to the next proposition
     t = re.sub(r"\n\s*(?:Výměry\s+(?:druhé|třetí)|Výtěžek\.)[\s\S]*$", "", t)
     # Strip trailing numbered Servit scholium list after CXI
