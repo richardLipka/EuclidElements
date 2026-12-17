@@ -316,6 +316,21 @@ def validate_dataset(path="data/book1_prop1_10_aligned.json"):
                 else:
                     seen_cs[cs_norm] = seg["step"]
 
+        # 10. Guard against template 'undefined' bugs (missing roman / footnote source / literal 'undefined')
+        if not prop.get("roman"):
+            report["errors"].append(f"[{pid}] Chybí pole 'roman' (v UI by zobrazilo 'undefined.').")
+            p_errors += 1
+        for fi, fn in enumerate(prop.get("footnotes", []), 1):
+            if not fn.get("source"):
+                report["errors"].append(f"[{pid}#fn{fi}] Chybí pole 'source' u poznámky pod čarou (v UI by zobrazilo 'undefined').")
+                p_errors += 1
+            if not fn.get("text"):
+                report["errors"].append(f"[{pid}#fn{fi}] Chybí pole 'text' u poznámky pod čarou.")
+                p_errors += 1
+        if "undefined" in json.dumps(prop, ensure_ascii=False).lower():
+            report["errors"].append(f"[{pid}] Nalezen doslovný řetězec 'undefined' v datech věty!")
+            p_errors += 1
+
         report["stats"][pid] = {
             "segments": len(prop["segments"]),
             "footnotes": len(footnotes),

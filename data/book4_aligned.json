@@ -274,14 +274,16 @@
           "category": "axiomatika",
           "anchor": "podmínka řešitelnosti (diorismos)",
           "text": "Podmínka „D není delší než průměr“ je nezbytná i postačující díky větě III.15 (průměr je nejdelší tětivou kružnice).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · podmínka řešitelnosti (diorismos)"
         },
         {
           "id": "fn_IV.1_2",
           "category": "terminologie",
           "anchor": "zapustit do kružnice (ἐναρμόσαι)",
           "text": "Servítův výraz „zapustiti přímku do kruhu“ přesně překládá řecké ἐναρμόσαι (vložit jako tětivu, viz Def. IV.7).",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · zapustit do kružnice (ἐναρμόσαι)"
         }
       ],
       "negative_conditions": [
@@ -319,7 +321,8 @@
         ],
         "angles": [],
         "polygons": []
-      }
+      },
+      "roman": "I"
     },
     {
       "id": "IV.2",
@@ -527,14 +530,16 @@
           "category": "geometrie",
           "anchor": "podobnost před Knihou VI",
           "text": "V Knize IV Eukleidés ještě nemá definici podobných trojúhelníků (Kniha VI), proto mluví o trojúhelnících „stejnoúhlých“ (ἰσογώνιον).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · podobnost před Knihou VI"
         },
         {
           "id": "fn_IV.2_2",
           "category": "geometrie",
           "anchor": "klíč k pravidelnému pětiúhelníku",
           "text": "Konstrukce IV.2 bude přímo využita ve větě IV.11 k vepsání zlatého trojúhelníku (36°–72°–72°) do kružnice.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · klíč k pravidelnému pětiúhelníku"
         }
       ],
       "negative_conditions": [
@@ -583,7 +588,8 @@
           "ABC",
           "DEF"
         ]
-      }
+      },
+      "roman": "II"
     },
     {
       "id": "IV.3",
@@ -839,14 +845,16 @@
           "category": "geometrie",
           "anchor": "součet úhlů čtyřúhelníku",
           "text": "Eukleidés zde bez dalšího využívá fakt, že součet vnitřních úhlů čtyřúhelníku činí 4 pravé úhly (plyne okamžitě rozdělením na dva trojúhelníky podle I.32).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · součet úhlů čtyřúhelníku"
         },
         {
           "id": "fn_IV.3_2",
           "category": "axiomatika",
           "anchor": "protnutí sousedních tečen",
           "text": "Protože ∠AKB < 2R a úhly při A, B jsou pravé, součet zbývajících úhlů při protnutí tečen je ostře kladný (5. postulát zaručuje existenci vrcholů L, M, N).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · protnutí sousedních tečen"
         }
       ],
       "negative_conditions": [
@@ -905,7 +913,8 @@
           "DEF",
           "LMN"
         ]
-      }
+      },
+      "roman": "III"
     },
     {
       "id": "IV.4",
@@ -1116,14 +1125,16 @@
           "category": "geometrie",
           "anchor": "střed vepsané kružnice (incenter)",
           "text": "Z důkazu zároveň plyne, že všechny tři osy vnitřních úhlů trojúhelníku se protínají v jediném bodě D (třetí osa AD automaticky prochází D).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · střed vepsané kružnice (incenter)"
         },
         {
           "id": "fn_IV.4_2",
           "category": "axiomatika",
           "anchor": "protnutí os BD a CD",
           "text": "Protože ∠ABC + ∠ACB < 2R (I.17), je součet jejich polovin ∠DBC + ∠DCB < R < 2R, takže podle 5. postulátu se osy BD a CD skutečně protnou uvnitř trojúhelníku.",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · protnutí os BD a CD"
         }
       ],
       "negative_conditions": [
@@ -1176,7 +1187,8 @@
           "EBD",
           "FBD"
         ]
-      }
+      },
+      "roman": "IV"
     },
     {
       "id": "IV.5",
@@ -1467,14 +1479,16 @@
           "category": "geometrie",
           "anchor": "střed opsané kružnice (circumcenter)",
           "text": "Věta IV.5 dokazuje, že každým třem nekolineárním bodům lze opsat právě jednu kružnici a všechny tři osy stran se protínají v jednom bodě F.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · střed opsané kružnice (circumcenter)"
         },
         {
           "id": "fn_IV.5_2",
           "category": "geometrie",
           "anchor": "tři případy a porisma",
           "text": "Eukleidés poctivě rozlišuje všechny tři polohy středu F (ostroúhlý, pravoúhlý, tupoúhlý trojúhelník) — vyzkoušejte v obrázku potáhnout vrchol A!",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · tři případy a porisma"
         }
       ],
       "negative_conditions": [
@@ -1527,7 +1541,8 @@
         "polygons": [
           "ABC"
         ]
-      }
+      },
+      "roman": "V"
     },
     {
       "id": "IV.6",
@@ -1737,14 +1752,16 @@
           "category": "geometrie",
           "anchor": "strana vepsaného čtverce",
           "text": "Pro poloměr r má vepsaný čtverec délku strany a = r√2 a obsah S = 2r² (přesně polovina obsahu opsaného čtverce z IV.7).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · strana vepsaného čtverce"
         },
         {
           "id": "fn_IV.6_2",
           "category": "geometrie",
           "anchor": "první krok ke 4·2^k-úhelníkům",
           "text": "Rozpůlením 4 oblouků podle III.30 lze z IV.6 okamžitě sestrojit pravidelný 8-úhelník, 16-úhelník atd.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · první krok ke 4·2^k-úhelníkům"
         }
       ],
       "negative_conditions": [
@@ -1792,7 +1809,8 @@
         "polygons": [
           "ABCD"
         ]
-      }
+      },
+      "roman": "VI"
     },
     {
       "id": "IV.7",
@@ -2033,14 +2051,16 @@
           "category": "geometrie",
           "anchor": "poměr obsahů opsaného a vepsaného čtverce",
           "text": "Opsaný čtverec FGHK má stranu 2r a obsah 4r², tedy přesně dvojnásobek obsahu vepsaného čtverce z IV.6 (2r²) — slavný příklad z Platónova dialogu Menón.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · poměr obsahů opsaného a vepsaného čtverce"
         },
         {
           "id": "fn_IV.7_2",
           "category": "geometrie",
           "anchor": "využití v geometrické aproximaci π",
           "text": "Čtverce z IV.6 a IV.7 dávají základní hrubé sevření čísla π: 2√2 < π < 4.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · využití v geometrické aproximaci π"
         }
       ],
       "negative_conditions": [
@@ -2101,7 +2121,8 @@
           "FGHK",
           "GBEA"
         ]
-      }
+      },
+      "roman": "VII"
     },
     {
       "id": "IV.8",
@@ -2344,14 +2365,16 @@
           "category": "geometrie",
           "anchor": "poloměr vepsané kružnice",
           "text": "Poloměr vepsané kružnice čtverce o straně a je roven přesně polovině strany: r = a/2.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · poloměr vepsané kružnice"
         },
         {
           "id": "fn_IV.8_2",
           "category": "geometrie",
           "anchor": "střední příčky místo os úhlů",
           "text": "Na rozdíl od trojúhelníku (IV.4) zde Eukleidés nevyužívá osy úhlů, ale jednodušší střední příčky rovnoběžné se stranami.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · střední příčky místo os úhlů"
         }
       ],
       "negative_conditions": [
@@ -2416,7 +2439,8 @@
         "polygons": [
           "ABCD"
         ]
-      }
+      },
+      "roman": "VIII"
     },
     {
       "id": "IV.9",
@@ -2566,14 +2590,16 @@
           "category": "geometrie",
           "anchor": "poloměr opsané kružnice",
           "text": "Poloměr opsané kružnice čtverce o straně a je polovina úhlopříčky: R = a√2 / 2.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · poloměr opsané kružnice"
         },
         {
           "id": "fn_IV.9_2",
           "category": "geometrie",
           "anchor": "čtveřice IV.6–9",
           "text": "Věty IV.6–9 vyčerpávají všechny čtyři kombinace vepsání a opsání mezi kružnicí a čtvercem (analogicky k IV.2–5 pro trojúhelník a IV.11–14 pro pětiúhelník).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · čtveřice IV.6–9"
         }
       ],
       "negative_conditions": [
@@ -2622,7 +2648,8 @@
         "polygons": [
           "ABCD"
         ]
-      }
+      },
+      "roman": "IX"
     },
     {
       "id": "IV.10",
@@ -2977,14 +3004,16 @@
           "category": "geometrie",
           "anchor": "zlatý trojúhelník (36°–72°–72°)",
           "text": "Trojúhelník ABD z IV.10 je slavný „zlatý trojúhelník“: poměr jeho ramene ku základně je zlatý řez φ = (1 + √5)/2 ≈ 1,61803 a součet úhlů 36° + 72° + 72° = 180°.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · zlatý trojúhelník (36°–72°–72°)"
         },
         {
           "id": "fn_IV.10_2",
           "category": "algebra",
           "anchor": "mistrovská souhra Knihy II, III a IV",
           "text": "Důkaz IV.10 je jedním z nejkrásnějších míst celých Základů: spojuje geometrickou algebru zlatého řezu (II.11), obrácenou větu o mocnosti bodu (III.37) a úsekový úhel (III.32) bez jediného výpočtu!",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · mistrovská souhra Knihy II, III a IV"
         }
       ],
       "negative_conditions": [
@@ -3039,7 +3068,8 @@
           "ABD",
           "ACD"
         ]
-      }
+      },
+      "roman": "X"
     },
     {
       "id": "IV.11",
@@ -3351,14 +3381,16 @@
           "category": "geometrie",
           "anchor": "pythagorejský pentagram",
           "text": "Konstrukce pravidelného pětiúhelníku (a z jeho úhlopříček pentagramu) byla korunním klenotem pythagorejské geometrie; Eukleidés ji zde završuje elegantním dělením na pět 36° obvodových úhlů.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · pythagorejský pentagram"
         },
         {
           "id": "fn_IV.11_2",
           "category": "geometrie",
           "anchor": "základ pro pravidelný dvanáctistěn",
           "text": "Věta IV.11 je přímým základem pro konstrukci pravidelného dvanáctistěnu (dodekaedru) ve 13. knize (XIII.17).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · základ pro pravidelný dvanáctistěn"
         }
       ],
       "negative_conditions": [
@@ -3413,7 +3445,8 @@
           "ACD",
           "EDCB"
         ]
-      }
+      },
+      "roman": "XI"
     },
     {
       "id": "IV.12",
@@ -3786,14 +3819,16 @@
           "category": "geometrie",
           "anchor": "obecný princip opsání n-úhelníku",
           "text": "Stejný postup (tečny ve vrcholech vepsaného pravidelného n-úhelníku) funguje pro libovolný pravidelný n-úhelník — u pětiúhelníku jej Eukleidés provádí v plné detailní přísnosti.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · obecný princip opsání n-úhelníku"
         },
         {
           "id": "fn_IV.12_2",
           "category": "geometrie",
           "anchor": "délka tečen z vnějšího bodu",
           "text": "Krok 2 mimochodem dokazuje známou větu, že dvě tečny vedené z téhož vnějšího bodu K ke kružnici mají stejnou délku (KC = KD).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · délka tečen z vnějšího bodu"
         }
       ],
       "negative_conditions": [
@@ -3865,7 +3900,8 @@
           "ABCDE",
           "GHKLM"
         ]
-      }
+      },
+      "roman": "XII"
     },
     {
       "id": "IV.13",
@@ -4128,14 +4164,16 @@
           "category": "geometrie",
           "anchor": "shodnost středu vepsané a opsané kružnice",
           "text": "Bod F (průsečík os dvou sousedních úhlů) je středem jak vepsané kružnice (IV.13), tak opsané kružnice (IV.14) — jde o střed souměrnosti pravidelného pětiúhelníku.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · shodnost středu vepsané a opsané kružnice"
         },
         {
           "id": "fn_IV.13_2",
           "category": "geometrie",
           "anchor": "poloměr vepsané kružnice (apotéma)",
           "text": "Vzdálenost středu F od každé strany se nazývá apotéma a pro poloměr opsané kružnice R platí r = R · cos 36°.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · poloměr vepsané kružnice (apotéma)"
         }
       ],
       "negative_conditions": [
@@ -4199,7 +4237,8 @@
           "ABCDE",
           "GHKLM"
         ]
-      }
+      },
+      "roman": "XIII"
     },
     {
       "id": "IV.14",
@@ -4408,14 +4447,16 @@
           "category": "geometrie",
           "anchor": "uzavření čtveřice pětiúhelníku (IV.11–14)",
           "text": "Věty IV.11–14 završují kompletní cyklus vepsání a opsání kružnice a pravidelného pětiúhelníku.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · uzavření čtveřice pětiúhelníku (IV.11–14)"
         },
         {
           "id": "fn_IV.14_2",
           "category": "filologie",
           "anchor": "stručnost důkazu",
           "text": "Protože Eukleidés již v IV.13 podrobně dokázal, že osy dvou úhlů pravidelného pětiúhelníku určují symetrický střed F, je IV.14 podstatně kratší.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · stručnost důkazu"
         }
       ],
       "negative_conditions": [
@@ -4459,7 +4500,8 @@
         "polygons": [
           "ABCDE"
         ]
-      }
+      },
+      "roman": "XIV"
     },
     {
       "id": "IV.15",
@@ -4824,14 +4866,16 @@
           "category": "geometrie",
           "anchor": "porisma IV.15: a₆ = r",
           "text": "Důsledek (porisma) věty IV.15 — že strana pravidelného šestiúhelníku se rovná poloměru opsané kružnice — je nejznámější konstrukcí dělení kružnice kružítkem na 6 dílů.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · porisma IV.15: a₆ = r"
         },
         {
           "id": "fn_IV.15_2",
           "category": "geometrie",
           "anchor": "rovnostranný trojúhelník zdarma",
           "text": "Spojením každého druhého vrcholu šestiúhelníku (A, C, E) dostaneme okamžitě pravidelný trojúhelník vepsaný do kružnice — toho Eukleidés ihned využije v IV.16!",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · rovnostranný trojúhelník zdarma"
         }
       ],
       "negative_conditions": [
@@ -4897,7 +4941,8 @@
           "EGD",
           "FABCD"
         ]
-      }
+      },
+      "roman": "XV"
     },
     {
       "id": "IV.16",
@@ -5129,14 +5174,16 @@
           "category": "filologie",
           "anchor": "astronomický význam 15-úhelníku (Proklos)",
           "text": "Komentátor Proklos uvádí, že Eukleidés zařadil patnáctiúhelník na závěr Knihy IV kvůli astronomii: úhel jedné patnáctiny kruhu je 360°/15 = 24°, což byla v antice přesná přijímaná hodnota sklonu ekliptiky k rovníku!",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · astronomický význam 15-úhelníku (Proklos)"
         },
         {
           "id": "fn_IV.16_2",
           "category": "algebra",
           "anchor": "Gauss–Wantzelova věta (1796/1837)",
           "text": "Eukleidés v Knize IV umí sestrojit n-úhelníky pro n = 3, 4, 5, 6, 15 (a jejich 2^k-násobky). Teprve po 2100 letech objevil C. F. Gauss, že pravítkem a kružítkem lze sestrojit i 17-úhelník (a obecně součin mocniny 2 a různých Fermatových prvočísel 3, 5, 17, 257, 65537).",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · Gauss–Wantzelova věta (1796/1837)"
         }
       ],
       "negative_conditions": [
@@ -5178,7 +5225,9 @@
           "ABCD",
           "P15"
         ]
-      }
+      },
+      "roman": "XVI"
     }
-  ]
+  ],
+  "book": 4
 }

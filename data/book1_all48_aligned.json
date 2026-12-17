@@ -473,7 +473,8 @@
           "source": "Logika / Axiomy",
           "text": "Existence průsečíku C obou kružnic není zaručena Eukleidovými postuláty — vyžaduje axiom spojitosti (Dedekindův/kruhový)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.2",
@@ -743,7 +744,8 @@
           "source": "Rozdíl v překladu",
           "text": "Servít vypouští explicitní mezivětu „ἑκατέρα ἄρα τῶν ΑΛ, ΒΓ τῇ ΒΗ ἐστὶν ἴση“ (každá z AL, BC se rovná BG) a přechází rovnou k Zásadě 1."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.3",
@@ -966,7 +968,8 @@
           "source": "Negativní podmínka",
           "text": "Zkuste v obrázku roztáhnout úsečku C tak, aby byla delší než AB: kružnice DEF přestane protínat úsečku AB uvnitř a bod E se ztratí."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.4",
@@ -1310,7 +1313,8 @@
           "source": "Servít (1907)",
           "text": "Poznámka F. Servíta: „Eukl. opakuje do slova jako v záhlaví.“ Oba překlady (Heath i Servít) závěr zkracují."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.5",
@@ -1745,7 +1749,8 @@
           "source": "Úhel jako objekt",
           "text": "Zde Eukleidés provádí aritmetiku s úhly: od celého úhlu ∠ABG odečítá dílčí úhel ∠CBG, čímž získá ∠ABC."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.6",
@@ -1953,7 +1958,8 @@
           "source": "Aliasy úhlů",
           "text": "Úhel ∠DBC je totožný s úhlem ∠ABC, protože bod D leží na straně AB."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.7",
@@ -2181,7 +2187,8 @@
           "source": "Řetězec nerovností úhlů",
           "text": "Důkaz stojí na porovnávání úhlů: ∠ACD = ∠ADC > ∠DCB, a protože ∠CDB > ∠ADC, plyne ∠CDB ≫ ∠DCB (spor s ∠CDB = ∠DCB)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.8",
@@ -2476,7 +2483,8 @@
           "source": "Rozdíl v zápisu",
           "text": "Řecký originál i Servít v jedné větě střídají pořadí písmen téže strany (ΓΑ / CA a poté ΑΓ / AC); Heath sjednocuje na AC."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.9",
@@ -2717,7 +2725,8 @@
           "source": "Vnořené věty",
           "text": "Konstrukce a důkaz postupně řetězí I.3 → I.1 → I.8."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.10",
@@ -2939,7 +2948,8 @@
           "source": "Axiom uspořádání",
           "text": "Existence průsečíku D osy úhlu CD s úsečkou AB vyžaduje Paschův axiom (neplyne z Eukleidových 5 postulátů)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.11",
@@ -3184,7 +3194,8 @@
           "source": "Konstrukce pravého úhlu",
           "text": "První konstrukce pravého úhlu v Základech; využívá se v I.46, I.48 i v celé Knize II."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.12",
@@ -3435,7 +3446,8 @@
           "source": "Spuštění kolmice",
           "text": "Základ pro konstrukci výšky trojúhelníku (např. v kosinových větách II.12 a II.13)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.13",
@@ -3697,7 +3709,8 @@
           "source": "Terminologie (styčné / vedlejší úhly)",
           "text": "Servít (1907) nazývá vedlejší úhly „úhly styčné“; v moderní češtině používáme ustálený termín „vedlejší úhly“."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.14",
@@ -3904,7 +3917,8 @@
           "source": "Obrácená věta k I.13",
           "text": "Zatímco I.13 z přímky odvozuje součet 2R, I.14 ze součtu 2R na opačných stranách dokazuje, že body leží v jedné přímce."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.15",
@@ -4135,7 +4149,8 @@
           "source": "Vrcholové úhly",
           "text": "Servítův archaický tvar „úhly křižmo stojící / vrcholové“ je sjednocen na „vrcholové úhly“."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.16",
@@ -4469,7 +4484,8 @@
           "source": "Absolutní vs. sférická geometrie",
           "text": "I.16 je slavná věta absolutní geometrie (nepoužívá 5. postulát), ale selhává na kouli, kde lze sestrojit trojúhelník s vnějším úhlem menším než vnitřní."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.17",
@@ -4668,7 +4684,8 @@
           "source": "Bez 5. postulátu",
           "text": "Na rozdíl od I.32 (přesná rovnost 180°) dokazuje I.17 nerovnost < 180° čistě bez postulátu o rovnoběžkách."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.18",
@@ -4869,7 +4886,8 @@
           "source": "Monotonie strana–úhel",
           "text": "Spolu s I.19 dává úplnou ekvivalenci mezi uspořádáním délek stran a velikostí protějších úhlů v trojúhelníku."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.19",
@@ -5037,7 +5055,8 @@
           "source": "Trichotomický důkaz",
           "text": "Typický eukleidovský důkaz sporem přes tři vzájemně se vylučující případy (=, <, >)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.20",
@@ -5220,7 +5239,8 @@
           "source": "Trojúhelníková nerovnost",
           "text": "Jeden ze základních axiomů moderních metrických prostorů; v Základech je to dokazovaná věta."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.21",
@@ -5498,7 +5518,8 @@
           "source": "Skrytý Paschův axiom",
           "text": "Moderní axiomatika (Hilbert) zde vyžaduje axiom uspořádání pro existenci průsečíku E na úsečce AC."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.22",
@@ -5761,7 +5782,8 @@
           "source": "První explicitní diorismos",
           "text": "Jedna z prvních úloh, kde Eukleidés přímo v zadání vyslovuje nutnou podmínku řešitelnosti (diorismos)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.23",
@@ -5940,7 +5962,8 @@
           "source": "Přenos úhlu",
           "text": "Klíčový stavební kámen pro konstrukci rovnoběžek (I.31) i rovnoběžníků (I.42, I.44, I.45)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.24",
@@ -6211,7 +6234,8 @@
           "source": "Věta o pantu (Hinge theorem)",
           "text": "Geometrická verze monotonie kosinu: při pevných ramenech roste třetí strana s velikostí sevřeného úhlu."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.25",
@@ -6379,7 +6403,8 @@
           "source": "Obrácená věta k I.24",
           "text": "Důkaz je zcela analogický k přechodu z I.18 na I.19."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.26",
@@ -6833,7 +6858,8 @@
           "source": "Věty usu a uus",
           "text": "Věta I.26 uzavírá první blok Knihy I (absolutní geometrie trojúhelníků); od I.27 začíná teorie rovnoběžek."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.27",
@@ -7003,7 +7029,8 @@
           "source": "Existence rovnoběžek bez 5. postulátu",
           "text": "I.27 dokazuje existenci rovnoběžek v absolutní (tedy i hyperbolické) geometrii; teprve jednoznačnost vyžaduje Post. 5 v I.29."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.28",
@@ -7202,7 +7229,8 @@
           "source": "Terminologie (souhlasné úhly)",
           "text": "Servítův opis „vnitřnímu protějšímu na téže straně“ je v moderní češtině sjednocen na „souhlasné úhly“."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.29",
@@ -7508,7 +7536,8 @@
           "source": "Premiéra 5. postulátu",
           "text": "Věta I.29 je zlomovým bodem Knihy I: poprvé využívá postulát o rovnoběžkách (Post. 5), čímž odděluje eukleidovskou geometrii od neeukleidovských."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.30",
@@ -7685,7 +7714,8 @@
           "source": "Tranzitivita rovnoběžnosti",
           "text": "V eukleidovské rovině je relace rovnoběžnosti ekvivalencí (v hyperbolické geometrii tranzitivita neplatí)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.31",
@@ -7861,7 +7891,8 @@
           "source": "Konstrukce rovnoběžky",
           "text": "Jednoznačnost takto sestrojené rovnoběžky plyne až z I.29 (Post. 5)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.32",
@@ -8132,7 +8163,8 @@
           "source": "Součet úhlů v trojúhelníku",
           "text": "Eukleidova formulace „rovná se dvěma pravým úhlům“ se obejde bez úhlových stupňů (360° zavedli až pozdější astronomové)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.33",
@@ -8398,7 +8430,8 @@
           "source": "Kritérium rovnoběžníku",
           "text": "Spolu s I.34 zakládá teorii rovnoběžníků nezbytnou pro teorii obsahů I.35–I.48."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.34",
@@ -8701,7 +8734,8 @@
           "source": "Základní vlastnosti rovnoběžníku",
           "text": "Nejčastěji citovaná pomocná věta v důkazech Knihy II (rovnost protějších stran mřížky obdélníků)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.35",
@@ -8976,7 +9010,8 @@
           "source": "Obsah vs. shodnost",
           "text": "Zlomová věta: řecké ἴσον zde poprvé znamená rovnost obsahů neshodných útvarů (ekvidekomponovatelnost)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.36",
@@ -9183,7 +9218,8 @@
           "source": "Posun rovnoběžníku",
           "text": "Přímo použito v II.5, II.6 a II.8 k přesunu obdélníků při důkazech geometrické algebry."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.37",
@@ -9388,7 +9424,8 @@
           "source": "Střihová invariance trojúhelníku",
           "text": "Dnešní vzorec S = ½·a·v zde Eukleidés vyjadřuje čistě geometricky bez násobení délek."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.38",
@@ -9600,7 +9637,8 @@
           "source": "Těžnice půlí obsah",
           "text": "Přímý důsledek pro trojúhelníky se společným vrcholem a stejnými podzákladnami (I.42)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.39",
@@ -9774,7 +9812,8 @@
           "source": "Obrácená věta k I.37",
           "text": "Množina vrcholů trojúhelníků se stejným obsahem nad pevnou základnou tvoří rovnoběžku."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.40",
@@ -9954,7 +9993,8 @@
           "source": "Obrácená věta k I.38",
           "text": "Spolu s I.39 doplňuje úplnou charakterizaci rovnosti obsahů trojúhelníků."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.41",
@@ -10124,7 +10164,8 @@
           "source": "Dvojnásobek obsahu trojúhelníku",
           "text": "Bezprostředně předchází a umožňuje všechny transformace obsahů I.42, I.45 i I.47."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.42",
@@ -10411,7 +10452,8 @@
           "source": "Přeměna trojúhelníku na rovnoběžník",
           "text": "První stupeň řecké „aplikace ploch“ (παραβολὴ τῶν χωρίων)."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.43",
@@ -10596,7 +10638,8 @@
           "source": "Věta o doplňcích (παραπληρώματα)",
           "text": "Hlavní motor geometrické algebry v Knize II (II.4, II.5, II.6, II.7, II.8) i aplikace ploch v I.44."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.44",
@@ -10959,7 +11002,8 @@
           "source": "Přiložení plochy k úsečce",
           "text": "Věta I.44 geometricky realizuje operaci dělení b = S / a; používá se k sečtení libovolného počtu trojúhelníků v I.45."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.45",
@@ -11389,7 +11433,8 @@
           "source": "Přeměna mnohoúhelníku na rovnoběžník",
           "text": "Spolu s II.14 dokazuje, že každý mnohoúhelník lze pravítkem a kružítkem převést na čtverec téhož obsahu."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.46",
@@ -11682,7 +11727,8 @@
           "source": "Sestrojení čtverce",
           "text": "Nepostradatelná příprava pro Pythagorovu větu I.47 a pro celou Knihu II."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.47",
@@ -12119,7 +12165,8 @@
           "source": "Větrný mlýn (Pythagorova věta)",
           "text": "Rozloženo na 11 atomických operací; rozdělení čtverce BDEC rovnoběžkou AL zároveň dokazuje obě Eukleidovy věty o odvěsnách."
         }
-      ]
+      ],
+      "book": 1
     },
     {
       "id": "I.48",
@@ -12401,7 +12448,8 @@
           "source": "Obrácená Pythagorova věta",
           "text": "Doplněno explicitní „obsah čtverce nad stranou“ a algebraický zápis DA² + AC² = BA² + AC² pro větší přehlednost moderního čtenáře (používá ho i sám Servít)."
         }
-      ]
+      ],
+      "book": 1
     }
   ],
   "foundations": {
@@ -12741,5 +12789,6 @@
         "cs_mod": "Celek je vždy větší než kterákoli jeho vlastní část."
       }
     ]
-  }
+  },
+  "book": 1
 }

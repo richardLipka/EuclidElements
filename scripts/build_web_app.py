@@ -13,6 +13,16 @@ import re
 os.makedirs("web", exist_ok=True)
 
 
+def _int_to_roman(n):
+    vals = [(100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+    v, out = int(n), ""
+    for num, sym in vals:
+        while v >= num:
+            out += sym
+            v -= num
+    return out
+
+
 def clean_book(data, book_num):
     out = {
         "book": book_num,
@@ -22,6 +32,25 @@ def clean_book(data, book_num):
     }
     for p in data.get("propositions", []):
         wp = {k: v for k, v in p.items() if k != "raw_servit_refined"}
+        wp["book"] = wp.get("book") or book_num
+        if not wp.get("roman") and wp.get("number"):
+            wp["roman"] = _int_to_roman(wp["number"])
+        fns = []
+        for fn in wp.get("footnotes", []):
+            fn_copy = dict(fn)
+            if not fn_copy.get("source"):
+                anc = (fn_copy.get("anchor") or "").strip()
+                cat = (fn_copy.get("category") or "").strip()
+                if anc and cat:
+                    fn_copy["source"] = f"{cat.capitalize()} · {anc}"
+                elif anc:
+                    fn_copy["source"] = anc[0].upper() + anc[1:]
+                elif cat:
+                    fn_copy["source"] = cat.capitalize()
+                else:
+                    fn_copy["source"] = "Poznámka"
+            fns.append(fn_copy)
+        wp["footnotes"] = fns
         wp["segments"] = [
             {k: v for k, v in s.items() if k not in ("cs_mod_gemma", "cs_mod_note_gemma")}
             for s in p.get("segments", [])

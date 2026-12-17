@@ -295,16 +295,19 @@
           "category": "terminologie",
           "anchor": "pravoúhelník sevřený",
           "text": "Řecké spojení τὸ ὑπὸ τῶν Α, ΒΓ περιεχόμενον ὀρθογώνιον znamená doslova „pravoúhelník sevřený úsečkami A, BC“ (viz Def. II.1). Antická řecká matematika nenásobila délky jako reálná čísla, nýbrž konstruovala rovinný útvar – obdélník o daných stranách.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · pravoúhelník sevřený"
         },
         {
           "id": "fn_II.1_3",
           "category": "geometrie",
           "anchor": "libovolný počet dílů",
           "text": "Ačkoli Eukleidés na obrázku rozdělí úsečku BC na tři části (BD, DE, EC), postup je zjevně obecný pro libovolný konečný počet dílů — jde o geometrickou formu obecného distributivního zákona.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · libovolný počet dílů"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.2",
@@ -502,16 +505,19 @@
           "category": "geometrie",
           "anchor": "zvláštní případ II.1",
           "text": "Větu II.2 lze chápat jako speciální případ věty II.1, kde je první úsečka rovna celé druhé úsečce rozdělené na dvě části (a = b + c). Eukleidés ji však dokazuje samostatně přímým rozdělením čtverce ADEB.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · zvláštní případ II.1"
         },
         {
           "id": "fn_II.2_3",
           "category": "filologie",
           "anchor": "čtverec z úsečky",
           "text": "Servít (1907) překládá řecké τὸ ἀπὸ τῆς ΑΒ τετράγωνον doslovně jako „čtverec z AB“, což odpovídá modernímu „čtverec nad úsečkou AB“ (obsahově AB²).",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · čtverec z úsečky"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.3",
@@ -709,16 +715,19 @@
           "category": "geometrie",
           "anchor": "druhý speciální případ II.1",
           "text": "Společně s II.2 tvoří tato věta přípravný krok pro slavnou větu II.4: ukazuje, že obdélník nad celou úsečkou a jedním jejím dílem se rozpadne na obdélník z obou dílů a čtverec nad zvoleným dílem.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · druhý speciální případ II.1"
         },
         {
           "id": "fn_II.3_3",
           "category": "terminologie",
           "anchor": "nahodile rozdělena",
           "text": "Řecké ὡς ἔτυχεν („jak se náhodou stane“, u Servíta „nahodile“) znamená v Eukleidově jazyce „v libovolném vnitřním bodě“, tj. tvrzení platí pro jakékoli rozdělení úsečky na dvě kladné části.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · nahodile rozdělena"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.4",
@@ -1142,16 +1151,19 @@
           "category": "axiomatika",
           "anchor": "důsledek (porisma)",
           "text": "V závěru II.4 připojuje Eukleidés důležitý důsledek (řecky πόρισμα): v každém čtverci jsou rovnoběžníky ležící podél úhlopříčky rovněž čtverce. Tento fakt se v Knize II opakovaně využívá bez nového dokazování (v II.5, II.6, II.7, II.8).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · důsledek (porisma)"
         },
         {
           "id": "fn_II.4_3",
           "category": "filologie",
           "anchor": "doplňky",
           "text": "Řecký termín παραπληρώματα („doplňky“ kolem úhlopříčky rovnoběžníku, jejichž rovnost obsahu dokazuje věta I.43) je klíčovým nástrojem celé geometrické algebry v Knize II.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · doplňky"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.5",
@@ -1545,16 +1557,19 @@
           "category": "algebra",
           "anchor": "kvadratická rovnice",
           "text": "Historici matematiky (Zeuthen, Heath) upozorňují, že II.5 poskytuje geometrické řešení soustavy x + y = 2a, xy = S (tedy kvadratické rovnice x² − 2ax + S = 0): rozdělení úsečky AB tak, aby obdélník AD·DB měl daný obsah S, nastává pro CD = √(a² − S).",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · kvadratická rovnice"
         },
         {
           "id": "fn_II.5_4",
           "category": "geometrie",
           "anchor": "maximum obsahu",
           "text": "Z rovnosti AD·DB + CD² = CB² ihned plyne i izoperimetrický důsledek: mezi všemi obdélníky téhož obvodu (součtu stran AD + DB = AB) má největší obsah čtverec (když D splyne se středem C a CD = 0).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · maximum obsahu"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.6",
@@ -1980,16 +1995,19 @@
           "category": "terminologie",
           "anchor": "soudélník (gnómon)",
           "text": "Stejně jako v II.5 užívá Servít pro řecké γνώμων (gnómon) český výraz „soudélník“. Věta II.6 je přesným vnějším protějškem věty II.5: bod D zde neleží uvnitř AB, ale na jejím prodloužení.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · soudélník (gnómon)"
         },
         {
           "id": "fn_II.6_3",
           "category": "algebra",
           "anchor": "doplnění na čtverec",
           "text": "Z pohledu moderní algebry představuje II.6 geometrickou metodu „doplnění na čtverec“ pro rovnici x(x + 2a) = S (tj. x² + 2ax = S): přičtením a² k oběma stranám dostáváme (x + a)² = S + a². Právě tuto větu Eukleidés použije ve větě II.11 ke konstrukci zlatého řezu.",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · doplnění na čtverec"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.7",
@@ -2310,16 +2328,19 @@
           "category": "geometrie",
           "anchor": "dvojí započítání čtverce CF",
           "text": "Krása důkazu II.7 spočívá v principu inkluze a exkluze na plochách: součet dvou překrývajících se obdélníků AF + CE pokryje gnómon KLM jednou, ale rohový čtverec CF dvakrát, což je přesně důvod, proč se čtverec BC² objeví na levé straně rovnosti AB² + BC² = 2·AB·BC + AC².",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · dvojí započítání čtverce CF"
         },
         {
           "id": "fn_II.7_3",
           "category": "geometrie",
           "anchor": "příprava pro II.13",
           "text": "Věta II.7 je přímým základem pro důkaz zobecněné Pythagorovy (kosinové) věty pro ostroúhlé trojúhelníky ve větě II.13.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · příprava pro II.13"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.8",
@@ -2820,16 +2841,19 @@
           "category": "terminologie",
           "anchor": "dvojí linky",
           "text": "Řecké διπλοῦν καταγεγράφθω („nechť je obrazec narýsován dvojitě“, u Servíta „vyznačme dvojími linkami“) je zkrácený pokyn pro sestrojení dvojité mřížky rovnoběžek skrze body C, B a jejich průsečíky s úhlopříčkou DE — jedná se o vizuálně nejbohatší mřížkovou konstrukci v celých Základech.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · dvojí linky"
         },
         {
           "id": "fn_II.8_3",
           "category": "algebra",
           "anchor": "Legendrova identita",
           "text": "Identita 4ab + (a − b)² = (a + b)² je ekvivalentní zápisu (a + b)² − (a − b)² = 4ab. Eukleidés se vyhýbá odčítání záporných členů tím, že oba čtverce na levé straně sčítá.",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · Legendrova identita"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.9",
@@ -3439,16 +3463,19 @@
           "category": "geometrie",
           "anchor": "odklon od obdélníkových ploch",
           "text": "Počínaje větou II.9 mění Eukleidés strategii: místo přeskupování obdélníků a gnómónů (II.1–II.8) staví pomocný rovnoramenný pravoúhlý trojúhelník △AEB se všemi ostrými úhly 45° a využívá trojí aplikaci Pythagorovy věty (I.47).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · odklon od obdélníkových ploch"
         },
         {
           "id": "fn_II.9_3",
           "category": "filologie",
           "anchor": "polovina pravého úhlu",
           "text": "Řecký originál nepoužívá stupně (45°), nýbrž vždy formulaci ἡμίσεια ὀρθῆς („polovina pravého úhlu“). V modernizované češtině uvádíme 45° pro rychlou orientaci, ale zachováváme přesnou Eukleidovu logiku.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · polovina pravého úhlu"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.10",
@@ -4090,16 +4117,19 @@
           "category": "axiomatika",
           "anchor": "explicitní užití 5. postulátu",
           "text": "Věta II.10 je jedním z mála míst v Knize II, kde Eukleidés výslovně cituje 5. postulát o rovnoběžkách (Post. 5), aby zaručil, že prodloužené úsečky EB a FD se skutečně protnou v bodě G, protože součet vnitřních úhlů ∠FEB + ∠EFD je ostře menší než dva pravé.",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · explicitní užití 5. postulátu"
         },
         {
           "id": "fn_II.10_3",
           "category": "algebra",
           "anchor": "vnější dvojče II.9",
           "text": "Podobně jako II.6 doplňuje II.5 pro vnější bod D, je II.10 vnějším protějškem II.9. Společně II.9 a II.10 hrály v řecké teorii čísel důležitou roli při konstrukci tzv. stranových a úhlopříčných čísel (aproximace √2 u Theóna ze Smyrny).",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · vnější dvojče II.9"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.11",
@@ -4463,16 +4493,19 @@
           "category": "terminologie",
           "anchor": "krajní a střední poměr",
           "text": "V Knize II Eukleidés ještě nemá k dispozici teorii poměrů (Kniha V), proto zlatý řez formuluje čistě plošně: AB·BH = AH². Teprve v Knize VI (Def. VI.3 a věta VI.30) tutéž konstrukci nazve dělením v krajním a středním poměru (ἄκρος καὶ μέσος λόγος).",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · krajní a střední poměr"
         },
         {
           "id": "fn_II.11_3",
           "category": "geometrie",
           "anchor": "konstrukce pětiúhelníku",
           "text": "Tato konstrukce je klíčem k sestrojení rovnoramenného trojúhelníku s úhly 36°–72°–72° (IV.10) a následně pravidelného pětiúhelníku (IV.11) a dvanáctistěnu (XIII.17).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · konstrukce pětiúhelníku"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.12",
@@ -4719,16 +4752,19 @@
           "category": "geometrie",
           "anchor": "vnější pata výšky",
           "text": "U tupoúhlého trojúhelníku dopadá výška z vrcholu C vždy mimo stranu AB na její prodloužení (za vrchol tupého úhlu A). Díky tomu úsečka AD přirozeně reprezentuje kladnou délku |b · cos γ| a znaménko ve vzorci c² = a² + b² + 2·BA·AD je kladné.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · vnější pata výšky"
         },
         {
           "id": "fn_II.12_3",
           "category": "axiomatika",
           "anchor": "zobecnění I.47",
           "text": "Věty II.12 a II.13 společně s I.47 dávají úplnou klasifikaci trojúhelníků podle znaménka výrazu c² − (a² + b²): nulový pro pravý úhel, kladný pro tupý a záporný pro ostrý.",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · zobecnění I.47"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.13",
@@ -4975,16 +5011,19 @@
           "category": "axiomatika",
           "anchor": "skrytý předpoklad polohy paty D",
           "text": "Eukleidés formuluje větu pro ostroúhlý trojúhelník, v němž pata výšky D leží uvnitř strany CB. Ve skutečnosti platí identita pro libovolný ostrý úhel jakéhokoli trojúhelníku (i tupoúhlého), jen když leží D mimo CB, je nutné případ rozlišit — toto upřesnění doplnili až pozdější komentátoři (Simson, Heath).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · skrytý předpoklad polohy paty D"
         },
         {
           "id": "fn_II.13_3",
           "category": "filologie",
           "anchor": "Servítův algebraický zápis",
           "text": "Všimněte si, že František Servít (1907) v důkazu II.13 výrazně zkracuje Eukleidův slovní výklad pomocí moderních algebraických symbolů (CB² + BD² = 2 CB × BD + DC²), čímž je jeho text téměř třikrát stručnější než doslovný anglický překlad T. L. Heatha.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · Servítův algebraický zápis"
         }
-      ]
+      ],
+      "book": 2
     },
     {
       "id": "II.14",
@@ -5298,16 +5337,19 @@
           "category": "algebra",
           "anchor": "geometrická odmocnina",
           "text": "Závěrečná konstrukce EH² = BE·ED je přímou geometrickou konstrukcí geometrického průměru √(ab) (a pro b = 1 přímo druhé odmocniny √a) pomocí Thaletovy polokružnice a věty II.5.",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · geometrická odmocnina"
         },
         {
           "id": "fn_II.14_3",
           "category": "geometrie",
           "anchor": "vyvrcholení kvadratury mnohoúhelníků",
           "text": "Spojením vět I.45 (převod libovolného mnohoúhelníku na obdélník téhož obsahu) a II.14 (převod obdélníku na čtverec) Eukleidés završuje antický program kvadratury všech přímočarých rovinných útvarů. Kvadratura kruhu však těmito prostředky možná není (Lindemann 1882).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · vyvrcholení kvadratury mnohoúhelníků"
         }
-      ]
+      ],
+      "book": 2
     }
   ],
   "foundations": {
@@ -5335,5 +5377,6 @@
     ],
     "postulates": [],
     "common_notions": []
-  }
+  },
+  "book": 2
 }

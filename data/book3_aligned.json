@@ -343,14 +343,16 @@
           "category": "terminologie",
           "anchor": "porisma (důsledek)",
           "text": "Eukleidés k III.1 připojuje důsledek (πόρισμα): přímka, která v kružnici půlí tětivu kolmo, vždy prochází středem kružnice.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · porisma (důsledek)"
         },
         {
           "id": "fn_III.1_2",
           "category": "geometrie",
           "anchor": "jednoznačnost středu",
           "text": "Konstrukce ukazuje, že k určení středu postačí jediná libovolná tětiva a dvě půlení (I.10) s jednou kolmicí (I.11).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · jednoznačnost středu"
         }
       ],
       "negative_conditions": [
@@ -403,7 +405,8 @@
           "ADG",
           "BDG"
         ]
-      }
+      },
+      "roman": "I"
     },
     {
       "id": "III.2",
@@ -636,14 +639,16 @@
           "category": "geometrie",
           "anchor": "konvexnost kruhu",
           "text": "Věta III.2 je geometrickým důkazem konvexnosti kruhu: každá tětiva leží uvnitř kruhu (mimo své krajní body).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · konvexnost kruhu"
         },
         {
           "id": "fn_III.2_2",
           "category": "axiomatika",
           "anchor": "spojitost",
           "text": "Eukleidés tiše předpokládá, že úsečka DE spojující střed D s vnějším bodem E protne kružnici v bodě F (axiom spojitosti).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · spojitost"
         }
       ],
       "negative_conditions": [
@@ -687,7 +692,8 @@
         "polygons": [
           "DAB"
         ]
-      }
+      },
+      "roman": "II"
     },
     {
       "id": "III.3",
@@ -900,14 +906,16 @@
           "category": "geometrie",
           "anchor": "symetrie kružnice",
           "text": "Věta III.3 vyjadřuje osovou souměrnost kružnice podle každého průměru: kolmice ze středu vždy tětivu půlí.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · symetrie kružnice"
         },
         {
           "id": "fn_III.3_2",
           "category": "axiomatika",
           "anchor": "podmínka mimo střed",
           "text": "Věta výslovně vyžaduje, aby tětiva AB neprocházela středem — dva různé průměry se totiž sice půlí v bodě E, ale nemusí na sebe být kolmé.",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · podmínka mimo střed"
         }
       ],
       "negative_conditions": [
@@ -955,7 +963,8 @@
           "EAF",
           "EBF"
         ]
-      }
+      },
+      "roman": "III"
     },
     {
       "id": "III.4",
@@ -1084,14 +1093,16 @@
           "category": "geometrie",
           "anchor": "charakterizace průměrů",
           "text": "Jediné dvě tětivy kružnice, které se navzájem půlí, jsou průměry (protínající se ve středu kružnice).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · charakterizace průměrů"
         },
         {
           "id": "fn_III.4_2",
           "category": "filologie",
           "anchor": "mimostředné přímky",
           "text": "Servít (1907) překládá řecké μὴ διὰ τοῦ κέντρου elegantním jednoslovným přídavným jménem „mimostředné“.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · mimostředné přímky"
         }
       ],
       "negative_conditions": [
@@ -1131,7 +1142,8 @@
           "FEB"
         ],
         "polygons": []
-      }
+      },
+      "roman": "IV"
     },
     {
       "id": "III.5",
@@ -1232,14 +1244,16 @@
           "category": "geometrie",
           "anchor": "soustředné kružnice",
           "text": "Soustředné (koncentrické) kružnice o různých poloměrech se nemohou protínat ani dotýkat (viz též III.6).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · soustředné kružnice"
         },
         {
           "id": "fn_III.5_2",
           "category": "axiomatika",
           "anchor": "volba polopřímky EFG",
           "text": "Důkaz předpokládá existenci polopřímky z E, která protíná obě kružnice v různých bodech F ≠ G (protože kružnice nesplývají).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · volba polopřímky EFG"
         }
       ],
       "negative_conditions": [
@@ -1277,7 +1291,8 @@
         ],
         "angles": [],
         "polygons": []
-      }
+      },
+      "roman": "V"
     },
     {
       "id": "III.6",
@@ -1378,14 +1393,16 @@
           "category": "filologie",
           "anchor": "vnitřní dotyk",
           "text": "Ačkoli znění věty mluví o dotyku obecně, Eukleidův obrázek i důkaz ukazují vnitřní dotyk; pro vnější dotyk leží středy zjevně na opačných stranách bodu dotyku.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · vnitřní dotyk"
         },
         {
           "id": "fn_III.6_2",
           "category": "geometrie",
           "anchor": "souvislost s III.5",
           "text": "Struktura důkazu III.6 je téměř doslovně shodná s III.5 — obě věty vylučují soustřednost kružnic se společným bodem.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · souvislost s III.5"
         }
       ],
       "negative_conditions": [
@@ -1421,7 +1438,8 @@
         ],
         "angles": [],
         "polygons": []
-      }
+      },
+      "roman": "VI"
     },
     {
       "id": "III.7",
@@ -1718,14 +1736,16 @@
           "category": "geometrie",
           "anchor": "extrémní vzdálenosti od vnitřního bodu",
           "text": "Věta III.7 určuje maximální (R + d) a minimální (R − d) vzdálenost z vnitřního bodu F ke kružnici bez použití analýzy.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · extrémní vzdálenosti od vnitřního bodu"
         },
         {
           "id": "fn_III.7_2",
           "category": "filologie",
           "anchor": "čtyři tvrzení v jedné větě",
           "text": "III.7 a III.8 patří k nejdelším větám Knihy III, protože spojují 4 samostatná tvrzení (maximum, minimum, monotónnost, dvojice symetrických délek) do jediného důkazu.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · čtyři tvrzení v jedné větě"
         }
       ],
       "negative_conditions": [
@@ -1791,7 +1811,8 @@
           "GEF",
           "HEF"
         ]
-      }
+      },
+      "roman": "VII"
     },
     {
       "id": "III.8",
@@ -2116,14 +2137,16 @@
           "category": "geometrie",
           "anchor": "vnější dvojče III.7",
           "text": "Věta III.8 je vnějším protějškem věty III.7: nejdelší úsečka z vnějšího bodu D má délku d + R (přes střed), nejkratší d − R.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · vnější dvojče III.7"
         },
         {
           "id": "fn_III.8_2",
           "category": "terminologie",
           "anchor": "vydutý a vypuklý oblouk",
           "text": "Eukleidés rozlišuje „vydutou“ (κοίλη — odvrácenou, konkávní vůči D) a „vypuklou“ (κυρτή — přivrácenou, konvexní vůči D) část kružnice.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · vydutý a vypuklý oblouk"
         }
       ],
       "negative_conditions": [
@@ -2201,7 +2224,8 @@
           "KMD",
           "LMD"
         ]
-      }
+      },
+      "roman": "VIII"
     },
     {
       "id": "III.9",
@@ -2411,14 +2435,16 @@
           "category": "geometrie",
           "anchor": "tři body určují kružnici",
           "text": "Věta III.9 říká, že tři různé body kružnice jednoznačně určují její střed — je to tedy kritérium středu (využité hned v III.10).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · tři body určují kružnici"
         },
         {
           "id": "fn_III.9_2",
           "category": "filologie",
           "anchor": "alternativní důkaz z III.7",
           "text": "Již antický komentátor poznamenal, že III.9 plyne i přímo z III.7: z jiného bodu než středu mohou ke kružnici vést nejvýše dvě stejně dlouhé úsečky.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · alternativní důkaz z III.7"
         }
       ],
       "negative_conditions": [
@@ -2472,7 +2498,8 @@
           "ADE",
           "BDE"
         ]
-      }
+      },
+      "roman": "IX"
     },
     {
       "id": "III.10",
@@ -2675,14 +2702,16 @@
           "category": "geometrie",
           "anchor": "stupeň algebraické křivky",
           "text": "Z pohledu analytické geometrie je kružnice křivkou 2. stupně a dvě různé kružnice se protínají v nejvýše 2 reálných bodech (jejich rozdíl je lineární rovnice radikální osy).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · stupeň algebraické křivky"
         },
         {
           "id": "fn_III.10_2",
           "category": "axiomatika",
           "anchor": "nekolinearita tří bodů",
           "text": "Tři různé body na kružnici nemohou ležet na jedné přímce (podle III.2), takže kolmé osy BG a BH nejsou rovnoběžné a skutečně se protnou v bodě P.",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · nekolinearita tří bodů"
         }
       ],
       "negative_conditions": [
@@ -2731,7 +2760,8 @@
         ],
         "angles": [],
         "polygons": []
-      }
+      },
+      "roman": "X"
     },
     {
       "id": "III.11",
@@ -2832,14 +2862,16 @@
           "category": "geometrie",
           "anchor": "vzdálenost středů",
           "text": "Při vnitřním dotyku kružnic o poloměrech R > r je vzdálenost jejich středů rovna přesně rozdílu poloměrů |FG| = R − r.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · vzdálenost středů"
         },
         {
           "id": "fn_III.11_2",
           "category": "filologie",
           "anchor": "spojnice středů",
           "text": "Věty III.11 (vnitřní dotyk) a III.12 (vnější dotyk) spolu tvoří základ pro všechny konstrukce dotykových kružnic a Apolloniovy úlohy.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · spojnice středů"
         }
       ],
       "negative_conditions": [
@@ -2883,7 +2915,8 @@
         ],
         "angles": [],
         "polygons": []
-      }
+      },
+      "roman": "XI"
     },
     {
       "id": "III.12",
@@ -3012,14 +3045,16 @@
           "category": "geometrie",
           "anchor": "součet poloměrů",
           "text": "Při vnějším dotyku kružnic o poloměrech R a r je vzdálenost jejich středů rovna přesně součtu poloměrů |FG| = R + r.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · součet poloměrů"
         },
         {
           "id": "fn_III.12_2",
           "category": "axiomatika",
           "anchor": "pořadí bodů",
           "text": "Důkaz využívá toho, že úsečka FG při vnějším dotyku bez průchodu bodem A opustí první kružnici dříve, než vstoupí do druhé.",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · pořadí bodů"
         }
       ],
       "negative_conditions": [
@@ -3058,7 +3093,8 @@
         ],
         "angles": [],
         "polygons": []
-      }
+      },
+      "roman": "XII"
     },
     {
       "id": "III.13",
@@ -3266,14 +3302,16 @@
           "category": "geometrie",
           "anchor": "jednoznačnost bodu dotyku",
           "text": "Spolu s III.10 tato věta kompletně klasifikuje vzájemnou polohu dvou různých kružnic: mohou mít 0, 1 (dotyk), nebo 2 (průnik) společné body.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · jednoznačnost bodu dotyku"
         },
         {
           "id": "fn_III.13_2",
           "category": "filologie",
           "anchor": "dva případy důkazu",
           "text": "Eukleidés čistě odděluje případ vnitřního dotyku (využívající III.11) od případu vnějšího dotyku (využívající konvexnost z III.2).",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · dva případy důkazu"
         }
       ],
       "negative_conditions": [
@@ -3315,7 +3353,8 @@
         ],
         "angles": [],
         "polygons": []
-      }
+      },
+      "roman": "XIII"
     },
     {
       "id": "III.14",
@@ -3637,14 +3676,16 @@
           "category": "geometrie",
           "anchor": "Pythagorova věta v kružnici",
           "text": "Eukleidés zde poprvé v Knize III používá Pythagorovu větu (I.47) jako vztah $r^2 = (t/2)^2 + d^2$ mezi poloměrem, polovinou tětivy a vzdáleností od středu.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · Pythagorova věta v kružnici"
         },
         {
           "id": "fn_III.14_2",
           "category": "terminologie",
           "anchor": "vzdálenost přímky od středu",
           "text": "Pojem „stejně vzdálené od středu“ byl zaveden v definici Def. III.4 právě prostřednictvím délek kolmic EF a EG.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · vzdálenost přímky od středu"
         }
       ],
       "negative_conditions": [
@@ -3698,7 +3739,8 @@
           "AEF",
           "CEG"
         ]
-      }
+      },
+      "roman": "XIV"
     },
     {
       "id": "III.15",
@@ -3934,14 +3976,16 @@
           "category": "geometrie",
           "anchor": "monotónnost délky tětivy",
           "text": "Funkce t(d) = 2√(r² − d²) je ostře klesající na intervalu [0, r]: pro d = 0 nabývá maxima 2r (průměr).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · monotónnost délky tětivy"
         },
         {
           "id": "fn_III.15_2",
           "category": "terminologie",
           "anchor": "Def. III.5",
           "text": "Věta přímo navazuje na definici Def. III.5 („vzdálenější je ta, na kterou dopadá delší kolmice“).",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · Def. III.5"
         }
       ],
       "negative_conditions": [
@@ -4004,7 +4048,8 @@
           "EFG",
           "EMN"
         ]
-      }
+      },
+      "roman": "XV"
     },
     {
       "id": "III.16",
@@ -4318,14 +4363,16 @@
           "category": "filologie",
           "anchor": "rohovinový úhel (horn angle)",
           "text": "Slavný „rohovinový úhel“ (řecky κερατοειδὴς γωνία) z III.16 vyvolal staleté spory (Peletier, Clavius, Wallis, Leibniz): je to nearchimédovská veličina, menší než libovolný kladný přímočarý úhel, a přesto nenulová!",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · rohovinový úhel (horn angle)"
         },
         {
           "id": "fn_III.16_2",
           "category": "geometrie",
           "anchor": "porisma: existence tečny",
           "text": "Důsledek na konci III.16 zaručuje, že kolmice vztyčená na konci průměru je vždy tečnou kružnice (využito hned v III.17 a III.37).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · porisma: existence tečny"
         }
       ],
       "negative_conditions": [
@@ -4377,7 +4424,8 @@
         "polygons": [
           "DAC"
         ]
-      }
+      },
+      "roman": "XVI"
     },
     {
       "id": "III.17",
@@ -4591,14 +4639,16 @@
           "category": "geometrie",
           "anchor": "Eukleidova vs. Thaletova konstrukce",
           "text": "Všimněte si, že Eukleidés v III.17 ještě nemá Thaletovu větu (tu dokáže až v III.31), proto nepoužívá kružnici nad průměrem AE, ale elegantní soustřednou kružnici o poloměru EA!",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · Eukleidova vs. Thaletova konstrukce"
         },
         {
           "id": "fn_III.17_2",
           "category": "geometrie",
           "anchor": "dvě tečny z vnějšího bodu",
           "text": "Vztyčením kolmice DF na obě strany úsečky AE dostaneme obě symetrické tečny z vnějšího bodu A.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · dvě tečny z vnějšího bodu"
         }
       ],
       "negative_conditions": [
@@ -4646,7 +4696,8 @@
           "EBA",
           "EDF"
         ]
-      }
+      },
+      "roman": "XVII"
     },
     {
       "id": "III.18",
@@ -4803,14 +4854,16 @@
           "category": "geometrie",
           "anchor": "obrácení III.16",
           "text": "Věta III.18 je přímým obrácením důsledku III.16: zatímco III.16 říká „kolmice na poloměr ⇒ tečna“, III.18 říká „tečna ⇒ poloměr je na ni kolmý“.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · obrácení III.16"
         },
         {
           "id": "fn_III.18_2",
           "category": "geometrie",
           "anchor": "nejkratší vzdálenost ke tečně",
           "text": "Z důkazu zároveň plyne, že bod dotyku C je nejbližším bodem tečny DE ke středu F.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · nejkratší vzdálenost ke tečně"
         }
       ],
       "negative_conditions": [
@@ -4852,7 +4905,8 @@
         "polygons": [
           "FCG"
         ]
-      }
+      },
+      "roman": "XVIII"
     },
     {
       "id": "III.19",
@@ -4981,14 +5035,16 @@
           "category": "geometrie",
           "anchor": "konstrukce kružnice s danou tečnou",
           "text": "Věta III.19 je základním nástrojem pro hledání středu kružnice, o níž známe tečnu a bod dotyku.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · konstrukce kružnice s danou tečnou"
         },
         {
           "id": "fn_III.19_2",
           "category": "axiomatika",
           "anchor": "jednoznačnost kolmice",
           "text": "Důkaz vyjadřuje jednoznačnost kolmice v daném bodě přímky (využívá C.N.5).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · jednoznačnost kolmice"
         }
       ],
       "negative_conditions": [
@@ -5026,7 +5082,8 @@
           "FCE"
         ],
         "polygons": []
-      }
+      },
+      "roman": "XIX"
     },
     {
       "id": "III.20",
@@ -5206,14 +5263,16 @@
           "category": "geometrie",
           "anchor": "základní věta o obvodovém úhlu",
           "text": "Věta III.20 je pilířem celé druhé poloviny Knihy III: bezprostředně z ní plynou III.21 (konstantnost obvodového úhlu), III.22 (tětivový čtyřúhelník) i III.31 (Thaletova věta).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · základní věta o obvodovém úhlu"
         },
         {
           "id": "fn_III.20_2",
           "category": "axiomatika",
           "anchor": "nekonvexní středový úhel",
           "text": "Eukleidés v III.20 uvažuje jen středové úhly menší než 2R (nepracuje s nekonvexními úhly > 180°); proto pro menší úseč v III.21–22 musí postupovat obezřetně.",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · nekonvexní středový úhel"
         }
       ],
       "negative_conditions": [
@@ -5259,7 +5318,8 @@
           "EAB",
           "EAC"
         ]
-      }
+      },
+      "roman": "XX"
     },
     {
       "id": "III.21",
@@ -5386,14 +5446,16 @@
           "category": "geometrie",
           "anchor": "množina bodů s daným zorným úhlem",
           "text": "Věta III.21 ukazuje, že kruhový oblouk je geometrickým místem bodů, z nichž je úsečka BD vidět pod konstantním úhlem.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · množina bodů s daným zorným úhlem"
         },
         {
           "id": "fn_III.21_2",
           "category": "axiomatika",
           "anchor": "úseč menší než půlkruh",
           "text": "Protože Eukleidés nepoužívá nekonvexní středové úhly, dokazuje III.21 jen pro úseč větší než půlkruh; případ menší úseče lze doplnit přes tětivový čtyřúhelník (III.22).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · úseč menší než půlkruh"
         }
       ],
       "negative_conditions": [
@@ -5431,7 +5493,8 @@
           "BFD"
         ],
         "polygons": []
-      }
+      },
+      "roman": "XXI"
     },
     {
       "id": "III.22",
@@ -5608,14 +5671,16 @@
           "category": "geometrie",
           "anchor": "tětivový čtyřúhelník",
           "text": "Platí i obrácení věty III.22: čtyřúhelníku lze opsat kružnici právě tehdy, když součet jeho protějších úhlů činí 180°.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · tětivový čtyřúhelník"
         },
         {
           "id": "fn_III.22_2",
           "category": "geometrie",
           "anchor": "využití v III.31 a III.32",
           "text": "Větu III.22 Eukleidés okamžitě využije k důkazu tupého úhlu v menší úseči (III.31) i druhé poloviny věty o úsekovém úhlu (III.32).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · využití v III.31 a III.32"
         }
       ],
       "negative_conditions": [
@@ -5653,7 +5718,8 @@
         "polygons": [
           "ABCD"
         ]
-      }
+      },
+      "roman": "XXII"
     },
     {
       "id": "III.23",
@@ -5782,14 +5848,16 @@
           "category": "terminologie",
           "anchor": "podobné úseče (Def. III.11)",
           "text": "Podobné kruhové úseče mají shodné obvodové úhly; III.23 dokazuje, že nad danou tětivou existuje na dané straně nejvýše jedna taková úseč.",
-          "step": 0
+          "step": 0,
+          "source": "Terminologie · podobné úseče (Def. III.11)"
         },
         {
           "id": "fn_III.23_2",
           "category": "geometrie",
           "anchor": "příprava pro III.24",
           "text": "Věta III.23 je přímým lemmatem pro důkaz shodnosti podobných úsečí nad shodnými tětivami v III.24.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · příprava pro III.24"
         }
       ],
       "negative_conditions": [
@@ -5830,7 +5898,8 @@
         "polygons": [
           "CBD"
         ]
-      }
+      },
+      "roman": "XXIII"
     },
     {
       "id": "III.24",
@@ -5959,14 +6028,16 @@
           "category": "axiomatika",
           "anchor": "metoda přiložení (superpozice)",
           "text": "Jde o jedno z mála míst v celých Základech (vedle I.4 a I.8), kde Eukleidés užívá přímou metodu přiložení jednoho útvaru na druhý (C.N.4).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · metoda přiložení (superpozice)"
         },
         {
           "id": "fn_III.24_2",
           "category": "geometrie",
           "anchor": "využití v III.26",
           "text": "Větu III.24 použije Eukleidés v III.26 k důkazu, že shodné obvodové úhly ve shodných kružnicích stojí na shodných obloucích.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · využití v III.26"
         }
       ],
       "negative_conditions": [
@@ -6007,7 +6078,8 @@
           "CFD"
         ],
         "polygons": []
-      }
+      },
+      "roman": "XXIV"
     },
     {
       "id": "III.25",
@@ -6334,14 +6406,16 @@
           "category": "geometrie",
           "anchor": "tři geometrické případy",
           "text": "Tři případy v III.25 odpovídají přesně tomu, zda je daná úseč větší než půlkruh (E leží uvnitř), rovná půlkruhu (E = D), nebo menší než půlkruh (E leží vně úseče).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · tři geometrické případy"
         },
         {
           "id": "fn_III.25_2",
           "category": "filologie",
           "anchor": "jednoduchost oproti opsané kružnici",
           "text": "Později (IV.5) Eukleidés sestrojí kružnici opsanou trojúhelníku jednodušeji jako průsečík dvou os stran; v III.25 však demonstruje čistou práci s úhly a osou jediné tětivy.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · jednoduchost oproti opsané kružnici"
         }
       ],
       "negative_conditions": [
@@ -6396,7 +6470,8 @@
         "polygons": [
           "AEB"
         ]
-      }
+      },
+      "roman": "XXV"
     },
     {
       "id": "III.26",
@@ -6605,14 +6680,16 @@
           "category": "geometrie",
           "anchor": "vztah úhlů a oblouků",
           "text": "Věty III.26–29 tvoří čtveřici ekvivalencí ve shodných kružnicích: rovnost úhlů ⇔ rovnost oblouků ⇔ rovnost tětiv.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · vztah úhlů a oblouků"
         },
         {
           "id": "fn_III.26_2",
           "category": "axiomatika",
           "anchor": "odečítání oblouků",
           "text": "Eukleidés zde používá zajímavý trik: místo přímého porovnání oblouků BC a EF nejprve dokáže shodnost doplňkových úsečí BAC = EDF (III.24).",
-          "step": 0
+          "step": 0,
+          "source": "Axiomatika · odečítání oblouků"
         }
       ],
       "negative_conditions": [
@@ -6663,7 +6740,8 @@
           "BGC",
           "EHF"
         ]
-      }
+      },
+      "roman": "XXVI"
     },
     {
       "id": "III.27",
@@ -6845,14 +6923,16 @@
           "category": "geometrie",
           "anchor": "obrácení III.26",
           "text": "Věta III.27 je přesným obrácením věty III.26 a využívá se v III.29 ke srovnání tětiv.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · obrácení III.26"
         },
         {
           "id": "fn_III.27_2",
           "category": "filologie",
           "anchor": "úhly stojící na oblouku",
           "text": "Řecké ἐπὶ ἴσων περιφερειῶν βεβηκυῖαι („stojící / kráčející na rovných obloucích“) odpovídá definici Def. III.9.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · úhly stojící na oblouku"
         }
       ],
       "negative_conditions": [
@@ -6898,7 +6978,8 @@
           "EHF"
         ],
         "polygons": []
-      }
+      },
+      "roman": "XXVII"
     },
     {
       "id": "III.28",
@@ -7101,14 +7182,16 @@
           "category": "geometrie",
           "anchor": "použití v pravidelných mnohoúhelnících",
           "text": "Věta III.28 je základem pro dělení kružnice na shodné oblouky při vpisování pravidelných mnohoúhelníků (Kniha IV).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · použití v pravidelných mnohoúhelnících"
         },
         {
           "id": "fn_III.28_2",
           "category": "geometrie",
           "anchor": "větší a menší oblouk",
           "text": "Každá tětiva (kromě průměru) dělí kružnici na dva různé oblouky — Eukleidés proto pečlivě specifikuje spárování většího s větším a menšího s menším.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · větší a menší oblouk"
         }
       ],
       "negative_conditions": [
@@ -7159,7 +7242,8 @@
           "AKB",
           "DLE"
         ]
-      }
+      },
+      "roman": "XXVIII"
     },
     {
       "id": "III.29",
@@ -7314,14 +7398,16 @@
           "category": "geometrie",
           "anchor": "uzavření čtveřice III.26–29",
           "text": "Věta III.29 uzavírá symetrickou čtveřici vět o shodných kružnicích: úhel ↔ oblouk ↔ tětiva.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · uzavření čtveřice III.26–29"
         },
         {
           "id": "fn_III.29_2",
           "category": "filologie",
           "anchor": "přímky pod obloukem",
           "text": "Řecké ὑποτείνουσιν („podpínají“) je tentýž termín, z něhož pochází slovo hypotenuza (přepona); Servít překládá „proti stejným obloukům leží stejné tětivy“.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · přímky pod obloukem"
         }
       ],
       "negative_conditions": [
@@ -7368,7 +7454,8 @@
           "BKC",
           "ELF"
         ]
-      }
+      },
+      "roman": "XXIX"
     },
     {
       "id": "III.30",
@@ -7579,14 +7666,16 @@
           "category": "geometrie",
           "anchor": "půlení bez znalosti středu",
           "text": "Krásná vlastnost konstrukce III.30: k rozpůlení kruhového oblouku vůbec nepotřebujeme znát střed kružnice — stačí kolmá osa jeho tětivy!",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · půlení bez znalosti středu"
         },
         {
           "id": "fn_III.30_2",
           "category": "geometrie",
           "anchor": "dělení na 2^n dílů",
           "text": "Opakovanou aplikací III.30 lze z libovolného vepsaného n-úhelníku sestrojit pravidelný 2n-úhelník, 4n-úhelník atd. (základ Archimédova výpočtu čísla π).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · dělení na 2^n dílů"
         }
       ],
       "negative_conditions": [
@@ -7631,7 +7720,8 @@
           "ACD",
           "BCD"
         ]
-      }
+      },
+      "roman": "XXX"
     },
     {
       "id": "III.31",
@@ -7922,14 +8012,16 @@
           "category": "geometrie",
           "anchor": "Thaletova věta",
           "text": "První část III.31 je proslulá Thaletova věta (připisovaná Thalétovi z Mílétu, 6. stol. př. n. l.). Eukleidés ji dokazuje přímo ze součtu úhlů v trojúhelníku (I.32) — nepotřebuje ani III.20!",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · Thaletova věta"
         },
         {
           "id": "fn_III.31_2",
           "category": "filologie",
           "anchor": "smíšené úhly úsečí",
           "text": "Závěrečná část věty III.31 o smíšených úhlech (mezi tětivou a obloukem) navazuje na definici Def. III.7 a rohovinový úhel z III.16.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · smíšené úhly úsečí"
         }
       ],
       "negative_conditions": [
@@ -7982,7 +8074,8 @@
           "EAB",
           "EAC"
         ]
-      }
+      },
+      "roman": "XXXI"
     },
     {
       "id": "III.32",
@@ -8273,14 +8366,16 @@
           "category": "geometrie",
           "anchor": "limitní případ III.21",
           "text": "Větu III.32 lze intuitivně chápat jako limitní případ věty III.21, když se vrchol obvodového úhlu přiblíží po kružnici k bodu B a jedno rameno přejde v tečnu.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · limitní případ III.21"
         },
         {
           "id": "fn_III.32_2",
           "category": "geometrie",
           "anchor": "klíč ke konstrukcím III.33–34",
           "text": "Bezprostředně po III.32 ji Eukleidés využívá ke konstrukci úseče pojímající daný úhel (III.33 a III.34).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · klíč ke konstrukcím III.33–34"
         }
       ],
       "negative_conditions": [
@@ -8328,7 +8423,8 @@
           "ABCD",
           "ABD"
         ]
-      }
+      },
+      "roman": "XXXII"
     },
     {
       "id": "III.33",
@@ -8699,14 +8795,16 @@
           "category": "geometrie",
           "anchor": "oblouk schopný daného úhlu",
           "text": "Konstrukce III.33 je klasická „kružnice schopná daného zorného úhlu“ (arcus capax) — klíčová v navigaci (Pothenotova úloha) i při konstrukci trojúhelníků.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · oblouk schopný daného úhlu"
         },
         {
           "id": "fn_III.33_2",
           "category": "filologie",
           "anchor": "nejdelší konstrukce Knihy III",
           "text": "V anglickém překladu má III.33 přes 3600 znaků, protože Eukleidés poctivě rozebírá všechny tři případy: ostrý, pravý i tupý úhel C.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · nejdelší konstrukce Knihy III"
         }
       ],
       "negative_conditions": [
@@ -8768,7 +8866,8 @@
         "polygons": [
           "AGB"
         ]
-      }
+      },
+      "roman": "XXXIII"
     },
     {
       "id": "III.34",
@@ -8923,14 +9022,16 @@
           "category": "geometrie",
           "anchor": "inverzní úloha k III.33",
           "text": "Zatímco v III.33 je dána tětiva a hledá se kružnice, v III.34 je dána kružnice a hledá se směr tětivy — díky III.32 trvá celá konstrukce pouhé dva kroky!",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · inverzní úloha k III.33"
         },
         {
           "id": "fn_III.34_2",
           "category": "geometrie",
           "anchor": "využití v Knize IV",
           "text": "Eukleidés použije III.34 (a III.32) při vpisování trojúhelníku podobného danému trojúhelníku do kružnice (IV.2).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · využití v Knize IV"
         }
       ],
       "negative_conditions": [
@@ -8971,7 +9072,8 @@
         "polygons": [
           "ABC"
         ]
-      }
+      },
+      "roman": "XXXIV"
     },
     {
       "id": "III.35",
@@ -9293,14 +9395,16 @@
           "category": "geometrie",
           "anchor": "mocnost bodu ke kružnici",
           "text": "Věta III.35 vyjadřuje slavnou „větu o tětivách“ (mocnost vnitřního bodu E ke kružnici: AE · EC = r² − d², kde d = |FE|).",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · mocnost bodu ke kružnici"
         },
         {
           "id": "fn_III.35_2",
           "category": "algebra",
           "anchor": "spojení Knihy II a Knihy III",
           "text": "Všimněte si, jak mistrovsky Eukleidés v III.35 a III.36 bez teorie podobnosti (Kniha VI) používá geometrickou algebru Knihy II (konkrétně II.5 a II.6) a Pythagorovu větu I.47!",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · spojení Knihy II a Knihy III"
         }
       ],
       "negative_conditions": [
@@ -9360,7 +9464,8 @@
           "FEG",
           "FEH"
         ]
-      }
+      },
+      "roman": "XXXV"
     },
     {
       "id": "III.36",
@@ -9713,14 +9818,16 @@
           "category": "geometrie",
           "anchor": "věta o sečně a tečně",
           "text": "Věta III.36 dává mocnost vnějšího bodu D ke kružnici: AD · DC = DB² = d² − r². Jako okamžitý důsledek (porisma) platí pro libovolné dvě sečny z D rovnost AD · DC = A'D · DC'.",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · věta o sečně a tečně"
         },
         {
           "id": "fn_III.36_2",
           "category": "algebra",
           "anchor": "duální použití II.5 a II.6",
           "text": "Zatímco vnitřní mocnost bodu (III.35) stojí na větě II.5 (vnitřní dělení úsečky), vnější mocnost bodu (III.36) stojí na jejím přesném dvojčeti — větě II.6 (vnější prodloužení)!",
-          "step": 0
+          "step": 0,
+          "source": "Algebra · duální použití II.5 a II.6"
         }
       ],
       "negative_conditions": [
@@ -9779,7 +9886,8 @@
           "EBD",
           "EFD"
         ]
-      }
+      },
+      "roman": "XXXVI"
     },
     {
       "id": "III.37",
@@ -10049,14 +10157,16 @@
           "category": "geometrie",
           "anchor": "obrácení III.36 a závěr Knihy III",
           "text": "Věta III.37 je přesným obrácením věty III.36 a poskytuje algebraicko-plošné kritérium tečnosti. Eukleidés ji použije jako klíčový krok při konstrukci pravidelného pětiúhelníku v Knize IV (IV.10)!",
-          "step": 0
+          "step": 0,
+          "source": "Geometrie · obrácení III.36 a závěr Knihy III"
         },
         {
           "id": "fn_III.37_2",
           "category": "filologie",
           "anchor": "završení teorie kružnice",
           "text": "Kniha III tímto završuje soustavnou teorii kružnice (37 vět): od středu a tětiv přes tečny a obvodové úhly až po mocnost bodu.",
-          "step": 0
+          "step": 0,
+          "source": "Filologie · završení teorie kružnice"
         }
       ],
       "negative_conditions": [
@@ -10107,7 +10217,9 @@
           "FBD",
           "FED"
         ]
-      }
+      },
+      "roman": "XXXVII"
     }
-  ]
+  ],
+  "book": 3
 }

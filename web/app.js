@@ -1454,20 +1454,32 @@
     });
   }
 
+  function intToRoman(n) {
+    const vals = [[100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
+    let v = Number(n) || 0, out = '';
+    for (const [num, sym] of vals) { while (v >= num) { out += sym; v -= num; } }
+    return out;
+  }
+
   function renderText() {
     if (state.searchMode) { renderSearchResults(); return; }
     if (state.bookNum === 0) { renderIntroText(); return; }
     const prop = getProp();
     const col = document.getElementById('text-column');
     const kindLabel = prop.kind === 'construction' ? T().kindConstr : T().kindThm;
-    const footnotes = (prop.footnotes || []).map((fn, i) => ({ ...fn, num: i + 1 }));
-    const mainTitle = state.uiLang === 'en' ? prop.title_en : prop.title_cs;
-    const subTitle = state.uiLang === 'en' ? prop.title_cs : prop.title_en;
+    const footnotes = (prop.footnotes || []).map((fn, i) => ({
+      ...fn,
+      num: i + 1,
+      source: fn.source || fn.anchor || fn.category || ''
+    }));
+    const propRoman = prop.roman || intToRoman(prop.number) || String(prop.number || '');
+    const mainTitle = (state.uiLang === 'en' ? prop.title_en : prop.title_cs) || prop.id || '';
+    const subTitle = (state.uiLang === 'en' ? prop.title_cs : prop.title_en) || '';
 
     let html = `
       <div class="prop-header">
         <span class="prop-badge">${prop.id} · ${kindLabel}</span>
-        <h2 class="prop-title">${prop.roman}. ${mainTitle}</h2>
+        <h2 class="prop-title">${propRoman}. ${mainTitle}</h2>
         <p class="prop-subtitle">${subTitle}</p>
       </div>
     `;
@@ -1485,8 +1497,8 @@
       if (grpId && grpId !== openGroupId) {
         const partLbl = T().parts[seg.orig_section || seg.part] || seg.part;
         const grpHead = isEn
-          ? `Book ${romBook} · ${prop.id} (${prop.roman}) · ${partLbl}`
-          : `Kniha ${romBook} · ${prop.id} (${prop.roman}) · ${partLbl}`;
+          ? `Book ${romBook} · ${prop.id} (${propRoman}) · ${partLbl}`
+          : `Kniha ${romBook} · ${prop.id} (${propRoman}) · ${partLbl}`;
         const grpNote = isEn
           ? `Single original passage · split into ${seg.substep_total} atomic steps`
           : `V originále jeden celek · rozděleno na ${seg.substep_total} atomické kroky`;
@@ -1512,7 +1524,7 @@
 
     if (footnotes.length) {
       html += `<div class="footnotes-section"><h3>${T().footnotesHead}</h3><ol class="footnotes-list">` +
-        footnotes.map(fn => `<li id="fn-item-${fn.num}"><span class="fn-source">${fn.source}</span>${linkifyRefs(fn.text)}</li>`).join('') + `</ol></div>`;
+        footnotes.map(fn => `<li id="fn-item-${fn.num}">${fn.source ? `<span class="fn-source">${fn.source}</span>` : ''}${linkifyRefs(fn.text || '')}</li>`).join('') + `</ol></div>`;
     }
     if (prop.negative_conditions && prop.negative_conditions.length) {
       html += `<details class="meta-box"><summary>${T().negCondHead(prop.negative_conditions.length)}</summary><ul>` +
