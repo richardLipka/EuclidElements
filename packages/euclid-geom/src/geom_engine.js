@@ -938,6 +938,55 @@
     builtFrom: ['geomSeries', 'uniqueFactor', 'primeDef'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2 12.4,7.5 18,8 13.8,12 15,17.5 10,14.5 5,17.5 6.2,12 2,8 7.6,7.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
   });
+  registerTool('exhaustion', {
+    tier: 3, ref: 'X.1',
+    nameCs: 'Princip vyčerpání (půlení)', nameEn: 'Method of exhaustion (halving)',
+    descCs: 'Opakovaným odečítáním více než poloviny klesne veličina pod libovolnou menší veličinu (X.1)', descEn: 'Repeatedly subtracting more than half reduces any magnitude below any smaller given magnitude (X.1)',
+    builtFrom: ['bisectSeg', 'ratioDef5'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="6" x2="18" y2="6" stroke="currentColor" stroke-width="1.8"/><line x1="2" y1="11" x2="10" y2="11" stroke="currentColor" stroke-width="1.6"/><line x1="2" y1="16" x2="6" y2="16" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('antanairesis', {
+    tier: 3, ref: 'X.2',
+    nameCs: 'Antanairesis & největší společná míra', nameEn: 'Anthyphairesis & greatest common measure',
+    descCs: 'Střídavé odčítání pro veličiny: nekonečné ⇔ nesouměřitelné (X.2), konečné ⇒ NSM (X.3–4)', descEn: 'Alternating subtraction of magnitudes: infinite ⇔ incommensurable (X.2), finite ⇒ GCM (X.3–4)',
+    builtFrom: ['euclidAlg', 'exhaustion'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="6" x2="18" y2="6" stroke="currentColor" stroke-width="1.6"/><line x1="2" y1="11" x2="13" y2="11" stroke="currentColor" stroke-width="1.6"/><line x1="13" y1="11" x2="18" y2="11" stroke="currentColor" stroke-dasharray="2 2" stroke-width="1.4"/><line x1="2" y1="16" x2="7" y2="16" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('commensurable', {
+    tier: 3, ref: 'X.9',
+    nameCs: 'Souměřitelnost (v délce a ve čtverci)', nameEn: 'Commensurability (in length & in square)',
+    descCs: 'Souměřitelnost veličin podle poměru čísel a čtvercových čísel (Def.X.1–4, X.5–16)', descEn: 'Commensurability of magnitudes via ratios of numbers and square numbers (Def.X.1–4, X.5–16)',
+    builtFrom: ['ratioN', 'squareCube'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="10" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="10" y="6" width="8" height="10" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="2" y1="4" x2="18" y2="4" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('applyRectIrr', {
+    tier: 3, ref: 'X.17',
+    nameCs: 'Přikládání obdélníků (diskriminant)', nameEn: 'Application of rectangles (discriminant)',
+    descCs: 'Přiložení obdélníku rovného čtvrtině čtverce s čtvercovým nedostatkem a kritérium souměřitelnosti částí (X.17–20)', descEn: 'Applying a rectangle equal to a quarter square deficient by a square and commensurability criterion (X.17–20)',
+    builtFrom: ['applyDeficit', 'commensurable'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="5" width="11" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="13" y="9" width="5" height="6" fill="currentColor" opacity="0.22" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('medial', {
+    tier: 3, ref: 'X.21',
+    nameCs: 'Střední (mediální) úsečka a plocha', nameEn: 'Medial straight line & area',
+    descCs: 'Iracionální úsečka, jejíž čtverec je roven obdélníku ze dvou jen ve čtverci souměřitelných racionálních úseček (X.21–35)', descEn: 'Irrational line whose square equals the rectangle of two rational lines commensurable in square only (X.21–35)',
+    builtFrom: ['meanProp', 'commensurable'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M2,11 L5,11 L8,16 L12,4 L18,4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('binomial', {
+    tier: 3, ref: 'X.36',
+    nameCs: 'Dvojčlenná (binomická) iracionála', nameEn: 'Binomial (additive) irrational',
+    descCs: 'Součet dvou jen ve čtverci souměřitelných úseček (6 druhů dvojčlenek a součtových iracionál, X.36–72)', descEn: 'Sum of two lines commensurable in square only (6 orders of binomials & additive irrationals, X.36–72)',
+    builtFrom: ['medial', 'applyRectIrr'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="10" x2="11" y2="10" stroke="currentColor" stroke-width="2"/><line x1="11" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"/><line x1="11" y1="6" x2="11" y2="14" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
+  registerTool('apotome', {
+    tier: 3, ref: 'X.73',
+    nameCs: 'Úsečnicová (apotomová) iracionála', nameEn: 'Apotome (subtractive) irrational',
+    descCs: 'Rozdíl dvou jen ve čtverci souměřitelných úseček (6 druhů úsečnic a nekonečnost iracionál, X.73–115)', descEn: 'Difference of two lines commensurable in square only (6 orders of apotomes & infinitude of irrationals, X.73–115)',
+    builtFrom: ['medial', 'binomial'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="10" x2="12" y2="10" stroke="currentColor" stroke-width="2"/><line x1="12" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/><line x1="12" y1="6" x2="12" y2="14" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -995,8 +1044,20 @@
     'IX.21': 'parityArith', 'IX.22': 'parityArith', 'IX.23': 'parityArith', 'IX.24': 'parityArith',
     'IX.25': 'parityArith', 'IX.26': 'parityArith', 'IX.27': 'parityArith', 'IX.28': 'parityArith',
     'IX.29': 'parityArith', 'IX.30': 'parityArith', 'IX.31': 'parityArith', 'IX.32': 'parityArith',
-    'IX.33': 'parityArith', 'IX.34': 'parityArith', 'IX.35': 'geomSeries', 'IX.36': 'perfectNum'
+    'IX.33': 'parityArith', 'IX.34': 'parityArith', 'IX.35': 'geomSeries', 'IX.36': 'perfectNum',
+    'Def.X.1': 'commensurable', 'Def.X.2': 'commensurable', 'Def.X.3': 'commensurable', 'Def.X.4': 'commensurable',
+    'X.Def.1': 'commensurable', 'X.Def.2': 'commensurable', 'X.Def.3': 'commensurable', 'X.Def.4': 'commensurable',
+    'X.1': 'exhaustion', 'X.2': 'antanairesis', 'X.3': 'antanairesis', 'X.4': 'antanairesis',
+    'X.5': 'commensurable', 'X.6': 'commensurable', 'X.7': 'commensurable', 'X.8': 'commensurable',
+    'X.9': 'commensurable', 'X.10': 'commensurable', 'X.11': 'commensurable', 'X.12': 'commensurable',
+    'X.13': 'commensurable', 'X.14': 'commensurable', 'X.15': 'commensurable', 'X.16': 'commensurable',
+    'X.17': 'applyRectIrr', 'X.18': 'applyRectIrr', 'X.19': 'applyRectIrr', 'X.20': 'applyRectIrr'
   };
+  for (let _x = 21; _x <= 35; _x++) REF_TO_TOOL[`X.${_x}`] = 'medial';
+  for (let _x = 36; _x <= 72; _x++) REF_TO_TOOL[`X.${_x}`] = 'binomial';
+  for (let _x = 73; _x <= 115; _x++) REF_TO_TOOL[`X.${_x}`] = 'apotome';
+  for (let _d = 5; _d <= 10; _d++) { REF_TO_TOOL[`Def.X.${_d}`] = 'binomial'; REF_TO_TOOL[`X.Def.${_d}`] = 'binomial'; }
+  for (let _d = 11; _d <= 16; _d++) { REF_TO_TOOL[`Def.X.${_d}`] = 'apotome'; REF_TO_TOOL[`X.Def.${_d}`] = 'apotome'; }
 
   function inferStepTools(prop, scene, curStep) {
     const found = [];
@@ -1014,7 +1075,7 @@
     // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:IX|VIII|VII|VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VII|VI|V)\.?\s*\d{1,2}|(?:VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.\s*\d{1,3}|Def\.?\s*(?:X|VII|VI|V)\.?\s*\d{1,2}|(?:X|VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');

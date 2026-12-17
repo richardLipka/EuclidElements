@@ -911,5 +911,152 @@ export function buildAllFoundationPreviews() {
         lbl(280, 325, 'součet všech vlastních dělitelů se rovná samotnému číslu', '#4A4338', 14)
       )
     },
+
+    // === BOOK X · DEFINITIONS (I.1–4, II.1–6, III.1–6) ===
+    'Def.X.1': {
+      title_cs: 'Definice X.I.1 · Souměřitelné a nesouměřitelné veličiny',
+      svg: wrap(
+        [0, 1, 2].map(i => `<rect x="${80 + i * 75}" y="110" width="75" height="28" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2"/>`).join('') + lbl(325, 130, 'A = 3·u', '#1B4F8C', 15, 700) +
+        [0, 1, 2, 3, 4].map(i => `<rect x="${80 + i * 75}" y="155" width="75" height="28" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2"/>`).join('') + lbl(480, 175, 'B = 5·u', '#0D7A56', 15, 700) +
+        `<rect x="80" y="235" width="120" height="28" fill="rgba(27,79,140,0.12)" stroke="#1B4F8C" stroke-width="2"/>` + lbl(225, 255, '1', '#1B4F8C', 15, 700) +
+        `<rect x="80" y="280" width="170" height="28" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2" stroke-dasharray="5 3"/>` + lbl(290, 300, '√2 (nesouměřitelné)', '#B06A12', 15, 700) +
+        lbl(280, 360, 'souměřitelné: mají společnou míru u  |  nesouměřitelné: žádná společná míra', '#4A4338', 13, 600)
+      )
+    },
+    'Def.X.2': {
+      title_cs: 'Definice X.I.2 · Úsečky souměřitelné ve čtverci',
+      svg: wrap(
+        `<rect x="105" y="140" width="105" height="105" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(157, 198, 'a² = 1', '#1B4F8C', 17, 700) +
+        `<rect x="270" y="96" width="149" height="149" fill="rgba(176,106,18,0.18)" stroke="#B06A12" stroke-width="2.4"/>` + lbl(344, 176, 'b² = 2', '#B06A12', 17, 700) +
+        lbl(280, 300, 'a = 1, b = √2 : nesouměřitelné v délce, ale souměřitelné ve čtverci!', '#1B4F8C', 15, 700) +
+        lbl(280, 335, 'čtverce a² a b² mají společnou plošnou míru (poměr 1 : 2)', '#4A4338', 14)
+      )
+    },
+    'Def.X.3': {
+      title_cs: 'Definice X.I.3 · Racionální (změrná) a iracionální (nezměrná) úsečka',
+      svg: wrap(
+        `<rect x="75" y="105" width="140" height="26" rx="3" fill="rgba(27,79,140,0.22)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(285, 124, 'zvolená racionální ρ', '#1B4F8C', 15, 700) +
+        `<rect x="75" y="165" width="198" height="26" rx="3" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2.2"/>` + lbl(375, 184, 'ρ√2 (racionální ve čtverci!)', '#0D7A56', 14, 700) +
+        `<rect x="75" y="235" width="235" height="26" rx="3" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="2.2" stroke-dasharray="5 3"/>` + lbl(415, 254, 'ρ∜2 (iracionální!)', '#B06A12', 15, 700) +
+        lbl(280, 325, 'U Eukleida je racionální každá úsečka souměřitelná s ρ v délce NEBO ve čtverci', '#4A4338', 13, 600)
+      )
+    },
+    'Def.X.4': {
+      title_cs: 'Definice X.I.4 · Racionální a iracionální plocha',
+      svg: wrap(
+        `<rect x="85" y="120" width="120" height="120" fill="rgba(27,79,140,0.18)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(145, 186, 'ρ² (racion.)', '#1B4F8C', 15, 700) +
+        `<rect x="260" y="120" width="170" height="120" fill="rgba(176,106,18,0.20)" stroke="#B06A12" stroke-width="2.4" stroke-dasharray="5 3"/>` + lbl(345, 186, 'ρ²√2 (iracion.)', '#B06A12', 15, 700) +
+        lbl(280, 305, 'plocha souměřitelná s ρ² = racionální  |  nesouměřitelná = iracionální', '#4A4338', 14, 600) +
+        lbl(280, 338, 'strana čtverce rovného iracionální ploše je iracionální úsečka', '#1B4F8C', 14, 700)
+      )
+    },
+    'Def.X.5': {
+      title_cs: 'Definice X.II.1 · První dvojčlenka (1. binomická úsečka)',
+      svg: wrap(
+        `<rect x="75" y="155" width="240" height="34" fill="rgba(27,79,140,0.22)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(195, 178, 'x (souměř. s ρ)', '#1B4F8C', 15, 700) +
+        `<rect x="315" y="155" width="170" height="34" fill="rgba(13,122,86,0.20)" stroke="#0D7A56" stroke-width="2.4"/>` + lbl(400, 178, '+ y', '#0D7A56', 15, 700) +
+        lbl(280, 255, '1. dvojčlenka: x + y  (např. 3 + √5)', '#B06A12', 18, 700) +
+        lbl(280, 295, '√(x² − y²) souměřitelné s x   ∧   větší člen x souměřitelný s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.6': {
+      title_cs: 'Definice X.II.2 · Druhá dvojčlenka (2. binomická úsečka)',
+      svg: wrap(
+        `<rect x="75" y="155" width="240" height="34" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2.4"/>` + lbl(195, 178, 'x', '#0D7A56', 16, 700) +
+        `<rect x="315" y="155" width="170" height="34" fill="rgba(27,79,140,0.22)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(400, 178, '+ y (souměř. s ρ)', '#1B4F8C', 14, 700) +
+        lbl(280, 255, '2. dvojčlenka: x + y  (např. √18 + 4)', '#B06A12', 18, 700) +
+        lbl(280, 295, '√(x² − y²) souměřitelné s x   ∧   menší člen y souměřitelný s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.7': {
+      title_cs: 'Definice X.II.3 · Třetí dvojčlenka (3. binomická úsečka)',
+      svg: wrap(
+        `<rect x="75" y="155" width="240" height="34" fill="rgba(176,106,18,0.20)" stroke="#B06A12" stroke-width="2.4"/>` + lbl(195, 178, 'x (nesouměř. s ρ)', '#B06A12', 14, 700) +
+        `<rect x="315" y="155" width="170" height="34" fill="rgba(176,106,18,0.14)" stroke="#B06A12" stroke-width="2.4"/>` + lbl(400, 178, '+ y (nesouměř.)', '#B06A12', 13, 700) +
+        lbl(280, 255, '3. dvojčlenka: x + y  (např. √24 + √18)', '#B06A12', 18, 700) +
+        lbl(280, 295, '√(x² − y²) souměřitelné s x   ∧   ani x, ani y souměřitelné s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.8': {
+      title_cs: 'Definice X.II.4 · Čtvrtá dvojčlenka (4. binomická úsečka)',
+      svg: wrap(
+        `<rect x="75" y="155" width="240" height="34" fill="rgba(27,79,140,0.22)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(195, 178, 'x (souměř. s ρ)', '#1B4F8C', 15, 700) +
+        `<rect x="315" y="155" width="170" height="34" fill="rgba(158,68,42,0.18)" stroke="#9E442A" stroke-width="2.2" stroke-dasharray="5 3"/>` + lbl(400, 178, '+ y', '#9E442A', 15, 700) +
+        lbl(280, 255, '4. dvojčlenka: x + y  (např. 3 + √3)', '#9E442A', 18, 700) +
+        lbl(280, 295, '√(x² − y²) NESOUMĚŘITELNÉ s x   ∧   větší x souměřitelné s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.9': {
+      title_cs: 'Definice X.II.5 · Pátá dvojčlenka (5. binomická úsečka)',
+      svg: wrap(
+        `<rect x="75" y="155" width="240" height="34" fill="rgba(158,68,42,0.18)" stroke="#9E442A" stroke-width="2.2" stroke-dasharray="5 3"/>` + lbl(195, 178, 'x', '#9E442A', 16, 700) +
+        `<rect x="315" y="155" width="170" height="34" fill="rgba(27,79,140,0.22)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(400, 178, '+ y (souměř. s ρ)', '#1B4F8C', 14, 700) +
+        lbl(280, 255, '5. dvojčlenka: x + y  (např. √6 + 2)', '#9E442A', 18, 700) +
+        lbl(280, 295, '√(x² − y²) NESOUMĚŘITELNÉ s x   ∧   menší y souměřitelné s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.10': {
+      title_cs: 'Definice X.II.6 · Šestá dvojčlenka (6. binomická úsečka)',
+      svg: wrap(
+        `<rect x="75" y="155" width="240" height="34" fill="rgba(158,68,42,0.18)" stroke="#9E442A" stroke-width="2.2" stroke-dasharray="5 3"/>` + lbl(195, 178, 'x (nesouměř.)', '#9E442A', 14, 700) +
+        `<rect x="315" y="155" width="170" height="34" fill="rgba(158,68,42,0.12)" stroke="#9E442A" stroke-width="2.2" stroke-dasharray="5 3"/>` + lbl(400, 178, '+ y (nesouměř.)', '#9E442A', 13, 700) +
+        lbl(280, 255, '6. dvojčlenka: x + y  (např. √6 + √2)', '#9E442A', 18, 700) +
+        lbl(280, 295, '√(x² − y²) NESOUMĚŘITELNÉ s x   ∧   ani x, ani y souměřitelné s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.11': {
+      title_cs: 'Definice X.III.1 · První úsečnice (1. apotoma)',
+      svg: wrap(
+        `<rect x="75" y="155" width="230" height="34" fill="rgba(27,79,140,0.22)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(190, 178, 'x − y (apotoma)', '#1B4F8C', 15, 700) +
+        `<rect x="305" y="155" width="175" height="34" fill="rgba(13,122,86,0.14)" stroke="#0D7A56" stroke-width="2" stroke-dasharray="4 3"/>` + lbl(392, 178, 'přídavek y', '#0D7A56', 14, 700) +
+        lbl(280, 255, '1. úsečnice: x − y  (např. 3 − √5)', '#1B4F8C', 18, 700) +
+        lbl(280, 295, '√(x² − y²) souměřitelné s x   ∧   celá x souměřitelná s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.12': {
+      title_cs: 'Definice X.III.2 · Druhá úsečnice (2. apotoma)',
+      svg: wrap(
+        `<rect x="75" y="155" width="230" height="34" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2.4"/>` + lbl(190, 178, 'x − y', '#0D7A56', 16, 700) +
+        `<rect x="305" y="155" width="175" height="34" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2" stroke-dasharray="4 3"/>` + lbl(392, 178, 'y (souměř. s ρ)', '#1B4F8C', 14, 700) +
+        lbl(280, 255, '2. úsečnice: x − y  (např. √18 − 4)', '#1B4F8C', 18, 700) +
+        lbl(280, 295, '√(x² − y²) souměřitelné s x   ∧   přídavek y souměřitelný s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.13': {
+      title_cs: 'Definice X.III.3 · Třetí úsečnice (3. apotoma)',
+      svg: wrap(
+        `<rect x="75" y="155" width="230" height="34" fill="rgba(176,106,18,0.20)" stroke="#B06A12" stroke-width="2.4"/>` + lbl(190, 178, 'x − y', '#B06A12', 16, 700) +
+        `<rect x="305" y="155" width="175" height="34" fill="rgba(176,106,18,0.12)" stroke="#B06A12" stroke-width="2" stroke-dasharray="4 3"/>` + lbl(392, 178, 'přídavek y', '#B06A12', 14, 700) +
+        lbl(280, 255, '3. úsečnice: x − y  (např. √24 − √18)', '#B06A12', 18, 700) +
+        lbl(280, 295, '√(x² − y²) souměřitelné s x   ∧   ani x, ani y souměřitelné s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.14': {
+      title_cs: 'Definice X.III.4 · Čtvrtá úsečnice (4. apotoma)',
+      svg: wrap(
+        `<rect x="75" y="155" width="230" height="34" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2.4"/>` + lbl(190, 178, 'x − y (x ∥ ρ)', '#1B4F8C', 15, 700) +
+        `<rect x="305" y="155" width="175" height="34" fill="rgba(158,68,42,0.16)" stroke="#9E442A" stroke-width="2" stroke-dasharray="4 3"/>` + lbl(392, 178, 'přídavek y', '#9E442A', 14, 700) +
+        lbl(280, 255, '4. úsečnice: x − y  (např. 3 − √3)', '#9E442A', 18, 700) +
+        lbl(280, 295, '√(x² − y²) NESOUMĚŘITELNÉ s x   ∧   celá x souměřitelná s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.15': {
+      title_cs: 'Definice X.III.5 · Pátá úsečnice (5. apotoma)',
+      svg: wrap(
+        `<rect x="75" y="155" width="230" height="34" fill="rgba(158,68,42,0.18)" stroke="#9E442A" stroke-width="2.2" stroke-dasharray="5 3"/>` + lbl(190, 178, 'x − y', '#9E442A', 16, 700) +
+        `<rect x="305" y="155" width="175" height="34" fill="rgba(27,79,140,0.20)" stroke="#1B4F8C" stroke-width="2" stroke-dasharray="4 3"/>` + lbl(392, 178, 'y (souměř. s ρ)', '#1B4F8C', 14, 700) +
+        lbl(280, 255, '5. úsečnice: x − y  (např. √6 − 2)', '#9E442A', 18, 700) +
+        lbl(280, 295, '√(x² − y²) NESOUMĚŘITELNÉ s x   ∧   přídavek y souměřitelný s ρ', '#4A4338', 14, 600)
+      )
+    },
+    'Def.X.16': {
+      title_cs: 'Definice X.III.6 · Šestá úsečnice (6. apotoma)',
+      svg: wrap(
+        `<rect x="75" y="155" width="230" height="34" fill="rgba(158,68,42,0.18)" stroke="#9E442A" stroke-width="2.2" stroke-dasharray="5 3"/>` + lbl(190, 178, 'x − y', '#9E442A', 16, 700) +
+        `<rect x="305" y="155" width="175" height="34" fill="rgba(158,68,42,0.12)" stroke="#9E442A" stroke-width="2" stroke-dasharray="4 3"/>` + lbl(392, 178, 'přídavek y', '#9E442A', 14, 700) +
+        lbl(280, 255, '6. úsečnice: x − y  (např. √6 − √2)', '#9E442A', 18, 700) +
+        lbl(280, 295, '√(x² − y²) NESOUMĚŘITELNÉ s x   ∧   ani x, ani y souměřitelné s ρ', '#4A4338', 14, 600)
+      )
+    },
   };
 }

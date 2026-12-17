@@ -25,8 +25,8 @@ def extract_citations(text: str, valid_ids: set, self_id: str):
     if not text:
         return refs
 
-    # Proposition refs: I.46, II.5, III.12, ..., XIII.18
-    for m in re.finditer(rf"\b({BOOK_ROM_RE})\.\s*(\d{{1,2}})\b", text):
+    # Proposition refs: I.46, II.5, III.12, ..., X.115, XIII.18
+    for m in re.finditer(rf"\b({BOOK_ROM_RE})\.\s*(\d{{1,3}})\b", text):
         cid = f"{m.group(1)}.{int(m.group(2))}"
         if cid in valid_ids and cid != self_id:
             refs.add(cid)

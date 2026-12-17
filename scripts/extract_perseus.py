@@ -56,15 +56,29 @@ def extract_book(xml_path: str, book_num: int):
         return items
 
     defs = extract_typed_group("def")
+    if not defs:
+        # Book X has 3 sets of definitions: def1/def2/def3 (GRC) or def_1/def_2/def_3 (ENG)
+        seq = 1
+        for set_idx in (1, 2, 3):
+            grp_items = extract_typed_group(f"def{set_idx}") or extract_typed_group(f"def_{set_idx}")
+            for k in sorted(grp_items.keys(), key=lambda x: int(x) if str(x).isdigit() else 999):
+                it = grp_items[k]
+                defs[str(seq)] = {
+                    "number": seq,
+                    "def_set": set_idx,
+                    "set_number": it["number"],
+                    "paragraphs": it["paragraphs"],
+                }
+                seq += 1
     posts = extract_typed_group("post")
     cns = extract_typed_group("comm_not") or extract_typed_group("cn")
 
-    # Collect propositions
+    # Collect propositions (including Book X split prop1/prop2/prop3 or prop_1/prop_2/prop_3)
     prop_nodes = book.xpath('.//tei:div[@subtype="prop"]', namespaces=NS)
     if not prop_nodes:
-        prop_div = book.xpath('./tei:div[@subtype="type" and @n="prop"]', namespaces=NS)
-        if prop_div:
-            prop_nodes = prop_div[0].xpath("./tei:div", namespaces=NS)
+        prop_divs = book.xpath('./tei:div[@subtype="type" and (@n="prop" or starts-with(@n, "prop"))]', namespaces=NS)
+        for pdiv in prop_divs:
+            prop_nodes.extend(pdiv.xpath("./tei:div", namespaces=NS))
 
     props = {}
     for node in prop_nodes:

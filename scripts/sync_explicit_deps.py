@@ -69,9 +69,9 @@ def extract_refs(text, cur_bk_rom, valid_props, valid_founds, self_id):
         if cid:
             add_id(cid)
 
-    # 2. Proposition refs: I.46, VII. 14, IX.35 (avoid matching before Def/Post/C.N/vým)
+    # 2. Proposition refs: I.46, VII. 14, IX.35, X.115 (avoid matching before Def/Post/C.N/vým)
     pat_prop = re.compile(
-        rf"\b({BOOK_ROM_RE})\.\s*(\d{{1,2}})\b(?!\s*(?:Def|Post|C\.\s*N|vým))",
+        rf"\b({BOOK_ROM_RE})\.\s*(\d{{1,3}})\b(?!\s*(?:Def|Post|C\.\s*N|vým))",
     )
     for m in pat_prop.finditer(text):
         cid = f"{m.group(1)}.{int(m.group(2))}"

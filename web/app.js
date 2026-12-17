@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -24,7 +24,8 @@
         { id: 'defs4', label: 'Definice (Kniha IV)' },
         { id: 'defs5', label: 'Definice (Kniha V)' },
         { id: 'defs6', label: 'Definice (Kniha VI)' },
-        { id: 'defs7', label: 'Definice (Kniha VII)' }
+        { id: 'defs7', label: 'Definice (Kniha VII)' },
+        { id: 'defs10', label: 'Definice (Kniha X)' }
       ],
       dagBtn: 'Graf závislostí',
       searchPh: 'Hledat (GRC/EN/CS)…',
@@ -34,7 +35,7 @@
       searchAllLangs: 'Všechny jazyky',
       sections: {
         0: [
-          { id: 'all', label: 'Vše (Úvod & Základy)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7'] },
+          { id: 'all', label: 'Vše (Úvod & Základy)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7', 'defs10'] },
           { id: 's0', label: 'Úvod & Zdroje', items: ['intro'] },
           { id: 's1', label: 'Základy Knihy I', items: ['posts1', 'cns1', 'defs1'] },
           { id: 's2', label: 'Základy Knihy II', items: ['defs2'] },
@@ -42,7 +43,8 @@
           { id: 's4', label: 'Základy Knihy IV', items: ['defs4'] },
           { id: 's5', label: 'Základy Knihy V', items: ['defs5'] },
           { id: 's6', label: 'Základy Knihy VI', items: ['defs6'] },
-          { id: 's7', label: 'Základy Knihy VII', items: ['defs7'] }
+          { id: 's7', label: 'Základy Knihy VII', items: ['defs7'] },
+          { id: 's10', label: 'Základy Knihy X', items: ['defs10'] }
         ],
         1: [
           { id: 'all', label: 'Všechny (I.1–48)', min: 1, max: 48 },
@@ -106,6 +108,15 @@
           { id: 'primes', label: 'IX.14–20 · Jednoznačnost rozkladu & nekonečnost prvočísel', min: 14, max: 20 },
           { id: 'parity', label: 'IX.21–34 · Aritmetika sudých a lichých čísel', min: 21, max: 34 },
           { id: 'perf', label: 'IX.35–36 · Geometrická řada & dokonalá čísla', min: 35, max: 36 }
+        ],
+        10: [
+          { id: 'all', label: 'Všechny (X.1–115)', min: 1, max: 115 },
+          { id: 'comm', label: 'X.1–20 · Vyčerpání, souměřitelnost & přikládání', min: 1, max: 20 },
+          { id: 'med', label: 'X.21–35 · Střední (mediální) úsečky & plochy', min: 21, max: 35 },
+          { id: 'bin', label: 'X.36–47 · Součtové iracionály (6 druhů)', min: 36, max: 47 },
+          { id: 'bin2', label: 'X.48–72 · Dvojčlenky (6 řádů) & odmocniny', min: 48, max: 72 },
+          { id: 'apo', label: 'X.73–84 · Rozdílové iracionály (úsečnice)', min: 73, max: 84 },
+          { id: 'apo2', label: 'X.85–115 · Úsečnice (6 řádů), odmocniny & ∞ iracionál', min: 85, max: 115 }
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
@@ -184,7 +195,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -195,7 +206,8 @@
         { id: 'defs4', label: 'Definitions (Book IV)' },
         { id: 'defs5', label: 'Definitions (Book V)' },
         { id: 'defs6', label: 'Definitions (Book VI)' },
-        { id: 'defs7', label: 'Definitions (Book VII)' }
+        { id: 'defs7', label: 'Definitions (Book VII)' },
+        { id: 'defs10', label: 'Definitions (Book X)' }
       ],
       dagBtn: 'Dependency Graph',
       searchPh: 'Search (GRC/EN/CS)…',
@@ -205,7 +217,7 @@
       searchAllLangs: 'All languages',
       sections: {
         0: [
-          { id: 'all', label: 'All (Intro & Foundations)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7'] },
+          { id: 'all', label: 'All (Intro & Foundations)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7', 'defs10'] },
           { id: 's0', label: 'Intro & Sources', items: ['intro'] },
           { id: 's1', label: 'Book I Foundations', items: ['posts1', 'cns1', 'defs1'] },
           { id: 's2', label: 'Book II Foundations', items: ['defs2'] },
@@ -213,7 +225,8 @@
           { id: 's4', label: 'Book IV Foundations', items: ['defs4'] },
           { id: 's5', label: 'Book V Foundations', items: ['defs5'] },
           { id: 's6', label: 'Book VI Foundations', items: ['defs6'] },
-          { id: 's7', label: 'Book VII Foundations', items: ['defs7'] }
+          { id: 's7', label: 'Book VII Foundations', items: ['defs7'] },
+          { id: 's10', label: 'Book X Foundations', items: ['defs10'] }
         ],
         1: [
           { id: 'all', label: 'All (I.1–48)', min: 1, max: 48 },
@@ -277,6 +290,15 @@
           { id: 'primes', label: 'IX.14–20 · Unique Factorization & Infinitude of Primes', min: 14, max: 20 },
           { id: 'parity', label: 'IX.21–34 · Even & Odd Parity Arithmetic', min: 21, max: 34 },
           { id: 'perf', label: 'IX.35–36 · Geometric Series & Perfect Numbers', min: 35, max: 36 }
+        ],
+        10: [
+          { id: 'all', label: 'All (X.1–115)', min: 1, max: 115 },
+          { id: 'comm', label: 'X.1–20 · Exhaustion, Commensurability & Application', min: 1, max: 20 },
+          { id: 'med', label: 'X.21–35 · Medial Straight Lines & Areas', min: 21, max: 35 },
+          { id: 'bin', label: 'X.36–47 · Additive Irrationals (6 Species)', min: 36, max: 47 },
+          { id: 'bin2', label: 'X.48–72 · Binomials (6 Orders) & Square Roots', min: 48, max: 72 },
+          { id: 'apo', label: 'X.73–84 · Subtractive Irrationals (Apotomes)', min: 73, max: 84 },
+          { id: 'apo2', label: 'X.85–115 · Apotomes (6 Orders), Roots & ∞ Irrationals', min: 85, max: 115 }
         ]
       },
       dragHint: 'Blue points are draggable',
@@ -505,7 +527,7 @@
   }
 
   function romanToInt(rom) {
-    const vals = { I: 1, V: 5, X: 10, L: 50 };
+    const vals = { I: 1, V: 5, X: 10, L: 50, C: 100 };
     let total = 0, prev = 0;
     for (let i = rom.length - 1; i >= 0; i--) {
       const v = vals[rom[i]] || 0;
@@ -543,8 +565,8 @@
       return save(`<a class="prop-ref-link foundation-ref" href="#${fid}" data-found-jump="${fid}">${match}</a>`);
     });
 
-    // 2. Proposition ranges (e.g. VII.20–21, IX.21–34)
-    const propRangeRe = new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,2})\\s*([–-])\\s*(\\d{1,2})\\b(?!\\s*(?:Post|Def|C\\.\\s*N|vým))`, 'g');
+    // 2. Proposition ranges (e.g. VII.20–21, IX.21–34, X.100–115)
+    const propRangeRe = new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,3})\\s*([–-])\\s*(\\d{1,3})\\b(?!\\s*(?:Post|Def|C\\.\\s*N|vým))`, 'g');
     out = out.replace(propRangeRe, (match, bk, n1Str, dash, n2Str) => {
       const bkNum = romanToInt(bk);
       const bkObj = BUNDLE.books[String(bkNum)];
@@ -560,8 +582,8 @@
       return save(`${p1}${dash}${p2}`);
     });
 
-    // 3. Single propositions: I.46, VII. 14, IX. xii., VII. XXIX.
-    const propRe = new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,2}|[IVXL]{1,6}|[ivxl]{2,6})\\.?(?!\\s*(?:Post|Def|C\\.\\s*N|vým))`, 'g');
+    // 3. Single propositions: I.46, VII. 14, IX. xii., X.115
+    const propRe = new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,3}|[IVXLC]{1,7}|[ivxlc]{2,7})\\.?(?!\\s*(?:Post|Def|C\\.\\s*N|vým))`, 'g');
     out = out.replace(propRe, (match, bk, numRaw) => {
       const num = /^\d+$/.test(numRaw) ? parseInt(numRaw, 10) : romanToInt(numRaw.toUpperCase());
       if (!num || num < 1) return match;
@@ -723,7 +745,7 @@
       work = work.replace(/\bQ\.\s*E\.\s*[DF]\.?/g, (m) => {
         const idx = litPlaceholders.length; litPlaceholders.push(m); return `@@LIT${idx}@@`;
       });
-      work = work.replace(new RegExp(`\\b(?:(?:${BOOK_ROM_RE})\\.\\s*)?(?:Post|C\\.\\s*N|Def|vým)\\.?\\s*(?:(?:${BOOK_ROM_RE})\\.\\s*)?\\d{1,2}\\b|\\b(?:${BOOK_ROM_RE})\\.\\s*(?:\\d{1,2}(?:\\s*[–-]\\s*\\d{1,2})?|[IVXL]{1,6}|[ivxl]{2,6})\\.?`, 'gi'), (m) => {
+      work = work.replace(new RegExp(`\\b(?:(?:${BOOK_ROM_RE})\\.\\s*)?(?:Post|C\\.\\s*N|Def|vým)\\.?\\s*(?:(?:${BOOK_ROM_RE})\\.\\s*)?\\d{1,2}\\b|\\b(?:${BOOK_ROM_RE})\\.\\s*(?:\\d{1,3}(?:\\s*[–-]\\s*\\d{1,3})?|[IVXLC]{1,7}|[ivxlc]{2,7})\\.?`, 'gi'), (m) => {
         const idx = refPlaceholders.length; refPlaceholders.push(m); return `@@REF${idx}@@`;
       });
     }
@@ -812,6 +834,7 @@
     else if (item.book === 5) state.introChapter = 'defs5';
     else if (item.book === 6) state.introChapter = 'defs6';
     else if (item.book === 7) state.introChapter = 'defs7';
+    else if (item.book === 10) state.introChapter = 'defs10';
     else if (item.group === 'postulates') state.introChapter = 'posts1';
     else if (item.group === 'common_notions') state.introChapter = 'cns1';
     else state.introChapter = 'defs1';
@@ -903,6 +926,7 @@
           else if (ch.id === 'defs5') state.selectedFoundId = 'Def.V.5';
           else if (ch.id === 'defs6') state.selectedFoundId = 'Def.VI.1';
           else if (ch.id === 'defs7') state.selectedFoundId = 'Def.VII.1';
+          else if (ch.id === 'defs10') state.selectedFoundId = 'Def.X.1';
           renderAll();
           window.scrollTo({ top: 0, behavior: 'instant' });
         };
@@ -1275,6 +1299,7 @@
     const b5f = (BUNDLE.books['5'] && BUNDLE.books['5'].foundations) || { definitions: [] };
     const b6f = (BUNDLE.books['6'] && BUNDLE.books['6'].foundations) || { definitions: [] };
     const b7f = (BUNDLE.books['7'] && BUNDLE.books['7'].foundations) || { definitions: [] };
+    const b10f = (BUNDLE.books['10'] && BUNDLE.books['10'].foundations) || { definitions: [] };
 
     if (state.introChapter === 'intro') {
       col.innerHTML = isEn ? `
@@ -1360,7 +1385,8 @@
       defs4: { title: isEn ? 'Book IV — Definitions (1–7)' : 'Kniha IV — Definice (1–7)', items: b4f.definitions || [] },
       defs5: { title: isEn ? 'Book V — Definitions (1–18)' : 'Kniha V — Definice (1–18)', items: b5f.definitions || [] },
       defs6: { title: isEn ? 'Book VI — Definitions (1–4)' : 'Kniha VI — Definice (1–4)', items: b6f.definitions || [] },
-      defs7: { title: isEn ? 'Book VII — Definitions (1–22)' : 'Kniha VII — Definice (1–22)', items: b7f.definitions || [] }
+      defs7: { title: isEn ? 'Book VII — Definitions (1–22)' : 'Kniha VII — Definice (1–22)', items: b7f.definitions || [] },
+      defs10: { title: isEn ? 'Book X — Definitions (I.1–4, II.1–6, III.1–6)' : 'Kniha X — Definice (I.1–4, II.1–6, III.1–6)', items: b10f.definitions || [] }
     };
     const chap = mapChap[state.introChapter] || mapChap.posts1;
     let html = `<div class="prop-header"><span class="prop-badge">${T().book0Label}</span><h2 class="prop-title">${chap.title}</h2></div>`;
