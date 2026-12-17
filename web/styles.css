@@ -411,6 +411,14 @@ footer.app-footer a:hover { text-decoration: underline; }
 .dag-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px; border-bottom: 1px solid var(--parchment-border); background: var(--parchment-card); font-family: var(--font-ui); }
 .dag-header h2 { margin: 0; font-size: 0.98rem; color: var(--ink); }
 .dag-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.dag-filter-label { font-size: 0.78rem; color: var(--ink-muted); font-weight: 600; }
+.dag-filter-select {
+  font-family: var(--font-ui); font-size: 0.8rem; color: var(--ink);
+  background: var(--parchment-surface); border: 1px solid var(--parchment-border);
+  border-radius: 5px; padding: 4px 10px; cursor: pointer; max-width: 260px;
+}
+.dag-filter-select:focus { outline: none; border-color: var(--blue); }
+.dag-anc-pill { font-size: 0.76rem; padding: 3px 9px; }
 .dag-layout-bar {
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
   padding: 6px 16px; border-bottom: 1px solid var(--parchment-border);

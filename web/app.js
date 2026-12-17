@@ -135,17 +135,17 @@
       popupJumpBook: (bk) => `Kliknutím přepnete na Knihu ${bk} →`,
       popupJumpFound: 'Kliknutím otevřete v Úvodu & Postulátech →',
       dagTitle: 'Graf závislostí vět a axiomů (DAG)',
-      dagAll: 'Vše (I–IX)',
-      dagB1: 'Kniha I',
-      dagB2: 'Kniha II',
-      dagB3: 'Kniha III',
-      dagB4: 'Kniha IV',
-      dagB5: 'Kniha V',
-      dagB6: 'Kniha VI',
-      dagB7: 'Kniha VII',
-      dagB8: 'Kniha VIII',
-      dagB9: 'Kniha IX',
-      dagAnc: (id) => `Předci ${id}`,
+      dagFilterLabel: 'Rozsah:',
+      dagAll: (maxRom) => `Všechny knihy (I–${maxRom})`,
+      dagGrpLabel: 'Tematické celky',
+      dagBooksLabel: 'Jednotlivé knihy',
+      dagGrp14: 'Rovinná geometrie (I–IV)',
+      dagGrp56: 'Poměry a podobnost (V–VI)',
+      dagGrp79: 'Teorie čísel (VII–IX)',
+      dagGrp1013: 'Iracionální & prostorová geom. (X–XIII)',
+      dagAncBtn: (id) => `Zobrazit jen předky ${id}`,
+      dagAncReset: '← Zpět na celý výběr',
+      dagAncBadge: (id) => `Filtr: předci ${id} ✕`,
       dagLayoutLabel: 'Rozložení:',
       dagReheat: '⟳ Zatřást',
       dagLayouts: [
@@ -306,17 +306,17 @@
       popupJumpBook: (bk) => `Click to open Book ${bk} →`,
       popupJumpFound: 'Click to open in Introduction & Postulates →',
       dagTitle: 'Theorem & Axiom Dependency Graph (DAG)',
-      dagAll: 'All (I–IX)',
-      dagB1: 'Book I',
-      dagB2: 'Book II',
-      dagB3: 'Book III',
-      dagB4: 'Book IV',
-      dagB5: 'Book V',
-      dagB6: 'Book VI',
-      dagB7: 'Book VII',
-      dagB8: 'Book VIII',
-      dagB9: 'Book IX',
-      dagAnc: (id) => `Ancestors of ${id}`,
+      dagFilterLabel: 'Scope:',
+      dagAll: (maxRom) => `All Books (I–${maxRom})`,
+      dagGrpLabel: 'Thematic groups',
+      dagBooksLabel: 'Individual books',
+      dagGrp14: 'Plane Geometry (I–IV)',
+      dagGrp56: 'Ratios & Similarity (V–VI)',
+      dagGrp79: 'Number Theory (VII–IX)',
+      dagGrp1013: 'Irrationals & Solid Geometry (X–XIII)',
+      dagAncBtn: (id) => `Show ancestors of ${id}`,
+      dagAncReset: '← Back to full selection',
+      dagAncBadge: (id) => `Filter: ancestors of ${id} ✕`,
       dagLayoutLabel: 'Layout:',
       dagReheat: '⟳ Reheat',
       dagLayouts: [
@@ -403,6 +403,7 @@
     currentScene: null,
     canvasZoom: { x: 0, y: 0, w: 560, h: 440 },
     dagFilter: 'all',
+    dagAncestorsOf: null,
     dagLayout: 'layered',
     dagSelectedId: null,
     dagZoom: 1,
@@ -2024,11 +2025,17 @@
     const title = state.uiLang === 'en' ? selNode.title_en : selNode.title_cs;
     const inChips = [...inSet].map(id => `<button class="dag-chip in" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
     const outChips = [...outSet].map(id => `<button class="dag-chip out" data-dag-pick="${id}">${id}</button>`).join('') || `<span style="color:var(--ink-muted)">${T().dagNone}</span>`;
+    const isAncActive = state.dagAncestorsOf === selNode.id;
+    const hasAnc = inSet.size > 0 || isAncActive;
+    const ancBtnHtml = hasAnc
+      ? `<button class="btn${isAncActive ? ' active' : ''}" id="dag-anc-btn" style="width:100%;padding:6px;margin-bottom:10px">${isAncActive ? T().dagAncReset : T().dagAncBtn(selNode.short_id || selNode.id)}</button>`
+      : '';
     insp.innerHTML =
       `<h3>${selNode.short_id || selNode.id}</h3>` +
       `<div class="dag-insp-title">${title}</div>` +
       (prev ? `<div class="dag-insp-svg">${prev.svg}</div>` : '') +
-      `<button class="btn primary" id="dag-jump-btn" style="width:100%;padding:7px;margin-bottom:12px">${T().dagOpenBtn}</button>` +
+      `<button class="btn primary" id="dag-jump-btn" style="width:100%;padding:7px;margin-bottom:${hasAnc ? 6 : 12}px">${T().dagOpenBtn}</button>` +
+      ancBtnHtml +
       `<div><strong>${T().dagDependsOn}</strong></div><div class="dag-chip-list">${inChips}</div>` +
       `<div><strong>${T().dagUsedBy}</strong></div><div class="dag-chip-list">${outChips}</div>`;
 
@@ -2039,6 +2046,13 @@
         else renderDagModal();
       };
     });
+    const ancBtn = document.getElementById('dag-anc-btn');
+    if (ancBtn) {
+      ancBtn.onclick = () => {
+        state.dagAncestorsOf = isAncActive ? null : selNode.id;
+        renderDagModal();
+      };
+    }
     document.getElementById('dag-jump-btn').onclick = () => {
       stopDagForce();
       document.getElementById('dag-modal').classList.remove('visible');
@@ -2153,13 +2167,54 @@
 
     const filters = document.getElementById('dag-filters');
     filters.innerHTML = '';
-    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['b3', T().dagB3], ['b4', T().dagB4], ['b5', T().dagB5], ['b6', T().dagB6], ['b7', T().dagB7], ['b8', T().dagB8], ['b9', T().dagB9], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
-      const b = document.createElement('button');
-      b.className = 'btn' + (state.dagFilter === fid ? ' active' : '');
-      b.textContent = lbl;
-      b.onclick = () => { state.dagFilter = fid; renderDagModal(); };
-      filters.appendChild(b);
-    });
+    const loadedBooks = Object.keys(BUNDLE.books).map(Number).sort((a, b) => a - b);
+    const maxBkNum = loadedBooks.length ? loadedBooks[loadedBooks.length - 1] : 1;
+    const maxBkRom = BOOK_INT_TO_ROM[maxBkNum] || String(maxBkNum);
+
+    const flbl = document.createElement('label');
+    flbl.className = 'dag-filter-label';
+    flbl.setAttribute('for', 'dag-scope-select');
+    flbl.textContent = T().dagFilterLabel;
+    filters.appendChild(flbl);
+
+    const sel = document.createElement('select');
+    sel.id = 'dag-scope-select';
+    sel.className = 'dag-filter-select';
+    const addOpt = (parent, val, txt) => {
+      const o = document.createElement('option');
+      o.value = val; o.textContent = txt;
+      if (state.dagFilter === val) o.selected = true;
+      parent.appendChild(o);
+    };
+    addOpt(sel, 'all', T().dagAll(maxBkRom));
+
+    const grpEl = document.createElement('optgroup');
+    grpEl.label = T().dagGrpLabel;
+    if (loadedBooks.some(b => b >= 1 && b <= 4)) addOpt(grpEl, 'grp:1-4', T().dagGrp14);
+    if (loadedBooks.some(b => b >= 5 && b <= 6)) addOpt(grpEl, 'grp:5-6', T().dagGrp56);
+    if (loadedBooks.some(b => b >= 7 && b <= 9)) addOpt(grpEl, 'grp:7-9', T().dagGrp79);
+    if (loadedBooks.some(b => b >= 10 && b <= 13)) addOpt(grpEl, 'grp:10-13', T().dagGrp1013);
+    if (grpEl.children.length) sel.appendChild(grpEl);
+
+    const bksEl = document.createElement('optgroup');
+    bksEl.label = T().dagBooksLabel;
+    loadedBooks.forEach(n => addOpt(bksEl, 'b' + n, T().bookLabel(n)));
+    sel.appendChild(bksEl);
+
+    sel.onchange = () => {
+      state.dagFilter = sel.value;
+      state.dagAncestorsOf = null;
+      renderDagModal();
+    };
+    filters.appendChild(sel);
+
+    if (state.dagAncestorsOf) {
+      const pill = document.createElement('button');
+      pill.className = 'btn active dag-anc-pill';
+      pill.textContent = T().dagAncBadge(state.dagAncestorsOf);
+      pill.onclick = () => { state.dagAncestorsOf = null; renderDagModal(); };
+      filters.appendChild(pill);
+    }
 
     // Layout switcher bar (6 layouts + Reheat button for Force layout)
     const layoutBar = document.getElementById('dag-layout-bar');
@@ -2210,20 +2265,26 @@
       `<span class="dag-leg-item"><span class="dag-swatch" style="background:#B06A12;height:4px"></span>${T().dagLegOut}</span>`;
 
     let nodes = dag.nodes, edges = dag.edges;
-    if (state.dagFilter === 'b1') {
+    if (state.dagAncestorsOf) {
+      const keep = new Set([state.dagAncestorsOf]);
+      let changed = true;
+      while (changed) { changed = false; edges.forEach(e => { if (keep.has(e.to) && !keep.has(e.from)) { keep.add(e.from); changed = true; } }); }
+      nodes = nodes.filter(n => keep.has(n.id));
+      edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
+    } else if (state.dagFilter === 'b1') {
       const keep = new Set(nodes.filter(n => n.book === 1).map(n => n.id));
       nodes = nodes.filter(n => keep.has(n.id));
       edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
-    } else if (state.dagFilter === 'b2' || state.dagFilter === 'b3' || state.dagFilter === 'b4' || state.dagFilter === 'b5' || state.dagFilter === 'b6' || state.dagFilter === 'b7' || state.dagFilter === 'b8' || state.dagFilter === 'b9') {
+    } else if (/^b\d{1,2}$/.test(state.dagFilter)) {
       const targetBk = Number(state.dagFilter.slice(1));
       const keep = new Set(nodes.filter(n => n.book === targetBk).map(n => n.id));
       edges.forEach(e => { if (keep.has(e.to)) keep.add(e.from); });
       nodes = nodes.filter(n => keep.has(n.id));
       edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
-    } else if (state.dagFilter === 'ancestors') {
-      const keep = new Set([curId]);
-      let changed = true;
-      while (changed) { changed = false; edges.forEach(e => { if (keep.has(e.to) && !keep.has(e.from)) { keep.add(e.from); changed = true; } }); }
+    } else if (state.dagFilter.startsWith('grp:')) {
+      const [lo, hi] = state.dagFilter.slice(4).split('-').map(Number);
+      const keep = new Set(nodes.filter(n => n.book >= lo && n.book <= hi).map(n => n.id));
+      edges.forEach(e => { if (keep.has(e.to)) keep.add(e.from); });
       nodes = nodes.filter(n => keep.has(n.id));
       edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
     }
