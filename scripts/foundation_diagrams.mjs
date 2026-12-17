@@ -1058,5 +1058,271 @@ export function buildAllFoundationPreviews() {
         lbl(280, 295, '√(x² − y²) NESOUMĚŘITELNÉ s x   ∧   ani x, ani y souměřitelné s ρ', '#4A4338', 14, 600)
       )
     },
+
+    // === BOOK XI · DEFINITIONS (1–28 · 3D Solid Geometry) ===
+    'Def.XI.1': {
+      title_cs: 'Definice XI.1 · Těleso (délka, šířka, výška)',
+      svg: wrap(
+        poly([[140, 175], [340, 175], [340, 305], [140, 305]], 'rgba(27,79,140,0.16)', '#1B4F8C', 2.4) +
+        poly([[140, 175], [215, 115], [415, 115], [340, 175]], 'rgba(13,122,86,0.16)', '#0D7A56', 2.4) +
+        poly([[340, 175], [415, 115], [415, 245], [340, 305]], 'rgba(176,106,18,0.18)', '#B06A12', 2.4) +
+        lbl(240, 332, 'délka (a)', '#1B4F8C', 15, 700) + lbl(395, 285, 'šířka (b)', '#B06A12', 15, 700) + lbl(110, 245, 'výška (c)', '#0D7A56', 15, 700)
+      )
+    },
+    'Def.XI.2': {
+      title_cs: 'Definice XI.2 · Hranice tělesa je plocha',
+      svg: wrap(
+        poly([[145, 175], [335, 175], [335, 300], [145, 300]], 'rgba(27,79,140,0.08)', '#8E826E', 1.8) +
+        poly([[145, 175], [220, 115], [410, 115], [335, 175]], 'rgba(176,106,18,0.28)', '#B06A12', 2.8) +
+        poly([[335, 175], [410, 115], [410, 240], [335, 300]], 'rgba(27,79,140,0.10)', '#8E826E', 1.8) +
+        lbl(280, 355, 'hranice 3D tělesa je 2D plocha (stěna)', '#B06A12', 16, 700)
+      )
+    },
+    'Def.XI.3': {
+      title_cs: 'Definice XI.3 · Přímka kolmá k rovině',
+      svg: wrap(
+        poly([[75, 310], [175, 225], [485, 225], [385, 310]], 'rgba(27,79,140,0.12)', '#1B4F8C', 2.2) +
+        ln(280, 270, 280, 95, '#B06A12', 3.4) +
+        ln(175, 270, 385, 270, '#0D7A56', 2) + ln(215, 298, 345, 242, '#0D7A56', 2) +
+        `<rect x="280" y="246" width="24" height="24" fill="rgba(176,106,18,0.2)" stroke="#B06A12" stroke-width="1.8"/>` +
+        lbl(280, 360, 'p ⊥ π  ⇔  p svírá pravý úhel se všemi přímkami v π procházejícími patou', '#4A4338', 13, 600)
+      )
+    },
+    'Def.XI.4': {
+      title_cs: 'Definice XI.4 · Rovina kolmá k rovině',
+      svg: wrap(
+        poly([[70, 315], [165, 235], [490, 235], [395, 315]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.2) +
+        poly([[175, 275], [240, 220], [240, 95], [175, 150]], 'rgba(13,122,86,0.20)', '#0D7A56', 2.4) +
+        ln(208, 247, 208, 122, '#B06A12', 3) + ln(208, 247, 330, 247, '#B06A12', 2.6) +
+        `<rect x="208" y="223" width="24" height="24" fill="rgba(176,106,18,0.22)" stroke="#B06A12" stroke-width="1.8"/>` +
+        lbl(280, 365, 'σ ⊥ π  ⇔  kolmice v σ na průsečnici je kolmá k rovině π', '#1B4F8C', 15, 700)
+      )
+    },
+    'Def.XI.5': {
+      title_cs: 'Definice XI.5 · Odchylka (sklon) přímky od roviny',
+      svg: wrap(
+        poly([[70, 315], [165, 230], [490, 230], [395, 315]], 'rgba(27,79,140,0.12)', '#1B4F8C', 2.2) +
+        ln(170, 285, 355, 120, '#B06A12', 3.2) +
+        ln(355, 120, 355, 285, '#8E826E', 2, '6 4') +
+        ln(170, 285, 355, 285, '#0D7A56', 2.8) +
+        `<path d="M235,285 A65,65 0 0,0 218,242" fill="none" stroke="#B06A12" stroke-width="2.6"/>` +
+        lbl(252, 268, 'φ', '#B06A12', 19, 700) +
+        lbl(280, 365, 'úhel φ mezi přímkou a jejím kolmým průmětem do roviny', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.6': {
+      title_cs: 'Definice XI.6 · Odchylka (sklon) dvou rovin',
+      svg: wrap(
+        poly([[75, 310], [165, 235], [485, 235], [395, 310]], 'rgba(27,79,140,0.14)', '#1B4F8C', 2.2) +
+        poly([[150, 275], [220, 215], [390, 115], [320, 175]], 'rgba(13,122,86,0.20)', '#0D7A56', 2.2) +
+        ln(185, 245, 330, 245, '#B06A12', 2.8) + ln(185, 245, 305, 175, '#B06A12', 2.8) +
+        lbl(270, 226, 'α', '#B06A12', 20, 700) +
+        lbl(280, 360, 'úhel kolmic vedených v obou rovinách k témuž bodu průsečnice', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.7': {
+      title_cs: 'Definice XI.7 · Stejný sklon dvou dvojic rovin',
+      svg: wrap(
+        poly([[65, 275], [235, 275], [205, 165]], 'rgba(27,79,140,0.16)', '#1B4F8C', 2.2) +
+        poly([[315, 275], [485, 275], [455, 165]], 'rgba(13,122,86,0.16)', '#0D7A56', 2.2) +
+        lbl(150, 255, 'α', '#1B4F8C', 20, 700) + lbl(400, 255, 'α', '#0D7A56', 20, 700) +
+        lbl(280, 340, 'dvojice rovin jsou stejně skloněné, jsou-li úhly sklonu shodné', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.8': {
+      title_cs: 'Definice XI.8 · Rovnoběžné roviny (π ∥ σ)',
+      svg: wrap(
+        poly([[95, 175], [185, 115], [465, 115], [375, 175]], 'rgba(27,79,140,0.16)', '#1B4F8C', 2.4) +
+        poly([[95, 295], [185, 235], [465, 235], [375, 295]], 'rgba(13,122,86,0.16)', '#0D7A56', 2.4) +
+        lbl(280, 215, 'π ∥ σ  (neprotínají se)', '#B06A12', 18, 700)
+      )
+    },
+    'Def.XI.9': {
+      title_cs: 'Definice XI.9 · Podobná tělesa',
+      svg: wrap(
+        poly([[75, 200], [210, 200], [210, 315], [75, 315]], 'rgba(27,79,140,0.16)', '#1B4F8C', 2.2) +
+        poly([[75, 200], [125, 160], [260, 160], [210, 200]], 'rgba(27,79,140,0.10)', '#1B4F8C', 2) +
+        poly([[210, 200], [260, 160], [260, 275], [210, 315]], 'rgba(27,79,140,0.22)', '#1B4F8C', 2) +
+        poly([[340, 235], [430, 235], [430, 312], [340, 312]], 'rgba(13,122,86,0.16)', '#0D7A56', 2.2) +
+        poly([[340, 235], [373, 208], [463, 208], [430, 235]], 'rgba(13,122,86,0.10)', '#0D7A56', 2) +
+        poly([[430, 235], [463, 208], [463, 285], [430, 312]], 'rgba(13,122,86,0.22)', '#0D7A56', 2) +
+        lbl(280, 370, 'omezena stejným počtem podobných rovinných stěn', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.10': {
+      title_cs: 'Definice XI.10 · Shodná a podobná tělesa',
+      svg: wrap(
+        poly([[95, 185], [215, 185], [215, 295], [95, 295]], 'rgba(27,79,140,0.18)', '#1B4F8C', 2.2) +
+        poly([[335, 185], [455, 185], [455, 295], [335, 295]], 'rgba(13,122,86,0.18)', '#0D7A56', 2.2) +
+        lbl(275, 248, '≅', '#B06A12', 30, 700) +
+        lbl(280, 355, 'omezena stejným počtem shodných podobných rovin', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.11': {
+      title_cs: 'Definice XI.11 · Prostorový (mnohostěnný) úhel',
+      svg: wrap(
+        poly([[280, 85], [140, 295], [280, 330]], 'rgba(27,79,140,0.18)', '#1B4F8C', 2.2) +
+        poly([[280, 85], [280, 330], [425, 290]], 'rgba(13,122,86,0.18)', '#0D7A56', 2.2) +
+        ln(140, 295, 425, 290, '#8E826E', 1.6, '5 4') +
+        pt(280, 85, 'V', 0, -14, '#B06A12') +
+        lbl(280, 375, 'sklon více než dvou nekomplanárních přímek sbíhajících se ve vrcholu V', '#4A4338', 13, 600)
+      )
+    },
+    'Def.XI.12': {
+      title_cs: 'Definice XI.12 · Jehlan (pyramida)',
+      svg: wrap(
+        poly([[280, 85], [135, 295], [295, 330]], 'rgba(27,79,140,0.18)', '#1B4F8C', 2.2) +
+        poly([[280, 85], [295, 330], [430, 285]], 'rgba(13,122,86,0.18)', '#0D7A56', 2.2) +
+        ln(135, 295, 430, 285, '#8E826E', 1.8, '5 4') +
+        pt(280, 85, 'V', 0, -14, '#B06A12') +
+        lbl(280, 375, 'těleso omezené základnou a trojúhelníkovými stěnami sbíhajícími se ve vrcholu', '#4A4338', 13, 600)
+      )
+    },
+    'Def.XI.13': {
+      title_cs: 'Definice XI.13 · Hranol (prizma)',
+      svg: wrap(
+        poly([[140, 285], [305, 285], [225, 210]], 'rgba(27,79,140,0.12)', '#8E826E', 1.8) +
+        poly([[140, 155], [305, 155], [225, 85]], 'rgba(13,122,86,0.22)', '#0D7A56', 2.4) +
+        ln(140, 155, 140, 285, '#1B4F8C', 2.4) + ln(305, 155, 305, 285, '#1B4F8C', 2.4) + ln(225, 85, 225, 210, '#8E826E', 1.8, '5 4') +
+        lbl(280, 345, 'dvě shodné rovnoběžné podstavy + rovnoběžníkové boční stěny', '#1B4F8C', 14, 700)
+      )
+    },
+    'Def.XI.14': {
+      title_cs: 'Definice XI.14 · Koule (rotace půlkruhu kolem průměru)',
+      svg: wrap(
+        `<circle cx="280" cy="205" r="120" fill="rgba(27,79,140,0.12)" stroke="#1B4F8C" stroke-width="2.6"/>` +
+        `<ellipse cx="280" cy="205" rx="120" ry="36" fill="none" stroke="#0D7A56" stroke-width="2" stroke-dasharray="5 4"/>` +
+        ln(280, 85, 280, 325, '#B06A12', 2.4) +
+        pt(280, 205, 'O', 14, -6, '#B06A12') +
+        lbl(280, 368, 'těleso vytvořené otočením půlkruhu kolem pevného průměru', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.15': {
+      title_cs: 'Definice XI.15 · Osa koule',
+      svg: wrap(
+        `<circle cx="280" cy="205" r="115" fill="rgba(27,79,140,0.08)" stroke="#8E826E" stroke-width="2"/>` +
+        ln(280, 65, 280, 345, '#B06A12', 3.4) +
+        lbl(335, 145, 'osa otáčení', '#B06A12', 16, 700)
+      )
+    },
+    'Def.XI.16': {
+      title_cs: 'Definice XI.16 · Střed koule',
+      svg: wrap(
+        `<circle cx="280" cy="205" r="115" fill="rgba(27,79,140,0.10)" stroke="#1B4F8C" stroke-width="2.4"/>` +
+        ln(280, 205, 395, 205, '#B06A12', 2.2) + ln(280, 205, 200, 122, '#B06A12', 2.2) +
+        pt(280, 205, 'O (střed)', 14, 18, '#B06A12')
+      )
+    },
+    'Def.XI.17': {
+      title_cs: 'Definice XI.17 · Průměr koule',
+      svg: wrap(
+        `<circle cx="280" cy="205" r="115" fill="rgba(27,79,140,0.10)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        ln(165, 205, 395, 205, '#B06A12', 3.4) +
+        pt(280, 205, 'O', 0, -14, '#1B4F8C') +
+        lbl(280, 360, 'úsečka procházející středem koule a omezená jejím povrchem', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.18': {
+      title_cs: 'Definice XI.18 · Kužel (rotace pravoúhlého trojúhelníku)',
+      svg: wrap(
+        `<ellipse cx="280" cy="300" rx="115" ry="34" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        ln(280, 95, 165, 300, '#1B4F8C', 2.6) + ln(280, 95, 395, 300, '#1B4F8C', 2.6) +
+        ln(280, 95, 280, 300, '#B06A12', 2.4, '6 4') +
+        lbl(280, 375, 'pravoúhlý, tupoúhlý nebo ostroúhlý rotační kužel', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.19': {
+      title_cs: 'Definice XI.19 · Osa kužele',
+      svg: wrap(
+        `<ellipse cx="280" cy="300" rx="110" ry="30" fill="rgba(27,79,140,0.08)" stroke="#8E826E" stroke-width="1.8"/>` +
+        ln(280, 95, 170, 300, '#8E826E', 1.8) + ln(280, 95, 390, 300, '#8E826E', 1.8) +
+        ln(280, 80, 280, 315, '#B06A12', 3.4) + lbl(335, 200, 'osa kužele', '#B06A12', 16, 700)
+      )
+    },
+    'Def.XI.20': {
+      title_cs: 'Definice XI.20 · Podstava kužele',
+      svg: wrap(
+        `<ellipse cx="280" cy="295" rx="120" ry="36" fill="rgba(13,122,86,0.26)" stroke="#0D7A56" stroke-width="2.8"/>` +
+        ln(280, 95, 160, 295, '#8E826E', 1.8) + ln(280, 95, 400, 295, '#8E826E', 1.8) +
+        lbl(280, 300, 'kruhová podstava', '#0D7A56', 16, 700)
+      )
+    },
+    'Def.XI.21': {
+      title_cs: 'Definice XI.21 · Válec (rotace obdélníku)',
+      svg: wrap(
+        `<ellipse cx="280" cy="300" rx="105" ry="30" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2.2"/>` +
+        `<ellipse cx="280" cy="120" rx="105" ry="30" fill="rgba(13,122,86,0.16)" stroke="#0D7A56" stroke-width="2.2"/>` +
+        ln(175, 120, 175, 300, '#1B4F8C', 2.4) + ln(385, 120, 385, 300, '#1B4F8C', 2.4) +
+        ln(280, 120, 280, 300, '#B06A12', 2.2, '6 4') +
+        lbl(280, 370, 'těleso vytvořené otočením obdélníku kolem pevné strany', '#4A4338', 14, 600)
+      )
+    },
+    'Def.XI.22': {
+      title_cs: 'Definice XI.22 · Osa válce',
+      svg: wrap(
+        `<ellipse cx="280" cy="300" rx="95" ry="26" fill="none" stroke="#8E826E" stroke-width="1.8"/>` +
+        `<ellipse cx="280" cy="120" rx="95" ry="26" fill="none" stroke="#8E826E" stroke-width="1.8"/>` +
+        ln(185, 120, 185, 300, '#8E826E', 1.8) + ln(375, 120, 375, 300, '#8E826E', 1.8) +
+        ln(280, 95, 280, 325, '#B06A12', 3.4) + lbl(335, 215, 'osa válce', '#B06A12', 16, 700)
+      )
+    },
+    'Def.XI.23': {
+      title_cs: 'Definice XI.23 · Podstavy válce',
+      svg: wrap(
+        `<ellipse cx="280" cy="295" rx="105" ry="28" fill="rgba(13,122,86,0.24)" stroke="#0D7A56" stroke-width="2.6"/>` +
+        `<ellipse cx="280" cy="125" rx="105" ry="28" fill="rgba(13,122,86,0.24)" stroke="#0D7A56" stroke-width="2.6"/>` +
+        ln(175, 125, 175, 295, '#8E826E', 1.8) + ln(385, 125, 385, 295, '#8E826E', 1.8) +
+        lbl(280, 215, 'dva shodné rovnoběžné kruhy', '#0D7A56', 16, 700)
+      )
+    },
+    'Def.XI.24': {
+      title_cs: 'Definice XI.24 · Podobné kužele a válce',
+      svg: wrap(
+        `<ellipse cx="165" cy="295" rx="75" ry="22" fill="rgba(27,79,140,0.16)" stroke="#1B4F8C" stroke-width="2"/>` +
+        ln(165, 120, 90, 295, '#1B4F8C', 2.2) + ln(165, 120, 240, 295, '#1B4F8C', 2.2) +
+        `<ellipse cx="395" cy="295" rx="50" ry="15" fill="rgba(13,122,86,0.18)" stroke="#0D7A56" stroke-width="2"/>` +
+        ln(395, 178, 345, 295, '#0D7A56', 2.2) + ln(395, 178, 445, 295, '#0D7A56', 2.2) +
+        lbl(280, 360, 'osy a průměry podstav jsou úměrné: h₁ : h₂ = d₁ : d₂', '#B06A12', 16, 700)
+      )
+    },
+    'Def.XI.25': {
+      title_cs: 'Definice XI.25 · Krychle (pravidelný šestistěn)',
+      svg: wrap(
+        poly([[175, 165], [325, 165], [325, 315], [175, 315]], 'rgba(27,79,140,0.18)', '#1B4F8C', 2.4) +
+        poly([[175, 165], [235, 115], [385, 115], [325, 165]], 'rgba(13,122,86,0.18)', '#0D7A56', 2.4) +
+        poly([[325, 165], [385, 115], [385, 265], [325, 315]], 'rgba(176,106,18,0.20)', '#B06A12', 2.4) +
+        lbl(280, 368, '6 shodných čtverců (Platónské těleso)', '#1B4F8C', 16, 700)
+      )
+    },
+    'Def.XI.26': {
+      title_cs: 'Definice XI.26 · Pravidelný osmistěn (oktaedr)',
+      svg: wrap(
+        poly([[280, 75], [160, 215], [280, 250]], 'rgba(27,79,140,0.18)', '#1B4F8C', 2.2) +
+        poly([[280, 75], [280, 250], [400, 215]], 'rgba(13,122,86,0.18)', '#0D7A56', 2.2) +
+        poly([[280, 355], [160, 215], [280, 250]], 'rgba(176,106,18,0.18)', '#B06A12', 2.2) +
+        poly([[280, 355], [280, 250], [400, 215]], 'rgba(27,79,140,0.12)', '#1B4F8C', 2.2) +
+        lbl(280, 400, '8 shodných rovnostranných trojúhelníků', '#4A4338', 15, 700)
+      )
+    },
+    'Def.XI.27': {
+      title_cs: 'Definice XI.27 · Pravidelný dvacetistěn (ikosaedr)',
+      svg: wrap(
+        poly([[280, 75], [175, 155], [225, 220], [335, 220], [385, 155]], 'rgba(27,79,140,0.16)', '#1B4F8C', 2.2) +
+        poly([[175, 155], [225, 220], [185, 285]], 'rgba(13,122,86,0.18)', '#0D7A56', 2) +
+        poly([[385, 155], [335, 220], [375, 285]], 'rgba(13,122,86,0.18)', '#0D7A56', 2) +
+        poly([[225, 220], [335, 220], [280, 345]], 'rgba(176,106,18,0.20)', '#B06A12', 2.2) +
+        ln(185, 285, 280, 345, '#1B4F8C', 2) + ln(375, 285, 280, 345, '#1B4F8C', 2) +
+        lbl(280, 395, '20 shodných rovnostranných trojúhelníků (XIII.16)', '#1B4F8C', 15, 700)
+      )
+    },
+    'Def.XI.28': {
+      title_cs: 'Definice XI.28 · Pravidelný dvanáctistěn (dodekaedr)',
+      svg: wrap(
+        poly([[280, 95], [370, 160], [335, 265], [225, 265], [190, 160]], 'rgba(27,79,140,0.20)', '#1B4F8C', 2.4) +
+        poly([[280, 95], [370, 160], [420, 130], [345, 65], [280, 95]], 'rgba(13,122,86,0.14)', '#0D7A56', 1.8) +
+        poly([[225, 265], [335, 265], [360, 330], [280, 360], [200, 330]], 'rgba(176,106,18,0.18)', '#B06A12', 2) +
+        lbl(280, 402, '12 shodných pravidelných pětiúhelníků (XIII.17)', '#B06A12', 15, 700)
+      )
+    },
   };
 }

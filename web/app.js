@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -25,7 +25,8 @@
         { id: 'defs5', label: 'Definice (Kniha V)' },
         { id: 'defs6', label: 'Definice (Kniha VI)' },
         { id: 'defs7', label: 'Definice (Kniha VII)' },
-        { id: 'defs10', label: 'Definice (Kniha X)' }
+        { id: 'defs10', label: 'Definice (Kniha X)' },
+        { id: 'defs11', label: 'Definice (Kniha XI)' }
       ],
       dagBtn: 'Graf závislostí',
       searchPh: 'Hledat (GRC/EN/CS)…',
@@ -35,7 +36,7 @@
       searchAllLangs: 'Všechny jazyky',
       sections: {
         0: [
-          { id: 'all', label: 'Vše (Úvod & Základy)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7', 'defs10'] },
+          { id: 'all', label: 'Vše (Úvod & Základy)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7', 'defs10', 'defs11'] },
           { id: 's0', label: 'Úvod & Zdroje', items: ['intro'] },
           { id: 's1', label: 'Základy Knihy I', items: ['posts1', 'cns1', 'defs1'] },
           { id: 's2', label: 'Základy Knihy II', items: ['defs2'] },
@@ -44,7 +45,8 @@
           { id: 's5', label: 'Základy Knihy V', items: ['defs5'] },
           { id: 's6', label: 'Základy Knihy VI', items: ['defs6'] },
           { id: 's7', label: 'Základy Knihy VII', items: ['defs7'] },
-          { id: 's10', label: 'Základy Knihy X', items: ['defs10'] }
+          { id: 's10', label: 'Základy Knihy X', items: ['defs10'] },
+          { id: 's11', label: 'Základy Knihy XI', items: ['defs11'] }
         ],
         1: [
           { id: 'all', label: 'Všechny (I.1–48)', min: 1, max: 48 },
@@ -117,6 +119,13 @@
           { id: 'bin2', label: 'X.48–72 · Dvojčlenky (6 řádů) & odmocniny', min: 48, max: 72 },
           { id: 'apo', label: 'X.73–84 · Rozdílové iracionály (úsečnice)', min: 73, max: 84 },
           { id: 'apo2', label: 'X.85–115 · Úsečnice (6 řádů), odmocniny & ∞ iracionál', min: 85, max: 115 }
+        ],
+        11: [
+          { id: 'all', label: 'Všechny (XI.1–39)', min: 1, max: 39 },
+          { id: 'planes', label: 'XI.1–19 · Přímky a roviny v prostoru', min: 1, max: 19 },
+          { id: 'sangles', label: 'XI.20–23 · Prostorové (mnohostěnné) úhly', min: 20, max: 23 },
+          { id: 'parall', label: 'XI.24–34 · Rovnoběžnostěny, objemy & podobnost', min: 24, max: 34 },
+          { id: 'prisms', label: 'XI.35–39 · Úhly, poměry & trojboké hranoly', min: 35, max: 39 }
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
@@ -195,7 +204,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -207,7 +216,8 @@
         { id: 'defs5', label: 'Definitions (Book V)' },
         { id: 'defs6', label: 'Definitions (Book VI)' },
         { id: 'defs7', label: 'Definitions (Book VII)' },
-        { id: 'defs10', label: 'Definitions (Book X)' }
+        { id: 'defs10', label: 'Definitions (Book X)' },
+        { id: 'defs11', label: 'Definitions (Book XI)' }
       ],
       dagBtn: 'Dependency Graph',
       searchPh: 'Search (GRC/EN/CS)…',
@@ -217,7 +227,7 @@
       searchAllLangs: 'All languages',
       sections: {
         0: [
-          { id: 'all', label: 'All (Intro & Foundations)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7', 'defs10'] },
+          { id: 'all', label: 'All (Intro & Foundations)', items: ['intro', 'posts1', 'cns1', 'defs1', 'defs2', 'defs3', 'defs4', 'defs5', 'defs6', 'defs7', 'defs10', 'defs11'] },
           { id: 's0', label: 'Intro & Sources', items: ['intro'] },
           { id: 's1', label: 'Book I Foundations', items: ['posts1', 'cns1', 'defs1'] },
           { id: 's2', label: 'Book II Foundations', items: ['defs2'] },
@@ -226,7 +236,8 @@
           { id: 's5', label: 'Book V Foundations', items: ['defs5'] },
           { id: 's6', label: 'Book VI Foundations', items: ['defs6'] },
           { id: 's7', label: 'Book VII Foundations', items: ['defs7'] },
-          { id: 's10', label: 'Book X Foundations', items: ['defs10'] }
+          { id: 's10', label: 'Book X Foundations', items: ['defs10'] },
+          { id: 's11', label: 'Book XI Foundations', items: ['defs11'] }
         ],
         1: [
           { id: 'all', label: 'All (I.1–48)', min: 1, max: 48 },
@@ -299,6 +310,13 @@
           { id: 'bin2', label: 'X.48–72 · Binomials (6 Orders) & Square Roots', min: 48, max: 72 },
           { id: 'apo', label: 'X.73–84 · Subtractive Irrationals (Apotomes)', min: 73, max: 84 },
           { id: 'apo2', label: 'X.85–115 · Apotomes (6 Orders), Roots & ∞ Irrationals', min: 85, max: 115 }
+        ],
+        11: [
+          { id: 'all', label: 'All (XI.1–39)', min: 1, max: 39 },
+          { id: 'planes', label: 'XI.1–19 · Lines & Planes in Space', min: 1, max: 19 },
+          { id: 'sangles', label: 'XI.20–23 · Solid (Polyhedral) Angles', min: 20, max: 23 },
+          { id: 'parall', label: 'XI.24–34 · Parallelepipeds, Volumes & Similarity', min: 24, max: 34 },
+          { id: 'prisms', label: 'XI.35–39 · Angles, Proportions & Triangular Prisms', min: 35, max: 39 }
         ]
       },
       dragHint: 'Blue points are draggable',
@@ -835,6 +853,7 @@
     else if (item.book === 6) state.introChapter = 'defs6';
     else if (item.book === 7) state.introChapter = 'defs7';
     else if (item.book === 10) state.introChapter = 'defs10';
+    else if (item.book === 11) state.introChapter = 'defs11';
     else if (item.group === 'postulates') state.introChapter = 'posts1';
     else if (item.group === 'common_notions') state.introChapter = 'cns1';
     else state.introChapter = 'defs1';
@@ -927,6 +946,7 @@
           else if (ch.id === 'defs6') state.selectedFoundId = 'Def.VI.1';
           else if (ch.id === 'defs7') state.selectedFoundId = 'Def.VII.1';
           else if (ch.id === 'defs10') state.selectedFoundId = 'Def.X.1';
+          else if (ch.id === 'defs11') state.selectedFoundId = 'Def.XI.1';
           renderAll();
           window.scrollTo({ top: 0, behavior: 'instant' });
         };
@@ -1300,6 +1320,7 @@
     const b6f = (BUNDLE.books['6'] && BUNDLE.books['6'].foundations) || { definitions: [] };
     const b7f = (BUNDLE.books['7'] && BUNDLE.books['7'].foundations) || { definitions: [] };
     const b10f = (BUNDLE.books['10'] && BUNDLE.books['10'].foundations) || { definitions: [] };
+    const b11f = (BUNDLE.books['11'] && BUNDLE.books['11'].foundations) || { definitions: [] };
 
     if (state.introChapter === 'intro') {
       col.innerHTML = isEn ? `
@@ -1386,7 +1407,8 @@
       defs5: { title: isEn ? 'Book V — Definitions (1–18)' : 'Kniha V — Definice (1–18)', items: b5f.definitions || [] },
       defs6: { title: isEn ? 'Book VI — Definitions (1–4)' : 'Kniha VI — Definice (1–4)', items: b6f.definitions || [] },
       defs7: { title: isEn ? 'Book VII — Definitions (1–22)' : 'Kniha VII — Definice (1–22)', items: b7f.definitions || [] },
-      defs10: { title: isEn ? 'Book X — Definitions (I.1–4, II.1–6, III.1–6)' : 'Kniha X — Definice (I.1–4, II.1–6, III.1–6)', items: b10f.definitions || [] }
+      defs10: { title: isEn ? 'Book X — Definitions (I.1–4, II.1–6, III.1–6)' : 'Kniha X — Definice (I.1–4, II.1–6, III.1–6)', items: b10f.definitions || [] },
+      defs11: { title: isEn ? 'Book XI — Definitions (1–28 · Solid Geometry)' : 'Kniha XI — Definice (1–28 · Prostorová geometrie)', items: b11f.definitions || [] }
     };
     const chap = mapChap[state.introChapter] || mapChap.posts1;
     let html = `<div class="prop-header"><span class="prop-badge">${T().book0Label}</span><h2 class="prop-title">${chap.title}</h2></div>`;

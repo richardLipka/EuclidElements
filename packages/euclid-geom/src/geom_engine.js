@@ -987,6 +987,41 @@
     builtFrom: ['medial', 'binomial'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="10" x2="12" y2="10" stroke="currentColor" stroke-width="2"/><line x1="12" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/><line x1="12" y1="6" x2="12" y2="14" stroke="currentColor" stroke-width="1.3"/></svg>'
   });
+  registerTool('planePerp', {
+    tier: 3, ref: 'XI.4',
+    nameCs: 'Kolmost přímky a roviny v prostoru', nameEn: 'Line & plane perpendicularity in 3D',
+    descCs: 'Kolmice na rovinu, spuštění/vztyčení kolmice a kolmé roviny (XI.1–13, XI.18–19)', descEn: 'Perpendicular from/to a plane and mutually perpendicular planes (XI.1–13, XI.18–19)',
+    builtFrom: ['perpAt', 'perpDrop'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="2,15 6,11 18,11 14,15" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="10" y1="13" x2="10" y2="3" stroke="currentColor" stroke-width="1.8"/><polyline points="10,10 13,10 13,13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('planeParallel', {
+    tier: 3, ref: 'XI.14',
+    nameCs: 'Rovnoběžnost přímek a rovin v prostoru', nameEn: 'Parallel lines & planes in 3D',
+    descCs: 'Rovnoběžné roviny, jejich průsečnice a poměr úseků na příčkách (XI.6–10, XI.14–17)', descEn: 'Parallel planes, parallel intersections, and proportional transversal segments (XI.6–10, XI.14–17)',
+    builtFrom: ['parallel', 'planePerp'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="2,9 6,5 18,5 14,9" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="2,16 6,12 18,12 14,16" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('solidAngle', {
+    tier: 3, ref: 'XI.21',
+    nameCs: 'Prostorový (mnohostěnný) úhel', nameEn: 'Solid (polyhedral) angle',
+    descCs: 'Trojúhelníková nerovnost stěnových úhlů (< 360°) a konstrukce trojhranu (XI.20–23)', descEn: 'Sum of face angles of a convex solid angle < 4 right angles & trihedral construction (XI.20–23)',
+    builtFrom: ['angleSum', 'planePerp'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="10" y1="3" x2="3" y2="16" stroke="currentColor" stroke-width="1.6"/><line x1="10" y1="3" x2="17" y2="16" stroke="currentColor" stroke-width="1.6"/><line x1="10" y1="3" x2="10" y2="17" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 2"/><polygon points="3,16 10,17 17,16" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('parallelepiped', {
+    tier: 3, ref: 'XI.24',
+    nameCs: 'Rovnoběžnostěn (objem a podobnost)', nameEn: 'Parallelepiped (volume & similarity)',
+    descCs: 'Protilehlé stěny, rovnost objemů na stejné základně a výšce, trojnásobný poměr objemů (XI.24–37)', descEn: 'Opposite faces, equal volumes on equal bases & heights, triplicate ratio of similar solids (XI.24–37)',
+    builtFrom: ['planeParallel', 'simArea'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="3" y="7" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="3,7 7,3 17,3 13,7" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="13,7 17,3 17,13 13,17" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('prismVol', {
+    tier: 3, ref: 'XI.39',
+    nameCs: 'Trojboký hranol (polovina rovnoběžnostěnu)', nameEn: 'Triangular prism (half parallelepiped)',
+    descCs: 'Dělení rovnoběžnostěnu na dva rovnoobjemové trojboké hranoly a srovnání hranolů (XI.28, XI.38–39)', descEn: 'Bisection of parallelepiped into two equal triangular prisms & prism volume comparison (XI.28, XI.38–39)',
+    builtFrom: ['parallelepiped'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="3,16 13,16 8,8" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="8,8 12,4 17,12 13,16" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -1058,6 +1093,13 @@
   for (let _x = 73; _x <= 115; _x++) REF_TO_TOOL[`X.${_x}`] = 'apotome';
   for (let _d = 5; _d <= 10; _d++) { REF_TO_TOOL[`Def.X.${_d}`] = 'binomial'; REF_TO_TOOL[`X.Def.${_d}`] = 'binomial'; }
   for (let _d = 11; _d <= 16; _d++) { REF_TO_TOOL[`Def.X.${_d}`] = 'apotome'; REF_TO_TOOL[`X.Def.${_d}`] = 'apotome'; }
+  for (let _x = 1; _x <= 13; _x++) REF_TO_TOOL[`XI.${_x}`] = (_x >= 6 && _x <= 10) ? 'planeParallel' : 'planePerp';
+  for (let _x = 14; _x <= 17; _x++) REF_TO_TOOL[`XI.${_x}`] = 'planeParallel';
+  REF_TO_TOOL['XI.18'] = 'planePerp'; REF_TO_TOOL['XI.19'] = 'planePerp';
+  for (let _x = 20; _x <= 23; _x++) REF_TO_TOOL[`XI.${_x}`] = 'solidAngle';
+  for (let _x = 24; _x <= 37; _x++) REF_TO_TOOL[`XI.${_x}`] = (_x === 28) ? 'prismVol' : 'parallelepiped';
+  REF_TO_TOOL['XI.38'] = 'prismVol'; REF_TO_TOOL['XI.39'] = 'prismVol';
+  for (let _d = 1; _d <= 28; _d++) { const _t = _d <= 8 ? 'planePerp' : (_d <= 11 ? 'solidAngle' : 'parallelepiped'); REF_TO_TOOL[`Def.XI.${_d}`] = _t; REF_TO_TOOL[`XI.Def.${_d}`] = _t; }
 
   function inferStepTools(prop, scene, curStep) {
     const found = [];
@@ -1075,7 +1117,7 @@
     // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.\s*\d{1,3}|Def\.?\s*(?:X|VII|VI|V)\.?\s*\d{1,2}|(?:X|VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.\s*\d{1,3}|Def\.?\s*(?:XI|X|VII|VI|V)\.?\s*\d{1,2}|(?:XI|X|VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');
