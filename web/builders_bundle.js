@@ -38,6 +38,50 @@
       const t = ((p.x - a.x) * ab.x + (p.y - a.y) * ab.y) / l2;
       return { x: a.x + t * ab.x, y: a.y + t * ab.y };
     }
+    const DEFAULT_CAM3D = { yaw: -0.48, pitch: 0.34 };
+    function project3D(pt3, cam, cx = 280, cy = 225, fov = 720) {
+      if (global.EuclidGeom && global.EuclidGeom.project3D) return global.EuclidGeom.project3D(pt3, cam, cx, cy, fov);
+      const yaw = cam && Number.isFinite(cam.yaw) ? cam.yaw : DEFAULT_CAM3D.yaw;
+      const pitch = cam && Number.isFinite(cam.pitch) ? cam.pitch : DEFAULT_CAM3D.pitch;
+      const cyaw = Math.cos(yaw), syaw = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+      const x1 = pt3.x * cyaw + pt3.z * syaw, z1 = -pt3.x * syaw + pt3.z * cyaw;
+      const y2 = pt3.y * cp - z1 * sp, z2 = pt3.y * sp + z1 * cp;
+      const persp = fov / Math.max(180, fov - z2);
+      return { x: cx + x1 * persp, y: cy - y2 * persp, z: z2 };
+    }
+    function sortFaces3D(polys) {
+      if (global.EuclidGeom && global.EuclidGeom.sortFaces3D) return global.EuclidGeom.sortFaces3D(polys);
+      return polys.slice().sort((a, b) => {
+        const za = a.pts.reduce((s, p) => s + (p.z || 0), 0) / (a.pts.length || 1);
+        const zb = b.pts.reduce((s, p) => s + (p.z || 0), 0) / (b.pts.length || 1);
+        return za - zb;
+      });
+    }
+    function ring3D(center, r, plane = 'xz', steps = 28) {
+      if (global.EuclidGeom && global.EuclidGeom.ring3D) return global.EuclidGeom.ring3D(center, r, plane, steps);
+      const pts = [];
+      for (let i = 0; i < steps; i++) {
+        const a = (i * 2 * Math.PI) / steps, c = r * Math.cos(a), s = r * Math.sin(a);
+        if (plane === 'xy') pts.push({ x: center.x + c, y: center.y + s, z: center.z });
+        else if (plane === 'yz') pts.push({ x: center.x, y: center.y + c, z: center.z + s });
+        else pts.push({ x: center.x + c, y: center.y, z: center.z + s });
+      }
+      return pts;
+    }
+    function platonic3D(kind, R = 135) {
+      if (global.EuclidGeom && global.EuclidGeom.platonic3D) return global.EuclidGeom.platonic3D(kind, R);
+      const normR = (v) => { const m = Math.hypot(v[0], v[1], v[2]) || 1; return { x: (v[0] / m) * R, y: (v[1] / m) * R, z: (v[2] / m) * R }; };
+      const edgesFromFaces = (faces) => { const seen = new Set(), out = []; faces.forEach(fc => { for (let i = 0; i < fc.length; i++) { const a = fc[i], b = fc[(i + 1) % fc.length]; const k = a < b ? a + '-' + b : b + '-' + a; if (!seen.has(k)) { seen.add(k); out.push([a, b]); } } }); return out; };
+      if (kind === 'tetra') { const verts = [[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(normR); const faces = [[0,1,2],[0,2,3],[0,3,1],[1,3,2]]; return { verts, faces, edges: edgesFromFaces(faces) }; }
+      if (kind === 'octa') { const verts = [[0,1,0],[1,0,0],[0,0,1],[-1,0,0],[0,0,-1],[0,-1,0]].map(normR); const faces = [[0,1,2],[0,2,3],[0,3,4],[0,4,1],[5,2,1],[5,3,2],[5,4,3],[5,1,4]]; return { verts, faces, edges: edgesFromFaces(faces) }; }
+      if (kind === 'cube') { const verts = [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]].map(normR); const faces = [[0,1,2,3],[4,5,6,7],[0,1,5,4],[2,3,7,6],[1,2,6,5],[0,3,7,4]]; return { verts, faces, edges: edgesFromFaces(faces) }; }
+      const phi = (1 + Math.sqrt(5)) / 2;
+      if (kind === 'icosa') { const verts = [[-1,phi,0],[1,phi,0],[-1,-phi,0],[1,-phi,0],[0,-1,phi],[0,1,phi],[0,-1,-phi],[0,1,-phi],[phi,0,-1],[phi,0,1],[-phi,0,-1],[-phi,0,1]].map(normR); const faces = [[0,11,5],[0,5,1],[0,1,7],[0,7,10],[0,10,11],[1,5,9],[5,11,4],[11,10,2],[10,7,6],[7,1,8],[3,9,4],[3,4,2],[3,2,6],[3,6,8],[3,8,9],[4,9,5],[2,4,11],[6,2,10],[8,6,7],[9,8,1]]; return { verts, faces, edges: edgesFromFaces(faces) }; }
+      const inv = 1 / phi;
+      const verts = [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1],[0,-inv,-phi],[0,inv,-phi],[0,-inv,phi],[0,inv,phi],[-inv,-phi,0],[inv,-phi,0],[inv,phi,0],[-inv,phi,0],[-phi,0,-inv],[-phi,0,inv],[phi,0,-inv],[phi,0,inv]].map(normR);
+      const faces = [[0,8,9,3,16],[1,18,2,9,8],[4,17,7,11,10],[5,10,11,6,19],[0,12,13,1,8],[4,10,5,13,12],[3,9,2,14,15],[7,15,14,6,11],[0,16,17,4,12],[3,15,7,17,16],[1,13,5,19,18],[2,18,19,6,14]];
+      return { verts, faces, edges: edgesFromFaces(faces) };
+    }
 
   global.EUCLID_BUILDERS = {
 
@@ -17178,30 +17222,32 @@
       },
 'XI.1': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "B", "BC", "BD"];
           const polyNames = ["ABC", "ABD"];
           const ptNames = ["A", "B", "C", "D"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17211,49 +17257,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.1): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.1): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.2': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "CB", "CD", "E", "EB", "EC", "F", "FG", "FH", "G", "GK"];
           const polyNames = ["ECB", "FCBG", "FHC", "GBK"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17263,49 +17314,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.2): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.2): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.3': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "B", "BC", "D", "DB"];
           const polyNames = ["DEB", "DFB"];
           const ptNames = ["A", "B", "C", "D", "E", "F"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17315,49 +17371,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.3): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.3): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.4': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "AD", "AE", "CB", "CD", "CE", "E", "EB", "ED", "EF", "FA", "FC", "FD", "FG"];
           const polyNames = ["AED", "CEB", "DAE", "GEH"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17367,49 +17428,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.4): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.4): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.5': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "B", "BC", "BD", "BE", "BF"];
           const polyNames = ["ABC", "ABF"];
           const ptNames = ["A", "B", "C", "D", "E", "F"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17419,49 +17485,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.5): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.5): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.6': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "AD", "AE", "B", "BD", "BE", "CD", "D", "DE"];
           const polyNames = ["ABD", "ABE", "CDB", "CDE"];
           const ptNames = ["A", "B", "C", "D", "E"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17471,49 +17542,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.6): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.6): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.7': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "CD", "E", "EF", "F"];
           const polyNames = ["EGF"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17523,49 +17599,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.7): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.7): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.8': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "AD", "AE", "B", "BD", "BE", "CD", "D", "DE"];
           const polyNames = ["ABD", "ABE", "CDB", "EDB"];
           const ptNames = ["A", "B", "C", "D", "E"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17575,49 +17656,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.8): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.8): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.9': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "CD", "EF", "G", "GH", "GK"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17627,49 +17713,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.9): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.9): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.10': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "AC", "AD", "BC", "BE", "CF", "DE", "DF", "EF"];
           const polyNames = ["ABC", "DEF"];
           const ptNames = ["A", "B", "C", "D", "E", "F"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17679,49 +17770,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.10): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.10): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.11': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["A", "AD", "AF", "BC", "D", "DE", "F", "GH"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17731,49 +17827,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.11): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.11): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.12': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["A", "AD", "B", "BC"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17783,49 +17884,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.12): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.12): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.13': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["A", "AB", "AC"];
           const polyNames = ["BAE", "CAE", "DAE"];
           const ptNames = ["A", "B", "C", "D", "E"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17835,49 +17941,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.13): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.13): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.14': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "AK", "BK", "CD", "EF", "GH", "K"];
           const polyNames = ["ABK", "BAK"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (true) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (true) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17887,49 +17998,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.14): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.14): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.15': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "B", "BC", "BG", "DE", "EF", "G", "GH", "GK"];
           const polyNames = ["BGH", "BGK", "GBA"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (true) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (true) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17939,49 +18055,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.15): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.15): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.16': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "CD", "E", "EF", "F", "G", "GH", "H", "K"];
           const polyNames = ["EFGH", "EFK"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (true) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (true) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -17991,49 +18112,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.16): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.16): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.17': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["A", "AB", "AE", "B", "C", "CD", "CF", "D", "E", "EB", "F", "GH", "KL", "MN"];
           const polyNames = ["ABD", "ADC", "AOFC", "EBDO"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (true) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (true) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -18043,49 +18169,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.17): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.17): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.18': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "CE", "DE", "F", "FG"];
           const polyNames = ["ABF", "GFB"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -18095,49 +18226,54 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.18): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.18): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.19': {
         defaults: { A2: { x: 280, y: 115 }, B2: { x: 405, y: 270 } },
-        build(f) {
-          const topP = { x: Math.max(140, Math.min(420, f.A2.x)), y: Math.max(60, Math.min(200, f.A2.y)) };
-          const footP = { x: topP.x, y: 270 };
-          const radP = { x: Math.max(footP.x + 45, Math.min(475, f.B2.x)), y: 270 };
-          const h = Math.round(footP.y - topP.y), r = Math.round(radP.x - footP.x);
-          const plane1 = [{ x: 65, y: 335 }, { x: 155, y: 225 }, { x: 495, y: 225 }, { x: 405, y: 335 }];
-          const plane2 = [{ x: 65, y: 175 }, { x: 155, y: 95 }, { x: 495, y: 95 }, { x: 405, y: 175 }];
+        build(f, cam) {
+          const h = Math.max(55, Math.min(185, Math.round(270 - f.A2.y)));
+          const r = Math.max(45, Math.min(165, Math.round(Math.abs(f.B2.x - 280))));
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 245);
+          const plane1 = [P(-165, -35, -105), P(165, -35, -105), P(165, -35, 105), P(-165, -35, 105)];
+          const plane2 = [P(-165, h - 35, -105), P(165, h - 35, -105), P(165, h - 35, 105), P(-165, h - 35, 105)];
+          const footP = P(0, -35, 0);
+          const topP = P(0, h - 35, 0);
+          const radP = P(r, -35, 0);
+          const aux1 = P(-r * 0.65, -35, 70), aux2 = P(r * 0.65, -35, -70);
+          const lineL = P(-125, -35, 0), lineR = P(125, -35, 0);
+          const topR = P(85, h - 35, 0), footR = P(85, -35, 0);
           const segNames = ["AB", "AD", "BC", "BD", "CD", "D", "DE", "DF"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D", "E", "F"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
-          if (false) polygons.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push({ id: 'pPlane1', pts: plane1, step: 1, areaGroup: 'A' });
+          if (false) rawPolys.push({ id: 'pPlane2', pts: plane2, step: 1, areaGroup: 'B' });
           const anchors = [
             [topP, footP], [footP, radP], [topP, radP],
-            [{ x: footP.x - r * 0.7, y: 295 }, { x: footP.x + r * 0.7, y: 245 }],
-            [{ x: 155, y: 270 }, { x: 415, y: 270 }],
-            [{ x: topP.x + 85, y: topP.y }, { x: topP.x + 85, y: 270 }],
-            [{ x: topP.x, y: topP.y }, { x: topP.x + 85, y: topP.y }]
+            [aux1, aux2], [lineL, lineR], [topR, footR], [topP, topR]
           ];
           segNames.forEach((nm, i) => {
             const pair = anchors[i] || [
-              { x: 115 + (i * 43) % 240, y: 235 + (i * 21) % 80 },
-              { x: 240 + (i * 37) % 210, y: 130 + (i * 29) % 150 }
+              P(-90 + (i * 47) % 180, -35, -60 + (i * 31) % 120),
+              P(-70 + (i * 39) % 150, h * 0.65 - 35, -50 + (i * 29) % 100)
             ];
             const st = i < 2 ? 1 : (i < 5 ? 2 : 3);
             segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 5 ? 'construction' : '' });
@@ -18147,42 +18283,57 @@
               points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : pKey), label: pKey, x: i === 1 ? radP.x : pair[0].x, y: i === 1 ? radP.y : pair[0].y, draggable: i < 2, step: st, dx: 10, dy: -10 });
             }
           });
+          const pool = [topP, footP, radP, aux1, aux2, topR, footR, plane1[0], plane1[2]];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: 120 + (idx * 53) % 320, y: 130 + (idx * 37) % 190, step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
           polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : { x: footP.x - r * 0.6, y: 295 }], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
+            rawPolys.push({ id: 'tri:' + pn, pts: [topP, footP, idx % 2 === 0 ? radP : aux1], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'C' });
           });
           return {
-            metrics: `Prostorová geometrie (XI.19): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
+            is3D: true,
+            metrics: `Prostorová geometrie 3D (XI.19): výška kolmice h=${h}, rameno v rovině r=${r} | úhel k rovině = 90°`,
             areaLegend: [{ group: 'A', label: 'Základní rovina π' }, { group: 'B', label: 'Pomocná rovina / trojúhelník' }, { group: 'C', label: 'Kolmý řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: footP, p1: topP, p2: radP, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.20': {
         defaults: { A2: { x: 280, y: 90 }, B2: { x: 145, y: 310 }, C2: { x: 420, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(180, Math.min(380, f.A2.x)), y: Math.max(55, Math.min(180, f.A2.y)) };
-          const P1 = { x: Math.max(70, Math.min(240, f.B2.x)), y: Math.max(240, Math.min(365, f.B2.y)) };
-          const P3 = { x: Math.max(320, Math.min(490, f.C2.x)), y: Math.max(240, Math.min(365, f.C2.y)) };
-          const P2 = { x: (P1.x + P3.x) / 2, y: Math.min(390, Math.max(P1.y, P3.y) + 45) };
-          const ang = (a, b) => {
-            const u1 = { x: a.x - V.x, y: a.y - V.y }, u2 = { x: b.x - V.x, y: b.y - V.y };
-            const d = (u1.x * u2.x + u1.y * u2.y) / (Math.hypot(u1.x, u1.y) * Math.hypot(u2.x, u2.y) + 1e-9);
-            return Math.acos(Math.max(-1, Math.min(1, d))) * 180 / Math.PI;
+        build(f, cam) {
+          const h = Math.max(70, Math.min(195, Math.round(280 - f.A2.y)));
+          const rL = Math.max(60, Math.min(165, Math.round(280 - f.B2.x)));
+          const rR = Math.max(60, Math.min(165, Math.round(f.C2.x - 280)));
+          const V3 = { x: 0, y: h - 55, z: 0 };
+          const P1_3 = { x: -rL, y: -55, z: 55 };
+          const P2_3 = { x: (rR - rL) * 0.25, y: -55, z: 115 };
+          const P3_3 = { x: rR, y: -55, z: -65 };
+          const ang3 = (a, b) => {
+            const u1 = { x: a.x - V3.x, y: a.y - V3.y, z: a.z - V3.z };
+            const u2 = { x: b.x - V3.x, y: b.y - V3.y, z: b.z - V3.z };
+            const dot = u1.x * u2.x + u1.y * u2.y + u1.z * u2.z;
+            const den = Math.hypot(u1.x, u1.y, u1.z) * Math.hypot(u2.x, u2.y, u2.z) + 1e-9;
+            return Math.acos(Math.max(-1, Math.min(1, dot / den))) * 180 / Math.PI;
           };
-          const a1 = ang(P1, P2), a2 = ang(P2, P3), a3 = Math.min(150, ang(P1, P3) * 0.92);
+          const a1 = ang3(P1_3, P2_3), a2 = ang3(P2_3, P3_3), a3 = ang3(P3_3, P1_3);
           const sumA = a1 + a2 + a3;
+          const P = (pt) => project3D(pt, cam, 280, 235);
+          const V = P(V3), P1 = P(P1_3), P2 = P(P2_3), P3 = P(P3_3);
           const segNames = ["A", "AB", "AC", "AD", "AE", "B", "BC", "BE", "C", "DB", "DC", "E", "EC"];
           const polyNames = ["BAC", "BAE", "CAD", "DAB"];
           const ptNames = ["A", "B", "C", "D", "E"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' }, { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' },
+            { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' },
+            { id: 'pFace3', pts: [V, P3, P1], step: 2, areaGroup: 'C' },
+            { id: 'pBase', pts: [P1, P2, P3], step: 2, areaGroup: 'C' }
+          );
           const edges = [[V, P1], [V, P2], [V, P3], [P1, P2], [P2, P3], [P1, P3]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
@@ -18192,45 +18343,58 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? P1 : (i === 2 ? P3 : pair[1]));
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, ...coord, draggable: i < 3, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, x: coord.x, y: coord.y, draggable: i < 3, step: st, dx: 10, dy: -8 });
             }
           });
+          const ptsPool = [V, P1, P2, P3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              const ptsPool = [V, P1, P2, P3];
               const c = ptsPool[idx % 4];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 18 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 14 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
           return {
-            metrics: `Prostorový úhel (XI.20): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
-            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Základnový řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 28, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 34, step: 1 }], polygons
+            is3D: true,
+            metrics: `Prostorový úhel 3D (XI.20): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
+            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Třetí stěna / základna' }],
+            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 26, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 32, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.21': {
         defaults: { A2: { x: 280, y: 90 }, B2: { x: 145, y: 310 }, C2: { x: 420, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(180, Math.min(380, f.A2.x)), y: Math.max(55, Math.min(180, f.A2.y)) };
-          const P1 = { x: Math.max(70, Math.min(240, f.B2.x)), y: Math.max(240, Math.min(365, f.B2.y)) };
-          const P3 = { x: Math.max(320, Math.min(490, f.C2.x)), y: Math.max(240, Math.min(365, f.C2.y)) };
-          const P2 = { x: (P1.x + P3.x) / 2, y: Math.min(390, Math.max(P1.y, P3.y) + 45) };
-          const ang = (a, b) => {
-            const u1 = { x: a.x - V.x, y: a.y - V.y }, u2 = { x: b.x - V.x, y: b.y - V.y };
-            const d = (u1.x * u2.x + u1.y * u2.y) / (Math.hypot(u1.x, u1.y) * Math.hypot(u2.x, u2.y) + 1e-9);
-            return Math.acos(Math.max(-1, Math.min(1, d))) * 180 / Math.PI;
+        build(f, cam) {
+          const h = Math.max(70, Math.min(195, Math.round(280 - f.A2.y)));
+          const rL = Math.max(60, Math.min(165, Math.round(280 - f.B2.x)));
+          const rR = Math.max(60, Math.min(165, Math.round(f.C2.x - 280)));
+          const V3 = { x: 0, y: h - 55, z: 0 };
+          const P1_3 = { x: -rL, y: -55, z: 55 };
+          const P2_3 = { x: (rR - rL) * 0.25, y: -55, z: 115 };
+          const P3_3 = { x: rR, y: -55, z: -65 };
+          const ang3 = (a, b) => {
+            const u1 = { x: a.x - V3.x, y: a.y - V3.y, z: a.z - V3.z };
+            const u2 = { x: b.x - V3.x, y: b.y - V3.y, z: b.z - V3.z };
+            const dot = u1.x * u2.x + u1.y * u2.y + u1.z * u2.z;
+            const den = Math.hypot(u1.x, u1.y, u1.z) * Math.hypot(u2.x, u2.y, u2.z) + 1e-9;
+            return Math.acos(Math.max(-1, Math.min(1, dot / den))) * 180 / Math.PI;
           };
-          const a1 = ang(P1, P2), a2 = ang(P2, P3), a3 = Math.min(150, ang(P1, P3) * 0.92);
+          const a1 = ang3(P1_3, P2_3), a2 = ang3(P2_3, P3_3), a3 = ang3(P3_3, P1_3);
           const sumA = a1 + a2 + a3;
+          const P = (pt) => project3D(pt, cam, 280, 235);
+          const V = P(V3), P1 = P(P1_3), P2 = P(P2_3), P3 = P(P3_3);
           const segNames = ["AB", "AC", "AD", "B", "BC", "C", "CD", "D", "DB"];
           const polyNames = ["BAC", "CAD", "CBA", "DAB"];
           const ptNames = ["A", "B", "C", "D"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' }, { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' },
+            { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' },
+            { id: 'pFace3', pts: [V, P3, P1], step: 2, areaGroup: 'C' },
+            { id: 'pBase', pts: [P1, P2, P3], step: 2, areaGroup: 'C' }
+          );
           const edges = [[V, P1], [V, P2], [V, P3], [P1, P2], [P2, P3], [P1, P3]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
@@ -18240,45 +18404,58 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? P1 : (i === 2 ? P3 : pair[1]));
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, ...coord, draggable: i < 3, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, x: coord.x, y: coord.y, draggable: i < 3, step: st, dx: 10, dy: -8 });
             }
           });
+          const ptsPool = [V, P1, P2, P3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              const ptsPool = [V, P1, P2, P3];
               const c = ptsPool[idx % 4];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 18 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 14 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
           return {
-            metrics: `Prostorový úhel (XI.21): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
-            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Základnový řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 28, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 34, step: 1 }], polygons
+            is3D: true,
+            metrics: `Prostorový úhel 3D (XI.21): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
+            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Třetí stěna / základna' }],
+            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 26, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 32, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.22': {
         defaults: { A2: { x: 280, y: 90 }, B2: { x: 145, y: 310 }, C2: { x: 420, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(180, Math.min(380, f.A2.x)), y: Math.max(55, Math.min(180, f.A2.y)) };
-          const P1 = { x: Math.max(70, Math.min(240, f.B2.x)), y: Math.max(240, Math.min(365, f.B2.y)) };
-          const P3 = { x: Math.max(320, Math.min(490, f.C2.x)), y: Math.max(240, Math.min(365, f.C2.y)) };
-          const P2 = { x: (P1.x + P3.x) / 2, y: Math.min(390, Math.max(P1.y, P3.y) + 45) };
-          const ang = (a, b) => {
-            const u1 = { x: a.x - V.x, y: a.y - V.y }, u2 = { x: b.x - V.x, y: b.y - V.y };
-            const d = (u1.x * u2.x + u1.y * u2.y) / (Math.hypot(u1.x, u1.y) * Math.hypot(u2.x, u2.y) + 1e-9);
-            return Math.acos(Math.max(-1, Math.min(1, d))) * 180 / Math.PI;
+        build(f, cam) {
+          const h = Math.max(70, Math.min(195, Math.round(280 - f.A2.y)));
+          const rL = Math.max(60, Math.min(165, Math.round(280 - f.B2.x)));
+          const rR = Math.max(60, Math.min(165, Math.round(f.C2.x - 280)));
+          const V3 = { x: 0, y: h - 55, z: 0 };
+          const P1_3 = { x: -rL, y: -55, z: 55 };
+          const P2_3 = { x: (rR - rL) * 0.25, y: -55, z: 115 };
+          const P3_3 = { x: rR, y: -55, z: -65 };
+          const ang3 = (a, b) => {
+            const u1 = { x: a.x - V3.x, y: a.y - V3.y, z: a.z - V3.z };
+            const u2 = { x: b.x - V3.x, y: b.y - V3.y, z: b.z - V3.z };
+            const dot = u1.x * u2.x + u1.y * u2.y + u1.z * u2.z;
+            const den = Math.hypot(u1.x, u1.y, u1.z) * Math.hypot(u2.x, u2.y, u2.z) + 1e-9;
+            return Math.acos(Math.max(-1, Math.min(1, dot / den))) * 180 / Math.PI;
           };
-          const a1 = ang(P1, P2), a2 = ang(P2, P3), a3 = Math.min(150, ang(P1, P3) * 0.92);
+          const a1 = ang3(P1_3, P2_3), a2 = ang3(P2_3, P3_3), a3 = ang3(P3_3, P1_3);
           const sumA = a1 + a2 + a3;
+          const P = (pt) => project3D(pt, cam, 280, 235);
+          const V = P(V3), P1 = P(P1_3), P2 = P(P2_3), P3 = P(P3_3);
           const segNames = ["AB", "AC", "B", "BC", "DE", "DF", "EF", "GH", "GK", "GL", "H", "HK", "HL", "KL"];
           const polyNames = ["ABC", "DEF", "GHK", "KHL"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' }, { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' },
+            { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' },
+            { id: 'pFace3', pts: [V, P3, P1], step: 2, areaGroup: 'C' },
+            { id: 'pBase', pts: [P1, P2, P3], step: 2, areaGroup: 'C' }
+          );
           const edges = [[V, P1], [V, P2], [V, P3], [P1, P2], [P2, P3], [P1, P3]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
@@ -18288,45 +18465,58 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? P1 : (i === 2 ? P3 : pair[1]));
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, ...coord, draggable: i < 3, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, x: coord.x, y: coord.y, draggable: i < 3, step: st, dx: 10, dy: -8 });
             }
           });
+          const ptsPool = [V, P1, P2, P3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              const ptsPool = [V, P1, P2, P3];
               const c = ptsPool[idx % 4];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 18 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 14 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
           return {
-            metrics: `Prostorový úhel (XI.22): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
-            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Základnový řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 28, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 34, step: 1 }], polygons
+            is3D: true,
+            metrics: `Prostorový úhel 3D (XI.22): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
+            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Třetí stěna / základna' }],
+            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 26, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 32, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.23': {
         defaults: { A2: { x: 280, y: 90 }, B2: { x: 145, y: 310 }, C2: { x: 420, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(180, Math.min(380, f.A2.x)), y: Math.max(55, Math.min(180, f.A2.y)) };
-          const P1 = { x: Math.max(70, Math.min(240, f.B2.x)), y: Math.max(240, Math.min(365, f.B2.y)) };
-          const P3 = { x: Math.max(320, Math.min(490, f.C2.x)), y: Math.max(240, Math.min(365, f.C2.y)) };
-          const P2 = { x: (P1.x + P3.x) / 2, y: Math.min(390, Math.max(P1.y, P3.y) + 45) };
-          const ang = (a, b) => {
-            const u1 = { x: a.x - V.x, y: a.y - V.y }, u2 = { x: b.x - V.x, y: b.y - V.y };
-            const d = (u1.x * u2.x + u1.y * u2.y) / (Math.hypot(u1.x, u1.y) * Math.hypot(u2.x, u2.y) + 1e-9);
-            return Math.acos(Math.max(-1, Math.min(1, d))) * 180 / Math.PI;
+        build(f, cam) {
+          const h = Math.max(70, Math.min(195, Math.round(280 - f.A2.y)));
+          const rL = Math.max(60, Math.min(165, Math.round(280 - f.B2.x)));
+          const rR = Math.max(60, Math.min(165, Math.round(f.C2.x - 280)));
+          const V3 = { x: 0, y: h - 55, z: 0 };
+          const P1_3 = { x: -rL, y: -55, z: 55 };
+          const P2_3 = { x: (rR - rL) * 0.25, y: -55, z: 115 };
+          const P3_3 = { x: rR, y: -55, z: -65 };
+          const ang3 = (a, b) => {
+            const u1 = { x: a.x - V3.x, y: a.y - V3.y, z: a.z - V3.z };
+            const u2 = { x: b.x - V3.x, y: b.y - V3.y, z: b.z - V3.z };
+            const dot = u1.x * u2.x + u1.y * u2.y + u1.z * u2.z;
+            const den = Math.hypot(u1.x, u1.y, u1.z) * Math.hypot(u2.x, u2.y, u2.z) + 1e-9;
+            return Math.acos(Math.max(-1, Math.min(1, dot / den))) * 180 / Math.PI;
           };
-          const a1 = ang(P1, P2), a2 = ang(P2, P3), a3 = Math.min(150, ang(P1, P3) * 0.92);
+          const a1 = ang3(P1_3, P2_3), a2 = ang3(P2_3, P3_3), a3 = ang3(P3_3, P1_3);
           const sumA = a1 + a2 + a3;
+          const P = (pt) => project3D(pt, cam, 280, 235);
+          const V = P(V3), P1 = P(P1_3), P2 = P(P2_3), P3 = P(P3_3);
           const segNames = ["AB", "AC", "BC", "DE", "DF", "EF", "GH", "GK", "HK", "LM", "LO", "MN", "NL", "O"];
           const polyNames = ["ABC", "DEF", "GHK", "LMN"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' }, { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pFace1', pts: [V, P1, P2], step: 1, areaGroup: 'A' },
+            { id: 'pFace2', pts: [V, P2, P3], step: 1, areaGroup: 'B' },
+            { id: 'pFace3', pts: [V, P3, P1], step: 2, areaGroup: 'C' },
+            { id: 'pBase', pts: [P1, P2, P3], step: 2, areaGroup: 'C' }
+          );
           const edges = [[V, P1], [V, P2], [V, P3], [P1, P2], [P2, P3], [P1, P3]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
@@ -18336,55 +18526,61 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? P1 : (i === 2 ? P3 : pair[1]));
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, ...coord, draggable: i < 3, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'B2' : (i === 2 ? 'C2' : pKey)), label: pKey, x: coord.x, y: coord.y, draggable: i < 3, step: st, dx: 10, dy: -8 });
             }
           });
+          const ptsPool = [V, P1, P2, P3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              const ptsPool = [V, P1, P2, P3];
               const c = ptsPool[idx % 4];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 18 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: c.x + (idx > 3 ? 14 : 0), y: c.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, P1, P2] : [V, P2, P3], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
           return {
-            metrics: `Prostorový úhel (XI.23): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
-            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Základnový řez' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 28, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 34, step: 1 }], polygons
+            is3D: true,
+            metrics: `Prostorový úhel 3D (XI.23): stěnové úhly α=${a1.toFixed(1)}°, β=${a2.toFixed(1)}°, γ=${a3.toFixed(1)}° | součet = ${sumA.toFixed(1)}° < 360°!`,
+            areaLegend: [{ group: 'A', label: 'Stěnový úhel α' }, { group: 'B', label: 'Stěnový úhel β' }, { group: 'C', label: 'Třetí stěna / základna' }],
+            points, circles: [], segments, angles: [{ id: 'angle:_s1', vertex: V, p1: P1, p2: P2, r: 26, step: 1 }, { id: 'angle:_s2', vertex: V, p1: P2, p2: P3, r: 32, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.24': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "AC", "AD", "AE", "AH", "BC", "BF", "BG", "BH", "CE", "CF", "DC", "DF", "GF"];
           const polyNames = ["ABH", "CDHG", "DCF"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18392,49 +18588,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.24): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.24): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.25': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AE", "AH", "AK", "DH", "EH", "FG", "HM", "KL", "KR", "LP", "LQ", "MN", "MS", "RA"];
           const polyNames = ["ABCD", "ABFU", "EGCD", "EHCF"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18442,49 +18642,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.25): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.25): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.26': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["A", "AB", "AK", "AL", "D", "DC", "DF", "DG", "ED", "F", "FG", "G", "K", "KH"];
           const polyNames = ["BAL", "EDC", "EDF", "FDC"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18492,49 +18696,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.26): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.26): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.27': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["A", "AB", "AH", "AK", "AL", "C", "CD", "CF", "CG", "EC", "GE", "HB", "KB", "KH"];
           const polyNames = ["BAH", "ECF", "HAK", "KAB"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18542,49 +18750,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.27): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.27): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.28': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "CA", "CE", "CF", "CH", "DE", "EB", "GE"];
           const polyNames = ["ADE", "CDEF", "CFB", "CGF"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18592,49 +18804,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.28): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.28): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.29': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "AF", "AG", "BH", "BK", "CD", "CE", "CH", "CM", "CN", "DK", "FN", "LM", "LN"];
           const polyNames = ["AFG", "DCE", "HBK", "MLN"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18642,49 +18858,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.29): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.29): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.30': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "AF", "AG", "BH", "BK", "CD", "CE", "CM", "CN", "DH", "LM", "LN", "NK", "R"];
           const polyNames = ["ACBL", "FDHM", "GEKN", "OQRP"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18692,49 +18912,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.30): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.30): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.31': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "AE", "AG", "BE", "CD", "CF", "CO", "CR", "DF", "HK", "LM", "PQ", "RS", "RT"];
           const polyNames = ["ALB", "TRU"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18742,49 +18966,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.31): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.31): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.32': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "AE", "CD", "CF", "CK", "DG", "DH", "FG", "FH", "GK"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18792,49 +19020,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.32): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.32): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.33': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "AE", "CD", "CF", "CN", "EK", "EL", "EM", "FN", "FR", "GE", "HE", "KL", "KP"];
           const polyNames = ["AEG", "CFN", "KEL"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18842,49 +19074,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.33): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.33): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.34': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "AG", "CD", "CM", "CT", "EF", "EH", "HK", "LB", "MQ", "NO", "NQ", "PD", "QR"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18892,49 +19128,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Rovnoběžnostěn (XI.34): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Rovnoběžnostěn 3D (XI.34): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.35': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["A", "AC", "AG", "BA", "D", "DF", "DM", "ED", "G", "GL", "L", "M", "MN", "N"];
           const polyNames = ["BAC", "EDF", "GAB", "MDE"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18942,49 +19182,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Hranol / těleso (XI.35): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Trojboký hranol 3D (XI.35): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.36': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["A", "B", "C", "DE", "DF", "E", "EF", "EK", "GE", "L", "LM", "LN", "LO", "MN"];
           const polyNames = ["DEG", "FED", "GEF", "NLO"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -18992,49 +19236,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Hranol / těleso (XI.36): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Trojboký hranol 3D (XI.36): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.37': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AB", "CD", "EF", "GH", "KA", "LC", "ME", "NG"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -19042,49 +19290,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Hranol / těleso (XI.37): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Trojboký hranol 3D (XI.37): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.38': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AF", "AH", "CF", "DG", "K", "KN", "L", "M", "N", "O", "OR", "P", "R", "US"];
           const polyNames = ["DOU", "OUD", "PUE", "UPE"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -19092,49 +19344,53 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Hranol / těleso (XI.38): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Trojboký hranol 3D (XI.38): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XI.39': {
         defaults: { A2: { x: 325, y: 315 }, H2: { x: 130, y: 165 } },
-        build(f) {
-          const x0 = 130, y0 = 315;
-          const w = Math.max(90, Math.min(250, f.A2.x - x0));
-          const h = Math.max(70, Math.min(200, y0 - f.H2.y));
-          const dx = 82, dy = -56;
-          const A = { x: x0, y: y0 }, B = { x: x0 + w, y: y0 }, C = { x: x0 + w + dx, y: y0 + dy }, D = { x: x0 + dx, y: y0 + dy };
-          const E = { x: A.x, y: A.y - h }, F = { x: B.x, y: B.y - h }, G = { x: C.x, y: C.y - h }, H = { x: D.x, y: D.y - h };
-          const vol = Math.round((w / 20) * (h / 20) * 4.5);
+        build(f, cam) {
+          const w = Math.max(90, Math.min(240, f.A2.x - 130));
+          const h = Math.max(70, Math.min(195, 315 - f.H2.y));
+          const d = 105;
+          const hw = w / 2, hh = h / 2, hd = d / 2;
+          const P = (x, y, z) => project3D({ x, y, z }, cam, 280, 225);
+          const A = P(-hw, -hh, hd), B = P(hw, -hh, hd), C = P(hw, -hh, -hd), D = P(-hw, -hh, -hd);
+          const E = P(-hw, hh, hd), F = P(hw, hh, hd), G = P(hw, hh, -hd), H = P(-hw, hh, -hd);
+          const vol = Math.round((w / 20) * (h / 20) * (d / 20));
           const segNames = ["AF", "AO", "GP", "HK"];
           const polyNames = ["GHK"];
           const ptNames = ["A", "F", "G", "H", "K", "O", "P"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBottom', pts: [A, B, C, D], step: 1, areaGroup: 'C' },
+            { id: 'pBack', pts: [D, C, G, H], step: 1, areaGroup: 'C' },
+            { id: 'pLeft', pts: [A, D, H, E], step: 1, areaGroup: 'B' },
             { id: 'pFront', pts: [A, B, F, E], step: 1, areaGroup: 'A' },
-            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' },
-            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' }
+            { id: 'pRight', pts: [B, C, G, F], step: 1, areaGroup: 'C' },
+            { id: 'pTop', pts: [E, F, G, H], step: 1, areaGroup: 'B' }
           );
           const boxEdges = [[A, B], [A, E], [B, F], [E, F], [B, C], [F, G], [C, G], [E, H], [H, G], [A, D], [D, C], [D, H], [A, G], [B, H]];
           segNames.forEach((nm, i) => {
             const pair = boxEdges[i % boxEdges.length];
             const st = i < 4 ? 1 : (i < 9 ? 2 : 3);
-            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: i >= 9 ? 'construction' : '' });
+            const avgZ = ((pair[0].z || 0) + (pair[1].z || 0)) / 2;
+            segments.push({ id: 'seg:' + nm, a: pair[0], b: pair[1], step: st, cls: (i >= 12 || avgZ < -35) ? 'construction' : '' });
             const pKey = nm.length === 1 ? nm : nm[0];
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? B : (i === 1 ? E : pair[0]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'H2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const vPool = [A, B, C, D, E, F, G, H];
@@ -19142,16 +19398,15 @@
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
               const v = vPool[idx % vPool.length];
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: -10, dy: 14 });
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: v.x, y: v.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => {
-            polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' });
-          });
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [A, B, F, E] : [E, F, G, H], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Hranol / těleso (XI.39): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} ⇒ objem V ≈ ${vol} (polovina = ${(vol/2).toFixed(1)})`,
-            areaLegend: [{ group: 'A', label: 'Přední stěna' }, { group: 'B', label: 'Horní podstava' }, { group: 'C', label: 'Boční stěna' }],
-            points, circles: [], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Trojboký hranol 3D (XI.39): šířka=${(w/20).toFixed(1)}, výška=${(h/20).toFixed(1)} | objem V ≈ ${vol} (poloviční hranol = ${(vol/2).toFixed(1)})`,
+            areaLegend: [{ group: 'A', label: 'Čelní stěna' }, { group: 'B', label: 'Horní základna' }, { group: 'C', label: 'Boční / zadní stěny' }],
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
@@ -19255,17 +19510,26 @@
 
       'XII.3': {
         defaults: { V1: { x: 265, y: 80 }, B1: { x: 430, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(150, Math.min(390, f.V1.x)), y: Math.max(55, Math.min(185, f.V1.y)) };
-          const A = { x: 115, y: 315 }, C = { x: Math.max(260, Math.min(475, f.B1.x)), y: 300 }, B = { x: (A.x + C.x) * 0.54, y: 355 };
-          const h = (325 - V.y) / 30, base = (C.x - A.x) / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 315 - f.V1.y));
+          const rad = Math.max(85, Math.min(185, f.B1.x - 245));
+          const h = hPx / 30, base = (rad * 1.7) / 30;
           const vPrism = (0.5 * base * 3.5 * h), vPyr = vPrism / 3;
-          const M1 = { x: (V.x + A.x) / 2, y: (V.y + A.y) / 2 }, M2 = { x: (V.x + B.x) / 2, y: (V.y + B.y) / 2 }, M3 = { x: (V.x + C.x) / 2, y: (V.y + C.y) / 2 };
+          const V3 = { x: 0, y: hPx * 0.58, z: 0 };
+          const A3 = { x: -rad, y: -hPx * 0.42, z: 65 };
+          const B3 = { x: rad * 0.15, y: -hPx * 0.42, z: 120 };
+          const C3 = { x: rad, y: -hPx * 0.42, z: -85 };
+          const mid3 = (u, v) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2, z: (u.z + v.z) / 2 });
+          const P = (pt) => project3D(pt, cam, 280, 230);
+          const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
+          const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["AB", "AD", "BC", "CA", "D", "DB", "DC", "E", "F", "G", "H", "HE", "K", "L"];
           const polyNames = ["ABC", "ABCD", "EAH", "HEBK"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
+            { id: 'pPyrBack', pts: [V, A, C], step: 1, areaGroup: 'B' },
             { id: 'pPyrL', pts: [V, A, B], step: 1, areaGroup: 'A' },
             { id: 'pPyrR', pts: [V, B, C], step: 1, areaGroup: 'B' },
             { id: 'pTopPyr', pts: [V, M1, M2], step: 2, areaGroup: 'C' }
@@ -19279,38 +19543,49 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? C : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const pool = [V, A, B, C, M1, M2, M3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Jehlan (XII.3): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
+            is3D: true,
+            metrics: `Jehlan 3D (XII.3): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Boční stěna jehlanu' }, { group: 'B', label: 'Druhá stěna / hranol' }, { group: 'C', label: 'Podobný dílčí jehlan (⅛ V)' }],
-            points, circles: [], segments, angles: [], polygons
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.4': {
         defaults: { V1: { x: 265, y: 80 }, B1: { x: 430, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(150, Math.min(390, f.V1.x)), y: Math.max(55, Math.min(185, f.V1.y)) };
-          const A = { x: 115, y: 315 }, C = { x: Math.max(260, Math.min(475, f.B1.x)), y: 300 }, B = { x: (A.x + C.x) * 0.54, y: 355 };
-          const h = (325 - V.y) / 30, base = (C.x - A.x) / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 315 - f.V1.y));
+          const rad = Math.max(85, Math.min(185, f.B1.x - 245));
+          const h = hPx / 30, base = (rad * 1.7) / 30;
           const vPrism = (0.5 * base * 3.5 * h), vPyr = vPrism / 3;
-          const M1 = { x: (V.x + A.x) / 2, y: (V.y + A.y) / 2 }, M2 = { x: (V.x + B.x) / 2, y: (V.y + B.y) / 2 }, M3 = { x: (V.x + C.x) / 2, y: (V.y + C.y) / 2 };
+          const V3 = { x: 0, y: hPx * 0.58, z: 0 };
+          const A3 = { x: -rad, y: -hPx * 0.42, z: 65 };
+          const B3 = { x: rad * 0.15, y: -hPx * 0.42, z: 120 };
+          const C3 = { x: rad, y: -hPx * 0.42, z: -85 };
+          const mid3 = (u, v) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2, z: (u.z + v.z) / 2 });
+          const P = (pt) => project3D(pt, cam, 280, 230);
+          const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
+          const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["AB", "AL", "BC", "BO", "EF", "G", "GC", "H", "LC", "LO", "N", "OC", "PM", "ST"];
           const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
+            { id: 'pPyrBack', pts: [V, A, C], step: 1, areaGroup: 'B' },
             { id: 'pPyrL', pts: [V, A, B], step: 1, areaGroup: 'A' },
             { id: 'pPyrR', pts: [V, B, C], step: 1, areaGroup: 'B' },
             { id: 'pTopPyr', pts: [V, M1, M2], step: 2, areaGroup: 'C' }
@@ -19324,38 +19599,49 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? C : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const pool = [V, A, B, C, M1, M2, M3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Jehlan (XII.4): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
+            is3D: true,
+            metrics: `Jehlan 3D (XII.4): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Boční stěna jehlanu' }, { group: 'B', label: 'Druhá stěna / hranol' }, { group: 'C', label: 'Podobný dílčí jehlan (⅛ V)' }],
-            points, circles: [], segments, angles: [], polygons
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.5': {
         defaults: { V1: { x: 265, y: 80 }, B1: { x: 430, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(150, Math.min(390, f.V1.x)), y: Math.max(55, Math.min(185, f.V1.y)) };
-          const A = { x: 115, y: 315 }, C = { x: Math.max(260, Math.min(475, f.B1.x)), y: 300 }, B = { x: (A.x + C.x) * 0.54, y: 355 };
-          const h = (325 - V.y) / 30, base = (C.x - A.x) / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 315 - f.V1.y));
+          const rad = Math.max(85, Math.min(185, f.B1.x - 245));
+          const h = hPx / 30, base = (rad * 1.7) / 30;
           const vPrism = (0.5 * base * 3.5 * h), vPyr = vPrism / 3;
-          const M1 = { x: (V.x + A.x) / 2, y: (V.y + A.y) / 2 }, M2 = { x: (V.x + B.x) / 2, y: (V.y + B.y) / 2 }, M3 = { x: (V.x + C.x) / 2, y: (V.y + C.y) / 2 };
+          const V3 = { x: 0, y: hPx * 0.58, z: 0 };
+          const A3 = { x: -rad, y: -hPx * 0.42, z: 65 };
+          const B3 = { x: rad * 0.15, y: -hPx * 0.42, z: 120 };
+          const C3 = { x: rad, y: -hPx * 0.42, z: -85 };
+          const mid3 = (u, v) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2, z: (u.z + v.z) / 2 });
+          const P = (pt) => project3D(pt, cam, 280, 230);
+          const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
+          const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["G", "H"];
           const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
+            { id: 'pPyrBack', pts: [V, A, C], step: 1, areaGroup: 'B' },
             { id: 'pPyrL', pts: [V, A, B], step: 1, areaGroup: 'A' },
             { id: 'pPyrR', pts: [V, B, C], step: 1, areaGroup: 'B' },
             { id: 'pTopPyr', pts: [V, M1, M2], step: 2, areaGroup: 'C' }
@@ -19369,38 +19655,49 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? C : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const pool = [V, A, B, C, M1, M2, M3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Jehlan (XII.5): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
+            is3D: true,
+            metrics: `Jehlan 3D (XII.5): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Boční stěna jehlanu' }, { group: 'B', label: 'Druhá stěna / hranol' }, { group: 'C', label: 'Podobný dílčí jehlan (⅛ V)' }],
-            points, circles: [], segments, angles: [], polygons
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.6': {
         defaults: { V1: { x: 265, y: 80 }, B1: { x: 430, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(150, Math.min(390, f.V1.x)), y: Math.max(55, Math.min(185, f.V1.y)) };
-          const A = { x: 115, y: 315 }, C = { x: Math.max(260, Math.min(475, f.B1.x)), y: 300 }, B = { x: (A.x + C.x) * 0.54, y: 355 };
-          const h = (325 - V.y) / 30, base = (C.x - A.x) / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 315 - f.V1.y));
+          const rad = Math.max(85, Math.min(185, f.B1.x - 245));
+          const h = hPx / 30, base = (rad * 1.7) / 30;
           const vPrism = (0.5 * base * 3.5 * h), vPyr = vPrism / 3;
-          const M1 = { x: (V.x + A.x) / 2, y: (V.y + A.y) / 2 }, M2 = { x: (V.x + B.x) / 2, y: (V.y + B.y) / 2 }, M3 = { x: (V.x + C.x) / 2, y: (V.y + C.y) / 2 };
+          const V3 = { x: 0, y: hPx * 0.58, z: 0 };
+          const A3 = { x: -rad, y: -hPx * 0.42, z: 65 };
+          const B3 = { x: rad * 0.15, y: -hPx * 0.42, z: 120 };
+          const C3 = { x: rad, y: -hPx * 0.42, z: -85 };
+          const mid3 = (u, v) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2, z: (u.z + v.z) / 2 });
+          const P = (pt) => project3D(pt, cam, 280, 230);
+          const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
+          const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["AC", "AD", "FH", "FK", "M", "N"];
           const polyNames = ["ABCDE", "ABCM", "ACDM", "FGHKL"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
+            { id: 'pPyrBack', pts: [V, A, C], step: 1, areaGroup: 'B' },
             { id: 'pPyrL', pts: [V, A, B], step: 1, areaGroup: 'A' },
             { id: 'pPyrR', pts: [V, B, C], step: 1, areaGroup: 'B' },
             { id: 'pTopPyr', pts: [V, M1, M2], step: 2, areaGroup: 'C' }
@@ -19414,38 +19711,49 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? C : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const pool = [V, A, B, C, M1, M2, M3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Jehlan (XII.6): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
+            is3D: true,
+            metrics: `Jehlan 3D (XII.6): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Boční stěna jehlanu' }, { group: 'B', label: 'Druhá stěna / hranol' }, { group: 'C', label: 'Podobný dílčí jehlan (⅛ V)' }],
-            points, circles: [], segments, angles: [], polygons
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.7': {
         defaults: { V1: { x: 265, y: 80 }, B1: { x: 430, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(150, Math.min(390, f.V1.x)), y: Math.max(55, Math.min(185, f.V1.y)) };
-          const A = { x: 115, y: 315 }, C = { x: Math.max(260, Math.min(475, f.B1.x)), y: 300 }, B = { x: (A.x + C.x) * 0.54, y: 355 };
-          const h = (325 - V.y) / 30, base = (C.x - A.x) / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 315 - f.V1.y));
+          const rad = Math.max(85, Math.min(185, f.B1.x - 245));
+          const h = hPx / 30, base = (rad * 1.7) / 30;
           const vPrism = (0.5 * base * 3.5 * h), vPyr = vPrism / 3;
-          const M1 = { x: (V.x + A.x) / 2, y: (V.y + A.y) / 2 }, M2 = { x: (V.x + B.x) / 2, y: (V.y + B.y) / 2 }, M3 = { x: (V.x + C.x) / 2, y: (V.y + C.y) / 2 };
+          const V3 = { x: 0, y: hPx * 0.58, z: 0 };
+          const A3 = { x: -rad, y: -hPx * 0.42, z: 65 };
+          const B3 = { x: rad * 0.15, y: -hPx * 0.42, z: 120 };
+          const C3 = { x: rad, y: -hPx * 0.42, z: -85 };
+          const mid3 = (u, v) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2, z: (u.z + v.z) / 2 });
+          const P = (pt) => project3D(pt, cam, 280, 230);
+          const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
+          const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["BD", "C", "CD", "D", "EC"];
           const polyNames = ["ABC", "ABD", "ABED", "DEF"];
           const ptNames = ["A", "B", "C", "D", "E", "F"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
+            { id: 'pPyrBack', pts: [V, A, C], step: 1, areaGroup: 'B' },
             { id: 'pPyrL', pts: [V, A, B], step: 1, areaGroup: 'A' },
             { id: 'pPyrR', pts: [V, B, C], step: 1, areaGroup: 'B' },
             { id: 'pTopPyr', pts: [V, M1, M2], step: 2, areaGroup: 'C' }
@@ -19459,38 +19767,49 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? C : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const pool = [V, A, B, C, M1, M2, M3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Jehlan (XII.7): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
+            is3D: true,
+            metrics: `Jehlan 3D (XII.7): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Boční stěna jehlanu' }, { group: 'B', label: 'Druhá stěna / hranol' }, { group: 'C', label: 'Podobný dílčí jehlan (⅛ V)' }],
-            points, circles: [], segments, angles: [], polygons
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.8': {
         defaults: { V1: { x: 265, y: 80 }, B1: { x: 430, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(150, Math.min(390, f.V1.x)), y: Math.max(55, Math.min(185, f.V1.y)) };
-          const A = { x: 115, y: 315 }, C = { x: Math.max(260, Math.min(475, f.B1.x)), y: 300 }, B = { x: (A.x + C.x) * 0.54, y: 355 };
-          const h = (325 - V.y) / 30, base = (C.x - A.x) / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 315 - f.V1.y));
+          const rad = Math.max(85, Math.min(185, f.B1.x - 245));
+          const h = hPx / 30, base = (rad * 1.7) / 30;
           const vPrism = (0.5 * base * 3.5 * h), vPyr = vPrism / 3;
-          const M1 = { x: (V.x + A.x) / 2, y: (V.y + A.y) / 2 }, M2 = { x: (V.x + B.x) / 2, y: (V.y + B.y) / 2 }, M3 = { x: (V.x + C.x) / 2, y: (V.y + C.y) / 2 };
+          const V3 = { x: 0, y: hPx * 0.58, z: 0 };
+          const A3 = { x: -rad, y: -hPx * 0.42, z: 65 };
+          const B3 = { x: rad * 0.15, y: -hPx * 0.42, z: 120 };
+          const C3 = { x: rad, y: -hPx * 0.42, z: -85 };
+          const mid3 = (u, v) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2, z: (u.z + v.z) / 2 });
+          const P = (pt) => project3D(pt, cam, 280, 230);
+          const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
+          const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["AB", "BC", "BG", "BK", "BM", "BN", "DE", "EF", "EH", "EO", "EQ", "ER", "G", "H"];
           const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
+            { id: 'pPyrBack', pts: [V, A, C], step: 1, areaGroup: 'B' },
             { id: 'pPyrL', pts: [V, A, B], step: 1, areaGroup: 'A' },
             { id: 'pPyrR', pts: [V, B, C], step: 1, areaGroup: 'B' },
             { id: 'pTopPyr', pts: [V, M1, M2], step: 2, areaGroup: 'C' }
@@ -19504,38 +19823,49 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? C : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const pool = [V, A, B, C, M1, M2, M3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Jehlan (XII.8): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
+            is3D: true,
+            metrics: `Jehlan 3D (XII.8): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Boční stěna jehlanu' }, { group: 'B', label: 'Druhá stěna / hranol' }, { group: 'C', label: 'Podobný dílčí jehlan (⅛ V)' }],
-            points, circles: [], segments, angles: [], polygons
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.9': {
         defaults: { V1: { x: 265, y: 80 }, B1: { x: 430, y: 300 } },
-        build(f) {
-          const V = { x: Math.max(150, Math.min(390, f.V1.x)), y: Math.max(55, Math.min(185, f.V1.y)) };
-          const A = { x: 115, y: 315 }, C = { x: Math.max(260, Math.min(475, f.B1.x)), y: 300 }, B = { x: (A.x + C.x) * 0.54, y: 355 };
-          const h = (325 - V.y) / 30, base = (C.x - A.x) / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 315 - f.V1.y));
+          const rad = Math.max(85, Math.min(185, f.B1.x - 245));
+          const h = hPx / 30, base = (rad * 1.7) / 30;
           const vPrism = (0.5 * base * 3.5 * h), vPyr = vPrism / 3;
-          const M1 = { x: (V.x + A.x) / 2, y: (V.y + A.y) / 2 }, M2 = { x: (V.x + B.x) / 2, y: (V.y + B.y) / 2 }, M3 = { x: (V.x + C.x) / 2, y: (V.y + C.y) / 2 };
+          const V3 = { x: 0, y: hPx * 0.58, z: 0 };
+          const A3 = { x: -rad, y: -hPx * 0.42, z: 65 };
+          const B3 = { x: rad * 0.15, y: -hPx * 0.42, z: 120 };
+          const C3 = { x: rad, y: -hPx * 0.42, z: -85 };
+          const mid3 = (u, v) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2, z: (u.z + v.z) / 2 });
+          const P = (pt) => project3D(pt, cam, 280, 230);
+          const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
+          const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["BM", "EQ", "G", "H"];
           const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "L", "M", "P", "Q"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
+            { id: 'pPyrBack', pts: [V, A, C], step: 1, areaGroup: 'B' },
             { id: 'pPyrL', pts: [V, A, B], step: 1, areaGroup: 'A' },
             { id: 'pPyrR', pts: [V, B, C], step: 1, areaGroup: 'B' },
             { id: 'pTopPyr', pts: [V, M1, M2], step: 2, areaGroup: 'C' }
@@ -19549,44 +19879,59 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? V : (i === 1 ? C : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'V1' : (i === 1 ? 'B1' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
           const pool = [V, A, B, C, M1, M2, M3];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [V, A, B] : [V, B, C], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Jehlan (XII.9): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
+            is3D: true,
+            metrics: `Jehlan 3D (XII.9): výška h=${h.toFixed(1)}, základna=${base.toFixed(1)} ⇒ V_jehlan = ⅓ V_hranol = ${vPyr.toFixed(1)} (hranol = ${vPrism.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Boční stěna jehlanu' }, { group: 'B', label: 'Druhá stěna / hranol' }, { group: 'C', label: 'Podobný dílčí jehlan (⅛ V)' }],
-            points, circles: [], segments, angles: [], polygons
+            points, circles: [], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.10': {
         defaults: { A2: { x: 280, y: 85 }, R2: { x: 390, y: 310 } },
-        build(f) {
-          const cx = 280, by = 310;
-          const topY = Math.max(60, Math.min(200, f.A2.y));
-          const rx = Math.max(55, Math.min(165, Math.abs(f.R2.x - cx)));
-          const h = (by - topY) / 30, r = rx / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 310 - f.A2.y));
+          const rx = Math.max(55, Math.min(155, Math.abs(f.R2.x - 280)));
+          const h = hPx / 30, r = rx / 30;
           const vCyl = Math.PI * r * r * h, vCone = vCyl / 3;
-          const Apex = { x: cx, y: topY }, L = { x: cx - rx, y: by }, R = { x: cx + rx, y: by }, O = { x: cx, y: by };
-          const TL = { x: cx - rx, y: topY }, TR = { x: cx + rx, y: topY };
+          const P = (pt) => project3D(pt, cam, 280, 225);
+          const yBot = -hPx * 0.45, yTop = hPx * 0.55;
+          const botRing = ring3D({ x: 0, y: yBot, z: 0 }, rx, 'xz', 24).map(P);
+          const topRing = ring3D({ x: 0, y: yTop, z: 0 }, rx, 'xz', 24).map(P);
+          const Apex = P({ x: 0, y: yTop, z: 0 }), O = P({ x: 0, y: yBot, z: 0 });
+          const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
+          const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
+          const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
           const segNames = ["AB", "AE", "BC", "BF", "CD", "CG", "DA", "E", "EB", "F", "FC", "G", "GD", "H"];
           const polyNames = ["ABCD", "AEB", "BFC", "CGD"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
+            { id: 'pTopDisk', pts: topRing, step: 1, areaGroup: 'A' },
             { id: 'pCyl', pts: [TL, TR, R, L], step: 1, areaGroup: 'A' },
-            { id: 'pCone', pts: [Apex, L, R], step: 1, areaGroup: 'B' }
+            { id: 'pCone1', pts: [Apex, L, Fb], step: 1, areaGroup: 'B' },
+            { id: 'pCone2', pts: [Apex, Fb, R], step: 1, areaGroup: 'B' }
           );
-          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR]];
+          for (let i = 0; i < botRing.length; i++) {
+            const nxt = (i + 1) % botRing.length;
+            segments.push({ id: '_br' + i, a: botRing[i], b: botRing[nxt], step: 1, cls: 'construction' });
+            segments.push({ id: '_tr' + i, a: topRing[i], b: topRing[nxt], step: 1, cls: 'construction' });
+          }
+          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR], [Apex, Fb], [Apex, Bb]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -19595,44 +19940,59 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? Apex : (i === 1 ? R : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [Apex, O, L, R, TL, TR];
+          const pool = [Apex, O, L, R, TL, TR, Fb, Bb];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
           return {
-            metrics: `Kužel & válec (XII.10): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
+            is3D: true,
+            metrics: `Kužel & válec 3D (XII.10): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Válec (V = πr²h)' }, { group: 'B', label: 'Kužel (⅓ V = ⅓πr²h)' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.11': {
         defaults: { A2: { x: 280, y: 85 }, R2: { x: 390, y: 310 } },
-        build(f) {
-          const cx = 280, by = 310;
-          const topY = Math.max(60, Math.min(200, f.A2.y));
-          const rx = Math.max(55, Math.min(165, Math.abs(f.R2.x - cx)));
-          const h = (by - topY) / 30, r = rx / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 310 - f.A2.y));
+          const rx = Math.max(55, Math.min(155, Math.abs(f.R2.x - 280)));
+          const h = hPx / 30, r = rx / 30;
           const vCyl = Math.PI * r * r * h, vCone = vCyl / 3;
-          const Apex = { x: cx, y: topY }, L = { x: cx - rx, y: by }, R = { x: cx + rx, y: by }, O = { x: cx, y: by };
-          const TL = { x: cx - rx, y: topY }, TR = { x: cx + rx, y: topY };
+          const P = (pt) => project3D(pt, cam, 280, 225);
+          const yBot = -hPx * 0.45, yTop = hPx * 0.55;
+          const botRing = ring3D({ x: 0, y: yBot, z: 0 }, rx, 'xz', 24).map(P);
+          const topRing = ring3D({ x: 0, y: yTop, z: 0 }, rx, 'xz', 24).map(P);
+          const Apex = P({ x: 0, y: yTop, z: 0 }), O = P({ x: 0, y: yBot, z: 0 });
+          const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
+          const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
+          const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
           const segNames = ["AC", "AL", "EF", "EG", "EN", "FG", "GH", "HE", "KL", "MN", "O", "P", "R", "S"];
           const polyNames = ["ABCD", "EFGH", "EQF", "HPE"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
+            { id: 'pTopDisk', pts: topRing, step: 1, areaGroup: 'A' },
             { id: 'pCyl', pts: [TL, TR, R, L], step: 1, areaGroup: 'A' },
-            { id: 'pCone', pts: [Apex, L, R], step: 1, areaGroup: 'B' }
+            { id: 'pCone1', pts: [Apex, L, Fb], step: 1, areaGroup: 'B' },
+            { id: 'pCone2', pts: [Apex, Fb, R], step: 1, areaGroup: 'B' }
           );
-          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR]];
+          for (let i = 0; i < botRing.length; i++) {
+            const nxt = (i + 1) % botRing.length;
+            segments.push({ id: '_br' + i, a: botRing[i], b: botRing[nxt], step: 1, cls: 'construction' });
+            segments.push({ id: '_tr' + i, a: topRing[i], b: topRing[nxt], step: 1, cls: 'construction' });
+          }
+          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR], [Apex, Fb], [Apex, Bb]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -19641,44 +20001,59 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? Apex : (i === 1 ? R : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [Apex, O, L, R, TL, TR];
+          const pool = [Apex, O, L, R, TL, TR, Fb, Bb];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
           return {
-            metrics: `Kužel & válec (XII.11): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
+            is3D: true,
+            metrics: `Kužel & válec 3D (XII.11): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Válec (V = πr²h)' }, { group: 'B', label: 'Kužel (⅓ V = ⅓πr²h)' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.12': {
         defaults: { A2: { x: 280, y: 85 }, R2: { x: 390, y: 310 } },
-        build(f) {
-          const cx = 280, by = 310;
-          const topY = Math.max(60, Math.min(200, f.A2.y));
-          const rx = Math.max(55, Math.min(165, Math.abs(f.R2.x - cx)));
-          const h = (by - topY) / 30, r = rx / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 310 - f.A2.y));
+          const rx = Math.max(55, Math.min(155, Math.abs(f.R2.x - 280)));
+          const h = hPx / 30, r = rx / 30;
           const vCyl = Math.PI * r * r * h, vCone = vCyl / 3;
-          const Apex = { x: cx, y: topY }, L = { x: cx - rx, y: by }, R = { x: cx + rx, y: by }, O = { x: cx, y: by };
-          const TL = { x: cx - rx, y: topY }, TR = { x: cx + rx, y: topY };
+          const P = (pt) => project3D(pt, cam, 280, 225);
+          const yBot = -hPx * 0.45, yTop = hPx * 0.55;
+          const botRing = ring3D({ x: 0, y: yBot, z: 0 }, rx, 'xz', 24).map(P);
+          const topRing = ring3D({ x: 0, y: yTop, z: 0 }, rx, 'xz', 24).map(P);
+          const Apex = P({ x: 0, y: yTop, z: 0 }), O = P({ x: 0, y: yBot, z: 0 });
+          const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
+          const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
+          const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
           const segNames = ["BD", "EF", "FG", "FH", "GH", "HE", "KL", "L", "MN", "N", "O", "P", "R", "S"];
           const polyNames = ["ABCD", "ABCDL", "EFGH", "EFGHN"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
+            { id: 'pTopDisk', pts: topRing, step: 1, areaGroup: 'A' },
             { id: 'pCyl', pts: [TL, TR, R, L], step: 1, areaGroup: 'A' },
-            { id: 'pCone', pts: [Apex, L, R], step: 1, areaGroup: 'B' }
+            { id: 'pCone1', pts: [Apex, L, Fb], step: 1, areaGroup: 'B' },
+            { id: 'pCone2', pts: [Apex, Fb, R], step: 1, areaGroup: 'B' }
           );
-          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR]];
+          for (let i = 0; i < botRing.length; i++) {
+            const nxt = (i + 1) % botRing.length;
+            segments.push({ id: '_br' + i, a: botRing[i], b: botRing[nxt], step: 1, cls: 'construction' });
+            segments.push({ id: '_tr' + i, a: topRing[i], b: topRing[nxt], step: 1, cls: 'construction' });
+          }
+          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR], [Apex, Fb], [Apex, Bb]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -19687,44 +20062,59 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? Apex : (i === 1 ? R : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [Apex, O, L, R, TL, TR];
+          const pool = [Apex, O, L, R, TL, TR, Fb, Bb];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
           return {
-            metrics: `Kužel & válec (XII.12): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
+            is3D: true,
+            metrics: `Kužel & válec 3D (XII.12): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Válec (V = πr²h)' }, { group: 'B', label: 'Kužel (⅓ V = ⅓πr²h)' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.13': {
         defaults: { A2: { x: 280, y: 85 }, R2: { x: 390, y: 310 } },
-        build(f) {
-          const cx = 280, by = 310;
-          const topY = Math.max(60, Math.min(200, f.A2.y));
-          const rx = Math.max(55, Math.min(165, Math.abs(f.R2.x - cx)));
-          const h = (by - topY) / 30, r = rx / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 310 - f.A2.y));
+          const rx = Math.max(55, Math.min(155, Math.abs(f.R2.x - 280)));
+          const h = hPx / 30, r = rx / 30;
           const vCyl = Math.PI * r * r * h, vCone = vCyl / 3;
-          const Apex = { x: cx, y: topY }, L = { x: cx - rx, y: by }, R = { x: cx + rx, y: by }, O = { x: cx, y: by };
-          const TL = { x: cx - rx, y: topY }, TR = { x: cx + rx, y: topY };
+          const P = (pt) => project3D(pt, cam, 280, 225);
+          const yBot = -hPx * 0.45, yTop = hPx * 0.55;
+          const botRing = ring3D({ x: 0, y: yBot, z: 0 }, rx, 'xz', 24).map(P);
+          const topRing = ring3D({ x: 0, y: yTop, z: 0 }, rx, 'xz', 24).map(P);
+          const Apex = P({ x: 0, y: yTop, z: 0 }), O = P({ x: 0, y: yBot, z: 0 });
+          const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
+          const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
+          const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
           const segNames = ["AB", "AD", "BG", "CD", "EF", "EK", "EN", "GD", "GH", "K", "KF", "L", "M", "NL"];
           const polyNames = [];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
+            { id: 'pTopDisk', pts: topRing, step: 1, areaGroup: 'A' },
             { id: 'pCyl', pts: [TL, TR, R, L], step: 1, areaGroup: 'A' },
-            { id: 'pCone', pts: [Apex, L, R], step: 1, areaGroup: 'B' }
+            { id: 'pCone1', pts: [Apex, L, Fb], step: 1, areaGroup: 'B' },
+            { id: 'pCone2', pts: [Apex, Fb, R], step: 1, areaGroup: 'B' }
           );
-          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR]];
+          for (let i = 0; i < botRing.length; i++) {
+            const nxt = (i + 1) % botRing.length;
+            segments.push({ id: '_br' + i, a: botRing[i], b: botRing[nxt], step: 1, cls: 'construction' });
+            segments.push({ id: '_tr' + i, a: topRing[i], b: topRing[nxt], step: 1, cls: 'construction' });
+          }
+          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR], [Apex, Fb], [Apex, Bb]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -19733,44 +20123,59 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? Apex : (i === 1 ? R : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [Apex, O, L, R, TL, TR];
+          const pool = [Apex, O, L, R, TL, TR, Fb, Bb];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
           return {
-            metrics: `Kužel & válec (XII.13): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
+            is3D: true,
+            metrics: `Kužel & válec 3D (XII.13): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Válec (V = πr²h)' }, { group: 'B', label: 'Kužel (⅓ V = ⅓πr²h)' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.14': {
         defaults: { A2: { x: 280, y: 85 }, R2: { x: 390, y: 310 } },
-        build(f) {
-          const cx = 280, by = 310;
-          const topY = Math.max(60, Math.min(200, f.A2.y));
-          const rx = Math.max(55, Math.min(165, Math.abs(f.R2.x - cx)));
-          const h = (by - topY) / 30, r = rx / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 310 - f.A2.y));
+          const rx = Math.max(55, Math.min(155, Math.abs(f.R2.x - 280)));
+          const h = hPx / 30, r = rx / 30;
           const vCyl = Math.PI * r * r * h, vCone = vCyl / 3;
-          const Apex = { x: cx, y: topY }, L = { x: cx - rx, y: by }, R = { x: cx + rx, y: by }, O = { x: cx, y: by };
-          const TL = { x: cx - rx, y: topY }, TR = { x: cx + rx, y: topY };
+          const P = (pt) => project3D(pt, cam, 280, 225);
+          const yBot = -hPx * 0.45, yTop = hPx * 0.55;
+          const botRing = ring3D({ x: 0, y: yBot, z: 0 }, rx, 'xz', 24).map(P);
+          const topRing = ring3D({ x: 0, y: yTop, z: 0 }, rx, 'xz', 24).map(P);
+          const Apex = P({ x: 0, y: yTop, z: 0 }), O = P({ x: 0, y: yBot, z: 0 });
+          const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
+          const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
+          const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
           const segNames = ["AB", "CD", "CM", "EB", "FD", "FM", "GH", "KL", "LN", "N"];
           const polyNames = ["ABG", "CDK"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
+            { id: 'pTopDisk', pts: topRing, step: 1, areaGroup: 'A' },
             { id: 'pCyl', pts: [TL, TR, R, L], step: 1, areaGroup: 'A' },
-            { id: 'pCone', pts: [Apex, L, R], step: 1, areaGroup: 'B' }
+            { id: 'pCone1', pts: [Apex, L, Fb], step: 1, areaGroup: 'B' },
+            { id: 'pCone2', pts: [Apex, Fb, R], step: 1, areaGroup: 'B' }
           );
-          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR]];
+          for (let i = 0; i < botRing.length; i++) {
+            const nxt = (i + 1) % botRing.length;
+            segments.push({ id: '_br' + i, a: botRing[i], b: botRing[nxt], step: 1, cls: 'construction' });
+            segments.push({ id: '_tr' + i, a: topRing[i], b: topRing[nxt], step: 1, cls: 'construction' });
+          }
+          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR], [Apex, Fb], [Apex, Bb]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -19779,44 +20184,59 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? Apex : (i === 1 ? R : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [Apex, O, L, R, TL, TR];
+          const pool = [Apex, O, L, R, TL, TR, Fb, Bb];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
           return {
-            metrics: `Kužel & válec (XII.14): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
+            is3D: true,
+            metrics: `Kužel & válec 3D (XII.14): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Válec (V = πr²h)' }, { group: 'B', label: 'Kužel (⅓ V = ⅓πr²h)' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.15': {
         defaults: { A2: { x: 280, y: 85 }, R2: { x: 390, y: 310 } },
-        build(f) {
-          const cx = 280, by = 310;
-          const topY = Math.max(60, Math.min(200, f.A2.y));
-          const rx = Math.max(55, Math.min(165, Math.abs(f.R2.x - cx)));
-          const h = (by - topY) / 30, r = rx / 30;
+        build(f, cam) {
+          const hPx = Math.max(95, Math.min(220, 310 - f.A2.y));
+          const rx = Math.max(55, Math.min(155, Math.abs(f.R2.x - 280)));
+          const h = hPx / 30, r = rx / 30;
           const vCyl = Math.PI * r * r * h, vCone = vCyl / 3;
-          const Apex = { x: cx, y: topY }, L = { x: cx - rx, y: by }, R = { x: cx + rx, y: by }, O = { x: cx, y: by };
-          const TL = { x: cx - rx, y: topY }, TR = { x: cx + rx, y: topY };
+          const P = (pt) => project3D(pt, cam, 280, 225);
+          const yBot = -hPx * 0.45, yTop = hPx * 0.55;
+          const botRing = ring3D({ x: 0, y: yBot, z: 0 }, rx, 'xz', 24).map(P);
+          const topRing = ring3D({ x: 0, y: yTop, z: 0 }, rx, 'xz', 24).map(P);
+          const Apex = P({ x: 0, y: yTop, z: 0 }), O = P({ x: 0, y: yBot, z: 0 });
+          const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
+          const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
+          const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
           const segNames = ["AC", "AO", "EG", "EP", "ES", "KL", "MN", "QN", "RP"];
           const polyNames = ["ABCD", "EFGH", "TUS"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          rawPolys.push(
+            { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
+            { id: 'pTopDisk', pts: topRing, step: 1, areaGroup: 'A' },
             { id: 'pCyl', pts: [TL, TR, R, L], step: 1, areaGroup: 'A' },
-            { id: 'pCone', pts: [Apex, L, R], step: 1, areaGroup: 'B' }
+            { id: 'pCone1', pts: [Apex, L, Fb], step: 1, areaGroup: 'B' },
+            { id: 'pCone2', pts: [Apex, Fb, R], step: 1, areaGroup: 'B' }
           );
-          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR]];
+          for (let i = 0; i < botRing.length; i++) {
+            const nxt = (i + 1) % botRing.length;
+            segments.push({ id: '_br' + i, a: botRing[i], b: botRing[nxt], step: 1, cls: 'construction' });
+            segments.push({ id: '_tr' + i, a: topRing[i], b: topRing[nxt], step: 1, cls: 'construction' });
+          }
+          const edges = [[Apex, O], [O, R], [Apex, L], [Apex, R], [L, R], [TL, L], [TR, R], [TL, TR], [Apex, Fb], [Apex, Bb]];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -19825,44 +20245,58 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? Apex : (i === 1 ? R : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'A2' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [Apex, O, L, R, TL, TR];
+          const pool = [Apex, O, L, R, TL, TR, Fb, Bb];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: 12 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: 12 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [Apex, L, R] : [TL, TR, R, L], step: 2, areaGroup: idx % 2 === 0 ? 'B' : 'A' }));
           return {
-            metrics: `Kužel & válec (XII.15): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
+            is3D: true,
+            metrics: `Kužel & válec 3D (XII.15): r=${r.toFixed(1)}, h=${h.toFixed(1)} ⇒ V_kužel = ⅓ V_válec = ${vCone.toFixed(1)} (válec = ${vCyl.toFixed(1)})`,
             areaLegend: [{ group: 'A', label: 'Válec (V = πr²h)' }, { group: 'B', label: 'Kužel (⅓ V = ⅓πr²h)' }],
-            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons
+            points, circles: [], segments, angles: [{ id: 'angle:_rt', vertex: O, p1: Apex, p2: R, r: 16, right: true, step: 1 }], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.16': {
         defaults: { R1: { x: 255, y: 215 }, R2: { x: 475, y: 215 } },
-        build(f) {
-          const c1 = { x: 165, y: 215 }, c2 = { x: 395, y: 215 };
-          const r1 = Math.max(40, Math.min(115, Math.hypot(f.R1.x - c1.x, f.R1.y - c1.y)));
-          const r2 = Math.max(40, Math.min(115, Math.hypot(f.R2.x - c2.x, f.R2.y - c2.y)));
+        build(f, cam) {
+          const c1 = { x: 165, y: 220 }, c2 = { x: 395, y: 220 };
+          const r1 = Math.max(40, Math.min(108, Math.hypot(f.R1.x - c1.x, f.R1.y - c1.y)));
+          const r2 = Math.max(40, Math.min(108, Math.hypot(f.R2.x - c2.x, f.R2.y - c2.y)));
           const d1 = (2 * r1 / 40).toFixed(2), d2 = (2 * r2 / 40).toFixed(2);
           const rat3 = Math.pow(r1 / r2, 3).toFixed(3);
-          const reg = (c, r, k) => Array.from({ length: k }, (_, i) => ({ x: c.x + r * Math.cos(i * 2 * Math.PI / k), y: c.y + r * Math.sin(i * 2 * Math.PI / k) }));
-          const p1 = reg(c1, r1, 8), p2 = reg(c2, r2, 8);
+          const oct1 = platonic3D('octa', r1 * 0.92), oct2 = platonic3D('octa', r2 * 0.92);
+          const v1 = oct1.verts.map(v => project3D(v, cam, c1.x, c1.y));
+          const v2 = oct2.verts.map(v => project3D(v, cam, c2.x, c2.y));
+          const eq1 = ring3D({ x: 0, y: 0, z: 0 }, r1, 'xz', 24).map(v => project3D(v, cam, c1.x, c1.y));
+          const mer1 = ring3D({ x: 0, y: 0, z: 0 }, r1, 'yz', 24).map(v => project3D(v, cam, c1.x, c1.y));
+          const eq2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'xz', 24).map(v => project3D(v, cam, c2.x, c2.y));
+          const mer2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'yz', 24).map(v => project3D(v, cam, c2.x, c2.y));
           const segNames = ["AC", "AD", "BD", "C", "DN", "G", "GA", "K", "L", "LD", "LM", "LN", "N"];
           const polyNames = ["ABCD", "BAD", "BKD", "EFGH"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pSph1', pts: p1, step: 2, areaGroup: 'A' }, { id: 'pSph2', pts: p2, step: 2, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          oct1.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS1_' + idx, pts: fc.map(k => v1[k]), step: 2, areaGroup: 'A' }));
+          oct2.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS2_' + idx, pts: fc.map(k => v2[k]), step: 2, areaGroup: 'B' }));
+          [eq1, mer1, eq2, mer2].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_rg' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
           const edges = [
             [{ x: c1.x - r1, y: c1.y }, { x: c1.x + r1, y: c1.y }],
             [{ x: c2.x - r2, y: c2.y }, { x: c2.x + r2, y: c2.y }],
-            [c1, p1[1]], [c2, p2[1]], [p1[0], p1[1]], [p2[0], p2[1]]
+            ...oct1.edges.slice(0, 6).map(([a, b]) => [v1[a], v1[b]]),
+            ...oct2.edges.slice(0, 6).map(([a, b]) => [v2[a], v2[b]])
           ];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
@@ -19872,50 +20306,63 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: c1.x + r1, y: c1.y } : (i === 1 ? { x: c2.x + r2, y: c2.y } : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [...p1, ...p2];
+          const pool = [...v1, ...v2];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 6, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 6, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? p1 : p2, step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? oct1.faces[0].map(k => v1[k]) : oct2.faces[0].map(k => v2[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Koule (XII.16): d₁=${d1}, d₂=${d2} ⇒ V₁ : V₂ = d₁³ : d₂³ = ${rat3}!`,
+            is3D: true,
+            metrics: `Koule 3D (XII.16): d₁=${d1}, d₂=${d2} ⇒ V₁ : V₂ = d₁³ : d₂³ = ${rat3}!`,
             areaLegend: [{ group: 'A', label: `Koule 1 (d₁=${d1})` }, { group: 'B', label: `Koule 2 (d₂=${d2})` }],
             points,
             circles: [
               { id: 'circle:s1|S1', cx: c1.x, cy: c1.y, r: r1, step: 1 },
-              { id: 'circle:s1i|S1i', cx: c1.x, cy: c1.y, r: r1 * 0.65, step: 2, cls: 'construction' },
               { id: 'circle:s2|S2', cx: c2.x, cy: c2.y, r: r2, step: 1 }
             ],
-            segments, angles: [], polygons
+            segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.17': {
         defaults: { R1: { x: 255, y: 215 }, R2: { x: 475, y: 215 } },
-        build(f) {
-          const c1 = { x: 165, y: 215 }, c2 = { x: 395, y: 215 };
-          const r1 = Math.max(40, Math.min(115, Math.hypot(f.R1.x - c1.x, f.R1.y - c1.y)));
-          const r2 = Math.max(40, Math.min(115, Math.hypot(f.R2.x - c2.x, f.R2.y - c2.y)));
+        build(f, cam) {
+          const c1 = { x: 165, y: 220 }, c2 = { x: 395, y: 220 };
+          const r1 = Math.max(40, Math.min(108, Math.hypot(f.R1.x - c1.x, f.R1.y - c1.y)));
+          const r2 = Math.max(40, Math.min(108, Math.hypot(f.R2.x - c2.x, f.R2.y - c2.y)));
           const d1 = (2 * r1 / 40).toFixed(2), d2 = (2 * r2 / 40).toFixed(2);
           const rat3 = Math.pow(r1 / r2, 3).toFixed(3);
-          const reg = (c, r, k) => Array.from({ length: k }, (_, i) => ({ x: c.x + r * Math.cos(i * 2 * Math.PI / k), y: c.y + r * Math.sin(i * 2 * Math.PI / k) }));
-          const p1 = reg(c1, r1, 8), p2 = reg(c2, r2, 8);
+          const oct1 = platonic3D('octa', r1 * 0.92), oct2 = platonic3D('octa', r2 * 0.92);
+          const v1 = oct1.verts.map(v => project3D(v, cam, c1.x, c1.y));
+          const v2 = oct2.verts.map(v => project3D(v, cam, c2.x, c2.y));
+          const eq1 = ring3D({ x: 0, y: 0, z: 0 }, r1, 'xz', 24).map(v => project3D(v, cam, c1.x, c1.y));
+          const mer1 = ring3D({ x: 0, y: 0, z: 0 }, r1, 'yz', 24).map(v => project3D(v, cam, c1.x, c1.y));
+          const eq2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'xz', 24).map(v => project3D(v, cam, c2.x, c2.y));
+          const mer2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'yz', 24).map(v => project3D(v, cam, c2.x, c2.y));
           const segNames = ["A", "AO", "BD", "BE", "BK", "BO", "CE", "KA", "KL", "KN", "LM", "ME", "N", "O"];
           const polyNames = ["BCDE", "BOD", "FGH", "KON"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pSph1', pts: p1, step: 2, areaGroup: 'A' }, { id: 'pSph2', pts: p2, step: 2, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          oct1.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS1_' + idx, pts: fc.map(k => v1[k]), step: 2, areaGroup: 'A' }));
+          oct2.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS2_' + idx, pts: fc.map(k => v2[k]), step: 2, areaGroup: 'B' }));
+          [eq1, mer1, eq2, mer2].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_rg' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
           const edges = [
             [{ x: c1.x - r1, y: c1.y }, { x: c1.x + r1, y: c1.y }],
             [{ x: c2.x - r2, y: c2.y }, { x: c2.x + r2, y: c2.y }],
-            [c1, p1[1]], [c2, p2[1]], [p1[0], p1[1]], [p2[0], p2[1]]
+            ...oct1.edges.slice(0, 6).map(([a, b]) => [v1[a], v1[b]]),
+            ...oct2.edges.slice(0, 6).map(([a, b]) => [v2[a], v2[b]])
           ];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
@@ -19925,50 +20372,63 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: c1.x + r1, y: c1.y } : (i === 1 ? { x: c2.x + r2, y: c2.y } : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [...p1, ...p2];
+          const pool = [...v1, ...v2];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 6, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 6, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? p1 : p2, step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? oct1.faces[0].map(k => v1[k]) : oct2.faces[0].map(k => v2[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Koule (XII.17): d₁=${d1}, d₂=${d2} ⇒ V₁ : V₂ = d₁³ : d₂³ = ${rat3}!`,
+            is3D: true,
+            metrics: `Koule 3D (XII.17): d₁=${d1}, d₂=${d2} ⇒ V₁ : V₂ = d₁³ : d₂³ = ${rat3}!`,
             areaLegend: [{ group: 'A', label: `Koule 1 (d₁=${d1})` }, { group: 'B', label: `Koule 2 (d₂=${d2})` }],
             points,
             circles: [
               { id: 'circle:s1|S1', cx: c1.x, cy: c1.y, r: r1, step: 1 },
-              { id: 'circle:s1i|S1i', cx: c1.x, cy: c1.y, r: r1 * 0.65, step: 2, cls: 'construction' },
               { id: 'circle:s2|S2', cx: c2.x, cy: c2.y, r: r2, step: 1 }
             ],
-            segments, angles: [], polygons
+            segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XII.18': {
         defaults: { R1: { x: 255, y: 215 }, R2: { x: 475, y: 215 } },
-        build(f) {
-          const c1 = { x: 165, y: 215 }, c2 = { x: 395, y: 215 };
-          const r1 = Math.max(40, Math.min(115, Math.hypot(f.R1.x - c1.x, f.R1.y - c1.y)));
-          const r2 = Math.max(40, Math.min(115, Math.hypot(f.R2.x - c2.x, f.R2.y - c2.y)));
+        build(f, cam) {
+          const c1 = { x: 165, y: 220 }, c2 = { x: 395, y: 220 };
+          const r1 = Math.max(40, Math.min(108, Math.hypot(f.R1.x - c1.x, f.R1.y - c1.y)));
+          const r2 = Math.max(40, Math.min(108, Math.hypot(f.R2.x - c2.x, f.R2.y - c2.y)));
           const d1 = (2 * r1 / 40).toFixed(2), d2 = (2 * r2 / 40).toFixed(2);
           const rat3 = Math.pow(r1 / r2, 3).toFixed(3);
-          const reg = (c, r, k) => Array.from({ length: k }, (_, i) => ({ x: c.x + r * Math.cos(i * 2 * Math.PI / k), y: c.y + r * Math.sin(i * 2 * Math.PI / k) }));
-          const p1 = reg(c1, r1, 8), p2 = reg(c2, r2, 8);
+          const oct1 = platonic3D('octa', r1 * 0.92), oct2 = platonic3D('octa', r2 * 0.92);
+          const v1 = oct1.verts.map(v => project3D(v, cam, c1.x, c1.y));
+          const v2 = oct2.verts.map(v => project3D(v, cam, c2.x, c2.y));
+          const eq1 = ring3D({ x: 0, y: 0, z: 0 }, r1, 'xz', 24).map(v => project3D(v, cam, c1.x, c1.y));
+          const mer1 = ring3D({ x: 0, y: 0, z: 0 }, r1, 'yz', 24).map(v => project3D(v, cam, c1.x, c1.y));
+          const eq2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'xz', 24).map(v => project3D(v, cam, c2.x, c2.y));
+          const mer2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'yz', 24).map(v => project3D(v, cam, c2.x, c2.y));
           const segNames = ["BC", "EF"];
           const polyNames = ["ABC", "DEF", "GHK", "LMN"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push({ id: 'pSph1', pts: p1, step: 2, areaGroup: 'A' }, { id: 'pSph2', pts: p2, step: 2, areaGroup: 'B' });
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          oct1.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS1_' + idx, pts: fc.map(k => v1[k]), step: 2, areaGroup: 'A' }));
+          oct2.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS2_' + idx, pts: fc.map(k => v2[k]), step: 2, areaGroup: 'B' }));
+          [eq1, mer1, eq2, mer2].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_rg' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
           const edges = [
             [{ x: c1.x - r1, y: c1.y }, { x: c1.x + r1, y: c1.y }],
             [{ x: c2.x - r2, y: c2.y }, { x: c2.x + r2, y: c2.y }],
-            [c1, p1[1]], [c2, p2[1]], [p1[0], p1[1]], [p2[0], p2[1]]
+            ...oct1.edges.slice(0, 6).map(([a, b]) => [v1[a], v1[b]]),
+            ...oct2.edges.slice(0, 6).map(([a, b]) => [v2[a], v2[b]])
           ];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
@@ -19978,27 +20438,28 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: c1.x + r1, y: c1.y } : (i === 1 ? { x: c2.x + r2, y: c2.y } : pair[1]);
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : (i === 1 ? 'R2' : pKey), label: pKey, ...coord, draggable: i < 2, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : (i === 1 ? 'R2' : pKey), label: pKey, x: coord.x, y: coord.y, draggable: i < 2, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [...p1, ...p2];
+          const pool = [...v1, ...v2];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 6, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 6, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? p1 : p2, step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
+          polyNames.forEach((pn, idx) => rawPolys.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? oct1.faces[0].map(k => v1[k]) : oct2.faces[0].map(k => v2[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'B' }));
           return {
-            metrics: `Koule (XII.18): d₁=${d1}, d₂=${d2} ⇒ V₁ : V₂ = d₁³ : d₂³ = ${rat3}!`,
+            is3D: true,
+            metrics: `Koule 3D (XII.18): d₁=${d1}, d₂=${d2} ⇒ V₁ : V₂ = d₁³ : d₂³ = ${rat3}!`,
             areaLegend: [{ group: 'A', label: `Koule 1 (d₁=${d1})` }, { group: 'B', label: `Koule 2 (d₂=${d2})` }],
             points,
             circles: [
               { id: 'circle:s1|S1', cx: c1.x, cy: c1.y, r: r1, step: 1 },
-              { id: 'circle:s1i|S1i', cx: c1.x, cy: c1.y, r: r1 * 0.65, step: 2, cls: 'construction' },
               { id: 'circle:s2|S2', cx: c2.x, cy: c2.y, r: r2, step: 1 }
             ],
-            segments, angles: [], polygons
+            segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
@@ -20508,23 +20969,31 @@
 
       'XIII.13': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * Math.sqrt(2/3);
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('tetra', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "AC", "C", "CB", "CD", "DA", "EH", "H", "HF", "HG", "HK", "KE", "KF", "KG"];
           const polyNames = ["ADB", "EFG", "KEF", "KFG"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [T, L, F3], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F3, Rt], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -20533,44 +21002,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Čtyřstěn (4△) v kouli (XIII.13): průměr d=${d.toFixed(2)} ⇒ hrana a = √(2/3)·d = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Čtyřstěn (4△)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Čtyřstěn (4△) 3D v kouli (XIII.13): průměr d=${d.toFixed(2)} ⇒ hrana a = √(2/3)·d = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Čtyřstěn (4△)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.14': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * Math.SQRT1_2;
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('octa', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "C", "CD", "DB", "EG", "EK", "FK", "GK", "HF", "HK", "K", "KL", "KM", "LE"];
           const polyNames = ["ADB", "EFGH", "EKH", "LKE"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [T, L, F3], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F3, Rt], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -20579,44 +21061,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Osmistěn (8△) v kouli (XIII.14): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√2 = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Osmistěn (8△)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Osmistěn (8△) 3D v kouli (XIII.14): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√2 = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Osmistěn (8△)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.15': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * 1/Math.sqrt(3);
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('cube', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "AC", "C", "CB", "CD", "DB", "E", "EK", "F", "FL", "G", "GM", "H", "HN"];
           const polyNames = ["ADB", "EFGH", "KEG"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [F1, F2, F3, F4], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F1, F2], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -20625,44 +21120,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Krychle (6□) v kouli (XIII.15): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√3 = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Krychle (6□)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Krychle (6□) 3D v kouli (XIII.15): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√3 = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Krychle (6□)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.16': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * 0.525731;
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('icosa', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "AC", "C", "CB", "CD", "DB", "EF", "FG", "GH", "HK", "KE", "L", "M", "N"];
           const polyNames = ["ADB", "EFGHK", "LMNOP", "QRSTU"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [F1, F2, F3, F4], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F1, F2], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -20671,44 +21179,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Dvacetistěn (20△) v kouli (XIII.16): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.5257·d = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Dvacetistěn (20△)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Dvacetistěn (20△) 3D v kouli (XIII.16): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.5257·d = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Dvacetistěn (20△)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.17': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * 0.356822;
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('dodeca', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "BC", "CD", "DA", "EB", "EF", "FC", "G", "H", "K", "L", "M", "N", "O"];
           const polyNames = ["ABCD", "CBEF"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [F1, F2, F3, F4], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F1, F2], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -20717,21 +21238,26 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Dvanáctistěn (12⬠) v kouli (XIII.17): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.3568·d = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Dvanáctistěn (12⬠)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Dvanáctistěn (12⬠) 3D v kouli (XIII.17): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.3568·d = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Dvanáctistěn (12⬠)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },

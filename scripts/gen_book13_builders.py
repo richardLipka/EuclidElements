@@ -113,29 +113,41 @@ def emit_builder(prop: dict, is_last: bool) -> str:
       }}{comma}"""
 
     if n <= 17:
-        solid_names = {13: ("Čtyřstěn (4△)", "√(2/3)·d", "Math.sqrt(2/3)"), 14: ("Osmistěn (8△)", "d/√2", "Math.SQRT1_2"),
-                       15: ("Krychle (6□)", "d/√3", "1/Math.sqrt(3)"), 16: ("Dvacetistěn (20△)", "≈0.5257·d", "0.525731"),
-                       17: ("Dvanáctistěn (12⬠)", "≈0.3568·d", "0.356822")}
-        sname, sform, sfac = solid_names[n]
+        solid_names = {
+            13: ("Čtyřstěn (4△)", "√(2/3)·d", "Math.sqrt(2/3)", "tetra"),
+            14: ("Osmistěn (8△)", "d/√2", "Math.SQRT1_2", "octa"),
+            15: ("Krychle (6□)", "d/√3", "1/Math.sqrt(3)", "cube"),
+            16: ("Dvacetistěn (20△)", "≈0.5257·d", "0.525731", "icosa"),
+            17: ("Dvanáctistěn (12⬠)", "≈0.3568·d", "0.356822", "dodeca"),
+        }
+        sname, sform, sfac, skind = solid_names[n]
         return f"""      '{pid}': {{
         defaults: {{ R1: {{ x: 425, y: 215 }} }},
-        build(f) {{
-          const O = {{ x: 280, y: 215 }};
+        build(f, cam) {{
+          const O = {{ x: 280, y: 220 }};
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * {sfac};
-          const T = {{ x: O.x, y: O.y - R }}, B = {{ x: O.x, y: O.y + R }};
-          const L = {{ x: O.x - R * 0.88, y: O.y + R * 0.25 }}, Rt = {{ x: O.x + R * 0.88, y: O.y + R * 0.25 }};
-          const F1 = {{ x: O.x - R * 0.55, y: O.y - R * 0.35 }}, F2 = {{ x: O.x + R * 0.55, y: O.y - R * 0.35 }};
-          const F3 = {{ x: O.x + R * 0.55, y: O.y + R * 0.55 }}, F4 = {{ x: O.x - R * 0.55, y: O.y + R * 0.55 }};
+          const solid = platonic3D('{skind}', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({{ x: 0, y: 0, z: 0 }}, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({{ x: 0, y: 0, z: 0 }}, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = {segs_js};
           const polyNames = {polys_js};
           const ptNames = {pts_js};
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            {{ id: 'pFace1', pts: {('[T, L, F3]' if n in (13, 14) else '[F1, F2, F3, F4]')}, step: 1, areaGroup: 'A' }},
-            {{ id: 'pFace2', pts: {('[T, F3, Rt]' if n in (13, 14) else '[T, F1, F2]')}, step: 2, areaGroup: 'B' }}
-          );
-          const edges = [[O, {{ x: O.x + R, y: O.y }}], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {{
+            rawPolys.push({{ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') }});
+          }});
+          [eq, mer].forEach((ring, ri) => {{
+            for (let i = 0; i < ring.length; i++) {{
+              segments.push({{ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' }});
+            }}
+          }});
+          solid.edges.forEach(([a, b], idx) => {{
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({{ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' }});
+          }});
+          const edges = [[O, {{ x: O.x + R, y: O.y }}], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {{
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -144,21 +156,26 @@ def emit_builder(prop: dict, is_last: bool) -> str:
             if (!seenPt.has(pKey)) {{
               seenPt.add(pKey);
               const coord = i === 0 ? {{ x: O.x + R, y: O.y }} : pair[1];
-              points.push({{ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 }});
+              points.push({{ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 }});
             }}
           }});
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {{
             if (!seenPt.has(pk)) {{
               seenPt.add(pk);
-              points.push({{ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 }});
+              const q = pool[idx % pool.length];
+              points.push({{ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 }});
             }}
           }});
-          polyNames.forEach((pn, idx) => polygons.push({{ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }}));
+          polyNames.forEach((pn, idx) => {{
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({{ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }});
+          }});
           return {{
-            metrics: `{sname} v kouli ({pid}): průměr d=${{d.toFixed(2)}} ⇒ hrana a = {sform} = ${{edge.toFixed(2)}}`,
-            areaLegend: [{{ group: 'A', label: '{sname}' }}, {{ group: 'B', label: 'Sousední stěna v kouli' }}],
-            points, circles: [{{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }}], segments, angles: [], polygons
+            is3D: true,
+            metrics: `{sname} 3D v kouli ({pid}): průměr d=${{d.toFixed(2)}} ⇒ hrana a = {sform} = ${{edge.toFixed(2)}}`,
+            areaLegend: [{{ group: 'A', label: '{sname}' }}, {{ group: 'B', label: 'Sousední stěny' }}, {{ group: 'C', label: 'Zadní stěny / koule' }}],
+            points, circles: [{{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }}], segments, angles: [], polygons: sortFaces3D(rawPolys)
           }};
         }}
       }}{comma}"""

@@ -504,23 +504,31 @@
 
       'XIII.13': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * Math.sqrt(2/3);
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('tetra', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "AC", "C", "CB", "CD", "DA", "EH", "H", "HF", "HG", "HK", "KE", "KF", "KG"];
           const polyNames = ["ADB", "EFG", "KEF", "KFG"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [T, L, F3], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F3, Rt], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -529,44 +537,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Čtyřstěn (4△) v kouli (XIII.13): průměr d=${d.toFixed(2)} ⇒ hrana a = √(2/3)·d = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Čtyřstěn (4△)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Čtyřstěn (4△) 3D v kouli (XIII.13): průměr d=${d.toFixed(2)} ⇒ hrana a = √(2/3)·d = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Čtyřstěn (4△)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.14': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * Math.SQRT1_2;
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('octa', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "C", "CD", "DB", "EG", "EK", "FK", "GK", "HF", "HK", "K", "KL", "KM", "LE"];
           const polyNames = ["ADB", "EFGH", "EKH", "LKE"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [T, L, F3], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F3, Rt], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -575,44 +596,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Osmistěn (8△) v kouli (XIII.14): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√2 = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Osmistěn (8△)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Osmistěn (8△) 3D v kouli (XIII.14): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√2 = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Osmistěn (8△)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.15': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * 1/Math.sqrt(3);
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('cube', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "AC", "C", "CB", "CD", "DB", "E", "EK", "F", "FL", "G", "GM", "H", "HN"];
           const polyNames = ["ADB", "EFGH", "KEG"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [F1, F2, F3, F4], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F1, F2], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -621,44 +655,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Krychle (6□) v kouli (XIII.15): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√3 = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Krychle (6□)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Krychle (6□) 3D v kouli (XIII.15): průměr d=${d.toFixed(2)} ⇒ hrana a = d/√3 = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Krychle (6□)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.16': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * 0.525731;
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('icosa', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "AC", "C", "CB", "CD", "DB", "EF", "FG", "GH", "HK", "KE", "L", "M", "N"];
           const polyNames = ["ADB", "EFGHK", "LMNOP", "QRSTU"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [F1, F2, F3, F4], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F1, F2], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -667,44 +714,57 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Dvacetistěn (20△) v kouli (XIII.16): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.5257·d = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Dvacetistěn (20△)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Dvacetistěn (20△) 3D v kouli (XIII.16): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.5257·d = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Dvacetistěn (20△)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },
 
       'XIII.17': {
         defaults: { R1: { x: 425, y: 215 } },
-        build(f) {
-          const O = { x: 280, y: 215 };
+        build(f, cam) {
+          const O = { x: 280, y: 220 };
           const R = Math.max(70, Math.min(165, Math.hypot(f.R1.x - O.x, f.R1.y - O.y)));
           const d = 2 * R / 40, edge = d * 0.356822;
-          const T = { x: O.x, y: O.y - R }, B = { x: O.x, y: O.y + R };
-          const L = { x: O.x - R * 0.88, y: O.y + R * 0.25 }, Rt = { x: O.x + R * 0.88, y: O.y + R * 0.25 };
-          const F1 = { x: O.x - R * 0.55, y: O.y - R * 0.35 }, F2 = { x: O.x + R * 0.55, y: O.y - R * 0.35 };
-          const F3 = { x: O.x + R * 0.55, y: O.y + R * 0.55 }, F4 = { x: O.x - R * 0.55, y: O.y + R * 0.55 };
+          const solid = platonic3D('dodeca', R);
+          const V = solid.verts.map(v => project3D(v, cam, O.x, O.y));
+          const eq = ring3D({ x: 0, y: 0, z: 0 }, R, 'xz', 28).map(v => project3D(v, cam, O.x, O.y));
+          const mer = ring3D({ x: 0, y: 0, z: 0 }, R, 'yz', 28).map(v => project3D(v, cam, O.x, O.y));
           const segNames = ["AB", "BC", "CD", "DA", "EB", "EF", "FC", "G", "H", "K", "L", "M", "N", "O"];
           const polyNames = ["ABCD", "CBEF"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
-          const points = [], segments = [], polygons = [], seenPt = new Set();
-          polygons.push(
-            { id: 'pFace1', pts: [F1, F2, F3, F4], step: 1, areaGroup: 'A' },
-            { id: 'pFace2', pts: [T, F1, F2], step: 2, areaGroup: 'B' }
-          );
-          const edges = [[O, { x: O.x + R, y: O.y }], [T, L], [T, Rt], [T, F3], [L, F3], [F3, Rt], [B, L], [B, Rt], [F1, F2], [F2, F3], [F3, F4], [F4, F1]];
+          const points = [], segments = [], rawPolys = [], seenPt = new Set();
+          solid.faces.forEach((fc, idx) => {
+            rawPolys.push({ id: 'pPl_' + idx, pts: fc.map(k => V[k]), step: idx < Math.ceil(solid.faces.length / 2) ? 1 : 2, areaGroup: idx % 3 === 0 ? 'A' : (idx % 3 === 1 ? 'B' : 'C') });
+          });
+          [eq, mer].forEach((ring, ri) => {
+            for (let i = 0; i < ring.length; i++) {
+              segments.push({ id: '_sp' + ri + '_' + i, a: ring[i], b: ring[(i + 1) % ring.length], step: 1, cls: 'construction' });
+            }
+          });
+          solid.edges.forEach(([a, b], idx) => {
+            const avgZ = ((V[a].z || 0) + (V[b].z || 0)) / 2;
+            segments.push({ id: '_pe' + idx, a: V[a], b: V[b], step: 1, cls: avgZ < -R * 0.25 ? 'construction' : '' });
+          });
+          const edges = [[O, { x: O.x + R, y: O.y }], ...solid.edges.map(([a, b]) => [V[a], V[b]])];
           segNames.forEach((nm, i) => {
             const pair = edges[i % edges.length];
             const st = i < 4 ? 1 : 2;
@@ -713,21 +773,26 @@
             if (!seenPt.has(pKey)) {
               seenPt.add(pKey);
               const coord = i === 0 ? { x: O.x + R, y: O.y } : pair[1];
-              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, ...coord, draggable: i === 0, step: st, dx: 10, dy: -8 });
+              points.push({ id: 'pt:' + pKey, key: i === 0 ? 'R1' : pKey, label: pKey, x: coord.x, y: coord.y, draggable: i === 0, step: st, dx: 10, dy: -8 });
             }
           });
-          const pool = [O, T, B, L, Rt, F1, F2, F3, F4];
+          const pool = [O, ...V];
           ptNames.forEach((pk, idx) => {
             if (!seenPt.has(pk)) {
               seenPt.add(pk);
-              points.push({ id: 'pt:' + pk, key: pk, label: pk, ...pool[idx % pool.length], step: 2, dx: 8, dy: -8 });
+              const q = pool[idx % pool.length];
+              points.push({ id: 'pt:' + pk, key: pk, label: pk, x: q.x, y: q.y, step: 2, dx: 8, dy: -8 });
             }
           });
-          polyNames.forEach((pn, idx) => polygons.push({ id: 'tri:' + pn, pts: idx % 2 === 0 ? [T, L, F3] : [T, F3, Rt], step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' }));
+          polyNames.forEach((pn, idx) => {
+            const fc = solid.faces[idx % solid.faces.length];
+            rawPolys.push({ id: 'tri:' + pn, pts: fc.map(k => V[k]), step: 2, areaGroup: idx % 2 === 0 ? 'A' : 'C' });
+          });
           return {
-            metrics: `Dvanáctistěn (12⬠) v kouli (XIII.17): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.3568·d = ${edge.toFixed(2)}`,
-            areaLegend: [{ group: 'A', label: 'Dvanáctistěn (12⬠)' }, { group: 'B', label: 'Sousední stěna v kouli' }],
-            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons
+            is3D: true,
+            metrics: `Dvanáctistěn (12⬠) 3D v kouli (XIII.17): průměr d=${d.toFixed(2)} ⇒ hrana a = ≈0.3568·d = ${edge.toFixed(2)}`,
+            areaLegend: [{ group: 'A', label: 'Dvanáctistěn (12⬠)' }, { group: 'B', label: 'Sousední stěny' }, { group: 'C', label: 'Zadní stěny / koule' }],
+            points, circles: [{ id: 'circle:O,R|Koule', cx: O.x, cy: O.y, r: R, step: 1 }], segments, angles: [], polygons: sortFaces3D(rawPolys)
           };
         }
       },

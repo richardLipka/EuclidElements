@@ -143,6 +143,8 @@
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
+      dragHint3D: 'Tažením plochy otáčejte 3D těleso · Shift+tah posun · modré body lze táhnout',
+      reset3DTitle: 'Resetovat 3D pohled a zoom do výchozí polohy',
       staticHint: 'Vizuální náhled (lze stáhnout SVG/PNG)',
       prevBtn: '◀ Zpět',
       nextBtn: 'Další ▶',
@@ -348,6 +350,8 @@
         ]
       },
       dragHint: 'Blue points are draggable',
+      dragHint3D: 'Drag canvas to rotate 3D solid · Shift+drag to pan · drag blue points',
+      reset3DTitle: 'Reset 3D rotation & zoom to default view',
       staticHint: 'Visual diagram (downloadable SVG/PNG)',
       prevBtn: '◀ Prev',
       nextBtn: 'Next ▶',
@@ -470,6 +474,7 @@
     dragging: null,
     currentScene: null,
     canvasZoom: { x: 0, y: 0, w: 560, h: 440 },
+    cam3D: { yaw: -0.48, pitch: 0.34 },
     dagFilter: 'all',
     dagAncestorsOf: null,
     dagLayout: 'layered',
@@ -856,6 +861,7 @@
     state.step = targetStep !== null ? targetStep : maxStep(bkObj.propositions[idx]);
     state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
     resetCanvasZoom();
+    resetCam3D();
     if (window.location.hash !== '#' + targetId) history.replaceState(null, '', '#' + targetId);
     renderAll();
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -874,6 +880,7 @@
     state.activeSection = 'all';
     state.selectedFoundId = fid;
     resetCanvasZoom();
+    resetCam3D();
     if (item.book === 2) state.introChapter = 'defs2';
     else if (item.book === 3) state.introChapter = 'defs3';
     else if (item.book === 4) state.introChapter = 'defs4';
@@ -994,6 +1001,7 @@
           state.step = maxStep(p);
           state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
           resetCanvasZoom();
+    resetCam3D();
           history.replaceState(null, '', '#' + p.id);
           renderAll();
           window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1022,6 +1030,8 @@
     document.getElementById('step-controls-left').style.display = 'none';
     document.getElementById('btn-areas').style.display = 'none';
     document.getElementById('btn-reset').style.display = 'none';
+    const c3dOff = document.getElementById('controls-3d');
+    if (c3dOff) c3dOff.style.display = 'none';
     document.getElementById('drag-hint').textContent = T().staticHint;
 
     const prev = BUNDLE.svgPreviews[previewId] || BUNDLE.svgPreviews['I.Post.1'];
@@ -1080,10 +1090,18 @@
     const prop = getProp();
     const builder = BUILDERS[prop.id];
     const scene = builder
-      ? (builder.dsl ? GEOM.buildSceneFromDSL(builder.dsl, getFreePoints(prop.id)) : builder.build(getFreePoints(prop.id)))
+      ? (builder.dsl ? GEOM.buildSceneFromDSL(builder.dsl, getFreePoints(prop.id)) : builder.build(getFreePoints(prop.id), state.cam3D))
       : { points: [], circles: [], segments: [], angles: [], polygons: [], warnings: [], broken: false };
     applyGivenCircleTransform(prop.id, scene);
     state.currentScene = scene;
+    const is3D = !!scene.is3D;
+    const c3d = document.getElementById('controls-3d');
+    if (c3d) {
+      c3d.style.display = is3D ? 'inline-flex' : 'none';
+      const r3dBtn = document.getElementById('btn-3d-reset');
+      if (r3dBtn) r3dBtn.title = T().reset3DTitle;
+    }
+    document.getElementById('drag-hint').textContent = is3D ? T().dragHint3D : T().dragHint;
     const curStep = state.step, maxS = maxStep(prop);
 
     const shortTitle = (state.uiLang === 'en' ? prop.title_en : prop.title_cs) || '';
@@ -2520,6 +2538,7 @@
     state.step = state.bookNum === 0 ? 0 : maxStep(getProp());
     state.hoveredGeom = null; state.lockedGeom = null; state.hoveredAreaGroup = null;
     resetCanvasZoom();
+    resetCam3D();
     renderAll();
     window.scrollTo({ top: 0, behavior: 'instant' });
   });
@@ -2625,6 +2644,15 @@
     state.canvasZoom = { x: 0, y: 0, w: 560, h: 440 };
     applyCanvasViewBox();
   }
+  function resetCam3D() {
+    const def = (GEOM && GEOM.DEFAULT_CAM3D) ? GEOM.DEFAULT_CAM3D : { yaw: -0.48, pitch: 0.34 };
+    state.cam3D = { yaw: def.yaw, pitch: def.pitch };
+  }
+  function nudgeCam3D(dYaw, dPitch) {
+    state.cam3D.yaw += dYaw;
+    state.cam3D.pitch = Math.max(-1.38, Math.min(1.38, state.cam3D.pitch + dPitch));
+    renderGeometry();
+  }
 
   function setDagZoom(newZoom, clientX, clientY) {
     const body = document.getElementById('dag-body');
@@ -2656,14 +2684,27 @@
     zoomCanvas(e.deltaY < 0 ? 1.15 : 1 / 1.15, px, py);
   }, { passive: false });
 
-  let canvasPan = null, canvasDidPan = false;
+  let canvasPan = null, canvasOrbit = null, canvasDidPan = false;
   svg.addEventListener('pointerdown', (e) => {
     if (state.dragging || e.target.closest('.g-pt-dot.draggable')) return;
     canvasDidPan = false;
+    if (state.currentScene && state.currentScene.is3D && !e.shiftKey) {
+      canvasOrbit = { sx: e.clientX, sy: e.clientY, yaw0: state.cam3D.yaw, pitch0: state.cam3D.pitch };
+      svg.classList.add('is-panning');
+      return;
+    }
     canvasPan = { sx: e.clientX, sy: e.clientY, vx: state.canvasZoom.x, vy: state.canvasZoom.y };
     svg.classList.add('is-panning');
   });
   window.addEventListener('pointermove', (e) => {
+    if (canvasOrbit) {
+      const dx = e.clientX - canvasOrbit.sx, dy = e.clientY - canvasOrbit.sy;
+      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) canvasDidPan = true;
+      state.cam3D.yaw = canvasOrbit.yaw0 + dx * 0.011;
+      state.cam3D.pitch = Math.max(-1.38, Math.min(1.38, canvasOrbit.pitch0 + dy * 0.011));
+      renderGeometry();
+      return;
+    }
     if (!canvasPan) return;
     const dx = e.clientX - canvasPan.sx, dy = e.clientY - canvasPan.sy;
     if (Math.abs(dx) > 4 || Math.abs(dy) > 4) canvasDidPan = true;
@@ -2675,6 +2716,11 @@
     applyCanvasViewBox();
   });
   window.addEventListener('pointerup', () => {
+    if (canvasOrbit) {
+      canvasOrbit = null;
+      svg.classList.remove('is-panning');
+      setTimeout(() => { canvasDidPan = false; }, 30);
+    }
     if (canvasPan) {
       canvasPan = null;
       svg.classList.remove('is-panning');
@@ -2694,6 +2740,11 @@
   document.getElementById('btn-zoom-in').onclick = () => zoomCanvas(1.25);
   document.getElementById('btn-zoom-out').onclick = () => zoomCanvas(1 / 1.25);
   document.getElementById('btn-zoom-reset').onclick = () => resetCanvasZoom();
+  document.getElementById('btn-rot-left').onclick = () => nudgeCam3D(-0.35, 0);
+  document.getElementById('btn-rot-right').onclick = () => nudgeCam3D(0.35, 0);
+  document.getElementById('btn-rot-up').onclick = () => nudgeCam3D(0, 0.25);
+  document.getElementById('btn-rot-down').onclick = () => nudgeCam3D(0, -0.25);
+  document.getElementById('btn-3d-reset').onclick = () => { resetCam3D(); resetCanvasZoom(); renderGeometry(); };
 
   svg.addEventListener('pointermove', (e) => {
     if (!state.dragging) return;
@@ -2765,6 +2816,7 @@
   document.getElementById('btn-areas').onclick = (e) => { state.showAreaColors = !state.showAreaColors; e.target.classList.toggle('active', state.showAreaColors); renderGeometry(); };
   document.getElementById('btn-reset').onclick = () => {
     resetCanvasZoom();
+    resetCam3D();
     if (getProp()) { delete state.freePoints[getProp().id]; delete state.circleTfs[getProp().id]; renderGeometry(); }
   };
 

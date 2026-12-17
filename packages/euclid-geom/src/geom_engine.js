@@ -1078,6 +1078,62 @@
     builtFrom: ['platonicSolid', 'solidAngle'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M2,15 A8,8 0 0,1 18,15 Z" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="2" y1="15" x2="12" y2="7.3" stroke="currentColor" stroke-width="1.3"/><line x1="2" y1="15" x2="15" y2="9" stroke="currentColor" stroke-width="1.3"/></svg>'
   });
+  registerTool('circleExhaust', {
+    tier: 3, ref: 'XII.2',
+    nameCs: 'Vyčerpání kruhu vepsanými mnohoúhelníky', nameEn: 'Exhaustion of circle by inscribed polygons',
+    descCs: 'Obsahy kruhů jsou v poměru čtverců průměrů S₁ : S₂ = d₁² : d₂² (XII.1–2)', descEn: 'Circles are to one another as the squares on their diameters S₁ : S₂ = d₁² : d₂² (XII.1–2)',
+    builtFrom: ['exhaustion', 'simArea'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="10,2.5 16.5,6.2 16.5,13.8 10,17.5 3.5,13.8 3.5,6.2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('pyramidVol', {
+    tier: 3, ref: 'XII.7',
+    nameCs: 'Objem jehlanu (⅓ hranolu)', nameEn: 'Pyramid volume (⅓ of prism)',
+    descCs: 'Rozklad trojbokého hranolu na 3 rovnoobjemové jehlany (V = ⅓ S·h) a podobnost jehlanů (XII.3–9)', descEn: 'Decomposition of triangular prism into 3 equal pyramids (V = ⅓ S·h) & similar pyramids (XII.3–9)',
+    builtFrom: ['prismVol', 'exhaustion'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2.5 3,16 11,17.5" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="10,2.5 11,17.5 17.5,14.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('coneCylinder', {
+    tier: 3, ref: 'XII.10',
+    nameCs: 'Kužel a válec (⅓ objemu, kubický poměr)', nameEn: 'Cone & cylinder (⅓ volume, triplicate ratio)',
+    descCs: 'Kužel je třetinou válce na téže základně a výšce; podobné kužele/válce v poměru d³ (XII.10–15)', descEn: 'Cone is one third of cylinder on same base & height; similar cones/cylinders in triplicate ratio (XII.10–15)',
+    builtFrom: ['pyramidVol', 'circleExhaust'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><ellipse cx="10" cy="15.5" rx="6.5" ry="2" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="10" y1="3" x2="3.5" y2="15.5" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="3" x2="16.5" y2="15.5" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('sphereVol', {
+    tier: 3, ref: 'XII.18',
+    nameCs: 'Objem koule (trojnásobný poměr průměru d³)', nameEn: 'Sphere volume (triplicate ratio of diameter d³)',
+    descCs: 'Vepsání mnohostěnu mezi soustředné koule a kubický zákon objemů koulí V₁ : V₂ = d₁³ : d₂³ (XII.16–18)', descEn: 'Polyhedron between concentric spheres & cubic volume law V₁ : V₂ = d₁³ : d₂³ (XII.16–18)',
+    builtFrom: ['pyramidVol', 'circleExhaust'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="10" cy="10" rx="7.5" ry="2.6" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 1.5"/></svg>'
+  });
+  registerTool('goldenIdent', {
+    tier: 3, ref: 'XIII.1',
+    nameCs: 'Identity zlatého řezu (φ)', nameEn: 'Golden ratio identities (φ)',
+    descCs: 'Kvadratické identity dělení vnějším a středním poměrem a souvislost s úsečnicí (XIII.1–6)', descEn: 'Quadratic identities of extreme & mean ratio and connection to apotomes (XIII.1–6)',
+    builtFrom: ['goldenCut', 'apotome'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="10" x2="18" y2="10" stroke="currentColor" stroke-width="2"/><line x1="11.9" y1="6" x2="11.9" y2="14" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('pentHexDec', {
+    tier: 3, ref: 'XIII.10',
+    nameCs: 'Pětiúhelník, šestiúhelník & desetiúhelník', nameEn: 'Pentagon, hexagon & decagon',
+    descCs: 'Pravidelný 5-, 6- a 10-úhelník v kruhu a Pythagorův vztah s₅² = s₆² + s₁₀² (XIII.7–12)', descEn: 'Regular 5-, 6-, 10-gon in a circle & Pythagorean relation s₅² = s₆² + s₁₀² (XIII.7–12)',
+    builtFrom: ['pentagon', 'goldenIdent'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2.5 17,7.6 14.3,16 5.7,16 3,7.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('platonicSolid', {
+    tier: 3, ref: 'XIII.13',
+    nameCs: 'Platónské těleso vepsané do koule', nameEn: 'Platonic solid inscribed in a sphere',
+    descCs: 'Konstrukce čtyřstěnu, osmistěnu, krychle, dvacetistěnu a dvanáctistěnu v kouli (XIII.13–17)', descEn: 'Construction of tetrahedron, octahedron, cube, icosahedron & dodecahedron in a sphere (XIII.13–17)',
+    builtFrom: ['pentHexDec', 'solidAngle'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2.5 3.5,10 10,17.5 16.5,10" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="3.5" y1="10" x2="16.5" y2="10" stroke="currentColor" stroke-width="1.1"/></svg>'
+  });
+  registerTool('fiveSolids', {
+    tier: 3, ref: 'XIII.18',
+    nameCs: 'Srovnání 5 Platónských hran (úplná klasifikace)', nameEn: 'Comparison of 5 Platonic edges (classification)',
+    descCs: 'Srovnání všech 5 hran v jediném půlkruhu a důkaz, že existuje právě 5 pravidelných mnohostěnů (XIII.18)', descEn: 'Comparison of all 5 edges in one semicircle & proof that only 5 regular polyhedra exist (XIII.18)',
+    builtFrom: ['platonicSolid', 'solidAngle'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M2,15 A8,8 0 0,1 18,15 Z" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="2" y1="15" x2="12" y2="7.3" stroke="currentColor" stroke-width="1.3"/><line x1="2" y1="15" x2="15" y2="9" stroke="currentColor" stroke-width="1.3"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -1156,6 +1212,14 @@
   for (let _x = 24; _x <= 37; _x++) REF_TO_TOOL[`XI.${_x}`] = (_x === 28) ? 'prismVol' : 'parallelepiped';
   REF_TO_TOOL['XI.38'] = 'prismVol'; REF_TO_TOOL['XI.39'] = 'prismVol';
   for (let _d = 1; _d <= 28; _d++) { const _t = _d <= 8 ? 'planePerp' : (_d <= 11 ? 'solidAngle' : 'parallelepiped'); REF_TO_TOOL[`Def.XI.${_d}`] = _t; REF_TO_TOOL[`XI.Def.${_d}`] = _t; }
+  REF_TO_TOOL['XII.1'] = 'circleExhaust'; REF_TO_TOOL['XII.2'] = 'circleExhaust';
+  for (let _x = 3; _x <= 9; _x++) REF_TO_TOOL[`XII.${_x}`] = 'pyramidVol';
+  for (let _x = 10; _x <= 15; _x++) REF_TO_TOOL[`XII.${_x}`] = 'coneCylinder';
+  for (let _x = 16; _x <= 18; _x++) REF_TO_TOOL[`XII.${_x}`] = 'sphereVol';
+  for (let _x = 1; _x <= 6; _x++) REF_TO_TOOL[`XIII.${_x}`] = 'goldenIdent';
+  for (let _x = 7; _x <= 12; _x++) REF_TO_TOOL[`XIII.${_x}`] = 'pentHexDec';
+  for (let _x = 13; _x <= 17; _x++) REF_TO_TOOL[`XIII.${_x}`] = 'platonicSolid';
+  REF_TO_TOOL['XIII.18'] = 'fiveSolids';
   REF_TO_TOOL['XII.1'] = 'circleExhaust'; REF_TO_TOOL['XII.2'] = 'circleExhaust';
   for (let _x = 3; _x <= 9; _x++) REF_TO_TOOL[`XII.${_x}`] = 'pyramidVol';
   for (let _x = 10; _x <= 15; _x++) REF_TO_TOOL[`XII.${_x}`] = 'coneCylinder';
@@ -1377,12 +1441,118 @@
     return { center: O, r: dist(O, A) };
   }
 
+  /** Default 3D orbit camera for stereometry (Books XI–XIII). */
+  const DEFAULT_CAM3D = { yaw: -0.48, pitch: 0.34 };
+
+  /** Project a 3D point {x, y, z} (right-handed, y-up) onto 2D SVG canvas with gentle perspective. */
+  function project3D(pt3, cam, cx = 280, cy = 225, fov = 720) {
+    const yaw = cam && Number.isFinite(cam.yaw) ? cam.yaw : DEFAULT_CAM3D.yaw;
+    const pitch = cam && Number.isFinite(cam.pitch) ? cam.pitch : DEFAULT_CAM3D.pitch;
+    const cyaw = Math.cos(yaw), syaw = Math.sin(yaw);
+    const cp = Math.cos(pitch), sp = Math.sin(pitch);
+    const x1 = pt3.x * cyaw + pt3.z * syaw;
+    const z1 = -pt3.x * syaw + pt3.z * cyaw;
+    const y2 = pt3.y * cp - z1 * sp;
+    const z2 = pt3.y * sp + z1 * cp;
+    const persp = fov / Math.max(180, fov - z2);
+    return { x: cx + x1 * persp, y: cy - y2 * persp, z: z2 };
+  }
+
+  /** Depth-sort projected polygons back-to-front (painter's algorithm). */
+  function sortFaces3D(polys) {
+    return polys.slice().sort((a, b) => {
+      const za = a.pts.reduce((s, p) => s + (p.z || 0), 0) / (a.pts.length || 1);
+      const zb = b.pts.reduce((s, p) => s + (p.z || 0), 0) / (b.pts.length || 1);
+      return za - zb;
+    });
+  }
+
+  /** Generate 3D circular ring points in 'xz', 'xy', or 'yz' plane. */
+  function ring3D(center, r, plane = 'xz', steps = 28) {
+    const pts = [];
+    for (let i = 0; i < steps; i++) {
+      const a = (i * 2 * Math.PI) / steps;
+      const c = r * Math.cos(a), s = r * Math.sin(a);
+      if (plane === 'xy') pts.push({ x: center.x + c, y: center.y + s, z: center.z });
+      else if (plane === 'yz') pts.push({ x: center.x, y: center.y + c, z: center.z + s });
+      else pts.push({ x: center.x + c, y: center.y, z: center.z + s });
+    }
+    return pts;
+  }
+
+  /** Exact 3D vertices, edges, and faces of the 5 Platonic solids inscribed in a sphere of radius R. */
+  function platonic3D(kind, R = 135) {
+    const normR = (v) => {
+      const m = Math.hypot(v[0], v[1], v[2]) || 1;
+      return { x: (v[0] / m) * R, y: (v[1] / m) * R, z: (v[2] / m) * R };
+    };
+    const edgesFromFaces = (faces) => {
+      const seen = new Set(), out = [];
+      faces.forEach(fc => {
+        for (let i = 0; i < fc.length; i++) {
+          const a = fc[i], b = fc[(i + 1) % fc.length];
+          const k = a < b ? `${a}-${b}` : `${b}-${a}`;
+          if (!seen.has(k)) { seen.add(k); out.push([a, b]); }
+        }
+      });
+      return out;
+    };
+    if (kind === 'tetra') {
+      const verts = [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]].map(normR);
+      const faces = [[0, 1, 2], [0, 2, 3], [0, 3, 1], [1, 3, 2]];
+      return { verts, faces, edges: edgesFromFaces(faces) };
+    }
+    if (kind === 'octa') {
+      const verts = [[0, 1, 0], [1, 0, 0], [0, 0, 1], [-1, 0, 0], [0, 0, -1], [0, -1, 0]].map(normR);
+      const faces = [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 1], [5, 2, 1], [5, 3, 2], [5, 4, 3], [5, 1, 4]];
+      return { verts, faces, edges: edgesFromFaces(faces) };
+    }
+    if (kind === 'cube') {
+      const verts = [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]].map(normR);
+      const faces = [[0,1,2,3],[4,5,6,7],[0,1,5,4],[2,3,7,6],[1,2,6,5],[0,3,7,4]];
+      return { verts, faces, edges: edgesFromFaces(faces) };
+    }
+    const phi = (1 + Math.sqrt(5)) / 2;
+    if (kind === 'icosa') {
+      const raw = [
+        [-1, phi, 0], [1, phi, 0], [-1, -phi, 0], [1, -phi, 0],
+        [0, -1, phi], [0, 1, phi], [0, -1, -phi], [0, 1, -phi],
+        [phi, 0, -1], [phi, 0, 1], [-phi, 0, -1], [-phi, 0, 1]
+      ];
+      const verts = raw.map(normR);
+      const faces = [
+        [0,11,5],[0,5,1],[0,1,7],[0,7,10],[0,10,11],
+        [1,5,9],[5,11,4],[11,10,2],[10,7,6],[7,1,8],
+        [3,9,4],[3,4,2],[3,2,6],[3,6,8],[3,8,9],
+        [4,9,5],[2,4,11],[6,2,10],[8,6,7],[9,8,1]
+      ];
+      return { verts, faces, edges: edgesFromFaces(faces) };
+    }
+    // dodecahedron (20 vertices, 12 pentagonal faces)
+    const inv = 1 / phi;
+    const raw = [
+      [-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],
+      [-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1],
+      [0,-inv,-phi],[0,inv,-phi],[0,-inv,phi],[0,inv,phi],
+      [-inv,-phi,0],[inv,-phi,0],[inv,phi,0],[-inv,phi,0],
+      [-phi,0,-inv],[-phi,0,inv],[phi,0,-inv],[phi,0,inv]
+    ];
+    const verts = raw.map(normR);
+    const faces = [
+      [0,8,9,3,16],[1,18,2,9,8],[4,17,7,11,10],[5,10,11,6,19],
+      [0,12,13,1,8],[4,10,5,13,12],[3,9,2,14,15],[7,15,14,6,11],
+      [0,16,17,4,12],[3,15,7,17,16],[1,13,5,19,18],[2,18,19,6,14]
+    ];
+    return { verts, faces, edges: edgesFromFaces(faces) };
+  }
+
   return {
     dist, sub, add, scale, norm, rot, cross, triArea,
     circleIntersections, equilateralThird, footOfPerp,
     anglePaths, rightAnglePaths, parallelMarkPath, detectRightAngles, detectParallelGroups, buildSceneFromDSL,
     SHAPE_REGISTRY, registerShape, getShapeRules, describeShape,
     SHAPE_CONTROL_SPEC, squareFromEdge, regularPolygonFromEdge, circumcenter,
+    DEFAULT_CAM3D, project3D, sortFaces3D, ring3D, platonic3D,
     EUCLID_TOOLS, registerTool, inferStepTools, createConstruction,
     exportStyledSvg, downloadSvg, downloadPng
   };
