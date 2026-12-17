@@ -298,6 +298,75 @@ def extract_prop_symbols(en_text: str):
     return sorted(pts), segs[:14], polys[:4]
 
 
+def align_servit_to_steps(raw_text: str, n_steps: int) -> list:
+    """
+    Aligns a single Servit 1907 Czech proposition to Euclid's 4 or 5 discourse parts
+    (enunciation, setting_out, [construction], proof, conclusion) using authentic
+    Czech discourse markers instead of naive OCR paragraph splitting.
+    """
+    if not raw_text:
+        return [""] * n_steps
+    if raw_text.startswith("(V Servítově"):
+        return [raw_text] + [""] * (n_steps - 1)
+
+    full = sanitize_cs(raw_text)
+    # 1. Split off enunciation (first sentence, ending before setting-out opener)
+    set_open = re.search(
+        r"(?<=[.\?!])\s+(?=(?:Nuže\s+)?(?:Buďtež|Budiž|Buď|Dána|Danou|Danými|Dané|Dvěma|Třemi|Čtyřmi|Mějme|Veličinami|Přímkami|Přímkou|Úsečnicí|Usečnicí|Dvoučástnicí|Dvoustřednicí|Nezměrnou|Základnicí|Střednicí|Pravoúhelník|Čtverec|Nechť)\b)",
+        full,
+    )
+    if set_open and set_open.start() >= 25:
+        enunc = full[:set_open.start()].strip()
+        rest = full[set_open.end():].strip()
+    else:
+        sents = re.split(r"(?<=[.\?!])\s+", full)
+        enunc = sents[0].strip() if sents else full
+        rest = " ".join(sents[1:]).strip() if len(sents) > 1 else ""
+
+    # 2. Split off setting_out (up to and including "pravím, že ... ." or "má se ... ." or "mají se ... .")
+    m_claim = re.search(r"(?:pravím,\s*že|má\s+se\s+(?:tedy|k)|mají\s+se\s+tedy)[^.]*\.", rest, re.I)
+    if m_claim and m_claim.end() < len(rest) - 20:
+        setting = rest[:m_claim.end()].strip()
+        body = rest[m_claim.end():].strip()
+    else:
+        sents = re.split(r"(?<=[.\?!])\s+", rest)
+        setting = sents[0].strip() if sents else ""
+        body = " ".join(sents[1:]).strip() if len(sents) > 1 else ""
+
+    # 3. Split off conclusion (final sentence containing "což (právě) bylo dokázati/vykonati")
+    m_qed = re.search(r"([^.]*což\s+(?:právě\s+)?bylo\s+(?:dokázati|vykonati|provésti)[^.]*\.?)\s*$", body, re.I)
+    if m_qed and m_qed.start() > 25:
+        concl = m_qed.group(1).strip()
+        mid = body[:m_qed.start()].strip()
+    else:
+        sents = [s.strip() for s in re.split(r"(?<=[.\?!])\s+", body) if s.strip()]
+        if len(sents) >= 2:
+            concl = sents[-1]
+            mid = " ".join(sents[:-1])
+        else:
+            concl = "Což právě bylo dokázati."
+            mid = body
+
+    if n_steps == 4:
+        return [enunc, setting, mid, concl]
+
+    # 5 steps: split mid into construction + proof at first "Neboť" / "Ježto" / "A ježto" (after >= 15% of mid)
+    m_proof = re.search(r"(?<=[.;])\s+(?=(?:Neboť|Ježto|A\s+ježto)\b)", mid)
+    if m_proof and len(mid) * 0.12 <= m_proof.start() <= len(mid) * 0.72:
+        constr = mid[:m_proof.start()].strip()
+        proof = mid[m_proof.end():].strip()
+    else:
+        sents = [s.strip() for s in re.split(r"(?<=[.\?!])\s+", mid) if s.strip()]
+        if len(sents) >= 2:
+            cut = max(1, len(sents) // 3)
+            constr = " ".join(sents[:cut])
+            proof = " ".join(sents[cut:])
+        else:
+            constr = mid
+            proof = mid
+    return [enunc, setting, constr, proof, concl]
+
+
 def split_paras(paras, n_steps):
     if not paras:
         return [""] * n_steps
@@ -411,9 +480,8 @@ def build():
         pts, segs, polys = extract_prop_symbols(en_full)
         en_cites = extract_en_citations(en_full, pid)
 
-        # Clean Servit paragraphs
+        # Align Servit 1907 by Czech discourse markers (enunciation / setting_out / construction / proof / conclusion)
         s_raw = servit_map.get(k, "")
-        s_paras = [sanitize_cs(p) for p in re.split(r"\n\s*\n+", s_raw) if len(p.strip()) > 12]
 
         # Decide 4 or 5 structured steps
         has_constr = kind == "construction" or len(en_paras) >= 10
@@ -421,7 +489,7 @@ def build():
 
         grc_parts = split_paras(grc_paras, n_steps)
         en_parts = split_paras(en_paras, n_steps)
-        cs_parts = split_paras(s_paras, n_steps) if s_paras else [""] * n_steps
+        cs_parts = align_servit_to_steps(s_raw, n_steps)
 
         # Distribute entities cleanly across steps
         seg_ids = [f"seg:{s}" for s in segs]
