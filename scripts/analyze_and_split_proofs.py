@@ -184,9 +184,9 @@ def group_clauses_to_k(clauses: list[str], k: int, anchor_ratios: list[float] | 
 
 
 def analyze_segment(seg: dict) -> dict:
-    """Evaluate a single segment against the user's atomicity criteria."""
+    """Evaluate a single segment against Euclidean atomicity criteria (including long setting_out & conclusion)."""
     part = seg.get("part", "")
-    if part not in ("construction", "proof"):
+    if part not in ("setting_out", "construction", "proof", "conclusion"):
         return {"candidate": False, "reasons": [], "target_k": 1}
 
     tools = list(seg.get("tools") or [])
@@ -208,32 +208,45 @@ def analyze_segment(seg: dict) -> dict:
     cl_cs = split_clauses(cs, "cs")
 
     reasons = []
-    if n_tools > 2:
-        reasons.append(f"tools={n_tools}>2")
-    if n_tools >= 1 and n_inf >= 1 and (len(cl_cs_mod) >= 2 or len(cl_en) >= 2):
-        reasons.append(f"tool+inference({n_tools}t,{n_inf}i)")
-    if len(en) > 320 and len(cl_en) >= 2:
-        reasons.append(f"long_en({len(en)}ch)")
-    if len(cs_mod) > 260 and len(cl_cs_mod) >= 2:
-        reasons.append(f"long_cs({len(cs_mod)}ch)")
+    if part in ("setting_out", "conclusion"):
+        if len(en) > 600:
+            reasons.append(f"long_{part}_en({len(en)}ch)")
+        if len(cl_en) >= 4:
+            reasons.append(f"many_{part}_sents({len(cl_en)})")
+        if len(cs) > 650 and len(cl_cs) >= 4:
+            reasons.append(f"long_{part}_cs({len(cs)}ch)")
+    else:
+        if n_tools > 2:
+            reasons.append(f"tools={n_tools}>2")
+        if n_tools >= 1 and n_inf >= 1 and (len(cl_cs_mod) >= 2 or len(cl_en) >= 2):
+            reasons.append(f"tool+inference({n_tools}t,{n_inf}i)")
+        if len(en) > 320 and len(cl_en) >= 2:
+            reasons.append(f"long_en({len(en)}ch)")
+        if len(cs_mod) > 260 and len(cl_cs_mod) >= 2:
+            reasons.append(f"long_cs({len(cs_mod)}ch)")
+        if len(cl_en) >= 4 and len(en) > 260:
+            reasons.append(f"many_en_sents({len(cl_en)})")
 
-    # Must have enough material to meaningfully split (>= 2 clauses in at least cs_mod or en, and >= 90 chars)
-    can_split = (len(cs_mod) >= 95 and len(en) >= 95) and (len(cl_cs_mod) >= 2 or len(cl_en) >= 2)
+    # Drive eligibility by EN/GRC/CS richness (not blocked by a concise cs_mod summary)
+    rich_len = max(len(en), len(cs), len(cs_mod))
+    rich_clauses = max(len(cl_en), len(cl_grc), len(cl_cs), len(cl_cs_mod))
+    can_split = (len(en) >= 100 and rich_len >= 120 and rich_clauses >= 2)
     is_cand = bool(reasons) and can_split
 
     target_k = 1
     if is_cand:
-        # Decide 2, 3, or 4 substeps based on density (tools + inferences + length)
-        max_natural = max(len(cl_cs_mod), len(cl_en))
-        if (len(en) > 780 or len(cs_mod) > 620 or n_tools >= 5) and max_natural >= 4:
-            target_k = 4
-        elif (len(en) > 480 or len(cs_mod) > 390 or n_tools >= 3) and max_natural >= 3:
-            target_k = 3
+        # Decide 2..6 substeps based on EN/CS length, clause count, and tool density
+        len_k = max(2, min(6, (max(len(en), len(cs)) + 260) // 460))
+        sent_k = max(2, min(6, (max(len(cl_en), len(cl_cs)) + 1) // 3))
+        if len(en) > 1600 or len(cl_en) >= 10:
+            target_k = max(len_k, sent_k, 4)
+        elif len(en) > 900 or len(cl_en) >= 6 or n_tools >= 5:
+            target_k = max(len_k, sent_k, 3)
+        elif len(en) > 550 or len(cs_mod) > 390 or n_tools >= 3 or len(cl_en) >= 4:
+            target_k = max(len_k, 2)
         else:
             target_k = 2
-        # Never exceed available sentence/soft clauses in primary Czech layer
-        soft_cs = split_soft_clauses(cs_mod, "cs", target_k)
-        target_k = min(target_k, len(soft_cs))
+        target_k = min(6, target_k, max(2, rich_clauses))
         if target_k < 2:
             is_cand = False
 
@@ -295,22 +308,75 @@ def make_substep_claim(sub_cs_mod: str, orig_claim: str, sub_idx: int, total_k: 
     return s or orig_claim
 
 
+def rebalance_servit_in_prop(prop: dict) -> bool:
+    """Rebalance cs (Servit 1907) across proof body segments [1:] proportionally to EN lengths
+    whenever Servit is severely skewed or has empty/tiny remainders, keeping seg[0] intact."""
+    segs = prop.get("segments", [])
+    if len(segs) < 3:
+        return False
+    body = segs[1:]
+    all_cs = " ".join((s.get("cs") or "").strip() for s in body).strip()
+    if len(all_cs) < 160 or "(V Servítově českém překladu" in all_cs:
+        return False
+
+    en_lens = [max(len((s.get("en") or "").strip()), 20) for s in body]
+    cs_lens = [len((s.get("cs") or "").strip()) for s in body]
+    # Detect severe imbalance: empty/tiny cs on non-trivial EN step, or huge concentration in one step
+    needs_rebalance = False
+    for el, cl in zip(en_lens, cs_lens):
+        if el > 120 and cl < 28:
+            needs_rebalance = True
+            break
+    if not needs_rebalance:
+        ratios = [cl / el for el, cl in zip(en_lens, cs_lens)]
+        med = sorted(ratios)[len(ratios) // 2] or 0.01
+        if max(ratios) > max(med * 4.5, 2.0) and min(ratios) < med * 0.25:
+            needs_rebalance = True
+    if not needs_rebalance:
+        return False
+
+    k = len(body)
+    total_en = sum(en_lens) or 1
+    anchor_ratios = []
+    acc = 0
+    for el in en_lens[:-1]:
+        acc += el
+        anchor_ratios.append(acc / total_en)
+
+    cs_clauses = split_soft_clauses(all_cs, "cs", k)
+    cs_chunks = group_clauses_to_k(cs_clauses, k, anchor_ratios)
+    if any(not ch.strip() for ch in cs_chunks):
+        return False
+    for s, ch in zip(body, cs_chunks):
+        s["cs"] = ch.strip()
+    return True
+
+
 def split_proposition(prop: dict) -> tuple[int, int]:
-    """Split all dense construction/proof segments in `prop`. Returns (split_segs_count, added_steps_count)."""
+    """Split all dense setting_out/construction/proof/conclusion segments in `prop`.
+    Returns (split_segs_count, added_steps_count)."""
     old_segs = prop.get("segments", [])
     new_segs = []
     step_remap = {}  # old_step -> first new_step
     split_count = 0
     added = 0
 
-    part_names_cs = {"construction": "Konstrukce", "proof": "Důkaz"}
+    part_names_cs = {
+        "setting_out": "Zadání a označení",
+        "construction": "Konstrukce",
+        "proof": "Důkaz",
+        "conclusion": "Závěr a důsledek",
+    }
 
     for seg in old_segs:
         old_step = seg.get("step", 0)
         geom_step = seg.get("geom_step", old_step)
         info = analyze_segment(seg)
 
-        if not info["candidate"] or seg.get("substep_total", 1) > 1:
+        already_split = seg.get("substep_total", 1) > 1
+        still_huge = already_split and (len(seg.get("en", "")) > 750 or len(split_clauses(seg.get("en", ""), "en")) >= 6)
+
+        if not info["candidate"] or (already_split and not still_huge):
             new_step = len(new_segs)
             step_remap[old_step] = new_step
             seg_copy = dict(seg)
@@ -324,46 +390,59 @@ def split_proposition(prop: dict) -> tuple[int, int]:
         split_count += 1
         added += (k - 1)
 
-        # Split primary anchor layer (cs_mod) first to get cumulative length ratios
-        cs_mod_clauses = split_soft_clauses(seg.get("cs_mod", ""), "cs", k)
-        cs_mod_chunks = group_clauses_to_k(cs_mod_clauses, k)
-        total_len = sum(len(x) for x in cs_mod_chunks) or 1
+        # Drive anchor ratios from the richest textual layer (EN when present, else GRC/CS/cs_mod)
+        en_raw = (seg.get("en") or "").strip()
+        grc_raw = (seg.get("grc") or "").strip()
+        cs_raw = (seg.get("cs") or "").strip()
+        cs_mod_raw = (seg.get("cs_mod") or "").strip()
+
+        en_chunks = group_clauses_to_k(split_soft_clauses(en_raw, "en", k), k)
+        total_en = sum(len(x) for x in en_chunks) or 1
         ratios = []
         acc = 0
-        for ch in cs_mod_chunks[:-1]:
+        for ch in en_chunks[:-1]:
             acc += len(ch)
-            ratios.append(acc / total_len)
+            ratios.append(acc / total_en)
 
-        en_chunks = group_clauses_to_k(split_soft_clauses(seg.get("en", ""), "en", k), k, ratios)
-        cs_chunks = group_clauses_to_k(split_soft_clauses(seg.get("cs", ""), "cs", k), k, ratios)
-        grc_chunks = group_clauses_to_k(split_soft_clauses(seg.get("grc", ""), "grc", k), k, ratios)
+        grc_chunks = group_clauses_to_k(split_soft_clauses(grc_raw, "grc", k), k, ratios) if grc_raw else [""] * k
+        cs_chunks = group_clauses_to_k(split_soft_clauses(cs_raw, "cs", k), k, ratios) if cs_raw else [""] * k
+
+        # For cs_mod: split cleanly if it has enough length/clauses; otherwise keep complete sentence
+        # on substep 1 and contextual continuation label on remaining substeps (never mid-word truncated)
+        cm_clauses = split_clauses(cs_mod_raw, "cs")
+        if len(cm_clauses) >= k:
+            cs_mod_chunks = group_clauses_to_k(cm_clauses, k, ratios)
+        elif len(cs_mod_raw) >= k * 55:
+            cs_mod_chunks = group_clauses_to_k(split_soft_clauses(cs_mod_raw, "cs", k), k, ratios)
+        else:
+            cs_mod_chunks = [cs_mod_raw] + [f"{cs_mod_raw} (pokračování {i + 1}/{k})" for i in range(1, k)]
 
         orig_group = seg.get("orig_group") or f"{prop['id']}#{seg['part']}@{geom_step}"
-        orig_label = seg.get("op_label") or part_names_cs.get(seg["part"], seg["part"])
+        base_label = seg.get("orig_label") or re.sub(r"\s*\([a-z]\s*·\s*\d+/\d+\)\s*$", "", seg.get("op_label") or part_names_cs.get(seg["part"], seg["part"]))
         orig_tools = list(seg.get("tools") or [])
         orig_focus = list(seg.get("focus") or [])
         orig_claim = seg.get("claim", "")
 
         step_remap[old_step] = len(new_segs)
-        sub_letters = "abcdef"
+        sub_letters = "abcdefghijkl"
 
         for i in range(k):
             new_step = len(new_segs)
-            g_txt = grc_chunks[i] or seg.get("grc", "")
-            e_txt = en_chunks[i] or seg.get("en", "")
-            c_txt = cs_chunks[i] or seg.get("cs", "")
-            cm_txt = cs_mod_chunks[i] or seg.get("cs_mod", "")
+            g_txt = (grc_chunks[i] or "").strip() or grc_raw
+            e_txt = (en_chunks[i] or "").strip() or en_raw
+            c_txt = (cs_chunks[i] or "").strip() or cs_raw
+            cm_txt = (cs_mod_chunks[i] or "").strip() or cs_mod_raw
 
             sub_seg = {
                 "step": new_step,
                 "geom_step": geom_step,
                 "part": seg["part"],
                 "orig_group": orig_group,
-                "orig_section": seg["part"],
-                "orig_label": orig_label,
+                "orig_section": seg.get("orig_section") or seg["part"],
+                "orig_label": base_label,
                 "substep_index": i + 1,
                 "substep_total": k,
-                "op_label": f"{orig_label} ({sub_letters[i]} · {i + 1}/{k})",
+                "op_label": f"{base_label} ({sub_letters[i % len(sub_letters)]} · {i + 1}/{k})",
                 "claim": make_substep_claim(cm_txt, orig_claim, i, k),
                 "focus": extract_substep_focus(cm_txt + " " + e_txt, prop.get("entities", {}), orig_focus),
                 "tools": extract_substep_tools(e_txt, cm_txt, orig_tools, i, k),
@@ -376,13 +455,28 @@ def split_proposition(prop: dict) -> tuple[int, int]:
             new_segs.append(sub_seg)
 
     if split_count > 0:
+        # Renumber substep_index / substep_total cleanly per orig_group (handles re-splits)
+        groups = {}
+        for s in new_segs:
+            og = s.get("orig_group")
+            if og:
+                groups.setdefault(og, []).append(s)
+        sub_letters = "abcdefghijkl"
+        for og, members in groups.items():
+            if len(members) > 1:
+                tot = len(members)
+                for idx_m, m in enumerate(members):
+                    m["substep_index"] = idx_m + 1
+                    m["substep_total"] = tot
+                    bl = m.get("orig_label") or part_names_cs.get(m.get("part", ""), m.get("part", ""))
+                    m["op_label"] = f"{bl} ({sub_letters[idx_m % len(sub_letters)]} · {idx_m + 1}/{tot})"
         prop["segments"] = new_segs
-        # Remap footnote step references cleanly
         for fn in prop.get("footnotes", []):
             old_s = fn.get("step", 0)
             if old_s in step_remap:
                 fn["step"] = step_remap[old_s]
 
+    rebalance_servit_in_prop(prop)
     return split_count, added
 
 
@@ -425,7 +519,7 @@ def main():
         if args.audit:
             for p in props:
                 for s in p.get("segments", []):
-                    if s.get("part") in ("construction", "proof"):
+                    if s.get("part") in ("setting_out", "construction", "proof", "conclusion"):
                         bk_proof_segs += 1
                         info = analyze_segment(s)
                         if info["candidate"]:
@@ -436,7 +530,7 @@ def main():
             print(f"Book {bk}: {bk_cands}/{bk_proof_segs} proof/constr steps are split candidates (+{bk_added} substeps) | {', '.join(samples)}")
         else:
             for p in props:
-                bk_proof_segs += sum(1 for s in p.get("segments", []) if s.get("part") in ("construction", "proof"))
+                bk_proof_segs += sum(1 for s in p.get("segments", []) if s.get("part") in ("setting_out", "construction", "proof", "conclusion"))
                 sc, ad = split_proposition(p)
                 bk_cands += sc
                 bk_added += ad
