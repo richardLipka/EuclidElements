@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII (I–XVIII)', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -126,6 +126,13 @@
           { id: 'sangles', label: 'XI.20–23 · Prostorové (mnohostěnné) úhly', min: 20, max: 23 },
           { id: 'parall', label: 'XI.24–34 · Rovnoběžnostěny, objemy & podobnost', min: 24, max: 34 },
           { id: 'prisms', label: 'XI.35–39 · Úhly, poměry & trojboké hranoly', min: 35, max: 39 }
+        ],
+        12: [
+          { id: 'all', label: 'Všechny (XII.1–18)', min: 1, max: 18 },
+          { id: 'circles', label: 'XII.1–2 · Kruhy & vepsané mnohoúhelníky (d²)', min: 1, max: 2 },
+          { id: 'pyramids', label: 'XII.3–9 · Jehlany (⅓ hranolu & podobnost)', min: 3, max: 9 },
+          { id: 'cones', label: 'XII.10–15 · Kužele & válce (⅓ objemu & d³)', min: 10, max: 15 },
+          { id: 'spheres', label: 'XII.16–18 · Koule (kubický zákon d³)', min: 16, max: 18 }
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
@@ -204,7 +211,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X (I–CXV)', 'XI (I–XXXIX)', 'XII (I–XVIII)', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -317,6 +324,13 @@
           { id: 'sangles', label: 'XI.20–23 · Solid (Polyhedral) Angles', min: 20, max: 23 },
           { id: 'parall', label: 'XI.24–34 · Parallelepipeds, Volumes & Similarity', min: 24, max: 34 },
           { id: 'prisms', label: 'XI.35–39 · Angles, Proportions & Triangular Prisms', min: 35, max: 39 }
+        ],
+        12: [
+          { id: 'all', label: 'All (XII.1–18)', min: 1, max: 18 },
+          { id: 'circles', label: 'XII.1–2 · Circles & Inscribed Polygons (d²)', min: 1, max: 2 },
+          { id: 'pyramids', label: 'XII.3–9 · Pyramids (⅓ Prism & Similarity)', min: 3, max: 9 },
+          { id: 'cones', label: 'XII.10–15 · Cones & Cylinders (⅓ Volume & d³)', min: 10, max: 15 },
+          { id: 'spheres', label: 'XII.16–18 · Spheres (Cubic Law d³)', min: 16, max: 18 }
         ]
       },
       dragHint: 'Blue points are draggable',

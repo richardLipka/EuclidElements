@@ -1022,6 +1022,34 @@
     builtFrom: ['parallelepiped'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="3,16 13,16 8,8" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="8,8 12,4 17,12 13,16" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
   });
+  registerTool('circleExhaust', {
+    tier: 3, ref: 'XII.2',
+    nameCs: 'Vyčerpání kruhu vepsanými mnohoúhelníky', nameEn: 'Exhaustion of circle by inscribed polygons',
+    descCs: 'Obsahy kruhů jsou v poměru čtverců průměrů S₁ : S₂ = d₁² : d₂² (XII.1–2)', descEn: 'Circles are to one another as the squares on their diameters S₁ : S₂ = d₁² : d₂² (XII.1–2)',
+    builtFrom: ['exhaustion', 'simArea'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="10,2.5 16.5,6.2 16.5,13.8 10,17.5 3.5,13.8 3.5,6.2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+  });
+  registerTool('pyramidVol', {
+    tier: 3, ref: 'XII.7',
+    nameCs: 'Objem jehlanu (⅓ hranolu)', nameEn: 'Pyramid volume (⅓ of prism)',
+    descCs: 'Rozklad trojbokého hranolu na 3 rovnoobjemové jehlany (V = ⅓ S·h) a podobnost jehlanů (XII.3–9)', descEn: 'Decomposition of triangular prism into 3 equal pyramids (V = ⅓ S·h) & similar pyramids (XII.3–9)',
+    builtFrom: ['prismVol', 'exhaustion'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2.5 3,16 11,17.5" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="10,2.5 11,17.5 17.5,14.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('coneCylinder', {
+    tier: 3, ref: 'XII.10',
+    nameCs: 'Kužel a válec (⅓ objemu, kubický poměr)', nameEn: 'Cone & cylinder (⅓ volume, triplicate ratio)',
+    descCs: 'Kužel je třetinou válce na téže základně a výšce; podobné kužele/válce v poměru d³ (XII.10–15)', descEn: 'Cone is one third of cylinder on same base & height; similar cones/cylinders in triplicate ratio (XII.10–15)',
+    builtFrom: ['pyramidVol', 'circleExhaust'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><ellipse cx="10" cy="15.5" rx="6.5" ry="2" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="10" y1="3" x2="3.5" y2="15.5" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="3" x2="16.5" y2="15.5" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('sphereVol', {
+    tier: 3, ref: 'XII.18',
+    nameCs: 'Objem koule (trojnásobný poměr průměru d³)', nameEn: 'Sphere volume (triplicate ratio of diameter d³)',
+    descCs: 'Vepsání mnohostěnu mezi soustředné koule a kubický zákon objemů koulí V₁ : V₂ = d₁³ : d₂³ (XII.16–18)', descEn: 'Polyhedron between concentric spheres & cubic volume law V₁ : V₂ = d₁³ : d₂³ (XII.16–18)',
+    builtFrom: ['pyramidVol', 'circleExhaust'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="10" cy="10" rx="7.5" ry="2.6" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 1.5"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -1100,6 +1128,10 @@
   for (let _x = 24; _x <= 37; _x++) REF_TO_TOOL[`XI.${_x}`] = (_x === 28) ? 'prismVol' : 'parallelepiped';
   REF_TO_TOOL['XI.38'] = 'prismVol'; REF_TO_TOOL['XI.39'] = 'prismVol';
   for (let _d = 1; _d <= 28; _d++) { const _t = _d <= 8 ? 'planePerp' : (_d <= 11 ? 'solidAngle' : 'parallelepiped'); REF_TO_TOOL[`Def.XI.${_d}`] = _t; REF_TO_TOOL[`XI.Def.${_d}`] = _t; }
+  REF_TO_TOOL['XII.1'] = 'circleExhaust'; REF_TO_TOOL['XII.2'] = 'circleExhaust';
+  for (let _x = 3; _x <= 9; _x++) REF_TO_TOOL[`XII.${_x}`] = 'pyramidVol';
+  for (let _x = 10; _x <= 15; _x++) REF_TO_TOOL[`XII.${_x}`] = 'coneCylinder';
+  for (let _x = 16; _x <= 18; _x++) REF_TO_TOOL[`XII.${_x}`] = 'sphereVol';
 
   function inferStepTools(prop, scene, curStep) {
     const found = [];
