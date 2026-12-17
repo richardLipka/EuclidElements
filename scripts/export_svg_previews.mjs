@@ -18,7 +18,7 @@ const AREA_STYLES = {
 
 const r1 = (n) => Math.round(n * 10) / 10;
 
-function renderFinalSvg(scene, maxStep) {
+function renderFinalSvg(scene, maxStep, geomApi) {
   const inFinal = (el) => el.step <= maxStep && (el.untilStep === undefined || maxStep <= el.untilStep);
   const parts = ['<svg viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg">', '<rect width="560" height="440" fill="#FDFBF4"/>'];
 
@@ -60,7 +60,8 @@ function renderFinalSvg(scene, maxStep) {
     parts.push(`<line x1="${r1(s.a.x)}" y1="${r1(s.a.y)}" x2="${r1(s.b.x)}" y2="${r1(s.b.y)}" stroke="${stroke}" stroke-width="${sw}" stroke-linecap="round"${dash}/>`);
   }
 
-  // 4b. Number-line jump arcs, dots & labels (Books VII–IX)
+  // 4b. Number-line jump arcs & dots (Books VII–IX); collect ALL text labels for unified collision-free layout
+  const labelQueue = [];
   for (const arc of (scene.arcs || []).filter(inFinal)) {
     const xm = (arc.x1 + arc.x2) / 2;
     const sign = arc.dir === 'down' ? 1 : -1;
@@ -71,17 +72,26 @@ function renderFinalSvg(scene, maxStep) {
     parts.push(`<path d="M${r1(arc.x1)},${r1(arc.y)} Q${r1(xm)},${r1(cy)} ${r1(arc.x2)},${r1(arc.y)}" fill="none" stroke="${col}" stroke-width="${arc.width || 1.8}" stroke-linecap="round"${dash}/>`);
     if (arc.label) {
       const ly = arc.y + sign * (h * 0.85 + 8);
-      parts.push(`<text x="${r1(xm)}" y="${r1(ly)}" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="700" fill="${col}">${arc.label}</text>`);
+      labelQueue.push({
+        kind: 'arc', x: xm, y: ly, ax: xm, ay: arc.y, dir: arc.dir || 'up',
+        text: arc.label, size: 11, anchor: 'middle', weight: 700, color: col
+      });
     }
   }
   for (const dt of (scene.dots || []).filter(inFinal)) {
     parts.push(`<circle cx="${r1(dt.x)}" cy="${r1(dt.y)}" r="${r1(dt.r || 3.4)}" fill="${dt.color || '#1B4F8C'}" opacity="${dt.opacity || 0.85}"/>`);
   }
   for (const lb of (scene.labels || []).filter(inFinal)) {
-    parts.push(`<text x="${r1(lb.x)}" y="${r1(lb.y)}" text-anchor="${lb.anchor || 'middle'}" font-family="Georgia,serif" font-size="${lb.size || 11}" font-weight="${lb.weight || 500}" fill="${lb.color || '#5A5041'}">${lb.text}</text>`);
+    const isTick = /^\d+$/.test(String(lb.text || '').trim()) && (lb.size || 11) <= 11;
+    labelQueue.push({
+      kind: isTick ? 'tick' : 'label',
+      x: lb.x, y: lb.y, ax: lb.x, ay: lb.y,
+      text: lb.text, size: lb.size || 11, anchor: lb.anchor || 'middle',
+      weight: lb.weight || 500, color: lb.color || '#5A5041'
+    });
   }
 
-  // 5. Points & labels
+  // 5. Points (dots first, labels queued into collision solver)
   for (const p of (scene.points || []).filter(inFinal)) {
     if (!p.labelOnly) {
       const fill = p.draggable ? '#1B4F8C' : '#1B1A17';
@@ -89,8 +99,23 @@ function renderFinalSvg(scene, maxStep) {
     }
     const lbl = p.label || p.key;
     if (lbl) {
-      parts.push(`<text x="${r1(p.x + (p.dx || 0))}" y="${r1(p.y + (p.dy || 0))}" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#1B1A17">${lbl}</text>`);
+      labelQueue.push({
+        kind: 'point',
+        x: p.x + (p.dx || 0), y: p.y + (p.dy || 0),
+        ax: p.x, ay: p.y,
+        text: lbl, size: 15, anchor: 'middle', weight: 700, color: '#1B1A17'
+      });
     }
+  }
+
+  // 6. Resolve text collisions & emit clean non-overlapping labels
+  const resolved = (geomApi && geomApi.layoutLabels) ? geomApi.layoutLabels(labelQueue, { pad: 2.2 }) : labelQueue;
+  for (const lb of resolved) {
+    if (lb.hidden) continue;
+    if (lb.kind === 'point' && Math.hypot(lb.x - lb.ax, lb.y - lb.ay) > 28) {
+      parts.push(`<line x1="${r1(lb.ax)}" y1="${r1(lb.ay)}" x2="${r1(lb.x)}" y2="${r1(lb.y - 4)}" stroke="#B8AA93" stroke-width="0.9" stroke-dasharray="2 2"/>`);
+    }
+    parts.push(`<text x="${r1(lb.x)}" y="${r1(lb.y)}" text-anchor="${lb.anchor || 'middle'}" font-family="Georgia,serif" font-size="${lb.size || 14}" font-weight="${lb.weight || 500}" fill="${lb.color || '#1B1A17'}">${lb.text}</text>`);
   }
 
   parts.push('</svg>');
@@ -123,7 +148,7 @@ function collectAllBooks(outMap) {
       outMap[p.id] = {
         id: p.id,
         title_cs: p.title_cs,
-        svg: renderFinalSvg(scene, maxStep),
+        svg: renderFinalSvg(scene, maxStep, dsl),
       };
     }
   }

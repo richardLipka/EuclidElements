@@ -1330,7 +1330,8 @@
       });
     }
 
-    // Render explicit number-line jump arcs (Books VII–IX)
+    // Render explicit number-line jump arcs (Books VII–IX) & collect ALL labels for collision-free placement
+    const liveLabelQueue = [];
     if (lMarks && scene.arcs && scene.arcs.length) {
       scene.arcs.filter(inStep).forEach(arc => {
         const xm = (arc.x1 + arc.x2) / 2;
@@ -1352,14 +1353,10 @@
         }
         if (arc.label) {
           const ly = arc.y + sign * (h * 0.85 + 8);
-          const tx = svgEl('text', {
-            x: xm.toFixed(1), y: ly.toFixed(1),
-            'text-anchor': 'middle', 'font-family': 'Georgia, serif',
-            'font-size': 11, 'font-weight': 700, fill: arc.color || '#1B4F8C',
-            'pointer-events': 'none'
+          liveLabelQueue.push({
+            kind: 'arc', x: xm, y: ly, ax: xm, ay: arc.y, dir: arc.dir || 'up',
+            text: arc.label, size: 11, anchor: 'middle', weight: 700, color: arc.color || '#1B4F8C'
           });
-          tx.textContent = arc.label;
-          lMarks.appendChild(tx);
         }
       });
     }
@@ -1374,20 +1371,16 @@
       });
     }
 
-    // Render numeric axis tick & diagram labels
-    if (lPts && scene.labels && scene.labels.length) {
+    // Queue numeric axis tick & diagram labels
+    if (scene.labels && scene.labels.length) {
       scene.labels.filter(inStep).forEach(lb => {
-        const tx = svgEl('text', {
-          x: lb.x.toFixed(1), y: lb.y.toFixed(1),
-          'text-anchor': lb.anchor || 'middle',
-          'font-family': 'Georgia, serif',
-          'font-size': lb.size || 11,
-          'font-weight': lb.weight || 500,
-          fill: lb.color || '#5A5041',
-          'pointer-events': 'none'
+        const isTick = /^\d+$/.test(String(lb.text || '').trim()) && (lb.size || 11) <= 11;
+        liveLabelQueue.push({
+          kind: isTick ? 'tick' : 'label',
+          x: lb.x, y: lb.y, ax: lb.x, ay: lb.y,
+          text: lb.text, size: lb.size || 11, anchor: lb.anchor || 'middle',
+          weight: lb.weight || 500, color: lb.color || '#5A5041'
         });
-        tx.textContent = lb.text;
-        lPts.appendChild(tx);
       });
     }
 
@@ -1408,8 +1401,40 @@
       const baseLbl = p.label || p.key || '';
       const lblText = state.labelScript === 'grc' ? latToGrc(baseLbl, prop) : baseLbl;
       if (lblText) {
-        const lbl = svgEl('text', { class: 'g-pt-label', x: p.x + (p.dx || 0), y: p.y + (p.dy || 0), 'text-anchor': 'middle' });
-        lbl.textContent = lblText; lbl.dataset.geom = bindId; lPts.appendChild(lbl);
+        liveLabelQueue.push({
+          kind: 'point', x: p.x + (p.dx || 0), y: p.y + (p.dy || 0),
+          ax: p.x, ay: p.y, text: lblText, size: 15, anchor: 'middle', bindId
+        });
+      }
+    });
+
+    const placedLive = (GEOM && GEOM.layoutLabels) ? GEOM.layoutLabels(liveLabelQueue, { pad: 2.2 }) : liveLabelQueue;
+    placedLive.forEach(lb => {
+      if (lb.hidden) return;
+      if (lb.kind === 'point') {
+        if (lMarks && Math.hypot(lb.x - lb.ax, lb.y - lb.ay) > 28) {
+          lMarks.appendChild(svgEl('line', {
+            x1: lb.ax.toFixed(1), y1: lb.ay.toFixed(1), x2: lb.x.toFixed(1), y2: (lb.y - 4).toFixed(1),
+            stroke: '#B8AA93', 'stroke-width': 0.9, 'stroke-dasharray': '2 2', 'pointer-events': 'none'
+          }));
+        }
+        const lbl = svgEl('text', { class: 'g-pt-label', x: lb.x.toFixed(1), y: lb.y.toFixed(1), 'text-anchor': 'middle' });
+        lbl.textContent = lb.text;
+        if (lb.bindId) lbl.dataset.geom = lb.bindId;
+        lPts.appendChild(lbl);
+      } else {
+        const targetLayer = lb.kind === 'arc' && lMarks ? lMarks : lPts;
+        const tx = svgEl('text', {
+          x: lb.x.toFixed(1), y: lb.y.toFixed(1),
+          'text-anchor': lb.anchor || 'middle',
+          'font-family': 'Georgia, serif',
+          'font-size': lb.size || 11,
+          'font-weight': lb.weight || 500,
+          fill: lb.color || '#5A5041',
+          'pointer-events': 'none'
+        });
+        tx.textContent = lb.text;
+        targetLayer.appendChild(tx);
       }
     });
 

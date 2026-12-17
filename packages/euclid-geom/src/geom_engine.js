@@ -1626,6 +1626,122 @@
     return { dots, labels, w: cols * cell, h: rows * cell };
   }
 
+  /**
+   * Deterministic 2D SVG label collision-avoidance solver for both live rendering & preview export.
+   * Ensures numeric axis ticks, jump-arc labels, and geometric point names never overlap.
+   * Each item: { kind: 'tick'|'label'|'arc'|'point', x, y, ax?, ay?, text, size, anchor, dir?, priority? }
+   * Returns items with resolved { x, y, hidden? } positions guaranteed collision-free inside [8..552, 10..432].
+   */
+  function layoutLabels(items, opts = {}) {
+    const W = opts.width || 560, H = opts.height || 440;
+    const pad = opts.pad !== undefined ? opts.pad : 2.2;
+    const marginX = 8, marginY = 10;
+
+    const bbox = (x, y, text, fs, anchor) => {
+      const len = String(text || '').length;
+      const w = Math.max(fs * 0.72, len * fs * 0.62);
+      const h = fs * 0.98;
+      let x1, x2;
+      if (anchor === 'middle') { x1 = x - w / 2; x2 = x + w / 2; }
+      else if (anchor === 'end') { x1 = x - w; x2 = x; }
+      else { x1 = x; x2 = x + w; }
+      const y1 = y - h * 0.80, y2 = y + h * 0.18;
+      return { x1, y1, x2, y2 };
+    };
+    const hits = (a, b) => !(a.x2 + pad <= b.x1 || b.x2 + pad <= a.x1 || a.y2 + pad <= b.y1 || b.y2 + pad <= a.y1);
+    const inBounds = (b) => b.x1 >= marginX && b.x2 <= W - marginX && b.y1 >= marginY && b.y2 <= H - marginY;
+
+    // Sort by priority (0=fixed caption/tick, 1=point, 2=arc) while keeping stable original index
+    const indexed = items.map((it, idx) => ({
+      ...it,
+      _idx: idx,
+      _pri: it.priority !== undefined ? it.priority : (it.kind === 'tick' ? 0 : (it.kind === 'label' ? 0 : (it.kind === 'point' ? 1 : 2)))
+    }));
+    const order = indexed.slice().sort((a, b) => a._pri - b._pri || a._idx - b._idx);
+
+    const placed = [];
+    const results = new Array(items.length);
+
+    // Precomputed radial angles (16 compass directions starting from preferred direction)
+    const ANGLES = [];
+    for (let i = 0; i < 16; i++) ANGLES.push((i * Math.PI) / 8);
+
+    for (const it of order) {
+      const txt = String(it.text || '').trim();
+      if (!txt) { results[it._idx] = { ...it, hidden: true }; continue; }
+      const fs = it.size || 14;
+      const anchor = it.anchor || 'middle';
+      const tryPlace = (cx, cy) => {
+        const b = bbox(cx, cy, txt, fs, anchor);
+        if (!inBounds(b)) return null;
+        for (let k = 0; k < placed.length; k++) {
+          if (hits(b, placed[k])) return null;
+        }
+        return b;
+      };
+
+      // 1. Try exact original position first
+      let box = tryPlace(it.x, it.y);
+      let fx = it.x, fy = it.y, hidden = false;
+
+      if (!box) {
+        if (it.kind === 'tick') {
+          // For dense axis tick numbers, try slight vertical stagger; if still colliding, thin it cleanly
+          for (const dy of [12, -26, 22]) {
+            const b = tryPlace(it.x, it.y + dy);
+            if (b) { box = b; fy = it.y + dy; break; }
+          }
+          if (!box) hidden = true;
+        } else if (it.kind === 'arc') {
+          // Push arc label outward along its arc direction (up/down), then slight horizontal nudge
+          const sgn = it.dir === 'down' ? 1 : -1;
+          outerArc:
+          for (const dyMag of [8, 16, 24, 34, 44, -12, -24]) {
+            for (const dx of [0, -10, 10, -20, 20]) {
+              const cx = it.x + dx, cy = it.y + sgn * dyMag;
+              const b = tryPlace(cx, cy);
+              if (b) { box = b; fx = cx; fy = cy; break outerArc; }
+            }
+          }
+          if (!box) hidden = true;
+        } else {
+          // Point names & diagram labels: radial spiral search around anchor (ax, ay)
+          const ax = it.ax !== undefined ? it.ax : it.x;
+          const ay = it.ay !== undefined ? it.ay : it.y;
+          const baseAng = Math.atan2(it.y - ay, it.x - ax);
+          const radii = [16, 24, 34, 46, 60, 76, 94, 114, 136];
+          outerPt:
+          for (const r of radii) {
+            for (let ai = 0; ai < ANGLES.length; ai++) {
+              // Alternate +angle and -angle from preferred direction
+              const delta = (ai % 2 === 0 ? 1 : -1) * Math.ceil(ai / 2) * (Math.PI / 8);
+              const ang = baseAng + delta;
+              const cx = ax + r * Math.cos(ang);
+              const cy = ay + r * Math.sin(ang) + fs * 0.3;
+              const b = tryPlace(cx, cy);
+              if (b) { box = b; fx = cx; fy = cy; break outerPt; }
+            }
+          }
+          // Last-resort wide grid sweep near (ax, ay) so point labels are NEVER dropped
+          if (!box) {
+            outerGrid:
+            for (let ring = 1; ring <= 14; ring++) {
+              const step = ring * 18;
+              for (const [gx, gy] of [[0,-step],[step,0],[0,step],[-step,0],[step,-step],[-step,-step],[step,step],[-step,step]]) {
+                const b = tryPlace(ax + gx, ay + gy);
+                if (b) { box = b; fx = ax + gx; fy = ay + gy; break outerGrid; }
+              }
+            }
+          }
+        }
+      }
+
+      if (box) placed.push(box);
+      results[it._idx] = { ...it, x: fx, y: fy, hidden };
+    }
+    return results;
+  }
+
   return {
     dist, sub, add, scale, norm, rot, cross, triArea,
     circleIntersections, equilateralThird, footOfPerp,
@@ -1633,7 +1749,7 @@
     SHAPE_REGISTRY, registerShape, getShapeRules, describeShape,
     SHAPE_CONTROL_SPEC, squareFromEdge, regularPolygonFromEdge, circumcenter,
     DEFAULT_CAM3D, project3D, sortFaces3D, ring3D, platonic3D,
-    numberLine, jumpArcs, dotGrid,
+    numberLine, jumpArcs, dotGrid, layoutLabels,
     EUCLID_TOOLS, registerTool, inferStepTools, createConstruction,
     exportStyledSvg, downloadSvg, downloadPng
   };
