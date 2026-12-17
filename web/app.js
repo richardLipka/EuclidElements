@@ -13,7 +13,7 @@
     cs: {
       appTitle: 'Eukleidovy Základy',
       book0Label: '0 · Úvod, definice a postuláty',
-      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Kniha ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Úvod & Zdroje' },
         { id: 'posts1', label: 'Postuláty (I.1–5)' },
@@ -99,6 +99,13 @@
           { id: 'means', label: 'VIII.6–10 · Dělitelnost & vkládání průměrů', min: 6, max: 10 },
           { id: 'sqcb', label: 'VIII.11–17 · Čtvercová & krychlová čísla', min: 11, max: 17 },
           { id: 'sim', label: 'VIII.18–27 · Podobná rovinná & tělesová čísla', min: 18, max: 27 }
+        ],
+        9: [
+          { id: 'all', label: 'Všechny (IX.1–36)', min: 1, max: 36 },
+          { id: 'pow', label: 'IX.1–13 · Součiny, krychle & mocniny v posloupnosti', min: 1, max: 13 },
+          { id: 'primes', label: 'IX.14–20 · Jednoznačnost rozkladu & nekonečnost prvočísel', min: 14, max: 20 },
+          { id: 'parity', label: 'IX.21–34 · Aritmetika sudých a lichých čísel', min: 21, max: 34 },
+          { id: 'perf', label: 'IX.35–36 · Geometrická řada & dokonalá čísla', min: 35, max: 36 }
         ]
       },
       dragHint: 'Modré body lze táhnout myší',
@@ -128,7 +135,7 @@
       popupJumpBook: (bk) => `Kliknutím přepnete na Knihu ${bk} →`,
       popupJumpFound: 'Kliknutím otevřete v Úvodu & Postulátech →',
       dagTitle: 'Graf závislostí vět a axiomů (DAG)',
-      dagAll: 'Vše (I–VIII)',
+      dagAll: 'Vše (I–IX)',
       dagB1: 'Kniha I',
       dagB2: 'Kniha II',
       dagB3: 'Kniha III',
@@ -137,6 +144,7 @@
       dagB6: 'Kniha VI',
       dagB7: 'Kniha VII',
       dagB8: 'Kniha VIII',
+      dagB9: 'Kniha IX',
       dagAnc: (id) => `Předci ${id}`,
       dagLayoutLabel: 'Rozložení:',
       dagReheat: '⟳ Zatřást',
@@ -145,7 +153,7 @@
         { id: 'circular', label: 'Po kruhu', desc: 'Kruhový chord-diagram podle knih — zvýrazní meziknižní svazky' },
         { id: 'force', label: 'Pružiny & tlumení', desc: 'Dynamická fyzikální simulace — uzly lze táhnout myší!' },
         { id: 'radial', label: 'Soustředné prstence', desc: 'Axiomy uprostřed, každá deduktivní vrstva na větším poloměru' },
-        { id: 'books', label: 'Pásy po knihách', desc: 'Vodorovné pásy (Základy, Knihy I–VIII) pro meziknižní závislosti' },
+        { id: 'books', label: 'Pásy po knihách', desc: 'Vodorovné pásy (Základy, Knihy I–IX) pro meziknižní závislosti' },
         { id: 'topdown', label: 'Pyramida (↓)', desc: 'Hierarchický DAG shora dolů s barycentrickým omezením křížení' }
       ],
       dagClose: 'Zavřít ✕',
@@ -176,7 +184,7 @@
     en: {
       appTitle: "Euclid's Elements",
       book0Label: '0 · Introduction, Definitions & Postulates',
-      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
+      bookLabel: (n) => `Book ${['', 'I (I–XLVIII)', 'II (I–XIV)', 'III (I–XXXVII)', 'IV (I–XVI)', 'V (I–XXV)', 'VI (I–XXXIII)', 'VII (I–XXXIX)', 'VIII (I–XXVII)', 'IX (I–XXXVI)', 'X', 'XI', 'XII', 'XIII'][n] || n}`,
       introChapters: [
         { id: 'intro', label: 'Introduction & Sources' },
         { id: 'posts1', label: 'Postulates (I.1–5)' },
@@ -262,6 +270,13 @@
           { id: 'means', label: 'VIII.6–10 · Divisibility & Mean Insertion', min: 6, max: 10 },
           { id: 'sqcb', label: 'VIII.11–17 · Square & Cube Numbers', min: 11, max: 17 },
           { id: 'sim', label: 'VIII.18–27 · Similar Plane & Solid Numbers', min: 18, max: 27 }
+        ],
+        9: [
+          { id: 'all', label: 'All (IX.1–36)', min: 1, max: 36 },
+          { id: 'pow', label: 'IX.1–13 · Products, Cubes & Powers in Progression', min: 1, max: 13 },
+          { id: 'primes', label: 'IX.14–20 · Unique Factorization & Infinitude of Primes', min: 14, max: 20 },
+          { id: 'parity', label: 'IX.21–34 · Even & Odd Parity Arithmetic', min: 21, max: 34 },
+          { id: 'perf', label: 'IX.35–36 · Geometric Series & Perfect Numbers', min: 35, max: 36 }
         ]
       },
       dragHint: 'Blue points are draggable',
@@ -291,7 +306,7 @@
       popupJumpBook: (bk) => `Click to open Book ${bk} →`,
       popupJumpFound: 'Click to open in Introduction & Postulates →',
       dagTitle: 'Theorem & Axiom Dependency Graph (DAG)',
-      dagAll: 'All (I–VIII)',
+      dagAll: 'All (I–IX)',
       dagB1: 'Book I',
       dagB2: 'Book II',
       dagB3: 'Book III',
@@ -300,6 +315,7 @@
       dagB6: 'Book VI',
       dagB7: 'Book VII',
       dagB8: 'Book VIII',
+      dagB9: 'Book IX',
       dagAnc: (id) => `Ancestors of ${id}`,
       dagLayoutLabel: 'Layout:',
       dagReheat: '⟳ Reheat',
@@ -308,7 +324,7 @@
         { id: 'circular', label: 'Circular', desc: 'Chord layout grouped by book — highlights cross-book bundles' },
         { id: 'force', label: 'Springs & Damping', desc: 'Live force-directed physics — drag any node with the mouse!' },
         { id: 'radial', label: 'Concentric Rings', desc: 'Axioms at center, deeper deductive layers on outer rings' },
-        { id: 'books', label: 'Book Swimlanes', desc: 'Horizontal lanes (Foundations, Books I–VIII) for book structure' },
+        { id: 'books', label: 'Book Swimlanes', desc: 'Horizontal lanes (Foundations, Books I–IX) for book structure' },
         { id: 'topdown', label: 'Top-Down Pyramid (↓)', desc: 'Vertical DAG with barycentric ordering to reduce edge crossings' }
       ],
       dagClose: 'Close ✕',
@@ -2089,7 +2105,7 @@
 
     const filters = document.getElementById('dag-filters');
     filters.innerHTML = '';
-    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['b3', T().dagB3], ['b4', T().dagB4], ['b5', T().dagB5], ['b6', T().dagB6], ['b7', T().dagB7], ['b8', T().dagB8], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
+    [['all', T().dagAll], ['b1', T().dagB1], ['b2', T().dagB2], ['b3', T().dagB3], ['b4', T().dagB4], ['b5', T().dagB5], ['b6', T().dagB6], ['b7', T().dagB7], ['b8', T().dagB8], ['b9', T().dagB9], ['ancestors', T().dagAnc(curId)]].forEach(([fid, lbl]) => {
       const b = document.createElement('button');
       b.className = 'btn' + (state.dagFilter === fid ? ' active' : '');
       b.textContent = lbl;
@@ -2150,7 +2166,7 @@
       const keep = new Set(nodes.filter(n => n.book === 1).map(n => n.id));
       nodes = nodes.filter(n => keep.has(n.id));
       edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
-    } else if (state.dagFilter === 'b2' || state.dagFilter === 'b3' || state.dagFilter === 'b4' || state.dagFilter === 'b5' || state.dagFilter === 'b6' || state.dagFilter === 'b7' || state.dagFilter === 'b8') {
+    } else if (state.dagFilter === 'b2' || state.dagFilter === 'b3' || state.dagFilter === 'b4' || state.dagFilter === 'b5' || state.dagFilter === 'b6' || state.dagFilter === 'b7' || state.dagFilter === 'b8' || state.dagFilter === 'b9') {
       const targetBk = Number(state.dagFilter.slice(1));
       const keep = new Set(nodes.filter(n => n.book === targetBk).map(n => n.id));
       edges.forEach(e => { if (keep.has(e.to)) keep.add(e.from); });

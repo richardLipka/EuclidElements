@@ -903,6 +903,41 @@
     builtFrom: ['squareCube', 'ratioN'],
     icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="10" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="10" y="6" width="8" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
   });
+  registerTool('uniqueFactor', {
+    tier: 3, ref: 'IX.14',
+    nameCs: 'Jednoznačnost prvočíselného rozkladu', nameEn: 'Unique prime factorization',
+    descCs: 'Základní věta aritmetiky: nejmenší násobek prvočísel nemá žádného jiného prvočíselného dělitele (IX.13–14)', descEn: 'Fundamental theorem of arithmetic: least multiple of primes has no other prime divisor (IX.13–14)',
+    builtFrom: ['primeDef', 'euclidLemma'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="4" r="2.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="5" cy="15" r="2.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="15" cy="15" r="2.2" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="9" y1="6" x2="6" y2="13" stroke="currentColor" stroke-width="1.4"/><line x1="11" y1="6" x2="14" y2="13" stroke="currentColor" stroke-width="1.4"/></svg>'
+  });
+  registerTool('infPrimes', {
+    tier: 3, ref: 'IX.20',
+    nameCs: 'Nekonečnost prvočísel', nameEn: 'Infinitude of primes',
+    descCs: 'Eukleidova konstrukce nového prvočísla z nsn(p₁,…,pₖ) + 1 (IX.20)', descEn: 'Euclid construction of a new prime from lcm(p₁,…,pₖ) + 1 (IX.20)',
+    builtFrom: ['primeDef', 'lcmAlg'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><path d="M5,10 C5,7 8,7 10,10 C12,13 15,13 15,10 C15,7 12,7 10,10 C8,13 5,13 5,10 Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+  });
+  registerTool('parityArith', {
+    tier: 2, ref: 'IX.21',
+    nameCs: 'Aritmetika parity (sudá / lichá)', nameEn: 'Parity arithmetic (even / odd)',
+    descCs: 'Součet, rozdíl, součin a klasifikace sudých, lichých, sudosudých a sudolichých čísel (IX.21–34)', descEn: 'Sum, difference, product and classification of even, odd, even-times even/odd numbers (IX.21–34)',
+    builtFrom: ['divides'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><rect x="2" y="5" width="7" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="5" width="7" height="10" fill="currentColor" opacity="0.25" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
+  registerTool('geomSeries', {
+    tier: 3, ref: 'IX.35',
+    nameCs: 'Součet geometrické řady', nameEn: 'Geometric series sum',
+    descCs: 'Úměra (a₂ − a₁) : a₁ = (aₙ − a₁) : (a₁ + … + aₙ₋₁) pro součet geometrické posloupnosti (IX.35)', descEn: 'Proportion (a₂ − a₁) : a₁ = (aₙ − a₁) : (a₁ + … + aₙ₋₁) for geometric series sum (IX.35)',
+    builtFrom: ['geomProg', 'separando'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><line x1="2" y1="16" x2="18" y2="16" stroke="currentColor" stroke-width="1.4"/><rect x="3" y="13" width="3" height="3" fill="currentColor"/><rect x="8" y="10" width="3" height="6" fill="currentColor"/><rect x="13" y="4" width="4" height="12" fill="currentColor"/></svg>'
+  });
+  registerTool('perfectNum', {
+    tier: 3, ref: 'IX.36',
+    nameCs: 'Dokonalé číslo 2ⁿ⁻¹(2ⁿ − 1)', nameEn: 'Perfect number 2ⁿ⁻¹(2ⁿ − 1)',
+    descCs: 'Eukleidova věta: pro Mersennovo prvočíslo 2ⁿ − 1 je 2ⁿ⁻¹(2ⁿ − 1) rovno součtu svých vlastních dělitelů (IX.36)', descEn: 'Euclid theorem: when 2ⁿ − 1 is prime, 2ⁿ⁻¹(2ⁿ − 1) equals the sum of its proper divisors (IX.36)',
+    builtFrom: ['geomSeries', 'uniqueFactor', 'primeDef'],
+    icon: '<svg viewBox="0 0 20 20" width="16" height="16"><polygon points="10,2 12.4,7.5 18,8 13.8,12 15,17.5 10,14.5 5,17.5 6.2,12 2,8 7.6,7.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  });
 
   // Reference-ID -> tool mapping for automatic step-tool inference across all propositions
   const REF_TO_TOOL = {
@@ -951,7 +986,16 @@
     'VIII.13': 'geomProg', 'VIII.14': 'squareCube', 'VIII.15': 'squareCube', 'VIII.16': 'squareCube',
     'VIII.17': 'squareCube', 'VIII.18': 'simNum', 'VIII.19': 'simNum', 'VIII.20': 'simNum',
     'VIII.21': 'simNum', 'VIII.22': 'squareCube', 'VIII.23': 'squareCube', 'VIII.24': 'squareCube',
-    'VIII.25': 'squareCube', 'VIII.26': 'simNum', 'VIII.27': 'simNum'
+    'VIII.25': 'squareCube', 'VIII.26': 'simNum', 'VIII.27': 'simNum',
+    'IX.1': 'simNum', 'IX.2': 'simNum', 'IX.3': 'squareCube', 'IX.4': 'squareCube',
+    'IX.5': 'squareCube', 'IX.6': 'squareCube', 'IX.7': 'simNum', 'IX.8': 'geomProg',
+    'IX.9': 'geomProg', 'IX.10': 'geomProg', 'IX.11': 'geomProg', 'IX.12': 'primeDef',
+    'IX.13': 'uniqueFactor', 'IX.14': 'uniqueFactor', 'IX.15': 'coprime', 'IX.16': 'coprime',
+    'IX.17': 'coprime', 'IX.18': 'ratioN', 'IX.19': 'ratioN', 'IX.20': 'infPrimes',
+    'IX.21': 'parityArith', 'IX.22': 'parityArith', 'IX.23': 'parityArith', 'IX.24': 'parityArith',
+    'IX.25': 'parityArith', 'IX.26': 'parityArith', 'IX.27': 'parityArith', 'IX.28': 'parityArith',
+    'IX.29': 'parityArith', 'IX.30': 'parityArith', 'IX.31': 'parityArith', 'IX.32': 'parityArith',
+    'IX.33': 'parityArith', 'IX.34': 'parityArith', 'IX.35': 'geomSeries', 'IX.36': 'perfectNum'
   };
 
   function inferStepTools(prop, scene, curStep) {
@@ -970,7 +1014,7 @@
     // 2. Parse cited constructive/deductive propositions in current segment (op_label, claim, en, cs_mod)
     if (seg) {
       const text = [seg.op_label || '', seg.claim || '', seg.en || '', seg.cs_mod || ''].join(' ');
-      const refRe = /\b((?:VIII|VII|VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VII|VI|V)\.?\s*\d{1,2}|(?:VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
+      const refRe = /\b((?:IX|VIII|VII|VI|V|IV|III|II|I)\.\s*\d{1,2}|Def\.?\s*(?:VII|VI|V)\.?\s*\d{1,2}|(?:VII|VI|V)\.?\s*Def\.?\s*\d{1,2}|Post\.?\s*[123])\b/g;
       let m;
       while ((m = refRe.exec(text)) !== null) {
         const key = m[1].replace(/\s+/g, '');
