@@ -788,7 +788,10 @@
           "VII.18",
           "VII.20",
           "VII.34",
-          "VII.35"
+          "VII.35",
+          "Def.VII.20",
+          "I.Def.20",
+          "VII.13"
         ],
         "hidden_or_axiomatic": [
           "Řetězení poměrů přes nejmenší společný násobek"
@@ -1127,7 +1130,8 @@
           "Def.VII.16",
           "VII.17",
           "VII.18",
-          "VIII.4"
+          "VIII.4",
+          "VII.14"
         ],
         "hidden_or_axiomatic": [
           "Skládání poměrů přes řetězec K : L : M"
@@ -1380,7 +1384,9 @@
         "explicit": [
           "VII.14",
           "VII.20",
-          "VIII.3"
+          "VIII.3",
+          "Def.VII.20",
+          "VII.33"
         ],
         "hidden_or_axiomatic": [
           "Dělitelnost se přenáší na zkrácenou posloupnost s nesoudělnými krajními členy"
@@ -1701,7 +1707,10 @@
           "VII.14",
           "VII.20",
           "VII.33",
-          "VIII.3"
+          "VIII.3",
+          "Def.VII.20",
+          "VII.21",
+          "VII.17"
         ],
         "hidden_or_axiomatic": [
           "Zkrácení na nejmenší posloupnost G, H, K, L a její násobení podílem E/G"
@@ -1976,7 +1985,8 @@
         "explicit": [
           "VII.20",
           "VIII.1",
-          "VIII.2"
+          "VIII.2",
+          "Def.VII.20"
         ],
         "hidden_or_axiomatic": [
           "Jednoznačnost nejmenší geometrické posloupnosti (A = E³, B = F³ ⇒ 1, E, E², E³)"
@@ -2226,7 +2236,8 @@
         "explicit": [
           "VII.17",
           "VII.18",
-          "VII.19"
+          "VII.19",
+          "Def.VII.20"
         ],
         "hidden_or_axiomatic": [
           "Smíšené součiny mocnin (D²F, DF²) tvoří geometrickou posloupnost"
@@ -3077,7 +3088,8 @@
       "dependencies": {
         "explicit": [
           "VIII.7",
-          "VIII.11"
+          "VIII.11",
+          "Def.VII.20"
         ],
         "hidden_or_axiomatic": [
           "Geometrická posloupnost A = C², E = C·D, B = D²"
@@ -3237,7 +3249,9 @@
       "dependencies": {
         "explicit": [
           "VIII.7",
-          "VIII.12"
+          "VIII.12",
+          "Def.VII.20",
+          "VIII.11"
         ],
         "hidden_or_axiomatic": [
           "Geometrická posloupnost A = C³, H = C²D, K = CD², B = D³"
@@ -3931,7 +3945,8 @@
           "Def.VII.21",
           "VII.13",
           "VII.17",
-          "VII.18"
+          "VII.18",
+          "VIII.18"
         ],
         "hidden_or_axiomatic": [
           "Dvě střední úměrná jsou M = F·D·E a N = F·G·E"
@@ -4212,7 +4227,10 @@
           "Def.VII.21",
           "VII.20",
           "VII.33",
-          "VIII.2"
+          "VIII.2",
+          "VII.19",
+          "VII.17",
+          "VII.13"
         ],
         "hidden_or_axiomatic": [
           "Rozklad A = F·D·D = (F·D)·D a B = F·E·E = (F·E)·E"
@@ -4466,7 +4484,11 @@
           "VII.20",
           "VII.33",
           "VIII.2",
-          "VIII.20"
+          "VIII.20",
+          "VIII.3",
+          "VII.14",
+          "VII.17",
+          "VII.18"
         ],
         "hidden_or_axiomatic": [
           "Rozklad na součin tří úměrných stran"
@@ -5030,7 +5052,8 @@
         "explicit": [
           "VIII.8",
           "VIII.11",
-          "VIII.22"
+          "VIII.22",
+          "VIII.18"
         ],
         "hidden_or_axiomatic": [
           "Přenos střední úměrné z C : D na A : B (VIII.8)"
@@ -5210,7 +5233,8 @@
         "explicit": [
           "VIII.8",
           "VIII.12",
-          "VIII.23"
+          "VIII.23",
+          "VIII.19"
         ],
         "hidden_or_axiomatic": [
           "Přenos dvou středních úměrných z C : D na A : B (VIII.8)"

@@ -361,14 +361,22 @@
   };
 
   const FOUNDATION_MAP = {};
+  const FOUNDATION_ALIAS = {};
+  const BOOK_INT_TO_ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII'];
   for (const bk of Object.values(BUNDLE.books)) {
     const f = bk.foundations || {};
-    for (const grp of ['definitions', 'postulates', 'common_notions']) {
+    const bkRom = BOOK_INT_TO_ROM[bk.book] || String(bk.book);
+    for (const [grp, prefix] of [['definitions', 'Def'], ['postulates', 'Post'], ['common_notions', 'C.N']]) {
       for (const item of (f[grp] || [])) {
         FOUNDATION_MAP[item.id] = { ...item, group: grp, book: bk.book };
+        FOUNDATION_ALIAS[item.id] = item.id;
+        FOUNDATION_ALIAS[`${bkRom}.${prefix}.${item.number}`] = item.id;
+        FOUNDATION_ALIAS[`${prefix}.${bkRom}.${item.number}`] = item.id;
+        if (bkRom === 'I') FOUNDATION_ALIAS[`${prefix}.${item.number}`] = item.id;
       }
     }
   }
+  const canonFoundId = (fid) => FOUNDATION_ALIAS[fid] || (FOUNDATION_MAP[fid] ? fid : null);
 
   const state = {
     uiLang: 'cs',
@@ -510,23 +518,61 @@
 
   function linkifyRefs(htmlStr) {
     if (!htmlStr) return '';
-    let out = htmlStr.replace(new RegExp(`\\b(?:(${BOOK_ROM_RE})\\.\\s*)?(Post|C\\.\\s*N|Def)\\.?\\s*(\\d{1,2})\\b`, 'gi'), (match, bk, kindRaw, numStr) => {
-      const book = (bk || 'I').toUpperCase();
+    const savedLinks = [];
+    const save = (aHtml) => { const i = savedLinks.length; savedLinks.push(aHtml); return `@@LNK${i}@@`; };
+
+    // 1. Foundations: I.Post.1, Post. 5, C.N. 2, I.Def.15, Def.VII.11, VII.Def.20, VII. vým. 8
+    const foundRe = new RegExp(`\\b(?:(${BOOK_ROM_RE})\\.\\s*)?(Post|C\\.\\s*N|Def|vým)\\.?\\s*(?:(${BOOK_ROM_RE})\\.\\s*)?(\\d{1,2})\\b`, 'gi');
+    let out = htmlStr.replace(foundRe, (match, bk1, kindRaw, bk2, numStr) => {
       const kLow = kindRaw.replace(/\s+/g, '').toLowerCase();
-      const prefix = kLow.startsWith('post') ? 'Post' : (kLow.startsWith('def') ? 'Def' : 'C.N');
-      const fid = `${book}.${prefix}.${parseInt(numStr, 10)}`;
-      if (!FOUNDATION_MAP[fid]) return match;
-      return `<a class="prop-ref-link foundation-ref" href="#${fid}" data-found-jump="${fid}">${match}</a>`;
+      const prefix = kLow.startsWith('post') ? 'Post' : (kLow.startsWith('c.') ? 'C.N' : 'Def');
+      const num = parseInt(numStr, 10);
+      const explicitBk = (bk1 || bk2 || '').toUpperCase();
+      let fid = null;
+      if (explicitBk) {
+        fid = canonFoundId(`${explicitBk}.${prefix}.${num}`) || canonFoundId(`${prefix}.${explicitBk}.${num}`);
+      } else {
+        if (prefix === 'Def' && state.bookNum >= 2) {
+          const curRom = BOOK_INT_TO_ROM[state.bookNum];
+          fid = canonFoundId(`${curRom}.Def.${num}`) || canonFoundId(`Def.${curRom}.${num}`);
+        }
+        if (!fid) fid = canonFoundId(`I.${prefix}.${num}`) || canonFoundId(`${prefix}.I.${num}`);
+      }
+      if (!fid) return match;
+      return save(`<a class="prop-ref-link foundation-ref" href="#${fid}" data-found-jump="${fid}">${match}</a>`);
     });
-    out = out.replace(new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,2}|[IVXL]{1,6})\\.?(?!\\s*(?:Post|Def|C\\.\\s*N))`, 'g'), (match, bk, numRaw) => {
+
+    // 2. Proposition ranges (e.g. VII.20–21, IX.21–34)
+    const propRangeRe = new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,2})\\s*([–-])\\s*(\\d{1,2})\\b(?!\\s*(?:Post|Def|C\\.\\s*N|vým))`, 'g');
+    out = out.replace(propRangeRe, (match, bk, n1Str, dash, n2Str) => {
+      const bkNum = romanToInt(bk);
+      const bkObj = BUNDLE.books[String(bkNum)];
+      if (!bkObj) return match;
+      const id1 = `${bk}.${parseInt(n1Str, 10)}`;
+      const id2 = `${bk}.${parseInt(n2Str, 10)}`;
+      const has1 = bkObj.propositions.some(p => p.id === id1);
+      const has2 = bkObj.propositions.some(p => p.id === id2);
+      if (!has1 && !has2) return match;
+      const cls = bkNum === state.bookNum ? 'prop-ref-link' : 'prop-ref-link external-book';
+      const p1 = has1 ? `<a class="${cls}" href="#${id1}" data-prop-jump="${id1}">${bk}.${n1Str}</a>` : `${bk}.${n1Str}`;
+      const p2 = has2 ? `<a class="${cls}" href="#${id2}" data-prop-jump="${id2}">${n2Str}</a>` : n2Str;
+      return save(`${p1}${dash}${p2}`);
+    });
+
+    // 3. Single propositions: I.46, VII. 14, IX. xii., VII. XXIX.
+    const propRe = new RegExp(`\\b(${BOOK_ROM_RE})\\.\\s*(\\d{1,2}|[IVXL]{1,6}|[ivxl]{2,6})\\.?(?!\\s*(?:Post|Def|C\\.\\s*N|vým))`, 'g');
+    out = out.replace(propRe, (match, bk, numRaw) => {
       const num = /^\d+$/.test(numRaw) ? parseInt(numRaw, 10) : romanToInt(numRaw.toUpperCase());
+      if (!num || num < 1) return match;
       const bkNum = romanToInt(bk);
       const targetId = `${bk}.${num}`;
       const bkObj = BUNDLE.books[String(bkNum)];
       if (!bkObj || !bkObj.propositions.some(p => p.id === targetId)) return match;
       const cls = bkNum === state.bookNum ? 'prop-ref-link' : 'prop-ref-link external-book';
-      return `<a class="${cls}" href="#${targetId}" data-prop-jump="${targetId}">${match}</a>`;
+      return save(`<a class="${cls}" href="#${targetId}" data-prop-jump="${targetId}">${match}</a>`);
     });
+
+    if (savedLinks.length) out = out.replace(/@@LNK(\d+)@@/g, (_, i) => savedLinks[Number(i)]);
     return out;
   }
 
@@ -676,7 +722,7 @@
       work = work.replace(/\bQ\.\s*E\.\s*[DF]\.?/g, (m) => {
         const idx = litPlaceholders.length; litPlaceholders.push(m); return `@@LIT${idx}@@`;
       });
-      work = work.replace(new RegExp(`\\b(?:(?:${BOOK_ROM_RE})\\.\\s*)?(?:Post|C\\.\\s*N|Def)\\.?\\s*(?:(?:${BOOK_ROM_RE})\\.\\s*)?\\d{1,2}\\b|\\b(?:${BOOK_ROM_RE})\\.\\s*(?:\\d{1,2}|[IVXL]{1,6})\\.?`, 'gi'), (m) => {
+      work = work.replace(new RegExp(`\\b(?:(?:${BOOK_ROM_RE})\\.\\s*)?(?:Post|C\\.\\s*N|Def|vým)\\.?\\s*(?:(?:${BOOK_ROM_RE})\\.\\s*)?\\d{1,2}\\b|\\b(?:${BOOK_ROM_RE})\\.\\s*(?:\\d{1,2}(?:\\s*[–-]\\s*\\d{1,2})?|[IVXL]{1,6}|[ivxl]{2,6})\\.?`, 'gi'), (m) => {
         const idx = refPlaceholders.length; refPlaceholders.push(m); return `@@REF${idx}@@`;
       });
     }
@@ -749,8 +795,10 @@
   }
 
   function jumpToFoundation(fid) {
-    const item = FOUNDATION_MAP[fid];
+    const resolved = canonFoundId(fid);
+    const item = resolved ? FOUNDATION_MAP[resolved] : null;
     if (!item) return;
+    fid = resolved;
     stopPlayback();
     state.searchMode = false;
     state.bookNum = 0;
@@ -1495,8 +1543,8 @@
     let html = `
       <div class="prop-header">
         <span class="prop-badge">${prop.id} · ${kindLabel}</span>
-        <h2 class="prop-title">${propRoman}. ${mainTitle}</h2>
-        <p class="prop-subtitle">${subTitle}</p>
+        <h2 class="prop-title">${propRoman}. ${linkifyRefs(mainTitle)}</h2>
+        <p class="prop-subtitle">${linkifyRefs(subTitle)}</p>
       </div>
     `;
 
@@ -1527,7 +1575,7 @@
       const fnSup = stepFns.map(fn => `<a class="fn-ref" data-fn="${fn.num}" title="${fn.source}">${fn.num}</a>`).join('');
       const subCls = grpId ? ' is-substep' : '';
       html += `<div class="segment-card${subCls} ${isActive ? 'active-step' : ''}" data-step="${seg.step}" data-seg-idx="${idx}">`;
-      html += `<div class="segment-meta"><span>${seg.op_label || T().parts[seg.part] || seg.part}${fnSup}</span><span class="step-pill">${T().stepFull(seg.step, maxStep(prop))}</span></div>`;
+      html += `<div class="segment-meta"><span>${linkifyRefs(seg.op_label || T().parts[seg.part] || seg.part)}${fnSup}</span><span class="step-pill">${T().stepFull(seg.step, maxStep(prop))}</span></div>`;
       if (seg.claim) html += `<div class="seg-claim-badge">${T().claimPrefix}: ${annotateText(seg.claim, 'cs_mod', prop)}</div>`;
       if (state.langs.grc && seg.grc) html += `<div class="lang-line"><span class="lang-tag">GRC</span><div class="lang-grc">${annotateText(seg.grc, 'grc', prop)}</div></div>`;
       if (state.langs.grc_lat && seg.grc_lat) html += `<div class="lang-line"><span class="lang-tag">GRC-LAT</span><div class="lang-grc-lat">${annotateText(seg.grc_lat, 'grc_lat', prop)}</div></div>`;
@@ -1540,14 +1588,14 @@
 
     if (footnotes.length) {
       html += `<div class="footnotes-section"><h3>${T().footnotesHead}</h3><ol class="footnotes-list">` +
-        footnotes.map(fn => `<li id="fn-item-${fn.num}">${fn.source ? `<span class="fn-source">${fn.source}</span>` : ''}${linkifyRefs(fn.text || '')}</li>`).join('') + `</ol></div>`;
+        footnotes.map(fn => `<li id="fn-item-${fn.num}">${fn.source ? `<span class="fn-source">${linkifyRefs(fn.source)}</span>` : ''}${linkifyRefs(fn.text || '')}</li>`).join('') + `</ol></div>`;
     }
     if (prop.negative_conditions && prop.negative_conditions.length) {
       html += `<details class="meta-box"><summary>${T().negCondHead(prop.negative_conditions.length)}</summary><ul>` +
         prop.negative_conditions.map(c => `<li>${linkifyRefs(c)}</li>`).join('') + `</ul></details>`;
     }
     if (prop.dependencies && ((prop.dependencies.explicit || []).length || (prop.dependencies.hidden_or_axiomatic || []).length)) {
-      html += `<details class="meta-box"><summary>${T().depsHead}</summary><ul>` +
+      html += `<details class="meta-box" open><summary>${T().depsHead}</summary><ul>` +
         (prop.dependencies.explicit || []).map(d => `<li><strong>${T().usesLabel}</strong> ${linkifyRefs(d)}</li>`).join('') +
         (prop.dependencies.hidden_or_axiomatic || []).map(d => `<li><strong>${T().hiddenLabel}</strong> ${linkifyRefs(d)}</li>`).join('') + `</ul></details>`;
     }
@@ -2280,9 +2328,10 @@
   }
   function hidePreviewPopup() { popup.classList.remove('visible'); }
   function showPreviewPopup(id, kind, e) {
-    const prev = BUNDLE.svgPreviews[id];
     if (kind === 'found') {
-      const it = FOUNDATION_MAP[id]; if (!it) return;
+      const fid = canonFoundId(id);
+      const it = fid ? FOUNDATION_MAP[fid] : null; if (!it) return;
+      const prev = BUNDLE.svgPreviews[fid] || BUNDLE.svgPreviews[id];
       const body = state.uiLang === 'en' ? it.en : (it.cs_mod || it.cs);
       popup.innerHTML =
         `<div class="prop-preview-head"><span class="prop-preview-id found">${it.short_id || it.id}</span></div>` +
@@ -2290,6 +2339,7 @@
         `<div class="prop-preview-body">${body}</div>` +
         `<div class="prop-preview-foot">${T().popupJumpFound}</div>`;
     } else {
+      const prev = BUNDLE.svgPreviews[id];
       const romBk = id.split('.')[0];
       const bkNum = romanToInt(romBk);
       const propObj = (BUNDLE.books[String(bkNum)]?.propositions || []).find(p => p.id === id);

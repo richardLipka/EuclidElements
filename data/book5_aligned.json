@@ -203,7 +203,8 @@
       ],
       "dependencies": {
         "explicit": [
-          "Def.V.2"
+          "Def.V.2",
+          "I.C.N.2"
         ],
         "hidden_or_axiomatic": [
           "I.C.N.2"
@@ -983,7 +984,8 @@
       ],
       "dependencies": {
         "explicit": [
-          "V.1"
+          "V.1",
+          "I.C.N.3"
         ],
         "hidden_or_axiomatic": [
           "I.C.N.3"
@@ -3068,7 +3070,8 @@
           "V.7",
           "V.8",
           "V.10",
-          "V.13"
+          "V.13",
+          "V.9"
         ],
         "hidden_or_axiomatic": []
       },
@@ -4543,7 +4546,8 @@
           "V.7",
           "V.8",
           "V.10",
-          "V.13"
+          "V.13",
+          "V.9"
         ],
         "hidden_or_axiomatic": []
       },

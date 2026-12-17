@@ -294,7 +294,8 @@
           "I.3",
           "III.15",
           "Post.3",
-          "Def.IV.7"
+          "Def.IV.7",
+          "I.C.N.1"
         ],
         "hidden_or_axiomatic": [
           "Kružnice ze středu C o poloměru CE < BC protne kružnici ABC (axiom spojitosti)."
@@ -2074,7 +2075,8 @@
           "I.11",
           "I.28",
           "I.34",
-          "Def.IV.4"
+          "Def.IV.4",
+          "I.30"
         ],
         "hidden_or_axiomatic": []
       },
@@ -4467,7 +4469,8 @@
           "I.4",
           "I.6",
           "I.9",
-          "Def.IV.6"
+          "Def.IV.6",
+          "IV.13"
         ],
         "hidden_or_axiomatic": []
       },
@@ -5195,7 +5198,8 @@
           "IV.2",
           "IV.11",
           "III.30",
-          "Def.IV.3"
+          "Def.IV.3",
+          "IV.15"
         ],
         "hidden_or_axiomatic": []
       },

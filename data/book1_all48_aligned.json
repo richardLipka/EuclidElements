@@ -442,7 +442,8 @@
           "Post. 1 (spojnice dvou bodů)",
           "Post. 3 (kružnice ze středu a poloměru)",
           "Def. 15 (poloměry kruhu jsou si rovny)",
-          "Zásada 1 (tranzitivita rovnosti)"
+          "Zásada 1 (tranzitivita rovnosti)",
+          "I.C.N.1"
         ],
         "hidden_or_axiomatic": [
           "Axiom spojitosti: Eukleidés nedokazuje, že se kružnice BCD a ACE skutečně protnou v bodě C (v diskrétní rovině Q² se protnout nemusejí!)."
@@ -719,7 +720,9 @@
           "Post. 2 (prodloužení přímek DA, DB)",
           "Post. 3",
           "Zásada 3 (odečítání rovných)",
-          "Zásada 1"
+          "Zásada 1",
+          "I.C.N.3",
+          "I.C.N.1"
         ],
         "hidden_or_axiomatic": [
           "Skládací kružítko: Eukleidovo kružítko (Post. 3) „neumí přenést vzdálenost“ zvednutím z papíru — proto je vůbec nutná tato složitá konstrukce!"
@@ -943,7 +946,8 @@
           "I.2 (přenesení úsečky C do bodu A jako AD — a přes ni nepřímo i I.1!)",
           "Post. 3 (kružnice DEF)",
           "Def. 15",
-          "Zásada 1"
+          "Zásada 1",
+          "I.C.N.1"
         ],
         "hidden_or_axiomatic": [
           "Podmínka uspořádání: protože |AD| = |C| < |AB|, bod B leží vně kružnice DEF a A uvnitř, takže kružnice musí protnout úsečku AB uvnitř v bodě E."
@@ -3421,7 +3425,8 @@
           "I.8 (věta sss)",
           "I.10 (půlení úsečky)",
           "Def. 10",
-          "Def. 15"
+          "Def. 15",
+          "I.Post.1"
         ],
         "hidden_or_axiomatic": [
           "Předpoklad, že kružnice se středem C a bodem D na opačné straně přímky AB protne AB ve dvou bodech (axiomy spojitosti)."
@@ -4465,7 +4470,8 @@
           "I.10",
           "I.15",
           "Post. 2",
-          "C.N. 8"
+          "C.N. 8",
+          "I.Post.1"
         ],
         "hidden_or_axiomatic": [
           "Implicitně používá, že bod F leží uvnitř úhlu ∠ACD (vyžaduje neomezenost přímky / Paschův axiom — důležitý rozdíl oproti eliptické geometrii)."
@@ -4665,7 +4671,8 @@
       "dependencies": {
         "explicit": [
           "I.13 (vedlejší úhly)",
-          "I.16 (vnější úhel)"
+          "I.16 (vnější úhel)",
+          "I.Post.2"
         ],
         "hidden_or_axiomatic": [
           "Důsledek: trojúhelník může mít nejvýše jeden pravý nebo tupý úhel."
@@ -7517,7 +7524,8 @@
           "Post. 5 (první použití v celých Základech!)",
           "I.13",
           "I.15",
-          "C.N. 2"
+          "C.N. 2",
+          "I.C.N.1"
         ],
         "hidden_or_axiomatic": [
           "Historický milník: Eukleidés odložil použití 5. postulátu tak dlouho, jak jen to bylo možné — poprvé se objevuje až zde v I.29."
@@ -8715,7 +8723,8 @@
         "explicit": [
           "I.26 (věta usu)",
           "I.29 (střídavé úhly)",
-          "C.N. 2"
+          "C.N. 2",
+          "I.4"
         ],
         "hidden_or_axiomatic": [
           "První věta, která implicitně pracuje s pojmem rovnosti ploch (úhlopříčka půlí obsah rovnoběžníku)."
@@ -8991,7 +9000,8 @@
           "I.29",
           "I.34",
           "C.N. 2",
-          "C.N. 3"
+          "C.N. 3",
+          "I.C.N.1"
         ],
         "hidden_or_axiomatic": [
           "Eukleidés dokazuje jen případ s překrývajícím se △DGE; případy bez překryvu (E = D nebo E za D) se řeší obdobně (Cavalieriho / střihová ekvivalence)."
@@ -10619,7 +10629,8 @@
       "dependencies": {
         "explicit": [
           "I.34 (úhlopříčka půlí rovnoběžník)",
-          "C.N. 3 (odečtení stejných částí)"
+          "C.N. 3 (odečtení stejných částí)",
+          "I.C.N.2"
         ],
         "hidden_or_axiomatic": [
           "Jedna z nejelegantnějších vět Základů — z pouhého půlení 3 rovnoběžníků okamžitě plyne rovnost doplňků."
@@ -10983,7 +10994,8 @@
           "I.29",
           "I.31",
           "I.42",
-          "I.43 (rovnost doplňků)"
+          "I.43 (rovnost doplňků)",
+          "I.C.N.1"
         ],
         "hidden_or_axiomatic": [
           "Geometrické „dělení obsahu délkou“: najde výšku x takovou, že AB · x = obsah(△C)."
@@ -11414,7 +11426,9 @@
           "I.33",
           "I.34",
           "I.42",
-          "I.44"
+          "I.44",
+          "I.C.N.1",
+          "I.C.N.2"
         ],
         "hidden_or_axiomatic": [
           "Eukleidés provádí důkaz pro čtyřúhelník ABCD a poznamenává, že stejným postupem (indukcí po trojúhelnících) lze převést libovolný n-úhelník."

@@ -3444,7 +3444,9 @@
           "I.31",
           "I.32",
           "I.34",
-          "I.47 (Pythagorova věta)"
+          "I.47 (Pythagorova věta)",
+          "I.11",
+          "I.3"
         ],
         "hidden_or_axiomatic": [
           "První věta Knihy II, která místo rozkladu na obdélníky využívá opakovaně Pythagorovu větu I.47."
@@ -4098,7 +4100,10 @@
           "I.31",
           "I.32",
           "I.34",
-          "I.47"
+          "I.47",
+          "I.C.N.1",
+          "I.11",
+          "I.3"
         ],
         "hidden_or_axiomatic": [
           "Explicitní použití 5. postulátu pro existenci průsečíku G."

@@ -2891,7 +2891,9 @@
         "explicit": [
           "Def.VII.1",
           "Def.VII.15",
-          "VII.9"
+          "VII.9",
+          "VII.12",
+          "VII.5"
         ],
         "hidden_or_axiomatic": [
           "Rozklad na jednotky"
@@ -3805,7 +3807,9 @@
         "explicit": [
           "Def.VII.20",
           "VII.13",
-          "VII.11"
+          "VII.11",
+          "VII.4",
+          "VII.12"
         ],
         "hidden_or_axiomatic": [
           "Princip nejmenšího prvku (minimálnost CD, EF)"
@@ -3990,7 +3994,8 @@
       "dependencies": {
         "explicit": [
           "Def.VII.12",
-          "VII.20"
+          "VII.20",
+          "VII.16"
         ],
         "hidden_or_axiomatic": [
           "Každý poměr má své nejmenší přirozené zástupce"
@@ -4143,7 +4148,8 @@
       "dependencies": {
         "explicit": [
           "Def.VII.12",
-          "VII.17"
+          "VII.17",
+          "Def.VII.15"
         ],
         "hidden_or_axiomatic": [
           "Vydělení společným dělitelem zmenší obě čísla při zachování poměru"
@@ -4451,7 +4457,10 @@
           "VII.19",
           "VII.20",
           "VII.21",
-          "VII.23"
+          "VII.23",
+          "Def.VII.15",
+          "Def.VII.12",
+          "VII.16"
         ],
         "hidden_or_axiomatic": [
           "Součin zachovává nesoudělnost"
@@ -5481,7 +5490,8 @@
           "VII.19",
           "VII.20",
           "VII.21",
-          "VII.29"
+          "VII.29",
+          "Def.VII.15"
         ],
         "hidden_or_axiomatic": [
           "Jednoznačnost prvočíselného rozkladu (klíčový pilíř)"
@@ -6007,7 +6017,11 @@
         "explicit": [
           "VII.3",
           "VII.17",
-          "VII.21"
+          "VII.21",
+          "Def.VII.20",
+          "Def.VII.15",
+          "VII.16",
+          "VII.19"
         ],
         "hidden_or_axiomatic": [
           "Zkrácení poměru vydělením NSD"
@@ -6256,7 +6270,10 @@
           "VII.19",
           "VII.20",
           "VII.21",
-          "VII.33"
+          "VII.33",
+          "Def.VII.15",
+          "VII.16",
+          "VII.17"
         ],
         "hidden_or_axiomatic": [
           "Rozlišení případu NSD(A, B) = 1 vs. NSD(A, B) > 1"

@@ -68,6 +68,7 @@ def main():
             print(f"\n[NOTE] {servit_raw} not found yet. Split raw OCR into {servit_raw}, then re-run to process Book {n}.")
 
     if args.rebuild_web or not args.book:
+        run_step("4b. Sync Explicit Definition & Proposition Citations", [py, "scripts/sync_explicit_deps.py"])
         run_step("5. Rebuild Cross-Book Dependency DAG (CZ & EN)", [py, "scripts/build_dependency_graph.py"])
         run_step("6. Bundle Geometry Builders (Books I–XIII)", [py, "scripts/build_web_app.py", "--builders-only"])
         run_step("7. Export Final-State SVG Previews (all books + foundations)", ["node", "scripts/export_svg_previews.mjs"])

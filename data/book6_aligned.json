@@ -66,7 +66,10 @@
           "I.34",
           "I.38",
           "V.11",
-          "V.15"
+          "V.15",
+          "I.Def.5",
+          "I.3",
+          "I.41"
         ],
         "hidden_or_axiomatic": [
           "I.3"
@@ -432,7 +435,8 @@
           "V.7",
           "V.9",
           "V.11",
-          "VI.1"
+          "VI.1",
+          "I.38"
         ],
         "hidden_or_axiomatic": []
       },
@@ -751,7 +755,9 @@
           "I.29",
           "I.31",
           "V.9",
-          "VI.2"
+          "VI.2",
+          "V.11",
+          "I.5"
         ],
         "hidden_or_axiomatic": []
       },
@@ -1367,7 +1373,8 @@
           "I.32",
           "V.9",
           "V.11",
-          "VI.4"
+          "VI.4",
+          "I.4"
         ],
         "hidden_or_axiomatic": []
       },
@@ -1683,7 +1690,8 @@
           "I.23",
           "I.32",
           "V.9",
-          "VI.4"
+          "VI.4",
+          "V.11"
         ],
         "hidden_or_axiomatic": []
       },
@@ -1883,7 +1891,9 @@
           "I.17",
           "I.23",
           "V.9",
-          "VI.4"
+          "VI.4",
+          "I.32",
+          "V.11"
         ],
         "hidden_or_axiomatic": []
       },
@@ -2197,7 +2207,8 @@
         "explicit": [
           "I.12",
           "I.32",
-          "VI.4"
+          "VI.4",
+          "Def.VI.1"
         ],
         "hidden_or_axiomatic": []
       },
@@ -3368,7 +3379,8 @@
           "I.10",
           "I.11",
           "III.31",
-          "VI.8"
+          "VI.8",
+          "I.Post.3"
         ],
         "hidden_or_axiomatic": []
       },
@@ -4613,7 +4625,8 @@
           "I.32",
           "V.11",
           "V.22",
-          "VI.4"
+          "VI.4",
+          "Def.VI.1"
         ],
         "hidden_or_axiomatic": []
       },
@@ -4859,7 +4872,9 @@
           "V.16",
           "VI.1",
           "VI.11",
-          "VI.15"
+          "VI.15",
+          "Def.V.11",
+          "I.Def.9"
         ],
         "hidden_or_axiomatic": []
       },
@@ -5086,7 +5101,11 @@
           "V.12",
           "V.22",
           "VI.6",
-          "VI.19"
+          "VI.19",
+          "Def.VI.1",
+          "VI.4",
+          "I.32",
+          "VI.1"
         ],
         "hidden_or_axiomatic": []
       },
@@ -5552,7 +5571,8 @@
           "VI.11",
           "VI.12",
           "VI.18",
-          "VI.20"
+          "VI.20",
+          "VI.19"
         ],
         "hidden_or_axiomatic": []
       },
@@ -6141,7 +6161,8 @@
           "V.22",
           "VI.2",
           "VI.4",
-          "VI.21"
+          "VI.21",
+          "Def.VI.1"
         ],
         "hidden_or_axiomatic": []
       },
@@ -6414,7 +6435,8 @@
           "VI.1",
           "VI.13",
           "VI.18",
-          "VI.20"
+          "VI.20",
+          "VI.19"
         ],
         "hidden_or_axiomatic": []
       },
@@ -7074,7 +7096,8 @@
           "VI.18",
           "VI.25",
           "VI.26",
-          "VI.27"
+          "VI.27",
+          "VI.21"
         ],
         "hidden_or_axiomatic": []
       },
@@ -7355,7 +7378,9 @@
           "I.43",
           "VI.18",
           "VI.25",
-          "VI.26"
+          "VI.26",
+          "VI.21",
+          "VI.24"
         ],
         "hidden_or_axiomatic": []
       },
@@ -7808,7 +7833,9 @@
           "I.12",
           "V.24",
           "VI.8",
-          "VI.20"
+          "VI.20",
+          "Def.VI.1",
+          "VI.19"
         ],
         "hidden_or_axiomatic": []
       },
@@ -8206,7 +8233,8 @@
           "Def.V.5",
           "III.20",
           "III.27",
-          "V.15"
+          "V.15",
+          "I.Def.5"
         ],
         "hidden_or_axiomatic": []
       },

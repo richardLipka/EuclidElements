@@ -926,7 +926,8 @@
           "III.1",
           "I.5",
           "I.8",
-          "I.26"
+          "I.26",
+          "I.Def.10"
         ],
         "hidden_or_axiomatic": []
       },
@@ -2454,7 +2455,8 @@
         "explicit": [
           "I.8",
           "I.10",
-          "III.1"
+          "III.1",
+          "I.Def.10"
         ],
         "hidden_or_axiomatic": [
           "Dvě různé přímky se protínají nejvýše v jednom bodě."
@@ -3321,7 +3323,8 @@
         "explicit": [
           "III.1",
           "III.2",
-          "III.11"
+          "III.11",
+          "Def.III.3"
         ],
         "hidden_or_axiomatic": []
       },

@@ -49,7 +49,8 @@
         "explicit": [
           "VII.17",
           "VIII.18",
-          "VIII.22"
+          "VIII.22",
+          "VIII.8"
         ],
         "hidden_or_axiomatic": [
           "Součin krajních členů tříčlenné úměry se rovná čtverci středního"
@@ -228,7 +229,8 @@
           "VII.17",
           "VIII.8",
           "VIII.11",
-          "VIII.20"
+          "VIII.20",
+          "VIII.18"
         ],
         "hidden_or_axiomatic": [
           "D = A² a C = A·B jsou oba čtverce ⇒ ∃ střední úměrná mezi A a B"
@@ -408,7 +410,9 @@
         "explicit": [
           "Def.VII.19",
           "VII.17",
-          "VIII.23"
+          "VIII.23",
+          "Def.VII.20",
+          "VIII.8"
         ],
         "hidden_or_axiomatic": [
           "Řada 1, C, D = C², A = C³, E = A·D, B = A²"
@@ -585,7 +589,8 @@
           "VIII.8",
           "VIII.12",
           "VIII.23",
-          "IX.3"
+          "IX.3",
+          "VIII.19"
         ],
         "hidden_or_axiomatic": [
           "D = A² je krychle (IX.3) a D : C = A : B"
@@ -760,7 +765,10 @@
         "explicit": [
           "VII.17",
           "VIII.25",
-          "IX.3"
+          "IX.3",
+          "VIII.19",
+          "VIII.8",
+          "VIII.23"
         ],
         "hidden_or_axiomatic": [
           "D = A² je krychle (IX.3) a A : B = D : C"
@@ -907,7 +915,11 @@
       "dependencies": {
         "explicit": [
           "IX.5",
-          "Def.VII.19"
+          "Def.VII.19",
+          "Def.VII.20",
+          "VIII.19",
+          "VIII.8",
+          "VIII.23"
         ],
         "hidden_or_axiomatic": [
           "C = A·B = A³ je krychle, a B je krychle ⇒ A je krychle (IX.5)"
@@ -1055,7 +1067,8 @@
       "dependencies": {
         "explicit": [
           "Def.VII.13",
-          "Def.VII.17"
+          "Def.VII.17",
+          "Def.VII.15"
         ],
         "hidden_or_axiomatic": [
           "Rozklad složeného čísla A = D·E"
@@ -1213,7 +1226,8 @@
           "VIII.22",
           "VIII.23",
           "Def.VII.18",
-          "Def.VII.19"
+          "Def.VII.19",
+          "Def.VII.20"
         ],
         "hidden_or_axiomatic": [
           "Exponentová aritmetika mocnin aⁿ"
@@ -1378,7 +1392,9 @@
         "explicit": [
           "VIII.22",
           "VIII.23",
-          "IX.8"
+          "IX.8",
+          "IX.3",
+          "IX.4"
         ],
         "hidden_or_axiomatic": [
           "Induktivní přenos čtvercovosti/krychlovosti po řadě"
@@ -1569,7 +1585,9 @@
           "VIII.22",
           "VIII.23",
           "IX.6",
-          "IX.8"
+          "IX.8",
+          "VIII.26",
+          "VIII.25"
         ],
         "hidden_or_axiomatic": [
           "Důkaz sporem sestupem zpět k A"
@@ -1729,7 +1747,8 @@
       "dependencies": {
         "explicit": [
           "VII.13",
-          "VII.15"
+          "VII.15",
+          "VII.14"
         ],
         "hidden_or_axiomatic": [
           "Důsledek (Porisma): pořadové číslo podílu = rozdíl pořadí"
@@ -1916,7 +1935,9 @@
           "VII.20",
           "VII.21",
           "VII.29",
-          "IX.11"
+          "IX.11",
+          "Def.VII.14",
+          "IX.8"
         ],
         "hidden_or_axiomatic": [
           "Důkaz sporem sestupem E | D ⇒ E | C ⇒ E | B ⇒ E | A"
@@ -2135,7 +2156,9 @@
         "explicit": [
           "VII.31",
           "IX.11",
-          "IX.12"
+          "IX.12",
+          "VII.19",
+          "IX.8"
         ],
         "hidden_or_axiomatic": [
           "Každý dělitel E čísla pⁿ má prvočíselného dělitele, jímž může být jen p"
@@ -2514,7 +2537,10 @@
           "II.3",
           "VII.24",
           "VII.28",
-          "VIII.2"
+          "VIII.2",
+          "VII.22",
+          "VII.25",
+          "II.4"
         ],
         "hidden_or_axiomatic": [
           "Rozklad A+B = D(D+E), B+C = E(D+E), A+C = (D+E)² − 2DE"
@@ -3200,7 +3226,10 @@
       "dependencies": {
         "explicit": [
           "VII.19",
-          "IX.17"
+          "IX.17",
+          "VII.14",
+          "VII.21",
+          "VII.20"
         ],
         "hidden_or_axiomatic": [
           "Kritérium dělitelnosti A | B·C"
@@ -3414,7 +3443,8 @@
       "dependencies": {
         "explicit": [
           "VII.Def.11",
-          "VII.31"
+          "VII.31",
+          "VII.36"
         ],
         "hidden_or_axiomatic": [
           "VII.36"
@@ -3959,7 +3989,8 @@
       "dependencies": {
         "explicit": [
           "IX.22",
-          "IX.21"
+          "IX.21",
+          "Def.VII.7"
         ],
         "hidden_or_axiomatic": [
           "VII.Def.7"
@@ -4326,7 +4357,8 @@
       "dependencies": {
         "explicit": [
           "VII.Def.7",
-          "IX.24"
+          "IX.24",
+          "I.Def.7"
         ],
         "hidden_or_axiomatic": []
       },
@@ -4844,7 +4876,8 @@
       ],
       "dependencies": {
         "explicit": [
-          "IX.29"
+          "IX.29",
+          "IX.23"
         ],
         "hidden_or_axiomatic": [
           "VII.Def.6"
@@ -5240,7 +5273,8 @@
       "dependencies": {
         "explicit": [
           "VII.Def.9",
-          "VII.Def.8"
+          "VII.Def.8",
+          "I.Def.8"
         ],
         "hidden_or_axiomatic": []
       },
@@ -5498,7 +5532,8 @@
       "dependencies": {
         "explicit": [
           "V.Def.15",
-          "VII.12"
+          "VII.12",
+          "VII.11"
         ],
         "hidden_or_axiomatic": [
           "VII.11"
