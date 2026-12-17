@@ -371,6 +371,7 @@
     hoveredGeom: null,
     lockedGeom: null,
     hoveredAreaGroup: null,
+    hoveredParallelGroup: null,
     showAreaColors: true,
     freePoints: {},
     circleTfs: {},
@@ -868,7 +869,7 @@
   }
 
   function clearSvgLayers() {
-    ['layer-polys', 'layer-circles', 'layer-angles', 'layer-segments', 'layer-angle-arms', 'layer-points', 'layer-static-svg']
+    ['layer-polys', 'layer-circles', 'layer-angles', 'layer-segments', 'layer-angle-arms', 'layer-marks', 'layer-angle-hits', 'layer-points', 'layer-static-svg']
       .forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = ''; });
   }
 
@@ -1048,7 +1049,8 @@
 
     const lPolys = document.getElementById('layer-polys'), lCircles = document.getElementById('layer-circles'),
           lAngles = document.getElementById('layer-angles'), lSegs = document.getElementById('layer-segments'),
-          lArms = document.getElementById('layer-angle-arms'), lPts = document.getElementById('layer-points');
+          lArms = document.getElementById('layer-angle-arms'), lMarks = document.getElementById('layer-marks'),
+          lAngleHits = document.getElementById('layer-angle-hits'), lPts = document.getElementById('layer-points');
 
     function attachInteract(el, geomId, aliases = []) {
       el.dataset.geom = geomId;
@@ -1086,24 +1088,66 @@
       lCircles.appendChild(vis); lCircles.appendChild(hit);
     });
 
-    (scene.angles || []).filter(inStep).forEach(ang => {
-      const { sector, arcList } = GEOM.anglePaths(ang.vertex, ang.p1, ang.p2, ang.r, ang.arcs || 1);
-      const secEl = svgEl('path', { class: `g-angle-sector ${isNew(ang) ? 'is-newly-added' : ''}`, d: sector });
-      attachInteract(secEl, ang.id, ang.aliases || []);
-      lAngles.appendChild(secEl);
-      arcList.forEach(d => {
-        const arcEl = svgEl('path', { class: 'g-angle-arc', d });
-        arcEl.dataset.geom = ang.id; if (ang.aliases) arcEl.dataset.aliases = ang.aliases.join(',');
-        lAngles.appendChild(arcEl);
-      });
+    const visSegs = (scene.segments || []).filter(inStep);
+    const visPts = (scene.points || []).filter(inStep);
+    const explicitAngles = (scene.angles || []).filter(inStep);
+    const autoRightAngles = (GEOM.detectRightAngles ? GEOM.detectRightAngles(visSegs, visPts, explicitAngles) : []);
+    const allAngles = [...explicitAngles, ...autoRightAngles];
+    scene._allAngles = allAngles;
+
+    allAngles.forEach(ang => {
+      const u1 = GEOM.norm(GEOM.sub(ang.p1, ang.vertex)), u2 = GEOM.norm(GEOM.sub(ang.p2, ang.vertex));
+      const isRight = !!ang.right || Math.abs(u1.x * u2.x + u1.y * u2.y) < 0.022;
+      const aliases = ang.aliases || [];
+      if (isRight && GEOM.rightAnglePaths) {
+        const sz = Math.min(15, Math.max(10, (ang.r || 15) * 0.78));
+        const { sector, corner, dot } = GEOM.rightAnglePaths(ang.vertex, ang.p1, ang.p2, sz);
+        const secEl = svgEl('path', { class: `g-angle-sector ${isNew(ang) ? 'is-newly-added' : ''}`, d: sector });
+        secEl.dataset.geom = ang.id; if (aliases.length) secEl.dataset.aliases = aliases.join(',');
+        lAngles.appendChild(secEl);
+        const corEl = svgEl('path', { class: 'g-right-corner', d: corner });
+        corEl.dataset.geom = ang.id; if (aliases.length) corEl.dataset.aliases = aliases.join(',');
+        lAngles.appendChild(corEl);
+        const dotEl = svgEl('circle', { class: 'g-right-dot', cx: dot.x.toFixed(1), cy: dot.y.toFixed(1), r: 1.7 });
+        dotEl.dataset.geom = ang.id; if (aliases.length) dotEl.dataset.aliases = aliases.join(',');
+        lAngles.appendChild(dotEl);
+        if (lAngleHits) {
+          const hitSec = svgEl('path', { class: 'g-angle-hit', d: sector });
+          attachInteract(hitSec, ang.id, aliases);
+          lAngleHits.appendChild(hitSec);
+          const hitCor = svgEl('path', { class: 'g-angle-arc-hit', d: corner });
+          attachInteract(hitCor, ang.id, aliases);
+          lAngleHits.appendChild(hitCor);
+        }
+      } else {
+        const { sector, arcList } = GEOM.anglePaths(ang.vertex, ang.p1, ang.p2, ang.r, ang.arcs || 1);
+        const secEl = svgEl('path', { class: `g-angle-sector ${isNew(ang) ? 'is-newly-added' : ''}`, d: sector });
+        secEl.dataset.geom = ang.id; if (aliases.length) secEl.dataset.aliases = aliases.join(',');
+        lAngles.appendChild(secEl);
+        arcList.forEach(d => {
+          const arcEl = svgEl('path', { class: 'g-angle-arc', d });
+          arcEl.dataset.geom = ang.id; if (aliases.length) arcEl.dataset.aliases = aliases.join(',');
+          lAngles.appendChild(arcEl);
+        });
+        if (lAngleHits) {
+          const hitSec = svgEl('path', { class: 'g-angle-hit', d: sector });
+          attachInteract(hitSec, ang.id, aliases);
+          lAngleHits.appendChild(hitSec);
+          if (arcList[0]) {
+            const hitArc = svgEl('path', { class: 'g-angle-arc-hit', d: arcList[0] });
+            attachInteract(hitArc, ang.id, aliases);
+            lAngleHits.appendChild(hitArc);
+          }
+        }
+      }
       [ang.p1, ang.p2].forEach(endPt => {
         const arm = svgEl('line', { class: 'g-angle-arm', x1: ang.vertex.x, y1: ang.vertex.y, x2: endPt.x, y2: endPt.y });
-        arm.dataset.angleOwner = ang.id; if (ang.aliases) arm.dataset.aliases = ang.aliases.join(',');
+        arm.dataset.angleOwner = ang.id; if (aliases.length) arm.dataset.aliases = aliases.join(',');
         lArms.appendChild(arm);
       });
     });
 
-    (scene.segments || []).filter(inStep).forEach(s => {
+    visSegs.forEach(s => {
       const vis = svgEl('line', { class: `g-seg-vis ${s.cls || ''} ${isNew(s) ? 'is-newly-added' : ''}`, x1: s.a.x, y1: s.a.y, x2: s.b.x, y2: s.b.y });
       vis.dataset.geom = s.id;
       const hit = svgEl('line', { class: 'g-seg-hit', x1: s.a.x, y1: s.a.y, x2: s.b.x, y2: s.b.y });
@@ -1111,7 +1155,27 @@
       lSegs.appendChild(vis); lSegs.appendChild(hit);
     });
 
-    (scene.points || []).filter(inStep).forEach(p => {
+    // Auto-detect and render parallel line chevron marks (›, ››, ›››) with group hover highlight
+    const parallelGroups = (GEOM.detectParallelGroups ? GEOM.detectParallelGroups(visSegs) : []);
+    scene._parallelGroups = parallelGroups;
+    if (lMarks && GEOM.parallelMarkPath) {
+      parallelGroups.forEach(grp => {
+        const segIds = grp.segments.map(s => s.id);
+        grp.segments.forEach(s => {
+          const d = GEOM.parallelMarkPath(s.a, s.b, grp.groupIdx, grp.dir);
+          const mk = svgEl('path', { class: 'g-parallel-mark', d });
+          mk.dataset.parallelGroup = String(grp.groupIdx);
+          lMarks.appendChild(mk);
+          const hit = svgEl('path', { class: 'g-parallel-hit', d });
+          hit.addEventListener('mouseenter', () => { state.hoveredParallelGroup = grp; applyHighlights(); });
+          hit.addEventListener('mouseleave', () => { state.hoveredParallelGroup = null; applyHighlights(); });
+          hit.addEventListener('click', (e) => { e.stopPropagation(); state.hoveredParallelGroup = grp; applyHighlights(); });
+          lMarks.appendChild(hit);
+        });
+      });
+    }
+
+    visPts.forEach(p => {
       const bindId = p.bindGeom || p.id;
       if (!p.labelOnly) {
         const dot = svgEl('circle', { class: `g-pt-dot ${p.draggable ? 'draggable' : ''} ${isNew(p) ? 'is-newly-added' : ''}`, cx: p.x, cy: p.y, r: p.draggable ? 6 : (p.subtle ? 3.5 : 4.5) });
@@ -1514,12 +1578,16 @@
     if (state.hoveredAreaGroup && state.showAreaColors && scene) {
       (scene.polygons || []).forEach(poly => { if (poly.areaGroup === state.hoveredAreaGroup) { svgSet.add(poly.id); textSet.add(poly.id); } });
     }
+    if (state.hoveredParallelGroup && scene) {
+      (state.hoveredParallelGroup.segments || []).forEach(s => { svgSet.add(s.id); textSet.add(s.id); });
+    }
     document.querySelectorAll('.area-chip').forEach(ch => ch.classList.toggle('active', ch.dataset.areaGroup === state.hoveredAreaGroup));
 
+    const allSceneAngles = (scene && scene._allAngles) ? scene._allAngles : ((scene && scene.angles) || []);
     const expandId = (gid) => {
       textSet.add(gid); svgSet.add(gid);
       if (!scene) return;
-      (scene.angles || []).forEach(ang => {
+      allSceneAngles.forEach(ang => {
         const normAliases = (ang.aliases || []).map(al => al.startsWith('angle:') ? al : 'angle:' + al);
         const allIds = [ang.id, ...normAliases];
         if (allIds.includes(gid)) { allIds.forEach(id => { textSet.add(id); svgSet.add(id); }); (ang.rays || []).forEach(r => svgSet.add(r)); }
@@ -1528,13 +1596,13 @@
     };
 
     if (active) expandId(active);
-    else if (scene) { const curSeg = prop.segments.find(s => s.step === state.step); if (curSeg && curSeg.focus) curSeg.focus.forEach(expandId); }
+    else if (scene && !state.hoveredParallelGroup) { const curSeg = prop.segments.find(s => s.step === state.step); if (curSeg && curSeg.focus) curSeg.focus.forEach(expandId); }
 
     document.querySelectorAll('#geom-svg .g-dyn-seg, #geom-svg .g-dyn-poly, #geom-svg .g-dyn-angle, #geom-svg .g-dyn-angle-arc, #geom-svg .g-dyn-arc').forEach(n => n.remove());
     if (scene) {
       const staticSegs = new Set((scene.segments || []).map(s => s.id));
       const staticPolys = new Set((scene.polygons || []).map(p => p.id));
-      const staticAngs = new Set((scene.angles || []).flatMap(a => [a.id, ...(a.aliases || []).map(x => x.startsWith('angle:') ? x : 'angle:' + x)]));
+      const staticAngs = new Set(allSceneAngles.flatMap(a => [a.id, ...(a.aliases || []).map(x => x.startsWith('angle:') ? x : 'angle:' + x)]));
       const ptByKey = {};
       (scene.points || []).forEach(p => { const k = p.label || p.key; if (k) ptByKey[k] = p; const idK = (p.id || '').replace('pt:', ''); if (idK) ptByKey[idK] = p; });
       const lAngles = document.getElementById('layer-angles');
@@ -1601,11 +1669,26 @@
       const hit = svgSet.has(arm.dataset.angleOwner) || (arm.dataset.aliases && arm.dataset.aliases.split(',').some(a => svgSet.has(a) || svgSet.has('angle:' + a)));
       arm.classList.toggle('is-highlighted', !!hit);
     });
+    document.querySelectorAll('#geom-svg .g-parallel-mark').forEach(mk => {
+      const hit = state.hoveredParallelGroup && String(state.hoveredParallelGroup.groupIdx) === mk.dataset.parallelGroup;
+      mk.classList.toggle('is-highlighted', !!hit);
+    });
 
     const bar = document.getElementById('inspector-bar');
-    bar.innerHTML = active
-      ? `<span>${describeGeomId(active, prop)}</span><span style="font-size:0.71rem;opacity:0.75">${state.lockedGeom ? T().lockedHint : T().previewHint}</span>`
-      : `<span>${T().inspectorIdle}</span>`;
+    if (state.hoveredParallelGroup) {
+      const names = (state.hoveredParallelGroup.segments || []).map(s => (s.id || '').replace('seg:', '')).filter(Boolean).join(' ∥ ');
+      const lbl = state.uiLang === 'en' ? 'Parallel lines' : 'Rovnoběžky';
+      bar.innerHTML = `<span><strong>${lbl}: ${names}</strong></span><span style="font-size:0.71rem;opacity:0.75">${T().previewHint}</span>`;
+    } else if (active) {
+      const matchedAng = allSceneAngles.find(a => a.id === active || (a.aliases || []).includes(active));
+      const isRt = matchedAng && (matchedAng.right || Math.abs(GEOM.norm(GEOM.sub(matchedAng.p1, matchedAng.vertex)).x * GEOM.norm(GEOM.sub(matchedAng.p2, matchedAng.vertex)).x + GEOM.norm(GEOM.sub(matchedAng.p1, matchedAng.vertex)).y * GEOM.norm(GEOM.sub(matchedAng.p2, matchedAng.vertex)).y) < 0.022);
+      const desc = active.startsWith('angle:_rt')
+        ? `<strong>${state.uiLang === 'en' ? 'Right angle (90°)' : 'Pravý úhel (90°)'}</strong>`
+        : (describeGeomId(active, prop) + (isRt ? ' &nbsp;·&nbsp; <strong>90°</strong>' : ''));
+      bar.innerHTML = `<span>${desc}</span><span style="font-size:0.71rem;opacity:0.75">${state.lockedGeom ? T().lockedHint : T().previewHint}</span>`;
+    } else {
+      bar.innerHTML = `<span>${T().inspectorIdle}</span>`;
+    }
   }
 
   // Interactive DAG: 6 switchable layouts (layered, circular, force springs+damping, radial, books, topdown)

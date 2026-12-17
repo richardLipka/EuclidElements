@@ -52,6 +52,160 @@
     return { x: a.x + t * ab.x, y: a.y + t * ab.y };
   }
 
+  function rightAnglePaths(vertex, p1, p2, size = 14) {
+    const u1 = norm(sub(p1, vertex));
+    const u2 = norm(sub(p2, vertex));
+    const q1 = add(vertex, scale(u1, size));
+    const q2 = add(vertex, scale(u2, size));
+    const qc = add(q1, scale(u2, size));
+    const sector = `M ${vertex.x.toFixed(1)} ${vertex.y.toFixed(1)} L ${q1.x.toFixed(1)} ${q1.y.toFixed(1)} L ${qc.x.toFixed(1)} ${qc.y.toFixed(1)} L ${q2.x.toFixed(1)} ${q2.y.toFixed(1)} Z`;
+    const corner = `M ${q1.x.toFixed(1)} ${q1.y.toFixed(1)} L ${qc.x.toFixed(1)} ${qc.y.toFixed(1)} L ${q2.x.toFixed(1)} ${q2.y.toFixed(1)}`;
+    const dot = add(vertex, scale(add(u1, u2), size * 0.5));
+    return { sector, corner, dot };
+  }
+
+  function parallelMarkPath(a, b, count = 1, refDir = null) {
+    let u = norm(sub(b, a));
+    if (refDir && (u.x * refDir.x + u.y * refDir.y) < 0) u = { x: -u.x, y: -u.y };
+    const n = { x: -u.y, y: u.x };
+    const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+    const sz = 5.5, gap = 5.5;
+    const parts = [];
+    for (let i = 0; i < count; i++) {
+      const off = (i - (count - 1) / 2) * gap;
+      const tip = add(mid, scale(u, off + sz * 0.55));
+      const base = add(mid, scale(u, off - sz * 0.55));
+      const w1 = add(base, scale(n, sz * 0.72));
+      const w2 = add(base, scale(n, -sz * 0.72));
+      parts.push(`M ${w1.x.toFixed(1)} ${w1.y.toFixed(1)} L ${tip.x.toFixed(1)} ${tip.y.toFixed(1)} L ${w2.x.toFixed(1)} ${w2.y.toFixed(1)}`);
+    }
+    return parts.join(' ');
+  }
+
+  function detectRightAngles(visibleSegments, visiblePoints, existingAngles) {
+    const segs = (visibleSegments || []).filter(s => s && s.a && s.b && !(s.id && s.id.startsWith('seg:_')) && dist(s.a, s.b) >= 20);
+    if (segs.length < 2) return [];
+    // Skip purely 1D horizontal bar diagrams (Books V, VII, VIII)
+    const hasNonHoriz = segs.some(s => Math.abs(s.a.y - s.b.y) > 2);
+    if (!hasNonHoriz) return [];
+
+    const ptLabelAt = (p) => {
+      for (const pt of (visiblePoints || [])) {
+        if (dist(pt, p) < 4) return pt.label || pt.key || (pt.id || '').replace('pt:', '');
+      }
+      return '';
+    };
+
+    const sameDir = (u1, u2) => (u1.x * u2.x + u1.y * u2.y) > 0.96;
+    const isCovered = (V, u1, u2, list) => list.some(ang => {
+      if (dist(ang.vertex, V) > 4) return false;
+      const a1 = norm(sub(ang.p1, ang.vertex)), a2 = norm(sub(ang.p2, ang.vertex));
+      return (sameDir(a1, u1) && sameDir(a2, u2)) || (sameDir(a1, u2) && sameDir(a2, u1));
+    });
+
+    const out = [];
+    const seen = [...(existingAngles || [])];
+
+    // Collect rays leaving each vertex point (from endpoints or T-junctions)
+    const vertices = [];
+    const addVert = (p) => { if (!vertices.some(v => dist(v, p) < 3)) vertices.push({ x: p.x, y: p.y }); };
+    (visiblePoints || []).forEach(p => { if (!p.labelOnly) addVert(p); });
+    segs.forEach(s => { addVert(s.a); addVert(s.b); });
+
+    for (const V of vertices) {
+      const rays = [];
+      for (const s of segs) {
+        if (dist(s.a, V) < 3 && dist(s.b, V) >= 18) {
+          rays.push({ dir: norm(sub(s.b, V)), pt: s.b, segId: s.id });
+        } else if (dist(s.b, V) < 3 && dist(s.a, V) >= 18) {
+          rays.push({ dir: norm(sub(s.a, V)), pt: s.a, segId: s.id });
+        } else {
+          // Check if V lies strictly inside segment s (e.g. foot of perpendicular!)
+          const len = dist(s.a, s.b);
+          const d1 = dist(V, s.a), d2 = dist(V, s.b);
+          if (d1 >= 14 && d2 >= 14 && Math.abs((d1 + d2) - len) < 1.8) {
+            rays.push({ dir: norm(sub(s.a, V)), pt: s.a, segId: s.id });
+            rays.push({ dir: norm(sub(s.b, V)), pt: s.b, segId: s.id });
+          }
+        }
+      }
+      // Deduplicate collinear rays in same direction
+      const uniq = [];
+      for (const r of rays) {
+        if (!uniq.some(u => sameDir(u.dir, r.dir))) uniq.push(r);
+      }
+      for (let i = 0; i < uniq.length; i++) {
+        for (let j = i + 1; j < uniq.length; j++) {
+          const dot = uniq[i].dir.x * uniq[j].dir.x + uniq[i].dir.y * uniq[j].dir.y;
+          if (Math.abs(dot) < 0.022) {
+            if (isCovered(V, uniq[i].dir, uniq[j].dir, seen)) continue;
+            // Limit to 1 auto right-angle marker per T-junction so we don't clutter both sides of a perpendicular
+            if (out.some(a => dist(a.vertex, V) < 4)) continue;
+            const nV = ptLabelAt(V), n1 = ptLabelAt(uniq[i].pt), n2 = ptLabelAt(uniq[j].pt);
+            const id = (nV && n1 && n2 && n1.length === 1 && nV.length === 1 && n2.length === 1)
+              ? `angle:${n1}${nV}${n2}`
+              : `angle:_rt${out.length}`;
+            const aliases = (nV && n1 && n2 && n1.length === 1 && nV.length === 1 && n2.length === 1)
+              ? [`angle:${n2}${nV}${n1}`] : [];
+            const angObj = {
+              id, aliases, vertex: V, p1: uniq[i].pt, p2: uniq[j].pt,
+              r: 14, right: true, auto: true, step: 0,
+              rays: [uniq[i].segId, uniq[j].segId].filter(Boolean)
+            };
+            out.push(angObj);
+            seen.push(angObj);
+          }
+        }
+      }
+    }
+    return out;
+  }
+
+  function detectParallelGroups(visibleSegments) {
+    const segs = (visibleSegments || []).filter(s => s && s.a && s.b && !(s.id && s.id.startsWith('seg:_')) && dist(s.a, s.b) >= 34);
+    if (segs.length < 2) return [];
+    // Compute normalized undirected direction for each segment
+    const items = segs.map(s => {
+      let u = norm(sub(s.b, s.a));
+      if (u.x < -1e-6 || (Math.abs(u.x) <= 1e-6 && u.y < 0)) u = { x: -u.x, y: -u.y };
+      const len = dist(s.a, s.b);
+      // Signed perpendicular offset of carrier line from origin
+      const offset = -u.y * s.a.x + u.x * s.a.y;
+      return { seg: s, u, len, offset };
+    });
+    // Skip purely 1D parallel-bar diagrams (Books V, VII, VIII) where all segments share one direction
+    const firstU = items[0].u;
+    const hasSecondDir = items.some(it => Math.abs(firstU.x * it.u.y - firstU.y * it.u.x) > 0.05);
+    if (!hasSecondDir) return [];
+
+    // Cluster by direction
+    const dirClusters = [];
+    for (const it of items) {
+      let cl = dirClusters.find(c => Math.abs(c.u.x * it.u.y - c.u.y * it.u.x) < 0.018);
+      if (!cl) { cl = { u: it.u, members: [] }; dirClusters.push(cl); }
+      cl.members.push(it);
+    }
+
+    const groups = [];
+    for (const cl of dirClusters) {
+      // Group collinear segments (within 14px perpendicular offset) and keep longest per distinct line
+      const lines = [];
+      for (const m of cl.members) {
+        const existing = lines.find(l => Math.abs(l.offset - m.offset) < 14);
+        if (!existing) lines.push(m);
+        else if (m.len > existing.len) {
+          existing.seg = m.seg; existing.len = m.len; existing.offset = m.offset;
+        }
+      }
+      if (lines.length >= 2) {
+        groups.push({ dir: cl.u, segments: lines.map(l => l.seg) });
+      }
+    }
+    // Sort by group size descending, limit to top 3 distinct parallel families
+    groups.sort((a, b) => b.segments.length - a.segments.length);
+    return groups.slice(0, 3).map((g, i) => ({ groupIdx: i + 1, ...g }));
+  }
+
   function anglePaths(vertex, p1, p2, r = 24, arcs = 1) {
     const a1 = Math.atan2(p1.y - vertex.y, p1.x - vertex.x);
     const a2 = Math.atan2(p2.y - vertex.y, p2.x - vertex.x);
@@ -1015,7 +1169,7 @@
   return {
     dist, sub, add, scale, norm, rot, cross, triArea,
     circleIntersections, equilateralThird, footOfPerp,
-    anglePaths, buildSceneFromDSL,
+    anglePaths, rightAnglePaths, parallelMarkPath, detectRightAngles, detectParallelGroups, buildSceneFromDSL,
     SHAPE_REGISTRY, registerShape, getShapeRules, describeShape,
     SHAPE_CONTROL_SPEC, squareFromEdge, regularPolygonFromEdge, circumcenter,
     EUCLID_TOOLS, registerTool, inferStepTools, createConstruction,
