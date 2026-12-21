@@ -119,6 +119,18 @@ def extract_book(xml_path: str, book_num: int):
                     }
                     print(f"AUTO-REPAIRED ({xml_path}): Split merged Prop {book_num}.{i} out of {book_num}.{i - 1} at para {split_idx}!")
 
+        # Auto-repair premature Perseus XML <div2> split (e.g., Greek XIII.4 proof placed inside XIII.5)
+        for i in range(1, max_n):
+            p_cur = props.get(str(i), {}).get("paragraphs", [])
+            p_nxt = props.get(str(i + 1), {}).get("paragraphs", [])
+            if len(p_cur) == 1 and len(p_nxt) >= 3 and not re.search(r"ὅπερ ἔδει|Q\.\s*E\.\s*[DF]", p_cur[0]):
+                for idx, p in enumerate(p_nxt[:-1]):
+                    if re.search(r"(?:ὅπερ ἔδει (?:δεῖξαι|ποιῆσαι)\.?|καταγεγράφθω τὸ σχῆμα\.[\s\S]*τριπλάσι)", p.strip()):
+                        props[str(i)]["paragraphs"] = p_cur + p_nxt[:idx + 1]
+                        props[str(i + 1)]["paragraphs"] = p_nxt[idx + 1:]
+                        print(f"AUTO-REPAIRED ({xml_path}): Moved leaked proof paras 0..{idx} from {book_num}.{i + 1} back to {book_num}.{i}!")
+                        break
+
         missing = [i for i in range(1, max_n + 1) if str(i) not in props]
         if missing:
             print(f"WARNING ({xml_path}): Missing proposition numbers in Book {book_num}: {missing}")

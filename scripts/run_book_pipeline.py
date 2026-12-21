@@ -35,11 +35,18 @@ def main():
     parser.add_argument("--book", type=int, help="Target book number (e.g. 3)")
     parser.add_argument("--pdf-start", type=int, help="First 1-based PDF page in Servít 1907 PDF")
     parser.add_argument("--pdf-end", type=int, help="Last 1-based PDF page in Servít 1907 PDF")
-    parser.add_argument("--skip-gemma-mod", action="store_true", help="Skip local Gemma modernization (prepare for Gold pass)")
+    parser.add_argument(
+        "--model-mode",
+        choices=["large", "local-gemma"],
+        default="large",
+        help="Model mode for OCR cleanup, alignment & Czech modernization (default: 'large' — uses only the large model, never local Gemma).",
+    )
+    parser.add_argument("--skip-gemma-mod", action="store_true", help="Legacy alias for --model-mode large")
     parser.add_argument("--rebuild-web", action="store_true", help="Rebuild DAG, SVG previews, and unified web app")
     args = parser.parse_args()
 
     py = sys.executable
+    use_large_only = (args.model_mode == "large") or args.skip_gemma_mod
 
     if args.book:
         n = args.book
@@ -55,11 +62,16 @@ def main():
 
         servit_raw = f"ocr_work/servit_raw_book{n}.json"
         aligned_out = f"data/book{n}_aligned.json"
-        if os.path.exists(servit_raw):
+        gold_script = f"scripts/build_book{n}_gold.py"
+        if use_large_only and os.path.exists(gold_script):
+            run_step(f"3. Large-Model Verse-by-Verse Gold Build (Book {n}, no local Gemma)", [py, gold_script])
+            rep_out = f"data/validation_report_book{n}.json"
+            run_step(f"4. Validate Corpus (Book {n})", [py, "scripts/validate_corpus.py", aligned_out, rep_out])
+        elif os.path.exists(servit_raw):
             cmd = [py, "scripts/process_book.py", "--book", str(n), "--perseus", perseus_out, "--servit-raw", servit_raw, "--out", aligned_out]
-            if args.skip_gemma_mod:
+            if use_large_only:
                 cmd.append("--skip-gemma-mod")
-            run_step(f"3. Align + Chunked Gemma OCR + Atomic Split (Book {n})", cmd)
+            run_step(f"3. Align + Atomic Split (Book {n}, mode={args.model_mode})", cmd)
             run_step(f"3b. Multilingual Atomic Proof Split (Book {n})", [py, "scripts/analyze_and_split_proofs.py", "--apply", aligned_out])
 
             rep_out = f"data/validation_report_book{n}.json"
