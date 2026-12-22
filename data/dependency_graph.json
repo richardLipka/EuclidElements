@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_nodes": 552,
-    "total_edges": 2486,
-    "max_layer": 38
+    "total_edges": 2495,
+    "max_layer": 37
   },
   "nodes": [
     {
@@ -123,7 +123,7 @@
       "title_en": "A straight line is a line which lies evenly with the points on itself.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 8
+      "out_degree": 7
     },
     {
       "id": "I.Post.4",
@@ -219,7 +219,7 @@
       "title_en": "And when the lines containing the angle are straight, the angle is called rectilineal.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 3
+      "out_degree": 2
     },
     {
       "id": "I.Def.10",
@@ -231,7 +231,7 @@
       "title_en": "When a straight line set up on a straight line makes the adjacent angles equal to one another, each of the equal angles is right, and the straight line standing on the other is called a perpendicular to that on which it stands.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 12
+      "out_degree": 11
     },
     {
       "id": "I.Def.12",
@@ -663,7 +663,7 @@
       "title_en": "Similar rectilineal figures are such as have their angles severally equal and the sides about the equal angles proportional.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 7
+      "out_degree": 10
     },
     {
       "id": "Def.VI.3",
@@ -1011,7 +1011,7 @@
       "title_en": "Similar solid figures are those contained by similar planes equal in multitude.",
       "layer": 0,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "Def.XI.10",
@@ -1467,7 +1467,7 @@
       "title_en": "Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.",
       "layer": 4,
       "in_degree": 2,
-      "out_degree": 17
+      "out_degree": 18
     },
     {
       "id": "V.11",
@@ -1479,7 +1479,7 @@
       "title_en": "Ratios which are the same with the same ratio are also the same with one another.",
       "layer": 4,
       "in_degree": 2,
-      "out_degree": 42
+      "out_degree": 45
     },
     {
       "id": "V.12",
@@ -1575,7 +1575,7 @@
       "title_en": "Parts have the same ratio as the same multiples of them taken in corresponding order.",
       "layer": 5,
       "in_degree": 2,
-      "out_degree": 6
+      "out_degree": 9
     },
     {
       "id": "VII.13",
@@ -1611,7 +1611,7 @@
       "title_en": "Two unequal magnitudes being set out, if from the greater there be subtracted a magnitude greater than its half, and from that which is left a magnitude greater than its half, and if this process be repeated continually, there will be left some magnitude which will be less than the lesser magnitude set out.",
       "layer": 5,
       "in_degree": 5,
-      "out_degree": 23
+      "out_degree": 11
     },
     {
       "id": "I.8",
@@ -1767,7 +1767,7 @@
       "title_en": "If a first magnitude have to a second the same ratio as a third has to a fourth, and the first be greater than the third, the second will also be greater than the fourth; if equal, equal; and if less, less.",
       "layer": 7,
       "in_degree": 5,
-      "out_degree": 10
+      "out_degree": 11
     },
     {
       "id": "V.20",
@@ -2307,7 +2307,7 @@
       "title_en": "In parallelogrammic areas the opposite sides and angles are equal to one another, and the diameter bisects the areas.",
       "layer": 12,
       "in_degree": 4,
-      "out_degree": 25
+      "out_degree": 26
     },
     {
       "id": "III.3",
@@ -2823,7 +2823,7 @@
       "title_en": "Straight lines which are parallel to the same straight line and are not in the same plane with it are also parallel to one another.",
       "layer": 15,
       "in_degree": 3,
-      "out_degree": 6
+      "out_degree": 7
     },
     {
       "id": "XI.29",
@@ -2843,11 +2843,11 @@
       "book": 12,
       "number": 16,
       "kind": "construction",
-      "title_cs": "Do většího ze dvou soustředných kruhů vepsati pravidelný sudostranný mnohoúhelník, který se nedotýká menšího kruhu.",
+      "title_cs": "Jsou-li dány dva soustředné kruhy, vepsat do většího kruhu rovnostranný mnohoúhelník o sudém počtu stran tak, aby se nedotýkal menšího kruhu.",
       "title_en": "Given two circles about the same centre, to inscribe in the greater circle an equilateral polygon with an even number of sides which does not touch the lesser circle.",
       "layer": 15,
       "in_degree": 4,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "I.24",
@@ -3027,7 +3027,7 @@
       "title_en": "If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal straight lines greater than the other.",
       "layer": 17,
       "in_degree": 2,
-      "out_degree": 3
+      "out_degree": 2
     },
     {
       "id": "I.32",
@@ -3207,7 +3207,7 @@
       "title_en": "If a parallelepipedal solid be cut by a plane through the diagonals of the opposite planes, the solid will be bisected by the plane.",
       "layer": 17,
       "in_degree": 4,
-      "out_degree": 3
+      "out_degree": 5
     },
     {
       "id": "I.39",
@@ -3243,7 +3243,7 @@
       "title_en": "If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.",
       "layer": 18,
       "in_degree": 2,
-      "out_degree": 3
+      "out_degree": 5
     },
     {
       "id": "II.2",
@@ -3459,7 +3459,7 @@
       "title_en": "In a circle the angles in the same segment are equal to one another.",
       "layer": 19,
       "in_degree": 4,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "III.27",
@@ -3483,7 +3483,7 @@
       "title_en": "To bisect a given circumference.",
       "layer": 19,
       "in_degree": 4,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "VI.1",
@@ -3495,7 +3495,7 @@
       "title_en": "Triangles and parallelograms which are under the same height are to one another as their bases.",
       "layer": 19,
       "in_degree": 9,
-      "out_degree": 59
+      "out_degree": 62
     },
     {
       "id": "VII.36",
@@ -4035,7 +4035,7 @@
       "title_en": "To two given straight lines to find a third proportional.",
       "layer": 21,
       "in_degree": 3,
-      "out_degree": 3
+      "out_degree": 2
     },
     {
       "id": "VI.12",
@@ -4167,7 +4167,7 @@
       "title_en": "In a given circle to inscribe a square.",
       "layer": 22,
       "in_degree": 8,
-      "out_degree": 5
+      "out_degree": 6
     },
     {
       "id": "VI.5",
@@ -4191,7 +4191,7 @@
       "title_en": "If two triangles have one angle equal to one angle and the sides about the equal angles proportional, the triangles will be equiangular and will have those angles equal which the corresponding sides subtend.",
       "layer": 22,
       "in_degree": 6,
-      "out_degree": 4
+      "out_degree": 5
     },
     {
       "id": "VI.7",
@@ -4799,10 +4799,10 @@
       "book": 12,
       "number": 1,
       "kind": "theorem",
-      "title_cs": "Podobné mnohoúhelníky vepsané do kruhů mají se k sobě jako čtverce nad jejich průměry.",
+      "title_cs": "Podobné mnohoúhelníky vepsané do kruhů jsou navzájem v poměru čtverců nad průměry těchto kruhů.",
       "title_en": "Similar polygons inscribed in circles are to one another as the squares on the diameters.",
       "layer": 24,
-      "in_degree": 7,
+      "in_degree": 10,
       "out_degree": 2
     },
     {
@@ -4827,7 +4827,7 @@
       "title_en": "About a given circle to circumscribe a square.",
       "layer": 25,
       "in_degree": 9,
-      "out_degree": 2
+      "out_degree": 3
     },
     {
       "id": "IV.14",
@@ -4926,18 +4926,6 @@
       "out_degree": 14
     },
     {
-      "id": "XII.2",
-      "short_id": "XII.2",
-      "book": 12,
-      "number": 2,
-      "kind": "theorem",
-      "title_cs": "Obsahy kruhů mají se k sobě jako čtverce nad jejich průměry (S₁ : S₂ = d₁² : d₂²).",
-      "title_en": "Circles are to one another as the squares on the diameters.",
-      "layer": 25,
-      "in_degree": 4,
-      "out_degree": 4
-    },
-    {
       "id": "IV.1",
       "short_id": "IV.1",
       "book": 4,
@@ -5032,6 +5020,18 @@
       "layer": 26,
       "in_degree": 3,
       "out_degree": 0
+    },
+    {
+      "id": "XII.2",
+      "short_id": "XII.2",
+      "book": 12,
+      "number": 2,
+      "kind": "theorem",
+      "title_cs": "Obsahy kruhů jsou navzájem v poměru čtverců nad jejich průměry.",
+      "title_en": "Circles are to one another as the squares on the diameters.",
+      "layer": 26,
+      "in_degree": 10,
+      "out_degree": 4
     },
     {
       "id": "XIII.8",
@@ -5151,7 +5151,7 @@
       "title_en": "Parallelepipedal solids which are on the same base and of the same height, and in which the extremities of the sides which stand up are not on the same straight lines, are equal to one another.",
       "layer": 27,
       "in_degree": 2,
-      "out_degree": 2
+      "out_degree": 1
     },
     {
       "id": "IV.11",
@@ -5831,10 +5831,10 @@
       "book": 12,
       "number": 3,
       "kind": "theorem",
-      "title_cs": "Každý trojboký jehlan lze rozdělit na dva shodné podobné trojboké jehlany a dva rovnoobjemové hranoly, jejichž součet je větší než polovina jehlanu.",
+      "title_cs": "Každý jehlan s trojúhelníkovou podstavou se dělí na dva shodné jehlany podobné navzájem i celému jehlanu a na dva stejné hranoly, které dohromady tvoří více než polovinu celého jehlanu.",
       "title_en": "Any pyramid which has a triangular base is divided into two pyramids equal and similar to one another, similar to the whole and having triangular bases, and into two equal prisms; and the two prisms are greater than the half of the whole pyramid.",
       "layer": 30,
-      "in_degree": 12,
+      "in_degree": 11,
       "out_degree": 2
     },
     {
@@ -5951,23 +5951,11 @@
       "book": 12,
       "number": 4,
       "kind": "theorem",
-      "title_cs": "Dělí-li se dva trojboké jehlany o stejné výšce podle XII.3, mají se součty jejich hranolů k sobě jako obsahy základen obou jehlanů.",
+      "title_cs": "Jsou-li dva trojboké jehlany o stejné výšce opakovaně děleny na dva shodné jehlany podobné celému a na dva stejné hranoly, pak se podstava jednoho má k podstavě druhého jako součet všech hranolů v prvním k součtu stejného počtu hranolů ve druhém.",
       "title_en": "If there be two pyramids of the same height which have triangular bases, and each of them be divided into two pyramids equal to one another and similar to the whole, and into two equal prisms, then, as the base of the one pyramid is to the base of the other pyramid, so will all the prisms in the one pyramid be to all the prisms, being equal in multitude, in the other pyramid.",
       "layer": 31,
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 1
-    },
-    {
-      "id": "XII.9",
-      "short_id": "XII.9",
-      "book": 12,
-      "number": 9,
-      "kind": "theorem",
-      "title_cs": "V trojbokých jehlanech stejného objemu jsou obsahy základen nepřímo úměrné výškám (V₁ = V₂ ⇔ S₁ : S₂ = h₂ : h₁).",
-      "title_en": "In equal pyramids which have triangular bases the bases are reciprocally proportional to the heights; and those pyramids in which the bases are reciprocally proportional to the heights are equal.",
-      "layer": 31,
-      "in_degree": 4,
-      "out_degree": 0
     },
     {
       "id": "XIII.17",
@@ -6179,7 +6167,7 @@
       "book": 12,
       "number": 5,
       "kind": "theorem",
-      "title_cs": "Objemy trojbokých jehlanů o stejné výšce mají se k sobě jako obsahy jejich základen (V₁ : V₂ = S₁ : S₂).",
+      "title_cs": "Jehlany o téže výšce, které mají trojúhelníkové základny, jsou k sobě navzájem v poměru svých základen.",
       "title_en": "Pyramids which are of the same height and have triangular bases are to one another as the bases.",
       "layer": 32,
       "in_degree": 6,
@@ -6383,10 +6371,10 @@
       "book": 12,
       "number": 6,
       "kind": "theorem",
-      "title_cs": "Objemy mnohoúhelníkových jehlanů o stejné výšce mají se k sobě jako obsahy jejich základen.",
+      "title_cs": "Jehlany o téže výšce, které mají mnohoúhelníkové základny, jsou k sobě navzájem v poměru svých základen.",
       "title_en": "Pyramids which are of the same height and have polygonal bases are to one another as the bases.",
       "layer": 33,
-      "in_degree": 4,
+      "in_degree": 3,
       "out_degree": 2
     },
     {
@@ -6395,11 +6383,11 @@
       "book": 12,
       "number": 7,
       "kind": "theorem",
-      "title_cs": "Každý trojboký hranol lze rozložit na tři rovnoobjemové trojboké jehlany (důsledek: objem jehlanu je třetinou objemu hranolu, V = ⅓ S·h).",
+      "title_cs": "Každý hranol s trojúhelníkovou základnou se rozkládá na tři objemově stejné jehlany s trojúhelníkovými základnami (Důsledek: každý jehlan je třetinou hranolu o téže základně a stejné výšce).",
       "title_en": "Any prism which has a triangular base is divided into three pyramids equal to one another which have triangular bases.",
       "layer": 33,
-      "in_degree": 3,
-      "out_degree": 2
+      "in_degree": 2,
+      "out_degree": 3
     },
     {
       "id": "XIII.11",
@@ -6467,23 +6455,35 @@
       "book": 12,
       "number": 8,
       "kind": "theorem",
-      "title_cs": "Objemy podobných trojbokých (a mnohoúhelníkových) jehlanů mají se k sobě v trojnásobném poměru odpovídajících hran (V₁ : V₂ = a₁³ : a₂³).",
+      "title_cs": "Podobné jehlany s trojúhelníkovými základnami jsou v trojnásobném (krychlovém) poměru svých odpovídajících si hran.",
       "title_en": "Similar pyramids which have triangular bases are in the triplicate ratio of their corresponding sides.",
       "layer": 34,
-      "in_degree": 7,
+      "in_degree": 12,
       "out_degree": 2
     },
     {
-      "id": "XII.11",
-      "short_id": "XII.11",
+      "id": "XII.9",
+      "short_id": "XII.9",
       "book": 12,
-      "number": 11,
+      "number": 9,
       "kind": "theorem",
-      "title_cs": "Objemy kuželů a válců o stejné výšce mají se k sobě jako obsahy jejich kruhových základen (V₁ : V₂ = S₁ : S₂).",
-      "title_en": "Cones and cylinders which are of the same height are to one another as their bases.",
+      "title_cs": "U objemově stejných jehlanů s trojúhelníkovými základnami jsou základny nepřímo úměrné výškám; a jehlany, jejichž základny jsou nepřímo úměrné výškám, mají stejný objem.",
+      "title_en": "In equal pyramids which have triangular bases the bases are reciprocally proportional to the heights; and those pyramids in which the bases are reciprocally proportional to the heights are equal.",
       "layer": 34,
-      "in_degree": 7,
-      "out_degree": 4
+      "in_degree": 6,
+      "out_degree": 0
+    },
+    {
+      "id": "XII.10",
+      "short_id": "XII.10",
+      "book": 12,
+      "number": 10,
+      "kind": "theorem",
+      "title_cs": "Každý kužel je třetinou válce, který má tutéž základnu jako on a stejnou výšku.",
+      "title_en": "Any cone is a third part of the cylinder which has the same base with it and equal height.",
+      "layer": 34,
+      "in_degree": 8,
+      "out_degree": 3
     },
     {
       "id": "XIII.16",
@@ -6498,28 +6498,28 @@
       "out_degree": 1
     },
     {
-      "id": "XII.10",
-      "short_id": "XII.10",
+      "id": "XII.11",
+      "short_id": "XII.11",
       "book": 12,
-      "number": 10,
+      "number": 11,
       "kind": "theorem",
-      "title_cs": "Objem každého kužele je třetinou objemu válce na téže základně a o téže výšce (V = ⅓ πr²h).",
-      "title_en": "Any cone is a third part of the cylinder which has the same base with it and equal height.",
+      "title_cs": "Kužely a válce téže výšky se mají k sobě navzájem jako své základny.",
+      "title_en": "Cones and cylinders which are of the same height are to one another as their bases.",
       "layer": 35,
-      "in_degree": 10,
+      "in_degree": 7,
       "out_degree": 3
     },
     {
-      "id": "XII.13",
-      "short_id": "XII.13",
+      "id": "XII.12",
+      "short_id": "XII.12",
       "book": 12,
-      "number": 13,
+      "number": 12,
       "kind": "theorem",
-      "title_cs": "Protne-li rovina rovnoběžná s podstavami válec, dělí jeho objem v témže poměru jako jeho osu.",
-      "title_en": "If a cylinder be cut by a plane which is parallel to its opposite planes, then, as the cylinder is to the cylinder, so will the axis be to the axis.",
+      "title_cs": "Podobné kužely a válce jsou k sobě navzájem v trojnásobném poměru průměrů svých základen.",
+      "title_en": "Similar cones and cylinders are to one another in the triplicate ratio of the diameters in their bases.",
       "layer": 35,
-      "in_degree": 4,
-      "out_degree": 2
+      "in_degree": 16,
+      "out_degree": 1
     },
     {
       "id": "XII.17",
@@ -6527,10 +6527,10 @@
       "book": 12,
       "number": 17,
       "kind": "construction",
-      "title_cs": "Do větší ze dvou soustředných koulí vepsati mnohostěn, který se nedotýká povrchu menší koule.",
+      "title_cs": "Jsou-li dány dvě soustředné koule, vepsat do větší koule mnohostěn, který se svým povrchem nedotýká menší koule.",
       "title_en": "Given two spheres about the same centre, to inscribe in the greater sphere a polyhedral solid which does not touch the lesser sphere at its surface.",
       "layer": 35,
-      "in_degree": 24,
+      "in_degree": 22,
       "out_degree": 1
     },
     {
@@ -6546,54 +6546,6 @@
       "out_degree": 0
     },
     {
-      "id": "XII.12",
-      "short_id": "XII.12",
-      "book": 12,
-      "number": 12,
-      "kind": "theorem",
-      "title_cs": "Objemy podobných kuželů a válců mají se k sobě v trojnásobném poměru průměrů jejich základen (V₁ : V₂ = d₁³ : d₂³).",
-      "title_en": "Similar cones and cylinders are to one another in the triplicate ratio of the diameters in their bases.",
-      "layer": 36,
-      "in_degree": 14,
-      "out_degree": 1
-    },
-    {
-      "id": "XII.14",
-      "short_id": "XII.14",
-      "book": 12,
-      "number": 14,
-      "kind": "theorem",
-      "title_cs": "Objemy kuželů a válců na stejných základnách mají se k sobě jako jejich výšky (V₁ : V₂ = h₁ : h₂).",
-      "title_en": "Cones and cylinders which are on equal bases are to one another as their heights.",
-      "layer": 36,
-      "in_degree": 4,
-      "out_degree": 0
-    },
-    {
-      "id": "XII.15",
-      "short_id": "XII.15",
-      "book": 12,
-      "number": 15,
-      "kind": "theorem",
-      "title_cs": "V kuželech a válcích stejného objemu jsou obsahy základen nepřímo úměrné výškám (V₁ = V₂ ⇔ S₁ : S₂ = h₂ : h₁).",
-      "title_en": "In equal cones and cylinders the bases are reciprocally proportional to the heights; and those cones and cylinders in which the bases are reciprocally proportional to the heights are equal.",
-      "layer": 36,
-      "in_degree": 6,
-      "out_degree": 0
-    },
-    {
-      "id": "XII.18",
-      "short_id": "XII.18",
-      "book": 12,
-      "number": 18,
-      "kind": "theorem",
-      "title_cs": "Objemy koulí mají se k sobě v trojnásobném poměru jejich průměrů (V₁ : V₂ = d₁³ : d₂³).",
-      "title_en": "Spheres are to one another in the triplicate ratio of their respective diameters.",
-      "layer": 36,
-      "in_degree": 4,
-      "out_degree": 0
-    },
-    {
       "id": "IX.13",
       "short_id": "IX.13",
       "book": 9,
@@ -6601,9 +6553,33 @@
       "kind": "theorem",
       "title_cs": "Je-li v geometrické posloupnosti od jednotky první člen po jednotce prvočíslo p (1, p, p², p³, …), pak jedinými děliteli posledního členu pⁿ jsou předchozí mocniny p, p², …, pⁿ⁻¹.",
       "title_en": "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be prime, the greatest will not be measured by any except those which have a place among the proportional numbers.",
-      "layer": 37,
+      "layer": 36,
       "in_degree": 6,
       "out_degree": 2
+    },
+    {
+      "id": "XII.13",
+      "short_id": "XII.13",
+      "book": 12,
+      "number": 13,
+      "kind": "theorem",
+      "title_cs": "Protne-li se válec rovinou rovnoběžnou s jeho protějšími podstavami, má se dílčí válec k dílčímu válci jako příslušná část osy k části osy.",
+      "title_en": "If a cylinder be cut by a plane which is parallel to its opposite planes, then, as the cylinder is to the cylinder, so will the axis be to the axis.",
+      "layer": 36,
+      "in_degree": 3,
+      "out_degree": 2
+    },
+    {
+      "id": "XII.18",
+      "short_id": "XII.18",
+      "book": 12,
+      "number": 18,
+      "kind": "theorem",
+      "title_cs": "Koule jsou k sobě navzájem v trojnásobném poměru svých průměrů.",
+      "title_en": "Spheres are to one another in the triplicate ratio of their respective diameters.",
+      "layer": 36,
+      "in_degree": 4,
+      "out_degree": 0
     },
     {
       "id": "IX.32",
@@ -6613,7 +6589,7 @@
       "kind": "theorem",
       "title_cs": "Každé číslo vzniklé postupným zdvojnásobováním od dvojky (2ⁿ) je jen sudosudé.",
       "title_en": "Each of the numbers which are continually doubled beginning from a dyad is even-times even only.",
-      "layer": 38,
+      "layer": 37,
       "in_degree": 2,
       "out_degree": 0
     },
@@ -6625,8 +6601,32 @@
       "kind": "theorem",
       "title_cs": "Věta o dokonalých číslech: je-li 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1 prvočíslo, pak 2ⁿ⁻¹(2ⁿ − 1) je číslo dokonalé.",
       "title_en": "If as many numbers as we please beginning from an unit be set out continuously in double proportion, until the sum of all becomes prime, and if the sum multiplied into the last make some number, the product will be perfect.",
-      "layer": 38,
+      "layer": 37,
       "in_degree": 9,
+      "out_degree": 0
+    },
+    {
+      "id": "XII.14",
+      "short_id": "XII.14",
+      "book": 12,
+      "number": 14,
+      "kind": "theorem",
+      "title_cs": "Kužely a válce o stejných základnách se mají k sobě navzájem jako své výšky.",
+      "title_en": "Cones and cylinders which are on equal bases are to one another as their heights.",
+      "layer": 37,
+      "in_degree": 3,
+      "out_degree": 0
+    },
+    {
+      "id": "XII.15",
+      "short_id": "XII.15",
+      "book": 12,
+      "number": 15,
+      "kind": "theorem",
+      "title_cs": "U objemově stejných kuželů a válců jsou základny nepřímo úměrné výškám; a kužely či válce, jejichž základny jsou nepřímo úměrné výškám, jsou si objemově rovny.",
+      "title_en": "In equal cones and cylinders the bases are reciprocally proportional to the heights; and those cones and cylinders in which the bases are reciprocally proportional to the heights are equal.",
+      "layer": 37,
+      "in_degree": 5,
       "out_degree": 0
     }
   ],
@@ -15384,7 +15384,15 @@
       "to": "XI.39"
     },
     {
+      "from": "Def.VI.1",
+      "to": "XII.1"
+    },
+    {
       "from": "I.32",
+      "to": "XII.1"
+    },
+    {
+      "from": "III.21",
       "to": "XII.1"
     },
     {
@@ -15393,6 +15401,14 @@
     },
     {
       "from": "III.31",
+      "to": "XII.1"
+    },
+    {
+      "from": "V.11",
+      "to": "XII.1"
+    },
+    {
+      "from": "VI.1",
       "to": "XII.1"
     },
     {
@@ -15408,15 +15424,35 @@
       "to": "XII.1"
     },
     {
-      "from": "X.1",
-      "to": "XII.1"
+      "from": "I.41",
+      "to": "XII.2"
+    },
+    {
+      "from": "III.30",
+      "to": "XII.2"
+    },
+    {
+      "from": "IV.6",
+      "to": "XII.2"
+    },
+    {
+      "from": "IV.7",
+      "to": "XII.2"
     },
     {
       "from": "V.11",
       "to": "XII.2"
     },
     {
+      "from": "V.14",
+      "to": "XII.2"
+    },
+    {
       "from": "V.16",
+      "to": "XII.2"
+    },
+    {
+      "from": "V.7",
       "to": "XII.2"
     },
     {
@@ -15448,7 +15484,7 @@
       "to": "XII.3"
     },
     {
-      "from": "I.Def.10",
+      "from": "I.41",
       "to": "XII.3"
     },
     {
@@ -15456,15 +15492,11 @@
       "to": "XII.3"
     },
     {
-      "from": "VI.11",
-      "to": "XII.3"
-    },
-    {
       "from": "VI.2",
       "to": "XII.3"
     },
     {
-      "from": "X.1",
+      "from": "VI.6",
       "to": "XII.3"
     },
     {
@@ -15480,6 +15512,10 @@
       "to": "XII.4"
     },
     {
+      "from": "V.15",
+      "to": "XII.4"
+    },
+    {
       "from": "V.16",
       "to": "XII.4"
     },
@@ -15488,11 +15524,11 @@
       "to": "XII.4"
     },
     {
-      "from": "X.1",
+      "from": "XI.17",
       "to": "XII.4"
     },
     {
-      "from": "XI.17",
+      "from": "XI.28",
       "to": "XII.4"
     },
     {
@@ -15540,10 +15576,6 @@
       "to": "XII.6"
     },
     {
-      "from": "X.1",
-      "to": "XII.6"
-    },
-    {
       "from": "XII.5",
       "to": "XII.6"
     },
@@ -15552,23 +15584,35 @@
       "to": "XII.7"
     },
     {
-      "from": "X.1",
+      "from": "XII.5",
       "to": "XII.7"
     },
     {
-      "from": "XII.5",
-      "to": "XII.7"
+      "from": "Def.VI.1",
+      "to": "XII.8"
+    },
+    {
+      "from": "Def.XI.9",
+      "to": "XII.8"
+    },
+    {
+      "from": "I.34",
+      "to": "XII.8"
     },
     {
       "from": "V.12",
       "to": "XII.8"
     },
     {
-      "from": "VI.20",
+      "from": "V.15",
       "to": "XII.8"
     },
     {
-      "from": "X.1",
+      "from": "VI.1",
+      "to": "XII.8"
+    },
+    {
+      "from": "VI.20",
       "to": "XII.8"
     },
     {
@@ -15584,6 +15628,10 @@
       "to": "XII.8"
     },
     {
+      "from": "XI.9",
+      "to": "XII.8"
+    },
+    {
       "from": "XII.7",
       "to": "XII.8"
     },
@@ -15596,11 +15644,19 @@
       "to": "XII.9"
     },
     {
-      "from": "X.1",
+      "from": "V.15",
+      "to": "XII.9"
+    },
+    {
+      "from": "XI.28",
       "to": "XII.9"
     },
     {
       "from": "XI.34",
+      "to": "XII.9"
+    },
+    {
+      "from": "XII.7",
       "to": "XII.9"
     },
     {
@@ -15620,15 +15676,7 @@
       "to": "XII.10"
     },
     {
-      "from": "XI.30",
-      "to": "XII.10"
-    },
-    {
       "from": "XI.32",
-      "to": "XII.10"
-    },
-    {
-      "from": "XII.11",
       "to": "XII.10"
     },
     {
@@ -15672,6 +15720,10 @@
       "to": "XII.11"
     },
     {
+      "from": "Def.VI.1",
+      "to": "XII.12"
+    },
+    {
       "from": "Def.XI.24",
       "to": "XII.12"
     },
@@ -15680,11 +15732,11 @@
       "to": "XII.12"
     },
     {
-      "from": "I.Def.9",
+      "from": "IV.6",
       "to": "XII.12"
     },
     {
-      "from": "IV.6",
+      "from": "V.11",
       "to": "XII.12"
     },
     {
@@ -15697,6 +15749,10 @@
     },
     {
       "from": "V.22",
+      "to": "XII.12"
+    },
+    {
+      "from": "VI.1",
       "to": "XII.12"
     },
     {
@@ -15736,16 +15792,8 @@
       "to": "XII.13"
     },
     {
-      "from": "X.1",
-      "to": "XII.13"
-    },
-    {
       "from": "XII.11",
       "to": "XII.13"
-    },
-    {
-      "from": "X.1",
-      "to": "XII.14"
     },
     {
       "from": "XII.10",
@@ -15769,10 +15817,6 @@
     },
     {
       "from": "V.9",
-      "to": "XII.15"
-    },
-    {
-      "from": "X.1",
       "to": "XII.15"
     },
     {
@@ -15812,10 +15856,6 @@
       "to": "XII.17"
     },
     {
-      "from": "I.25",
-      "to": "XII.17"
-    },
-    {
       "from": "I.26",
       "to": "XII.17"
     },
@@ -15825,10 +15865,6 @@
     },
     {
       "from": "I.47",
-      "to": "XII.17"
-    },
-    {
-      "from": "I.Def.4",
       "to": "XII.17"
     },
     {
@@ -15849,10 +15885,6 @@
     },
     {
       "from": "VI.8",
-      "to": "XII.17"
-    },
-    {
-      "from": "X.1",
       "to": "XII.17"
     },
     {
@@ -15892,15 +15924,19 @@
       "to": "XII.17"
     },
     {
+      "from": "XII.16",
+      "to": "XII.17"
+    },
+    {
       "from": "XII.8",
       "to": "XII.17"
     },
     {
-      "from": "V.16",
+      "from": "V.11",
       "to": "XII.18"
     },
     {
-      "from": "X.1",
+      "from": "V.16",
       "to": "XII.18"
     },
     {

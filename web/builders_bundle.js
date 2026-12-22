@@ -21506,7 +21506,7 @@
           const d1 = (2 * r1 / 40).toFixed(2), d2 = (2 * r2 / 40).toFixed(2);
           const rat = ((r1 * r1) / (r2 * r2)).toFixed(3);
           const segNames = ["AE", "AM", "BA", "BE", "BM", "FL", "FN", "GF", "GL", "GN"];
-          const polyNames = ["ABC", "ABCDE", "FGH", "FGHKL"];
+          const polyNames = ["ABC", "ABCDE", "ABE", "ABM", "AEB", "AMB", "BAE", "BAM", "FGH", "FGHKL", "FGL", "FGN", "FLG", "FNG", "GFL", "GFN"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
           const points = [], segments = [], polygons = [], seenPt = new Set();
           polygons.push({ id: 'pPoly1', pts: p1, step: 1, areaGroup: 'A' }, { id: 'pPoly2', pts: p2, step: 1, areaGroup: 'B' });
@@ -21554,9 +21554,9 @@
           const p1 = reg(c1, r1), p2 = reg(c2, r2);
           const d1 = (2 * r1 / 40).toFixed(2), d2 = (2 * r2 / 40).toFixed(2);
           const rat = ((r1 * r1) / (r2 * r2)).toFixed(3);
-          const segNames = ["BD", "E", "EF", "F", "FG", "FH", "G", "GH", "H", "HE", "K", "L", "M", "S"];
-          const polyNames = ["ABCD", "EFGH", "EKF", "FLG"];
-          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "S", "T"];
+          const segNames = ["BD", "E", "EF", "EK", "F", "FG", "FH", "FL", "G", "GH", "GM", "H", "HE", "HN", "K", "KF", "L", "LG", "M", "MH", "N", "NE", "S"];
+          const polyNames = ["ABCD", "AOBPCQDR", "EFGH", "EKF", "EKFLGMHN", "FLG", "GMH", "HNE"];
+          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T"];
           const points = [], segments = [], polygons = [], seenPt = new Set();
           polygons.push({ id: 'pPoly1', pts: p1, step: 1, areaGroup: 'A' }, { id: 'pPoly2', pts: p2, step: 1, areaGroup: 'B' });
           const segPairs = [
@@ -21607,8 +21607,8 @@
           const P = (pt) => project3D(pt, cam, 280, 230);
           const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
           const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
-          const segNames = ["AB", "AD", "BC", "CA", "D", "DB", "DC", "E", "F", "G", "H", "HE", "K", "L"];
-          const polyNames = ["ABC", "ABCD", "EAH", "HEBK"];
+          const segNames = ["AB", "AD", "AE", "AH", "BC", "BF", "CA", "D", "DB", "DC", "DH", "DL", "E", "EB", "EF", "EG", "EK", "F", "FC", "FG", "G", "GH", "H", "HE", "HK", "K", "KD", "KF", "KL", "L", "LH"];
+          const polyNames = ["ABC", "ABCD", "ADB", "ADC", "AEG", "AEGH", "AEH", "AHG", "BAC", "BKF", "DBC", "DHK", "DKL", "DLH", "EAH", "EBF", "EBFG", "EBKH", "EHG", "GFC", "HEBK", "HKD", "HKFG", "HKL", "HKLD", "HLD", "KDL", "KFCL", "KHD", "KHL", "LCGH"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
@@ -21663,9 +21663,9 @@
           const P = (pt) => project3D(pt, cam, 280, 230);
           const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
           const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
-          const segNames = ["AB", "AL", "BC", "BO", "EF", "G", "GC", "H", "LC", "LO", "N", "OC", "PM", "ST"];
-          const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
-          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "S", "T", "U"];
+          const segNames = ["AB", "AL", "BC", "BO", "EF", "FV", "G", "GC", "H", "LC", "LO", "N", "OC", "PM", "ST"];
+          const polyNames = ["ABC", "ABCG", "DEF", "DEFH", "KBOL", "LOC", "PMN", "PMNG", "QEVR", "RVF", "STU", "STUH"];
+          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
             { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
@@ -21719,9 +21719,9 @@
           const P = (pt) => project3D(pt, cam, 280, 230);
           const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
           const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
-          const segNames = ["G", "H"];
-          const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
-          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "Q", "R", "S", "T", "U"];
+          const segNames = ["G", "H", "W"];
+          const polyNames = ["ABC", "ABCG", "DEF", "DEFH", "DQRS", "STUH"];
+          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "Q", "R", "S", "T", "U", "W"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
             { id: 'pBase', pts: [A, B, C], step: 1, areaGroup: 'C' },
@@ -21776,7 +21776,7 @@
           const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
           const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["AC", "AD", "FH", "FK", "M", "N"];
-          const polyNames = ["ABCDE", "ABCM", "ACDM", "FGHKL"];
+          const polyNames = ["ABC", "ABCD", "ABCDE", "ABCDEM", "ABCDM", "ABCM", "ACD", "ACDM", "ADE", "ADEM", "FGH", "FGHKL", "FGHKLN", "FGHN"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
@@ -21832,7 +21832,7 @@
           const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
           const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["BD", "C", "CD", "D", "EC"];
-          const polyNames = ["ABC", "ABD", "ABED", "DEF"];
+          const polyNames = ["ABC", "ABCDEF", "ABD", "ABED", "BCE", "CAB", "CBE", "CEF", "DEB", "DEF", "EBC", "EBD", "ECF", "FCBE"];
           const ptNames = ["A", "B", "C", "D", "E", "F"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
@@ -21888,7 +21888,7 @@
           const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
           const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["AB", "BC", "BG", "BK", "BM", "BN", "DE", "EF", "EH", "EO", "EQ", "ER", "G", "H"];
-          const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
+          const polyNames = ["ABC", "ABCG", "ABG", "BGML", "DEF", "DEFH", "DEH", "EHQP", "GBC", "HEF"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
@@ -21944,7 +21944,7 @@
           const V = P(V3), A = P(A3), B = P(B3), C = P(C3);
           const M1 = P(mid3(V3, A3)), M2 = P(mid3(V3, B3)), M3 = P(mid3(V3, C3));
           const segNames = ["BM", "EQ", "G", "H"];
-          const polyNames = ["ABC", "ABCG", "DEF", "DEFH"];
+          const polyNames = ["ABC", "ABCG", "BGML", "DEF", "DEFH", "EHQP"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "L", "M", "P", "Q"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
@@ -21999,8 +21999,8 @@
           const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
           const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
           const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
-          const segNames = ["AB", "AE", "BC", "BF", "CD", "CG", "DA", "E", "EB", "F", "FC", "G", "GD", "H"];
-          const polyNames = ["ABCD", "AEB", "BFC", "CGD"];
+          const segNames = ["AB", "AE", "BC", "BF", "CD", "CG", "DA", "DH", "E", "EB", "F", "FC", "G", "GD", "H", "HA"];
+          const polyNames = ["ABCD", "AEB", "AEBFCGDH", "BFC", "CGD", "DHA"];
           const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
@@ -22060,9 +22060,9 @@
           const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
           const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
           const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
-          const segNames = ["AC", "AL", "EF", "EG", "EN", "FG", "GH", "HE", "KL", "MN", "O", "P", "R", "S"];
-          const polyNames = ["ABCD", "EFGH", "EQF", "HPE"];
-          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S"];
+          const segNames = ["AC", "AL", "EF", "EG", "EN", "EQ", "FG", "FR", "GH", "GS", "HE", "HP", "KL", "MN", "O", "P", "PE", "QF", "R", "RG", "S", "SH"];
+          const polyNames = ["ABCD", "DTAUBVCW", "DTAUBVCX", "EFGH", "EQF", "FRG", "GSH", "HPE", "HPEQFRGS"];
+          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
             { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
@@ -22121,9 +22121,9 @@
           const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
           const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
           const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
-          const segNames = ["BD", "EF", "FG", "FH", "GH", "HE", "KL", "L", "MN", "N", "O", "P", "R", "S"];
-          const polyNames = ["ABCD", "ABCDL", "EFGH", "EFGHN"];
-          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
+          const segNames = ["BD", "BK", "BT", "EF", "EP", "FG", "FH", "FM", "FQ", "GH", "GR", "HE", "HS", "KL", "KT", "L", "LB", "LT", "MN", "MP", "N", "NF", "NP", "O", "P", "PF", "QG", "R", "RH", "S", "SE"];
+          const polyNames = ["ABCD", "ABCDL", "ATBUCVDW", "ATBUCVDX", "BKL", "BKT", "BKTL", "EFGH", "EFGHN", "EPF", "EPFQGRHS", "FMN", "FMP", "FMPN", "FQG", "GRH", "HSE", "LBT", "LKB", "LKT", "LTB", "LTK", "NFP", "NMF", "NMP", "NPF", "NPM", "PMF", "PMN", "TKB", "TKL"];
+          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
             { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
@@ -22182,9 +22182,9 @@
           const L = P({ x: -rx, y: yBot, z: 0 }), R = P({ x: rx, y: yBot, z: 0 });
           const TL = P({ x: -rx, y: yTop, z: 0 }), TR = P({ x: rx, y: yTop, z: 0 });
           const Fb = P({ x: 0, y: yBot, z: rx }), Bb = P({ x: 0, y: yBot, z: -rx });
-          const segNames = ["AB", "AD", "BG", "CD", "EF", "EK", "EN", "GD", "GH", "K", "KF", "L", "M", "NL"];
+          const segNames = ["AB", "AD", "BG", "CD", "EF", "EK", "EN", "FO", "GD", "GH", "K", "KF", "KL", "L", "LM", "M", "MK", "NL", "OM", "PQ", "PW", "PX", "QG", "QR", "RB", "RS", "TU", "VW", "WG", "XG"];
           const polyNames = [];
-          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
+          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           rawPolys.push(
             { id: 'pBotDisk', pts: botRing, step: 1, areaGroup: 'A' },
@@ -22431,9 +22431,9 @@
           const mer1 = ring3D({ x: 0, y: 0, z: 0 }, r1, 'yz', 24).map(v => project3D(v, cam, c1.x, c1.y));
           const eq2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'xz', 24).map(v => project3D(v, cam, c2.x, c2.y));
           const mer2 = ring3D({ x: 0, y: 0, z: 0 }, r2, 'yz', 24).map(v => project3D(v, cam, c2.x, c2.y));
-          const segNames = ["A", "AO", "BD", "BE", "BK", "BO", "CE", "KA", "KL", "KN", "LM", "ME", "N", "O"];
-          const polyNames = ["BCDE", "BOD", "FGH", "KON"];
-          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"];
+          const segNames = ["A", "AG", "AO", "AY", "BA", "BD", "BE", "BK", "BO", "BP", "BV", "BZ", "CE", "DV", "DZ", "KA", "KD", "KL", "KN", "KO", "KS", "KV", "KW", "KX", "KZ", "LM", "ME", "N", "O", "PQ", "PV", "QR", "RO", "SP", "ST", "SW", "SX", "TQ", "TU", "UO", "UR", "VA", "WA", "WV", "XA", "XB", "YB", "YK", "ZA"];
+          const polyNames = ["BCDE", "BED", "BKD", "BOD", "FGH", "KBPS", "KON", "SPQT", "TQRU", "URO"];
+          const ptNames = ["A", "B", "C", "D", "E", "F", "G", "H", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"];
           const points = [], segments = [], rawPolys = [], seenPt = new Set();
           oct1.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS1_' + idx, pts: fc.map(k => v1[k]), step: 2, areaGroup: 'A' }));
           oct2.faces.forEach((fc, idx) => rawPolys.push({ id: 'pS2_' + idx, pts: fc.map(k => v2[k]), step: 2, areaGroup: 'B' }));
