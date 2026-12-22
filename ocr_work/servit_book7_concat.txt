@@ -1,0 +1,1735 @@
+=== PAGE 55R ===
+108
+
+buď AX ACB; tedy X ACE + ACB — ABC4+- BAC+- ACB. Avšak
+ABC4 BAC++ ACB = 2 R; tedy též ACE- ACB = 2 R. Na nějaké tedy
+přímce AC a v bodě na ní C dvě přímky BC, CE na protivných
+stranách ležíce činí úhly styčné ACF 4 ACB rovnými dvěma pravým;
+tedy BC s CE jsou v přímce (I. X1v.).
+
+Když se tedy dva trojúhelníky mající dvě a dvě — —.
+
+XXXIII.
+
+Vestejných kruzíchúhly mají sek sobě jak oblouky,
+na nichž stojí, ať jsou středové, ať obvodové.
+
+Stejnými kruhy buďtež ABC, DEF a úhly středovými pří G, H
+buďte BGC, EHř, obvodovými pak BAC, BEDF, pravím, že
+ABGC: EHF = obl. BC: obl. EF=A BAC: EDF.
+
+Nuže budiž oblouku C rovných po řadě několik CK, KL,
+oblouku pak EF rovných několik FM, MN, a veďme spojnice GK,
+GL, HM, HN.
+
+Ježto tedy obl. BC—= CK= KL, též ABGC=CGK= KCL,; tedy
+jakým násobkem oblouku ZC jest BL, takým násobkem úhlu BGC
+jest AX BGL. Z téže příčiny ovšem též, jakým násobkem oblouku HH
+jest VE, takým násobkem
+úhlu EHF jest NHZ. Jest-li
+
+tedy obl. BL = EN, je též D
+A BGL = EHN, pakli BL> A
+
+EN, též a BGL > EHL, 7
+pakli menší, menší. Když
+tedy jsou čtyři veličiny, dva
+oblouky BC, EF advaúhly p poj
+BGC, EHF, za stejné ná- z
+sobky ublouku BC a úhlu K F Mm NN
+BGC vzaty jsou obl. BL a
+A BGL, oblouku pak EF a úhlu EHI oblouk EN a A EHN. 1 do-
+kázáno, když obl. BL > EN, že též A BGL>> EHN, pakli roven,
+roven, pakli menší, menší. f['edy obl. BC: EF=ABGC:EHF. Avšak
+ABĚC:EHF = Z BAC: EDF (V. xv), neboť ony jsou dvojnásobky
+těchto (IIÍ. xx.). Tedy též obl. BC: EF= AX BGC:EHF= 3 BAC: EDF.
+Tedy ve stejných kruzích úhly mají se k sobě, jak oblouky, na
+nichž stojí, ať jsou středové, ať obvodové; což právě bylo dokázati.
+
+Kniha sedmá.
+Výměry.
+
+? 1. Jednotka jest, dle níž každé věci říká se jedna.
+9 2. Číslo pak je množství složené z jednotek.)
+
+1) Dle toho jednotka není číslo.
+
+=== PAGE 56L ===
+3. Díl čísla většího jest číslo menší, když se jím větší doměřuje.
+4. Díly pak, když se nedoměřuje.?)
+5. Násobek čísla menšího je číslo větší, když se menším doměřuje.
+W 6. Sudé jest číslo, když se půlí.
+e 7. Liché pak, které se nepůlí neboli které jednotkou se liší od
+sudého. :
+8. Sudosudé jest číslo, které se měří číslem sudým dle čísla sudého.
+9. Sudoliché pak, které se měří číslem sudým dle čísla lichého.
+[Lichosudé jest, které se měří číslem lichým dle čísla sudého.]
+10. Licholiché pak, které se měří číslem lichým dle čísla lichého.
+© 11. Kmenné jest číslo (prvočíslo), které měří jednotka jediná.
+12. Kmenná navzájem jsou čísla, jež měří jednotka jediná jakožto
+míra společná.
+9© 13. Složené jest číslo, které se nějakým číslem doměřuje.
+14. Složená pak navzájem jsou čísla, jež se doměřují nějakým číslem
+jakožto měrou společnou.
+15. Pravíme, že číslo číslem se násobí, když násobené (násobenec)
+tolikrát se složí, kolik v druhém jest jednotek, a nějaké vznikne.
+16. Když se dvě čísla vespolek znásobí a dají číslo, vzniklé zove se
+rovinným (rovinou), stranami pak jeho (jejími) čísla vespolek
+znásobená.
+17. Když pak se tři čísla vespolek znásobí a dají číslo, vzniklé jest
+tělesové, stranami pak jeho jsou čísla vespolek znásobená.
+18. Čtvercové jest číslo tolikéžkrát stejné neboli které je násobkem
+dvou stejných čísel.
+19. Krychlové jest číslo tolikéžkrát stejné tolikéžkrát neboli které
+je násobkem tří stejných čísel. .
+20. Císla jsou úměrná, když první je stejným násobkem druhého
+jako třetí čtvrtého nebo týmž dílem nebo týmiž díly.
+21. Podobná jsou čísla rovinná a tělesová, která mají strany úměrné.
+22. Plné jest číslo, jež se rovná součtu svých dílů.
+
+Jsou-li dána dvě čísla mestejná a odčítá-li se stří-
+davě vždy menší od většího, když zbývající předchá-
+zejícího nikdy nedoměřuje, dokud nezbude jednotka,
+počáteční čísla budounavzájem kmenná.
+
+Nuže ze dvou čísel 4B, CD, odčítá-li se střídavě vždy menší
+od většího, zbývající nikdy nedoměřuj předcházejícího, dokud nezbude
+jednotka; pravím, že AB, CD jsou navzájem čísla kmenná, t. j. že
+AB, CD doměřuje jednotka jediná. >
+
+Neboť nejsou-li 4B, CD čísla navzájem kmenná, bude je měřiti?)
+
+?) Čtvrtí, třetinou, pětinou atd. číslo se doměřuje; tedy čtvrt je díl čísla většího,
+rovněž '/;, '/, atd. Avšak */, jsou díly čísla většího, rovněž */„, */; atd.
+
+3%) Měří, doměřuje, jest něčemu měrou — jsou výrazy souznačné.
+
+=== PAGE 56R ===
+nějaké číslo.. Měř je a buď to E; „a "CD měříc BF
+ostavuj menší sebe FA, A/' pak měříc DG ostavuj
+menší sebe GC a GC měříc FH ostavuj jednotku HA.
+
+Ježto tedy E měří CD, CD pak měří BF, tedy | z+ Č
+též E měří B/; měří však též celou veličinu BA;
+tedy též zbytek 4F bude měřiti. 4" pak měří JG; je
+tedy též E měří veličinu DG; jest však měrou
+i celému DC; tedy též zbytku CE bude měrou.
+CG však měří FH; tedy též E bude měřiti veličinu
+
+FH; jest však měrou též celému FA, tedy též F
+zbývající jednotce 4H bude měrou, ač je číslem;
+což právě nemožno. Tedy čísel AB, CD nebude B ln
+
+měřiti žádné číslo; pročež AB, CD jsou čísla na-
+vzájem kmenná; což právě bylo dokázati.
+
+IN.
+
+Jsou-li dána dvě čísla navzájem nekmenná, najdi
+největší jejich společnou míru.
+
+Danými dvěma čísly navzájem nekmennými buďtež AB, CD;
+má se tedy nalézti čísel AB, CD největší společná míra.
+
+Jestliže ovšem CZ měří veličinu AB a je též samo sobě měrou,
+tedy CD je společnou měrou čísel CD, AB, i zřejmo, že též největší,
+neboť žádné nad CD větší nebude čísla CD měřiti.
+
+Pakli CD neměří čísla 4B, budeme-li z čísel AĎ, CD střídavě
+vždy menší od většího odčítati, zbude nějaké číslo, jež bude měrou
+předcházejícího. Jednotka zajisté nezbude, sice budou 4B, CD navzájem
+kmennými, což však proti podmínce. Tedy zbude nějaké číslo, jež
+bude měrou předcházejícího. I ostavuj CZ měříc
+BE menší sebe EA, ZA pak měříc JP ostavuj AT
+menší sebe FC, CF pak AE doměřuj. Ježto tedy
+CF měří AE, AE pak měří DF, tedy CF bude měřiti
+DF; měří však i sebe, tedy těž celému CD bude
+měrou. CD však měří BE, tedy též CF měří veličinu
+BE; měří však též EA, protož i celému BA bude
+měrou; měří však též CD; CF tedy měří čísla AB,
+CD. Rročež CF je společnou měrou čísel AB, CD.
+
+Pravím ovšem, že též největší. Neboť není-li CPF |
+é4
+lp
+
+největší společnou měrou čísel AB, CD, bude čísla
+AB, CD měřiti číslo větší než CPF. Měř je a buď
+jím G. A ježto G měří CD, CD pak měří BF, tedy
+též G měří BE; jest však i celému BA měrou, tedy též zbytku AE
+bude měrou. AE však měří D/, pročež i G bude měřiti Dř; jest
+však i celému DC měrou, tedy též zbytku CZ“ bude měrou, větší
+menšímu; což právě nemožno. Tedy číslům AB, CD nebude měrou
+žádné číslo větší než CF; pročež CF je největší společnou měrou
+čísel AB, CD.
+
+10
+
+=== PAGE 57L ===
+106
+
+Důsledek.
+
+Z toho zajisté patrno, že když číslo dvě čísla doměřuje, též nej- š
+větší společnou míru jejich bude doměřovati*); což právě bylo do-j
+kázati. i
+
+II.
+
+Jsouli dána tři čísla navzájem nekmenná, najdil
+největší jejich společnou míru. |
+Danými třemi čísly navzájem nekmennými buďtež A, B, C; má se4
+tedy číslům A, B, C nalézti největší společná míra. 3
+Nuže za největší společnou míru čísel A,:
+B vezměme D; D zajisté buď měří C buď ho:
+neměří. Měř je dříve“*); i měří též A, B. D)
+E tedy měří A, B, C; tedy D je společnou měrou 4
+T d čisel 4, B, C Pravím ovšem, že též největší. j
+F Neboť nemají-li 4, B; C za největší společnou :
+míru D, bude čísla A4, B, C měřiti číslo větší i
+B > než DD). Měř je a buď jím £. Ježto tedy /£ měří 4
+C A, B, C, tedy bude měřiti též A, B, pročež |
+D bude měřiti i největší společnou míru čísel
+| r| A, B (VII. m. důsl.). Největší však společnou j
+: n měrou čísel A, B jest D, tedy £ jest měrou
+číslu D, větší menšímu ; což právě nemožno. Tedy čísel 4, B, C ne- |
+bude doměřovati žádné číslo větší než D; pročež D jest největší
+společnou měrou čísel A, B, C.
+: Neměř již D čísla C; pravím nejprve, že C, D nejsou navzájem 3
+kmennými. Neboť ježto A4, B, C nejsou navzájem kmennými, bude je
+měřiti nějaké číslo. Číslo měřící A, B, C bude zajisté též A4, B měřiti, 4
+a největší míra čísel 4, S bude měrou čísla DJ; jest pak měrou též
+čísla C'; tedy čísla D, C bude měřiti nějaké číslo; pročež D, © nejsou |
+navzájem kmennýmíi. Vezměme tedy za největší jejich společnou míru ]
+F.) A ježto /' měří D, D pak měří A, B, tedy též ' měří A4, B; jest |
+pak měrou též čísla C; tedy F měří A, B, C; pročež F je společnou +
+měrou čísel A, B, C. Pravím ovšem, že též největší. Neboť není-li F j
+největší společnou měrou čísel A, B, C, bude čísla A, B, C měřiti 3
+číslo větší než /. Měř je a buď jím G. A ježto G měří A, B, C, měří 4
+též 4, B, tedy měřiti bude též největší společnou míru čísel A, B.
+Největší však společná míra čísel A, B jest D; G tedy měří D; jest
+však měrou i čísla C; pročež G měří D, C. Protož i největší společnou :
+míru čísel D, C bude měřiti (VII m1. důsl.). Největší však společná
+míra čísel D, C jest F; tedy G je měrou číslu F, větší menšímu; což
+právě nemožno. Tedy čísel-4, B, C nebude doměřovati žádné číslo
+větší než H'; pročež /' je největší společnou měrou čísel 4, B, C; což
+právě bylo dokázati (nalézti).
+
+1) To číslo bude ovšem buď stejné s největší spol. měrou buď menší.
+
+") Vyobrazení dbá jen případu druhého, kdež D není spolu měrou čísla C.
+
+*) Svrchu vzato E za větší než D, což zde nemožno: označil jsem tedy společnou
+miru všech tří F a dále, že G> F
+
+=== PAGE 57R ===
+OR | | 107
+
+IV.
+
+Každé číslo menší každého čísla většího jest buďto
+dílem buďto díly.
+
+Dvěma čísly buďtež A, BC, a buď BC menší; pravím, že BC
+jest čísla A buďto dílem buďto díly.
+
+Neboť A, BC jsou buď navzájem kmennými
+buď nejsou. Buďtež A, BC dříve navzájem kmen-
+nými. Rozdělíme-li tedy BC v jednotky jeho, každá B
+zajisté jednotka z těch, kolik jich v BC, bude ně-
+jakým dílem čísla 4; pročež BC jsou díly čísla A.
+
+Nebuďte již 4, BC navzájem kmennými; BC za- A +
+jisté číslu 4 buď jest měrou buď není. Jestliže tedy
+BC měří A, jest BC dílem čísla A. Pakli ne, vezměme
+
++
+D za největší společnou míru čísel 4, BC i rozdělme ď
+BC v části BE, EF, FC stejné s D. A ježto D D
+měří A, jest D dílem čísla 4; D však je rovno i c
+
+každé z částí BF, EF, FC; tedy též každá z částí
+BE, EF, FC jest dílem čísla 4; pročež BC jsou díly čísla A.
+
+Tedy každé číslo menší — —.
+
+V.
+
+Když je číslo čísla dílem a jiné jiného je týmž
+dílem, též součet obou týmž dílem bude součtu, jakým
+jedno jednoho.
+
+Nuže buď A dílem čísla BC a jiné D jiného EF týmž dílem,
+jakým A čísla BC; pravím, že též 44 D součtu BC- EF týmž dílem
+jest, jakým A čísla BC.
+
+Neboť ježto takovým dílem, jakým jest A TB
+
+čísla BC, je též 2 čísla EF, tedy kolik jest čísel
+v BC stejných s A, tolik je též v EF stejných A
+s D. Rozdělme BC v části BG, GC stejné s A,
+EF pak v EH, HF stejné s D; bude zajisté
+počet BG, GC stejných s počtem ZH, HF. A ježto P
+BG= A a EH=D, též BG+EH = A+ D. H
+Z téže příčiny ovšem též GC+HF= A+D. 4 pD
+Kolik tedy v BC čísel stejných s A, tolik je též
+v (BC++ EF)stejných s (4+ D). Jakým tedy ná- + 1m
+sobkem jest BC čísla A, takovým jsou též
+
+BC+4+- EF součtu 44 D. Jakým tedy dílem čísla BC jest A, takovým
+jest i součet 44- D součtu BC- EF; což právě bylo dokázati.
+
+VI.
+
+Když je číslo čísla díly a jiné jiného týmiž díly,
+též součet obou bude týmiž díly součtu, jakými jedno
+jednoho.
+
+=== PAGE 58L ===
+108
+
+Nuže buď číslo 48 díly čísla C a jiné DE jiného F týmiž díly, 3
+jakými AB čísla C; pravím, že také součet
+
+I AB 4+ DE je týmiž díly součtu C++ F, jakými
+AB čísla C.
+
+] Neboť ježto týmiž díly, jakými jest 4B čísla |
+
+A C, je též DZ čísla F, tedy kolik dílů čísía C j
+
+..„ jest v AB, tolik dílů čísla /£ je též v DE. Roz: j
+
+C děleno buď AB v díly čísla C, totiž 4G, GB, a j
+
+F DE v díly čísla /; totiž DH, HE; bude zajisté j
+
+I“ H počet dílů 4G, GB roven počtu DH, HE. A ježto |
+
+týmž dílem, jakým jest AG čísla C, je též DH )
+
+čísla F, tedy jakým dílem čísla C jest 4G, týmž 4
+
+ly! pt dílem jest i součet AG + DH součtu C++
+
+(VII. v.). Z téže příčiny ovšem, jakým dílem čísla |
+
+C jest GB, i součet GB 4- HE je týmž dílem součtu C+-F. Tedy i
+
+jakými díly čísla C jest AB, týmiž díly součtu C++- F jest i součet j
+
+AB- DE; což právě bylo dokázati. Ť
+
+VII.
+
+Když je číslo čísla dílem, jakým odečtené odečte- |
+ného, také zbytek zbytku týmž dílem bude, jakým celek
+celku.
+Nuže buď číslo 48 dílem čísla CD, jakým odečtené 4E ode- )
+čteného CG; pravím, že též zbytek HB zbytku £D týmž dílem jest, 4
+jakým celek AB celku CD. ;
+
+Nuže jakým dílem čísla CF jest AE, budiž i EB týmž dílem |
+čísla CPF. A ježto, jakým dílem čísla CPF jest 4E, týmž dílem čísla
+CG je též EB, tedy jakým dílem čísla CPF jest 4E, týmž dílem čísla
+
+GF jest 4B. A jakým dílem čísla
+A F B CPF jest AE, za týž díl čísla CD 3
+vzato též AB; jakým tedy dílem ;
+, čísla GF je též AB, je také týmž
+F A náll Dp dílem čísla CD; pročež GF= CD. j
+Společným odečtěme CPF, tedy zbý- |
+vající GC= FD. A ježto, jakým dílem čísla C/' jest 4E, týmž dílem
+čísla GC je též EB a GC—= FD, tedy jakým dílem čísla CF jest AE,
+týmž dílem čísla FD je též E£W. Avšak jakým dílem čísla CF jest AZ,
+týmž dílem čísla CD) je též 48; tedy též zbytek EB je týmž dílem
+zbytku FP, jakým celek 48 celku CD; což právě bylo dokázati.
+
+VIII.
+
+Když je číslo čísla díly, jakými odečtené odečte-
+ného, také zbytek zbytku týmiž díly bude, jakými
+celek celku.
+
+Nuže buď číslo AB čísla CD díly, jakými odečtené 4E odečteného
+CF; pravím, že i zbytek £B zbytku FD týmiž díly jest, jakými celek
+AB celku CD.
+
+=== PAGE 58R ===
+shit hana or ita aa thí oianí hy knihu a ění ták tiku kt kl kán
+
+109
+
+Nuže vezměme GH za stejné s AB. Jakými tedy díly čísla CD
+jest GH, týmiž díly je též AF čísla CF. Rozděleno buď GH v díly
+čísla CD, totiž GK, KH, a AE v díly čísla CP, totiž AL, LE; bude
+
+zajisté počet GK, KH roven počtu AL; „ p D
+LE A ježto, jakým dílem čísla CD jest + + 4
+(+K, též AL je týmž dílem čísla CZ,
+
+avšak CD>> CF; tedy též GK>> AL. Budiž z K H
+
+AL= GM. Jakým tedy dílem čísla CD | m-——+————
+
+jest GK, též GM je týmž dílem čísla CZ; M M
+
+tedy též zbytek MK je týmž dílem zbytku 4 AR 2 B
+
+FD, jakým celek GK celku CD (VII. vr.). | -mn 1
+
+Ježto dále, jakým dílem čísla CD jest KH, týmž dílem čísla CZ je též
+EL, avšak CD > CF, tedy též HK>> EL. Budiž EL=— KN. Jakým tedy
+dílem čísla CD jest KH, týmž dílem čísla CF jest i KN; pročež
+i zbytek NH zbytku FD týmž dílem jest, jakým celek KH celku CD.
+Bylo však dokázáno, že též zbytek MK je týmž dílem zbytku 7D,
+jakým celek GK celku CD; protož i součet MK- NH je týmiž díly
+čísla D/, jakými celek HG celku CD. Součet pak MK+ NH—=— £B")
+a HG=— BA; tedy též zbytek EB je týmiž díly zbytku FD, jakými
+celek 48 celku CD; což právě bylo dokázati.
+
+IX.
+
+Když je číslo čísla dílem a jiné jiného je týmž
+dílem, také střídavě, jakým dílem nebo jakými díly
+jest první třetího, týmž dílem nebo týmiž díly bude
+též druhé čtvrtého.
+
+Nuže buď číslo A dílem čísla BC a jiné D jiného EF týmž
+dílem, jakým A čísla BC; pravím, že také střídavě, jakým dílem nebo
+díly čísla D jest A, týmž dílem nebo díly čísla EF je též BC.
+
+Neboť ježto, jakým dílem čísla BC jest A, týmž dílem čísla EF
+je též DJ; kolik tedy čísel stejných s A jest v BC,
+
+tolik stejných s D je též v EF. Rozděleno buď TF
+BC ve stejná s A, totiž BG, GC, a EF ve stejná B
+
+s D totiž EH, HP; bude zajisté počet BG, GC.
+roven počtu E£H, HF.
+
+A ježto BG —= GC a též EH=— HF a počet
+BG, GC jest roven počtu EH, HF, tedy jakým +H
+dílem nebo díly čísla EH jest BG, týmž dílem +
+nebo týmiž díly čísla HF jest i GC; pročež také „m
+jakým dílem nebo díly čísla ZH jest BG, týmž
+dílem nebo týmiž díly jest i součet BC součtu EP,
+(VIL. v. v1.). Avšak BG = A a EH = D ; jakým tedy C im
+dílem nebo díly čísla D jest A, týmž dílem nebo
+týmiž díly čísla £F jest. BC'; což právě bylo dokázati.
+
+1 Neboť GM+4- MK + KN + NH== AL + LE 4+ BB a GM= AL, KN = EL.
+
+=== PAGE 59L ===
+110
+
+7
+
+B
+
+X.
+
+Když je čísločísla díly a jiné jiného je týmiž díly, |
+také střídavě, jakými díly nebo dílem jest první třetího,
+týmiž díly 'nebo týmž dílem bude též druhé čtvrtého.
+Nuže buď číslo AB díly čísla C a jiné DE týmiž díly čísla 7;
+
+P
+
+PF
+
+pravím, že také střídavě, jakými díly nebo dílem |
+čísla DE jest AB, též C je týmiž díly nebo týmž +
+dílem čísla PF. ž
+Neboť jakými díly čísla C jest AB, ježto
+týmiž díly čísla F je též DH; kolik tedy dílů
+čísla C jest v AB, tolik dílů čísla F je též v DF.
+Rozděleno buď AŽ v díly čísla C, totiž 4G, GB, š
+a DE v díly čísla F, totiž DH, HE; bude za- 4
+jisté počet 4, GB počtu DH, HE roven. j
+A ježto, jakým dílem čísla C jest 46, také DH
+je týmž dílem čísla /; a-střídavě, jakým dílem
+nebo díly čísla DH jest 4G, týmž dílem nebo
+díly čísla F je též C (VII. IX.). Z téže příčiny
+
+ovšem též, jakým dílem nebo díly čísla HE jest GB, týmž dílem nebo
+týmiž díly čísla F je též C; pročež také jakými díly nebo dílem čísla
+DĚ jest AB, týmiž díly nebo týmž dílem čísla F je též C%); což právě
+bylo dokázati.
+
+A>
+
+"ly
+
+XI.
+
+Když se má odečtené k odečtenému, jako
+celek k celku, také zbytek bude se míti ke
+zbytku, jako celek k celku.
+
+Budiž AB:CD = AE:CF; pravím, že též EB:FD =
+AB:CD.
+
+Ježto A4B:CD = AFE:CF, jakým tedy dílem nebo
+díly čísla CD jest AB, týmž dílem nebo týmiž díly čísla
+C/' je též 4BE. Pročež i zbytek EB je týmž dílem nebo
+díly zbytku FD, jakými AB čísla CD (VI. vn. vir.).
+Tedy FB:FD= AB:CD; což právě bylo dokázati.
+
+XII.
+T
+
+Když je několik čísel úměrných,
+bude se míti jedno z předních k
+jednomu ze zadních, jako součet
+
+D| předních k součtu zadních.
+
+Budiž několik čísel úměrných A, B, C, D,t.
+A: B= C:D; pravím, že 4:B= (4+ C):(B+D).
+Neboť ježto 4: B = C: D, tedy jakým dílem
+nebo díly čísla B jest A, týmž dílem nebo
+díly óísla D je též C. Tedy též součet
+
+9%) Neboť též 4G je týmž dílem nebo díly čísla DH, jakými GZ čísla AE; tedy
+ÝVII. v, vr) 4B je týmž dílem nebo díly čísla DE, jakými 4G čísla DH nebo C čísla E
+
+=== PAGE 59R ===
+111
+
+A-+4C je týmž dílem nebo díly součtu 84- D, jakými A čísla B (VII. v. vI.).
+Proto 4:B=(4+C):(84-D); což právě bylo dokázati.
+
+XIII.
+
+Když jsou čtyři čísla úměrná, také 4
+střídavěbudou úměrná. 00
+
+Buďte čtyři čísla úměrná A, B, C, D, takže
+A:B= C:D; pravím, že budou také střídavě
+úměrná, totiž A:0C=—= B: D.
+
+Neboť ježto 4: B= C: D, tedy jakým dílem
+nebo díly čísla B jest 4, týmž dílem nebo týmiž
+díly čísla D je též C. Pročež střídavě, jakým
+dílem nebo díly čísla C jest 4, týmž dílem nebo C
+týmiž díly čísla D jest i B (VII. x.). Tedy A:C=
+B: D; což právě bylo dokázati.
+
+XIV.
+
+Když jest několik čísel a jiná jim počtem rovná
+jsouce po dvou brána také v témž poměru, též stejno-
+řadně (V. vým. 17.) v témž poměru budou.
+
+Budiž několik čísel 4, B, C a
+jiná jim počtem rovná D, E, F po A ; D ;
+dvou brána jsouce buďte v témž
+poměru, takže A:B= D:E a B:(=
+E: F; pravím, že také stejnořadně B
+
+Neboť ježto A:B=—= D:B), stří- F
+davě tedy A4:D—= B: E£ (VII. x1r1.). C
+Ježto dále B:C = £.:F, střídavě
+tedy B:E= C: F. Avšak B: W— A:D;tedy též 4:D= C: F a střídavě
+A:C=—= D:F; což právě bylo dokázati.
+
+Vo
+
+XV.
+
+Když jednotka jest nějakého čísla měrou a jiné
+číslo je touž měrou nějakého čísla jiného, také stří-
+davě bude jednotka touž měrou čísla třetího, jakou
+druhé čtvrtého)
+
+Nuže buď jednotka 4 měrou nějakého
+čísla BC a jiné číslo Dtouž měrou nějakého A B G HO
+čísla jiného WF; pravím, že také střídavě |
+jednotka A4 je touž měrou čísla D, jakou
+BC čísla BEF. p
+
+Neboť ježto jednotka 4 je touž měrou
+čísla BC jakou D čísla E/, tedy kolik
+jednotek jest v BC, tolik čísel stejných ZF K Z F
+s D je též v EA Rozděleno buď BC ve *© |
+
+% O číslech to dokázáno v VI xm, jednotka však dle VIL vým. 2. není číslo
+
+=== PAGE 60L ===
+112
+
+své jednotky BG, GH, HC a EF v díly stejné s D, totiž EK, KL LF.
+Bude zájisté počet BG, GH, HC voven počtu ZX, KL, LF. A ježto A
+jednotky BG, GH, HC jsou si navzájem rovny, jsou si pak i čísla 3
+FK, KL, LF navzájem rovna i počet jednotek BG, HG, HČÓ jest roven
+počtu čísel EK, KL, LF, bude tedy BG:EK=—GH:KL—= HC:LF. Ť
+Bude se tedy míti též jedno z předních k jednomu ze zadních, jako
+součet předních k součtu zadních (VII. xm). Pročež BG:EK= |
+BC:EF. Avšak BG = A a EK= D; tedy 4:D= BC: EF. Jednotka Š
+„l je tedy stejnou měrou čísla D, jakou BC čísla EF; což právě bylo A
+dokázati. :
+
+XVI.
+
+Když se dvě čísla navzájem znásobí a vzniknou |
+jiná, vzniklá z nich budou si rovna. :
+Dvěma čísly budďtež A4, B, abuď 4x B=C, Bx A=— D; pravím, )
+že (=D. i
+mm Neboť ježto 4 >x B= C), tedy 2 jest
+měrou čísla C dle jednotek v A4; jest A
+B pak i jednotka FH měrou čísla A dle jeho |
+jednotek. Tedy jednotka E je touž měrou
+C — čísla 4, jakou B čísla C. Pročež střídavě ;
+jednotka FH je touž měrou čísla B, jakou |
+
+D „, A čísla C. Dále, ježto B >x A4— D, tedy
+A jest měrou čísla D dle jednotek v B,
+avšak i jednotka £ jest měrou čísla 8
+dle jeho jednotek; pročež jednotka Z je
+stejnou měrou čísla B, jakou A čísla D. Avšak jednotka F byla
+stejnou měrou čísla 2, jakou A čísla C; tedy A je touž měrou čísel
+
+C i D. Pročež C== D, což právě bylo dokázati.
+
+EF
+
+XVII
+
+Když se číslem znásobí čísla dvě a vzniknou jiná,
+vzniklá z nich budouse míti k sobě jako znásobená.
+Nuže znásobme číslem A dvě
+
+-A čísla B, C, aby vznikla D, E; pravím,
+že D:F=B.C.
+R M.. c Neboť ježto znásobením čísla
+
+B číslem A vzniklo D, jest tedy B
+
+D poj měrou čísla D dle jednotek v A.
+" Také však jednotka F je měrou
+
+čísla A4 dle jeho jednotek; tedy
+
+mně! lé jednotka /£ je touž měrou čísla A,
+
+jakou B čísla PD. Pročež F: A =
+
+B:D. Z téže příčiny zajisté také F:A4= C: Z, tedy též C:F=— B:D),
+pročež střídavě DJ: E— B:C; což právě bylo dokázati.
+
+=== PAGE 60R ===
+| 0 LB
+
+XV.
+
+Když se nějaké číslo znásobí dvěma čísly a
+vzniknou jiná, vzniklá z nich budou se míti k sobě
+jako ta, kterými násobeno.
+
+Nuže násobme dvěma čísly A, B nějaké A
+číslo C, aby vznikla D, E; pravím, že A:B= C
+D. E.
+B-
+
+Neboť ježto znásobením člsla C číslem A
+vzniklo D, také tedy znásobením čísla A
+číslem C vznikne D (VII. xvr.). Z téže pří- Dm——————=
+činy ovšem také znásobením čísla B číslem
+C vznikne E. Tedy znásobením čísel A, B puz,
+číslem C vznikla D, E. Tedy 4A:B= D:E
+(VII. xv1i.); což právě bylo dokázati.
+
+XIX.
+
+Když jsou čtyři čísla úměrná, součin prvního a
+čtvrtého bude roven součinu druhého a třetího; akdyž
+součin prvního a čtvrtého jestrovensoučinu druhého
+a třetího, ta čtyři čísla budou úměrná.
+
+Čtyřmi čísly úměrnými buďtež A, B,
+C, D,takže A:B= C: D, a budiž 4<D—Z,
+a B=C=4); pravím, že E— F. Nuže budiž
+AX C==G. Ježto tedy AxC=(€G a AXD=Z,
+tedy znásobením čísel C, D číslem A B D
+vznikla G, E, pročež C:D= G: EF. Avšak c
+C:D= A:B,tedy též A:B— G:E. Dále, A
+ježto 4>x< C=—= G, ale ovšem též B>xC== F,
+tedy znásobením nějakého čísla C dvěma © P
+čísly A, B vznikla G, F. Protož 4:B= nd
+G:/. Ale ovšem též 4:B= G:E, tedy
+též G:E=—= G: F. Pročež G má k oběma
+Zi Ftýž poměr; tedy E=— F. G
+Buď již dále FF; pravím, že A:B=CD.
+
+Neboť po téže úpravě, ježto E— F, tedy G:E£==G:F. Avšak
+G:E=C:D a G:F= A:B; tedy též 4;B=C:D; což právě bylo
+dokázati.
+
+XX.
+
+Čísla nejmenší z těch, která mají týž poměr, jaký
+ona, jsou stejnou měrou čísel týž poměr majících,
+větší většího jako menší menšího.
+
+Nuže nejmenšími čísly z těch, jež mají týž poměr jak A: B,
+buďte CD, ZF; pravím, že CD je touž měrou čísla 4 jakou Z/
+čísla B.
+
+Neboť CD není díly čísla A4. Nuže, možno-li, budiž díly; tedy
+též EF je týmiž díly čísla B jakými CD čísla 4. Tedy kolik dílů
+
+1
+
+=== PAGE 61L ===
+i14
+
+čísla A je v CD, tolikéž dílů čísla B jest v EF. Rozděleno buď CD
+v díly čísla A, totiž CG, GD a EF v díly čísla B, totiž EH, HF;
+bude zajisté počet CG, GD roven počtu £H, HF. A ježto CG= GD
+a též EH= HF a počet CG, GD je roven
+M TO E počtu EH, HF, tedy CG: EH= GD: HF. Bude
+se tedy míti též jedno z předních k jednomu
+ze zadních jako součet předních k součtu
+B zadních (VII. x11.). Pročež CG : EH — CD:zZF;
+je tedy CG, EH mají týž poměr jako CD, EF,
+A P" ač jsou jich menší; což právě není možno,
+neboť CD), ZF jsme vzali za nejmenší z těch,
+jež mají týž poměr, jaký ona. Není tedy CD
+D díly čísla A; tedy dílem. A EF je týmž dílem
+čísla B, jakým CD čísla A; tedy CD je touž
+i měrou čísla 4, jakou EF čísla B; což právě
+bylo dokázati.
+
+XXI.
+
+Čísla navzájem kmenná jsou nejmenší z těch, která
+mají týž poměr, jaký ona.
+Čísly navzájem kmennými buďtež 4, B; pravím, že A, B jsou
+nejmenší z těch, která mají týž poměr, jaký ona.
+Neboť nejsou-li; budou nějaká čísla, mající týž poměr
+jaký A, B, menší než A, B. Buďte jimi C, D.
+
+B Ježto tedy čísla nejmenší z těch, která mají týž po-
+měr, jsou touž měrou těch, jež mají týž poměr, větší
+většího jako menší menšího, t. j. přední předního jako
+zadní zadního, tedy C jest měrou čísla A jako D čísla B.
+Jakou fedy měrou čísla A jest C, tolik jednotek buď
+
+; v Z. Proto též D jest měrou čísla B dle jednotek v E.
+
+) | A ježto C jest měrou čísla A4 dle jednotek v E, tedy též
+
+T
+
+Z jest měrou čísla A dle jednotek v C. Z téže příčiny
+
+F ovšem E je také měrou čísla B dle jednotek v DD. Tedy
+
+E jest měrou čísel A4, B, ač jsou navzájem kmenná; což
+
+n právě jest nemožno (VII. vým. 12.). Pročež nijaká čísla,
+
+mající týž poměr jaký A, B, nebudou menší než A, B. Tedy 4, B
+
+jsou nejmenší z těch, která mají týž poměr, jaký ona; což právě
+bylo dokázati
+
+Nejmenší čísla z těch, která mají týž poměr, jaký
+ona, jsou navzájem kmenná.
+
+=== PAGE 61R ===
+Neboť nejsou-li navzájem kmenná, bude jim nějaké číslo měrou,
+Buď měrou a buď to (C. A jakou měrou čísla A
+jest C, tolik jednotek buď v D, a jakou C čísla B, 4 |
+tolik jednotek buď v Z.
+
+Ježto C jest měrou čísla 4 dle jednotek v D), B
+
+tedy bude C>x D== A. Z téže příčiny ovšem také
+
+Cx] R= B. C
+Tedy znásobením dvou čísel D, £ číslem 0 gp
+
+vzniknou A, B; pročež D:E=— A:B; tedy D), Z
+mají týž poměr, jaký A, B, ač jsou jich menší; jm
+
+což právě není možno. Pročež čísel A, B žádné
+
+číslo nebude měrou. Tedy A, B jsou navzájem kmenná; což právě
+bylo dokázati.
+
+XXIII.
+
+Když jsou dvě čísla navzájem kmenná, číslo, které
+jednomu z nich je měrou, druhému bude kmenným.
+
+Dvěma čísly navzájem kmennými buď-
+tež A4, B, měrou pak čísla A buď nějaké
+číslo C; pravím, že také, (C, B jsou na-
+vzájem kmenná.
+
+Neboť nejsou-li C, B navzájem kmenná,
+nějaké číslo bude číslům C, 8 měrou. Budiž
+měrou a buď to D. Ježto D jest měrou
+čísla C a C čísla A4, tedy též D jest měrou
+čísla 4. Je však měrou též čísla B; tedy D
+jest měrou čísel A, B, ač jsou navzájem
+kmenná, což právě jest nemožno. Tedy
+číslům C, H žádné číslo nebude měrou. 4 B
+Pročež (C, B jsou navzájem kmenná; což
+právě bylo dokázati.
+
+A
+
+o
+
+XXIV.
+
+Když jsou dvě čísla nějakému číslu kmenná, též
+součin jejich bude témuž číslu kmenrým.
+
+Nuže buďte dvě čísla 4, B nějakému číslu C kmenná a buď
+A> B= D; pravím, že C, D jsou navzájem kmenná.
+
+Neboť nejsou-li C, D navzájem kmenná, T
+
+nějaké číslo bude číslům C, D měrou. |
+Budiž měrou a buď to HF. A ježto C), A
+jsou navzájem kmenná, číslu C pak jest F
+nějaké číslo F měrou, tedy 4, E jsou B
+navzájem kmenná (VII. xxrmr.). Jakou tedy
+měrou čísla D jest E, tolik jednotek buď 4
+v F; tedy též F je měrou čísla D dle [A
+jednotek v E. Pročež Ex F== D. Avšak |
+zajisté také A>wxB=—= D; tedy EB>wxŘF=
+A>< B. Když pak součin krajních čísel D
+
+=== PAGE 62L ===
+116
+“
+
+roven součinu středních, ta čtyři čísla jsou úměrná (VII. xtx.), tedy
+JW:A4—=— B: F. A, E však jsou kmenná, kmenná pak i nejmenší; nej-
+menší pak čísla z těch, která mají týž poměr, jaký ona, jsou stejnou
+měrou čísel týž poměr majících, větší většího jako menší menšího,
+t. j. přední předního jako zadní zadního: tedy £ jest měrou čísla B.
+Je však měrou i čísla C; tedy M jest měrou čísel B, C, ač jsou na-
+vzájem kmenná, což právě nemožno. Pročež nebude číslům C, D žádné
+číslo měrou. Tedy C, D jsou navzájem kmenná; což právě bylo dokázati.
+
+XXV.
+
+r r Když jsou dvě čísla navzájem kmenná,
+čtverec jednoho z nich bude druhému číslu
+kmenným.
+
+Dvěma čísly navzájem kmennými buďtiež A, B a budiž
+B A?*=—= C; pravím, že B, C jsou navzájem kmenná.
+
+Nuže buď A4— D. Ježto A, B jsou navzájem kmenná
+a 4— D, tedy též D, B jsou navzájem kmenná. A tak
+A i D jsou číslu S kmenná; pročež i součin D>x4A
+D bude číslu B kmenný (VII. xxiv.). Avšak D>xŘ4A4=C,
+A tedy C; S jsou navzájem kmenná; což právě bylo
+dokázati.
+
+XXVI.
+
+z
+
+Když jsou dvě čísla jednotlivě dvěma číslům jed-
+nomuji druhému kmenná, též součiny jejich budou na-
+vzájem kmennými.
+
+Nuže buďte čísla 4, A jednotlivě dvěma číslům C, D jednomu
+i druhému kmenná a buď A>xB=H, C><D= HF; pravím, že HB, F
+4- PC —, jsou navzájem kmenná.
+
+Neboť ježto A, B číslu C jsou kmenná,
+tedy též A4>< B bude číslu C kmenným
+(VII. xx1v.). Avšak A>x B= E, tedy E, C
+BH mm———————————+ jsou navzájem kmenná. Z téže příčiny ovšem
+též Z, D jsou navzájem kmenná. Tedy
+jedno i druhé z čísel (C, D jest číslu E
+kmenné. Pročež i součin C>< D bude číslu Z kmenným. Avšak
+C>xD==F; tedy £, F jsou čísla navzájem kmenná; což právě bylo
+dokázati.
+
+Br-——-—- D
+
+Pr 1
+
+XXVII.
+
+Když jsou dvě čísla navzájem kmenná a obě sama
+sebou znásobena jsouce dají čísla jiná, vzniklá z nich
+budou navzájem kmenná, a když počátečními znáso-
+bíme vzniklá a dají jiná, i ta budou navzájem kmenná
+[a tak děje se s konečnými pokaždé].)
+
+10) Poslední část nepochybně podvržena.
+
+=== PAGE 62R ===
+Dvěma čísly navzájem kmennými buďtež A4, B a buď 4*—=C,
+AxŘC=DaB'=E BxBE=P, pravím,
+že jak C, Z tak D, F jsou navzájem T
+kmenná.
+Neboť ježto A, B jsou navzájem kmenná 4
+a A4*— C, tedy C, B jsou navzájem kmenná
+(VII. xxv.). Ježto tedy C, B jsou navzájem
+
+kmenná a B*— E), jsou tedy C, navzájem D E
+kmenná. Dále, ježto 4, B jsou navzájem F
+kmenná a B —)£, tedy A, E jsou navzájem C
+
+kmenná. Ježto tedy dvě čísla A, C jsou
+dvěma číslům B, £ jednotlivě jednomu B
+i druhému kmenná, tož i součin AxC
+součinu B >< £ je kmenný (VII. xxv.). I jest
+Ax%xC—=Da BxE=/fF. Pročež D, F jsou navzájem kmenná; což
+právě bylo dokázati.
+
+L
+
+XXVIII.
+
+Když jsou dvě čísla navzájem kmenná, též součet
+jejich jednomu i druhému z nich bude kmenný; a když
+součet jejich některému z obou je kmenný, také počá-
+
+a
+
+teční čísla budou navzájem kmenná.
+
+Nuže sečtěme dvě čísla navzájem kmenná AB, BC; pravím, že
+též součet AC číslům AB. BC je kmenný.
+
+Neboť nejsou-li 4C, AB navzájem kmenná, bude nějaké číslo
+číslům AC, 4B měrou. Budiž měrou a buď
+to D. Ježto tedy D' jest měrou čísel AC, — pl
+AB, tedy bude též zbytku BC měrou. Jest A B vd
+pak měrou i čísla B4; tedy D jest měrou: >
+čísel 4B, BC, ač jsou navzájem kmenná,
+což právě nemožno. Pročež číslům C4, A8 nebude měrou číslo žádné;
+tedy C4, 48 jsou navzájem kmenná. Z téže příčiny ovšem též AC,
+CB jsou navzájem kmenná. Tedy C4 jest oběma z čísel AB, BC
+kmenné.
+
+Buďte již dále CA, AB navzájem kmenná; pravím, že též AB,
+BC jsou navzájem kmenná.
+
+Neboť nejsou-li 4B, BC navzájem kmenná, bude číslům AB, BC
+
+čísla 4B i BC, tedy bude též měrou čísla C4. Jest pak měrou i čísla
+AB; tedy D jest měrou čísel C4, AB, ač jsou navzájem kmenná;
+
+což právě nemožno. Pročež nebude číslům AB, BC žádné číslo měrou.
+Tedy AB, BC jsou navzájem kmenná; což právě bylo dokázati.
+
+XXIX.
+
+Každé kmenné číslo každému číslu, jehož není
+měrou, jest kmenné.
+
+=== PAGE 63L ===
+118
+
+Kmenným číslem buď A a nebuď měrou čísla B; pravím, že A,
+A jsou navzájem kmenná.
+Neboť nejsou-li B, A navzájem kmenná,
+
+mmmmmmmmmm————uY bude jim nějaké číslo měrou. Budiž měrou
+C. Ježto C jest měrou čísla 8, avšak A
+- "4 není měrou čísla B, není tedy C— A. A
+ježto C jest měrou čísel B, A, tedy je též
+m“ měrou čísla A jemu kmenného, ač není
+
+s ním stejné; což právě nemožno. Tedy
+A, B jsou navzéjem kmenná; což právě bylo dokázati.
+
+XXX.
+
+Když se dvě čísla spolu znásobí a vznikne jiné
+a součinu z nich jest měrou nějaké číslu kmenné, také
+jednomu z počátečních čísel bude měrou.
+
+Nuže buďte dvě čísla 4, B spolu znásobena a součinem buď C,
+číslu C pak buď měrou nějaké číslo kmenné D; pravím, že D jest
+měrou jednoho z čísel A, B.
+
+Nuže nebuď měrou čísla A; i jest D
+
+A——— kmenné; tedy A, D jsou navzájem kmenná
+(VII xxIx.). A jakou měrou jest DD čísla C,
+
+tolik jednotek buď v E. Ježto tedy Z jest
+
+B————— měrou čísla C dle jednotek v E, jest D>x E —
+C. Avšak zajisté též A4xB=C; tedy
+
+DxXxE= Ax B. Pročež D:4—= B.: E. D, A
+
+(—————————= však jsou kmenná, kmenná však i nejmenší,
+nejmenší pak jsou touž měrou čísel týž
+
+poměr majících, větší většího jako menší
+
+Dr- B- menšího, it. j. přední předního jako zadní
+
+zadního; tedy D jest měrou čísla B. Podobně
+ovšem dokážeme, když není měrou čísla B, také že bude měrou čísla
+A. Tedy D jest měrou jednoho z čísel: 4, B; což právě bylo dokázati
+
+XXXI.
+
+Každému složenému číslu jest měrou nějaké číslo
+kmenné.
+
+Číslem složeným!!) buď A; pravím, že číslu 4 jest měrou ně-
+
+jaké číslo kmenné,.
+Neboť ježto A je složené, bude mu nějaké číslo měrou. Budiž
+A měrou a buď to B. A jest-li B kmenné,
+r | byl by úkol vykonán; pakli složené, bude
+mu nějaké číslo měrou. Budiž měrou a buď
+B to C. A ježto C jest měrou čísla B a B
+t čísla A, tedy C je též měrou čísla 4. A
+jest-li C kmenné, byl by úkol vykonán;
+pakli složené, bude mu nějaké číslo měrou.
+Bude-li se ovšem dále takto uvažovati,
+
+wa
+
+»
+
+") Tím rozumí se součin nejméně dvou čísel (větších než jednotka).
+
+=== PAGE 63R ===
+107.)
+
+dojde se nějakého čísla kmenného, jež bude (předcházejícího) měrou.*9)
+Neboť nedojde-li se ho, bude číslu 4 měrou nekonečný počet čísel,
+z nichž jedno druhého bude menší; což právě při číslech nemožno
+Dojde se tedy nějakého čísla kmenného, jež bude měrou předcházejícího
+a též čísla A.
+
+Tedy každému složenému číslu jest měrou nějaké číslo kmenné;
+což právě bylo dokázati.
+
+XXXII.
+
+Každé číslo jest buď kmenné nebo má nějaké číslo
+kmenné měrou.
+
+Číslem budiž A; pravím, že A jest buď kmenné nebo má nějaké
+číslo kmenné měrou.
+
+Jest-li ovšem A kmenné, byl by úkol vykonán; pakli složené,
+bude mu nějaké kmenné číslo měrou (xxx1.).
+
+Tedy každé číslo jest buď kmenné nebo má nějaké číslo kmenné
+měrou; což právě bylo dokázati.
+
+XXXIII.
+
+Dáno-li někokolik čísel, najdi nejmenší z těch,
+která mají týž poměr, jaký ona.
+
+Danými několika čísly buďtež A, 5, C; mají se tedy najíti nej-
+menší z těch, která mají týž poměr jako A, B, C
+A, B, C zajisté buď jsou navzájem kmenná buď ne, Jsou-li tedy A
+B, C navzájem kmenná, jsou to nejmenší z těch, která mají týž poměr,
+jaký ona (VII. xx1.).
+
+Pakli ne, vezměme D za největší společ- 7
+
+nou míru čísel A, B, C (VII. mn1.), a jakou |
+měrou je ZD každému z čísel A, B, C, po
+tolika jednotkách mějtež E, F, G. Tedy | D
+též čísla E, F, G jsou jednotlivě měrami
+čísel 4, B, C dle jednotek v D. Tedy F, A
+F, G jsou stejnou měrou čísel A, B, C; |
+pročež E), F, G jsou v témž poměru jako E
+A, B, C. Pravím ovšem, že jsou také nej- B F
+menší. Neboť nejsou-li E, F, © nejmenší L G
+z těch, která mají týž poměr jako A, B, C, HH
+nějaká čísla menší než Z, F, G budou míti
+týž poměr jako A, B, C. Buďte to H, «, L;
+tedy A je stejnou měrou čísla A, jakou
+jednotlivě čísla A, Z číslům Z, C. A jakou
+měrou čísla A jest H, tolik jednotek měj M; tedy také čísla K, L
+jsou jednotlivě měrami čísel B, C dle jednotek v AM. A ježto H jest
+měrou čísla A dle jednotek v M, tedy M jest měrou čísla 4 dle jednotek
+v H. Z téže příčiny ovšem jest M také měrou čísel B, C jednotlivě
+
+M.
+MH
+
+l m |
+m
+Leu |
+1
+
+12) Číslo 2 patrně pokládá za kmenné, jinak byl by úkol nesprávný,
+
+p
+*
+kaj
+
+r
+
+:
+
+=== PAGE 64L ===
+120
+
+dle jednotek v K, L; tedy M jest měrou čísel 4, B, C. A ježto H
+jest měrou čísla A dle jednotek v M, tedy H> M= A. Z téže příčiny
+ovšem též Ex D= A; pročež EX D= HXM. Tedy E:H= M.D.
+Avšak E'>H, tedy též M>>D a jest měrou čísel A, B, C, což právě
+nemožno; neboť DJ vzato za největší společnou míru čísel A, B, C.
+Pročež nebude čísel menších než HS, F, G, jež by měla týž poměr
+jako A, B, C. Tedy E, F, G jsou nejmenší z těch, která mají týž
+poměr, jaký A, B, C; což právě bylo dokázati.
+
+XXXIV.
+
+Dána-li dvěčísla, najdí číslo nejmenší, jehož jsou
+měrami.
+
+Danými dvěma čísly buďtež A, Z, má se tedy najíti nejmenší
+číslo, jehož jsou měrami.
+
+A, B jsou zajisté buď navzájem kmenná buď ne. Buďtež A, B
+dříve navzájem kmenná a buď 4> B=C, tedy též B>x 4= C. Tedy
+
+A, B jsou měrami čísla C. Pravím
+
+ovšem, že C jest nejmenší. Neboť
+
+A 1 B i není-li tak, budou A, B měrami čísla
+
+menšího než C. Budiž to číslo D.
+
+A jakou měrou čísla D jest A, tolik
+
+C ! jednotek buď v E, a jakou měrou
+
+čísla D jest B, tolik jednotek buď v A.
+
+| Tedy 4x = D, B>x<F= D; pročež
+
+| Dp A>xE=BxF. Tedy A:B=F:R.
+
+A, B však jsou kmenná, kmenná pak
+
+i nejmenší, nejmenší pak jsou stejnou
+
+měrou čísel týž poměr majících, větší
+
+- většího, menší menšího; tedy B jest
+
+měrou čísla £ jakožto zadní zadního. A ježto znásobením čísel B, F
+
+číslem A vzniknou ©, D, tedy B: EF—= C:D. Avšak B jest měrou
+
+čísla E, jest tedy též C měrou čísla DD, větší menšího, což právě ne-
+
+možno. Tedy A, B nejsou měrami čísla menšího než C; pročež A, B
+jsou měrami čísla C; které jest nejmenší.
+
+Nebuďte již A, B navzájem kmenná, a za nejmenší čísla z těch,
+která mají týž poměr jako A, B, vezměmež F, / (VII. xxxm.); tu
+jest A> E= BF. A budiž A> E=C, tedy též B>x< F= (; pročež
+
+A, B jsou měrami čísla C. Pravím ovšem,
+
+A | B že C jest nejmenší. Neboť není-li tak,
+| budou A, 8 měrami nějakého čísla men-
+šího než C; budiž to D. A jakou měrou
+
+"PE "|F
+
+F F čísla D jest A, tolik jednotek měj G, a
+
+K— —c jakou měrou čísla D jest B, tolik jednotek
+“ měj H. Tedy AxG=DaBxH=D.
+
+M D Pročež AX G= BX H;tedy A:B=— H:G,
+avšak A:B= F: E, tedy též F: B= H:.G,
+
+„6 ——<-KH F, E však jsou nejmenší, nejmenší pak
+
+jsou touž měrou těch, která mají týž
+poměr, větší většího a menší menšího. Pročež F je měrou čísla G.
+
+=== PAGE 64R ===
+A ježto znásobením čísel F, G číslem A vzniknou C, D, tedy i: =
+C: D. E však je měrou čísla G, pročež také C je měrou čísla D, větší men-
+šího, což právě nemožno. Tedy 4, B nebudou měrami čísla menšího
+než C. Pročež A, B jsou měrami čísla C, které jest nejmenší; což právě
+bylo dokázatí.
+
+XXXV.
+Když jsou dvě čísla nějakému číslu měrami, také
+nejmenší číslo, jehož jsou měrou, bude rovněž onomu
+měrou.
+
+Nuže buďte dvě čísla A, B měrami nějakého čísla CD i nej-
+
+menšího £; pravím, že též £ jest
+měrou čísla CD. A B
+
+Neboť není-li £ měrou čísla CD, :
+£ doměřujíc DF ostavuj menší sebe
+číslo CF. A ježto A, B jsou měrami
+čísla FW, E pak čísla DF, tedy též
+A, B budou měrami čísla DF. Jsou
+pak měrami též celého CD, tedy budou E
+též měrami zbývajícího čísla CZ, ač
+jest menší než F; což právě ne-
+možno.'%) Pročež není možno, by £ nebylo měrou čísla CD; tedy
+jest; což právě bylo dokázati.
+
+T
+ly
+ju)
+
+KXKXXVI.
+
+Jsou-li dána tři čísla, najdi nejmenší číslo, jemuž
+jsou měrami.
+
+Danými třemi čísly buďtež A, B, C; má se tedy najíti nejmenší
+číslo, jemuž jsou měrami.
+
+Nuže vezměme D za nejmenší číslo, jemuž dvě A, Z jsou
+měrami (VII. xxxrv.), C ovšem buď jest
+nebo není měrou čísla Z). Budiž dříve m4
+měrou; jsou pak též 4, B měrami čísla
+D; tedy A, 6, C jsou měrami čísla D.
+Pravím ovšem, že je 2 také nejmenší.
+Neboť není-li tak, budou A, B, C měrami
+čísla menšího než D. Budiž to E. Ježto >-———7€
+A, 8, C jsou měrami čísla E, tedy též
+A, B jsou měrami čísla E. Pročež také
+nejmenší, jemuž A, S jsou měrami, bude
+měrou čísla H. Nejmenší pak, jemuž 4,
+B jsou měrami, jest D; tedy D bude od
+měrou čísla //, větší menšího, což právě
+nemožno. Pročež A, B, C nebudou měrami nijakého čísla menšího
+než D; D tedy jest nejmenší, jehož měrami jsou 4, B, C.
+
+Nebuď již dále (C měrou čísla D, a za nejmenší číslo, jehož
+měrami jsou C, D, vezměme F (VII. xxxrv.). Ježto 4, B jsou měrou
+
+Hem BH
+
+S
+
+1%) Neboť napřed položeno, že nejmenší jest E.
+
+=== PAGE 65L ===
+122
+
+““
+
+čísla D, D pak čísla Z, tedy též A, B jsou měrami čísla Z. Jest pak
+též C jeho měrou; pročež A, B, C
+
+As jsou měrami čísla E. Pravím ovšem,
+že E je též nejmenší. Neboť není-li tak,
+Br ao budou A4, B, C měrami nějakého čísla
+menšího než £. Buďtež měrami čísla
+C- F. Ježto A, B, C jsou měrami čísla P
+též 4, B jsou tedy měrami čísla Z;
+DD- pročež také nejmenší, jehož A, B jsou
+
+měrami, bude měrou čísla F. Nejmenší
+
+4 © však, jehož měrami jsou 4, B, je D;
+
+tedy D jest měrou čísla F. Jest pak
+
+— d též C měrou čísla F; tedy PD, C jsou
+
+měrami čísla W; pročež i nejmenší,
+
+jehož D, C jsou měrami, bude měrou čísla F. Nejmenší však, jehož
+
+měrami jsou C, D, jest £; tedy / jest měrou čísla /, větší menšího,
+
+což právě nemožno. Pročež A, B, C nebudou měrami žádného čísla
+
+menšího než E. Tedy Z jest nejmenší, jehož měrami jsou A, B, C;
+což právě bylo dokázati.
+
+—
+
+XXXVII.
+Když je číslu číslo nějaké měrou, měřené bude
+míti díls měrou stejnojmenný. .
+
+Nuže buď číslu A měrou nějaké číslo
+: -4 B; pravím, že má A díl s B stejno-
+
+jmenný.'4)
+Nuže jakou měrou čísla A jest B,
+——B tolik jednotek měj C. Ježto B jest měrou
+
+čísla A dle jednotek v C a též jednotka D
+
+jest měrou čísla C dle jeho jednotek,
+lm) 2 tedy jednotka D je touž měrou čísla (C
+
+jako B čísla A4. Pročež strídavě jednotka
+
+D je touž měrou čísla B jako C čísla A:
+---—D jakým tedy dílem čísla B jest jednotka D,
+
+týmž dílem jest i C čísla 4. Jednotka pak
+D jest díl čísla B s ním stejnojmenný. Tedy též C jest díl čísla A
+stejnojmenný s B; pročež A má díl C stejnojmenný s B; což právě
+bylo dokázati.
+
+XXXVIII.
+
+Když má číslo nějaký díl, bude mu měrou číslo
+s dílem tím stejnojmenné.
+Nuže měj číslo A nějaký díl B, a s dílem B budiž stejnojmenným C.
+
+14) T.j. jakým dílem míry B jest jednotka, takovým dílem čísla A jest díl jeho C;
+
+=== PAGE 65R ===
+pravím, že C jest měrou čísla 4. Neboť , ad
+ježto B jest díl čísla A4 stejnojmenný s C L
+a též jednotka Z jest díl čísla U s ním
+stejnojmenný, jaký tedy díl čísla C jest B
+jednotka D, také B je týž díl čísla 4;
+tedy jednotka D je touž měrou čísla C
+jako B čísla A Pročež střídavě jednotka c
+D je touž měrou čísla 5 jako C čísla A
+Tedy C jest měrou čísla A; což
+právě bylo dokázati. ap
+
+XXXIX.
+
+Najdi číslo, jež by mělo díly dané jsouc nejmenší.
+Danými díly buďtež A, B, C; má se tedy najíti číslo, jež by
+jsouc nejmenší mělo díly dané A, B, ©.
+
+Nuže mějme s díly A, B, C stejnojmenná A, „B C,
+šísla D, E, F a za číslo nejmenší, jehož
+měrami jsou D, E, F, vezměme G. D E
+-—7| ee-
+
+Tedy G má díly stejnojmenné s D, E, a
+(V. xxxvIr.); díly pak s D, E, P stejno-
+jmenné jsou A, B, C. Pravím ovšem, že G F
+je též nejmenší. Neboť není-li, bude nějaké
+žíslo menší než G, jež bude míti díly A, G
+B, C. Budiž to H. Ježto H má díly A, B, C, |
+tedy číslu H budou měrami čísla stejno-
+jmenná s díly A, B, C (VIM. xxxvrnm). S díly r SH
+však A, B, C steinojmenná čísla jsou PD, E,
+
+F; tedy číslu H jsou měrami D, E, F. I jest H menší než G, což
+právě nemožno. Nebude tedy žádného čísla menšího než G, jež by
+anělo za díly A, B, C; což právě bylo dokázati.
+
+Kniha osmá.
+
+Il.
+
+Když jestněkolik čísel spojitě úměrných a krajní
+znich jsou navzájem kmenná, jsou nejmenší z těch,
+která mají týž pomět, jaký ona.
+
+Budiž několik čísel spojitě ') úměrných A, B, C, D a krajní
+z nich A, D buďte navzájem kmenná; pravím, že A, B, C, D jsou
+nejmenší z těch, která mají týž poměr, jaký ona.
+
+1) Pravidlo řečené má platnost, jen když č% čváloyov značí »spojitou« úměrnost;
+a tu čísla po řadě buď se zvětšují buď zmenšují. Vyobrazení: vydání Heibergova tedy
+
+dle toho tuto jest opraveno.
+
+jk
+
+=== PAGE 66L ===
+124
+
+Nuže není-li tak, menší než A, B,C, D
+buďtež E, F, G, H, majíce týž poměr, jaký
+jem B ona. A ježto A4, B, C, D mají týž poměr,
+c jaký E, F, G, H a počet počtu jest roven,
+
+tedy stejnořadně 4:D=—= E: H. A, D však
+
+“ jsou kmenná, kmenná pak i nejmenší, nej-
+
+menší však čísla jsou týmiž měrami těch,
+
+F | která mají týž poměr, větší většího jako
+menší menšího, t. j. přední předního jako
+zadní zadního. Jest tedy A4 měrou čísla E,
+H 1 větší menšího, což právě nemožno. Pročež
+E, F, G, H jsouce menší než A, B, C, D
+
+nemají téhož poměru, jaký tato. Tedy A, B, C, D jsou nejmenší
+z těch, která mají týž poměr, jaký' ona; což právě bylo dokázati.
+
+II.
+
+Najdi nejmenších čísel spojitě úměrných, kolik
+kdo uloží, v poměru daném.
+
+Daným poměrem v číslech nejmenších buď A : B?); má se tedy
+najítí nejmenších čísel spojitě úměrných, kolik kdo uloží, v po-
+měru A: B.
+
+Nuže buďtež uložena čtyři, a buď 4x A4=: (C, A> B—= D a ještě
+BxB=HEatéž Ax(C=F, AxD=(, AxE=Ha BxE=K.
+
+A ježto 4x 4=C a A% B= D, tedy A: B= C: D. Dále, ježto-
+A> B= D a Bx B=— HE, tedy násobením čísla B čísly A, B vzniknou
+D, E. Pročež 4:B=—= D: F. Avšak A: B—=
+C: D, tedy též C:D=— D.E. A ježto zná-
+sobivše C, D číslem A dostali jsme z,
+
+-B ———D (G, tedy C:D—= F:G. Bylo však C:D=
+- AB, tedy též A:B— F: G. Dále, ježto
+* znásobivše D, E číslem A dostali jsme
+
+G, H, tedy D: E=G: H. Avšak D:E=
+A: B, tedy též A:B=—=G:H. A ježto
+H znásobivše E čísly A, B dostali jsme H,
+
+K, tedy A:B=H: K. Avšak 4:B=
+K F:G=G:H, tedy též F:GC=G :H=
+
+H:K. Pročež C, D, E a F, G, H, K jsou
+úměrná poměrem A:B. Pravím ovšem, že jsou také nejmenší. Neboť
+ježto 4, B jsou nejmenší z těch, která mají týž poměr, jaký ona,
+nejmenší pak z těch, která mají týž poměr, jsou navzájem kmenná
+(VII. xxm.), tedy A, B jsou navzájem kmenná. A samonásobky čísel
+A, B daly C, E a AxC=F, Bx E=XK, tedy C, E jsou navzájem
+kmenná a též F a K. A když jest několik čísel spojitě úměrných a
+krajní z nich jsou navzájem kmenná, jsou nejmenší z těch, která mají
+týž poměr, jaký ona. Tedy C, D, E*%) a F, G, H, K jsou nejmenší
+z těch, která mají týž poměr, jaký A, B; což právě bylo dokázati.
+
+") Nejsou-li nejmenší, najdeme nejmenší téhož poměru dle VII. xxxn,
+% K číslům C, D, E přihlíží pro následující důsledek.
+
+=== PAGE 66R ===
+124
+
+Důsledek.
+
+Z toho zajisté patrno, když tři čísla spojitě úměrná jsou nej-
+menší z těch, která mají týž poměr, jaký ona, že krajní z nich jsou
+štvercová, pakli čtyři, krychlová *).
+
+II.
+
+Když jest několik čísel spojitěúměrných nejmen-
+ších ztěch, která majítýžpoměr, jaký ona, krajníz nich
+jsou navzájem kmenná. |
+
+Několika čísly spojitě úměrnými nejmenšími z těch, která mají
+týž poměr, jaký ona, buďtež A, B, C, D,;
+pravím, že krajní z nich A, D jsou na-
+vwzájem kmenná.
+
+Nuže vezměmež E, F za dvě nejmenší m———2
+čísla poměru, jaký mají A, B, C, D, za tři
+pak G, H, K a po řadě o jedno více, až E 7
+raný počet se vyrovná počtu A, B, C, D.
+Vezměmež a buďte to L, M, MN, O.
+
+A ježto ZE, F jsou nejmenší z těch, která K
+mají týž poměr, jaký ona, jsou navzájem
+
+kmenná (VII. xxmi.). A ježto ZE?, PF? dají L iM ZN
+G? K* (VIII. m) a ExCG= L, FxŘK=0,
+tedy též G, Kal, O jsou navzájem kmenná. mmm
+
+A ježto A, B, C, D jsou nejmenší z těch,
+
+která mají týž poměr, jaký ona, a též Z, M, N. O jsou nejmenší téhož
+poměru jako A, B, C, D, a počet A, B, C, D, jest roven počtu LZ
+M, N, O, tedy čísla A; B, C, D jsou jednotlivě rovna číslům E, M,
+N, 0; a tak A= L, D= O. I jsou Z, O navzájem kmenná; pročež
+
+Ma
+
+také A, D, jsou kmenná; což právě bylo dokázati.
+
+IV.
+
+Dáno-li několikpoměrů čís- DP Er F a
+ly nejmenšími, najdi čísla nej- a
+menší spojitě poměrná“ dle
+poměrů daných.
+
+Danými poměry v číslech nejmenších | K- 4
+buďtež A4: B, C: D a ještě E: F; mají r
+se tedy najíti nejmenší čísla spojitě po-
+měrná dle poměrův 4:2, C: D a ještě Ní a 0 i
+B: Po | | | M P 4
+
+Nuže za neimenší číslo, jehož mě-
+rami jsou B, C, vezměme G. A jakou
+
+4) Neboť v řadě G, 2, E vznikla O, E z 4), B*, v řadě F, G, H, K vznikla F
+KzAxXMaBxB
+
+*) Mají se totiž najíti čísla nejmenší, která by se spojitě k sobě měla jako A: B
+©: D, E:F, na př. v:x, 4:y, Y:z, kdež vix—= A:B,x:y=O0:D, yo E: F. Zovu
+
+=== PAGE 67L ===
+120
+
+měrou čísla G jest B, takovou buď 4 čísla H, a jakou C čísla G,
+takovou buď i D čísla K. Z však buď jest měrou čísla K buď není.
+Budiž nejprve. A jakou měrou čísla K jest £, takovou buď i PF čísla L.
+A ježto A je touž měrou čísla H, jakou B čísla G, tedy A:B= H.G.
+Z% téže příčiny ovšem také C:D=—=G:K a rovněž K:F— K:L; pročež.
+H, (G, K, L jsou spojitě poměrná dle poměrův A:B, C:D, E:F.
+Pravím ovšem, že také nejmenší. Nuže nejsou-li H, G, K, L spojitě
+poměrná nejmenší dle poměrův A4:B,C:D, E:F, buďtež N, 0, M, P.
+A ježto A4:B= N: 0 a A, B jsou nejmenší, nejmenší pak jsou touž
+měrou těch, která mají týž poměr, větší většího jako menší menšího,
+t. j. přední předního jako zadní zadního, tedy Z jest měrou čísla 0;
+z téže příčiny ovšem i C jest měrou čísla O; tedy Z? C jsou měrami
+čísla O. Proto i nejmenší, jehož měrami jsou B, C, bude měrou
+čísla O. Nejmenší však, jehož měrami jsou £, C, jest G; tedy (© jest
+měrou čísla 0, větší menšího, což právě nemožno. Tedy nebude čísel
+nad H, G, K, L menších spojitě poměrných dle poměrův A: B,
+C:D, E: F.
+Nebuď již £ měrou čísla K, a za nejmenší číslo, jehož měrami
+jsou E, K, vezměmež M (vyobr. druhé). A jakou měrou čísla M jest K,
+takovou buď též H čísla NV a G čísla 0; a jakou měrou čísla M jest E,
+takovou buď též F čísla P. Ježto H
+
+A B G je touž měnou čísla M, jakou G čísla O,
+
+Dr E p edy A:G= N.:0. Avšak H:G= A:B,
+G É proto též A:B= N:0. Z téže příčiny
+
+H ovšem i C:D= 0O:M. Dále, ježto EF je
+ouž měrou čísla M, jakou F čísla P,
+
+K tedy E:F—M:.P. Pročež N, 0, M, P
+
+M " ] jsou spojitě poměrná dle poměrův A : B,
+Ne 0 C:D, E:F. Pravím ovšem, že i nej-
+0—————————— menší v poměrech A:B, C:D, E:F.
+P | Pakli ne, budou některá čísla spojitě
+
+„A „R S „T“ poměrná dle poměrův 4:3, C:D, E: F
+
+menší než N, 0, M, P. Buďtež jimi ©,
+R, S, T. A ježto ©:R= A:B, avšak A: jsou nejmenší, nejmenší
+pak jsou týmiž měrami těch, která mají týž poměr, jaký ona, přední
+předního jako zadní zadního, tedy B jest měrou čísla R. Z téže pří-
+činy ovšem i C jest měrou čísla R; a tak B, C jsou měrami čísla R;
+pročež i nejmenší, jemuž B, C jsou měrami, bude měrou čísla 2.
+Nejmenší však, jemuž B, C jsou měrami, jest G ; tedy G jest měrou
+čísla R. A G: R=—= K: S, pročež i K jest měrou čísla S. Jest pak též
+E£ měrou čísla S; tedy Z, K jsou měrami čísla S. Také nejmenší tedy,
+jemuž Z, K jsou měrami, bude měrou čísla S Nejmenší pak, jemuž
+E, K jsou měrami, jest W; tedy M jest měrou čísla $, větší menšího,
+což právě nemožno. Pročež nebude čísel spojitě poměrných dle po-
+měrův A: B, C:D, E:F menších než N, O, M, P; tedy N, 0, M, P
+
+řadu takových čísel »spojitě poměrnými« čísly (na rozdíl od čísel »spojitě úměrných«,
+což by bylo v:ax==x:y==y:z), ač je Euk!. rovněž jako spojitě úměrná jmenuje — ne-
+přesně — ščo čvákovov.
+
+8) Zmenšeno na '/.
+
+=== PAGE 67R ===
+m mmm r
+
+127
+
+jsou nejmenší spojitě poměrná dle poměrův A:B, C:D, E: F; což
+právě bylo dokázati. |
+
+V.
+
+Rovinná čísla majík soběpoměr složený ze stran.
+
+Rovinnými čísly buďtež A, B a měj A za
+strany čísla C, D a B čísla E, F; pravím, že mmm A
+A se má ku B poměrem složeným ze stran. ?)
+
+Nuže dány-li poměry C: Ea D:P, za šísla | mmm?
+spojitě poměrná dle poměrů C: E, D:F ve-
+změme G, H, K, takže C:E=G:H a D:F==
+H:K,abudiž DxŘE=1. A ježto DxX(=A mg
+a D>x E= L, tedy C:E=A:L. A C: E=
+G: H; pročež i G:H= A:L. Dále, ježto G HK
+E>< D== L, avšak bylo zajisté také Ex F= PB,
+tedy D:F=l1L:B. Avšak D:F— H:K, pročež: ml
+;i H:K=L:B. Bylo pak dokázáno, že též
+G:H= A:L; stejnořadně (VII xIv.) tedy G: K— A:B. G však má
+se ke K poměrem složeným ze stran 8); tedy A4 se má ku B poměrem
+složeným ze stran; což právě bylo dokázati.
+
+VL.
+
+Když je několik čísel spojité úměrných a první
+druhému není měrou, ani jiné žádné žádnému nebude
+měrou. 1
+Několika čísly spojitě úměrnými buďtež A, B, C, D, E a nebuď
+A měrou číslu B; pravím, že ani jiné :
+žádné žádnému nebude měrou.
+
+Že zajisté A, B, C, D, E po řadě: 70)
+navzájem se nedoměřují, patrno; neboť ————$
+ani A číslu B není měrou. Pravím ovšem,
+že ani jiné žádné žádnému nebude mě-
+rou. Nuže, možno-li, budiž A měrou D
+čísla C. A kolik čísel jest A, B, C, to- E,
+lik za nejmenší z těch, která mají týž
+poměr, jaký A, B, C, vezměmež F, G, H 7"
+(VII. xxxmr.). A ježto F, G, H majítýž ——6
+poměr, jaky 4, 8, C a počet A, B, C
+roven počtu F, G, H, tedy stejnořadně
+A:C= F:H. A ježto A:B=F:.G a
+není A měrou čísla B, tedy ani F není měrou čísla G; pročež F není
+jednotka, neboť jednotka jest měrou každého čísla. I jsou F, H na-
+vzájem kmenná (VII. m1). A F: H= A:C; není tedy ani 4 měrou
+čísla C. Podobně ovšem dokážeme, že ani jiné žádné žádnému nebude
+měrou; což právě bylo dokázati.
+
+c F
+9 T. j. A:B=CxD:ExF neboli A:B=-gp'p
+
+D.
+*) To jde z úměr C:EB=G:Hap:F=H:K.
+
+=== PAGE 68L ===
+128
+
+VI.
+
+Když jest několik čísel spo-
+mu B jitě úměrných a první jest mě.
+rou posledního, také druhého
+bude měrou.
+umumum———" [6] ent EEE
+Několika čísly spojitě úměrnými buď-
+tež A, B, C, D a buď 4 měrou čísla D;
+sky 'D pravím, že jest A též měrou čísla B.
+Neboť není li 4 měrou čísla B, ani
+jiné žádné žádnému nebude měrou; je však A měrou čísla 7). Tedy
+„1 jest měrou čísla B; což právě bylo dokázati.
+
+VII.
+
+Když se mezi dvě čísla vejdou čísla dle spojité
+úměry, kolik čísel mezi ně se vejde dle spojité úměry,
+tolik se vejde dle spojité úměry též mezi čísla (jiná)
+téhož poměru.
+
+Nuže mezi dvě čísla A, B vejdětež se dle spojité úměry čísla
+C, D a buď A:B=FE:F; pravím, že tolik čísel, kolik dle spojité
+
+úměry vloženo mezi A a B, vejde se dle
+spojité úměry též mezi E a F.
+
+r A G Nuže kolik je čísel 4, B, C, D, za
+©————c Hr- tolik čísel nejmenších téhož poměru, jaký
+
+mají A, C, D, B, vezměme G, H, K, L.
+Lemuemmmm— 20 | Km—
+
+Tedy krajní z nich G, L jsou navzájem
+mL L kmenná (VIII. 111). A ježto A, C, D, B
+mají týž poměr jako G, H, K, L a počet
+
+M A, C, D, B je roven počtu G, H, X, I,
+m————M tedy stejnořadně 4:B=G:L; avšak
+N A:B=E:F; pročežiG:L=BEB:F GL
+
+však jsou kmenná, kmenná pak také
+
+F nejmenší, nejmenší pak čísla jsou týmiž
+
+měrami těch, která mají týž poměr, větší
+větší většího jako menší menšího, t. j. přední předního jako zadní
+zadního. Tedy (© je touž měrou čísla EZ, jakou Z čísla F, Jakou tedy
+měrou čísla £ jest G, takovou buď též // čísla M a K čísla N. Tedy
+G, H, K, L jsou týmiž měrami čísel F, M, N, F. Pročež G, H, KL
+mají týž poměr, jaký E, M, N, F. Avšak G, H, «, L mají týž poměr,
+jaký A, C, D, B; tedy též A, C, D, B mají týž poměr, jaký E, M,
+N, F. A, C, D, B jsou však spojitě úměrná; pročež i E, M, N, F
+jsou spojitě úměrná. Tedy kolik čísel jest vloženo mezi A, B dle spo-
+jité úměry, tolik čísel je dle spojité úměry vloženo mezi F a F; což
+právě bylo dokázati.
+
+Když jsou dvě čísla navzájem kmennáa mezi ně
+se vejdou čísla dle spojité úměry, kolik čísel mezi ně
+
+=== PAGE 68R ===
+129
+
+se vejde dlespojitéúměry, tolik také se vejde dle spo-
+jité úměry mezi kterékoli z obou a jednotku.
+
+Dvěma čísly navzájem kmennými buďtež A, B a mezi ně dle
+spojité úměry vložme C, D a za jednotku vezměme £; pravím, že
+tolik čísel, kolik vloženo dle spojité úměry mezi A a B, vejde se dle
+spojité úměry též mezi A nebo B a jednotku.
+
+Nuže za dvě nejmenší čísla poměru A, C, D, B vezměmež 7, G,
+za tři pak A, K, L a vždy po řadě o jednu více, až se počet jejich
+vyrovná počtu A, C, D, B (dle VIII. 11.).. Vezměmež a buďtež to M,
+N, 0, P. Patrno zajisté, že Fx F= H, FXH=M a GxG=L1,
+GX L= P (VIII. 11.). A ježto M,
+N, 0, P jsou nejmenší z těch,
+která mají týž poměr, jaký Z,
+G, jsou pak též A, C, D, B nej- | Dp
+menší z těch, která mají týž po- | B
+měr, jaký F, (© a počet M, N,
+O, P roven počtu A, C, D, B,
+tedy čísla M, N, 0, P jsou jed-
+notlivě číslům A, C, D, B rovna;
+tedy M= A4, P= B. A ježto | 77777070M
+F><F= H, tedy F jest měrou | m0
+čísla H dle jednotek v F. Jest ' o
+pak jednotka £ měrou čísla F M
+dle jeho jednotek; pročež jed-
+notka je touž měrou čísla F, jakou $ čísla H, tedy E:F=F:H.
+Dále, ježto FX H=— M, tedy H jest měrou čísla M dle jednotek v P.
+Jest pak též jednotka £ měrou čísla F dle jeho jednotek; pročež
+jednotka E je touž měrou čísla F, jakou H čísla M, tedy E:F=
+H:M. WDokázáno však bylo, že též E: F—=— F': H; a tak též E: F—
+F:H= H:M. Avšak M— A; pročež E:F— F::H= H: A. Z téže pří-
+činy ovšem také E: G=G:L = L: B. Tedy kolik čísel je vloženo dle
+spojité úměry mezi A a B, tolik čísel vloženo též jednotlivě mezi A,
+B a jednotku £; což právě bylo dokázati.
+
+X.
+
+Když se vejdou mezi některé ze dvou čísel a jed-
+notku čísladlespojitéúměry, kolikčíselsevejdemezi
+některé z nich a jednotku dle spojité úměry, tolik se
+vejde dle spojité úměry též mezi ona čísla
+
+Nuže mezi čísla 4, B a jednotku C vejdětež se dle spojité úměry
+čísla D, E a F, G; pravím, že tolik čísel, kolik se vloží dle spojité
+úměry mezi A nebo B a jednotku C, vloží se dle spojité úměry též
+mezi A a B
+
+Nuže budiž DXF=H, DX H==K, PX H=L.
+
+A ježto C: D—= D: Z, tedy jednotka C je touž měrou čísla D,
+jakou D čísla £. Jednotka však C jest měrou čísla D dle jednotek
+v D, tedy též číslo D jest měrou čísla E dle jednotek v D; pročež
+DwXD= E. Dále, ježto C:D—= F: A, tedy jednotka C je touž měrou

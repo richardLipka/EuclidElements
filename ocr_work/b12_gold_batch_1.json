@@ -1,0 +1,997 @@
+[
+  {
+    "number": 1,
+    "id": "XII.1",
+    "book": 12,
+    "roman": "I",
+    "kind": "theorem",
+    "title_cs": "Podobné mnohoúhelníky vepsané do kruhů jsou navzájem v poměru čtverců nad průměry těchto kruhů.",
+    "dependencies": {
+      "explicit": [
+        "Def.VI.1",
+        "VI.6",
+        "III.27",
+        "III.31",
+        "I.32",
+        "VI.4",
+        "VI.20"
+      ],
+      "hidden_or_axiomatic": [
+        "III.21 (rovnost obvodových úhlů v téže kruhové úseči)",
+        "Def.V.9 (zdvojený poměr — druhá mocnina poměru)",
+        "V.11 (tranzitivita rovnosti poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Oba mnohoúhelníky musí být navzájem podobné (Def.VI.1) a všechny jejich vrcholy musí ležet na příslušných kružnicích (mnohoúhelníky musí být kruhům vepsané), jinak nelze přenést úhly pomocí obvodových úhlů nad týmž obloukem ani využít Thaletovu větu nad průměrem."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "grc": "τὰ ἐν τοῖς κύκλοις ὅμοια πολύγωνα πρὸς ἄλληλά ἐστιν ὡς τὰ ἀπὸ τῶν διαμέτρων τετράγωνα.",
+        "en": "Similar polygons inscribed in circles are to one another as the squares on the diameters.",
+        "cs": "Podobné mnohoúhelníky do kruhů vepsané mají se k sobě jako čtverce průměrů.",
+        "cs_mod": "Podobné mnohoúhelníky vepsané do kruhů jsou navzájem v poměru čtverců nad průměry těchto kruhů.",
+        "tools": [
+          "simPoly",
+          "simArea"
+        ],
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.1)",
+        "grc_lat": "ta en tois kyklois homoia polygōna pros allēla estin hōs ta apo tōn diametrōn tetragōna.",
+        "claim": "Podobné mnohoúhelníky vepsané do kruhů jsou navzájem v poměru čtverců nad průměry těchto kruhů.",
+        "focus": [
+          "seg:AE",
+          "seg:AM",
+          "seg:BA"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "grc": "ἔστωσαν κύκλοι οἱ ΑΒΓ, ΖΗΘ, καὶ ἐν αὐτοῖς ὅμοια πολύγωνα ἔστω τὰ ΑΒΓΔΕ, ΖΗΘΚΛ, διάμετροι δὲ τῶν κύκλων ἔστωσαν αἱ ΒΜ, ΗΝ·",
+        "en": "Let ABC, FGH be circles, let ABCDE, FGHKL be similar polygons inscribed in them, and let BM, GN be diameters of the circles;",
+        "cs": "Kruhy buďtež ABC, FGH a v nich podobnými mnohoúhelníky buďtež ABCDE, FGHKL, průměry pak těch kruhů buďte BM, GN;",
+        "cs_mod": "Nechť jsou dány kruhy ABC a FGH, v nich vepsané podobné mnohoúhelníky ABCDE a FGHKL a nechť úsečky BM a GN jsou průměry těchto kruhů.",
+        "tools": [
+          "compass",
+          "simPoly"
+        ],
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan kykloi hoi ABG, ZĒTH, kai en autois homoia polygōna estō ta ABGDE, ZĒThKL, diametroi de tōn kyklōn estōsan hai BM, ĒN;",
+        "claim": "Nechť jsou dány kruhy ABC a FGH, v nich vepsané podobné mnohoúhelníky ABCDE a FGHKL a nechť úsečky BM…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCDE",
+          "tri:FGH",
+          "tri:FGHKL",
+          "seg:BM",
+          "seg:GN"
+        ]
+      },
+      {
+        "part": "specification",
+        "grc": "λέγω, ὅτι ἐστὶν ὡς τὸ ἀπὸ τῆς ΒΜ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΗΝ τετράγωνον, οὕτως τὸ ΑΒΓΔΕ πολύγωνον πρὸς τὸ ΖΗΘΚΛ πολύγωνον.",
+        "en": "I say that, as the square on BM is to the square on GN, so is the polygon ABCDE to the polygon FGHKL.",
+        "cs": "pravím, že ABCDE : FGHKL = BM² : GN².",
+        "cs_mod": "Tvrdím, že v jakém poměru je čtverec nad průměrem BM ke čtverci nad průměrem GN, v takovém poměru je obsah mnohoúhelníku ABCDE k obsahu mnohoúhelníku FGHKL.",
+        "tools": [
+          "squareOn",
+          "simArea"
+        ],
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti estin hōs to apo tēs BM tetragōnon pros to apo tēs ĒN tetragōnon, houtōs to ABGDE polygōnon pros to ZĒThKL polygōnon.",
+        "claim": "Tvrdím, že v jakém poměru je čtverec nad průměrem BM ke čtverci nad průměrem GN, v takovém poměru je…",
+        "focus": [
+          "tri:ABCDE",
+          "tri:FGHKL",
+          "seg:BM",
+          "seg:GN"
+        ]
+      },
+      {
+        "part": "construction",
+        "grc": "ἐπεζεύχθωσαν γὰρ αἱ ΒΕ, ΑΜ, ΗΛ, ΖΝ.",
+        "en": "For let BE, AM, GL, FN be joined.",
+        "cs": "Nuže veďme spojnice BE, AM, GL, FN.",
+        "cs_mod": "Sestrojme úsečky BE, AM, GL a FN.",
+        "tools": [
+          "ruler"
+        ],
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "epezeuchthōsan gar hai BE, AM, ĒL, ZN.",
+        "claim": "Sestrojme úsečky BE, AM, GL a FN.",
+        "focus": [
+          "seg:AM",
+          "seg:BE",
+          "seg:FN",
+          "seg:GL"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ ὅμοιον τὸ ΑΒΓΔΕ πολύγωνον τῷ ΖΗΘΚΛ πολυγώνῳ, ἴση ἐστὶ καὶ ἡ ὑπὸ ΒΑΕ γωνία τῇ ὑπὸ ΗΖΛ, καί ἐστιν ὡς ἡ ΒΑ πρὸς τὴν ΑΕ, οὕτως ἡ ΗΖ πρὸς τὴν ΖΛ.",
+        "en": "Now, since the polygon ABCDE is similar to the polygon FGHKL, the angle BAE is equal to the angle GFL, and, as BA is to AE, so is GF to FL. [VI. Def. I]",
+        "cs": "A poněvadž ABCDE ∼ FGHKL, také ∠BAE = ∠GFL a BA : AE = GF : FL.",
+        "cs_mod": "Protože mnohoúhelník ABCDE je podobný mnohoúhelníku FGHKL, rovná se vnitřní úhel ∠BAE úhlu ∠GFL a platí úměra BA : AE = GF : FL [Def.VI.1].",
+        "tools": [
+          "simPoly"
+        ],
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.1#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "kai epei homoion to ABGDE polygōnon tōi ZĒThKL polygōnōi, isē esti kai hē hypo BAE gōnia tēi hypo ĒZL, kai estin hōs hē BA pros tēn AE, houtōs hē ĒZ pros tēn ZL.",
+        "claim": "Protože mnohoúhelník ABCDE je podobný mnohoúhelníku FGHKL, rovná se vnitřní úhel ∠BAE úhlu ∠GFL a…",
+        "focus": [
+          "tri:ABCDE",
+          "tri:BAE",
+          "tri:FGHKL",
+          "seg:AE",
+          "seg:BA",
+          "seg:FL"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "δύο δὴ τρίγωνά ἐστι τὰ ΒΑΕ, ΗΖΛ μίαν γωνίαν μιᾷ γωνίᾳ ἴσην ἔχοντα τὴν ὑπὸ ΒΑΕ τῇ ὑπὸ ΗΖΛ, περὶ δὲ τὰς ἴσας γωνίας τὰς πλευρὰς ἀνάλογον· ἰσογώνιον ἄρα ἐστὶ τὸ ΑΒΕ τρίγωνον τῷ ΖΗΛ τριγώνῳ. ἴση ἄρα ἐστὶν ἡ ὑπὸ ΑΕΒ γωνία τῇ ὑπὸ ΖΛΗ.",
+        "en": "Thus BAE, GFL are two triangles which have one angle equal to one angle, namely the angle BAE to the angle GFL, and the sides about the equal angles proportional; therefore the triangle ABE is equiangular with the triangle FGL. [VI. 6] Therefore the angle AEB is equal to the angle FLG.",
+        "cs": "Jsou tedy dva trojúhelníky BAE, GFL, kteréž mají po jednom úhlu stejném, ∠BAE = ∠GFL, a při stejných úhlech úměrné strany; pročež △ABE je s △FGL stejnoúhlý (VI. VI.). Tedy ∠AEB = ∠FLG.",
+        "cs_mod": "Máme tak dva trojúhelníky BAE a GFL, které mají po jednom sobě rovném úhlu, totiž ∠BAE = ∠GFL, a strany svírající tyto rovné úhly mají úměrné; trojúhelník ABE je proto stejnoúhlý s trojúhelníkem FGL [VI.6]. Tudíž se úhel ∠AEB rovná úhlu ∠FLG.",
+        "tools": [
+          "simSAS"
+        ],
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.1#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "dyo dē trigōna esti ta BAE, ĒZL mian gōnian miai gōniai isēn echonta tēn hypo BAE tēi hypo ĒZL, peri de tas isas gōnias tas pleuras analogon; isogōnion ara esti to ABE trigōnon tōi ZĒL trigōnōi. isē ara estin hē hypo AEB gōnia tēi hypo ZLĒ.",
+        "claim": "Máme tak dva trojúhelníky BAE a GFL, které mají po jednom sobě rovném úhlu, totiž ∠BAE = ∠GFL, a…",
+        "focus": [
+          "tri:BAE"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλʼ ἡ μὲν ὑπὸ ΑΕΒ τῇ ὑπὸ ΑΜΒ ἐστιν ἴση· ἐπὶ γὰρ τῆς αὐτῆς περιφερείας βεβήκασιν· ἡ δὲ ὑπὸ ΖΛΗ τῇ ὑπὸ ΖΝΗ· καὶ ἡ ὑπὸ ΑΜΒ ἄρα τῇ ὑπὸ ΖΝΗ ἐστιν ἴση.",
+        "en": "But the angle AEB is equal to the angle AMB, for they stand on the same circumference; [III. 27] and the angle FLG to the angle FNG; therefore the angle AMB is also equal to the angle FNG.",
+        "cs": "Avšak ∠AEB = ∠AMB, neboť jsou na témž oblouku (III. XXVII.), a ∠FLG = ∠FNG; pročež i ∠AMB = ∠FNG.",
+        "cs_mod": "Avšak obvodový úhel ∠AEB se rovná obvodovému úhlu ∠AMB, neboť oba stojí nad týmž obloukem kružnice [III.21, III.27], a obdobně úhel ∠FLG se rovná úhlu ∠FNG; proto se i úhel ∠AMB rovná úhlu ∠FNG.",
+        "tools": [
+          "circumcircle",
+          "altSegment"
+        ],
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.1#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "all' hē men hypo AEB tēi hypo AMB estin isē; epi gar tēs autēs periphereias bebēkasin; hē de hypo ZLĒ tēi hypo ZNĒ; kai hē hypo AMB ara tēi hypo ZNĒ estin isē.",
+        "claim": "Avšak obvodový úhel ∠AEB se rovná obvodovému úhlu ∠AMB, neboť oba stojí nad týmž obloukem kružnice…",
+        "focus": [
+          "seg:AE",
+          "seg:AM",
+          "seg:BA"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἔστι δὲ καὶ ὀρθὴ ἡ ὑπὸ ΒΑΜ ὀρθῇ τῇ ὑπὸ ΗΖΝ ἴση· καὶ ἡ λοιπὴ ἄρα τῇ λοιπῇ ἐστιν ἴση.",
+        "en": "But the right angle BAM is also equal to the right angle GFN; [III. 31] therefore the remaining angle is equal to the remaining angle. [I. 32]",
+        "cs": "Jest pak také ∠BAM = R = ∠GFN; tedy též zbývající je zbývajícímu roven.",
+        "cs_mod": "Pravý úhel ∠BAM v polokruhu nad průměrem BM se rovněž rovná pravému úhlu ∠GFN nad průměrem GN [III.31]; zbývající třetí úhel jednoho trojúhelníku se tedy rovná zbývajícímu úhlu druhého [I.32].",
+        "tools": [
+          "thales",
+          "angleSum"
+        ],
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XII.1#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "esti de kai orthē hē hypo BAM orthēi tēi hypo ĒZN isē; kai hē loipē ara tēi loipēi estin isē.",
+        "claim": "Pravý úhel ∠BAM v polokruhu nad průměrem BM se rovněž rovná pravému úhlu ∠GFN nad průměrem GN…",
+        "focus": [
+          "seg:BM",
+          "seg:GN"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἰσογώνιον ἄρα ἐστὶ τὸ ΑΒΜ τρίγωνον τῷ ΖΗΝ τριγώνῳ. ἀνάλογον ἄρα ἐστὶν ὡς ἡ ΒΜ πρὸς τὴν ΗΝ, οὕτως ἡ ΒΑ πρὸς τὴν ΗΖ.",
+        "en": "Therefore the triangle ABM is equiangular with the triangle FGN. Therefore, proportionally, as BM is to GN, so is BA to GF. [VI. 4]",
+        "cs": "Pročež △ABM je s △FGN stejnoúhlý. Tedy BM : GN = BA : GF.",
+        "cs_mod": "Trojúhelník ABM je proto stejnoúhlý s trojúhelníkem FGN, a jejich odpovídající strany jsou tudíž úměrné: BM : GN = BA : GF [VI.4].",
+        "tools": [
+          "simAA"
+        ],
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.1#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "isogōnion ara esti to ABM trigōnon tōi ZĒN trigōnōi. analogon ara estin hōs hē BM pros tēn ĒN, houtōs hē BA pros tēn ĒZ.",
+        "claim": "Trojúhelník ABM je proto stejnoúhlý s trojúhelníkem FGN, a jejich odpovídající strany jsou tudíž…",
+        "focus": [
+          "seg:BA",
+          "seg:BM",
+          "seg:GF",
+          "seg:GN"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλὰ τοῦ μὲν τῆς ΒΜ πρὸς τὴν ΗΝ λόγου διπλασίων ἐστὶν ὁ τοῦ ἀπὸ τῆς ΒΜ τετραγώνου πρὸς τὸ ἀπὸ τῆς ΗΝ τετράγωνον, τοῦ δὲ τῆς ΒΑ πρὸς τὴν ΗΖ διπλασίων ἐστὶν ὁ τοῦ ΑΒΓΔΕ πολυγώνου πρὸς τὸ ΖΗ ΘΚΛ πολύγωνον· καὶ ὡς ἄρα τὸ ἀπὸ τῆς ΒΜ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΗΝ τετράγωνον, οὕτως τὸ ΑΒΓΔΕ πολύγωνον πρὸς τὸ ΖΗΘΚΛ πολύγωνον.",
+        "en": "But the ratio of the square on BM to the square on GN is duplicate of the ratio of BM to GN, and the ratio of the polygon ABCDE to the polygon FGHKL is duplicate of the ratio of BA to GF; [VI. 20] therefore also, as the square on BM is to the square on GN, so is the polygon ABCDE to the polygon FGHKL.",
+        "cs": "Avšak dvojmocně větší než BM : GN jest BM² : GN², a dvojmocně větší než BA : GF jest ABCDE : FGHKL (VI. XX.); pročež také ABCDE : FGHKL = BM² : GN².",
+        "cs_mod": "Poměr čtverce nad BM ke čtverci nad GN je však druhou mocninou (zdvojeným poměrem) poměru BM : GN a poměr mnohoúhelníku ABCDE k mnohoúhelníku FGHKL je druhou mocninou poměru stejnolehlých stran BA : GF [VI.20]; v jakém poměru je tedy čtverec nad průměrem BM ke čtverci nad průměrem GN, v takovém poměru je i mnohoúhelník ABCDE k mnohoúhelníku FGHKL [V.11].",
+        "tools": [
+          "simArea",
+          "ratioTrans"
+        ],
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.1#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "alla tou men tēs BM pros tēn ĒN logou diplasiōn estin ho tou apo tēs BM tetragōnou pros to apo tēs ĒN tetragōnon, tou de tēs BA pros tēn ĒZ diplasiōn estin ho tou ABGDE polygōnou pros to ZĒ THKL polygōnon; kai hōs ara to apo tēs BM tetragōnon pros to apo tēs ĒN tetragōnon, houtōs to ABGDE polygōnon pros to ZĒThKL polygōnon.",
+        "claim": "Poměr čtverce nad BM ke čtverci nad GN je však druhou mocninou (zdvojeným poměrem) poměru BM : GN a…",
+        "focus": [
+          "tri:ABCDE",
+          "tri:FGHKL",
+          "seg:BA",
+          "seg:BM",
+          "seg:GF",
+          "seg:GN"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "grc": "τὰ ἄρα ἐν τοῖς κύκλοις ὅμοια πολύγωνα πρὸς ἄλληλά ἐστιν ὡς τὰ ἀπὸ τῶν διαμέτρων τετράγωνα· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Tedy podobné mnohoúhelníky do kruhů vepsané mají se k sobě jako čtverce průměrů; což právě bylo dokázati.",
+        "cs_mod": "Podobné mnohoúhelníky vepsané do kruhů jsou tedy navzájem v poměru čtverců nad průměry těchto kruhů; což bylo dokázat.",
+        "tools": [
+          "simPoly",
+          "simArea"
+        ],
+        "step": 10,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.1)",
+        "grc_lat": "ta ara en tois kyklois homoia polygōna pros allēla estin hōs ta apo tōn diametrōn tetragōna; hoper edei deixai.",
+        "claim": "Podobné mnohoúhelníky vepsané do kruhů jsou tedy navzájem v poměru čtverců nad průměry těchto kruhů;…",
+        "focus": [
+          "seg:AE",
+          "seg:AM",
+          "seg:BA"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Přípravné lemma pro kvadraturu poměru kruhů (XII.2)",
+        "text": "Věta XII.1 je základním stavebním kamenem dvanácté knihy: převádí poměr obsahů libovolných podobných mnohoúhelníků vepsaných do dvou kružnic na pevný poměr čtverců jejich průměrů BM² : GN², nezávislý na počtu stran mnohoúhelníku. To v následující větě XII.2 umožní Eudoxově metodě vyčerpání přejít od posloupnosti zdvojovaných vepsaných mnohoúhelníků k samotným kruhům."
+      },
+      {
+        "step": 6,
+        "source": "Obvodové úhly nad týmž obloukem (III.21 vs. III.27)",
+        "text": "Řecký text zdůvodňuje rovnost ∠AEB = ∠AMB slovy ἐπὶ γὰρ τῆς αὐτῆς περιφερείας βεβήκασιν („neboť stojí na témž oblouku“). Formálně jde o větu III.21 (obvodové úhly v téže kruhové úseči jsou si rovny), zatímco Heath i Servít odkazují na III.27 (rovnost obvodových úhlů nad rovnými oblouky), která případ totožného oblouku zahrnuje."
+      },
+      {
+        "step": 9,
+        "source": "Servítova terminologie (διπλασίων λόγος — „dvojmocně větší“)",
+        "text": "Eukleidův obrat διπλασίων λόγος (Def.V.9, angl. duplicate ratio, tj. složení poměru a : b se sebou samým na a² : b²) překládá František Servít (1907) dobovým výrazem „poměr dvojmocně větší“, aby jej odlišil od aritmetického dvojnásobku 2a : b."
+      }
+    ],
+    "title_en": "Similar polygons inscribed in circles are to one another as the squares on the diameters.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N"
+      ],
+      "segments": [
+        "seg:AE",
+        "seg:AM",
+        "seg:BA",
+        "seg:BE",
+        "seg:BM",
+        "seg:FL",
+        "seg:FN",
+        "seg:GF",
+        "seg:GL",
+        "seg:GN"
+      ],
+      "circles": [
+        "circle:c1|K1",
+        "circle:c2|K2"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCDE",
+        "tri:BAE",
+        "tri:FGH",
+        "tri:FGHKL"
+      ]
+    }
+  },
+  {
+    "number": 2,
+    "id": "XII.2",
+    "book": 12,
+    "roman": "II",
+    "kind": "theorem",
+    "title_cs": "Obsahy kruhů jsou navzájem v poměru čtverců nad jejich průměry.",
+    "dependencies": {
+      "explicit": [
+        "IV.6",
+        "I.41",
+        "III.30",
+        "X.1",
+        "XII.1",
+        "V.11",
+        "V.16",
+        "V.14"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání — odečítání více než poloviny zbytku)",
+        "Postulát monotónnosti obsahu (útvar obsažený uvnitř jiného má menší obsah: kruh < opsaný čtverec, kruhová úseč < opsaný rovnoběžník)",
+        "Existence čtvrté úměrné plochy k daným třem veličinám"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání podle X.1): poměr čtverců průměrů BD² : FH² nemůže být roven poměru kruhu ABCD ani k žádné ploše S menší než kruh EFGH (neboť dostatečně jemný vepsaný mnohoúhelník plochu S překročí), ani k žádné ploše S větší než kruh EFGH (což se obrácením poměru převede na již vyvrácený první případ)."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "grc": "οἱ κύκλοι πρὸς ἀλλήλους εἰσὶν ὡς τὰ ἀπὸ τῶν διαμέτρων τετράγωνα.",
+        "en": "Circles are to one another as the squares on the diameters.",
+        "cs": "Kruhy mají se k sobě jako čtverce průměrů.",
+        "cs_mod": "Obsahy kruhů jsou navzájem v poměru čtverců nad jejich průměry.",
+        "tools": [
+          "circleExhaust",
+          "squareOn"
+        ],
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.2)",
+        "grc_lat": "hoi kykloi pros allēlous eisin hōs ta apo tōn diametrōn tetragōna.",
+        "claim": "Obsahy kruhů jsou navzájem v poměru čtverců nad jejich průměry.",
+        "focus": [
+          "seg:BD",
+          "seg:E",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "grc": "ἔστωσαν κύκλοι οἱ ΑΒΓΔ, ΕΖΗΘ, διάμετροι δὲ αὐτῶν ἔστωσαν αἱ ΒΔ, ΖΘ·",
+        "en": "Let ABCD, EFGH be circles, and BD, FH their diameters;",
+        "cs": "Kruhy buďtež ABCD, EFGH, průměry pak jejich BD, FH;",
+        "cs_mod": "Nechť jsou dány kruhy ABCD a EFGH a nechť úsečky BD a FH jsou jejich průměry.",
+        "tools": [
+          "compass",
+          "ruler"
+        ],
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan kykloi hoi ABGD, EZĒTh, diametroi de autōn estōsan hai BD, ZTH;",
+        "claim": "Nechť jsou dány kruhy ABCD a EFGH a nechť úsečky BD a FH jsou jejich průměry.",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH"
+        ]
+      },
+      {
+        "part": "specification",
+        "grc": "λέγω, ὅτι ἐστὶν ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως τὸ ἀπὸ τῆς ΒΔ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΖΘ τετράγωνον.",
+        "en": "I say that, as the circle ABCD is to the circle EFGH, so is the square on BD to the square on FH.",
+        "cs": "pravím, že ABCD : EFGH = BD² : FH².",
+        "cs_mod": "Tvrdím, že v jakém poměru je kruh ABCD ke kruhu EFGH, v takovém poměru je čtverec nad průměrem BD ke čtverci nad průměrem FH.",
+        "tools": [
+          "circleExhaust",
+          "squareOn"
+        ],
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti estin hōs ho ABGD kyklos pros ton EZĒTh kyklon, houtōs to apo tēs BD tetragōnon pros to apo tēs ZTH tetragōnon.",
+        "claim": "Tvrdím, že v jakém poměru je kruh ABCD ke kruhu EFGH, v takovém poměru je čtverec nad průměrem BD ke…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "εἰ γὰρ μή ἐστιν ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ, οὕτως τὸ ἀπὸ τῆς ΒΔ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΖΘ, ἔσται ὡς τὸ ἀπὸ τῆς ΒΔ πρὸς τὸ ἀπὸ τῆς ΖΘ, οὕτως ὁ ΑΒΓΔ κύκλος ἤτοι πρὸς ἔλασσόν τι τοῦ ΕΖΗΘ κύκλου χωρίον ἢ πρὸς μεῖζον. ἔστω πρότερον πρὸς ἔλασσον τὸ Σ.",
+        "en": "For, if the square on BD is not to the square on FH as the circle ABCD is to the circle EFGH, then, as the square on BD is to the square on FH, so will the circle ABCD be either to some less area than the circle EFGH, or to a greater. First, let it be in that ratio to a less area S.",
+        "cs": "Neboť nemá-li se ABCD : EFGH = BD² : FH², bude se míti BD² k FH² jako kruh ABCD buď k menšímu útvaru, než je kruh EFGH, nebo k většímu. Měj se dříve jako k menšímu, totiž k S.",
+        "cs_mod": "Neboť není-li čtverec nad BD ke čtverci nad FH v témž poměru jako kruh ABCD ke kruhu EFGH, bude čtverec nad BD ke čtverci nad FH v takovém poměru jako kruh ABCD buď k nějaké ploše menší než kruh EFGH, nebo k ploše větší. Nechť je nejprve v tomto poměru k menší ploše S.",
+        "tools": [
+          "exhaustion",
+          "fourthProp"
+        ],
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 14,
+        "op_label": "Důkaz (a · 1/14)",
+        "grc_lat": "ei gar mē estin hōs ho ABGD kyklos pros ton EZĒTh, houtōs to apo tēs BD tetragōnon pros to apo tēs ZTH, estai hōs to apo tēs BD pros to apo tēs ZTH, houtōs ho ABGD kyklos ētoi pros elasson ti tou EZĒTh kyklou chōrion ē pros meizon. estō proteron pros elasson to S.",
+        "claim": "Neboť není-li čtverec nad BD ke čtverci nad FH v témž poměru jako kruh ABCD ke kruhu EFGH, bude…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐγγεγράφθω εἰς τὸν ΕΖΗΘ κύκλον τετράγωνον τὸ ΕΖΗΘ· τὸ δὴ ἐγγεγραμμένον τετράγωνον μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ ΕΖΗΘ κύκλου, ἐπειδήπερ ἐὰν διὰ τῶν ε, Ζ, Η, Θ σημείων ἐφαπτομένας εὐθείας τοῦ κύκλου ἀγάγωμεν, τοῦ περιγραφομένου περὶ τὸν κύκλον τετραγώνου ἥμισύ ἐστι τὸ ΕΖΗΘ τετράγωνον, τοῦ δὲ περιγραφέντος τετραγώνου ἐλάττων ἐστὶν ὁ κύκλος· ὥστε τὸ ΕΖΗΘ ἐγγεγραμμένον τετράγωνον μεῖζόν ἐστι τοῦ ἡμίσεως τοῦ ΕΖΗΘ κύκλου.",
+        "en": "Let the square EFGH be inscribed in the circle EFGH; then the inscribed square is greater than the half of the circle EFGH, inasmuch as, if through the points E, F, G, H we draw tangents to the circle, the square EFGH is half the square circumscribed about the circle, and the circle is less than the circumscribed square; hence the inscribed square EFGH is greater than the half of the circle EFGH.",
+        "cs": "I vpišme do kruhu EFGH čtverec EFGH; vepsaný čtverec je zajisté větší než polovina kruhu EFGH, ježto právě, když body E, F, G, H vedeme tečné kruhu, polovina čtverce kolem kruhu opsaného je čtverec EFGH a kruh jest menší než opsaný čtverec; pročež vepsaný čtverec EFGH jest větší než polovina kruhu EFGH.",
+        "cs_mod": "Vepišme do kružnice EFGH čtverec EFGH [IV.6]; tento vepsaný čtverec je větší než polovina kruhu EFGH, neboť vedeme-li body E, F, G, H tečny ke kružnici, je vepsaný čtverec EFGH polovinou čtverce opsaného kolem kružnice [IV.7, I.41], přičemž kruh je menší než opsaný čtverec; vepsaný čtverec EFGH je tudíž větší než polovina kruhu EFGH.",
+        "tools": [
+          "tangentAt",
+          "squareOn"
+        ],
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 14,
+        "op_label": "Důkaz (b · 2/14)",
+        "grc_lat": "kai engegraphthō eis ton EZĒTh kyklon tetragōnon to EZĒTh; to dē engegrammenon tetragōnon meizon estin ē to hēmisy tou EZĒTh kyklou, epeidēper ean dia tōn e, Z, Ē, TH sēmeiōn ephaptomenas eutheias tou kyklou agagōmen, tou perigraphomenou peri ton kyklon tetragōnou hēmisy esti to EZĒTh tetragōnon, tou de perigraphentos tetragōnou elattōn estin ho kyklos; hōste to EZĒTh engegrammenon tetragōnon meizon esti tou hēmiseōs tou EZĒTh kyklou.",
+        "claim": "Vepišme do kružnice EFGH čtverec EFGH [IV.6]; tento vepsaný čtverec je větší než polovina kruhu EFGH,…",
+        "focus": [
+          "tri:EFGH",
+          "seg:E",
+          "seg:F",
+          "seg:G",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "τετμήσθωσαν δίχα αἱ ΕΖ, ΖΗ, ΗΘ, ΘΕ περιφέρειαι κατὰ τὰ Κ, Λ, Μ, Ν σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΕΚ, ΚΖ, ΖΛ, ΛΗ, ΗΜ, ΜΘ, ΘΝ, ΝΕ· καὶ ἕκαστον ἄρα τῶν ΕΚΖ, ΖΛΗ, ΗΜΘ, ΘΝΕ τριγώνων μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ καθʼ ἑαυτὸ τμήματος τοῦ κύκλου,",
+        "en": "Let the circumferences EF, FG, GH, HE be bisected at the points K, L, M, N, and let EK, KF, FL, LG, GM, MH, HN, NE be joined; therefore each of the triangles EKF, FLG, GMH, HNE is also greater than the half of the segment of the circle about it,",
+        "cs": "Rozpolme oblouky EF, FG, GH, HE v bodech K, L, M, N a veďme spojnice EK, KF, FL, LG, GM, MH, HN, NE; jest tedy i každý z trojúhelníkův EKF, FLG, GMH, HNE větší než polovina příslušné úseče kruhové,",
+        "cs_mod": "Rozpůlme oblouky kružnice EF, FG, GH, HE v bodech K, L, M, N [III.30] a sestrojme úsečky EK, KF, FL, LG, GM, MH, HN, NE; pak je i každý z trojúhelníků EKF, FLG, GMH, HNE větší než polovina příslušné kruhové úseče, která jej obklopuje,",
+        "tools": [
+          "bisectArc",
+          "ruler"
+        ],
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 14,
+        "op_label": "Důkaz (c · 3/14)",
+        "grc_lat": "tetmēsthōsan dicha hai EZ, ZĒ, ĒTH, THE periphereiai kata ta K, L, M, N sēmeia, kai epezeuchthōsan hai EK, KZ, ZL, LĒ, ĒM, MTH, THN, NE; kai hekaston ara tōn EKZ, ZLĒ, ĒMTH, THNE trigōnōn meizon estin ē to hēmisy tou kath' heauto tmēmatos tou kyklou,",
+        "claim": "Rozpůlme oblouky kružnice EF, FG, GH, HE v bodech K, L, M, N [III.30] a sestrojme úsečky EK, KF, FL,…",
+        "focus": [
+          "tri:EKF",
+          "tri:FLG",
+          "tri:GMH",
+          "seg:EF",
+          "seg:EK",
+          "seg:FG"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἐπειδήπερ ἐὰν διὰ τῶν Κ, Λ, Μ, Ν σημείων ἐφαπτομένας τοῦ κύκλου ἀγάγωμεν καὶ ἀναπληρώσωμεν τὰ ἐπὶ τῶν ΕΖ, ΖΗ, ΗΘ, ΘΕ εὐθειῶν παραλληλόγραμμα, ἕκαστον τῶν ΕΚΖ, ΖΛΗ, ΗΜΘ, ΘΝΕ τριγώνων ἥμισυ ἔσται τοῦ καθʼ ἑαυτὸ παραλληλογράμμου, ἀλλὰ τὸ καθʼ ἑαυτὸ τμῆμα ἔλαττόν ἐστι τοῦ παραλληλογράμμου· ὥστε ἕκαστον τῶν ΕΚΖ, ΖΛΗ, ΗΜΘ, ΘΝΕ τριγώνων μεῖζόν ἐστι τοῦ ἡμίσεως τοῦ καθʼ ἑαυτὸ τμήματος τοῦ κύκλου.",
+        "en": "inasmuch as, if through the points K, L, M, N we draw tangents to the circle and complete the parallelograms on the straight lines EF, FG, GH, HE, each of the triangles EKF, FLG, GMH, HNE will be half of the parallelogram about it, while the segment about it is less than the parallelogram; hence each of the triangles EKF, FLG, GMH, HNE is greater than the half of the segment of the circle about it.",
+        "cs": "ježto právě, když body K, L, M, N vedeme tečné kruhu a doplníme na přímkách EF, FG, GH, HE rovnoběžníky, každý z trojúhelníkův EKF, FLG, GMH, HNE bude polovinou příslušného rovnoběžníku, avšak příslušná úseč jest rovnoběžníku menší; a tak každý z trojúhelníkův EKF, FLG, GMH, HNE jest větší než polovina příslušné úseče kruhové.",
+        "cs_mod": "neboť vedeme-li body K, L, M, N tečny ke kružnici a doplníme-li nad úsečkami EF, FG, GH, HE opsané rovnoběžníky, bude každý z trojúhelníků EKF, FLG, GMH, HNE polovinou příslušného rovnoběžníku [I.41], zatímco příslušná kruhová úseč je menší než tento rovnoběžník; proto je každý z trojúhelníků EKF, FLG, GMH, HNE větší než polovina příslušné kruhové úseče.",
+        "tools": [
+          "tangentAt",
+          "parallel"
+        ],
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 14,
+        "op_label": "Důkaz (d · 4/14)",
+        "grc_lat": "epeidēper ean dia tōn K, L, M, N sēmeiōn ephaptomenas tou kyklou agagōmen kai anaplērōsōmen ta epi tōn EZ, ZĒ, ĒTH, THE eutheiōn parallēlogramma, hekaston tōn EKZ, ZLĒ, ĒMTH, THNE trigōnōn hēmisy estai tou kath' heauto parallēlogrammou, alla to kath' heauto tmēma elatton esti tou parallēlogrammou; hōste hekaston tōn EKZ, ZLĒ, ĒMTH, THNE trigōnōn meizon esti tou hēmiseōs tou kath' heauto tmēmatos tou kyklou.",
+        "claim": "neboť vedeme-li body K, L, M, N tečny ke kružnici a doplníme-li nad úsečkami EF, FG, GH, HE opsané…",
+        "focus": [
+          "tri:EKF",
+          "tri:FLG",
+          "tri:GMH",
+          "seg:EF",
+          "seg:FG",
+          "seg:GH"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "τέμνοντες δὴ τὰς ὑπολειπομένας περιφερείας δίχα καὶ ἐπιζευγνύντες εὐθείας καὶ τοῦτο ἀεὶ ποιοῦντες καταλείψομέν τινα ἀποτμήματα τοῦ κύκλου, ἃ ἔσται ἐλάσσονα τῆς ὑπεροχῆς, ᾗ ὑπερέχει ὁ ΕΖΗΘ κύκλος τοῦ Σ χωρίου.",
+        "en": "Thus, by bisecting the remaining circumferences and joining straight lines, and by doing this continually, we shall leave some segments of the circle which will be less than the excess by which the circle EFGH exceeds the area S.",
+        "cs": "Tedy rozpolujíce zbývající oblouky a vedouce spojnice a to stále činíce ostavíme nějaké úsečnice kruhové, které budou menší než rozdíl kruhu EFGH a útvaru S.",
+        "cs_mod": "Budeme-li tedy zbývající oblouky kružnice neustále půlit a spojovat jejich body úsečkami, zanecháme nakonec takové kruhové úseče, jejichž součet bude menší než rozdíl, o nějž kruh EFGH převyšuje plochu S.",
+        "tools": [
+          "bisectArc",
+          "circleExhaust"
+        ],
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 14,
+        "op_label": "Důkaz (e · 5/14)",
+        "grc_lat": "temnontes dē tas hypoleipomenas periphereias dicha kai epizeugnyntes eutheias kai touto aei poiountes kataleipsomen tina apotmēmata tou kyklou, ha estai elassona tēs hyperochēs, hēi hyperechei ho EZĒTh kyklos tou S chōriou.",
+        "claim": "Budeme-li tedy zbývající oblouky kružnice neustále půlit a spojovat jejich body úsečkami, zanecháme…",
+        "focus": [
+          "tri:EFGH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἐδείχθη γὰρ ἐν τῷ πρώτῳ θεωρήματι τοῦ δεκάτου βιβλίου, ὅτι δύο μεγεθῶν ἀνίσων ἐκκειμένων, ἐὰν ἀπὸ τοῦ μείζονος ἀφαιρεθῇ μεῖζον ἢ τὸ ἥμισυ καὶ τοῦ καταλειπομένου μεῖζον ἢ τὸ ἥμισυ, καὶ τοῦτο ἀεὶ γίγνηται, λειφθήσεταί τι μέγεθος, ὃ ἔσται ἔλασσον τοῦ ἐκκειμένου ἐλάσσονος μεγέθους.",
+        "en": "For it was proved in the first theorem of the tenth book that, if two unequal magnitudes be set out, and if from the greater there be subtracted a magnitude greater than the half, and from that which is left a greater than the half, and if this be done continually, there will be left some magnitude which will be less than the lesser magnitude set out.",
+        "cs": "Dokázáno bylo totiž v první poučce knihy desáté, dány-li dvě veličiny nestejné, když se od větší odečte část větší než polovina a od zbytku větší než polovina a to stále se děje, že zbude nějaká veličina, jež bude menší než daná veličina menší.",
+        "cs_mod": "Bylo totiž v první větě desáté knihy [X.1] dokázáno, že jsou-li dány dvě nestejné veličiny a odečte-li se od větší z nich část větší než polovina, od zbytku opět část větší než polovina a děje-li se tak neustále, zůstane nakonec veličina, která bude menší než zadaná menší veličina.",
+        "tools": [
+          "exhaustion"
+        ],
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 14,
+        "op_label": "Důkaz (f · 6/14)",
+        "grc_lat": "edeichthē gar en tōi prōtōi theōrēmati tou dekatou bibliou, hoti dyo megethōn anisōn ekkeimenōn, ean apo tou meizonos aphairethēi meizon ē to hēmisy kai tou kataleipomenou meizon ē to hēmisy, kai touto aei gignētai, leiphthēsetai ti megethos, ho estai elasson tou ekkeimenou elassonos megethous.",
+        "claim": "Bylo totiž v první větě desáté knihy [X.1] dokázáno, že jsou-li dány dvě nestejné veličiny a…",
+        "focus": [
+          "seg:BD",
+          "seg:E",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "λελείφθω οὖν, καὶ ἔστω τὰ ἐπὶ τῶν ΕΚ, ΚΖ, ΖΛ, ΛΗ, ΗΜ, ΜΘ, ΘΝ, ΝΕ τμήματα τοῦ ΕΖΗΘ κύκλου ἐλάττονα τῆς ὑπεροχῆς, ᾗ ὑπερέχει ὁ ΕΖΗΘ κύκλος τοῦ Σ χωρίου. λοιπὸν ἄρα τὸ ΕΚΖΛΗ ΜΘΝ πολύγωνον μεῖζόν ἐστι τοῦ Σ χωρίου.",
+        "en": "Let segments be left such as described, and let the segments of the circle EFGH on EK, KF, FL, LG, GM, MH, HN, NE be less than the excess by which the circle EFGH exceeds the area S. Therefore the remainder, the polygon EKFLGMHN, is greater than the area S.",
+        "cs": "Zbývej tedy, a buďtež úseče EK, KF, FL, LG, GM, MH, HN, NE kruhu EFGH menší než rozdíl kruhu EFGH a útvaru S. Pročež zbývající mnohoúhelník EKFLGMHN > S.",
+        "cs_mod": "Nechť tedy takové úseče zůstanou a nechť kruhové úseče kruhu EFGH nad tětivami EK, KF, FL, LG, GM, MH, HN, NE jsou dohromady menší než rozdíl, o nějž kruh EFGH převyšuje plochu S. Zbývající vepsaný osmiúhelník EKFLGMHN je tudíž větší než plocha S.",
+        "tools": [
+          "circleExhaust",
+          "exhaustion"
+        ],
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 14,
+        "op_label": "Důkaz (g · 7/14)",
+        "grc_lat": "leleiphthō oun, kai estō ta epi tōn EK, KZ, ZL, LĒ, ĒM, MTH, THN, NE tmēmata tou EZĒTh kyklou elattona tēs hyperochēs, hēi hyperechei ho EZĒTh kyklos tou S chōriou. loipon ara to EKZLĒ MTHN polygōnon meizon esti tou S chōriou.",
+        "claim": "Nechť tedy takové úseče zůstanou a nechť kruhové úseče kruhu EFGH nad tětivami EK, KF, FL, LG, GM,…",
+        "focus": [
+          "tri:EFGH",
+          "seg:EK",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἐγγεγράφθω καὶ εἰς τὸν ΑΒΓΔ κύκλον τῷ ΕΚΖΛΗΜΘΝ πολυγώνῳ ὅμοιον πολύγωνον τὸ ΑΞΒΟΓΠΔΡ· ἔστιν ἄρα ὡς τὸ ἀπὸ τῆς ΒΔ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΖΘ τετράγωνον, οὕτως τὸ ΑΞΒΟΓΠΔΡ πολύγωνον πρὸς τὸ ΕΚΖΛ ΗΜΘΝ πολύγωνον.",
+        "en": "Let there be inscribed, also, in the circle ABCD the polygon AOBPCQDR similar to the polygon EKFLGMHN; therefore, as the square on BD is to the square on FH, so is the polygon AOBPCQDR to the polygon EKFLGMHN. [XII. 1]",
+        "cs": "Vpišme též do kruhu ABCD mnohoúhelník AOBPCQDR podobný mnohoúhelníku EKFLGMHN; tedy BD² : FH² = AOBPCQDR : EKFLGMHN.",
+        "cs_mod": "Vepišme také do kružnice ABCD osmiúhelník AOBPCQDR podobný osmiúhelníku EKFLGMHN; pak podle XII.1 platí, že v jakém poměru je čtverec nad průměrem BD ke čtverci nad průměrem FH, v takovém poměru je mnohoúhelník AOBPCQDR k mnohoúhelníku EKFLGMHN.",
+        "tools": [
+          "simPoly",
+          "simArea"
+        ],
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 14,
+        "op_label": "Důkaz (h · 8/14)",
+        "grc_lat": "engegraphthō kai eis ton ABGD kyklon tōi EKZLĒMThN polygōnōi homoion polygōnon to AXBOGPDR; estin ara hōs to apo tēs BD tetragōnon pros to apo tēs ZTH tetragōnon, houtōs to AXBOGPDR polygōnon pros to EKZL ĒMThN polygōnon.",
+        "claim": "Vepišme také do kružnice ABCD osmiúhelník AOBPCQDR podobný osmiúhelníku EKFLGMHN; pak podle XII.1…",
+        "focus": [
+          "tri:ABCD",
+          "seg:BD",
+          "seg:FH"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλὰ καὶ ὡς τὸ ἀπὸ τῆς ΒΔ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΖΘ, οὕτως ὁ ΑΒΓΔ κύκλος πρὸς τὸ Σ χωρίον· καὶ ὡς ἄρα ὁ ΑΒΓΔ κύκλος πρὸς τὸ Σ χωρίον, οὕτως τὸ ΑΞΒΟΓΠΔΡ πολύγωνον πρὸς τὸ ΕΚΖΛΗΜΘΝ πολύγωνον· ἐναλλὰξ ἄρα ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸ ἐν αὐτῷ πολύγωνον, οὕτως τὸ Σ χωρίον πρὸς τὸ ΕΚΖΛΗΜΘΝ πολύγωνον.",
+        "en": "But, as the square on BD is to the square on FH, so also is the circle ABCD to the area S; therefore also, as the circle ABCD is to the area S, so is the polygon AOBPCQDR to the polygon EKFLGMHN; [V. 11] therefore, alternately, as the circle ABCD is to the polygon inscribed in it, so is the area S to the polygon EKFLGMHN. [V. 16]",
+        "cs": "Avšak též BD² : FH² = kruh ABCD : S; pročež i kruh ABCD : S = mnohoúhelník AOBPCQDR : EKFLGMHN; tedy střídavě kruh ABCD má se ke svému mnohoúhelníku jako útvar S k mnohoúhelníku EKFLGMHN.",
+        "cs_mod": "Avšak v jakém poměru je čtverec nad BD ke čtverci nad FH, v takovém poměru je podle předpokladu i kruh ABCD k ploše S; proto je také kruh ABCD k ploše S v témž poměru jako mnohoúhelník AOBPCQDR k mnohoúhelníku EKFLGMHN [V.11], a tedy po záměně vnitřních členů (střídavě, V.16) je kruh ABCD k mnohoúhelníku do něj vepsanému v témž poměru jako plocha S k mnohoúhelníku EKFLGMHN.",
+        "tools": [
+          "ratioTrans",
+          "alternando"
+        ],
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 14,
+        "op_label": "Důkaz (i · 9/14)",
+        "grc_lat": "alla kai hōs to apo tēs BD tetragōnon pros to apo tēs ZTH, houtōs ho ABGD kyklos pros to S chōrion; kai hōs ara ho ABGD kyklos pros to S chōrion, houtōs to AXBOGPDR polygōnon pros to EKZLĒMThN polygōnon; enallax ara hōs ho ABGD kyklos pros to en autōi polygōnon, houtōs to S chōrion pros to EKZLĒMThN polygōnon.",
+        "claim": "Avšak v jakém poměru je čtverec nad BD ke čtverci nad FH, v takovém poměru je podle předpokladu i…",
+        "focus": [
+          "tri:ABCD",
+          "seg:BD",
+          "seg:FH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "μείζων δὲ ὁ ΑΒΓΔ κύκλος τοῦ ἐν αὐτῷ πολυγώνου· μεῖζον ἄρα καὶ τὸ Σ χωρίον τοῦ ΕΚΖΛΗΜΘΝ πολυγώνου. ἀλλὰ καὶ ἔλαττον· ὅπερ ἐστὶν ἀδύνατον.",
+        "en": "But the circle ABCD is greater than the polygon inscribed in it; therefore the area S is also greater than the polygon EKFLGMHN. But it is also less: which is impossible.",
+        "cs": "Ale kruh ABCD jest větší než mnohoúhelník vepsaný, pročež i útvar S > EKFLGMHN. Avšak i menší; což právě jest nemožné.",
+        "cs_mod": "Kruh ABCD je však větší než mnohoúhelník do něj vepsaný; proto musí být i plocha S větší než mnohoúhelník EKFLGMHN [V.14]. Zároveň je však menší, což je nemožné.",
+        "tools": [
+          "ratioDef5",
+          "exhaustion"
+        ],
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 14,
+        "op_label": "Důkaz (j · 10/14)",
+        "grc_lat": "meizōn de ho ABGD kyklos tou en autōi polygōnou; meizon ara kai to S chōrion tou EKZLĒMThN polygōnou. alla kai elatton; hoper estin adynaton.",
+        "claim": "Kruh ABCD je však větší než mnohoúhelník do něj vepsaný; proto musí být i plocha S větší než…",
+        "focus": [
+          "tri:ABCD",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "οὐκ ἄρα ἐστὶν ὡς τὸ ἀπὸ τῆς ΒΔ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΖΘ, οὕτως ὁ ΑΒΓΔ κύκλος πρὸς ἔλασσόν τι τοῦ ΕΖΗΘ κύκλου χωρίον. ὁμοίως δὴ δείξομεν, ὅτι οὐδὲ ὡς τὸ ἀπὸ ΖΘ πρὸς τὸ ἀπὸ ΒΔ, οὕτως ὁ ΕΖΗΘ κύκλος πρὸς ἔλασσόν τι τοῦ ΑΒΓΔ κύκλου χωρίον.",
+        "en": "Therefore, as the square on BD is to the square on FH, so is not the circle ABCD to any area less than the circle EFGH. Similarly we can prove that neither is the circle EFGH to any area less than the circle ABCD as the square on FH is to the square on BD.",
+        "cs": "Tedy BD² nemá se k FH² jako kruh ABCD k nějakému útvaru menšímu, než jest kruh EFGH. Podobně zajisté dokážeme, že nemá se ani FH² k BD² jako kruh EFGH k nějakému útvaru menšímu, než jest kruh ABCD.",
+        "cs_mod": "Čtverec nad BD tedy není ke čtverci nad FH v takovém poměru jako kruh ABCD k žádné ploše menší než kruh EFGH. Podobně dokážeme, že ani čtverec nad FH není ke čtverci nad BD v takovém poměru jako kruh EFGH k žádné ploše menší než kruh ABCD.",
+        "tools": [
+          "circleExhaust",
+          "exhaustion"
+        ],
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 11,
+        "substep_total": 14,
+        "op_label": "Důkaz (k · 11/14)",
+        "grc_lat": "ouk ara estin hōs to apo tēs BD tetragōnon pros to apo tēs ZTH, houtōs ho ABGD kyklos pros elasson ti tou EZĒTh kyklou chōrion. homoiōs dē deixomen, hoti oude hōs to apo ZTH pros to apo BD, houtōs ho EZĒTh kyklos pros elasson ti tou ABGD kyklou chōrion.",
+        "claim": "Čtverec nad BD tedy není ke čtverci nad FH v takovém poměru jako kruh ABCD k žádné ploše menší než…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "λέγω δή, ὅτι οὐδὲ ὡς τὸ ἀπὸ τῆς ΒΔ πρὸς τὸ ἀπὸ τῆς ΖΘ, οὕτως ὁ ΑΒΓΔ κύκλος πρὸς μεῖζόν τι τοῦ ΕΖΗΘ κύκλου χωρίον. εἰ γὰρ δυνατόν, ἔστω πρὸς μεῖζον τὸ Σ. ἀνάπαλιν ἄρα ἐστὶν ὡς τὸ ἀπὸ τῆς ΖΘ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΔΒ, οὕτως τὸ Σ χωρίον πρὸς τὸν ΑΒΓΔ κύκλον.",
+        "en": "I say next that neither is the circle ABCD to any area greater than the circle EFGH as the square on BD is to the square on FH. For, if possible, let it be in that ratio to a greater area S. Therefore, inversely, as the square on FH is to the square on DB, so is the area S to the circle ABCD.",
+        "cs": "Pravím již, že nemá se BD² k FH² ani jako kruh ABCD k nějakému útvaru většímu, než jest kruh EFGH. Nuže, možno-li, měj se jako k většímu T. Obráceně tedy má se FH² k DB² jako útvar T ke kruhu ABCD.",
+        "cs_mod": "Tvrdím dále, že čtverec nad BD není ke čtverci nad FH ani v takovém poměru jako kruh ABCD k nějaké ploše větší než kruh EFGH. Je-li to totiž možné, nechť je v tomto poměru k větší ploše S. Pak v obráceném poměru [V.7 důsl.] platí, že v jakém poměru je čtverec nad FH ke čtverci nad DB, v takovém poměru je plocha S ke kruhu ABCD.",
+        "tools": [
+          "exhaustion",
+          "ratioDef5"
+        ],
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 12,
+        "substep_total": 14,
+        "op_label": "Důkaz (l · 12/14)",
+        "grc_lat": "legō dē, hoti oude hōs to apo tēs BD pros to apo tēs ZTH, houtōs ho ABGD kyklos pros meizon ti tou EZĒTh kyklou chōrion. ei gar dynaton, estō pros meizon to S. anapalin ara estin hōs to apo tēs ZTH tetragōnon pros to apo tēs DB, houtōs to S chōrion pros ton ABGD kyklon.",
+        "claim": "Tvrdím dále, že čtverec nad BD není ke čtverci nad FH ani v takovém poměru jako kruh ABCD k nějaké…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλʼ ὡς τὸ Σ χωρίον πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως ὁ ΕΖΗΘ κύκλος πρὸς ἔλαττόν τι τοῦ ΑΒΓΔ κύκλου χωρίον· καὶ ὡς ἄρα τὸ ἀπὸ τῆς ΖΘ πρὸς τὸ ἀπὸ τῆς ΒΔ, οὕτως ὁ ΕΖΗΘ κύκλος πρὸς ἔλασσόν τι τοῦ ΑΒΓΔ κύκλου χωρίον· ὅπερ ἀδύνατον ἐδείχθη.",
+        "en": "But, as the area S is to the circle ABCD, so is the circle EFGH to some area less than the circle ABCD; therefore also, as the square on FH is to the square on BD, so is the circle EFGH to some area less than the circle ABCD: [V. 11] which was proved impossible.",
+        "cs": "Avšak útvar T má se ke kruhu ABCD jako kruh EFGH k nějakému útvaru menšímu, než jest kruh ABCD; pročež také FH² má se k BD² jako kruh EFGH k útvaru menšímu, než jest kruh ABCD; což právě dokázáno nemožným.",
+        "cs_mod": "Avšak v jakém poměru je plocha S ke kruhu ABCD, v takovém poměru je kruh EFGH k jisté ploše menší než kruh ABCD (viz připojené Lemma); proto je také čtverec nad FH ke čtverci nad BD v takovém poměru jako kruh EFGH k jisté ploše menší než kruh ABCD [V.11], což se již ukázalo jako nemožné.",
+        "tools": [
+          "fourthProp",
+          "ratioTrans"
+        ],
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 13,
+        "substep_total": 14,
+        "op_label": "Důkaz (m · 13/14)",
+        "grc_lat": "all' hōs to S chōrion pros ton ABGD kyklon, houtōs ho EZĒTh kyklos pros elatton ti tou ABGD kyklou chōrion; kai hōs ara to apo tēs ZTH pros to apo tēs BD, houtōs ho EZĒTh kyklos pros elasson ti tou ABGD kyklou chōrion; hoper adynaton edeichthē.",
+        "claim": "Avšak v jakém poměru je plocha S ke kruhu ABCD, v takovém poměru je kruh EFGH k jisté ploše menší než…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "οὐκ ἄρα ἐστὶν ὡς τὸ ἀπὸ τῆς ΒΔ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΖΘ, οὕτως ὁ ΑΒΓΔ κύκλος πρὸς μεῖζόν τι τοῦ ΕΖΗΘ κύκλου χωρίον. ἐδείχθη δέ, ὅτι οὐδὲ πρὸς ἔλασσον· ἔστιν ἄρα ὡς τὸ ἀπὸ τῆς ΒΔ τετράγωνον πρὸς τὸ ἀπὸ τῆς ΖΘ, οὕτως ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον.",
+        "en": "Therefore, as the square on BD is to the square on FH, so is not the circle ABCD to any area greater than the circle EFGH. And it was proved that neither is it in that ratio to any area less than the circle EFGH; therefore, as the square on BD is to the square on FH, so is the circle ABCD to the circle EFGH.",
+        "cs": "Tedy nemá se BD² k FH² jako kruh ABCD k nějakému útvaru většímu, než jest kruh EFGH. Dokázáno pak bylo, že ani jako k menšímu; a tak BD² : FH² = kruh ABCD : EFGH.",
+        "cs_mod": "Čtverec nad BD tedy není ke čtverci nad FH v takovém poměru jako kruh ABCD k žádné ploše větší než kruh EFGH. Bylo však dokázáno, že není v tomto poměru ani k žádné ploše menší než kruh EFGH; proto v jakém poměru je čtverec nad průměrem BD ke čtverci nad průměrem FH, v takovém poměru je kruh ABCD ke kruhu EFGH.",
+        "tools": [
+          "circleExhaust",
+          "exhaustion"
+        ],
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XII.2#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 14,
+        "substep_total": 14,
+        "op_label": "Důkaz (n · 14/14)",
+        "grc_lat": "ouk ara estin hōs to apo tēs BD tetragōnon pros to apo tēs ZTH, houtōs ho ABGD kyklos pros meizon ti tou EZĒTh kyklou chōrion. edeichthē de, hoti oude pros elasson; estin ara hōs to apo tēs BD tetragōnon pros to apo tēs ZTH, houtōs ho ABGD kyklos pros ton EZĒTh kyklon.",
+        "claim": "Čtverec nad BD tedy není ke čtverci nad FH v takovém poměru jako kruh ABCD k žádné ploše větší než…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "grc": "οἱ ἄρα κύκλοι πρὸς ἀλλήλους εἰσὶν ὡς τὰ ἀπὸ τῶν διαμέτρων τετράγωνα· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Tedy kruhy mají se k sobě jako čtverce průměrů; což právě bylo dokázati.",
+        "cs_mod": "Obsahy kruhů jsou tedy navzájem v poměru čtverců nad jejich průměry; což bylo dokázat.",
+        "tools": [
+          "circleExhaust",
+          "squareOn"
+        ],
+        "step": 17,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.2)",
+        "grc_lat": "hoi ara kykloi pros allēlous eisin hōs ta apo tōn diametrōn tetragōna; hoper edei deixai.",
+        "claim": "Obsahy kruhů jsou tedy navzájem v poměru čtverců nad jejich průměry; což bylo dokázat.",
+        "focus": [
+          "seg:E"
+        ]
+      },
+      {
+        "part": "specification",
+        "op_label": "Lemma — vymezení tvrzení",
+        "grc": "λῆμμα λέγω δή, ὅτι τοῦ Σ χωρίου μείζονος ὄντος τοῦ ΕΖΗΘ κύκλου ἐστὶν ὡς τὸ Σ χωρίον πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως ὁ ΕΖΗΘ κύκλος πρὸς ἔλαττόν τι τοῦ ΑΒΓΔ κύκλου χωρίον.",
+        "en": "Lemma. I say that, the area S being greater than the circle EFGH, as the area S is to the circle ABCD, so is the circle EFGH to some area less than the circle ABCD.",
+        "cs": "Výtěžek. Pravím pak, je-li útvar S větší než kruh EFGH, že se má útvar S ke kruhu ABCD jako kruh EFGH k nějakému útvaru menšímu, než jest kruh ABCD.",
+        "cs_mod": "Lemma. Tvrdím, že je-li plocha S větší než kruh EFGH, pak v jakém poměru je plocha S ke kruhu ABCD, v takovém poměru je kruh EFGH k jisté ploše menší než kruh ABCD.",
+        "tools": [
+          "fourthProp",
+          "ratioDef5"
+        ],
+        "step": 18,
+        "geom_step": 1,
+        "grc_lat": "lēmma legō dē, hoti tou S chōriou meizonos ontos tou EZĒTh kyklou estin hōs to S chōrion pros ton ABGD kyklon, houtōs ho EZĒTh kyklos pros elatton ti tou ABGD kyklou chōrion.",
+        "claim": "Lemma. Tvrdím, že je-li plocha S větší než kruh EFGH, pak v jakém poměru je plocha S ke kruhu ABCD, v…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Lemma — sestrojení čtvrté úměrné plochy T",
+        "grc": "γεγονέτω γὰρ ὡς τὸ Σ χωρίον πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως ὁ ΕΖΗΘ κύκλος πρὸς τὸ Τ χωρίον. λέγω, ὅτι ἔλαττόν ἐστι τὸ Τ χωρίον τοῦ ΑΒΓΔ κύκλου.",
+        "en": "For let it be contrived that, as the area S is to the circle ABCD, so is the circle EFGH to the area T. I say that the area T is less than the circle ABCD.",
+        "cs": "Nuže buď sestrojeno, aby se měl útvar S ke kruhu ABCD jako kruh EFGH k útvaru T. Pravím, že útvar T jest menší než kruh ABCD.",
+        "cs_mod": "Nechť je sestrojena čtvrtá úměrná plocha T tak, aby v jakém poměru je plocha S ke kruhu ABCD, v takovém poměru byl kruh EFGH k ploše T. Tvrdím, že plocha T je menší než kruh ABCD.",
+        "tools": [
+          "fourthProp"
+        ],
+        "step": 19,
+        "geom_step": 2,
+        "grc_lat": "gegonetō gar hōs to S chōrion pros ton ABGD kyklon, houtōs ho EZĒTh kyklos pros to T chōrion. legō, hoti elatton esti to T chōrion tou ABGD kyklou.",
+        "claim": "Nechť je sestrojena čtvrtá úměrná plocha T tak, aby v jakém poměru je plocha S ke kruhu ABCD, v…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Lemma — důkaz střídavou úměrou (V.16)",
+        "grc": "ἐπεὶ γάρ ἐστιν ὡς τὸ Σ χωρίον πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως ὁ ΕΖΗΘ κύκλος πρὸς τὸ Τ χωρίον, ἐναλλάξ ἐστιν ὡς τὸ Σ χωρίον πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΒΓΔ κύκλος πρὸς τὸ Τ χωρίον. μεῖζον δὲ τὸ Σ χωρίον τοῦ ΕΖΗΘ κύκλου· μείζων ἄρα καὶ ὁ ΑΒΓΔ κύκλος τοῦ Τ χωρίου.",
+        "en": "For since, as the area S is to the circle ABCD, so is the circle EFGH to the area T, therefore, alternately, as the area S is to the circle EFGH, so is the circle ABCD to the area T. [V. 16] But the area S is greater than the circle EFGH; therefore the circle ABCD is also greater than the area T.",
+        "cs": "Neboť ježto se má útvar S ke kruhu ABCD jako kruh EFGH k útvaru T, má se střídavě útvar S ke kruhu EFGH jako kruh ABCD k útvaru T (V. XVI.). Jest pak útvar S větší než kruh EFGH; pročež i kruh ABCD jest větší než útvar T.",
+        "cs_mod": "Neboť jelikož je plocha S ke kruhu ABCD v témž poměru jako kruh EFGH k ploše T, platí po záměně vnitřních členů (střídavě, V.16), že plocha S je ke kruhu EFGH v témž poměru jako kruh ABCD k ploše T. Plocha S je však větší než kruh EFGH; proto je i kruh ABCD větší než plocha T [V.14].",
+        "tools": [
+          "alternando",
+          "ratioDef5"
+        ],
+        "step": 20,
+        "geom_step": 2,
+        "grc_lat": "epei gar estin hōs to S chōrion pros ton ABGD kyklon, houtōs ho EZĒTh kyklos pros to T chōrion, enallax estin hōs to S chōrion pros ton EZĒTh kyklon, houtōs ho ABGD kyklos pros to T chōrion. meizon de to S chōrion tou EZĒTh kyklou; meizōn ara kai ho ABGD kyklos tou T chōriou.",
+        "claim": "Neboť jelikož je plocha S ke kruhu ABCD v témž poměru jako kruh EFGH k ploše T, platí po záměně…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "op_label": "Lemma — závěr",
+        "grc": "ὥστε ἐστὶν ὡς τὸ Σ χωρίον πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως ὁ ΕΖΗΘ κύκλος πρὸς ἔλαττόν τι τοῦ ΑΒΓΔ κύκλου χωρίον· ὅπερ ἔδει δεῖξαι.",
+        "en": "Hence, as the area S is to the circle ABCD, so is the circle EFGH to some area less than the circle ABCD. Q. E. D.",
+        "cs": "Takže útvar S má se ke kruhu ABCD jako kruh EFGH k nějakému útvaru menšímu, než jest kruh ABCD; což právě bylo dokázati.",
+        "cs_mod": "Plocha S je tudíž ke kruhu ABCD v takovém poměru jako kruh EFGH k jisté ploše menší než kruh ABCD; což bylo dokázat.",
+        "tools": [
+          "fourthProp",
+          "ratioDef5"
+        ],
+        "step": 21,
+        "geom_step": 2,
+        "grc_lat": "hōste estin hōs to S chōrion pros ton ABGD kyklon, houtōs ho EZĒTh kyklos pros elatton ti tou ABGD kyklou chōrion; hoper edei deixai.",
+        "claim": "Plocha S je tudíž ke kruhu ABCD v takovém poměru jako kruh EFGH k jisté ploše menší než kruh ABCD;…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:E",
+          "seg:S"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 4,
+        "source": "Eudoxova metoda vyčerpání a odhad více než poloviny zbytku",
+        "text": "Důkaz XII.2 pochází podle Archimédova svědectví od Eudoxa z Knidu (4. stol. př. n. l.) a představuje první plné nasazení metody vyčerpání založené na větě X.1. Vepsaný čtverec EFGH má obsah d²/2, tedy přesně polovinu opsaného čtverce o obsahu d², jenž celý kruh obsahuje; odečtením vepsaného čtverce tedy z kruhu ubude více než polovina jeho plochy. Při každém dalším půlení oblouků pak přidané rovnoramenné trojúhelníky zabírají polovinu příslušných opsaných obdélníků [I.41], takže opět ukrojí více než polovinu zbývajících kruhových úsečí."
+      },
+      {
+        "step": 14,
+        "source": "Servítovo rozlišení pomocných ploch S a T",
+        "text": "V řeckém originálu i u Heatha se pomocná plocha označuje písmenem Σ (S) v obou větvích sporu — nejprve pro S < kruh EFGH a poté znovu pro S > kruh EFGH. František Servít (1907) ve své 4. poznámce pod čarou výslovně uvádí, že ve druhé části důkazu přeznačil větší útvar na T („přizpůsobil jsem obrazec i označení, aby rozdílnost byla patrná“); tato autentická volba je ve vrstvě Servítova textu zachována."
+      },
+      {
+        "step": 18,
+        "source": "Připojené Lemma (Servítův „Výtěžek“) a existence čtvrté úměrné plochy",
+        "text": "Závěrečné Lemma (které Heiberg uzavírá do hranatých závorek jako ranou antickou interpolaci a Servít je v pozn. 5 vynechává se slovy „Následuje výtěžek nepochybně cizí“; zde je ve vrstvě Servítova slohu doplněno pro úplnost paralelního znění) zdůvodňuje pomocí střídavé úměry [V.16] a věty [V.14], že čtvrtá úměrná plocha T v úměře S : kruh ABCD = kruh EFGH : T je menší než kruh ABCD. Samotnou existenci čtvrté úměrné plochy Eukleidés mlčky předpokládá (pro úsečky ji konstruuje ve větě VI.12)."
+      }
+    ],
+    "title_en": "Circles are to one another as the squares on the diameters.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:S",
+        "pt:T"
+      ],
+      "segments": [
+        "seg:BD",
+        "seg:E",
+        "seg:EF",
+        "seg:EK",
+        "seg:F",
+        "seg:FG",
+        "seg:FH",
+        "seg:G",
+        "seg:GH",
+        "seg:H",
+        "seg:HE",
+        "seg:K",
+        "seg:L",
+        "seg:M",
+        "seg:N",
+        "seg:S"
+      ],
+      "circles": [
+        "circle:c1|K1",
+        "circle:c2|K2"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ABCD",
+        "tri:EFGH",
+        "tri:EKF",
+        "tri:FLG",
+        "tri:GMH"
+      ]
+    }
+  }
+]

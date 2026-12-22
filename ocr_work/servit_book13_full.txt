@@ -1,0 +1,1800 @@
+Kniha třináctá.
+
+I.
+
+Když se rozdělí přímka poměrem krajníma střed-
+ním, čtverec z větší úsečky, zvětšené o polovici celé,
+rovná se pateronásobnému čtverci z polovice.
+
+=== PAGE 147L ===
+280
+
+Nuže buď přímka AB rozdělena poměrem krajním a středním
+v bodě C a větší úsečkou buď AC a buď AC prodloužena v přímém
+
+L směru o AD a buď ap=sk; pravím, že
+| čtverec z CD = 5 DA?.
+
+MN Nuže sestrojme z AB, DC čtverce AZ,
+M V DF a DF vylinkujme a prodlužme FC do G.
+
+P- A ježto AB je v C rozdělena poměrem kraj-
+6 ním a středním, jest AB'X BC—= AC?". 1 jest
+
+(4 ABX BC—= CB a AC* = FH ; tedy CE — FH.
+
+D A JE Aa ježto BA=2 AD a BA= KA a AD=
+
+AH, tedy též KA—?2 AH. Avšak KA: AH =
+CK: OCH, tedy Ck = 2CH. Jest pak i LH+
+HC=2HC (I. xenr.). Pročež KC=LH+
+x G jp HC. Dokázáno pak bylo, že také CE=— HF;
+
+tedy celý čtverec AK=— MNO. A ježto BA =
+
+2 AD, jest BA*=4AD% t.j. AE=4DH.
+Avšak A4E=— MNO; tedy též soudélník WNO=4DH. Tedy celý DF=
+5 DH (n. AP). 1 jest DF— DC*, AP pak—= DA?*. Tedy CD*—=5 DA*.
+
+Když se tedy rozdělí přímka — —
+
+I.
+
+Když je čtverec přímky pateronásobkem čtverce
+
+z úsečky její, rozdělí-li se řečená úsečka zdvojnáso-
+
+benajsouc poměrem krajním astředním, větší úsečka
+(nová) je zbývající částí přímky počáteční.
+
+Nuže buď A4B*—=5A0* a CD=?2 AC;
+
+L., F pravím, že větší úsečkou přímky CD, když
+No se rozděluje poměrem krajním a středním,
+
+„TX jest BO.
+M a ) Nuže narýsujeme z AB i z CD čtve-
+pa rec AF, CG a vylinkujeme AF a veďdme
+
+o B p BE. A ježto B4*= 5 AC?, jest AF= 5 AH.
+
+A T Tedy soudélník MNO — 4 AH. A ježto DC —
+
+i 2CA, tedy DC*=4C4', t. j. CG=4 AH.
+
+Dokázáno pak bylo, že též soudélník MNO=
+
+4 AH, tedy soudélník WMNO=— CG. A ježto
+
+DC=2CA a DC—CK, AC= CH, tedy též
+
+F jg KB—=2 BH (Vl) Avšak též LH 4+ HB =
+
+K 2 BH (l. xL11t.), tedy KB == LH +4- HB. Bylo
+
+pak dokázáno, že též celý soudélník MNO
+
+je roven celému CG, tedy též zbývající HF— BG. I jest BG=(CDx
+
+DB, neboť CD—= DG; a HF==CB?; tedy CDX DB = 0CB*". Pročež
+
+DC:CB=CB:DB. Avšak DB> CB; tedy také CB>> BD (V. xrv.).
+
+Tedy větší úsečkou přímky CD, když se dělí poměrem krajním a
+středním, jest BC. |
+
+=== PAGE 147R ===
+287
+
+Výtěžek.")
+
+Je pak 2.40 BC, takto třeba dokázati.
+
+Nuže, není-li tomu tak, budiž, možno-li, BC— 2 AC. Tedy BC —
+„ 4C4?. Podmínkou však jest, že BA*= 5CA?; tedy BA*— BC* + CA*?,
+což právě nemóžno (II. 1v.). Tedy není CB—=240C. Podobně ovšem
+dokážeme, že ani menší než CB není dvakrát větší než CA; neboť to
+je mnohem nemožnější.
+
+Tedy 2 4C >> BC; což právě bylo dokázati.
+
+III.
+
+Když serozdělí přímka poměrem krajním a středním,
+čtverec menší úsečky zvětšené o polovici úsečky
+větší rovná se pateronásobnému čtverci z polovice
+úsečky větší.
+
+Nuže rozdělme nějakou přímku AB v bodě C poměrem krajním
+a středním a větší úsečkou buď ACa buď AC v Drozpůlena; pravím
+že BD*= 5 DC".
+
+Nuže narýsujme z AB čtverec AF a
+dvojitě vylinkujeme. Ježto 4C= 2 DC, tedy 4 pc
+AC*—= 4DC!, t.j. RS=4FG. A ježto ABX |
+BO=AC* a ABX BC= CE. tedy CE= RS. 1
+Avšak RS—4FG, tedy též CE=—=4 FG. Ježto coĎ XP |
+dále A4D— DC, též HK=— KF. Pročež také 7? 3M
+GF= HL. Tedy GK= KL, t. j. MN= NE, op
+pročež také MF= FE. Avšak MF=CG, tedy 77) —
+též CG=— FE. Společným přičtěme CN; tedy jí |
+soudélník OPAE— CE. Avšak dokázáno, že faj
+CE=4 GF; tedy též soudélník OPJ—=4FG 1
+Pročež OP) 4+ FG= 5 FG. Avšak OPO + FG =
+DN. I jest DN = DB? a FG = DC?; tedy DB*— 5 DC*; což právě
+bylo dokázati.
+
+IV.
+
+Když se přímka rozdělí poměrem krajním a střed-
+ním, součet čtverců z celé a z úsečky menší je třikrát
+větší nežli čtverec úsečky větší.
+
+Mějme přímku AB a rozdělme ji poměrem krajním a středním
+v C a větší úsečkou buď AC; pravím, že 4B*4- BC*— 3 CA?
+
+Nuže narýsujme z AB čtverec ADEB a útvar vylinkujme.
+
+1) Pochybného původu.
+
+=== PAGE 148L ===
+288
+
+Ježto tedy AB jest rozdělena v C
+poměrem krajním a středním a větší
+úsečkou jest AC, tedy AB>x BC—= AC?.
+l jest AB 'X BC—= AK, AC*— HG, tedy
+AK= HG. A ježto 4F— FE (I. xLImr.),
+společným přičtěme CK; tedy celý AK
+rovná se celému CE; tedy AK + CE=
+2AK. Avšak AK4CE=LMN+CK,
+tedy LMN+4- CK = 2 AK. Avšak bylo za-
+jisté dokázáno, že též AK=— HG, tedy
+LMN+ CK+ HG= 3HG.1jest soudélník
+
+Dp a E  LMNYCK4HG= AE CK, což právě
+jsou čtverce z AB a BC, GH pak čtverec
+z AC. Tedy AB*4 BC*— 3 AC*?; což právě bylo dokázati.
+
+H|
+
+V.
+
+Když se přímka rozdělí poměrem krajním a střed-
+ním a připojí se k ní rovná úsečce větší, celá přímka
+rozdělena jest poměrem krajním a středním, a větší
+úsečkou jest přímka počáteční.
+
+Nuže buď přímka AB rozdělena po-
+
+D A c B měrem krajním a středním v bodě C a
+
+větší úsečkou buď AC a buď 4D—=— AC;
+
+pravím, že přímka DB jest v A rozdě-
+
+lena poměrem krajním a středním a větší
+K úsečkou že je přímka počáteční AB.
+
+Nuže narýsujme z AB čtverec AF
+a útvar vylinkujme. A ježto A4B je v C
+m rozdělena poměrem krajním a středním,
+
+tedy jest AB X BC= AC?. I jest ABX
+BC = CE, AC*—= CH; tedy Ck= CH. Avšak CE= HE a CH = DH,
+tedy též DH== EH. Pročež celé DK= AE. 1 jest DK= BD >x DA,
+neboť AD — DL; AE pak= AB*?; tedy 5D'X DA— AB". Pročež DB:
+BA=—= BA: AD. Avšak DB > BA, tedy též BA>> AD.
+
+Tedy DB jest v A rozdělena poměrem krajním a středním a větší
+úsečkou jest 48; což právě bylo dokázati?).
+
+VI.
+
+Když se přímka změrná rozdělí poměrem krajním
+a středním, každá z úseček je nezměrná, nazývaná
+úsečnicí.
+
+Přímkou změrnou buď AB a buď rozdělena v C poměrem krajním
+a středním, a větší úsečkou buď AC; pravím, že AC i CB jest ne-
+změrná, nazývaná úsečnicí.
+
+M M BA M v
+Nuže prodlužme B4 a buď AD=——. Ježto tedy přímka AB
+
+?) Buď a= bc, a též a:b=b:c; b:a==(a—b):b, z toho (bD»-ba):ama:b.
+
+=== PAGE 148R ===
+289
+
+rozdělena je v C poměrem krajním a středním a k úsečce větší AC
+
+z tedy CD*— 5 DA? (XIII. 1.). Tedy CD? má
+se k DA? jako číslo k číslu ; jest tedy CD? s DA* souměřitelné. DA%
+však je změrné, neboť D4 je změrná, jsouc polovicí změrné přímky
+AB, tedy též CD? je změrné; pročež i CD je změrná (X. vI. a vým.
+83. 4.). A ježto CD? nemá se k D4? jako
+číslo čtvereční k číslu čtverečnímu, tedy p A C B
+(CD je s DA dle délky nesouměřitelná nO 7
+(X. 1x.); pročež CD, DA jsou změrné,
+jen dle dvojmoci souměřitelné. Tedy AC jest úsečnice (X. Lxx111.).
+Dále, ježto 48 je rozdělena poměrem krajním a středním a větší
+úsečkou jest AC, tedy AB'X BC== A4C?*. Tedy čtverec úsečnice AC
+přistavený ke změrné AB šířkou činí BC. Čtverec úsečnice však, ke
+změrné přistavený, šířkou činí úsečnici první (X. xcým.). Tedy CB
+jest úsečnice první. Bylo pak dokázáno, že též CA jest úsečnice.
+Když se tedy přímka změrná rozdělí — — —
+
+VII
+
+Když jsou v stejnostranném pětiúhelníku třiúhly
+buď pořadem buďmimo pořad sobě rovny, pětiúhelník
+bude stejnoúhlý.
+
+Nuže buďte v pětiúhelníku stejnostranném ABCDE nejprve po-
+řadem tři úhly A, B, C sobě rovny; pravím, že pětiúhelník ABCDE
+je stejnoúhlý.
+
+Nuže veďme spojnice AD, BE, FD. A ježto CB— BA= AE a
+A CBA= BAE, tedy základna AC= BE a MA ABC=—= ABE i ostatní
+úhly rovny budou úhlům ostatním, proti
+nimž leží stejné strany, X BCA— BEA,
+AABE= CAB, pročež i strana AF=
+BF. Bylo pak dokázáno, že též celá AC =
+BE; tedy též zbývající FC = FE. Jest pak
+i CD= DE; tedy FC, CD jsou stejné
+s FE, ED a základnou jejich společnou
+FD; tedy A FCD= FED. Bylo pak do-
+kázáno, že též X BCA— AEB, pročež
+i celý A4 BCD = AED. Avšak jest pod-
+mínkou, že ABCD =A= B; tedy též
+X AFD= A= B. Podobně ovšem doká-
+žeme, že též A CDE= A i Bi C; tedy
+pětiúhelník ABCDE jest stejnoúhlý.
+
+Avšak již nebuďtež úhly po řadě stejné, nýbrž stejné buďte při
+bodech A, C,D; pravím, že i takto pětiúhelník ABCDHE je stejnoúhlý.
+
+Nuže veďme spojnici BD. A ježto strany BA, AE= BC, CD a
+svírají stejné úhly, tedy základna BE=— BD a A ABE=— BCD, i ostatní
+úhly rovny budou ostatním úhlům, proti nimž leží stejné strany; tedy
+A ABB= CDB. Jest pak i AXBED= BDE, ježto i strana BE== BD.
+Pročež i celý AX 4EFD= CDE. Avšak jest podmínkou, že Ž+CDE=
+A, C; tedy též 4 AED= A, C. Z téže příčiny ovšem i X A4BC—=— A,
+
+19
+
+připojena AD, jsouc
+
+=== PAGE 149L ===
+290
+
+C, D. Tedy pětiúhelník ABCDE je stejnoúhlý; což právě bylo do-
+kázati. :
+
+VII.
+
+Když jsou v.pětiúhelníku stejnostranném astejno-
+úhlém proti dvěma sousedním úhlům úhlopříčky, pro-
+tínají se navzájem poměrem krajním a středním, a
+větší jejich úsečky rovnají se stranám pětiúhelníku.
+
+Nuže buďte v pětiúhelníku stejnostranném a stejnoúhlém ABCDE
+po: řadě proti dvěma úhlům A, B úhlopříčky AC, BE navzájem se
+
+; protínající v bodě H; pravím, že jedna
+
+A "i druhá rozdělena je v bodě H pomě-
+
+rem krajním a středním a větší jejich
+úsečky že se rovnají stranám pětiúhel-
+níku. : Kam
+
+Nuže opišme kolem pětiúhelníku
+ABCDE kruh ASCDE. A ježto dvě
+strany EA, AB rovnají se dvěma stra-
+nám AB, BC a svírají stejné úhly, tedy
+základna BE= AC a AABE= ABC
+i ostatní úhly budou jednotlivě rovny
+N ostatním úhlům, proti nimž leží stejné
+
+-DD strany. Tedy AXB4G = ABZ; pročež
+A AHE= 2 BAH. Jest paki JZEAC=
+
+2 BAC, ježto zajisté i oblouk EDC=2CB; tedy AZHAE= AHE,;
+pročež i přímka HE= EA, t. AB. A ježto BA— AE, též Z ABE=
+AEB. Avšak dokázáno, že A ABE— BAH; tedy též A BEA=— BAH.
+A společným úhlem obou trojúhelníkův ABE, ABH jest AZABE,;
+tedy zbývající X BSA4AE=— AHB; pročež AX ABE je s ABH stejnoúhlý:
+tedy EB:BA=— AB:BH. Avšak BA= EH, tedy BĚ:EH= EH:HDB:
+BE však > £H, tedy též EH> HS. BZ tedy je rozdělena v H po-
+měrem krajním a středním, a větší úsečka HF rovná se straně pěti-
+úhelníku. Podobně ovšem dokážeme, že též AC je v H rozdělena po-
+měrem krajním a středním a že větší úsečka její CH rovná se straně
+pětiúhelníku, což právě bylo dokázati. :
+
+IX.
+
+Když se sečtou strana šestiúhelníku a strana de-
+setiúhelníku, do téhož kruhu vepsaných, celá přímka
+jest rozdělena poměrem krajním a středním a její
+úsečkou větší je strana šestiúhelníku.
+
+Mějme kruh ABC a útvarů do kruhu ABC vepsaných, ato de-
+setiúhelníku buď stranou BC, šestiúhelníku pak CD), a čiňte přímku;
+pravím, že celá přímka BD je rozdělena poměrem krajním a středním
+a větší úsečkou její že je CD- -
+
+Nuže vezměme' za střed kruhu bod ' E a veďme spojnice EB,
+EC, ED a prodlužme BF do-A. Ježto stranou desetiúhelníku stejno-
+
+=== PAGE 149R ===
+291
+
+stranného jest BC, tedy: oblouk ACB „je pětkrát: větší než oblouk
+BC, vročež obl. 4C=4ob: CB. A jako se 0,
+má obl. 4Ck obl. CB, tak A ABEC k AX CEB;
+tedy XAFBC=4CEB. A ježto A FBC =
+ECB, tedy AXAEC=2 ECB. A ježto EC—
+CD, neboť jedna i druhá z nich rovná se
+straně šestiúhelníku do krůhu -4BC vepsa-
+ného; též A CED= CDE. Tedy A ECB =
+2 EDC. Avšak dokázáno, že AZ AEC =
+2ECB, tedy JZ AEC =4 EDC. Dokázáno pak,
+že též A AFC=4BEC; pročež A EDC=
+BĚC. Oběma - však trojúhelníkům, BEC
+i BED, společný jest AX EBD; pročež i zbý- :
+vající X BED= ECB; tedy: A'EBD je D
+
+s A EBC stejnoúhlý. Proto DB:BE=— EB:
+
+BC. Avšak EB= CD. Pročež BD:DC=DC:CB. Avšak BD> DC:
+tedy též DC>> CB. Tedy přímka BD jest rozdělena poměrem krajním
+a středním, a větší úsečkou její jest DC; což právě bylo dokážati.
+
+X.
+
+Když se do kruhu vpíše pětiúhělník stejnostranný,
+
+čtverec strany toho pětiúhelníku rovná.se čtvercům
+strany šestiúhelníku a desetiúhelníku, vepsaných do
+téhož kruhu. :
+. Kruhem budiž 4BCDE, a vpišme do kruhu ABCDE stejnostranný
+pětiúhelník A4BCDE; pravím, že čtverec strany pětiúhelníku ABCD
+rovná se čtvercům strany šestiúhelníku a desetiúhelníku, vepsaných
+do kruhu ABCDZ. .
+
+Nuže vezměme za střed kruhu bod F a prodlužme spojnici AW
+do bodu (G a veďme spojnici FB a z F
+veďme na A8 kolmici FH a prodlužme
+ji. do 'K a veďme spojnice AK, KB a
+opět veďme z bodu F'.na AK kolmici FL
+a prodlužme ji do M i.spojme Ks N.
+A ježto obl. 4BCG = AEDG, z čehož
+ABC—= AED, tedy zbývající obl. CG —
+GD. CD však náleží pětiúhelníku ; pročež
+CG desetiúhelníku. A ježto FA— FB a
+FH jest kolmice, tedy též X AFK = KFB.
+A tak i obl. 4K= KB; protož obl. AB=
+2 BK; tedy přímka AK je strana deseti-
+úhelníku. Z téže příčiny ovšem. též obl.
+AK=— 2KM. A ježto obl. AB=2 BK a
+obl. CD AB, tedy též obl. CD—2 BK. :
+Jest pák i obl. CD=2CG; pročež i obl. CG — BK. Avšak obl. BK ==
+2 KM, ježto i K49); tedy CE —2 KM. Avšak zajisté i obl. CB==2 Bť;,
+
+*) Rozuměj : obl. KA= 2 KM.
+19*
+
+sv ooo ekk doo O ři zk n oné Te.
+
+=== PAGE 150L ===
+to
+©
+to
+
+neboť obl. CB == obl. BA. Proto též celý obl. GB= 2 BM; ataki YGFB=
+2 BFM (Vl. xxxm.). Také však XGFB=2FAB, neboť X FAB=
+ABF. Tedy též A BFN= FAB9). Avšak AX ABF je společný oběma
+A ABF a BFN, tedy zbývající X AFB= BNF; pročež A ABF je s BFN
+stejnoúhlý. Tedy strana AB: BF = BF:BN; pročež AB 'X BN== BF.
+Dále, ježto 4L — LK, společnou však jest kolmice ZN, tedy základna
+KN= AN, pročež i ALKN= LAN. Avšak ALAN == KBN; tedy též
+A LKN= KBN. A A je společný trojúhelníkům AKB, AKN. Zbý-
+vající tedy X AKB= KNA ; pročež trojúhelník KBA je s KNA stejno-
+úhlý, Tedy strana BA:AK= AK: AN. Proto BAX A4N= AK). Bylo
+však dokázáno, že též AB x BN = BF*; tedy AB'X BN+4+ BAx AN =
+BA*= BF*4+ AK? (II. 11.). I jest 54 strana pětiúhelníku, BF šestiúhel-
+níku, AK desetiúhelníku.
+Tedy čtverec strany pětiúhelníku — —
+
+XI.
+
+Když se do kruhu, jehož průměr je změrný, vpíše
+stejnostranný pětiúhelník, strana toho pětiúhelníku
+jest nezměrná, řečená menší.
+
+Nuže do kruhu ABCDE, jehož průměr je změrný, vpišme stejno-
+stranný pětiúhelník ABCDE; pravím, že strana toho pětiúhelníku jest
+nezměrná, řečená menší. :
+
+Nuže vezměme za střed kruhu bod Fa veďme spojnice AF, FB
+a prodlužme je do bodů G, H*) a spojme A s C, a budiž FXK=— + AF.
+A/' pak je změrná, pročež změrná jest i FK. Jest pak i SF změrná,
+pročež celá BK je změrná. A ježto obl. ACG —= ADG, z čehož ABC=
+AZD, tedy zbývající CG = GD A když spojíme A s D, shledáváme,
+že úhly při L jsou pravé a CD—2CL. Z téže příčiny ovšem i úhly
+při M jsou pravé a AC—=2CM. Ježto
+tedy JZ ALC—= AMF a ALAC je spo-
+lečný trojúhelníkům AMF, ACL. proto
+zbývající A ACL = MFA; tedy A ACL
+je s AMF stejnoúhlý ; pročež LC:CA =
+MF: FA; a vezmou-li se přední členy
+dvojnásobně, 21C:CA= 2 MF:FA.
+Avšak 2MF:FA= MF:4+FA; pročež
+také 21C:CA= MF:4FA. A vezme-
+me-li zadních členů poloviny, tedy 2 LC:
+
++CA= CM a + FA—= FK; pročež DC:
+CM=—= MF:FK. Také součetně (DC++
+CM): CM—= MK:FK; tedy též (DC++
+CMyY:CM*— MK?: KF*. A ježto větší úsečka úhlopříčky při soused-
+ních stranách pětiúhelníku, jako jest AC, jest-li rozdělena poměrem
+krajním a středním, je stejná se stranou pětiúhelníku, t. j. s DC (XIII.
+
+4) Neboť < BFN je týž jako BFM.
+*) Styčný bod H tětiv AH, BH má býti až na obvodě kruhu.
+
+1CA= MF:1FA. 1 jest 21C=DC, |
+
+=== PAGE 150R ===
+293
+
+vim.) a čtverec větší úsečky, zvětšené o polovinu celé, rovná se pa-
+teronásobnému čtverci z poloviny (XIII. 1.) a polovinou celé AC jest
+CM, tedy (DC 4+- CM)*— 5 CM*. Avšak dokázáno bylo, že (DC++ CM)?:
+CM*— MK*: KF*; proto MK?=—=5 KF*. A KF* je změrné, neboť prů-
+měr je změrný; tedy změrné jest i MK?; pročež MX je změrná. A ježto
+BF—=4FK, tedy BK—=5K«KF; pročež BK3=25KF?*. Avšak MK*—=
+5 KF*; tedy BK*— 5 KM?; proto nemá se BA? ke KM? jako čtvercové
+číslo k číslu čtvercovému; tédy BK« není s KM dle délky souměři-
+telná. A každá z nich je změrná. Pročež BK, KM jsou žměřné, jen
+ve dvojmoči souměřitelné. Když pak se od změrné odečte žmětná, jen
+ve dvojmoci s celou souměřitelná, zbývající jest nezměrná, t. úseč-
+nice; tedy MB jest úsečnice a příslušnou k ní MK. Pravím již, že
+táké čtvrtá. Nuže, oč BK?%>> AM?, tomu rovnej se M?; pročež BK?:—
+KM*4- N?. A ježto AF je s FB souměřitelná, také součetně KB jest
+souměřitelná s FB. Avšak BF jest souměřitelná s BH; tedy též BK
+jest souměřitelná s BH. A ježto BK*—=5 KM*, tedy BK?: KM*— 5:1.
+Pročež zvratně (V. vým. 16.) BK?%:N*= 5:4, nikoli jako čtvercové
+číslo k číslu čtvercovému; tedy BK je s N nesouměřitelná (X. 1x.).
+Pročež BA?*>> KM* o čtverec přímky s B« nesouměřitelné, Ježto tedy
+celá BK jest vé dvojmoci větší než příslušná AM o čtverec přímky
+s BK nesouměřitelné a celá SK jest souměřitelná s daánoti změřnou
+BH, tedy jest MB úsečnice čtvrtá (X. vým. třetích č. 4.), Pravoúhelník
+pak objímaný změrnou a úsečnicí čtvrtou jest nezměrný, a přímka ve
+dvojmoci jemu rovná jest nezměrná, i slove menší (X. xcrv.). Avšak
+HB>< BM= AB*, ježto vedením spojnice 4/5) stává se A 48H stejno-
+úhlým s A ABM a HB: BA—=— AB:BM.
+
+"Tedy v pětiúhelníku strana AB jest ňezměřná, řečená menší;
+což právě bylo dokázati.
+
+XII.
+
+Když se vpíšedokruhutrojúhfhelníkstejnostranný,
+čtverec strany tohoto trojúhelníku je třikrát větší
+nežli čtverec kruhovéhopoloměru.
+
+Kruhem budiž ABC, a do něho vpišmě A
+stejnostranný A ABC; pravím, že čtverec
+jedné strany trojúhelníku ABC je třikrát
+větší nežli čtverec poloměru kruhu AZC.
+
+Nuže za střed kruhu ABC vezměme
+D a spojnici 4D prodlužme do Ha spojme
+B s E. A ježto A A4BC je stejnostranný,
+tedy obl. BEC je třetina obvodu kruhtí
+ABC. Pročež obl. BF jest šestina kružnice ; R c
+náleží tedy přímka BE šestiúhélníku, pročež
+je stejná s poloměrem DE. A ježto AE=
+2 DE, jest AE*— 4 DE*, t. j. 4 BE? Avšak Wo]
+
+AB*—= A654 BE; tedy AB?4- BE*—4 BE?.
+Pročež odečtením AB?— 3 BF. Avšak BE= DE; a tak AB*— 3 DPF?.
+
+*) V obr. jsem přidal.
+
+K.
+bj
+
+4
+ž
+É
+Í
+
+=== PAGE 151L ===
+2094
+
+Tedy čtverec strany toho trojúhelníku rovná se trojnásobnému
+čtverci (kruhového) poloměru; což právě bylo dokázati.
+
+XU.
+
+Sestrojjehlanaopišdanoukulíadokaž, že čtverec
+kulového. průměru jest půldruhakrát větší nežli
+čtverec jehlanové strany (hrany).
+
+Průměrem dané koule budiž AB a buď rozdělen v bodě C tak,
+aby bylo 4C= 2CB; a narýsujme na AB polokruh ADB a zřiďdme
+v bodě C na AB kolmici CD a veďme spojnici DA; mějme též kruh
+EFG poloměru stejného s DC a v pišme do kruhu £FG stejnostranný
+A EFG a za střed kruhu vezměme H a veďdme spojnice WH, HF,
+HG; i vztyčme v bodě H na rovině kruhu EFG kolmici HK a od-
+řízněme od HK úsečku /K stejnou s '4C a veďme spojnice KHE, KF,
+KG 9). A ježto HX jest na rovině kruhu
+EFG kolmo, tedy faké:se všemi přím-
+kami s ní :se stýkajícími a jsoucími
+Ťv rovině kruhu £FG bude činiti úhly
+pravé.: Stýkají však se s ní HZ, HF,
+HG; pročež HK jest na HE, HF,
+HG kolmo. A ježto HK = AC a HE =
+CD a svírají pravé úhly, tedy základna
+KE=— DA. Z téže příčiny ovšem ji KF=—
+DA i KG= DA; tedy KE==KF=
+KG. A ježto 4C—2CB, tedy AB =
+3 KC. Avšak A4B:BC— AD*:DC", jakož ihned potom bude dokázáno
+(výt.). Pročež AD*— 3 DC? Jest pak i FPE*—= 3 E/i* (XIII. xm.) a
+DC= EH;, tedy DA= EF. Avšak bylo dokázáno. že DA= KE=
+KF= KC; pročež EF, FG, GE jsou stejné s KE, KF, KG. Tedy čtyři
+trojúhelníky EFG, KEF, KFG, KEG jsou stejnostranné. Pročež jehlan
+sestaven je ze čtyř stejnostranných trojúhelníkův a základnou jeho
+jest A EFG a témenem bod X.
+
+Má se ovšem též opsati danou kulí a dokázati, že čtverec kulo-
+vého průměru jest půldruhakrát větší nežli. čtverec strany jehlanové.
+
+Nuže prodlužme přímku K//7 přímým směrem, aby vznikla HAL,
+a budiž HL = CB. A ježto AC:CD=CD:CB a AC= KH, CD=
+HE a CB= HL. tedy KH:HE= EH:HL; pročež KH'X HL—=— EH".
+A A KHE i EHL jsou pravé; tedy polokruh rýsovaný na KL půjde
+i bodem Z [ježto právě spojením E s L tvoří se pravý X ZEK tím,
+že vzniká A ELK s A ELH, EHK stejnoúhlý ")]. Když pak se kolem
+pevné osy KZ polokruh otočí, až se opět vrátí do téhož postavení,
+odkud se počal otáčeti, bude procházeti i body F, G; a spojnicémi
+FL, LG podobně také vznikají při F; G úhly pravé; i bude jehlan
+danou kulí opsán. Neboť průměr kulový KZ je stejný s průměrem
+AB koule dané, ježto právě za pravdu vzato, že KH= AC a CB = HL.
+
+6) Tuto část vyobr. učinil jsem trochu zřetelnější.
+7) Slova v závorkách nejspíše cizí.
+
+=== PAGE 151R ===
+295
+
+Pravím, již, že čtverec kulového průměru jest půldruhakrát větší
+nežli čtverec strany jehlanové. 2-
+
+Neboť, ježto 4C—2 CB, tedy AB8—3 BC; pročež zvratně B4 =
+3 AC. A BA: AC = BA*: AD? [ježto právě, spojíme-li D s B, BA :AD =
+DA: AC pro podobnost A DAB a DAC a proto, že první veličina má
+se ke třetí jako čtverec z první ke čtverci z druhé (V. vým. 9. pozn.
+4) 7). Tedy též AB*— 3 AD*9) A BA jest průměr dané koule, AD
+pak rovná se straně toho jehlanu.
+
+Tedy čtverec průměru kulového jest půldruhakrát větší nežli
+čtverec strany jehlanové ; což právě bylo dokázati.
+
+Výtěžek.
+
+Má se dokázati, že AB:BC= AD*:
+DC?. Mějme nárys polokruhu a veďme spoj-
+nici DB a sestrojme z AC čtverec EC a do-
+plňme rovnoběžník FS. Ježto tedy proto, ř
+že A DAB je stejnoúhlý s DAC, BA:AD= 4 : lež B
+DA: AC, tedy BA >< AČ = AD*. A poněvadž:
+AB:BC=— EB:BFa EB= BA>< AC, neboť
+EA= AC, a BF — AC X CB, tedy AB:BC=
+BAX AC:AC X CB. I jest BAX AC =
+AD) a ACX CB=— DC*?, neboť kolmice
+DC je střední úměrnou úseček základny F F
+AC, CB, jelikož A ADB jest pravý. Pročež
+AB:BC=— AD*: DC?; což právě bylo dokázati.
+
+XIV.
+
+Sestroj osmistěn a opiš kulí, jako již dříve, a
+
+dokaž, že čtverec kulového průměru je dvakrát větší
+nežli čtverec strany osmistěnové.
+
+Za průměr dané koule mějmež AB a rozpolme jej v C a narý-
+sujme na AB polokruh ADB a vztyčme
+v U na AB kolmici CD a veďme spoj-
+nici DB i mějme čtyřúhelník EFGH. aby
+každá strana jeho byla stejná s DB, a
+veďme spojnice HF, EG a postavme
+v bodě K na rovině čtverce EFG kol-
+mici KZ a prodlužme ji na druhou stranu
+roviny, aby vznikla KM, a od každé
+z přímek KZ, KM odřízněme úsečky
+KL, KM rovné některé z přímek EK,
+FK, GK. HK a veďme spojnice LE, ŽF,
+LG, LH, ME, MF, MG, MH. A ježto KE= KH a AEKH=R
+
+8) Neboť BA:AC—=3:2— BA*: AD?, z toho 2 BA*= 3 AD), BA'=i AD?
+9 Neboť A ABD co ACD.
+
+
+=== PAGE 152L ===
+206
+
+tedy HE*= 2 EK? Dále, ježto LK — KE a AZLKE= R, tedy EL*=
+2 EK*. Bylo pak dokázáno, že též HE=2 EK?; pročež LE*= EH";
+proto LE=— EH. 7 téže příčiny ovšem i LH— HE; tedy A LEH je
+stejnostřaňný. Podobně zajisté dokážeme, že též každý z ostatních troj-
+úhelníků, jejichž základnami jsou strany čtyřúhelníku EFGH a vrcholy
+body Z, M, je stejnostranný; sestáven je tedy osmistěn, omezený
+osmi stejnostrannými trojúhelníky.
+
+Má se ovšem také opsati danou kulí a dokázati, že čtverec ku-
+lového průměru je dvakrát větší nežili čtverec strany osmistěnové.
+
+Ježto tedy tři přímky LK, KM, KE jsou navzájem stejné, tedy
+polokruh rýsovaný na LM půjde též bodem E. A z téže příčiny, když
+se polokruh ten otočí kolem pevné osy ZM, až se vrátí do téhož po-
+stavení, odkud se počal otáčeti, bude procházeti též body F, G, H,
+a osmistěn bude opsán kulí. Pravím již, že také danou. Neboť, ježto
+LK=KM a společnou KA a svírají pravé úhly %, tedy základna
+LE= EM. A ježto A LEM= R, něboť je v polokruhu "), tedy ZM* —
+2 LE? Dále, ježto 4C— CB, jest 4B—= 2 BC. A AB: B0— AB*: BD*
+(VI. vim V. vým. 9.); tedy 4B*= 2 BD?. Bylo však dokázáno, že též
+DM*=2LE". Také DB*—= LE" neboť EH (= EL) vzali jsme za
+stejnou s DB. Tedy též 4AB*— ZM*; pročež AB= LM. I jest AB
+průměr dané koule; a tak ZM se rovná průměru koule dané.
+
+Tedy osmistěn jest opsán danou kulí; a spolu dokázáno jest,
+že čtverec průměru kulového je dvakrát větší nežli čtverec osmistě-
+nové strany; což právě bylo dokázati.
+
+XV.
+
+Sestroj krychli a opiš kulí, jako prve jehlan, a
+
+dokaž, že čtverec průměru kulo-
+
+D vého je třikrát většínežli čtverec
+krychlové strany.
+
+Za průměr dané koule mějmež AB a
+rozdělme jej v C tak, aby byla AC=2CB
+a narýsujme na AB polokruh ADB a v C
+vztyčme na AB kolmici CD a veďme spoj-
+nici DB; i mějme čtyřúhelník EFGH, aby
+strana jeho byla stejná s DB, a z bodův
+E, F, G, H vztyčme na rovině čtverce
+EFGH kolmice EK, FL. GM. HN a odříz-
+němež od přímek EK, FZ, GM, HN úsečky
+EK, FL, GM, HN, iednóotlivě stejné s ně-
+kterou z přímek EF, FG, GH, RE, a veďme
+spojnice KL, ZM, MN, Nk; tedy sestavena
+jest krychle ZN, omezena šesti stejnými čtyřúhelníky (čtverci). Má se
+ovšem též opsati danou kulí a dokázati, že čtverec průměru kulového
+je třikrát větší nežli čtverec krychlové strany (hrany)
+
+Nuže veďme spojnice KG, EG. A ježto X KEG = R, protože i KE
+
+10) Totiž se společnou KE, t. j. A4 LKE=  EKM= R.
+11) obvodový (III. xx.).
+
+=== PAGE 152R ===
+297
+
+jest na rovině ZG i, jak patrno, na přímce EG kolmo, tedy polokruh
+rýsovaný na KG půjde též bodem Z. Dále ježto GF jest kolmo na
+FL G FE, také tedy na rovině FK jest G/' kolmo; a tak, když spo-
+jíme též / s K, kolmo bude GF i na FK; a z té příčiny opět polo-
+kruh na GK rýsovaný půjde i bodem F. Podobně půjde též ostatními
+body (rohy) té krychle. Když se tedy polokrůh otočí kolem pevné osy
+KG, až se vrátí do téhož postavení, odkud počal se otáčeti, krychle bude
+opsána kulí. Pravím ovšem, že také danou. Poněvadž totiž GF = FE
+a X při F= R, tedy EG*= 2 EF?*. Avšak EF*— EK?; pročež EG* —
+2 EK*?*; a tak GE*+ EK* (t. j. GK) = 3 EK?. A ježto 4B—3 BC a
+AB: BC= AB*: BD% (VI. vnit. V. vým. 9), tedy 4B*— 3 BD?. Bylo
+však dokázáno, že též GK*— 3 KE?*. A KE vzata za stejnou s DB;
+pročež také KG == AB. I jest 4B průměr dané koule; proto i KG se
+rovná průměru koule dané.
+
+Tedy danou kulí jest krychle opsána; a spolu dokázáno jest. že
+čtverec kulového průměru je třikrát větší nežli čtverec krychlové strany ;
+což právě bylo dokázati.
+
+XVI
+
+Sestroj dvacetistěn a opiš kulí, jako již svrchu
+jmenované obrazce, a dokaž, že strana dvacetistěnu
+jest nezměrná, řečená menší.
+
+Za průměr dané koule mějmež AB a rozděime jej v C tak, aby
+byla 40=— 4CB, a narýsujme na AB polokruh A4DB a vztyčme na
+AB v C kolmici CD a veďme spojnici DB
+a mimo to mějme kruh ZFGHK, jehož
+poloměrem budiž DB, a do kruhu FFGHK Dp
+vpišme pětiúhelník stejnostranný a stejno-
+úhlý EFGHK a v bodech L, M, N, 0, P
+rozpolmež oblouky EF, FG, GF, HK, KE
+a veďme spojnice LM, MN, NO, OP, PL,
+EP. Tedy pětiúhelník. ZMNOP je stejno-
+stranný a přímka EP náleží desetiúhel-
+níku'?). I vztyčme v bodech E, F, G, H,
+„K na rovině kruhové kolmice EO, FR, GS,
+HT, KU, stejné s poloměrem kruhu EFGHKX,
+a veďme spojnice OR, RS, ST, TU., UO,
+EOL, LR, RM, MS, SN, NT, TO, OU, UP,
+PO. A ježto HO i KU jsou na téže ro-
+vině kolmo, tedy EE||£U. Jsou pak
+i stejné; přímky však. spojující stejné rov-
+noběžky na téže straně, jsou stejné a rovno-
+běžné (I. xxx1ii.). Pročež EVU je s EK
+stejná i rovnoběžná. EK však náleží stejnio-
+strannému pětiúhelníku; tedy rovněž OU
+náleží stejnostrannému pětiúhelníku, ve-
+psanému do kruhu EFGHK. Z téže příčiny zajisté i každá z přímek
+
+12) Je stranou desetiúhelníku pravidelného.,
+
+vin.
+
+=== PAGE 153L ===
+2098
+
+OR, RS, ST, 7U náleží stějnostrannému pětiúhelníků, vepsanému v kruh
+EFGHK; pročež pětiúhelník ORSTU je stejnostranný. A ježto O F ná-
+leží šestiúhelníku, EP pak děsetiúhelníku a X OEP= R, tedy OP je
+strana pětiúhelníku; neboť čtverec strany pětiúhelníkové rovná se
+součtu čtverců ze stran šestiúhelníku a desetiúhelníku, vepsaných do
+téhož kruhu (XIII. x.). Z téže příčiny ovšem i PU je strana pětiúhel-
+níku. Rovněž pak i © náleží pětiúhelníku Pročež A EPU je stejno-
+stranný. Z téže příčiny ovšem i trojúhelníky ALB, RMS., SNT, TOU
+jsou stejnostranné. A ježto bylo dokázáno, že EZ i OP náleží pěti-
+úhelníku a též ZP je strana pětiúhelníku, tedy A OLP je stejnostranný.
+Z téže příčiny zajisté i všechny trojúhelníky, Z RM, MSN, NTO, OUP
+jsou stejnostranné. Vezměme za střed kruhu EFGHK bod Va v bodě
+V vztyčme na rovině kruhové kolmici VZ a prodlužme ji na druhou
+stranu o VY a odřízněme stranu šestiúhelníkovou VX a desetiúhel-
+níkové VY, XZ i veďme spojnice GZ, OX, UZ, EV, LV, LY, YM.
+A ježto VX, OE jsou na rovině kruhové kolmo, tedy VX|| OE. Jsou
+pak i stejné; pročež i EV, ©X jsou stejné a rovnoběžné. EV však
+náleží šestiúhelníku ; tedy též © X je strana šestiúhelníku. A ježto O X
+náleží šestiúhelníku a XZ des:stiúheiníku a X OXZ= R, tedy OZ je
+strana pětiúhelníku. Z téže příčiny ovšem také UZ náleží pětiúhel-
+níku, ježto právě, když vedeme spojnice VK, X0, budou stejné a
+protější, a VK jsouc poloměrem náleží šestiúhelníku; pročež XU je
+strana šestiúhelníku. XZ pak náleží desetiúhelníku a ZUXZ= K;
+tedy UZ jest strana pětiúhelníku. Jest pak i © 0 strana pětiúhelníku;
+pročež A E UZ je stejnostranný. Z téže příčiny ovšem i ostatní troj-
+úhelníky, jejichž základnami jsou přímky OR, RS, S7, TU, vrcholem
+pak bod Z, jsou stejnostranné. Dále, ježto VL náleží šestiúhelníku a
+VY desetiúhelníku a AXZVY= R, tedy ZY je strana pětiúhelníku.
+Z téže příčiny ovšem, když vedeme spojnici MY, jež je stranou šesti-
+úhelníku, shledáváme, že též MY náleží pětiúhelníku. Jest pak i ZM
+strana pětiúhelníku; pročež A ZMY je stejnostranný. Podobně zajisté
+se dokáže, že též ostatní trojúhelníky, jejichž základnami jsou MN,
+NO, OP, PZ a vrcholem bod Y, jsou stejnostranné. Tedy sestrojen
+jest dvacetistěn, omezený dvaceti stejnostrannými trojúhelníky.
+
+Má se ovšem též opsati danou kulí a dokázati, že strana (hrana)
+dvacetistěnu jest nezměrná, řečená menší.
+
+Poněvadž je totiž VX strana šestiúhelníku a XZ desetiúhelníku,
+tedy VZ je v Xrozdělena poměrem krajním a středním a větší úsečkou
+její jest VX (XIII. 1x.); pročež ZV: VX—=— VX: XZ. Avšak VX= VE
+a XZ— VY; tedy ZV:VE=: EV:VY. A ZZVE=— A= EVY. Když
+tedy vedeme spojnici EZ, bude X YEZ— R pro podobnost trojúhel-
+níkův YEZ a VEZ (VI. vm.). Z téže příčiny zajisté, ježto ZV: VX=
+VX:XZ a ZV—= VYX, VX— XV) tedy VYX: X0— 0X: XZ. A proto,
+když opět vedeme spojnici 9Y, bude < při © — R; pročež polokruh
+na YZ rýsovaný půjde i bodem ©. A když polokruh, otoče se kolem
+pevné osy YZ, vrátí se opět do téhož postavení, odkud počal se otá-'
+
+19) Strany pravid. šestiúhelníku.
+
+=== PAGE 153R ===
+299
+
+četi, protínati bude i © i ostatní body (rohy) dvacetistěnu,; a dvaceti-
+stěn opsán: bude kulí. Pravím ovšem, že také danou. Nuže rozpolme
+"AX v A', A ježto přímka VZ rozdělena je v X poměrem krajním a
+středním“ a menší její úsečkou je ZX, tedy A'Z*—5 A'Y?% Také ZY=
+242 a VX—=24'X; pročež ZVY:—5 XV A ježto 4C=4CB, tedy
+AB= 5 BC. Též AB:BC—= AB*:BD* (VI. vm. V. vým. 9.); pročež
+AB*— 5 BD?. Bylo však dokázáno, že též Z? = 5VX?. A DB=— VX;
+neboť ta i ona rovná se poloměru kruhu EFGHK; tedy též ABR — YZ.
+l jest 4B průměr dané koule; pročež také YZ rovná se průměru
+koule dané. Tedy dvacetiúhelník opsán jest kulí danou.
+
+Pravím již, že strana dvacetistěnu jest nezměrná, řečená menší.
+
+Neboť, ježto průměr koule je změrný a čtverec jeho rovná se
+pateronásobnému čtverci z poloměru kruhu ZFGHK, tedy též polo-
+měr kruhu ZFGHK je změrný, pročež změrný jest i jeho průměr.
+Když pak se do kruhu, jehož průměr je změrný, vpíše stejnostranný
+pětiúhelník, strana pětiúhelníku jest nezměrná. řečená menší (XIII. x1.;
+viz X. xLIV) Avšak strana pětiúhelníku EFGHK je hranou dvaceti-
+stěnu. Tedy hrana dvacetistěnu jest nezměrná, řečená menší 4).
+
+Důsledek.
+
+Z toho zajisté patrno, že čtverec kulového průměru: se rovná
+pateronásobnému čtverci z poloměru kruhu, v němž narýsován dvaceti-
+stěn, a že průměr té koule se skládá ze strany. šestiúhelníku a dvou
+stran desetiúhelníku, vepsaných do téhož kruhu. Což právě bylo do-
+kázati.
+
+XVIL ©
+
+Sestav dvanáctistěn a opiš kulí; jako již svrchu
+jmenované obrazce, a dokaž, že strana (hrana) dva-
+náctistěnu jest nezměrná, řečená úsečnice.
+
+Mějme z krychle svrchu řečené (XIII. xv.) dvě roviny ABCD,
+CBEF, jež jsou na sobě kolmo, a přímky AB, BC, CD, DA. EF, EB,
+FC rozpolme v bodech G, H, X, L, M, N, O a vedďme spojnice GK,
+HL, MH, NO a každou z přímek NP, PO, HO, rozdělme v bodech
+R, S, T poměrem krájním a středním, a většími úsečkami jejich buďtež
+PR. PS, 70, a postavme v bodech X,
+$, T na rovinách krychlových na vnější
+strany té krychle kolmice RU, SY, TX,
+aty buďte stejné s RP, PS, TC. a veďme
+spojnice UB, BX, XC, CV, VU. Pravím,
+že UBXCY jest pětiúhelník stejnostranný .
+i v jediné rovině a spolu stejnoúhlý.
+Nuže veďme spojnice RB, SB, VB. A ježto
+přímka NP rozdělena v £ poměrem kraj-
+
+M) Obr. druhý ve vydání Heibergově vy-
+padá takto:
+
+Alí rý A PN STK
+
+=== PAGE 154L ===
+£00
+
+ním a středním a větší úsečkou jest RP, PN*4 NR*— 3 RP* (XIII. rv.).
+A PN= NB, PR= RU, pročež BN* + NR*= 3 RU?. Avšak BN*4
+NR*=— BR*; tedy BR*= 3 RU? A tak BR*+RU*—=—4RU?% Je však
+BR*+ RU*—= BU; pročež BU*—4 UR*; tedy BU=2XKU. Avšak
+též VU==2 UR, poněvadž právě též SR==2 PR (t.j. 2 RU); tedy
+BU == UV. Podobně zajisté dokážete, že také BX, XC, CV jsou jedno-
+tlivě s BU i VU stejné. Tedy pětiúhelník BUVCX je stejňostránný.
+Právím ovšem, že je též v jediné rovině. Nuže veďme z Pna vnější stranu
+krychle s RU i s SV rovnoběžku PY a spojnice VH, HX; pravím,
+že YHX je přímka. Neboť, ježto H jest rozdělena v 7' poměrem
+krajním a středním a větší její úsečkou
+jest OT. tedy HO: OT— O7: TH.
+Avšak HO= HP a 0T— TX = PY;
+pročež HP: PY= XT:TH. A HP || TX,
+neboť obě jsou na rovině 8D kolmo;
+a TH==PY, neboť obě jsou kolmo na
+rovině BF. Když pak se dva trojúhel-
+níky sestaví při jednom úhlu tak, jako
+YPH, HTX, a mají po dvou stranách
+úměrných, takže stejnolehlé strany
+jejich jsou také rovnoběžné, zbývající
+io strany budou činiti přímku (VÍ. xXxx11.);
+H i H tedy YH činí s HX přímku. Každá
+ja iL p však přímka jest v jediné rovině; tedy
+pětiúhelník UBXCVY jestv jediné rovině.
+
+Pravím ovšem, že je také stejnoúhlý.
+
+Poněvadž totiž přímka NP jest rozdělena v A poměrem krajním
+a středním a větší úsečkou jest PR) a PR— Py'5), tedy NS jest
+rozdělena v P poměrem krajním a středním a větší úsečkou jest NP
+(XIII. v.). Pročež NS*4 SP2-== 3 NP* (XWIIL. rv.). Avšak NP== NB a
+PS= SV; tedy NS: 4+ SV*=83 NB*; a tak VSO4- SN 4 NB* = A4 NB"
+Avšak SN*4- NB*—= SB*?; pročež BS*4+- SV? (t. j. BP? neboť X VSB
+= R)== 4 NB*; tedy BV—2NB. Také však B0= 2 BN, pročež BV =
+BC.. A ježto dvě přímky BU, UF jsou střídavě stejné se dvěma BX,
+XC i základna BV= BC, tedy A BUV = BXC. Podobně zajisté doká-
+žeme, že též A UVC= BXC; pročež A BXC, BUV, UVC navzájem
+jsou si rovny. Když pak jsou v pětiúhelníku stejnostranném tři úhly
+navzájem stejné, ten pětiúhelník bude stejnoúhlý (XIII. vm.); tedy
+pětiúhelník BUVCX je stejnoúhlý. Bylo však dokázáno, že také stejno-
+stranný ; pročež pětiúhelník BUVCX je stejnostranný i stejnoúhlý, a
+sestrojen jest na jedné straně (hraně) krychlové BC. Když tedy na
+každé z dvanácti hran krychlových upravíme totéž, sestaven bude ja-
+kýsi útvar tělesový, omezený dvanácti stejnostrannými a stejnoúhlými
+pětiúhelníky, jenž slove dvanáctistěn.
+
+Má se tedy též opsati danou kiulí a dokázati, že hrana toho
+dvanáctistěnu jest nezměrná, řečená úsečnice. :
+
+Nuže prodlužme YP do Z; stýká se tedy 2Zs průměrem (úhlo-
+
+15) Následující úměra zbytečná a nepochybně cizí.
+
+=== PAGE 154R ===
+801
+
+příčkovým) té krychle a ty navzájem se půlí; to bylo totiž y předpo-
+slední poučce knihy jedenácté dokázáno (XI xxxvIi1.). Stýkejte se v Z;
+pročež Z je střed koule, objímající krychli, a ZP jest polovina kry-
+chlové hrany. Veďme tedy spojnici UZ. A ježto přímka NS rozdělena
+jest v P poměrem krajním a středním a její větší úsečkou jest NP,
+tedy NS*4+ S$SP*=3NP* A NS= YZ, ježto právě též NP=—P7Z a
+YP— PS. Avšak zajisté i PS— YU, ježto také PS = RP; pročež ZP
+YU?=3 NP% A ZV- VU = UZ tedy UZ?— 3NP'* Také však
+čtverec z poloměru koule, objímající krychli, je třikrát větší nežli čtverec
+z poloviční'krychlové hrany; neboť svrchu jsme ukázali, jak sestrojiti
+krychli a opsati kulí a dokázati, že čtverec z průměru kulového jest
+třikrát větší nežli čtverec hrany krychlové (XIII. xv.). A jak tomu se
+čtverci z celků, tak se čtverci z polovin. I jest MP polovina krychlové
+hrany; tedy UZje stejná s poloměrem koule, objímající krychli. A Z je
+střed koule, která objímá krychli; pročež bod U jest na obvodě ku-
+lovém. Podobně zajisté dokážeme, že též ostatní úhly (tělesové, t. j.
+rohy) dvanáctistěnu jsou na obvodě kulovém ; tedy dvanáctistěn jest
+opsán danou kulí.
+
+Pravím již, že hrana dvanáctistěnu jest nezměrná, řečená úsečnice.
+
+Neboť, ježto MP jest rozdělena poměrem krajním a středním a
+větší úsečkou jest RP a ježto PO jest rozdělena poměrem krajním a
+středním a větší úsečkou jest PS, když se tedy rozdělí celá NO po-
+měrem krajním a středním, větší úsečkou jest RS. A tak, ježto NP:
+PR= PR: RN, tak i dvojnásobky, neboť díly mají se k sobě stejným
+poměrem jako násobky, tedy NO :RS= RS:(NR4- SO). Avšak NO >>
+RS; pročež také RS>(NR+S0); tedy NO rozdělena jest poměrem
+krajním a středním a větší její úsečkou jest RS. Avšak RS— UV;
+když se tedy NO rozdělí poměrem krajním a středním, větší úsečkou
+jest UV. A ježto průměr té koule je změrný a čtverec jeho je třikrát
+větší nežli čtverec hrany krychlové; tedy MO, jsouc rovna hraně krych-
+lové, je změrná. Když pak se přímka změrná rozdělí poměrem krajním
+a středním, ta i ona úsečka jest nezměrná úsečnice (XIII. v. X. LXXxI11.).
+Pročež UV, jsouc hranou dvanáctistěnu, jest nezměrná úsečnice'6).
+
+Důsledek.
+
+Z toho zajísté patrno, že když se hrana krychlová rozdělí po-
+měrem krajním a středním, větší úsečka jest hranou dvanáctistěnu;
+což právě bylo dokázati.
+
+XVIII.
+
+Urči hrany těch pěti útvarův
+a navzájem přirovnej.
+
+Průměrem koule dané budiž AB, a
+rozdělme jej v 0 tak, aby byla AC=
+CB, a v D tak, aby byla 4AD— 2DB, a
+
+16) Dvanáctistěn s řečenou krychlí vypadal
+by takto:
+
+p
+
+plna bááák reci kick
+
+=== PAGE 155L ===
+802
+
+na 4B narýsujme polokruh AEB a v bodech C, D vztyčme na AB
+kolmice CE, DF a vedme spojnice AF, FB, EB. A ježto 4D — 2 DB,
+tedy AB==3 BD. Pročež zvratně. BA=$ AD. A BA:AD=— BA? Ap?
+(V. vým. 9. pozn.); tedy A AFB.je s A AFD 'stejnoúhlý; pročež B4%=—
+3 4/*. Jest pak i čtverec kulového průměru půldruhakrát větší nežli
+čtverec hrany jehlanové (XIII. xmm1.). A průměrem kulovým jest AB;
+AF tedy se rovná hraně jehlanové*?). . :
+Dále, ježto 4D — 2 DB, tedy AB= 3 BD. Avšak AB:BD=— AB?:
+BF (VL. vim. Ví vým. 9. pozn.); pročež 4B*— 3 BF*. Jest pak i čtverec
+průměru kulového třikrát větší: nežli čtverec hrany krychlové (XIII.
+xv.) A průměrem kulovým jest 4B; tedy BF jest hrana krychlová.
+
+A ježto AC— CB, tedy AB=2BC. Avšak AB:BC— AB*: BE*,;
+pročež A48*— 2 BE? A čtverec průměru kulového je také dvakrát větší
+nežli čtverec hrany osmistěnové (XIII. x1v.). I jest 48 průměrem dané
+koule; tedy BE jest hrana osmistěnová.
+
+Vztyčme již v bodě A na přímce 48 kolmici 4G. a budiž 4G =
+AB, a veďme spojnici GC a z H spustme na AB kolmici HK. A ježto
+GA=2 AC (neboť GA= AB) a GA:AC= HK: KC, tedy HK=?2 KC.
+Proto HK*=4 KC?; tedy HK*4+ KC*(— HC*) = 5 KC? Avšak HC =
+CB; pročež BC*=5KC?". A ježto 4B—2CB, z čehož 4D— 2 DB,
+tedy zbývající BD=2DC. Pročež. BC=3CD; tedy BC*—=9CD?*.
+Avšak BC*—= 5 CK*; pročež CK*>> CD*; tedy CK > CD. Dejme tomu,
+že CK= CL, a vztyčme v L na AB kolmici ZM. a veďme spojnici
+MB. A ježto BC*=50K* a AB=2BC i KL=2CK, tedy AB—=
+S KL*. Jest pak i čtverec průměru kulového roven pateronásobnému
+: čtverci kruhového poloměru, na němž
+G, narýsován dvacetistěn (XIII. xvr. důsl.).
+
+A průměrem kulovým jest 48; pročež
+
+KL jest poloměrem kruhu, na němž na-
+
+rýsován dvacetistěn ; tedy KZ je stranou
+
+šestiúhelníku (pravid.): v řečeném kruhu.
+
+poj A ježto průměr kulový se skládá ze
+
+U RM strany šestiúhelníku a ze dvou stran
+desetiúhelníku, vepsaných v řečený kruh
+
+(XIII. xv. důsl.), a průměrem kulovým
+
+jest AB, stranou pak šestiúhelníkovou
+| KL a AK= LB, tedy AK, ZB jsou stra-
+
+A Kc DL £ nami desetiúhelníku, vepsaného v kruh,
+
+na němž narýsován dvacetistěn. A ježto
+
+LB přísluší desetiúhelníku a ML šestiúhelníku (neboť ML — KL. ježto
+
+též ML=— HK, poněvadž jsou od středu stejně vzdáleny, a HK=
+
+2KC= KL), tedy MB přísluší pětiúhelníku (XIII. x.). Strana pak pěti-
+
+úhelníková je hranou dvacetistěnovou (XIII. xv1.); pročež MB přísluší
+dvacetistěnu.
+
+A ježto F'B jest hranou krychlovou, rozdělme ji v M poměrem
+
+17) Rozumí se: hraně jehlanu pravidelného, do koule vepsaného.
+19) Obě jsou poloměry.
+
+=== PAGE 155R ===
+krajním. a. středním, a větší úsečkou budiž MB; tedy NZ jest hranou
+
+dvanáctistěnovou (XIII. xvr. důsl.).
+A ježto bylo dokázáno, že čtverec kulového průměru jest půl-
+
+druhakrátť větší než A/?, čtverec to hrány jehlanové, a dvakrát větší
+
+' nežli B.£* hrany osmistěnové a třikrát větší nežli FS% hrany krych-
+
+lové, jakých dílů má tedy ve dvojmoci průměr kulový šest, 'takové
+hrana jehlanová ve dvojmoci čtyři, osmistěnová tři a krychlová dva.
+Pročež hrana jehlanová ve dvojmoci rovná se čtyřem třetinám -hrany
+osmistěnové nebo dvojnásobku hrany krychlové (ve dvojmoči), hrana
+pak osmistěnová rovná se ve dvojmoci půldruhanásobné hraně krych-
+lové. Tedy řečené hrany těch tří útvarů, míním totiž jehlanu a osmi-
+stěnu a krychle, mají se k sobě poměry změrnými. Ostatní pak dvě,
+míním totiž dvacetistěnovou a dvanáctistěnovou, ani k sobě ani k oněm
+jmenovaným nemají se poměry změrnými; jsou totiž nezměrné, ona
+totiž nezměrná menší, tato úsečnice (XIII. xvr. „xvmn.).
+
+Že hrana dvacetistěnová MB jest větší než dvanáctistěnová NB,
+dokážeme takto.
+
+Poněvadž totiž A FDB je s A FAB stejnoúhlý, DB:BF—= 5F:
+BA. [A ježto tři přímky jsou úměrné, první má se ke třetí jako čtverec
+z první ke čtverci z druhé]; pročež. DB: BA = DB?: BF?*. Tedy obráceně
+AB: BD= FB*: BD? Avšak AB = 3 BD, pročež FB?*—'3 BD* Také však
+AD?*—4DB?*, neboť 4D =2 DB; tedy AD*>> FB*; pročež AD > FP),
+a tak AL jest mnohem větší než FB. A když se AL rozdělí poměrem
+krajním a středním, větší úsečkou jest KZ, ježto právě LK náleží šesti-
+úhelníku, KA však desetiúhelníku (XIII. 1x.); když pak /B rozdělíme
+poměrem krajním a středním, větší úsečkou jest NB; tedy KL>> NB.
+A KL=— LM; pročež LM>>NB. Tedy MB, jsouc hranou dvacetistě-
+novou, jest o mnoho větší než hrana dvanáctistěnová MB; což právě
+byio dokázati.
+
+Pravím ještě, že kromě řečených pěti útvarův ne-
+sestrojíš útvaru jiného, jenž by byl omezen stejnými
+úhelníky stejnostrannými a stejnoúhlými.
+
+Ze dvou trojúhelníkův anebo vůbec rovin zajisté úhel tělesový
+se nesestrojí (XL vým. 11.). Ze tří pak trojúhelníkův úhel jehlanový,
+ze čtyř osmistěnový :a z pěti dvacetistěnový ; ze šesti však trojúhel-
+níků stejnostranných a stejnoúhlých, při jednom bodě sestavených,
+úhel tělesový nevznikne; poněvadž totiž úhel stejnostranného troj-
+úhelníku rovná se dvěma třetinám pravého, těch šest bude rovno
+čtyřem pravým; což právě nemožné, neboť každý úhel tělesový sví-
+rají úhly (rovinné).součtem menší nežli čtyři pravé (XI. xx1.). Z téže
+příčiny ovšem nemožno úhlu tělesového sestrojiti ani z více úhlů ro-
+vinných nežli ze šesti '%. Třemi pak čtverci omezen jest úhel kry-
+chlový; čtyřmi však to nemožno, neboť opět to budou čtyři pravé.
+Pětiúhelníky stejnostrannými a stejnoúhlými, a to třemi, omezen dva-
+náctistěnový; čtyřmi však to nemožno;: poněvadž totiž úhel stejno-
+stranného (a stejnoúhlého) pětiúhelníku rovná se pravému a pětině,
+
+MW) Totiž z úhlů trojúhelníků: pravidelných; tedy ani ze šesti ani z více.nežli šesti.
+
+nů
+
+=== PAGE 156L ===
+304
+
+ty čtyři úhly budou čtyř pravých větší; což právě nemožné. Ani za-
+jisté jinými útvary mnohoúhlými nebude omezen úhel tělesový pro
+touž nemožnost.
+
+Tedy kromě řečených pěti útvarův nesestrojíš jiného útvaru tě-
+lesového, omezeného úhelníky stejnostrannými a stejnoúhlými; což '
+právě bylo dokázati.
+
+Výtěžek.
+
+Že pak úhelpětiúhelníkustejnostrannéhoastejno-
+úhlého rovná se pravému a pětině, dokázati třeba
+takto.
+
+Nuže budiž pětiúhelníkem stejnostranným a stejnoúhlým ABCDE,
+a opišme kolem něho kružnici ABCDE
+a za střed její vezměme F, i veďme spoj-
+nice FA, FB, FC, FD, FE. Ty zajisté
+rozpolují úhly v pětiúhelníku při A, B,
+C, D, £. A ježto pět úhlů při F rovná
+se čtyřem pravým a jsou stejné, tedy
+jeden z nich, na př. AFB, rovná se pra-
+vému bez pětiny; pročež zbývající
+(v A 4FB) součet 4 FAB ++ ABF rovná
+se pravému a pětině.. Avšak 3AZFAB =
+FBC; tedy celý úhel pětiúhelníkový ABC
+jest roven pravému a pětině; což právě
+bylo dokázati.
+
+A
+
+Jiné důkazy a doplňky
+ke kn. X.
+I. Jinak.
+
+Mějme dvě nestejné veličiny AZ, C; a ježto C jest menší, náso-
+bením bude někdy větší než AB. Budiž jako FM, atato budiž rozdě-
+lena v díly stejné s C, totiž MH, HG, GF, a odřízněmež od AB část
+větší než jest polovina, t. BF, a od FA větší než polovinu, t. ED, a
+
+to stále čiňmež, až se části v FM počtem
+
+A DB B (24 vyrovnají částem v AB. Buďtež to BE,
+ED, DA, a budiž DA=— KL= LN= NO,
+
+m H a F a to tak, aby se díly v KO počtem vy-
+rovnaly dílům veličiny FM.
+
+KLNO A ježto BE>+BA a BE> EA,
+
+tedy jest BE mnohem větší než DA.
+Avšak DA—=— ON, tedy BE>> NO. Ježto
+dále ED >>+ EA, bude ED >> DA. Avšak DA=— NL, pročež ED>> NL.
+Tedy celá DB>> OL. Avšak DA—= LK; tedy celá BA4>> OK. Avšak
+BA< MF; pročež MF jest mnohem větší než OK. A ježto ON = NL =
+LK a MH= HG= GF a počet dílů v MF se rovná počtu dílů v O«,
+
+=== PAGE 156R ===
+805
+
+tedy KL:FG = KO:FM; ale FM>> KO; pročež i GF> LK. A FG =
+C a KL— AD, tedy C>> AD; což právě bylo dokázati.
+
+VI. Jinak.
+
+Nuže mějte se k sobě dvě veličiny A, B jako číslo C k číslu D;
+pravím, že jsou ty veličiny souměřitelné.
+Neboť kolik je v C jednotek, v tolikéž dílů 4
+buď rozděleno A a jednomu z nich se
+rovnej E; tedy 1:C= E:4 (V. xv.). Také gp
+však C:D= A: B, tedy stejnořadně (V. xx11.)
+1:D— E£:B. A jednotka jest také měrou
+čísla D; tedy rovněz E jest měrou veličiny
+B. Je však i F měrou veličiny A, ježto i jednotka čísla C; pročež E
+jest měrou veličiny A i B; tedy jsou A, S souměřitelné a společnou
+jejich měrou jest W; což právě bylo dokázati.
+
+z—
+
+(—— -o 7-
+
+IX. Jinak.
+
+Poněvadž totiž A je s B souměřitelná, mají se k sobě jako číslo
+k číslu. Mějtež se jako C k D, a C samo sebou znásobeno jsouc dej
+E£ a D znásobeno číslem C dej F a D samo
+sebou znásobeno jsouc dej G. Ježto tedy A
+CXC=EaCXD=F, tedy C: D (t j.
+A:B)—= E:F (VII. xvi1.). Avšak A:B=A*:
+AX 2, pročež 4*:A4%X B= E:F. Ježto
+dále DxŘD=G a CXDxF, tedy C:D (————————-
+(t j. 4:B)—= F:G. Avšak A:B=AXB: p
+B% pročež AX B:B*= F:G. Avšak mělo
+se d*:4>x B= E:F; tedy stejnořadně A?*: z
+B*= F: G. Jsou pak Z i (* čtverce, neboť P
+E= C* a G—= D*; pročež se má A4? k př
+jako číslo čtvercové k číslu čtvercovému; „
+což právě bylo dokázati.
+
+Avšak měj se již A* k B? jako číslo
+čtvercové F k číslu čtvercovému G; pravím, že jest 4 s B souměřitelná.
+
+Nuže budiž C stranou čtverce E a D čtverce E a budiž CX D—=
+F; tedy E, F, (© jsou po řadě úměrné dle poměru C: D (VIII. x1.).
+A ježto 4*:AX B=AXB:B* a E:F=F:G; tedy A:A4X B=
+E:F. A AX B:B'—= F: G; avšak AM*: 4X B— A:B. Pročež A, B
+jsou souměřitelné, neboť se mají k sobě jako číslo E k číslu F, t. j.
+jako C: D; neboť C:D= E:F; jest totiž CXxXC=EaCxXxD=F.
+Pročež C:D= HH: F.
+
+v,
+
+B,
+
+X.
+
+Tedy k dané přímce změrné, která jest, jak jsme pravili, mě-
+řítkem, na př. 4, nalezena jest souměřitelná ve dvojmoci přímka D,
+totiž změrná, jen ve dvojmoci souměřitelná, nezměrná pak E. Neboť
+
+20
+
+=== PAGE 157L ===
+306
+
+nezměrnými vůbec nazývá ty, které jsou se změrnou i dle délky i dle
+dvojmoci nesouměřitelné.
+
+XIII.
+
+K výtěžku této poučky důkaz z nemožnosti opaku.
+
+Když jsou dvě veličiny a jedna je s touž (třetí) veličinou sou-
+měřitelná, druhá však nesouměřitelná, budou ty veličiny nesouměřitelné.
+
+Nuže buďte dvě veličiny A, B*), jiná pak C, a budiž A s C sou-
+měřitelná, B však s C nesouměřitelná; pravím, že též A je s B ne-
+souměřitelná.
+
+Neboť jest-li 4 s B souměřitelná, rovněž pak C s 4, tedy též C
+je s B souměřitelná (X. x11); což proti podmínce.
+
+XVIII.
+
+Změrnými totiž nazývá přímky s danou změrnou buďto dle délky
+i dle dvojmoci souměřitelné neb i jen dle dvojmoci. Jsou však i jiné
+přímky, jež jsou dle délky sice s danou změrnou nesouměřitelné, jen
+dle dvojmoci však souměřitelné, a proto se opět nazývají změrnými a
+vespolek souměřitelnými, jelikož jsou změrné, avšak vespolek soumě-
+řitelnými patrně buďto dle délky i dle dvojmoci nebo jen dle dvoj-
+moci. A jestliže dle délky, i ty samy se zovou změrnými, dle délky
+souměřitelnými, při čemž se vyrozumívá, že i dle dvojmoci ; pakli jen
+dle dvojmoci jsou vespolek souměřitelné. i ty se takto zovou změr-
+nými, jen dle dvojmoci souměřitelnými. Že pak přímky změrné jsou
+souměřitelné, vysvítá z tohoto: ježto jsou totiž změrné přímky s danou
+změrnou souměřitelné, veličiny pak s touž veličinou souměřitelné jsou
+i vespolek souměřitelné, tedy změrné jsou souměřitelné.
+
+XX.
+Výtěžek.
+
+Přímka ve dvojmoci rovná ploše (čtverci) nezměrné jest nezměrná.
+
+Nuže budiž A? rovna ploše nezměrné*); pravím že A jest ne-
+změrná.
+
+Neboť jest-li 4 změrná, bude i čtverec její změrný (tak totiž sta-
+noveno ve výměrech); není však; tedy A jest nezměrná, což právě
+bylo dokázati.
+
+XXIII.
+Důsledek.
+
+Jsou pak dále i jiné přímky, jež jsou dle délky sice se střední
+nesouměřitelné a jen ve dvojmoci souměřitelné, a opět se zovou střední,
+protože jsou se střední ve dvojmoci souměřitelné a souměřitelné ve-
+spolek, jelikož jsou střední, avšak vespolek souměřitelné jsou buď dle
+délky a patrně i ve dvojmoci nebo jen ve dvojmoci. A jestliže dle
+délky, slovou i tyto střední, dle délky souměřitelné, a spolu se rozumí,
+
+*) Vyobr. zbytečné; vynechal jsem.
+y
+
+=== PAGE 157R ===
+807
+
+že i ve dvojmoci ; pakli jsou jen ve dvojmoci souměřitelné, slovou
+i tak střední, jen ve dvojmoci souměřitelné.
+
+Ze pak přímky střední jsou souměřitelné, třeba dokázati takto.
+Ježto přímky střední jsou s nějakou střední souměřitelné a veličiny
+
+s týmž souměřitelné jsou i vespolek souměřitelné, jsou tedy přímky
+střední souměřitelné.
+
+XXVII.
+Výtěžek.
+Dána-li dvě čísla jakéhokoli »oměru
+
+a nějaké číslo jiné (třetí), dlužno učiniti, F
+aby se mělo číslo k číslu, jako třetí k ně-
+jakému jinému.
+Danými dvěma čísly jakéhokoli po- A z
+měru buďtež AB, CD, jiným pak nějakým C
+
+CZ; dlužno vykonati; což uloženo.
+
+Nuže narýsujme z DC, CE pravo-
+úhlý rovnoběžník DF ak AB přistavme
+stejný s DE rovnoběžník BF o šířce AF.
+Ježto tedy rovnoběžník DE=— BF a jsou
+i stejnoúhlé, strany pak stejných a stejno- F
+úhlých rovnoběžníků při stejných úhlech
+jsou k sobě v poměru obráceném (VI. x1v.), tedy AB:CD= CE: AF;
+což právě bylo dokázati.
+
+XXIX.
+Výtěžek.
+
+Dána-li dvě čísla a přímka, dlužno: A
+učiniti; aby se mělo číslo k číslu jako
+čtverec z oné přímky ke čtverci z ně- z
+jaké jiné.
+
+Danými dvěma čísly buďtež A, B,
+přímkou pak C; i dlužno vykonati, což (m
+uloženo. Nuže učiňmež, aby se mělo A:
+B=(C:D avezměmež E za střední úměr- (2
+nou přímek C, D. Ježto tedy 4:B= C:
+DaC:D=(C*.7? (V.vým.9.). tedy 4: zp
+B=(C?*. E?
+
+XXXI.
+Výtěžek.
+
+Když jsou dvě přímky nějakého poměru, bude se míti přímka
+ku přímce jako pravoúhelník z obou ke čtverci z kratší. *)
+
+*) V řec. textu šAxxiotyg (nejmenší, nejkratší). | Tento úkol i další dokážeme
+pouhým násobením zcela krátce.
+
+20*
+
+a
+á
+va
+X
+
+ooo ose ©
+
+=== PAGE 158L ===
+308
+
+Nuže buďte dvěma přímkami něja-
+kého poměru AB, BC; pravím, že AB:
+BC= ABX Bc: BC*.
+
+Nuže narýsujme z BC čtverec
+BDEC a doplňme rovnoběžník AD. Pa-
+7 A trno zajisté, že AB: BC— AD: BE.
+
+I jest AD— ABX BC, neboť B0C—=— BD,
+
+a BE = BC?. Tedy AB:BC== AB x BC: BC?; což právě bylo dokázati.
+
+XXXII
+Výtěžek.
+
+Když jsou tři přímky nějakého poměru, bude se míti první ke
+třetí jako pravoúhelník z první (nejdelší) a prostřední k pravoúhelníku
+z prostřední a nejkratší.
+A z c 2 Třemi přímkami nějakého poměru
+buďtež AB, BC, CD; pravím, že AB:
+CD = AB'X BC:BC x CD.
+
+mici 4 a budiž 4E= BC, a bodem E
+veďme k AD rovnoběžku EK a body B,
+F z HH K C, D vedďdme k AErovnoběžky FB, CH,
+DK. A ježto AB: BC= AF:BH a BC:
+CD=—= BH:CK, stejnořadně tedy A4B:CD= AF:CK I jest APF=
+AB'X BC, neboť AE = BC, a CK= BOX CD, neboť BC= CH.
+Když jsou tedy tři přímky — —
+
+(Dále obsahují doplňky ke kn. X. ještě 16 čísel a scholion. Z toho
+uvádím jen tyto vysvětlivky.
+
+K poučce XXXVI. se praví, že zove onu přímku dvoučástnicí
+(ů šx čo čvojdzowy), ježto se skládá ze dvou částí změrných a veli-
+činu změrnou nazývá Švojx (v překladě část).
+
+K poučce XXXVII. připomenuto, že přímku nazval dvoustřednicí
+první, ježto obě části objímají útvar změrný a veličina změrná má
+přednost. ;
+
+K XXXVIII. Přímku nazval dvoustřednicí druhou, ježto obě
+části její objímají útvar střední a střední jest za změrným.
+
+K XXXIX. Přímku nazval nezměrnou větší, ježto změrný sou-
+čet A4B*4- BC* jest větší než střední součin 2 AB X BO.
+
+Podobně se vykládají i některé jiné názvy přímek nezměrných,
+které z pouček samých a z příslušných důkazů snadno vysvětliti.)
+
+1. XI. xx.
+Jinak.
+
+Danými třemi úhly rovinnými buďtež ABC, DEF, GHK, z nichž
+dva buďte větší než zbývající, jakkoli střídány jsouce, a svírejtež je
+
+Nuže veďme z bodu A na ABkol- .
+
+=== PAGE 158R ===
+309
+
+stejná ramena AB, BC, DE, EF, GH, HK, a veďme spojnice AC, DF,
+GK. Pravím, že možno je z přímek
+stejných s AC, DF, GK sestaviti troj- B
+úhelník, t. j. opět, že dvě jsou delší
+než zbývající, jakkoli střídány jsouce.
+
+Jsou-li tedy opět úhly při bodech B,
+E, H stejné, stejné budou též AC, DH, C
+GK, a dvě budou větší než zbývající. G
+Pakli ne, buďtež úhly při bodech Z, HY
+Z, H nestejné, a to AXB>HEF a
+X B > H; pročež bude i přímka 4C >
+DF a též AC>> GK. 1 jest patrno, že p P
+(AC + DF)> GK, (AC4- GK) > DP.
+Pravím, že také (DF GK)>> AC. :
+Sestavme na přímce AB a v bodě na G K
+ní BAABL, stejný s AX GHK, a BL
+rovnej se jedné z přímek AB, BC, DE, EF, GH, HK, a veďme spoj-
+nice AZ, ZO. A ježto dvě strany AB, BZ jsou jednotlivě stejné s GH,
+HK a svírají stejné úhly, tedy základna 4L—= GK. A ježto úhly při
+bodech E, H jsou větší součtem než X ABC, z nichž J4GHK== ABL,
+proto zbývající X E >> LBC. A ježto dvě strany LB, BC jsou jedno-
+tlivě stejné s DF, EFi X DEF>> LBC, tedy základna DF>> LC. Bylo
+pak dokázáno, že GK= AL; pročež (DF -+ GK) > (AL DC); avšak
+(AL + DC)>> AC; tedy DF- GK jest o mnoho větší než AC. A tak
+z přímek AC, DF, GK dvě jsou větší než zbývající, jakkoli střídány
+jsouce; možno tedy z přímek stejných s AC, DF, GK sestaviti troj-
+úhelník; což právě bylo dokázati.
+
+2. XI. xxrmu.
+
+Avšak buď již střed kruhu na jedné ze stran: toho trojúhelníku
+totiž na MN*). a buď jím O, a veďme
+spojnici OM. Pravím opět, že 4B>> R
+LO. Neboť není-li tomu tak, buďto
+
+AB= LO nebo 4B< LO. Buďte dříve Mp.“
+stejné.. Dvě tedy AB, BC, t.j. DZ, V%
+EF. jsou s MO, OL, t. j. s MN, stejné.
+Avšak dáno jest, že MN=— DF; pročež
+také DE+4- £F= DF; což právě jest
+M N
+
+nemožné. Tedy není AB stejná s ZO.
+Podobně zajisté ani menší než LO,
+neboť tu jest ještě větší nemožnost.
+Proto 4B>> LO. A když podobně po-
+stavíme na rovinu kruhu kolmici OR,
+aby bylo OR*— AB*— 0? úloha
+(strojná) bude vykonána.
+
+Avšak buď již střed kruhu vně trojúhelníku ZMN a buď jím O0
+
+*) Ta ovšem musí býti nejdelší,
+
+=== PAGE 159L ===
+810
+
+a veďme spojnice LO, MO. Pravím ovšem i takto, že 4B >> LO. Neboť
+není-li tomu tak, buďto 4B= LO nebo 4B< LO. Buďte dříve stejné.
+Dvě tedy AB, BC jsou jednotlivě stejné s MO, OL i základna AC =
+ML; tedy Z ABC=—= MOL. 7 téže příčiny ovšem i ZGHK=LON.
+Pročež celý X MON = ABC +- GHKX. Avšak (AX ABC- GHK)>> DEP.
+Tedy též X MON>> DEF. A ježto dvě ramena DE, EF jsou stejná
+s MO, ON i základna DF=— MN, tedy MON je stejný s DEF.
+Ukázalo se však že také větší; což právě nesrovnalé. Není tedy 4B =
+LO. Ihned pak dokážeme, že ani menší. Tedy jest větší. A když na
+rovině kruhu opět vztýčíme kolmici OR, tak aby bylo OR*= AB*—
+L0*, úloha bude vykonána.
+
+Pravím tedy, že ani není A4B8< 0. Nuže, možno-li, budiž.
+A dejme tomu, že AB= OP a BC= 00, a veďme spojnici PO.
+A ježto 4B= BC, též OP== 00. A tak
+i zbývající PL= OM. Tedy IM||OP a
+AZMO je s EOP stejnoúhlý. Protož OL:
+LM= OP: PO a střítavě LO:0P= IM: PO.
+Avšak LO > OP; tedy též LM>> PO. Avšak
+LM= AC; pročež také 4C > PO. Ježto tedy
+dvě AZ, BC jsou jednotlivě stejné s P0, 00
+i základna A4C>> FC, tož X ABC>> POO.
+Podobně zajisté, i když se vezme OU za
+stejnou s OP neb 0 a když vedeme spoj-
+nici PU, dokážeme, že též 4 GHK> POU.
+Sestavme již na přímce LO a v bodě na
+ní 0 AL0S—= ABC a AXL07—GHK, a
+budiž 0OS— Po = OT, a veďme spojnice PS,
+PT, ST. A poněvadž dvě AB, BC jsou
+stejné s PO, OSa X ABC— POS. tedy zá-
+kladna AC (t. j. LM)—= Px. Z téže příčiny ovšem i L N= PT. A ježto
+dvě ML, LN jsou stejné s SP, PT a ZMLN>> SPT, tedy základna
+MN>> ST. Avšak MN= DF; pročež i D/>>ST. Ježto tedy dvě DE,
+EF jsou stejné s S0, OT i základna DF>> ST, proto A DEF>>S0T.
+Avšak AX $80T>(4BC4+ GHK); pročež A DEF > (ABC ++ GHK).
+Avšak X DEF je též menší; což právě nemožné.
+
+3. Obecně XI. xxxvir.
+
+Když jest rovina na rovině kolmo a z některého bodu v jedné
+rovině vede se na druhou rovinu kol-
+mice, vedená kolmice padne na spo-
+lečnou průsečnici rovin.
+
+Nuže budiž rovina CD na ro-
+vině AB kolmo a společnou jejich prů-
+sečnicí budiž AD, i vytkněme na ro-
+vině CD nahodilý bod E; pravím, že
+kolmice vedená z Z na rovinu A/
+> padne na AD.
+
+Nuže nebuď tak, nýbrž, možno-li.
+dopadej mimo jako EF a stýkej se s rovinou AB v bodě F, az F
+
+=== PAGE 159R ===
+811
+
+veďme na DA v rovině 48 kolmici FG, kterážto i na rovině CD jest
+kolmo, a veďme spojnici EG. Ježto tedy FG jest kolmo na rovině CD
+a sbíhá se s ní ZG, jsouc v rovině CD, tedy A FGE= R. Avšak
+též EF jest na rovině AB kolmo; pročež 3 EFG = R. Tedy v A EFG
+jsou dva úhly pravé; což právě nemožné. Pročež kolmice vedená
+z bodu E na rovinu 48 nepadne mimo DA. Tedy dopadne na DA;
+což právě bylo dokázati.
+
+4. XII. rv.
+
+A ježto ty dva hranoly v jehlaně ABCG jsou si rovny, avšak
+zajisté i ony dva hranoly v jehlaně DEZFH jsou si rovny, tedy hranol,
+jemuž základnou rovnoběžník BÁ4LO a protilehlou přímka MP, má
+se k hranolu, jemuž základnou A ZOC a protilehlým A PMN, jako
+hranol, jehož základnou OFERYV a protilehlou S7, k hranolu, jehož
+základnou A RVP a protilehlým A STU. Pročež součetně (KBOLMP-+
+LOCMNP) : ZOCMNP = (OEVRST 4+ RVFSTU): RVFSTU. Tedy
+střídavě (KBOL MP4- LOCMNP): (OZVRST A- RVFSTU)—= LOCMNP:
+RVFSTU. Bylo však dokázáno, že LOCMNP: kVFSTU = LOC:
+RVF= ABC: DEF. Pročež také A ABC má se k DEP jako dva hra-
+noly v jehlaně 4B8CG ke dvěma hranolům v jehlaně DEFH. Podobně
+pak, i když rozdělíme zbývající jehlany, na př. MNPG, STUH, týmž
+způsobem, dva hranoly v jehlaně WNPG budou se míti ke dvěma
+hranolům v jehlaně STUH jako základna MNP k základně STU.
+Avšak MNP:STU—= ABC: DEF. A jako se má tedy základna ABC
+k DEF, tak i dva hranoly v jehlaně 48CG ke dvěma hranolům v je-
+hlaně DEFH i dva hranoly v MNPG ke dvěma hranolům v jehlaně
+S»TUH i ty čtyři k těm čtyřem. A totéž se dokáže o hranolech, které
+vzniknou rozdělením jehlanův AKLZP a DORS a vůbec o všech stej-
+ného počtu; což právě bylo dokázati.
+
+S. XII. xvIr,
+
+Možno zajisté i případněji dokázati, že AY>> AG. Zřiďdme v G
+na AG kolmici GA' a veďme spojnici 44. Rozpolujíce tedy obl. EB
+a rovněž polovinu jeho a to stále činíce ostavíme nějaký oblouk,
+který jest menší než oblouk kruhu BCDE příslušný k tětivě stejné
+s GA'. Ostavmež, a budiž to obl. KB. Tedy tětiva KB < GA"“. A ježto
+čtyřúůhelník BKSP jest v kruhu*) a PB, Bk, KS jsou stejné a PS
+jest menší, X B YK jest tupý **). Proto strana KB>> BY. Avšak GA' >
+KB; tedy o mnoho jest GA' > BY; pročož i 4'G*> BYÝ?. A ježto
+AA'—= AB, také A'4*— AB? Avšak A'M—= G4 AG) a: AB—=
+BY*+ VA; tedy AG a G=BÝ*+ VA. z čehož BY:> 4/G?;
+pročež zbývající VFA4*>> 4G?; tedy AY>> AG +).
+
+*) T. v kruhu opsaném kolem toho čtyřúhelníku.
+
+**) Ve čtyřůh. KBPS, jehož strana PS jest menší než ostatní, AX (á -k B) < 2 R,
+tedy součet polovin + (BKY +4 KBY) <- R; pročež 4 BYK > R.
+
+ý) Následuje přídavek ke XIII. VL, místy nejasný a chybný.
+
+=== PAGE 160L ===
+8312
+
+6. XIII. v.
+Jinak.
+
+Když se přímka rozdělí poměrem krajním a středním, celá s větší
+úsečkou bude se míti k celé jako celá k úsečce větší.
+Nuže buď nějaká přímka AB roz-
+D A c B dělena v C poměrem krajním a střed-
+REEEEEEENÍ ním a větší úsečkou budiž AC; pravím,
+že (BA + A4C): AB — AB: AC.
+Nuže dejme tomu, že AC= AD;
+p A c pp pravím, že BD:BA—=— BA: AC. Neboť
+- + + — ježto AB jest rozdělena v C poměrem
+krajním a středním a větší úsečkou jest
+AC, tedy BA: AC = AC:CB. Avšak AC=
+DA; pročež BA: 4AD— AC:CB; obráceně
+A D va B tedy DA4:4B—= BC:CA; a tak součetně
+DB:BA= BA: AC. Avšak DA= AC;
+tedy (B4-+ AC): AB = BA: AC. A ježto bylo dokázáno, že DB: BA=
+BA:AC a CA== DA, tedy DB:BA—=— BA: AD. A tak i DB jest roz-
+dělena v A poměrem krajním a středním a větší úsečkou jest přímka
+počáteční 48; což právě bylo dokázati.
+
+7. XII. 1—v.
+
+Co jest analyse (rozbor) a co sy nthese (soubor).
+
+Analyse jest dokazování věci vyšetřované, jakoby již byla uzná-
+vána, sousledky k nějaké pravdě uznávané vedoucími.
+
+Synthese pak dokazování věci uznávané sousledky k nějaké
+pravdě uznávané vedoucími.*)
+
+Analyse a synthese poučky I. bez vyobrazení (pomocného).
+Analyse. Nuže rozdělme nějakou přímku A48**) poměrem krajním
+a středním v C, a větší úsečkou budiž AC a budiž 4D= + 4B; pravím,
+že CD*= 5 AD*.
+
+Neboť, ježto CD*—5AD* a CD*=CA*4+ AD*4 2CAX AD,
+tedy CM+AD4-2CA%X AD—=5 AD; pročež odečtením AC
+2CA4%x AD—=4 AD? Avšak 2 CAW AD= BA AC, neboť B4—2 AD;
+a C4*— ABX BC, neboť AS jest rozdělena poměrem krajním a
+středním; tedy BA>xAC+ ABX BC=4AD?%. Avšak BA>xAC+
+AB X BC = AB?. Pročež A4B*— 4 AD*. A je tomu tak skutečně, neboť
+AB=2 AD.
+
+Synthese. Ježto tedy 4B'—4 AD* a BA?= BAx AC+ ABX
+BC, tedy BAX AC + AB 'X BC—=4 AD*. Avšak BAX AC=2 DAX AC
+a AB> BC—= AC*; pročež 4AC*4+ 2 DAx AC= 4 AD? A tak DAR-
+AC: 4+ 2DA>x AC— 5DA% Avšak DA*4 AC 4- 2 DAwX AC = CDP.
+Tedy CD*— 5 AD*; což právě bylo dokázati.
+
+*) Smysl je tento: analyse, vycházejíc od pravdy, jež se má dokázati, a předem
+ji připouštějíc, vede k nějaké pravdě vůbec uznávané; synthese, vycházejíc od podmínek
+daných, vede ku pravdě, jež se má dokázati.
+
+**) Sem patří druhá část vyobr. předešlého.
+
+=== PAGE 160R ===
+8:3
+
+Analyse a synthese poučky 11. bez* vyobrazení.
+
+Analyse. Nuže budiž nějaká přímka CD (vyobr. k poučce 1.)
+ve dvojmoci rovna pateronásobnému čtverci své úsečky DA a budiž
+AB=217A; pravím, že AB jest rozdělena v bodě C poměrem krajním
+a středním a že větší úsečkou jest AC, kterážto jest zbývající částí
+přímky počáteční.
+
+Ježto AB jest rozdělena v C poměrem krajním a středním a větší
+úsečkou jest A0, tedy A4B>xBC= AC. Také však BAX AC=
+2 DA'X AC, neboť 54—2 AD; pročež ABX BC+ BA'X AC (což
+právě jest 4B9)— 2 DA'X AC++ AC?. Avšak AB*—4 DA*; tedy též
+2DAX AC- A404 AD; a tak DA? A0 P 2 DAX AC (což jest
+CD% = 5 DA?. A je tomu tak skutečně.
+
+Synthese. Ježto tedy CD=5DA a CD=DA*+ AC
+2DAX AC, tedy DA? + AC +P92DAX AC—=5 DA? Odečtením2 DAX
+AC+ AC*— 4 AD?; jest pak také 4B*— 4 AD; pročež 2 DAx AC
+(t.j. BA X AC)+ AČ*— AB" Avšak AB*— ABX BC+ AB AC;
+tedy BAX AAC+ AB x BC= BA'X AC- AC?. A odečtením veličiny
+společné BA'X AC zbývající tedy AB'X BC— AC?. Pročež AB:AC =
+AC: BC. Avšak BA>> 4C, tedy též AC>> CB; a tak AB rozdělena je
+v C poměrem krajním a středním a větší úsečkou jest 4C; což právě
+bylo dokázati.
+
+Analyse a synthese poučky 111.
+
+Analyse. Nuže budiž přímka AB*) rozdělena v bodě C po-
+měrem krajním a středním a větší úsečkou budiž AC a CD polovinou
+úsečky AC; pravím, že BD*— 5CD?.
+
+Ježto je totiž 80*=5CD* a DB*— ABX BC+ DC* (II. vr),
+tedy AB'X BC+4+- DC*= 5DC*; odečtením ABX 5C=—= 4 DC?. Avšak
+AB'X BC—= AC? neboť AB jest rozdělena v C poměrem krajním a
+středním ; pročež 4AC?*— 4 DC?*. A tak tomu skutečně, neboť 4C =2 DO.
+
+Synthese. Ježto 4C—?2 DC, AC*=— 4 DC. Avšak 4C*— AB X
+BC; pročež AB x BC=4DC?. Tedy součetně AB'X BC+- DC? (t. j.
+DB*) = 5 DC?; což právě bylo dokázati.
+
+Analyse a synthese poučky 1v.
+
+Analyse. Nuže budiž přímka AB rozdělena v C poměrem
+krajním a středním a větší úsečkou budiž AC (vyobr. jako k poučce
+I. — bez AD); pravím, že AB*+ BC*—=— 3 AC"
+
+Nebotť, ježto 4B*+4+ BC*= 3 4C?, avšak AB*4 BC?*— 2 ABx<
+BC+ AC? (II. vin.), tedy 2 AB'X BC + AC* = 3 AC?; pročež odečtením
+2ABX BC=2 AC?; a tak AB>x RC= AC". A skutečně tomu tak,
+neboť AB jest rozdělena v C poměrem krajním a středním.
+
+Synthese. Ježto 48 jest rozdělena v C poměrem krajním a
+středním a větší úsečkou jest AC, tedy AB'X BC= AC*, pročež
+2A4B'X BC= 2 AC*; přičítáním tedy 2 ABX BC+- 4C?—= 3 AC?. Avšak
+2ABX BC+ AC? = AB) BC?; proto AB*4- BC*= 3 AC?; což právě
+
+bylo dokázati.
+
+*) Sem patří třetí část vyobr. předešlého.
+
++
+*
+
+=== PAGE 161L ===
+814
+
+Amalyse a synthese poučky v.
+
+Analyse. Nuže budiž nějaká přímka AB rozdělena v C po-
+měrem krajním a středním a větší úsečkou budiž AC a budiž A) =
+AC (vyobr. jako k doplňku 6.); pravím, že DB jest rozdělena v A
+poměrem krajním a středním a že větší úsečkou jest APB.
+
+Ježto je totiž DB rozdělena v A poměrem krajním a středním a
+větší úsečkou jest AB, tedy DB: BA= BA: AD. Avšak AD = AC;
+pročež DB:BA4= AB: AC; tedy zvratně BD:DA= AB:BC; a tak
+odčetně BA: AD = AC: BC. Avšak AD — AC; tedy BA: AC—= AC: CB.
+A tak tomu skutečně, neboť A8 jest rozdělena v C poměrem krajním
+a středním.
+
+Synthese. Ježto 4B jest rozdělena v C poměrem krajním a
+středním, tedy BA:A4C= AC: CB. Avšak 4A0—= AD; pročež BA: AD =
+AC:CB; součetně BD:DA=—= AB:BC; zvratně DB: BA= BA: AC.
+Avšak AC = AD; tedy DB:BA= BA: AD. A tak DB jest rozdělena
+v A poměrem krajním a středním a větší úsečkou jest 42; což právě
+bylo dokázati.
+
+8. XIII. xv.
+
+Nuže buď změrná přímka A456 rozdělena v C poměrem krajním
+a středním a větší úsečkou budiž AC. Mimo to pak budiž 4AD—=— 4+ AB
+(vyobr. jako k analysi poučky 1.). Tedy též AD je změrná. A ježto
+CD*=— 5 DA? (XIII. 1.)) tedy CD, DA jsou změrné, jen ve dvojmoci
+souměřitelné. Pročež AC jest úsečnice (X. LXXII ). AB však je změrná.
+Čtverec*) pak z úsečnice, přistaven jsa ku přímce změrné, šířkou
+činí úsečnici (X. xcvIr.); tedy SC jest úsečnice. Pročež AC i CB jsou
+úsečnice; což právě bylo dokázati. A příslušnou k AC jest AD, k CB
+pak CD.
+
+9. XIII. xvImu.
+
+Jiný důkaz, že WB>> NB.
+
+Ježto je totiž AD—2 DB, tedy AB=—= 3 BD. Též AB:BD=
+AB*: BF?, protože A FAB je s FDB stejnoúhlý. Pročež AB*= 3 BF?
+Bylo pak dokázáno, že 4B*= 5 KZ? (XIII. xvinn.). Tedy 5 KL* — 3 BF?
+Avšak 3 FB*>> 6 NB?. Proto též 5 KL? > 6 NB?. A tak i KL?> NP?
+Pročež KL> NB. Avšak KL— ZM. Tedy LM>> NB. Pročež MB jest
+mnohem větší než BM; což právě bylo dokázati. Že však 38 FB*>>
+6 NB?, dokážeme takto; poněvadž totiž BN>> NF, tedy FB'X BN>>
+BF'X FN. Pročež (FB 'X BN+ BF X FN)> 2 BF 'X FN. Avšak FBX
+BN+ BFx FN= FB) a BFE>xFN= ND? Tedy FB*>> 2 NB?. A tak
+i 8 FB*>>6 BN?; což právě bylo dokázati **),
+
+*) Třebas i ve zvůsobě obdélníku.
+
+**) Ve vyd. Heibergově za touto částí následuje ještě druhý přídavek (appegdix).
+Obsahuje jiné výklady od XI. XXXVI. do konce a celé kn. XII. kromě poučky VL; je
+však pln chyb opisovačských a bez obrazcův. Z té příčiny jsem tohoto přídavku ne-
+přeložil.
+
+=== PAGE 161R ===
+Str.
+
+Chyby fiskové.
+
+83. XIII. ř. 2. místo čtverec čti číverce.
+
+85.
+
+69.
+69.
+69.
+
+II. místo vezmou, vezměme čti vytknou, vytkněme; a tak v této části častěji,
+pokud se hodí sloveso vytknouti místo vzíti.
+
+vým. 10. na konci místo úměrou čti úměru.
+pozn. 4. místo a:b=za:c čti a:b=b:c.
+pozn. 8. čti (a 4+b):b= (ce + d):d.
+
+Í
+
+=== PAGE 162L ===
+
+
+=== PAGE 162R ===

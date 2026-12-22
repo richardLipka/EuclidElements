@@ -1,0 +1,1780 @@
+
+=== PAGE 137L ===
+260
+
+EFGH čtvěrec EFGH*); vepsaný čtverec je zajisté větší ' něž polovina
+kruhu EFGH, ježto právě, když body E, F, G, H, vedeme tečné kruhu,
+polovina čtverce kolem kruhu opsaného je čtverec EZFGH*) a kruh
+jest menší než opsaný :čtverec; pročež vepsaný čtverec EFGH jest
+větší než polovina kruhu EFGH9). Rozpolme oblouky EF, EG, GH,
+HE v bodech K, L, M; Na veďme spojnice EK,-KF, FL, LG, Gx,
+MH, HN, NE; jest tedy. i každý z trojúhelníkův EKF, FLG, GMH;,
+HNE větší než příslušné úseče kruhové, ježto právě, když body X,
+LD, M, N vedeme tečné kruhu a doplníme na přímkách EF, £G, GH,
+HE rovnoběžníky, každý z trojúhel-
+níkův EZKF, FLG, GMH, HNE bude
+polovinou příslušného rovnoběžníku,
+avšak příslušná úseč jest rovnoběž-
+níku menší; a tak každý z trojúhel-
+níkův EKF. FLG, GMH, HNE jest
+větší než polovina příslušné úseče kru-
+hové. Tedy rozpolujíce zbývající
+oblouky a vedouce spojnice a to stále
+činíce ostavíme nějaké úsečnice kru-
+hové, které budou menší než rozdíl
+kruhů ZFG// a útvaru S.  Dokázáno
+bylo totiž v první poučce knihy de-
+sáté, dány-li dvě veličiny nestejné,
+když se od větší odečte část větší něž
+polovina a od zbytku větší než polo-
+vina a to stále se děje, že zbude nějaká veličina, jež bude menší než
+daná veličína menší. Zbývej tedy, a buďtež úseče EK, KF, FL. LG,
+GM, MH, HN, NE kruhu ZFGH menší než rozdíl kruhu EFGH a
+útvaru 4. Pročež zbývající mnohoúhelník EKFLGMHN >> S. Vpišme
+též do kruhu ABCD mnohoúhelník 4OBPCODR podobný mnoho-
+úhelníku EKFZGMRAN; tedy BD?*: FH*— AOBPCgDR: EKFLGMAN.
+Avšak též BD*:FH*= kruh ABCD:S; pročež i kruh ABCD:S=
+mnohoúhelník AOBPCODR: EKFLGMHN; tedy střídavě kruh ABCD
+má se ke svému mnohoúhelníku jako útvar S k mnohoúhelníku
+ZKFLGMHN. Ale kruh ABCD jest větší než mnohoúhelník vepsaný,
+pročež i útvar S>> EKFZLGMHN. Avšak i menší; což právě jest ne-
+možné. Tedy BD"* nemá se k FHA* jako kruh ABCD k nějakému útvaru
+menšímu než jest kruh EFGH. Podobně zajisté dokážeme, že nemá
+se ani FH*'k BD? jako kruh EFGH k nějakému útvaru menšímu
+než jest kruh ABCD.
+
+Pravím již, že nemá se BD% k FH* ani jako kruh ABCD k ně-
+jakému útvaru většímu než jest kruh EFWGH.
+
+1) Naznačil jsem přímkami čárkovanými (u Heiberga vůbec nenaznačen).
+") Neboť čtverec opsaný, třebas Z, jest čtverec průměru, t. d%, čtverec vepsaný z
+2
+
+4
+jest- (viz I. xLvu,); tedy s =- Dotud nedokázáno.
+
+3) Neboť, jestli (pozn. 2.) Z== 2z a jestli 2z větší než celý kruh, bude z větší
+než polovina kruhu,
+
+=== PAGE 137R ===
+267
+
+Nuže, možno-li, měj se jako k většímu 7.) Obráceně tedy má
+se FH* k DB* jako útvar T ke kruhu ABCD. Avšak útvar 7 má se
+ke kruhu ABCD jako kruh EFGH k nějakému útvaru: menšímu než
+jest kruh A5CD; „pročež také FH* má se k BD* jako kruh EFGH
+k útvaru menšímu než jest kruh, ABC; což právě dokázáno ne-
+možným. Tedy nemá se 8D% k FH* jako kruh ABCD k nějakému
+útvaru většímu než jest kruh EFGH. Dokázáno pak bylo, že ani jako,
+k menšímu; a tak BD?*: FH*= kruh ABCD: EFGH.
+
+Tedy kruhy mají se k sobě — —)
+
+IN.
+
+Každý jehlan, mající za základnu trojúhelník,
+dělí se ve dva jehlany stejné a navzájem i celému po-
+dobné, jež mají za základny trojúhelníky), ave dva
+stejné hranoly; a ty dva hranoly jsou větší než polo-
+vina celého jehlanu.
+
+Mějme jehlan, jehož základnou jest A ABC, temenem pak bod
+D; pravím že jehlan ABCD dělí se ve dva jehlany navzájem stejné,
+mající za základny trojúhelníky, a celému podobné a ve dva stejné
+hranoly; a ty dva hranoly jsou větší než polovina celého jehlanu.
+
+Nuže rozpolme AB, BC, CA, AD, DB, DC v bodech E, F, G,
+H, K, L avedme spojnice: HE, EG, GH, HK, KL, LH, /KF, FG. Ježto
+AE= EB, AH= DH, tedy EH|| BK (VI. 11.). Z téže příčiny ovšem
+i HK||AB.' Pročež HEBK jest rovnoběžník; tedy HK== EB.. Avšak
+EB= EA; pročež také AE=— HK. Jest pak také AH== HD; obě tedy
+EA, AH jsou oběma AH, HD střídavě rovny; i X ZAH = KHD; pročež
+EH=— KD. Proto též A AEH 2 HKD. Z téže příčiny ovšem i A ARG 2
+HLD. A ježto dvě přímky navzájem se stýkající EH, HG jsou rovno-
+běžné se dvěma přímkami navzájem se stýkajícími KD, DL v netéže
+rovině, budou svírati stejné úhly (XI. x.). Pročež A EHG= KDL
+A ježto dvě přímky (strany) EH, HG jsou
+se dvěma KD, DLstřídavě stejné a Z EHG =
+KDL, tedy základna FG= KL; pročež
+NA EHG we KDL. Z téže příčiny ovšem
+i A 4EGw HKL. Tedy jehlan, jehož zá-
+kladnou je A 4EG a temenem bod H, jest
+roven i podoben jehlanu, jehož základnou
+jest A HKL a temenem bod D (XI. vým.
+10.). A ježto v A 4DB jest vedena k jedné
+straně 4B rovnoběžka HK, A ADB jes DK
+stejnoúhlý, a mají strany úměrné; pročež
+A ADB DHK. 7Z téže příčiny zajisté
+i NDBCww DKLa NA ADC DLH. A ježto
+dvě přímky navzájem se stýkající BA, AC A
+
+4%) Eukl. má tu opět S, takže S pokládá poprvé za menší, podruhé za větší;
+přizpůsobil jsem obrazec i označení, aby rozdílnost byla patrná.
+
+5) Následuje výtěžek nepochybně cizí.
+
+8% Dodavek zbytečný; jsouť celému podobny.
+
+=== PAGE 138L ===
+268
+
+jsou rovnoběžné se dvěma přímkami navzájem se stýkajícími KH, HL
+v netéže rovině, svírati budou stejné úhly. Tedy ZXBAC== KHL.
+A BA: AC= KH: HL; pročež A ABC w AL. Tedy též jehlan, jehož
+základnou A ABC a temenem bod DJ), podoben jest- jehlanu, jehož zá-
+kladnou A HAKL a temenem bod DJ. Avšak dokázáno bylo, že jehlan,
+jehož základnou A HAT a temenem bod D, jest podoben jehlanu,
+jehož základnou A AFČ a temenem bod H [takže i jehlan, jehož zá-
+kladnou A ABC a temenem D, podoben jest jehlanu, jehož základnou
+A AEG a temenem H]. Pročež oba jehlany AEGH i HKLD jsou po-
+dobny celému jehlanu ABCD.
+
+A ježto BF= FC, rovnoběžník EBFG==2GFC. A poněvadž,
+když jsou dva hranoly stejné výšky a jeden má za základnu rovno-
+běžník, druhý pak trojúhelník, a rovnoběžník je dvakrát větší než
+trojúhelník, ty hranoly jsou stejné (XL. xxxIx. a pozn.); tedy hranol
+omezený dvěma trojúhelníky BAF, EHG a třemi rovnoběžníky EBFG,
+EBKH, HKFG rovná se hranolu omezenému dvěma trojúhelníky GFC,
+HKL a třemi rovnoběžníky KFCL, LCGH, HKFG. 1 jest patrno, že
+i hranol, jehož základnou rovnoběžník EBFG a jí protilehlou přímka
+HK, i ten, jehož základnou A GFC a protilehlým A HKL, jest větší
+než jeden z jehlanů, jejichžto základnami jsou MN AEG, HKL a te-
+meny body H, D, ježto právě, když vedeme spojnice EF, EK, hranol,
+jehož základnou rovnoběžník EBFG a protilehlou HK, větší jest než
+jehlan, jehož základnou A EBF a temenem bod K. Avšak jehlan, jehož
+základnou A EBF a temenem bod X, rovná se jehlanu, jehož základnou
+A 4EG a temenem bod HT; neboť je omezují shodné roviny. A tak
+i hranol, jehož základnou rovnoběžník FEBFG a protilehlou přímka
+HK, větší jest než jehlan, jehož základnou A 4FG a temenem bod H.
+Avšak hranol, jehož základnou rovnoběžník EA8FG a protilehlou přímka
+HK, rovná se hranolu, jehož základnou A GFC a protilehlým A HAL;
+jehlan pak, jehož základnou A 4ZG a temenem bod H, rovná se je-
+hlanu, jehož základnou A HKXL a temenem bod 2). Pročež řečené dva
+hranoly jsou větší než řečené dva jehlany, jejichžto základnami A 4KG,
+H«KL a temeny body H, D.
+
+Tedy celý jehlan, jehož základnou A 4BC a temenem bod D,
+dělí se ve dva jehlany navzájem stejné a ve dva stejné hranoly, a ty
+dva hranoly jsou větší než polovina jehlanu celého; což právě bylo
+dokázati.
+
+IV.
+
+Když jsou dva jehlany téže výšky, mající za zá-
+kladny trojúhelníky, a jeden i druhý serozdělí ve dva
+jehlany stejné a celému podobné a ve dva stejné hra-
+noly, základna jednoho jehlanu bude se míti k zá-
+kladně jehlanu druhého jako součet hranolů vjehlaně
+jednom k součtu hranolů stejného počtu v jehlaně
+druhém.
+
+Mějme dva jehlany téže výšky, jež mají za základny A ABC,
+DEF, za temena pak body G, H, a rozdělen buď jeden i druhý ve
+
+=== PAGE 138R ===
+260
+
+dva jehlany stejné a celému podobné a ve dva stejné hranoly ; pravím,
+že se má základna ABC k DEF jako součet hranolů v jehlaně ABCG
+k součtu hranolů stejného počtu v jehlaně DEFH.
+
+Nebot, ježto B0—= OC, AL—= LC, tedy LO || AB a Z ABC w LOC.
+Z téže příčiny ovšem i A DEFw© RVF. A ježto BC—=2C0 a EF=
+2FYV, tedy BC:C0O = EF: FV. A sestrojeny jsou při BC, CO podobné
+a podobně položené útvary přímkové ABC, LOC a při EF, FV po-
+dobné a podobně položené DEF, RVF; pročež MAABC:LOC=
+DEF:RVF; střídavě tedy ABC:DEF= LOC:RVF (VI. xxmn.). Avšak
+jako se má A ZOC k RYVF, tak hranol, jehož základnou A LOC a
+protilehlým PMN, k hranolu, jehož
+základnou A RVF a protilehlým STU
+(viz násl. výt.); pročež také A ABC
+má se k DEF jako hranol, jehož zá-
+kladnou A LOC a protilehlým PMN,
+k hranolu, jehož základnou A RVF
+a protilehlým STU. A jako se mají
+k sobě řečené hranoly, tak hranol,
+jehož základnou rovnoběžník KBOZ
+a protilehlou: přímka PM, k hranolu,
+jehož základnou rovnoběžník OZVR
+a protilehlou přímka ST (XI. xxxIx.
+XII. i11.). Tedy také dva hranoly, ten,
+jehož základnou rovnoběžník KBOL a
+protilehlou přímka PM, a ten, jehož
+základnou A ZŽOC a protilehlým PMN, mají se k hranolům, z nichž
+jednomu základnou OEVXR a protilehlou přímka ST a druhému zá-
+kladnou A RVF a protilehlým STU (V. xu.). Pročež i základna ABC
+má se k DEF jako řečené dva hranoly k řečeným dvěma hranolům.
+
+A podobně, když se rozdělí jehlany PMNG, STUH každý ve
+dva hranoly a dva jehlany, bude se míti základna PMN k STU jako
+dva hranoly v jehlaně PMNG ke dvěma hranolům v jehlaně STUH.
+Avšak základna PMN: STU= ABC: DEF, neboť A PMN= LOC,
+STU= RVF. Tedy také jako A4BC:DEF, tak ty čtyři hranoly k oněm
+čtyřem hranolům (V. x11.). Podobně pak, i když rozdělíme zbývající
+jehlany (při temenech) každý ve dva jehlany a ve dva hranoly, zá-
+kladna ABC bude se míti k základně DEF, jako součet hranolů v je-
+hlaně 4BCG k součtu hranolů stejného počtu v jehlaně DEFH; což
+právě bylo dokázati.
+
+Výtěžek?).
+
+Že však má se A LOC k RVF jako hranol, jehož základnou
+A LOC a protilehlým PMN, k hranolu, jehož základnou RVP a proti-
+lehlým STU, dlužno dokázati takto.
+
+Nuže mysleme si v témž vyobr. z bodů G, H na roviny ABC,
+DEF spuštěné kolmice, právě stejné, jak patrno z toho, že ty jehlance
+
+7) Sotva Eukleidův.
+
+=== PAGE 139L ===
+270
+
+předem položeny za stejně vysoké. A ježto dvě přímky, t GC az G
+spuštěnou kolmici, protínají rovnoběžné roviny ABC, PMN, protínati
+je budou v týchž poměrech (XI. xvIr.). I jest GC rovinou PMN v N
+rozpůlena, tedy též kolmice z G spuštěná na rovinu ABC bude ro-
+vinou PMN rozpůlena. Z téže příčiny ovšem i kolmice spuštěná z A
+na rovinu DEF bude rozpůlena rovinou STU. Také :kolmice z bodů
+G, H na roviny ABC, DEF spuštěné jsou stejné; pročež stejné jsou
+i kolmice spuštěné z trojúhelníků PMN, STU na roviny ABC, DEF.
+Tedy hranoly, jimž jsou základnami A LOC, RVF a protějšími 'PMN,
+STU, mají stejné výšky. A tak i rovnoběžnostěny z řečených hranolů
+sestrojené jsou stejně „vysoké a mají se k sobě jako základny (XI.
+
+jako základna LOC k RVT; což : právě bylo dokázáti.
+
+V.
+
+Jehlany stejně vysoké, mající za základny troj-
+úhelníky, mají sek sobějako základny.
+
+Mějme stejně vysoké jehlany, jež mají za základny A ABC, DEF
+a za temena body G, H (vyobr. jako k poučce [V.); pravím že ABC:
+DEF= ABCG: DEFH.
+
+Neboť nemá-li se ABC: DEF = ABCG : DEFH, bude se míti 4BC
+k DZF jako jehlan A4BCG k tělesu menšímu než je DEFH nebo k vět-
+šímu. Měj se dříve jako k menšímu X (vyobr. zde), a rozdělme jehlan
+DEFH ve dva jehlany stejné a celému podobné a ve dva stejné hra-
+noly; ty dva hranoly zajisté jsou větší než polovina celého jehlanu
+(XII. 111.). A jehlany vzniklé rozdělením opět po-
+dobně rozdělmež a to stále čiňmež, až zbudou
+z jehlanu DEFH nějaké jehlany, které jsou menší
+než rozdíl jehlanu DEFH a tělesa X. Zbývejtež,
+a buďte to třebas DORS a STUH; tedy zbýva-
+jící hranoly v jehlaně DEFH jsou větší než tě-
+leso X. Rozdělmež i jehlan 4BCG podobně a
+stejným počtem jako jehlan DEFG; tedy základna
+ABC má se k DZEF jako hranoly v jehlaně A4BCG k hranolům v je-
+hlaně DEFH (XII. iv). Avšak též ABC: DEF = ABCG : X ; pročež také
+ABCG k X jako hranoly v jehlaně 4BCG k hranolům v jehlaně DEFH;
+tedy střídavě jehlan 4BCG ke svým hranolům jako těleso Xk hra-
+nolům v jehlaně DEFH. Jehlan však A4BCG jest větší než jeho hra-
+noly, pročež i těleso X je větší než hranoly v jehlaně DEFH. Avšak
+i menší; což právě jest nemožné. Tedy nemá se základna ABC k DEF
+jako jehlan ABCG k nějakému tělesu menšímu než je DEFH. Podobně
+zajisté dokážeme, že ani se nemá základna DEF K ABC jako jehlan
+DEFH k nějakému tělesu menšímu než jest A BCG.
+
+Pravím již, že nemá se ABCG ani k žádnému tělesu většímu
+ňež je DEFH jako základna ABC k DEF.
+© © Nuže, možno-li, měj se k většímu X; obráceně tedy DEF:ABC=
+
+3%) Rozuměj: poloviny oněch rovnoběžnostěnů.
+
+=== PAGE 139R ===
+271
+
+X: A4BCG. A jako se má. X'k jehlanu 4BCG, tak jehlan DEFH k ně-
+čemu menšímu než jest 4BCG, jak svrchu bylo dokázáno; pročež
+také DEF má se k 4BC jako DEFH k něčemu menšímu než jest
+ABCG; což právě dokázáno nesmyslným. Tedy nemá se ABC k DEF
+jako ABCG k nějakému většímu tělesu než je DEFH. Dokázáno pak
+bylo, že ani jako k menšímu. Pročež. ABC: DEF— ABCG : DEFH,;
+což právě bylo dokázati. : .
+
+VI.
+
+Jehlany stejně vysoké, i když mají za základny
+mnohoúbhelníky, mají sek sobějako základny.
+
+- Mějme stejně vysoké jehlany, jež mají za základny mnohoúhel-
+níky ABCDE, FGHKL a za temena body M, N; pravím, že ABCDEM:
+FGHKLN= ABCDE:FGHKL.
+
+Nuže veďme spojnice 40, AD, FH, FK. Ježto tedy jsou dva je-
+hlany ABCM, ACDM, jež mají za zá-
+
+kladny trojúhelníky a stejnou výšku,
+mají se k sobě jako základny (XII. v.);
+pročež ABC : ACD = ABCM : ACDM.
+
+A součetně ABCD:ACD —= ABCDM:- M
+ACDM. Avšak též ACD: ADE = ACDM:
+
+ADEM. Tedystejnořadně ABCD: ADE =
+
+ABCDM: ADEM. A opět součetně
+
+ABCDE: ADE= ABCDEM: ADEM Po-
+
+„dobně ovšem dokážeme, že též FGHKL:
+
+FGH= FGHKLN:FGHN. A ježto jsou
+
+dva jehlany ADEM, FGHN, které mají: D B Va
+za základny trojúhelníky a stejnou výšku,
+
+tedy ADE:FGH= ADEM:FGHN. Avšak pol A
+ADE:ABCDE= ADEM:.ABCDEM. Pro-
+
+čež stejnořadně: ABCDE:FGH= ABCDEM: FGHN. Avšak zajisté
+j FGH:FGHKL== FGHN:FGHKLN. Tedy stejnořadně: ABCDE:
+FGHKL= ABCDEM: FGHKLN; což právě bylo dokázati.
+
+VII
+
+Každý hranol, jenž má za základnu trojúhelník,
+dělí se ve tři stejné jehlany, jež mají za základny troj-
+úhelníky. :
+
+Mějme hranol, jehož základnou je A 4BC a protilehlým DEF;
+pravím, že hranol ABCDEF dělí se ve tří stejné jehlany, jež mají za
+základny trojúhelníky. :
+
+Věďme spojnice BD, EC, CD. Ježto ABED jest rovnoběžník a
+úhlopříčkou jeho BD, tedy A 4BD — EBD; pročež i jehlan, jehož zá-
+kladnou je A 48D a temenem bod C, rovná se jehlanu, jehož zá-
+kladnou je A DZB a temenem bod C. Avšak jehlan, jehož základnou
+je A DEB a temenem -bod C; je týž jako jehlan, jehož základnou je
+A EBC a temenem D, neboť jest omezen týmiž rovinami. | Tedy též
+jehlan, jehož základnou A ABD a temenem bod D, rovná se jehlanu,
+
+=== PAGE 140L ===
+272
+
+jehož základnou A EBC a temenem bod D. Dále, ježto FCBE jest
+rovnoběžník a úhlopříčkou jeho CZ,
+A CEF= CBE. Proto též jehlan, jehož
+základnou A BCE a temenem 2), rovná
+se jehlanu, jehož základnou A ECF a
+temenem D. Jehlan pak, jehož základnou
+A BCE a temenem 2), rovná se, jak do-
+kázáno, jehlanu, jehož základnou A 4BD
+a temenem C; tedy též jehlan, jehož zá-
+kladnou: A CEF a temenem D, roven
+jehlanu, jehož základnou 482 a temenem
+C; dělí se tedy hranol ABCDEF ve tři
+stejné jehlany, jež mají za základny troj-
+úhelníky.
+
+A ježto jehlan, jehož základnou
+A ABD a temenem bod C, je týž jako
+jehlan, jehož základnou A CA4B8 a temenem D, neboť je omezují
+tytéž roviny, a jehlan, jehož základnou A ABD a temenem bod C,
+jest, jak dokázáno, třetinou hranolu, jehož základnou A ABC a proti-
+lehlým DEF; tedy jehlan, jehož základnou A ABC a temenem bod
+
+D, je třetina hranolu, jenž má touž základnu, totiž ABC, a protilehlý
+A DEF. :
+
+Důsledek.
+
+Z toho zajisté patrno, že každý jehlan je třetina hranolu o téže
+základně a téže výšce %); což právě bylo dokázati.
+
+VII.
+
+Jehlany podobné, mající za základny trojúhel-
+
+níky, mají se ksobě jako krychlestejnolehlých hran),
+
+Mějme podobné a podobně položené jehlany, jejichž základnami
+
+jsou A ABC, DEF atemeny body G, H; pravím, že A8CG : DEFH =
+BC: EF.
+
+Nuže doplňme rovnoběžnostěny BGML, EHOP. A ježto jehlan
+
+ABCGw DEFH, tedy AX ABC—= DEF, AGBC—= HEF a Z ABG =
+
+DEH a AB:DE= BC:EF= BG:EH.
+
+o p A ježto AB:DE= BC: EF a strany při
+
+K L stejných úhlech jsou úměrné, tedy rovno-
+
+PáW4 A4 běžník BW EO.'Z téže příčiny ovšem
+
+A i BNcO ER a BK©£0. A tak tři MB,
+
+BK, BN jsou střídavě podobny třem
+
+B, EO, ER. Avšak tři MB, BK«, BN
+
+NN i shodují se s protějšími a také tři EO,
+
+EO, ER jsou s protějšími shodné. Pročež
+
+B c B F tělesa BGML, EHOP jsou omezena po-
+
+9) Další čtyři řádky nepochybně cizí a konec kusý.
+10) Eukl. dí: zAsvžěv, stran.
+
+=== PAGE 140R ===
+273
+
+dobnými rovinami stejného počtu. Tedy těleso BGML ©» EHOP. Po-
+dobné pak rovnoběžnostěny mají se k sobě jako krychle stejnolehlých
+hran (XI. xxxiu.). Pročež BSGML:EHOP= BC: EF*. Avšak BGML:
+EHOP= ABCG:DEFH, ježto jehlan jest šestina tělesa (rovnoběžno-
+stěnu), protože hranol'"!) jsa polovinou rovnoběžnostěnu je třikrát větší
+než jehlan% (XII. vni.). Tedy též ABCG: DEFH= BO? : EF*; což
+právě bylo dokázati.
+
+Důsledek.
+
+Z toho zajisté patrno, že podobné jehlany, i když mají za zá-
+kladny mnohoúhelníky, mají se k sobě jako krychle stejnolehlých
+hran. Neboť když se rozdělí v jehlany v nich obsažené, mající za zá-
+kladny trojúhelníky, tím, že se dělí podobné mnohoúhelníky základní
+v trojúhelníky podobné a počtem stejné i s celky stejnolehlé (VI. xx.),
+jako se má v jednom jeden jehlan, mající za základnu trojúhelník,
+k jednomu v druhém, majícímu za základnu trojúhelník, tak se bude
+míti též součet jehlanů v jednom, majících za základny trojúhelníky,
+k součtu jehlanů v druhém, jež mají za základny trojúhelníky, t. j.
+sám jehlan, jemuž základnou mnohoúhelník, k jehlanu, jemuž zá-
+kladnou mnohoúhelník. Jehlan však, jenž má za základnu trojúhelník,
+má se k jehlanu, jenž má za základnu trojúhelník, poměrem krychlí
+stejnolehlých hran (XII. vm.); pročež i ten, jemuž základnou mnoho-
+úhelník, má se k tomu, jenž má základnu podobnou, právě jako
+krychle hrany ke krychli hrany.
+
+IX.
+
+Ve stejných jehlanech základny tvaru trojúhel-
+níkového mají se k sobě obráceným poměrem výšek; a
+ve kterých jehlanech základny tvaru trojúhelníko-
+vého mají se k sobě obráceným poměrem výšek, ty
+jsou stejné.
+
+Nuže mějme jehlany, jimž základnami jsou A 4B8C, DEF a te-
+meny body G, H; pravím, že základny
+jehlanův 4BCG, DEFH mají se k sobě
+obráceným poměrem výšek, a jako se
+má základna ABC k DEF, tak výška
+jehlanu DEFH k výšce jehlanu ABCG.
+
+Nuže doplňme rovnoběžnostěny
+BGML, EHOP. A ježto jehlan 4BCG =
+DEFH a těleso BGML=— 6 ABCG a tě-
+leso EHOP= 6 DEFH (XII. vmr.); tedy
+těleso BGML = EHOP. Ve stejných pak
+rovnoběžnostěnech základny mají se
+k sobě obráceným poměrem výšek (XI. xXxIv.); proto má se základna
+
+1) Jehož základnou je totiž trojúhelník.
+12) Totiž ten, jenž má stejnou základnu i výšku.
+
+18
+
+=== PAGE 141L ===
+274
+
+BM k EO© jako výška tělesa EHOP k výšce tělesa BGML. Avšak
+BM:EA) = (NA ABC:DEF. Pročež má se i A 4BC k DEF jako výška
+tělesa EHOP k výšce tělesa BGML. Avšak výška tělesa EHOP je táž
+jako výška jehlanu DEFH, a výška tělesa BGML je táž jako výška
+jehlanu 4BCG; má se tedy základna ASC k DEF jako výška jehlanu
+DEFH k výšce jehlanu 4BCG. Pročež základny jehlanů ABCG, DEFH
+mají se k sobě obráceným poměrem výšek. :
+
+Avšak mějte se již záRladny jehlanův 4BCG, DEFH k sobě
+obráceným poměrem výšek, a jako základna ABC k DEF, tak měj se
+výška jehlanu DEFH k výšce jehlanu 4BCG: pravím, že jehlan ABCG =
+DEFH.
+
+Neboť, vykonáme-li touž úpravu, ježto základna ABC má se
+k DEF jako výška jehlanu DEFH k výšce jehlanu 4BCG, avšak ABC:
+DEF— BM:E0, tedy též BM k £© jako výška jehlanu DEFH k výšce
+jehlanu 48CG. Avšak výška jehlanu DEFH je táž jako výška rovno-
+běžnostěnu EHOP a výška jehlanu 4BCG je táž jako výška rovno-
+běžnostěnu BGML; má se tedy BM k FO jako výška rovnoběžno-
+stěnu EHOPk výšce rovnoběžnostěnu BGML. Ve kterých pak rovno-
+běžnostěnech základny mají se k sobě obráceným poměrem výšek,
+ty jsou si rovny; pročež tovnoběžnostěn BGML— EHOP. I jest
+ABCG = + BGML a DEFH= + EHOP; tedy jehlan ABCG—= DEFH.
+
+Ve stejných tedy jehlanech základny — —
+
+X
+
+Každý kužel je třetina válce, majícího touž zá-
+kladnu a stejnou výšku.
+
+Nuže měj kužel touž základnu jako válec, totiž kruh ABCD, a
+stejnou výšku ; pravím, že kužel je třetina válce, t. j. že válec je troj-
+násobek kužele.
+
+Neboť není-li válec trojnásobek ku-
+žele, bude válec buď větší než trojná-
+sobek kužele buď menší než trojnásobek.
+Budiž dříve větší než trojnásobek. a vpišme
+do kruhu ABCD čtverec ABCD ; čtverec
+ABCD zajisté větší jest než polovina kruhu
+ABCD (pozn. 2. 3.). I postavme na čtverci
+ABCD hranol stejné výšky jako válec.
+Postavený tedy hranol jest větší než po-
+lovina válce, poněvadž právě, když kolem
+kruhu ABCD opíšeme čtverec, čtverec do
+kruhu ABCD vepsaný jest polovinou opsa-
+ného (pozn. 2. 3.); a na nich postavená
+tělesa jsou rovnoběžnostěnné hranoly) stejné výšky; rovnoběžnostěny
+pak o stejné výšce mají se k sobě jako základny (XI. xxx.) ; pročež
+i hranol postavený na čtverci 4BCD jest polovinou hranolu na čtverci
+
+18) T, j. hranoly, jejichž stěny po dvou jsou rovnoběžné; zde jsou to arci pravé
+rovnoběžnostěny.
+
+=== PAGE 141R ===
+275
+
+kol kruhu ABCD opsaném ; a válec jest menší než hranol postavený
+na čtverci kol kruhu 4BCD opsaném; tedy hranol postavený na čtverci
+ABCD, stejně vysoký jako válec, jest větší než polovina válce'4). Roz-
+polmež oblouky AB, BC, CD. DA v bodech E, F, G, H a vedďme spoj-
+nice AE, EB, BF, FC, CG, GD, DH, HA; tedy též každý z trojúhel-
+níkův AFB, BFC, CGD, DHA jest větší než polovina příslušné úseče
+kruhu ABCD, jak jsme svrchu (XII. 11.) dokazovali. Postavme na A AZB,
+BFC, CGD, DHA hranoly stejné výšky jako válec; tedy též každý
+z postavených hranolů jest větší než polovina příslušného úseku vál-
+cového, ježto právě, když body FE, F, G, H vedeme rovnoběžky k AB,
+BC, CD, DA a doplníme na AB, BC, CD, DA rovnoběžníky a na nich
+postavíme rovnoběžnostěny stejné s válcem výšky, polovinou každého
+z nich jsou hranoly na A A4EB, BFC, CGD, DHA; a úseky válcové
+jsou menší než postavené rovnoběžnostěny; a tak i hranoly na AEB,
+BFC, CGD, DHA jsou větší než poloviny příslušných úseků válco-
+vých. Rozpolujíce tedy zbývající oblouky a vodíce spojnice a na každém
+z trojúhelníků stavějíce hranoly stejně vysoké, jako jest válec, a to
+stále činíce, ostavíme nějaké úseky válcové, jež budou menší než
+rozdíl válce a trojnásobného kužele. Ostavmež, a buďte to ty, které
+jsou na AB, EB, BF, FC, CG, GD, DH, HA"%); zbývající tedy hranol,
+jehož základnou mnohoúhelník. AEBFCGDH a výška táž jako válce,
+jest větší než trojnásobný kužel. Avšak hranol, jehož základnou mnoho-
+úhelník AKBFCGDH a výška táž jako válce, je třikrát větší než jehlan,
+jehož základnou mnohoúhelník AKBFCGDH a temeno totéž jako ku-
+žele (XII. vm. důsl.); pročež i jehlan, jehož základnou mnohoúhelník
+AEBFCGDH a temeno totéž jako kužele, jest větší než kužel, jemuž
+základnou kruh ABCD. Avšak i menší, neboť je v něm obsažen; což
+právě jest nemožné. Tedy válec není větší než trojnásobek kužele.
+Pravím již, že válec není ani menší než trojnásobek kužele.
+Nuže, možno-li, buď válec menší než trojnásobek kužele. Obrá-
+ceně tedy kužel jest větší než třetina válce. Vpíšme tedy do kruhu
+ABCD čtverec ABCD; čtverec 4BCD je tedy větší než polovina kruhu
+ABCD. A na čtverci ABCD postavme jehlan mající totéž temeno jako
+kužel; tož postavený jehlan jest větší než polovina kužele, jelikož
+právě, jak jsme svrchu dokazovali, když se kol kruhu opíše čtverec,
+bude čtverec ABCD polovinou čtverce kol kruhu opsaného; a když
+se na těch čtvercích postaví rovnoběžnostěny stejné výšky jako kužel,
+jež se zovou též hranoly'6), bude postavený na čtverci 4BCD polo-
+vinou postaveného na čtverci opsaném kolem kruhu, neboť se mají
+k sobě jako základny (XI. xxxmI.). Pročež tak tomu i s třetinami,
+tedy též jehlan, jemuž základnou čtverec ABCD, jest polovina jehlanu
+postaveného na čtverci kol kruhu opsaném. I jest jehlan postavený
+na čtverci kol kruhu opsaném větší než kužel, neboť ten jest v onom
+
+14) Vnější hranol, větší patrně než válec, rovná se totiž dvojnásobnému hranolu vnitř-
+nímu, tedy dva vnitřní jsou větší než válec, pročež jeden vnitřní jest větší než polovina válce.
+
+1) Soudím, že m. tě AE, EB — — třeba čísti tů čmt těův AB, EB — —, a dle
+toho jsem i přeložil.
+
+16) Zde zajisté jsou to hranoly, jakož vůbec každý rovnoběžnostěn jest hranol, ale
+ovšem ne každý hranol rovnoběžnostěn.
+
+184
+
+p
+
+=== PAGE 142L ===
+276
+
+obsažen. Pročež jehlan, jemuž základnou čtverec ABCD a temeno totéž
+jako kuželi, jest větší než polovina kužele (pozn. 2. 3.) Rozpolmež
+oblouky AB, BC, CD, DA v bodech F, F, G, H a veďme spojnice
+AE, EB, BF, FC, CG, GD, DH, HA; tedy též každý z trojúhelníkův
+AZB, BFC, CGD, DHA jest větší než polovina příslušné úseče kruhu
+ABCD. A postavme na A AEB, BFC, CGD, DHA jehlany mající totéž
+temeno jako kužel; tedy též každý z postavených jehlanů z téhož dů-
+vodu větší jest než polovina příslušného úseku kuželového. Rozpolu-
+jíce tedy zbývající oblouky a vodíce spojnice a stavějíce na všech troj-
+úhelnících jehlany, mající totéž temeno jako kužel, a to stále činíce
+ostavíme nějaké úseky kuželové, jež budou menší než rozdíl kužele
+a třetiny válce. Ostavmež, a buďte to ty, které jsou na AZ, EB, BF, -
+FC, CG, GD, DH, HA; tedy zbývající jehlan, jemuž základnou mnoho-
+úhelník AEBFCGDH a temeno totéž jako kuželi, jest větší než třetina
+válce. Avšak jehlan, jemuž základnou mnohoúhelník AEBFCGDH a
+temeno totéž jako kuželi, je třetina hranolu, jenž má za základnu
+mnohoúhelník AEBFCGDH a touž výšku jako válec; pročež hranol,
+jemuž základnou mnohoúhelník AEBFCGDH a táž výška jako válci,
+jest větší než válec, jenž má za základnu kruh ABCD. Avšak i menší,
+neboť je v něm obsažen; což právě jest nemožné. Pročež válec není
+menší než trojnásobek kužele; tedy válec je trojnásobek kužele; a tak
+jest kužel třetina válce.
+Tedy každý kužel je třetina válce, — —
+
+XI.
+
+Kužele a válce téže výšky mají sek sobě jako zá-
+kladny"%).
+
+Touž výšku mějte kužele a válce, jimž jsou základnami kruhy
+ABCD, EFGH a osami KZ, MN, a průměry základen AC, EG; pravím,
+že kužel AL: EN=—= ABCD:EFGH.
+
+Neboť, neni-li tomu tak, bude se míti kruh ABCD k EFGH jako
+kužel 4Z buď k nějakému tělesu menšímu než EN nebo k většímu.
+Měj se dříve jako k menšímu 0, a
+budiž EN—0= Y; pročež EN =0++
+Y. Vpišme do kruhu EFGH čtverec
+EFGH; tedy čtverec jest větší než po-
+lovina kruhu (XII. 11. pozn. 2. 3.). Po
+stavme na čtverci EFGH jehlan stejné
+s kuželem výšky; tedy postavený jehlan
+jest větší než polovina kužele, ježto
+právě, když kolem kruhu opíšeme čtve-
+rec a na něm postavíme jehlan stejné
+s kuželem výšky, vepsaný jehlan jest
+polovinou opsaného, neboť se mají
+k sobě jako základny (XII. vr); a
+kužel jest menší než opsaný jehlan. Rozpolmež oblouky FF, FG,
+GH, HE v bodech P, ©, R, S a veďdme spojnice HP, PE, EC, OF,
+
+17) T. j. kužele ke kuželům a válce k válcům.
+
+=== PAGE 142R ===
+277
+
+FR, kG, GS, SH. [Každý tedy z trojúhelníkův HPE, EOF, FRG,
+GSH jest větší než polovina příslušné úseče kruhové. Postavme na
+A HPE, EOF, FRG, GSH jehl any stejné výšky, jako má kužel; každý
+tedy z postavených jehlanů jest větší než polovina příslušného úseku
+kuželového. Rozpolujíce zbývající oblouky a vodíce spojnice a stavějíce
+na všech trojúhelnících jehlany téže výšky, jako má kužel, a to stále
+činíce ostavíme zajisté nějaké úseky kuželové, jež budou menší než tě-
+leso Y. Ostavmež, a buďte to ty, které jsou na HPE, EGF. FRG,
+(GGSH: pročež zbývající jehlan, jemuž základnou mnohoúhelník
+HPEGEFRGS a výška táž jako kuželi, větší jest než těleso O. Vpišme
+též do kruhu ABCD mnohoúhelník DTAUBVCX mnohoúhelníku
+HPEEFRGS podobný a podobně položený a poštavme na něm jehlan
+stejné výšky, jako má kužel AL. Ježto tedy AC*: EG*— DTAUBVCX:
+HPEGFRGS a AC*:EG*—= kruh ABCD:FFGH (XII. 11.); tedy též
+kruh ABCD: EFGH= DTAUBVCX : HPEGEGFRGS. Avšak kruh ABCD:
+ZFGH= AL:0, a DTAUBVCX k HPEGFRGS jako jehlan, jehož
+základnou mnohoúhelník DTAUBVCX a temenem bod Z, k jehlanu,
+jehož základnou HPEGFRGS a temenem bod N. Pročež i AL má se
+k O jako jehlan, jehož základnou DTAUBVCX a temenem Z, k je-
+hlanu, jehož základnou HPEGFRGS a temenem MN; tedy střídavě
+kužel AZ/ k jehlanu v něm obsaženému jako těleso O k jehlanu v ku-
+želi EN. Kužel AZ však jest větší než jehlan v něm obsažený; pročež
+i těleso O jest větší než jehlan v kuželi EN. Avšak i menší; což
+právě jest nemožné. Tedy kruh ABCD nemá se ke kruhu EFGH jako
+kužel 4/ k něiakému tělesu menšímu než jest kužel EN. Podobně
+zajisté dokážeme, že ani se nemá kruh EFGH ke kruhu ABCD jako
+kužel EN k nějakému tělesu menšímu než jest AL.
+
+Pravím již, že ani se nemá kruh ABCD k EFGH jako kužel AL
+k většímu nějakému tělesu než jest EN.
+
+Nuže, možno-li, měj se jako k většímu O; obráceně tedy kruh
+ZFGH: ABCD = 0 : AL. Avšak O má se k AL jako EN k nějakému
+tělesu: menšímu než jest 4L'%; pročež také kruh EFGH k ABCD
+jako ZN k nějakému tělesu menšímu než jest 4L; což právě bylo
+(svrchu) dokázáno nemožným. Tedy nemá se kruh ASCD k EFGH
+jako kužel AZ k většímu nějakému tělesu než jest ZN. Dokázáno pak
+bylo, že ani jako k menšímu; pročež kruh ABCD: EFGH= kužel
+AL: EN.
+
+Avšak jako kužel ke kuželi, tak se má válec k válci ; neboť tyto
+jsou každý třikrát větší než ony (XII. x). Pročež jako kruh ABCD
+ke kruhu EFGH, tak se mají k sobě i válce stejně vysoké, postavené
+na nich.
+
+Tedy kužele a válce téže výšky — —
+
+XII.
+
+Podobné kužele a válce'?) mají se k sobě jako
+krychle z průměrů základen.
+
+18) Bylo totiž připuštěno, že O > EN; tedy čtvrtý člen nutně jest menší než druhý
+(V. XIV.).
+
+=== PAGE 143L ===
+Mějme podobné kužele a válce, jejichž základnami kruhy ABCD,
+KEFGH a průměry základen 8D. FH, osami pak kuželův i válců KL,
+MN; pravím, že kužel, jehož základnou kruh ABCD a temenem bod
+L, má se ke kuželi, jehož základnou EFGH a temenem MN, jako BD%
+k FH*.
+
+Neboť, nemá-li se ABCDL: EFGHN = BD% FH?, bude se míti,
+jako BDš k FHS, tak kužel 4BCDL budto k menšímu nějakému tě-
+lesu, než jest EFGHN, nebo k většímu. Měj se dříve k menšímu 0,
+a vpišme do kruhu EFGH čtverec EFGH; tedy čtverec EFGH jest
+větší než polovina kruhu EFGH (pozn. 2. 3.). A postavme na čtverci
+EFGH jehlan, mající s kuželem totéž temeno; tož jest postavený je-
+hlan větší než polovina kužele (XII. x. v m. části). Rozpolme již
+oblouky EF, FG, GH, HE v bodech P, ©, R, S a veďme spojnice
+EP, PF, FO, EG, GR, RH, HS, SE.
+Tedy též každý z trojúhelníkův EPP,
+FEG, GRH, HSF jest větší než polovina
+příslušné úsečekruhu EFGH.Ipostavme
+na A EPF,F9G,GRH, HSE jehlany téže
+výšky jako kužel; pročež i každý z po-
+stavených jehlanů větší jest než polo-
+vina příslušného úseku kuželového.
+Rozpolujíce tedy zbývající oblouky a
+vodíce spojnice a stavějíce na troj-
+úhelnících jehlany téže výšky jako
+kužel a to stále činíce ostavíme nějaké
+úseky kuželové, jež budou menší než
+rozdíl kužele EFGHN a tělesa O.
+Ostavmež, a buďte to ty, které jsou
+na EP, PF, FO, 09G, GR. RH, HS, SE; pročež zbývající jehlan, jehož
+základnou mnohoúhelník EPF9GRHS a temenem bod MN, větší jest
+než těleso O. Vpišme také do kruhu ABCD mnohoúhelník ATBUCVDX
+podobný mnohoúhelníku FPFOGRHS a podobně položený a postavme
+na mnohoúhelníku ATBUCVDX jehlan, mající totéž temeno jako
+kuže!, a jedním z trojúhelníkův omezujících jehlan, jehož základnou
+ATBUCVDX a temenem bod Z, budiž ZB87, z těch pak trojúhelníků,
+jež omezují jehlan, jehož základnou EPFOGRHS a temenem MN,
+jedním buď NFP, a veďme spojnice X7, MP. A ježto kužel ABCDL «
+EFGHN, tedy BD:FH=osa KL:MN (XI. vým. 24) A BD:FH=
+BK:FM; pročež i BK:FM= KL:MN. Také střídavě BK:KL= FM:
+MN. Také strany při stejných úhlech BKL, FMN jsou úměrné; tedy
+A BEL© FMN (VL. v1.). Ježto dále BA: KT== FM: MP a při stejných
+úhlech BKT, FMP (ježto právě, jakým dílem jest X BKT čtyř pravých
+kolem středu A, týmž dílem jest i X FMP čtyř pravých kolem středu M),
+ježto tedy při stejných úhlech strany isou úměrné, tedy A BKTw FMP.
+Dále, ježto bylo dokázáno, že BK: KL = FM: MN a BK= KT, FM=
+PM, tedy TK:KL— PM: MN. A při stejných úhlech ZKL, PMN
+(neboť jsou pravé) '% strany jsou úměrné; pročež A LKT NMP.
+A ježto pro podobnost trojúhelníkův LKB, NMF LB:BK=NF:FM
+
+=== PAGE 143R ===
+279
+
+a pro podobnost A BKX7, FMP, KB:BT=—= MF:FP, proto stejno-
+řadně ZB: BT—=— Nr:FP. Dále, ježto pro podobnost A ZTK, NPM
+LT:7K=— NP: PM a pro podobnost A TKB, PNF KT:TB= MP:
+PF, tedy stejnořadně Z7: T7TB=— NP:PF. Bylo však dokázáno, že
+i TB:BL = PF:FN. Pročež stejnořadně T7L:LB—= PN:NF. Tedy
+v A Z7B, NPF jsou strany úměrné; pročež A LTB, NPF jsou stejno-
+úhlé, a tím i podobné. Tedy též jehlan, jehož základnou A BKT a
+temenem bod Z, jest podoben jehlanu, jehož základnou A FMP a te-
+menem MN; neboť je omezují roviny podobné a počtem stejné (XI,
+vým. 9.). Podobné však jehlany, mající za základny trojúhelníky, mají
+se k sobě jako krychle ze stejnolehlých stran (XII. vimt.). Pročež
+iehlan BK7L: FMPN= BK*:M%. Podobně zajisté, spojujíce A, X,
+D, V, C, U s K a E, S, H, R, G, © s M a stavíce na trojúhelnících
+jehlany, mající táž temena jako kužele, dokážeme, že i každý ze
+stejnolehlých jehlanů má se ke každému z jehlanů stejnolehlých jako
+krychle ze stejnolehlých stran BK% k FM?, t. je BD% k FM. A jako
+přední člen k zadnímu, tak se má součet předních k součtu zadních
+(V. xi1.). Pročež také, jako se.má jehlan BKTL k FMPYN, tak celý
+jehlan, jehož základnou A7BUCVDX atemenem Z, k celému jehlanu,
+jehož základnou EPFOGRHS a temenem MN; a tak i jehlan, jehož zá-
+kladnou 4TBUCVDX a temenem Z, má se k jehlanu, jehož základnou
+EPFOGRHS a temenem MN, jako BD% k FH% Připustili jsme však, že
+i kužel, jehož základnou kruh ABCD a temenem Z, má se k tělesu
+O jako BD% k FH*?; tedy kužel, jehož základnou kruh ABCD a te-
+menem Z, má se k tělesu O jako jehlan, jehož základnou ATBUCVDX
+a temenem Z, k jehlanu, jehož základnou EPFOGRHS a temenem N;
+pročež střídavě kužel, jehož základnou kruh ABCD a temenem Z,
+k jehlanu v něm obsaženému, jehož základnou ATBUCVDX a te-
+menem Z, jako O k jehlanu, jehož základnou EPFOGRHS a temenem
+AN. Rečený však kužel jest větší než příslušný jehlan, neboť je v něm
+obsažen; proto větší jest i těleso O než jehlan, jehož základnou
+EPFOGRHS a temenem MN. Avšak i menší; což právě jest nemožné.
+Tedy kužel, jehož základnou kruh ABCD a temenem Z, nemá se
+k žádnému tělesu menšímu, než jest kužel, jehož základnou kruh
+FEFGH a temenem MN, tak jako BD% k FH*. Podobně zajisté doká-
+žeme, že nemá se ani kužel EFGHN k žádnému tělesu menšímu,
+než jest kužel ABCDL, tak jako FH? k BD?
+
+Pravím již, že kužel 4BCDZ nemá se ani k žádnému většímu
+tělesu, než jest kužel EFGHN, jako BD% k FM.
+
+Nuže, možno-li, měj se k většímu O. Obráceně tedy O: ABCDL =
+FH*: BD9%. Jako však těleso O ke kuželi A4BCDZ, tak se má kužel
+ZFGHN k nějakému tělesu menšímu než jest kužel ABCDL (pozn.
+18.). Pročež i kužel EFGHN má se k nějakému tělesu menšímu, než
+jest ABCDL, jako FH* k BD?%; což právě se ukázalo nemožným.
+Tedy nemá se kužel ABCDL k žádnému většímu tělesu, než jest
+ZFGHN, tak jako BD3% k FA% Bylo pak dokázáno, že ani k menšímu.
+Pročež ABCDL:EFGHN= BD: FF.
+
+1) Míní se tedy kužele kolmé.
+
+=== PAGE 144L ===
+280
+
+Avšak jako kužel ke kuželi, tak se má válec k válci ; neboť válec
+na téže základně jako kužel a stejně vysoký je třikrát větší než kužel.
+Proto též válec má se k válci jako BD393 k FHS.
+
+Tedy podobné kužele a válce — —
+
+XI.
+
+Když se protne válec rovinou, s rovinami protěj-
+šími rovnoběžnou, bude se míti válec k válci jako osa
+k ose.
+
+Nuže protněme válec 4D rovinou GH, s protějšími rovinami AB,
+CD rovnoběžnou, a rovina GH sbíhej se v bodě K s osou; pravím,
+že válec BG :GD = osa EK : KF.
+
+Nuže prodlužmež osu EF na obě strany do bodův Z, M, a budiž
+EK= EN= NL (jakýkoli počet) a FK=— FO = OM (jakýkoli počet), a
+mysleme si na ose LM válec PX, jehož základnami jsou kruhy Po,
+VX. A proložme body M, O roviny rovnoběžné s AB, CD i se zá-
+kladnami válce PX, a vznikejte tím kruhy RS, TU kolem středů N,
+O. A ježto osy ZN, NE, EK jsou stejné, tedy válce GR, RB, BG mají
+se k sobě jako základny (XII. xr.)'%. Základny však jsou stejné;
+pročež i válce EX, kB, BG jsou si rovny. Ježto tedy osy ZM, NE,
+EK jsou stejné a též válce ER, RB, BG jsou si rovny a počet roven
+počtu, tedy kolikrát větší jest osa KL než ZK, tolikrát i válec OG
+bude větší než GB. Z téže příčiny
+ovšem i kolikrát větší jest osa MK
+než KPZ, tolikrát větší jest i válec
+XG než GD. A jestli KL—= KM,
+bude též GG= GX, pakli osa osy
+větší, větší též válec válce, pakli
+menší, menší. Když jsou tedy čtyři
+veličiny, osy EK, KF a válce BG,
+GD, osa LDK a válec ©G jsou vzaty za stejné násobky osy ZK a
+válce BG, osa pak KM a válec GX za stejné násobky osy KPF a válce
+GD, a dokázáno jest, když osa KL>> KM, že též válec 0G>(GX, a
+když osy stejné, stejné i válce, a když menší, menší?).
+
+Tedy válec BG:GD= osa EK: KF; což právě bylo dokázati.
+
+XIV.
+
+Kužele a válce nastejných zá-
+kladnách mají se k sobě jako výšky").
+
+Nuže buďte válce (kolmé) EB, FD na
+stejných základnách, totiž na kruzích ABP,
+CD; pravím, že EB:FD=GH: KL.
+
+Nuže prodlužmež osu KZ do bodu N
+a budiž LN= GH, a kolem osy ZN mysleme
+si válec CM. Ježto tedy válce EB, CM mají
+touž výšku, mají se k sobě jako základny
+
+20) Rozuměj, že stejným poměrem.
+
+=== PAGE 144R ===
+281
+
+(XII. x1.). Základny však jsou stejné; pročež stejné jsou i válce ZB,
+CM. A ježto válec FM proťat jest rovinou CD, s rovinami protějšími
+rovnoběžnou, válec CM: FD = osa ZN:KL (XII. xmu.). Avšak válec
+CM=— EB a osa LN= GH; tedy válec EB:FD= osaGH:KL. Jako
+však se má válec EB k FD, tak kužel 4BG k CDK (XII. x.). Pročež
+ABG:CDK= GH:KL= EB:FD; což právě bylo dokázati.
+
+XV.
+
+Ve stejných kuželích a válcích základny mají se
+k sobě obráceným poměrem výšek; a ve kterých ku-
+želích a válcích mají se k sobě základny obráceným
+poměrem výšek, ty jsou stejné.
+
+Mějme stejné (obsahem) kužele a válce, jejichž základnami jsou
+kruhy ABCD, FFGH, průměry pak jejich AC, EG a osami KZ, MN),
+jéž jsou také výškami kuželů nebo válců,
+
+a doplňme válce 40, EP; pravím, že ve
+
+válcích 40, EP základny mají se k sobě ní MNP
+obráceným poměrem výšek, a to ABCD:
+EFGH = MN: KZ.
+
+Výška LK je zajisté s výškou MN
+buď stejná nebo nikoli. Budiž dříve stejná.
+Je však i válec 40= EP. A kužele válce
+stejné výšky mají se k sobě jako základny ;
+tedy též základna A5CD = EFGH. A tak
+jsou k sobě také v poměru obráceném,
+ABCD : EFGA = MN: KL.
+
+Avšak již nebuď výška ZK stejná
+s MMN, nýbrž větší buď MN, a od výšky
+MN odřízněme ©N stejnou s AZ a v bodě © protněme válec EP
+rovinou TVS) rovnoběžnou s rovinami kruhovými EFGH, RP, a na
+základně EFGH do výšky N© mysleme si válec ES. A ježto válec
+A0 = EP, tedy AO: KS= EP:ES. Avšak AO: ES— ABCD :EFGH,
+neboť válce 40, ES mají touž výšku (XII. x1.). A EP:ES= MN: ON,
+neboť válec EZ jest proťat rovinou rovnoběžnou s rovinami protějšími
+(XII. xu1.). Pročež ABCD: EFGH = MN: ON. Avšak ON= KL; tedy
+ABCD: EFGH=—= MN: KL. Tedy ve válcích 40, EP základny mají se
+k sobě obráceným poměrem výšek.
+
+Avšak mějte se již základny válců k sobě obráceným poměrem
+výšek, takže ABCD: EFGH — MN: KL; pravím, že válec A0 — EP.
+
+Neboť. vykonáme-li touž úpravu, ježto ABCD: EFGH = MN:KL
+a KL= EN, tedy ABCD: EFGA = MN:NO. Avšak ABCD: EFGH =
+válec 40: ES, neboť mají touž výšku; a výška MN:ON = válec EP:
+ES; pročež AO:ES= EP: ES. Tedy AO= EP (V. 1x). A právě tak
+tomu i s kuželi; což právě bylo dokázati.
+
+XVI.
+Dány-li dva kruhy kolem téhož středu (soustředné),
+
+*) Střed kruhu EFGH označ N, což nedopatřením vypuštěno.
+2") Písmě T u Heiberga v obrazci vynecháno; doplnil jsem.
+
+=== PAGE 145L ===
+282
+
+vpiíš do kruhu většího mnohoúhelník stejnostranný
+isudostranný, aby se nedotýkal kruhu menšího.
+
+Danými dvěma kruhy kolem téhož středu K buďtež ABCD, EFGH;
+má se tedy do většího kruhu ABCD vepsati mnohoúhelník stejno-
+stranný i sudostranný, aby se nedotýkal kruhu EFGH.
+
+Nuže veďme středem K přímku BKD a v bodě G vztyčme ná
+BD kolmici GA a prodlužme ji do C; tedy 4C dotýká se kruhu
+Z/GH (II. xv. důsi.). Rozpolujíce tedy
+oblouk A4B2 i polovinu jeho a to stále
+činíce ostavíme oblouk menší než AD.
+Ostavmež, a budiž to ZD, a z Z spustíme
+na BD kolmici ZM a prodlužme ji do
+N a veďme spojnice ZD, DN; tu jest
+LD= DN (l m). A ježto ZN||4C,
+AC pak dotýká se kruhu EFGH, tedy
+ZN kruhu EFGH se nedotýká; pročež
+mnohem více ZD, DN kruhu FEFGH se
+nedotýkají. Když tedy zapustime do
+kruhu ABCD spojitou řadou přímky
+stejné s LD, vepsán bude do kruhu ABCD mnohoúhelník stejno-
+stranný i sudostranný, tak aby se nedotýkal menšího kruhu ZFGH;
+což právě bylo vykonati.
+
+XVII.
+
+Dány-li dvě koule soustředné, vpiš do větší koule
+mnohostěn, aby se povrchu menší koule nedotýkal*)
+
+Mysleme si dvě koule kolem téhož středu A; má se tedy vepsati
+do větší koule mnohostěn, aby se povrchu menší koule nedotýkal.
+
+Protněme koule středem
+nějakou rovinou; řezy zajisté
+budou kruhy, ježto právě tím,
+že průměr zůstával pevný a po-
+lokruh se otáčel, vznikala koule
+(XI. vým. 14.) ; a tak také, v ja-
+kékoli poloze si pomyslíme po-
+lokruh, rovina jím vedená bude
+činiti kruh. I jest na jevě, že také
+největší, ježto právě průměr ku-
+lový, kterýžto průměr, jak pa-
+trno, náleží i polokruhu ji kruhu,
+jest větší než jakékoli přímky
+do kruhu nebo koule zapu-
+štěné. Mějme tedy ve větší
+kouli kruh BCDE, v menší
+pak kouli kruh FGH, a veďme
+[4 v nich dva průměry na sobě
+
+*) V obr. dole v levo od C m. A budiž označení A.
+
+=== PAGE 145R ===
+283
+
+kolmé BD, CE, a majíce dva kruhy soustředné BCDE, FGH vpišme
+do kruhu většího BCDE mnohoúhelník stejnostranný i sudostranný,
+aby se nedotýkal menšího kruhu FGH, a stranami jeho ve čtverníku
+BE buďte BK, KZ, ZM, ME, a spojnici KA prodlužme do Na vztyčme
+v bodě A na rovině kruhu BCDE kolmici 40, a ta stýkej se s po-
+vrchem kulovým v 0, a přímkami (40), BD, KN proložme roviny;
+budou zajisté z důvodu řečeného činiti mna povrchu koule největší
+kruhy. Čiňtež, a polokruhy jejich na průměrech BD, KAN buďtež BOD,
+KON. A ježto A0 jest na rovině kruhu BCDE kolmo, tedy také
+všechny roviny kolmicí OA proložené jsou kolmo na rovině kruhu
+BCDE; a tak i polokruhy BOD. KON jsou na rovině kruhu BCDE
+kolmo. A ježto polokruhy BED, BOD, KON jsou stejné (mají totiž
+stejné průměry BZ), KN), také čtverníky BF, BO, KO jsou stejné.
+Kolik tedy je stran mnohoúhelníku ve čtverníku BE, tolik i ve čtver-
+níku BO i v AO stejných s BK. KL, LM, ME. Vpišme je, a buďte
+to BP, PO, AR, RO, KS, ST, TU., U0, a veďme spojnice S27, TO,
+UR a z bodů Z), S na rovinu kruhu SCDE spusťíme kolmice; do-
+padnou zajisté na společné průseky rovin BD, KN, ježto právě též
+roviny BED, KON jsou kolmo na rovině kruhu BCDE. Dopadejtež,
+a buďte to PV, SX, a veďme spojnici XV. A ježto v stejných polo-
+kruzích BOD, KON odříznuty stejné tětivy BP, AS a spuštěny kol-
+mice PV, SX, tedy Pi = SX a BV—= KX?%. Také však celá B4=—
+KA; pročež i zbývající PA— XA. Tedy BV: VA= KX: XA; pročež
+XV || KB. A ježto PV i SX jsou na rovině kruhu BCDE kolmo, jest
+PV|| SX. Bylo však dokázáno, že jsou i stejné; tedy XV, SZP jsou
+i stejné i rovnoběžné (I. xxx1i1.). A ježto X /|| SP, avšak XV||KB,
+tedy též SP || KB. A protínají je SP, KS; pročež čtyřúhelník (čtyř-
+stran) KBPS jest v jedné rovině, jelikož právě, když jsou dvě přímky
+rovnoběžné a na obou se vytknou nahodilé body, spojnice těch bodů
+jest v téže rovině jako rovnoběžky (XI. vmi.). Z téže příčiny ovšem
+i čtyřúůhelníky SPOT, TORU jsou každý v jedné rovině; jest pak
+v jedné rovině i A URO. Když si tedy pomyslíme z bodů P, S, ©,
+T, R, U do A vedené spojnice, sestaven bude jakýsi útvar mnoho-
+stěnný mezi oblouky Bo, KO, složený z jehlanů, jejichž základnami
+jsou čtyřúhelníky KBPS, SPOT, TORU a A URO, temenem pak bod
+A. Když pak také na každé z přímek KL, LM. ME jako právě na
+BK upravíme totéž a rovněž na ostatních třech čtvernících, sestaven
+bude jakýsi útvar mnohostěnný, vepsaný do koule, složený z jehlanů,
+jejichž základnami jsou řečené čtyřúhelníky a A URO i útvary stejno-
+lehlé, temenem pak bod A.
+
+Pravím, že fečený mnohostěn se nedotýká povrchu koule menší,
+na níž jest kruh FGH.
+
+Veďme z bodu A na rovinu čtyřúhelníku KBPS kolmici AY, a
+stýkej se s rovinou v bodě Y, a veďme spojnice YB, YK. A ježto
+AY | KBPS, tedy též na všech přímkách s ní se stýkajících a jsoucích
+v rovině čtyřúhelníku jest kolmo. Pročež AY | BY, AY | KY. A ježto
+AB= Ak, též AB*=AK*. A AB*—= AV" VB, neboť SY jest
+
+22) Neboť A BPV KSX (I. xxv.).
+
+=== PAGE 146L ===
+284
+
+pravý; a AK*= AY*4 YK7. Pročež A4V* 4- VB*—= AV) 4 PK)
+Odečtěme společné 4Y*; tedy zbývající BY? — YK?; proto BY=—= YK.
+Podobně zajisté dokážeme, že také spojnice bodu Ys P, S jsou stejné
+s BY, YK. Tedy kruh rýsovaný ze středu Y a rozpětím YB neb YK
+zasáhne i body Z), S, a čtyřúhelník KBPS bude v kruhu. A ježto KB>>
+XVa XV=— SP, tedy KB> SP. Avšak KB—=— KS— BP; pročež i KS>>
+SP, BP>.SP. A ježto čtyřůhelník KBPS jest v kruhu a KB, BP, KS
+jsou stejné, AS však menší a BY jest poloměrem kruhu, tedy KB*>>
+2 BYÝ?M), Veďme z K na BV kolmici KV%). A ježto BD < 2DV a
+BD:DV=BDwxBV:DVXBV; narýsujeme-li z BV čtverec a dopl-
+níme-li na VD rovnoběžník, tedy též DBxBV<2 DVX V8. A ve-
+deme-li spojnici KD, jest DBX BV—= BK*%) a DVX VB=—KV?;
+pročež KB*< 2 KV? Avšak KB*>> 2 BY?, tedy KV*>> BY? A ježto
+BA= KA, tedy BA= KA A BA=BYÝ:LRYVAM a KA— KV)
+VA?; pročež BY*+ VA=— KV?4+- VA) z čehož KV?> BY?; tedy
+zbývající VA*< YA?. Pročež AYV>AV; tedy o mnoho větší jest AY
+než AG. I dosahuje 4Y jedné základny mnohostěnu, 4G pak povrchu
+menší koule; a tak mnohostěn: povrchu menší koule nebude se do-
+týkati.
+
+Dány-li tedy dvě koule soustředné, do větší koule jest vepsán
+mnohostěn, takže se nedotýká povrchu koule menší ; což právě bylo
+vykonati.
+
+Důsledek.
+
+Když pak se vpíše i do jiné koule mnohostěn podobný mnoho-
+stěnu v kouli BCDE, mnohostěn v kouli BCDE má se k mnohostěnu
+v kouli druhé jako krychle z průměru koule BCDE ke krychli z prů-
+měru koule druhé. Neboť rozdělí-li se ta tělesa v jehlany stejného počtu
+a stejnolehlé, budou to jehlany podobné. Podobné jehlany mají se
+k sobě jako krychle stejnolehlých hran (XII vm. důsl.); tedy jehlan,
+jehož základnou čtyřúhelník KBPS a temenem bod A, má se k stejno-
+lehlému jehlanu v kouli druhé jako krychle stejnolehlé hrany ke krychli
+hrany stejnolehlé, t. j. jako krychle poloměru AB té koule, jejímž
+středem jest A, ke krychli poloměru koule druhé. Podobně i každý
+jehlan v kouli, jejímž středem jest 4, ke každému stejnolehlému je-
+hlanu v kouli druhé bude se míti tak, jako A8% ke krychli poloměru
+koule druhé. A jako se má jeden člen přední k jednomu zadnímu,
+tak součet předních k součtu zadních; a tak celý mnohostěn v kouli,
+jejímž středem A, bude se míti k celému mnohostěnu v kouli druhé
+jako AB? ke krychli „poloměru koule druhé, t. j. jako krychle průměru
+BD ke krychli průměru koule druhé; což právě bylo dokázati.
+
+28) KB je totiž delší než strana s čtverce vepsaného; a s*— 21% (zde 2 BY;
+tedy KB* > 2 BY?
+
+2) V orig. K9, avšak dopadne právě do V; dle toho všude dále opraveno.
+
+2% BK*=KV*+4+ BV), KVW=BVxVD; tedy BR=BVx VD+ BV =
+BV(VD 4- BV) — BV x BD.
+
+=== PAGE 146R ===
+285
+
+XVII.
+
+Koule mají se ksobě jako krychle vlastních prů-
+měrů.
+Mysleme si kulemi ABC, DEF, průměry pak jejich BC, EF;
+pravím, že ABC: DEF= BC? : EF9. ;
+Neboť, nemá-li se ABC: DEF=— BC? : EF*, bude se tedy míti koule
+ABC buď k nějaké kouli menší, než jest DEF, nebo k větší tak, jako
+BC? k EF% Měj se dříve k menší GHK, a mysleme si DEPF soustřednou
+s (GHK a vpišme do větší koule DEF mnoho-
+stěn, tak aby se nedotýkal povrchu menší
+koule GHK (XII. xvr1.), a vpišme rovněž do
+koule A6( mnohostěn mnohostěnu v kouli
+DEF podobný; tedy mnohostěn v ABC má
+se k mnohostěnu v DEF jako BC% k EF% (0
+(XII. xvi1. důsl.). Avšak ji koule ABC: GHK=
+BC: EF*; pročež máse koule 4BCku GHK: B
+jako mnohostěn v 4BC k mnohostěnu v JZF;
+střídavě tedy koule 4BC ke svému mnoho-
+stěnu jako koule GAK k mnohostěnu v DJEZF.
+Koule ABC však jest větší než vepsaný
+mnohostěn; pročež i koule GHXK jest větší
+než mnohostěn v DJEF. Avšak i menší, neboť
+jest v něm obsažena. Tedy koule A450 nemá se ke kouli menší, než
+jest DEF. jako BC? k EF% Podobně zajisté dokážeme, že ani koule
+DEF nemá se ke kouli menší, než jest 4BC, jako EF% k BC.
+
+Pravím již, že koule 48C nemá se ani ke kouli větší, než jest
+DEF, jako BC? k EPF%.
+
+Nuže, možno-li, měj se k větší ZMN; obráceně tedy LMN: ABC =
+ZF*: BC% Jako však Z MN k ABC, tak se má koule DZF k nějaké
+menší kouli, než jest ABC, ježto právě L MN >> DEF (viz XII. x1. pozn.
+18.) [jakož bylo svrchu dokázáno). Pročež také se má koule DEF
+k nějaké menší kouli, než jest 4BC, jako EF% k BC?; což právě do-
+kázáno bylo nemožným. Proto koule 4BC nemá se k žádné kouli
+větší, než jest DEF, jako BC? k EF*. Dokázáno však, že ani k menší.
+Tedy ABC:DEF= BC: EF%; což právě bylo dokázati.
+
+B
+
+PFW
+
+Kniha třináctá.
+
+I.
+
+Když se rozdělí přímka poměrem krajníma střed-
+ním, čtverec z větší úsečky, zvětšené o polovici celé,
+rovná se pateronásobnému čtverci z polovice.
+
+=== PAGE 147L ===
+280
+
+Nuže buď přímka AB rozdělena poměrem krajním a středním
+v bodě C a větší úsečkou buď AC a buď AC prodloužena v přímém
+
+L směru o AD a buď ap=sk; pravím, že
+| čtverec z CD = 5 DA?.
+
+MN Nuže sestrojme z AB, DC čtverce AZ,
+M V DF a DF vylinkujme a prodlužme FC do G.
+
+P- A ježto AB je v C rozdělena poměrem kraj-
+6 ním a středním, jest AB'X BC—= AC?". 1 jest
+
+(4 ABX BC—= CB a AC* = FH ; tedy CE — FH.
+
+D A JE Aa ježto BA=2 AD a BA= KA a AD=
+
+AH, tedy též KA—?2 AH. Avšak KA: AH =
+CK: OCH, tedy Ck = 2CH. Jest pak i LH+
+HC=2HC (I. xenr.). Pročež KC=LH+
+x G jp HC. Dokázáno pak bylo, že také CE=— HF;
+
+tedy celý čtverec AK=— MNO. A ježto BA =
+
+2 AD, jest BA*=4AD% t.j. AE=4DH.
+Avšak A4E=— MNO; tedy též soudélník WNO=4DH. Tedy celý DF=
+5 DH (n. AP). 1 jest DF— DC*, AP pak—= DA?*. Tedy CD*—=5 DA*.
+
+Když se tedy rozdělí přímka — —
+
+I.
+
+Když je čtverec přímky pateronásobkem čtverce
+
+z úsečky její, rozdělí-li se řečená úsečka zdvojnáso-
+
+benajsouc poměrem krajním astředním, větší úsečka
+(nová) je zbývající částí přímky počáteční.
+
+Nuže buď A4B*—=5A0* a CD=?2 AC;
+
+L., F pravím, že větší úsečkou přímky CD, když
+No se rozděluje poměrem krajním a středním,
+
+„TX jest BO.
+M a ) Nuže narýsujeme z AB i z CD čtve-
+pa rec AF, CG a vylinkujeme AF a veďdme
+
+o B p BE. A ježto B4*= 5 AC?, jest AF= 5 AH.
+
+A T Tedy soudélník MNO — 4 AH. A ježto DC —
+
+i 2CA, tedy DC*=4C4', t. j. CG=4 AH.
+
+Dokázáno pak bylo, že též soudélník MNO=
+
+4 AH, tedy soudélník WMNO=— CG. A ježto
+
+DC=2CA a DC—CK, AC= CH, tedy též
+
+F jg KB—=2 BH (Vl) Avšak též LH 4+ HB =
+
+K 2 BH (l. xL11t.), tedy KB == LH +4- HB. Bylo
+
+pak dokázáno, že též celý soudélník MNO
+
+je roven celému CG, tedy též zbývající HF— BG. I jest BG=(CDx
+
+DB, neboť CD—= DG; a HF==CB?; tedy CDX DB = 0CB*". Pročež
+
+DC:CB=CB:DB. Avšak DB> CB; tedy také CB>> BD (V. xrv.).
+
+Tedy větší úsečkou přímky CD, když se dělí poměrem krajním a
+středním, jest BC. |
+
+=== PAGE 147R ===
+287
+
+Výtěžek.")
+
+Je pak 2.40 BC, takto třeba dokázati.
+
+Nuže, není-li tomu tak, budiž, možno-li, BC— 2 AC. Tedy BC —
+„ 4C4?. Podmínkou však jest, že BA*= 5CA?; tedy BA*— BC* + CA*?,
+což právě nemóžno (II. 1v.). Tedy není CB—=240C. Podobně ovšem
+dokážeme, že ani menší než CB není dvakrát větší než CA; neboť to
+je mnohem nemožnější.
+
+Tedy 2 4C >> BC; což právě bylo dokázati.
+
+III.
+
+Když serozdělí přímka poměrem krajním a středním,
+čtverec menší úsečky zvětšené o polovici úsečky
+větší rovná se pateronásobnému čtverci z polovice
+úsečky větší.
+
+Nuže rozdělme nějakou přímku AB v bodě C poměrem krajním
+a středním a větší úsečkou buď ACa buď AC v Drozpůlena; pravím
+že BD*= 5 DC".
+
+Nuže narýsujme z AB čtverec AF a
+dvojitě vylinkujeme. Ježto 4C= 2 DC, tedy 4 pc
+AC*—= 4DC!, t.j. RS=4FG. A ježto ABX |
+BO=AC* a ABX BC= CE. tedy CE= RS. 1
+Avšak RS—4FG, tedy též CE=—=4 FG. Ježto coĎ XP |
+dále A4D— DC, též HK=— KF. Pročež také 7? 3M
+GF= HL. Tedy GK= KL, t. j. MN= NE, op
+pročež také MF= FE. Avšak MF=CG, tedy 77) —
+též CG=— FE. Společným přičtěme CN; tedy jí |
+soudélník OPAE— CE. Avšak dokázáno, že faj
+CE=4 GF; tedy též soudélník OPJ—=4FG 1
+Pročež OP) 4+ FG= 5 FG. Avšak OPO + FG =
+DN. I jest DN = DB? a FG = DC?; tedy DB*— 5 DC*; což právě
+bylo dokázati.
+
+IV.
+
+Když se přímka rozdělí poměrem krajním a střed-
+ním, součet čtverců z celé a z úsečky menší je třikrát
+větší nežli čtverec úsečky větší.
+
+Mějme přímku AB a rozdělme ji poměrem krajním a středním
+v C a větší úsečkou buď AC; pravím, že 4B*4- BC*— 3 CA?
+
+Nuže narýsujme z AB čtverec ADEB a útvar vylinkujme.
+
+1) Pochybného původu.
+
+=== PAGE 148L ===
+288
+
+Ježto tedy AB jest rozdělena v C
+poměrem krajním a středním a větší
+úsečkou jest AC, tedy AB>x BC—= AC?.
+l jest AB 'X BC—= AK, AC*— HG, tedy
+AK= HG. A ježto 4F— FE (I. xLImr.),
+společným přičtěme CK; tedy celý AK
+rovná se celému CE; tedy AK + CE=
+2AK. Avšak AK4CE=LMN+CK,
+tedy LMN+4- CK = 2 AK. Avšak bylo za-
+jisté dokázáno, že též AK=— HG, tedy
+LMN+ CK+ HG= 3HG.1jest soudélník
+
+Dp a E  LMNYCK4HG= AE CK, což právě
+jsou čtverce z AB a BC, GH pak čtverec
+z AC. Tedy AB*4 BC*— 3 AC*?; což právě bylo dokázati.
+
+H|
+
+V.
+
+Když se přímka rozdělí poměrem krajním a střed-
+ním a připojí se k ní rovná úsečce větší, celá přímka
+rozdělena jest poměrem krajním a středním, a větší
+úsečkou jest přímka počáteční.
+
+Nuže buď přímka AB rozdělena po-
+
+D A c B měrem krajním a středním v bodě C a
+
+větší úsečkou buď AC a buď 4D—=— AC;
+
+pravím, že přímka DB jest v A rozdě-
+
+lena poměrem krajním a středním a větší
+K úsečkou že je přímka počáteční AB.
+
+Nuže narýsujme z AB čtverec AF
+a útvar vylinkujme. A ježto A4B je v C
+m rozdělena poměrem krajním a středním,
+
+tedy jest AB X BC= AC?. I jest ABX
+BC = CE, AC*—= CH; tedy Ck= CH. Avšak CE= HE a CH = DH,
+tedy též DH== EH. Pročež celé DK= AE. 1 jest DK= BD >x DA,
+neboť AD — DL; AE pak= AB*?; tedy 5D'X DA— AB". Pročež DB:
+BA=—= BA: AD. Avšak DB > BA, tedy též BA>> AD.
+
+Tedy DB jest v A rozdělena poměrem krajním a středním a větší
+úsečkou jest 48; což právě bylo dokázati?).
+
+VI.
+
+Když se přímka změrná rozdělí poměrem krajním
+a středním, každá z úseček je nezměrná, nazývaná
+úsečnicí.
+
+Přímkou změrnou buď AB a buď rozdělena v C poměrem krajním
+a středním, a větší úsečkou buď AC; pravím, že AC i CB jest ne-
+změrná, nazývaná úsečnicí.
+
+M M BA M v
+Nuže prodlužme B4 a buď AD=——. Ježto tedy přímka AB
+
+?) Buď a= bc, a též a:b=b:c; b:a==(a—b):b, z toho (bD»-ba):ama:b.
+
+=== PAGE 148R ===
+289
+
+rozdělena je v C poměrem krajním a středním a k úsečce větší AC
+
+z tedy CD*— 5 DA? (XIII. 1.). Tedy CD? má
+se k DA? jako číslo k číslu ; jest tedy CD? s DA* souměřitelné. DA%
+však je změrné, neboť D4 je změrná, jsouc polovicí změrné přímky
+AB, tedy též CD? je změrné; pročež i CD je změrná (X. vI. a vým.
+83. 4.). A ježto CD? nemá se k D4? jako
+číslo čtvereční k číslu čtverečnímu, tedy p A C B
+(CD je s DA dle délky nesouměřitelná nO 7
+(X. 1x.); pročež CD, DA jsou změrné,
+jen dle dvojmoci souměřitelné. Tedy AC jest úsečnice (X. Lxx111.).
+Dále, ježto 48 je rozdělena poměrem krajním a středním a větší
+úsečkou jest AC, tedy AB'X BC== A4C?*. Tedy čtverec úsečnice AC
+přistavený ke změrné AB šířkou činí BC. Čtverec úsečnice však, ke
+změrné přistavený, šířkou činí úsečnici první (X. xcým.). Tedy CB
+jest úsečnice první. Bylo pak dokázáno, že též CA jest úsečnice.
+Když se tedy přímka změrná rozdělí — — —
+
+VII
+
+Když jsou v stejnostranném pětiúhelníku třiúhly
+buď pořadem buďmimo pořad sobě rovny, pětiúhelník
+bude stejnoúhlý.
+
+Nuže buďte v pětiúhelníku stejnostranném ABCDE nejprve po-
+řadem tři úhly A, B, C sobě rovny; pravím, že pětiúhelník ABCDE
+je stejnoúhlý.
+
+Nuže veďme spojnice AD, BE, FD. A ježto CB— BA= AE a
+A CBA= BAE, tedy základna AC= BE a MA ABC=—= ABE i ostatní
+úhly rovny budou úhlům ostatním, proti
+nimž leží stejné strany, X BCA— BEA,
+AABE= CAB, pročež i strana AF=
+BF. Bylo pak dokázáno, že též celá AC =
+BE; tedy též zbývající FC = FE. Jest pak
+i CD= DE; tedy FC, CD jsou stejné
+s FE, ED a základnou jejich společnou
+FD; tedy A FCD= FED. Bylo pak do-
+kázáno, že též X BCA— AEB, pročež
+i celý A4 BCD = AED. Avšak jest pod-
+mínkou, že ABCD =A= B; tedy též
+X AFD= A= B. Podobně ovšem doká-
+žeme, že též A CDE= A i Bi C; tedy
+pětiúhelník ABCDE jest stejnoúhlý.
+
+Avšak již nebuďtež úhly po řadě stejné, nýbrž stejné buďte při
+bodech A, C,D; pravím, že i takto pětiúhelník ABCDHE je stejnoúhlý.
+
+Nuže veďme spojnici BD. A ježto strany BA, AE= BC, CD a
+svírají stejné úhly, tedy základna BE=— BD a A ABE=— BCD, i ostatní
+úhly rovny budou ostatním úhlům, proti nimž leží stejné strany; tedy
+A ABB= CDB. Jest pak i AXBED= BDE, ježto i strana BE== BD.
+Pročež i celý AX 4EFD= CDE. Avšak jest podmínkou, že Ž+CDE=
+A, C; tedy též 4 AED= A, C. Z téže příčiny ovšem i X A4BC—=— A,
+
+19
+
+připojena AD, jsouc
+
+=== PAGE 149L ===
+290
+
+C, D. Tedy pětiúhelník ABCDE je stejnoúhlý; což právě bylo do-
+kázati. :
+
+VII.
+
+Když jsou v.pětiúhelníku stejnostranném astejno-
+úhlém proti dvěma sousedním úhlům úhlopříčky, pro-
+tínají se navzájem poměrem krajním a středním, a
+větší jejich úsečky rovnají se stranám pětiúhelníku.
+
+Nuže buďte v pětiúhelníku stejnostranném a stejnoúhlém ABCDE
+po: řadě proti dvěma úhlům A, B úhlopříčky AC, BE navzájem se
+
+; protínající v bodě H; pravím, že jedna
+
+A "i druhá rozdělena je v bodě H pomě-
+
+rem krajním a středním a větší jejich
+úsečky že se rovnají stranám pětiúhel-
+níku. : Kam
+
+Nuže opišme kolem pětiúhelníku
+ABCDE kruh ASCDE. A ježto dvě
+strany EA, AB rovnají se dvěma stra-
+nám AB, BC a svírají stejné úhly, tedy
+základna BE= AC a AABE= ABC
+i ostatní úhly budou jednotlivě rovny
+N ostatním úhlům, proti nimž leží stejné
+
+-DD strany. Tedy AXB4G = ABZ; pročež
+A AHE= 2 BAH. Jest paki JZEAC=
+
+2 BAC, ježto zajisté i oblouk EDC=2CB; tedy AZHAE= AHE,;
+pročež i přímka HE= EA, t. AB. A ježto BA— AE, též Z ABE=
+AEB. Avšak dokázáno, že A ABE— BAH; tedy též A BEA=— BAH.
+A společným úhlem obou trojúhelníkův ABE, ABH jest AZABE,;
+tedy zbývající X BSA4AE=— AHB; pročež AX ABE je s ABH stejnoúhlý:
+tedy EB:BA=— AB:BH. Avšak BA= EH, tedy BĚ:EH= EH:HDB:
+BE však > £H, tedy též EH> HS. BZ tedy je rozdělena v H po-
+měrem krajním a středním, a větší úsečka HF rovná se straně pěti-
+úhelníku. Podobně ovšem dokážeme, že též AC je v H rozdělena po-
+měrem krajním a středním a že větší úsečka její CH rovná se straně
+pětiúhelníku, což právě bylo dokázati. :
+
+IX.
+
+Když se sečtou strana šestiúhelníku a strana de-
+setiúhelníku, do téhož kruhu vepsaných, celá přímka
+jest rozdělena poměrem krajním a středním a její
+úsečkou větší je strana šestiúhelníku.
+
+Mějme kruh ABC a útvarů do kruhu ABC vepsaných, ato de-
+setiúhelníku buď stranou BC, šestiúhelníku pak CD), a čiňte přímku;
+pravím, že celá přímka BD je rozdělena poměrem krajním a středním
+a větší úsečkou její že je CD- -
+
+Nuže vezměme' za střed kruhu bod ' E a veďme spojnice EB,
+EC, ED a prodlužme BF do-A. Ježto stranou desetiúhelníku stejno-
+
+=== PAGE 149R ===
+291
+
+stranného jest BC, tedy: oblouk ACB „je pětkrát: větší než oblouk
+BC, vročež obl. 4C=4ob: CB. A jako se 0,
+má obl. 4Ck obl. CB, tak A ABEC k AX CEB;
+tedy XAFBC=4CEB. A ježto A FBC =
+ECB, tedy AXAEC=2 ECB. A ježto EC—
+CD, neboť jedna i druhá z nich rovná se
+straně šestiúhelníku do krůhu -4BC vepsa-
+ného; též A CED= CDE. Tedy A ECB =
+2 EDC. Avšak dokázáno, že AZ AEC =
+2ECB, tedy JZ AEC =4 EDC. Dokázáno pak,
+že též A AFC=4BEC; pročež A EDC=
+BĚC. Oběma - však trojúhelníkům, BEC
+i BED, společný jest AX EBD; pročež i zbý- :
+vající X BED= ECB; tedy: A'EBD je D
+
+s A EBC stejnoúhlý. Proto DB:BE=— EB:
+
+BC. Avšak EB= CD. Pročež BD:DC=DC:CB. Avšak BD> DC:
+tedy též DC>> CB. Tedy přímka BD jest rozdělena poměrem krajním
+a středním, a větší úsečkou její jest DC; což právě bylo dokážati.
+
+X.
+
+Když se do kruhu vpíše pětiúhělník stejnostranný,
+
+čtverec strany toho pětiúhelníku rovná.se čtvercům
+strany šestiúhelníku a desetiúhelníku, vepsaných do
+téhož kruhu. :
+. Kruhem budiž 4BCDE, a vpišme do kruhu ABCDE stejnostranný
+pětiúhelník A4BCDE; pravím, že čtverec strany pětiúhelníku ABCD
+rovná se čtvercům strany šestiúhelníku a desetiúhelníku, vepsaných
+do kruhu ABCDZ. .
+
+Nuže vezměme za střed kruhu bod F a prodlužme spojnici AW
+do bodu (G a veďme spojnici FB a z F
+veďme na A8 kolmici FH a prodlužme
+ji. do 'K a veďme spojnice AK, KB a
+opět veďme z bodu F'.na AK kolmici FL
+a prodlužme ji do M i.spojme Ks N.
+A ježto obl. 4BCG = AEDG, z čehož
+ABC—= AED, tedy zbývající obl. CG —
+GD. CD však náleží pětiúhelníku ; pročež
+CG desetiúhelníku. A ježto FA— FB a
+FH jest kolmice, tedy též X AFK = KFB.
+A tak i obl. 4K= KB; protož obl. AB=
+2 BK; tedy přímka AK je strana deseti-
+úhelníku. Z téže příčiny ovšem. též obl.
+AK=— 2KM. A ježto obl. AB=2 BK a
+obl. CD AB, tedy též obl. CD—2 BK. :
+Jest pák i obl. CD=2CG; pročež i obl. CG — BK. Avšak obl. BK ==
+2 KM, ježto i K49); tedy CE —2 KM. Avšak zajisté i obl. CB==2 Bť;,
+
+*) Rozuměj : obl. KA= 2 KM.
+19*
+
+sv ooo ekk doo O ři zk n oné Te.
+
+=== PAGE 150L ===
+to
+©
+to
+
+neboť obl. CB == obl. BA. Proto též celý obl. GB= 2 BM; ataki YGFB=
+2 BFM (Vl. xxxm.). Také však XGFB=2FAB, neboť X FAB=
+ABF. Tedy též A BFN= FAB9). Avšak AX ABF je společný oběma
+A ABF a BFN, tedy zbývající X AFB= BNF; pročež A ABF je s BFN
+stejnoúhlý. Tedy strana AB: BF = BF:BN; pročež AB 'X BN== BF.
+Dále, ježto 4L — LK, společnou však jest kolmice ZN, tedy základna
+KN= AN, pročež i ALKN= LAN. Avšak ALAN == KBN; tedy též
+A LKN= KBN. A A je společný trojúhelníkům AKB, AKN. Zbý-
+vající tedy X AKB= KNA ; pročež trojúhelník KBA je s KNA stejno-
+úhlý, Tedy strana BA:AK= AK: AN. Proto BAX A4N= AK). Bylo
+však dokázáno, že též AB x BN = BF*; tedy AB'X BN+4+ BAx AN =
+BA*= BF*4+ AK? (II. 11.). I jest 54 strana pětiúhelníku, BF šestiúhel-
+níku, AK desetiúhelníku.
+Tedy čtverec strany pětiúhelníku — —
+
+XI.
+
+Když se do kruhu, jehož průměr je změrný, vpíše
+stejnostranný pětiúhelník, strana toho pětiúhelníku
+jest nezměrná, řečená menší.
+
+Nuže do kruhu ABCDE, jehož průměr je změrný, vpišme stejno-
+stranný pětiúhelník ABCDE; pravím, že strana toho pětiúhelníku jest
+nezměrná, řečená menší. :
+
+Nuže vezměme za střed kruhu bod Fa veďme spojnice AF, FB
+a prodlužme je do bodů G, H*) a spojme A s C, a budiž FXK=— + AF.
+A/' pak je změrná, pročež změrná jest i FK. Jest pak i SF změrná,
+pročež celá BK je změrná. A ježto obl. ACG —= ADG, z čehož ABC=
+AZD, tedy zbývající CG = GD A když spojíme A s D, shledáváme,
+že úhly při L jsou pravé a CD—2CL. Z téže příčiny ovšem i úhly
+při M jsou pravé a AC—=2CM. Ježto
+tedy JZ ALC—= AMF a ALAC je spo-
+lečný trojúhelníkům AMF, ACL. proto
+zbývající A ACL = MFA; tedy A ACL
+je s AMF stejnoúhlý ; pročež LC:CA =
+MF: FA; a vezmou-li se přední členy
+dvojnásobně, 21C:CA= 2 MF:FA.
+Avšak 2MF:FA= MF:4+FA; pročež
+také 21C:CA= MF:4FA. A vezme-
+me-li zadních členů poloviny, tedy 2 LC:
+
++CA= CM a + FA—= FK; pročež DC:
+CM=—= MF:FK. Také součetně (DC++
+CM): CM—= MK:FK; tedy též (DC++
+CMyY:CM*— MK?: KF*. A ježto větší úsečka úhlopříčky při soused-
+ních stranách pětiúhelníku, jako jest AC, jest-li rozdělena poměrem
+krajním a středním, je stejná se stranou pětiúhelníku, t. j. s DC (XIII.
+
+4) Neboť < BFN je týž jako BFM.
+*) Styčný bod H tětiv AH, BH má býti až na obvodě kruhu.
+
+1CA= MF:1FA. 1 jest 21C=DC, |
+
+=== PAGE 150R ===
+293
+
+vim.) a čtverec větší úsečky, zvětšené o polovinu celé, rovná se pa-
+teronásobnému čtverci z poloviny (XIII. 1.) a polovinou celé AC jest
+CM, tedy (DC 4+- CM)*— 5 CM*. Avšak dokázáno bylo, že (DC++ CM)?:
+CM*— MK*: KF*; proto MK?=—=5 KF*. A KF* je změrné, neboť prů-
+měr je změrný; tedy změrné jest i MK?; pročež MX je změrná. A ježto
+BF—=4FK, tedy BK—=5K«KF; pročež BK3=25KF?*. Avšak MK*—=
+5 KF*; tedy BK*— 5 KM?; proto nemá se BA? ke KM? jako čtvercové
+číslo k číslu čtvercovému; tédy BK« není s KM dle délky souměři-
+telná. A každá z nich je změrná. Pročež BK, KM jsou žměřné, jen
+ve dvojmoči souměřitelné. Když pak se od změrné odečte žmětná, jen
+ve dvojmoci s celou souměřitelná, zbývající jest nezměrná, t. úseč-
+nice; tedy MB jest úsečnice a příslušnou k ní MK. Pravím již, že
+táké čtvrtá. Nuže, oč BK?%>> AM?, tomu rovnej se M?; pročež BK?:—
+KM*4- N?. A ježto AF je s FB souměřitelná, také součetně KB jest
+souměřitelná s FB. Avšak BF jest souměřitelná s BH; tedy též BK
+jest souměřitelná s BH. A ježto BK*—=5 KM*, tedy BK?: KM*— 5:1.
+Pročež zvratně (V. vým. 16.) BK?%:N*= 5:4, nikoli jako čtvercové
+číslo k číslu čtvercovému; tedy BK je s N nesouměřitelná (X. 1x.).
+Pročež BA?*>> KM* o čtverec přímky s B« nesouměřitelné, Ježto tedy
+celá BK jest vé dvojmoci větší než příslušná AM o čtverec přímky
+s BK nesouměřitelné a celá SK jest souměřitelná s daánoti změřnou
+BH, tedy jest MB úsečnice čtvrtá (X. vým. třetích č. 4.), Pravoúhelník
+pak objímaný změrnou a úsečnicí čtvrtou jest nezměrný, a přímka ve
+dvojmoci jemu rovná jest nezměrná, i slove menší (X. xcrv.). Avšak
+HB>< BM= AB*, ježto vedením spojnice 4/5) stává se A 48H stejno-
+úhlým s A ABM a HB: BA—=— AB:BM.
+
+"Tedy v pětiúhelníku strana AB jest ňezměřná, řečená menší;
+což právě bylo dokázati.
+
+XII.
+
+Když se vpíšedokruhutrojúhfhelníkstejnostranný,
+čtverec strany tohoto trojúhelníku je třikrát větší
+nežli čtverec kruhovéhopoloměru.
+
+Kruhem budiž ABC, a do něho vpišmě A
+stejnostranný A ABC; pravím, že čtverec
+jedné strany trojúhelníku ABC je třikrát
+větší nežli čtverec poloměru kruhu AZC.
+
+Nuže za střed kruhu ABC vezměme
+D a spojnici 4D prodlužme do Ha spojme
+B s E. A ježto A A4BC je stejnostranný,
+tedy obl. BEC je třetina obvodu kruhtí
+ABC. Pročež obl. BF jest šestina kružnice ; R c
+náleží tedy přímka BE šestiúhélníku, pročež
+je stejná s poloměrem DE. A ježto AE=
+2 DE, jest AE*— 4 DE*, t. j. 4 BE? Avšak Wo]
+
+AB*—= A654 BE; tedy AB?4- BE*—4 BE?.
+Pročež odečtením AB?— 3 BF. Avšak BE= DE; a tak AB*— 3 DPF?.
+
+*) V obr. jsem přidal.
+
+K.
+bj
+
+4
+ž
+É
+Í
+
+=== PAGE 151L ===
+2094
+
+Tedy čtverec strany toho trojúhelníku rovná se trojnásobnému
+čtverci (kruhového) poloměru; což právě bylo dokázati.
+
+XU.
+
+Sestrojjehlanaopišdanoukulíadokaž, že čtverec
+kulového. průměru jest půldruhakrát větší nežli
+čtverec jehlanové strany (hrany).
+
+Průměrem dané koule budiž AB a buď rozdělen v bodě C tak,
+aby bylo 4C= 2CB; a narýsujme na AB polokruh ADB a zřiďdme
+v bodě C na AB kolmici CD a veďme spojnici DA; mějme též kruh
+EFG poloměru stejného s DC a v pišme do kruhu £FG stejnostranný
+A EFG a za střed kruhu vezměme H a veďdme spojnice WH, HF,
+HG; i vztyčme v bodě H na rovině kruhu EFG kolmici HK a od-
+řízněme od HK úsečku /K stejnou s '4C a veďme spojnice KHE, KF,
+KG 9). A ježto HX jest na rovině kruhu
+EFG kolmo, tedy faké:se všemi přím-
+kami s ní :se stýkajícími a jsoucími
+Ťv rovině kruhu £FG bude činiti úhly
+pravé.: Stýkají však se s ní HZ, HF,
+HG; pročež HK jest na HE, HF,
+HG kolmo. A ježto HK = AC a HE =
+CD a svírají pravé úhly, tedy základna
+KE=— DA. Z téže příčiny ovšem ji KF=—
+DA i KG= DA; tedy KE==KF=
+KG. A ježto 4C—2CB, tedy AB =
+3 KC. Avšak A4B:BC— AD*:DC", jakož ihned potom bude dokázáno
+(výt.). Pročež AD*— 3 DC? Jest pak i FPE*—= 3 E/i* (XIII. xm.) a
+DC= EH;, tedy DA= EF. Avšak bylo dokázáno. že DA= KE=
+KF= KC; pročež EF, FG, GE jsou stejné s KE, KF, KG. Tedy čtyři
+trojúhelníky EFG, KEF, KFG, KEG jsou stejnostranné. Pročež jehlan
+sestaven je ze čtyř stejnostranných trojúhelníkův a základnou jeho
+jest A EFG a témenem bod X.
+
+Má se ovšem též opsati danou kulí a dokázati, že čtverec kulo-
+vého průměru jest půldruhakrát větší nežli. čtverec strany jehlanové.
+
+Nuže prodlužme přímku K//7 přímým směrem, aby vznikla HAL,
+a budiž HL = CB. A ježto AC:CD=CD:CB a AC= KH, CD=
+HE a CB= HL. tedy KH:HE= EH:HL; pročež KH'X HL—=— EH".
+A A KHE i EHL jsou pravé; tedy polokruh rýsovaný na KL půjde
+i bodem Z [ježto právě spojením E s L tvoří se pravý X ZEK tím,
+že vzniká A ELK s A ELH, EHK stejnoúhlý ")]. Když pak se kolem
+pevné osy KZ polokruh otočí, až se opět vrátí do téhož postavení,
+odkud se počal otáčeti, bude procházeti i body F, G; a spojnicémi
+FL, LG podobně také vznikají při F; G úhly pravé; i bude jehlan
+danou kulí opsán. Neboť průměr kulový KZ je stejný s průměrem
+AB koule dané, ježto právě za pravdu vzato, že KH= AC a CB = HL.
+
+6) Tuto část vyobr. učinil jsem trochu zřetelnější.
+7) Slova v závorkách nejspíše cizí.
+
+=== PAGE 151R ===
+295
+
+Pravím, již, že čtverec kulového průměru jest půldruhakrát větší
+nežli čtverec strany jehlanové. 2-
+
+Neboť, ježto 4C—2 CB, tedy AB8—3 BC; pročež zvratně B4 =
+3 AC. A BA: AC = BA*: AD? [ježto právě, spojíme-li D s B, BA :AD =
+DA: AC pro podobnost A DAB a DAC a proto, že první veličina má
+se ke třetí jako čtverec z první ke čtverci z druhé (V. vým. 9. pozn.
+4) 7). Tedy též AB*— 3 AD*9) A BA jest průměr dané koule, AD
+pak rovná se straně toho jehlanu.
+
+Tedy čtverec průměru kulového jest půldruhakrát větší nežli
+čtverec strany jehlanové ; což právě bylo dokázati.
+
+Výtěžek.
+
+Má se dokázati, že AB:BC= AD*:
+DC?. Mějme nárys polokruhu a veďme spoj-
+nici DB a sestrojme z AC čtverec EC a do-
+plňme rovnoběžník FS. Ježto tedy proto, ř
+že A DAB je stejnoúhlý s DAC, BA:AD= 4 : lež B
+DA: AC, tedy BA >< AČ = AD*. A poněvadž:
+AB:BC=— EB:BFa EB= BA>< AC, neboť
+EA= AC, a BF — AC X CB, tedy AB:BC=
+BAX AC:AC X CB. I jest BAX AC =
+AD) a ACX CB=— DC*?, neboť kolmice
+DC je střední úměrnou úseček základny F F
+AC, CB, jelikož A ADB jest pravý. Pročež
+AB:BC=— AD*: DC?; což právě bylo dokázati.
+
+XIV.
+
+Sestroj osmistěn a opiš kulí, jako již dříve, a
+
+dokaž, že čtverec kulového průměru je dvakrát větší
+nežli čtverec strany osmistěnové.
+
+Za průměr dané koule mějmež AB a rozpolme jej v C a narý-
+sujme na AB polokruh ADB a vztyčme
+v U na AB kolmici CD a veďme spoj-
+nici DB i mějme čtyřúhelník EFGH. aby
+každá strana jeho byla stejná s DB, a
+veďme spojnice HF, EG a postavme
+v bodě K na rovině čtverce EFG kol-
+mici KZ a prodlužme ji na druhou stranu
+roviny, aby vznikla KM, a od každé
+z přímek KZ, KM odřízněme úsečky
+KL, KM rovné některé z přímek EK,
+FK, GK. HK a veďme spojnice LE, ŽF,
+LG, LH, ME, MF, MG, MH. A ježto KE= KH a AEKH=R
+
+8) Neboť BA:AC—=3:2— BA*: AD?, z toho 2 BA*= 3 AD), BA'=i AD?
+9 Neboť A ABD co ACD.

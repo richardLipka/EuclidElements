@@ -2,6 +2,8 @@
 sources/*.pdf
 tessdata/
 ocr_work/pages/
+ocr_work/pages_*/
+ocr_work/probe/
 ocr_work/raw_ocr_*.json
 __pycache__/
 *.pyc

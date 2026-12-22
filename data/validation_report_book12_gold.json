@@ -1,0 +1,189 @@
+{
+  "file": "data/book12_aligned.json",
+  "propositions_checked": 18,
+  "errors": [],
+  "warnings": [
+    "[XII.1#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.1#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.1#step7(proof)] cs_mod je podezřele dlouhé oproti cs (192/71 znaků, poměr 2.70).",
+    "[XII.1#step9(proof)] cs_mod je podezřele dlouhé oproti cs (356/148 znaků, poměr 2.41).",
+    "[XII.1#step10(conclusion)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2] GRC↔CS_MOD nesoulad písmen: řečtina+EN používají body ['O', 'P', 'Q', 'R'], které chybí v cs_mod.",
+    "[XII.2#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step2(specification)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step3(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step9(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step11(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step12(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step13(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step14(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step15(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step16(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step17(conclusion)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step18(specification)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step19(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step20(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.2#step21(conclusion)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.6#step6(proof)] cs_mod je podezřele dlouhé oproti cs (211/78 znaků, poměr 2.71).",
+    "[XII.6#step9(proof)] cs_mod je podezřele dlouhé oproti cs (194/82 znaků, poměr 2.37).",
+    "[XII.7#step11(conclusion)] cs_mod je podezřele dlouhé oproti cs (345/122 znaků, poměr 2.83).",
+    "[XII.9#step13(proof)] cs_mod je podezřele dlouhé oproti cs (162/62 znaků, poměr 2.61).",
+    "[XII.10#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step4(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step5(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step6(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step7(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step12(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step15(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step16(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step18(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.10#step20(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step2(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step3(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step4(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step6(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step7(proof)] Servítův cs důkaz je podezřele krátký oproti EN (144/328 znaků, poměr 0.44) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XII.11#step7(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step8(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step9(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step10(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.11#step11(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.12#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.12#step2(specification)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.12#step4(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.12#step5(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.12#step8(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.13#step3(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.15#step3(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.15#step5(proof)] Servítův cs důkaz je podezřele krátký oproti EN (144/321 znaků, poměr 0.45) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XII.16#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.16#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.16#step2(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.16#step5(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.16#step6(conclusion)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.17#step3(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.17#step4(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.17#step5(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.17#step7(construction)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.17#step9(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.17#step13(specification)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[XII.17#step15(proof)] Servítův cs důkaz je podezřele krátký oproti EN (184/469 znaků, poměr 0.39) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XII.17#step19(proof)] Servítův cs důkaz je podezřele krátký oproti EN (179/526 znaků, poměr 0.34) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XII.17#step20(proof)] V cs_mod použito 'kruh' místo 'kružnice'."
+  ],
+  "stats": {
+    "XII.1": {
+      "segments": 11,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 5
+    },
+    "XII.2": {
+      "segments": 22,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 17
+    },
+    "XII.3": {
+      "segments": 23,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XII.4": {
+      "segments": 17,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XII.5": {
+      "segments": 15,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XII.6": {
+      "segments": 12,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "XII.7": {
+      "segments": 12,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XII.8": {
+      "segments": 16,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XII.9": {
+      "segments": 15,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XII.10": {
+      "segments": 23,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 10
+    },
+    "XII.11": {
+      "segments": 13,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 11
+    },
+    "XII.12": {
+      "segments": 23,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 5
+    },
+    "XII.13": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XII.14": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XII.15": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "XII.16": {
+      "segments": 7,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 5
+    },
+    "XII.17": {
+      "segments": 25,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 9
+    },
+    "XII.18": {
+      "segments": 10,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "total_segments": 266,
+  "total_footnotes": 48,
+  "total_foundations": 0
+}

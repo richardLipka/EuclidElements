@@ -1,0 +1,420 @@
+{
+  "file": "data/book1_all48_aligned.json",
+  "propositions_checked": 48,
+  "errors": [
+    "[I.22#step2(proof)] (cs) Číslice smíchaná s geometrickým písmenem (OCR artefakt): 'K7'",
+    "[I.26#step1(setting_out)] (cs) Podezřelý znak X před trojicí písmen (pravděpodobně ∠): ' X ABC'",
+    "[I.26#step2(proof)] (cs) Číslice smíchaná s geometrickým písmenem (OCR artefakt): '4C'",
+    "[I.26#step2(proof)] (cs) Podezřelý znak X před trojicí písmen (pravděpodobně ∠): ' X GCB'",
+    "[I.34#step2(proof)] (cs) Číslice smíchaná s geometrickým písmenem (OCR artefakt): '4B'",
+    "[I.34#step2(proof)] (cs) Podezřelý znak X před trojicí písmen (pravděpodobně ∠): ' X BAC'"
+  ],
+  "warnings": [
+    "[I.5#step6(conclusion)] cs_mod je podezřele dlouhé oproti cs (134/41 znaků, poměr 3.27).",
+    "[I.11] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.12] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.12#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (244/880 znaků, poměr 0.28) — zkontrolujte uříznutí OCR/Gemma!",
+    "[I.12#step2(proof)] cs_mod je podezřele dlouhé oproti cs (600/244 znaků, poměr 2.46).",
+    "[I.12#step3(conclusion)] cs_mod je podezřele krátké oproti cs (127/425 znaků, poměr 0.30).",
+    "[I.13] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.13#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (107/43 znaků, poměr 2.49).",
+    "[I.14] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.15] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.15#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (333/759 znaků, poměr 0.44) — zkontrolujte uříznutí OCR/Gemma!",
+    "[I.15#step2(proof)] (cs) Neznámé geometrické označení 'AKD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E']).",
+    "[I.15#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (143/44 znaků, poměr 3.25).",
+    "[I.16] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.17] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.18] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.19] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.20] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.21] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.21#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (448/1043 znaků, poměr 0.43) — zkontrolujte uříznutí OCR/Gemma!",
+    "[I.21#step2(proof)] (cs) Neznámé geometrické označení 'HE' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E']).",
+    "[I.21#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (155/43 znaků, poměr 3.60).",
+    "[I.22] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.22#step2(proof)] (cs) Neznámé geometrické označení 'KPF' (písmena mimo abecedu věty ['A', 'B', 'D', 'E', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.23] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.24] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.24#step2(proof)] (cs) Neznámé geometrické označení 'EGP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G']).",
+    "[I.25] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.26] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.26#step1(setting_out)] cs_mod je podezřele krátké oproti cs (145/363 znaků, poměr 0.40).",
+    "[I.26#step2(proof)] (cs) Neznámé geometrické označení 'NN' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']).",
+    "[I.27] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.28] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.28#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (274/613 znaků, poměr 0.45) — zkontrolujte uříznutí OCR/Gemma!",
+    "[I.29] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.29#step1(setting_out)] cs_mod je podezřele krátké oproti cs (43/204 znaků, poměr 0.21).",
+    "[I.29#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (492/1205 znaků, poměr 0.41) — zkontrolujte uříznutí OCR/Gemma!",
+    "[I.29#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (129/46 znaků, poměr 2.80).",
+    "[I.30] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.31] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.32] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.32#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (66/946 znaků, poměr 0.07) — zkontrolujte uříznutí OCR/Gemma!",
+    "[I.32#step2(proof)] cs_mod je podezřele dlouhé oproti cs (633/66 znaků, poměr 9.59).",
+    "[I.33] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.34] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.34] 4písmenný útvar 'ACDB' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.35] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.35] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.35] 4písmenný útvar 'ABGD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.35] 4písmenný útvar 'EBCF' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.35] 4písmenný útvar 'EGCF' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.36] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.36] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.36] 4písmenný útvar 'EBCH' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.36] 4písmenný útvar 'EFGH' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.36#step0(enunciation)] (cs) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E', 'F', 'G', 'H']).",
+    "[I.36#step1(setting_out)] cs_mod je podezřele dlouhé oproti cs (138/44 znaků, poměr 3.14).",
+    "[I.36#step1(setting_out)] (cs) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E', 'F', 'G', 'H']).",
+    "[I.36#step1(setting_out)] (cs_mod) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E', 'F', 'G', 'H']).",
+    "[I.36#step2(proof)] (cs) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E', 'F', 'G', 'H']).",
+    "[I.36#step2(proof)] (cs_mod) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E', 'F', 'G', 'H']).",
+    "[I.36#step3(conclusion)] (cs) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E', 'F', 'G', 'H']).",
+    "[I.36#step3(conclusion)] (cs_mod) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E', 'F', 'G', 'H']).",
+    "[I.37] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.37] 4písmenný útvar 'DBCF' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.37] 4písmenný útvar 'EBCA' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.38] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.38] 4písmenný útvar 'DEFH' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.38] 4písmenný útvar 'GBCA' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.39] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.40] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.41] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.41] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.41#step1(setting_out)] (cs) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E']).",
+    "[I.41#step1(setting_out)] (cs_mod) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E']).",
+    "[I.41#step2(proof)] (cs) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E']).",
+    "[I.41#step2(proof)] (cs_mod) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E']).",
+    "[I.41#step3(conclusion)] (cs) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E']).",
+    "[I.41#step3(conclusion)] (cs_mod) Neznámé geometrické označení 'ABCD' (písmena mimo abecedu věty ['A', 'B', 'C', 'E']).",
+    "[I.42] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.42] 4písmenný útvar 'FECG' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.43] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.43] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.44] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.44] 4písmenný útvar 'BEFG' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.44] 4písmenný útvar 'HLKF' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.44#step2(proof)] (cs) Neznámé geometrické označení 'ABM' (písmena mimo abecedu věty ['A', 'B', 'E', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.44#step2(proof)] (cs) Neznámé geometrické označení 'ME' (písmena mimo abecedu věty ['A', 'B', 'E', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.44#step2(proof)] (cs_mod) Neznámé geometrické označení 'ABM' (písmena mimo abecedu věty ['A', 'B', 'E', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.44#step3(conclusion)] (cs) Neznámé geometrické označení 'ABM' (písmena mimo abecedu věty ['A', 'B', 'E', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.44#step3(conclusion)] (cs_mod) Neznámé geometrické označení 'ABM' (písmena mimo abecedu věty ['A', 'B', 'E', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.45] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.45] 4písmenný útvar 'KFLM' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.45#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (156/1687 znaků, poměr 0.09) — zkontrolujte uříznutí OCR/Gemma!",
+    "[I.45#step2(proof)] cs_mod je podezřele dlouhé oproti cs (856/156 znaků, poměr 5.49).",
+    "[I.45#step2(proof)] (cs) Neznámé geometrické označení 'GM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs) Neznámé geometrické označení 'GHM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs_mod) Neznámé geometrické označení 'ML' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs_mod) Neznámé geometrické označení 'MHG' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs_mod) Neznámé geometrické označení 'KM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs_mod) Neznámé geometrické označení 'HM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs_mod) Neznámé geometrické označení 'KFLM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs_mod) Neznámé geometrické označení 'GHM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step2(proof)] (cs_mod) Neznámé geometrické označení 'GM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step3(conclusion)] (cs) Neznámé geometrické označení 'GM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step3(conclusion)] (cs) Neznámé geometrické označení 'GHM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step3(conclusion)] (cs_mod) Neznámé geometrické označení 'KFLM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.45#step3(conclusion)] (cs_mod) Neznámé geometrické označení 'FKM' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'K', 'L']).",
+    "[I.46] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.46] 4písmenný útvar 'ADEB' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.47] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.47] 4písmenný útvar 'BDEC' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[I.48] Chybí definice negativních podmínek (negative_conditions)."
+  ],
+  "stats": {
+    "I.1": {
+      "segments": 10,
+      "footnotes": 4,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.2": {
+      "segments": 7,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.3": {
+      "segments": 5,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.4": {
+      "segments": 8,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.5": {
+      "segments": 7,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.6": {
+      "segments": 5,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.7": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.8": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.9": {
+      "segments": 6,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.10": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.11": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.12": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 4
+    },
+    "I.13": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.14": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.15": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 4
+    },
+    "I.16": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.17": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.18": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.19": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.20": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.21": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 4
+    },
+    "I.22": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 1,
+      "warnings": 2
+    },
+    "I.23": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.24": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.25": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.26": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 3,
+      "warnings": 3
+    },
+    "I.27": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.28": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.29": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 4
+    },
+    "I.30": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.31": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.32": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 3
+    },
+    "I.33": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.34": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 2,
+      "warnings": 2
+    },
+    "I.35": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 5
+    },
+    "I.36": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 12
+    },
+    "I.37": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 3
+    },
+    "I.38": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 3
+    },
+    "I.39": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.40": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.41": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 8
+    },
+    "I.42": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.43": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.44": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 8
+    },
+    "I.45": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 18
+    },
+    "I.46": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.47": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.48": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    }
+  },
+  "total_segments": 216,
+  "total_footnotes": 68
+}

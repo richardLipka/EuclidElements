@@ -1,0 +1,1453 @@
+[
+  {
+    "number": 1,
+    "id": "XIII.1",
+    "book": 13,
+    "roman": "I",
+    "kind": "theorem",
+    "title_cs": "Je-li úsečka rozdělena vnějším a středním poměrem, pak čtverec nad součtem většího dílu a poloviny celé úsečky je pětinásobkem čtverce nad polovinou celé úsečky.",
+    "dependencies": {
+      "explicit": [
+        "Def.VI.3",
+        "VI.17",
+        "VI.1",
+        "I.43"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.VI.3 (zlatý řez — dělení vnějším a středním poměrem)",
+        "II.Def.2 (gnómon rovnoběžníku)",
+        "I.46 (konstrukce čtverce nad úsečkou)"
+      ]
+    },
+    "negative_conditions": [
+      "Úsečka AB musí být rozdělena vnějším a středním poměrem (zlatým řezem, Def.VI.3) v bodě C tak, že AC je větší díl (AB : AC = AC : CB) a přidaná úsečka AD v prodloužení CA se rovná polovině celé úsečky AB."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "ἐὰν εὐθεῖα γραμμὴ ἄκρον καὶ μέσον λόγον τμηθῇ, τὸ μεῖζον τμῆμα προσλαβὸν τὴν ἡμίσειαν τῆς ὅλης πενταπλάσιον δύναται τοῦ ἀπὸ τῆς ἡμισείας τετραγώνου.",
+        "en": "If a straight line be cut in extreme and mean ratio, the square on the greater segment added to the half of the whole is five times the square on the half.",
+        "cs": "Když se rozdělí přímka poměrem krajním a středním, čtverec z větší úsečky, zvětšené o polovici celé, rovná se pateronásobnému čtverci z polovice.",
+        "cs_mod": "Je-li úsečka rozdělena vnějším a středním poměrem, pak čtverec nad úsečkou tvořenou větším dílem a polovinou celé úsečky je pětinásobkem čtverce nad touto polovinou.",
+        "tools": [
+          "goldenCut",
+          "goldenIdent"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.1)",
+        "grc_lat": "ean eutheia grammē akron kai meson logon tmēthēi, to meizon tmēma proslabon tēn hēmiseian tēs holēs pentaplasion dynatai tou apo tēs hēmiseias tetragōnou.",
+        "claim": "Je-li úsečka rozdělena vnějším a středním poměrem, pak čtverec nad úsečkou tvořenou větším dílem a…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "εὐθεῖα γὰρ γραμμὴ ἡ ΑΒ ἄκρον καὶ μέσον λόγον τετμήσθω κατὰ τὸ Γ σημεῖον, καὶ ἔστω μεῖζον τμῆμα τὸ ΑΓ,",
+        "en": "For let the straight line AB be cut in extreme and mean ratio at the point C, and let AC be the greater segment;",
+        "cs": "Nuže buď přímka AB rozdělena poměrem krajním a středním v bodě C a větší úsečkou buď AC",
+        "cs_mod": "Nechť je úsečka AB v bodě C rozdělena vnějším a středním poměrem (zlatým řezem) a nechť AC je její větší díl;",
+        "tools": [
+          "goldenCut"
+        ],
+        "geom_step": 1,
+        "orig_group": "XIII.1#setting_out@1",
+        "orig_section": "setting_out",
+        "orig_label": "Zadání",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Zadání (a · 1/2)",
+        "grc_lat": "eutheia gar grammē hē AB akron kai meson logon tetmēsthō kata to G sēmeion, kai estō meizon tmēma to AG,",
+        "claim": "Nechť je úsečka AB v bodě C rozdělena vnějším a středním poměrem (zlatým řezem) a nechť AC je její…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "setting_out",
+        "grc": "καὶ ἐκβεβλήσθω ἐπʼ εὐθείας τῇ ΓΑ εὐθεῖα ἡ ΑΔ, καὶ κείσθω τῆς ΑΒ ἡμίσεια ἡ ΑΔ·",
+        "en": "let the straight line AD be produced in a straight line with CA, and let AD be made half of AB;",
+        "cs": "a buď AC prodloužena v přímém směru o AD a buď AD = ½ AB;",
+        "cs_mod": "prodlužme úsečku CA v přímém směru o úsečku AD a položme AD rovnu polovině celé úsečky AB.",
+        "tools": [
+          "ruler",
+          "bisectSeg"
+        ],
+        "geom_step": 1,
+        "orig_group": "XIII.1#setting_out@1",
+        "orig_section": "setting_out",
+        "orig_label": "Zadání",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Zadání (b · 2/2)",
+        "grc_lat": "kai ekbeblēsthō ep' eutheias tēi GA eutheia hē AD, kai keisthō tēs AB hēmiseia hē AD;",
+        "claim": "prodlužme úsečku CA v přímém směru o úsečku AD a položme AD rovnu polovině celé úsečky AB.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "specification",
+        "grc": "λέγω, ὅτι πενταπλάσιόν ἐστι τὸ ἀπὸ τῆς ΓΔ τοῦ ἀπὸ τῆς ΔΑ.",
+        "en": "I say that the square on CD is five times the square on AD.",
+        "cs": "pravím, že čtverec z CD = 5 DA².",
+        "cs_mod": "Tvrdím, že čtverec nad úsečkou CD je pětinásobkem čtverce nad úsečkou AD.",
+        "tools": [
+          "squareOn",
+          "goldenIdent"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti pentaplasion esti to apo tēs GD tou apo tēs DA.",
+        "claim": "Tvrdím, že čtverec nad úsečkou CD je pětinásobkem čtverce nad úsečkou AD.",
+        "focus": [
+          "seg:AD",
+          "seg:CD"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "construction",
+        "grc": "ἀναγεγράφθωσαν γὰρ ἀπὸ τῶν ΑΒ, ΔΓ τετράγωνα τὰ ΑΕ, ΔΖ, καὶ καταγεγράφθω ἐν τῷ ΔΖ τὸ σχῆμα, καὶ διήχθω ἡ ΖΓ ἐπὶ τὸ Η.",
+        "en": "For let the squares AE, DF be described on AB, DC, and let the figure in DF be drawn; let FC be carried through to G.",
+        "cs": "Nuže sestrojme z AB, DC čtverce AE, DF a DF vylinkujme a prodlužme FC do G.",
+        "cs_mod": "Sestrojme totiž nad úsečkami AB a DC čtverce AE a DF, ve čtverci DF sestrojme vnitřní dělicí obrazec a prodlužme úsečku FC až do bodu G.",
+        "tools": [
+          "squareOn",
+          "parallel"
+        ],
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "anagegraphthōsan gar apo tōn AB, DG tetragōna ta AE, DZ, kai katagegraphthō en tōi DZ to schēma, kai diēchthō hē ZG epi to Ē.",
+        "claim": "Sestrojme totiž nad úsečkami AB a DC čtverce AE a DF, ve čtverci DF sestrojme vnitřní dělicí obrazec…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD",
+          "seg:DF",
+          "seg:FC",
+          "seg:G"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ ἡ ΑΒ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Γ, τὸ ἄρα ὑπὸ τῶν ΑΒΓ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΓ.",
+        "en": "Now, since AB has been cut in extreme and mean ratio at C, therefore the rectangle AB, BC is equal to the square on AC. [VI. Def. 3, VI. 17]",
+        "cs": "A ježto AB je v C rozdělena poměrem krajním a středním, jest AB × BC = AC².",
+        "cs_mod": "Protože úsečka AB je v bodě C rozdělena vnějším a středním poměrem, rovná se obdélník sevřený úsečkami AB a BC čtverci nad úsečkou AC.",
+        "tools": [
+          "goldenCut",
+          "meanProp"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 9,
+        "op_label": "Důkaz (a · 1/9)",
+        "grc_lat": "kai epei hē AB akron kai meson logon tetmētai kata to G, to ara hypo tōn ABG ison esti tōi apo tēs AG.",
+        "claim": "Protože úsečka AB je v bodě C rozdělena vnějším a středním poměrem, rovná se obdélník sevřený…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:C"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "καί ἐστι τὸ μὲν ὑπὸ τῶν ΑΒΓ τὸ ΓΕ, τὸ δὲ ἀπὸ τῆς ΑΓ τὸ ΖΘ· ἴσον ἄρα τὸ ΓΕ τῷ ΖΘ.",
+        "en": "And CE is the rectangle AB, BC, and FH the square on AC; therefore CE is equal to FH.",
+        "cs": "I jest AB × BC = CE a AC² = FH; tedy CE = FH.",
+        "cs_mod": "Přitom CE je obdélník sevřený úsečkami AB a BC a FH je čtverec nad úsečkou AC; proto se obdélník CE rovná čtverci FH.",
+        "tools": [
+          "squareOn",
+          "transferSeg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 9,
+        "op_label": "Důkaz (b · 2/9)",
+        "grc_lat": "kai esti to men hypo tōn ABG to GE, to de apo tēs AG to ZTH; ison ara to GE tōi ZTH.",
+        "claim": "Přitom CE je obdélník sevřený úsečkami AB a BC a FH je čtverec nad úsečkou AC; proto se obdélník CE…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:CE",
+          "seg:FH"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΒΑ τῆς ΑΔ, ἴση δὲ ἡ μὲν ΒΑ τῇ ΚΑ, ἡ δὲ ΑΔ τῇ ΑΘ, διπλῆ ἄρα καὶ ἡ ΚΑ τῆς ΑΘ.",
+        "en": "And, since BA is double of AD, while BA is equal to KA, and AD to AH, therefore KA is also double of AH.",
+        "cs": "A ježto BA = 2 AD a BA = KA a AD = AH, tedy též KA = 2 AH.",
+        "cs_mod": "A protože úsečka BA je dvojnásobkem úsečky AD, přičemž BA se rovná KA a AD se rovná AH, je také úsečka KA dvojnásobkem úsečky AH.",
+        "tools": [
+          "squareOn",
+          "equimultiple"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 9,
+        "op_label": "Důkaz (c · 3/9)",
+        "grc_lat": "kai epei diplē estin hē BA tēs AD, isē de hē men BA tēi KA, hē de AD tēi ATH, diplē ara kai hē KA tēs ATH.",
+        "claim": "A protože úsečka BA je dvojnásobkem úsečky AD, přičemž BA se rovná KA a AD se rovná AH, je také…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:AH",
+          "seg:KA"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "ὡς δὲ ἡ ΚΑ πρὸς τὴν ΑΘ, οὕτως τὸ ΓΚ πρὸς τὸ ΓΘ· διπλάσιον ἄρα τὸ ΓΚ τοῦ ΓΘ.",
+        "en": "But, as KA is to AH, so is CK to CH; [VI. 1] therefore CK is double of CH.",
+        "cs": "Avšak KA : AH = CK : CH, tedy CK = 2 CH.",
+        "cs_mod": "Avšak jak se má úsečka KA k úsečce AH, tak se má obdélník CK k obdélníku CH; obdélník CK je tedy dvojnásobkem obdélníku CH.",
+        "tools": [
+          "equimultiple",
+          "ratioDef5"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 9,
+        "op_label": "Důkaz (d · 4/9)",
+        "grc_lat": "hōs de hē KA pros tēn ATH, houtōs to GK pros to GTH; diplasion ara to GK tou GTH.",
+        "claim": "Avšak jak se má úsečka KA k úsečce AH, tak se má obdélník CK k obdélníku CH; obdélník CK je tedy…",
+        "focus": [
+          "seg:AH",
+          "seg:CH",
+          "seg:CK",
+          "seg:KA"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "εἰσὶ δὲ καὶ τὰ ΛΘ, ΘΓ διπλάσια τοῦ ΓΘ. ἴσον ἄρα τὸ ΚΓ τοῖς ΛΘ, ΘΓ.",
+        "en": "But LH, HC are also double of CH. Therefore KC is equal to LH, HC.",
+        "cs": "Jest pak i LH + HC = 2 HC (I. XLIII.). Pročež KC = LH + HC.",
+        "cs_mod": "Ale součet obdélníků LH a HC je rovněž dvojnásobkem obdélníku CH, neboť jde o shodné doplňky podél úhlopříčky; proto se obdélník KC rovná součtu obdélníků LH a HC.",
+        "tools": [
+          "complements"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 9,
+        "op_label": "Důkaz (e · 5/9)",
+        "grc_lat": "eisi de kai ta LTH, THG diplasia tou GTH. ison ara to KG tois LTH, THG.",
+        "claim": "Ale součet obdélníků LH a HC je rovněž dvojnásobkem obdélníku CH, neboť jde o shodné doplňky podél…",
+        "focus": [
+          "seg:CH",
+          "seg:CK"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "ἐδείχθη δὲ καὶ τὸ ΓΕ τῷ ΘΖ ἴσον· ὅλον ἄρα τὸ ΑΕ τετράγωνον ἴσον ἐστὶ τῷ ΜΝΞ γνώμονι.",
+        "en": "But CE was also proved equal to HF; therefore the whole square AE is equal to the gnomon MNO.",
+        "cs": "Dokázáno pak bylo, že také CE = HF; tedy celý čtverec AE = MNO.",
+        "cs_mod": "Bylo však také dokázáno, že obdélník CE se rovná čtverci HF; celý čtverec AE se tedy rovná gnómonu MNO.",
+        "tools": [
+          "euclidAlg",
+          "complements"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 9,
+        "op_label": "Důkaz (f · 6/9)",
+        "grc_lat": "edeichthē de kai to GE tōi THZ ison; holon ara to AE tetragōnon ison esti tōi MNX gnōmoni.",
+        "claim": "Bylo však také dokázáno, že obdélník CE se rovná čtverci HF; celý čtverec AE se tedy rovná gnómonu MNO.",
+        "focus": [
+          "tri:MNO",
+          "seg:AE",
+          "seg:CE",
+          "seg:FH"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΒΑ τῆς ΑΔ, τετραπλάσιόν ἐστι τὸ ἀπὸ τῆς ΒΑ τοῦ ἀπὸ τῆς ΑΔ, τουτέστι τὸ ΑΕ τοῦ ΔΘ.",
+        "en": "And, since BA is double of AD, the square on BA is quadruple of the square on AD, that is, AE is quadruple of DH.",
+        "cs": "A ježto BA = 2 AD, jest BA² = 4 AD², t. j. AE = 4 DH.",
+        "cs_mod": "A protože úsečka BA je dvojnásobkem úsečky AD, je čtverec nad BA čtyřnásobkem čtverce nad AD, to jest čtverec AE je čtyřnásobkem čtverce DH.",
+        "tools": [
+          "squareOn",
+          "simArea"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 9,
+        "op_label": "Důkaz (g · 7/9)",
+        "grc_lat": "kai epei diplē estin hē BA tēs AD, tetraplasion esti to apo tēs BA tou apo tēs AD, toutesti to AE tou DTH.",
+        "claim": "A protože úsečka BA je dvojnásobkem úsečky AD, je čtverec nad BA čtyřnásobkem čtverce nad AD, to jest…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:AE"
+        ]
+      },
+      {
+        "step": 12,
+        "part": "proof",
+        "grc": "ἴσον δὲ τὸ ΑΕ τῷ ΜΝΞ γνώμονι· καὶ ὁ ΜΝΞ ἄρα γνώμων τετραπλάσιός ἐστι τοῦ ΑΟ· ὅλον ἄρα τὸ ΔΖ πενταπλάσιόν ἐστι τοῦ ΑΟ.",
+        "en": "But AE is equal to the gnomon MNO; therefore the gnomon MNO is also quadruple of AP; therefore the whole DF is five times AP.",
+        "cs": "Avšak AE = MNO; tedy též soudélník MNO = 4 DH. Tedy celý DF = 5 DH (n. AP).",
+        "cs_mod": "Čtverec AE se však rovná gnómonu MNO; gnómon MNO je tedy rovněž čtyřnásobkem čtverce AP, a proto celý čtverec DF je pětinásobkem čtverce AP.",
+        "tools": [
+          "euclidAlg",
+          "equimultiple"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 9,
+        "op_label": "Důkaz (h · 8/9)",
+        "grc_lat": "ison de to AE tōi MNX gnōmoni; kai ho MNX ara gnōmōn tetraplasios esti tou AO; holon ara to DZ pentaplasion esti tou AO.",
+        "claim": "Čtverec AE se však rovná gnómonu MNO; gnómon MNO je tedy rovněž čtyřnásobkem čtverce AP, a proto celý…",
+        "focus": [
+          "tri:MNO",
+          "seg:AE",
+          "seg:DF"
+        ]
+      },
+      {
+        "step": 13,
+        "part": "proof",
+        "grc": "καί ἐστι τὸ μὲν ΔΖ τὸ ἀπὸ τῆς ΔΓ, τὸ δὲ ΑΟ τὸ ἀπὸ τῆς ΔΑ· τὸ ἄρα ἀπὸ τῆς ΓΔ πενταπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΔΑ.",
+        "en": "And DF is the square on DC, and AP the square on DA; therefore the square on CD is five times the square on DA.",
+        "cs": "I jest DF = DC², AP pak = DA². Tedy CD² = 5 DA².",
+        "cs_mod": "Přitom DF je čtverec nad úsečkou DC a AP je čtverec nad úsečkou DA; čtverec nad úsečkou CD je tedy pětinásobkem čtverce nad úsečkou DA.",
+        "tools": [
+          "squareOn",
+          "goldenIdent"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.1#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 9,
+        "op_label": "Důkaz (i · 9/9)",
+        "grc_lat": "kai esti to men DZ to apo tēs DG, to de AO to apo tēs DA; to ara apo tēs GD pentaplasion esti tou apo tēs DA.",
+        "claim": "Přitom DF je čtverec nad úsečkou DC a AP je čtverec nad úsečkou DA; čtverec nad úsečkou CD je tedy…",
+        "focus": [
+          "seg:AD",
+          "seg:CD",
+          "seg:DF"
+        ]
+      },
+      {
+        "step": 14,
+        "part": "conclusion",
+        "grc": "ἐὰν ἄρα εὐθεῖα ἄκρον καὶ μέσον λόγον τμηθῇ, τὸ μεῖζον τμῆμα προσλαβὸν τὴν ἡμίσειαν τῆς ὅλης πενταπλάσιον δύναται τοῦ ἀπὸ τῆς ἡμισείας τετραγώνου· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Když se tedy rozdělí přímka poměrem krajním a středním, čtverec z větší úsečky, zvětšené o polovici celé, rovná se pateronásobnému čtverci z polovice; což právě bylo dokázati.",
+        "cs_mod": "Je-li tedy úsečka rozdělena vnějším a středním poměrem, je čtverec nad součtem většího dílu a poloviny celé úsečky pětinásobkem čtverce nad polovinou celé úsečky; což bylo dokázat.",
+        "tools": [
+          "goldenIdent"
+        ],
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.1)",
+        "grc_lat": "ean ara eutheia akron kai meson logon tmēthēi, to meizon tmēma proslabon tēn hēmiseian tēs holēs pentaplasion dynatai tou apo tēs hēmiseias tetragōnou; hoper edei deixai.",
+        "claim": "Je-li tedy úsečka rozdělena vnějším a středním poměrem, je čtverec nad součtem většího dílu a…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Algebraický smysl první identity zlatého řezu",
+        "text": "Označíme-li délku celé úsečky AB = 2a a větší díl AC = x, pak ze zlatého řezu 2a : x = x : (2a − x) plyne x² + 2ax = 4a². Přičtením a² k oběma stranám dostáváme (x + a)² = 5a², tedy CD² = 5 AD². Věty XIII.1–XIII.5 tvoří geometrickou algebru zlatého řezu (pravděpodobně pocházející od Theaitéta nebo Eudoxa), na níž spočívá konstrukce pravidelného pětiúhelníku, dvacetistěnu a dvanáctistěnu."
+      },
+      {
+        "step": 10,
+        "source": "Terminologie (gnómon / soudélník)",
+        "text": "Řecký termín γνώμων (gnómon, II.Def.2) označuje útvar tvaru L vzniklý odečtením rohových rovnoběžníků podél úhlopříčky od celého čtverce; zde gnómon MNO tvoří čtverec FH spolu s oběma doplňky LH a HC. František Servít (1907) překládá gnómon důsledně českým novotvarem „soudélník“."
+      },
+      {
+        "step": 12,
+        "source": "Označení rohového čtverce DH = AP",
+        "text": "Čtverec nad úsečkou AD v rohu čtverce DF má dvě dvojice protějších vrcholů: D, H (řecky ΔΘ) a A, P (řecky ΑΟ). Eukleidés přechází od označení ΔΘ v kroku 11 k označení ΑΟ v kroku 12, což Servít explicitně vysvětluje vsuvkou „5 DH (n. AP)“ („nebo AP“)."
+      }
+    ],
+    "title_en": "If a straight line be cut in extreme and mean ratio, the square on the greater segment added to the half of the whole is five times the square on the half.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:AD",
+        "seg:AE",
+        "seg:AH",
+        "seg:BC",
+        "seg:C",
+        "seg:CD",
+        "seg:CE",
+        "seg:CH",
+        "seg:CK",
+        "seg:DF",
+        "seg:FC",
+        "seg:FH",
+        "seg:G",
+        "seg:KA"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:MNO"
+      ]
+    }
+  },
+  {
+    "number": 2,
+    "id": "XIII.2",
+    "book": 13,
+    "roman": "II",
+    "kind": "theorem",
+    "title_cs": "Je-li čtverec nad úsečkou pětinásobkem čtverce nad její částí, pak při rozdělení dvojnásobku této části vnějším a středním poměrem je větším dílem zbývající část původní úsečky.",
+    "dependencies": {
+      "explicit": [
+        "VI.1",
+        "I.43",
+        "VI.17",
+        "V.14",
+        "Def.VI.3",
+        "II.4"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.VI.3 (zlatý řez — dělení vnějším a středním poměrem)",
+        "II.Def.2 (gnómon čtverce)"
+      ]
+    },
+    "negative_conditions": [
+      "Aby byl bod B vnitřním bodem dělícím úsečku CD = 2 AC vnějším a středním poměrem s větším dílem CB, musí platit CD > CB (tedy 2 AC > CB); tuto nerovnost pro případ AB² = 5 AC² dokazuje připojené Lemma sporem pomocí II.4."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "ἐὰν εὐθεῖα γραμμὴ τμήματος ἑαυτῆς πενταπλάσιον δύνηται, τῆς διπλασίας τοῦ εἰρημένου τμήματος ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμα τὸ λοιπὸν μέρος ἐστὶ τῆς ἐξ ἀρχῆς εὐθείας.",
+        "en": "If the square on a straight line be five times the square on a segment of it, then, when the double of the said segment is cut in extreme and mean ratio, the greater segment is the remaining part of the original straight line.",
+        "cs": "Když je čtverec přímky pateronásobkem čtverce z úsečky její, rozdělí-li se řečená úsečka zdvojnásobena jsouc poměrem krajním a středním, větší úsečka (nová) je zbývající částí přímky počáteční.",
+        "cs_mod": "Je-li čtverec nad úsečkou pětinásobkem čtverce nad některou její částí a rozdělí-li se dvojnásobek této části vnějším a středním poměrem, pak větším dílem tohoto dělení je zbývající část původní úsečky.",
+        "tools": [
+          "goldenIdent",
+          "goldenCut"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.2)",
+        "grc_lat": "ean eutheia grammē tmēmatos heautēs pentaplasion dynētai, tēs diplasias tou eirēmenou tmēmatos akron kai meson logon temnomenēs to meizon tmēma to loipon meros esti tēs ex archēs eutheias.",
+        "claim": "Je-li čtverec nad úsečkou pětinásobkem čtverce nad některou její částí a rozdělí-li se dvojnásobek…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AF"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "εὐθεῖα γὰρ γραμμὴ ἡ ΑΒ τμήματος ἑαυτῆς τοῦ ΑΓ πενταπλάσιον δυνάσθω, τῆς δὲ ΑΓ διπλῆ ἔστω ἡ ΓΔ·",
+        "en": "For let the square on the straight line AB be five times the square on the segment AC of it, and let CD be double of AC;",
+        "cs": "Nuže buď AB² = 5 AC² a CD = 2 AC;",
+        "cs_mod": "Nechť je čtverec nad úsečkou AB pětinásobkem čtverce nad její částí AC a nechť úsečka CD je dvojnásobkem úsečky AC;",
+        "tools": [
+          "ruler",
+          "transferSeg"
+        ],
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "eutheia gar grammē hē AB tmēmatos heautēs tou AG pentaplasion dynasthō, tēs de AG diplē estō hē GD;",
+        "claim": "Nechť je čtverec nad úsečkou AB pětinásobkem čtverce nad její částí AC a nechť úsečka CD je…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:CD"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "specification",
+        "grc": "λέγω, ὅτι τῆς ΓΔ ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΓΒ.",
+        "en": "I say that, when CD is cut in extreme and mean ratio, the greater segment is CB.",
+        "cs": "pravím, že větší úsečkou přímky CD, když se rozděluje poměrem krajním a středním, jest BC.",
+        "cs_mod": "tvrdím, že rozdělí-li se úsečka CD vnějším a středním poměrem, je jejím větším dílem úsečka CB.",
+        "tools": [
+          "goldenCut"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti tēs GD akron kai meson logon temnomenēs to meizon tmēma estin hē GB.",
+        "claim": "tvrdím, že rozdělí-li se úsečka CD vnějším a středním poměrem, je jejím větším dílem úsečka CB.",
+        "focus": [
+          "seg:CB",
+          "seg:CD"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "construction",
+        "grc": "Ἀναγεγράφθω γὰρ ἀφʼ ἑκατέρας τῶν ΑΒ, ΓΔ τετράγωνα τὰ ΑΖ, ΓΗ, καὶ καταγεγράφθω ἐν τῷ ΑΖ τὸ σχῆμα, καὶ διήχθω ἡ ΒΕ.",
+        "en": "Let the squares AF, CG be described on AB, CD respectively, let the figure in AF be drawn, and let BE be drawn through.",
+        "cs": "Nuže narýsujme z AB i z CD čtverce AF, CG a vylinkujme AF a veďme BE.",
+        "cs_mod": "Sestrojme nad úsečkami AB a CD postupně čtverce AF a CG, ve čtverci AF sestrojme vnitřní obrazec a veďme skrz něj úsečku BE.",
+        "tools": [
+          "squareOn",
+          "parallel"
+        ],
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "Anagegraphthō gar aph' hekateras tōn AB, GD tetragōna ta AZ, GĒ, kai katagegraphthō en tōi AZ to schēma, kai diēchthō hē BE.",
+        "claim": "Sestrojme nad úsečkami AB a CD postupně čtverce AF a CG, ve čtverci AF sestrojme vnitřní obrazec a…",
+        "focus": [
+          "seg:AB",
+          "seg:AF",
+          "seg:BE",
+          "seg:CD",
+          "seg:CG"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ πενταπλάσιόν ἐστι τὸ ἀπὸ τῆς ΒΑ τοῦ ἀπὸ τῆς ΑΓ, πενταπλάσιόν ἐστι τὸ ΑΖ τοῦ ΑΘ. τετραπλάσιος ἄρα ὁ ΜΝΞ γνώμων τοῦ ΑΘ.",
+        "en": "Now, since the square on BA is five times the square on AC, AF is five times AH. Therefore the gnomon MNO is quadruple of AH.",
+        "cs": "A ježto BA² = 5 AC², jest AF = 5 AH. Tedy soudélník MNO = 4 AH.",
+        "cs_mod": "Protože čtverec nad BA je pětinásobkem čtverce nad AC, je čtverec AF pětinásobkem čtverce AH. Gnómon MNO je tudíž čtyřnásobkem čtverce AH.",
+        "tools": [
+          "squareOn",
+          "euclidAlg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 10,
+        "op_label": "Důkaz (a · 1/10)",
+        "grc_lat": "kai epei pentaplasion esti to apo tēs BA tou apo tēs AG, pentaplasion esti to AZ tou ATH. tetraplasios ara ho MNX gnōmōn tou ATH.",
+        "claim": "Protože čtverec nad BA je pětinásobkem čtverce nad AC, je čtverec AF pětinásobkem čtverce AH. Gnómon…",
+        "focus": [
+          "tri:MNO",
+          "seg:AB",
+          "seg:AC",
+          "seg:AF",
+          "seg:AH"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΔΓ τῆς ΓΑ, τετραπλάσιον ἄρα ἐστὶ τὸ ἀπὸ ΔΓ τοῦ ἀπὸ ΓΑ, τουτέστι τὸ ΓΗ τοῦ ΑΘ.",
+        "en": "And, since DC is double of CA, therefore the square on DC is quadruple of the square on CA, that is, CG is quadruple of AH.",
+        "cs": "A ježto DC = 2 CA, tedy DC² = 4 CA², t. j. CG = 4 AH.",
+        "cs_mod": "A protože úsečka DC je dvojnásobkem úsečky CA, je čtverec nad DC čtyřnásobkem čtverce nad CA, to jest čtverec CG je čtyřnásobkem čtverce AH.",
+        "tools": [
+          "squareOn",
+          "simArea"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 10,
+        "op_label": "Důkaz (b · 2/10)",
+        "grc_lat": "kai epei diplē estin hē DG tēs GA, tetraplasion ara esti to apo DG tou apo GA, toutesti to GĒ tou ATH.",
+        "claim": "A protože úsečka DC je dvojnásobkem úsečky CA, je čtverec nad DC čtyřnásobkem čtverce nad CA, to jest…",
+        "focus": [
+          "seg:AC",
+          "seg:AH",
+          "seg:CD",
+          "seg:CG"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "ἐδείχθη δὲ καὶ ὁ ΜΝΞ γνώμων τετραπλάσιος τοῦ ΑΘ· ἴσος ἄρα ὁ ΜΝΞ γνώμων τῷ ΓΗ.",
+        "en": "But the gnomon MNO was also proved quadruple of AH; therefore the gnomon MNO is equal to CG.",
+        "cs": "Dokázáno pak bylo, že též soudélník MNO = 4 AH, tedy soudélník MNO = CG.",
+        "cs_mod": "Bylo však také dokázáno, že gnómon MNO je čtyřnásobkem čtverce AH; gnómon MNO se tedy rovná čtverci CG.",
+        "tools": [
+          "equimultiple",
+          "euclidAlg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 10,
+        "op_label": "Důkaz (c · 3/10)",
+        "grc_lat": "edeichthē de kai ho MNX gnōmōn tetraplasios tou ATH; isos ara ho MNX gnōmōn tōi GĒ.",
+        "claim": "Bylo však také dokázáno, že gnómon MNO je čtyřnásobkem čtverce AH; gnómon MNO se tedy rovná čtverci CG.",
+        "focus": [
+          "tri:MNO",
+          "seg:AH",
+          "seg:CG"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΔΓ τῆς ΓΑ, ἴση δὲ ἡ μὲν ΔΓ τῇ ΓΚ, ἡ δὲ ΑΓ τῇ ΓΘ διπλῆ ἄρα καὶ ἡ ΚΓ τῆς ΓΘ , διπλάσιον ἄρα καὶ τὸ ΚΒ τοῦ ΒΘ.",
+        "en": "And, since DC is double of CA, while DC is equal to CK, and AC to CH, therefore KB is also double of BH. [VI. 1]",
+        "cs": "A ježto DC = 2 CA a DC = CK, AC = CH, tedy též KB = 2 BH (VI. I.).",
+        "cs_mod": "A protože úsečka DC je dvojnásobkem úsečky CA, přičemž DC se rovná CK a AC se rovná CH, je také úsečka KC dvojnásobkem úsečky CH, a proto i obdélník KB je dvojnásobkem obdélníku BH.",
+        "tools": [
+          "equimultiple",
+          "ratioDef5"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 10,
+        "op_label": "Důkaz (d · 4/10)",
+        "grc_lat": "kai epei diplē estin hē DG tēs GA, isē de hē men DG tēi GK, hē de AG tēi GTH diplē ara kai hē KG tēs GTH , diplasion ara kai to KB tou BTH.",
+        "claim": "A protože úsečka DC je dvojnásobkem úsečky CA, přičemž DC se rovná CK a AC se rovná CH, je také…",
+        "focus": [
+          "seg:AC",
+          "seg:BH",
+          "seg:CD",
+          "seg:CH",
+          "seg:CK",
+          "seg:KB"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "εἰσὶ δὲ καὶ τὰ ΛΘ, ΘΒ τοῦ ΘΒ διπλάσια· ἴσον ἄρα τὸ ΚΒ τοῖς ΛΘ, ΘΒ.",
+        "en": "But LH, HB are also double of HB; therefore KB is equal to LH, HB.",
+        "cs": "Avšak též LH + HB = 2 BH (I. XLIII.), tedy KB = LH + HB.",
+        "cs_mod": "Ale součet obdélníků LH a HB je rovněž dvojnásobkem obdélníku HB; proto se obdélník KB rovná součtu obdélníků LH a HB.",
+        "tools": [
+          "complements"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 10,
+        "op_label": "Důkaz (e · 5/10)",
+        "grc_lat": "eisi de kai ta LTH, THB tou THB diplasia; ison ara to KB tois LTH, THB.",
+        "claim": "Ale součet obdélníků LH a HB je rovněž dvojnásobkem obdélníku HB; proto se obdélník KB rovná součtu…",
+        "focus": [
+          "seg:BH",
+          "seg:KB",
+          "seg:LH"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "ἐδείχθη δὲ καὶ ὅλος ὁ ΜΝΞ γνώμων ὅλῳ τῷ ΓΗ ἴσος· καὶ λοιπὸν ἄρα τὸ ΘΖ τῷ ΒΗ ἐστιν ἴσον.",
+        "en": "But the whole gnomon MNO was also proved equal to the whole CG; therefore the remainder HF is equal to BG.",
+        "cs": "Bylo pak dokázáno, že též celý soudélník MNO je roven celému CG, tedy též zbývající HF = BG.",
+        "cs_mod": "Bylo však také dokázáno, že celý gnómon MNO se rovná celému čtverci CG; po odečtení rovných částí se tedy zbývající čtverec HF rovná zbývajícímu obdélníku BG.",
+        "tools": [
+          "euclidAlg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 10,
+        "op_label": "Důkaz (f · 6/10)",
+        "grc_lat": "edeichthē de kai holos ho MNX gnōmōn holōi tōi GĒ isos; kai loipon ara to THZ tōi BĒ estin ison.",
+        "claim": "Bylo však také dokázáno, že celý gnómon MNO se rovná celému čtverci CG; po odečtení rovných částí se…",
+        "focus": [
+          "tri:MNO",
+          "seg:BG",
+          "seg:CG",
+          "seg:HF"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "καί ἐστι τὸ μὲν ΒΗ τὸ ὑπὸ τῶν ΓΔΒ· ἴση γὰρ ἡ ΓΔ τῇ ΔΗ· τὸ δὲ ΘΖ τὸ ἀπὸ τῆς ΓΒ· τὸ ἄρα ὑπὸ τῶν ΓΔΒ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΓΒ.",
+        "en": "And BG is the rectangle CD, DB, for CD is equal to DG; and HF is the square on CB; therefore the rectangle CD, DB is equal to the square on CB.",
+        "cs": "I jest BG = CD × DB, neboť CD = DG; a HF = CB²; tedy CD × DB = CB².",
+        "cs_mod": "Přitom BG je obdélník sevřený úsečkami CD a DB, neboť CD se rovná DG, a HF je čtverec nad úsečkou CB; obdélník sevřený úsečkami CD a DB se tedy rovná čtverci nad úsečkou CB.",
+        "tools": [
+          "squareOn",
+          "euclidAlg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 10,
+        "op_label": "Důkaz (g · 7/10)",
+        "grc_lat": "kai esti to men BĒ to hypo tōn GDB; isē gar hē GD tēi DĒ; to de THZ to apo tēs GB; to ara hypo tōn GDB ison esti tōi apo tēs GB.",
+        "claim": "Přitom BG je obdélník sevřený úsečkami CD a DB, neboť CD se rovná DG, a HF je čtverec nad úsečkou CB;…",
+        "focus": [
+          "seg:BG",
+          "seg:CB",
+          "seg:CD",
+          "seg:DB",
+          "seg:HF"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "proof",
+        "grc": "ἔστιν ἄρα ὡς ἡ ΔΓ πρὸς τὴν ΓΒ, οὕτως ἡ ΓΒ πρὸς τὴν ΒΔ.",
+        "en": "Therefore, as DC is to CB, so is CB to BD.",
+        "cs": "Pročež DC : CB = CB : DB.",
+        "cs_mod": "Proto platí úměra: jak se má úsečka DC k úsečce CB, tak se má úsečka CB k úsečce BD.",
+        "tools": [
+          "meanProp"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 10,
+        "op_label": "Důkaz (h · 8/10)",
+        "grc_lat": "estin ara hōs hē DG pros tēn GB, houtōs hē GB pros tēn BD.",
+        "claim": "Proto platí úměra: jak se má úsečka DC k úsečce CB, tak se má úsečka CB k úsečce BD.",
+        "focus": [
+          "seg:CB",
+          "seg:CD",
+          "seg:DB"
+        ]
+      },
+      {
+        "step": 12,
+        "part": "proof",
+        "grc": "μείζων δὲ ἡ ΔΓ τῆς ΓΒ· μείζων ἄρα καὶ ἡ ΓΒ τῆς ΒΔ.",
+        "en": "But DC is greater than CB; therefore CB is also greater than BD.",
+        "cs": "Avšak DC > CB; tedy také CB > BD (V. XIV.).",
+        "cs_mod": "Úsečka DC je však větší než úsečka CB; proto je také úsečka CB větší než úsečka BD.",
+        "tools": [
+          "ratioDef5",
+          "ratioDef7"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 10,
+        "op_label": "Důkaz (i · 9/10)",
+        "grc_lat": "meizōn de hē DG tēs GB; meizōn ara kai hē GB tēs BD.",
+        "claim": "Úsečka DC je však větší než úsečka CB; proto je také úsečka CB větší než úsečka BD.",
+        "focus": [
+          "seg:CB",
+          "seg:CD",
+          "seg:DB"
+        ]
+      },
+      {
+        "step": 13,
+        "part": "proof",
+        "grc": "τῆς ΓΔ ἄρα εὐθείας ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΓΒ.",
+        "en": "Therefore, when the straight line CD is cut in extreme and mean ratio, CB is the greater segment.",
+        "cs": "Tedy větší úsečkou přímky CD, když se dělí poměrem krajním a středním, jest BC.",
+        "cs_mod": "Rozdělí-li se tedy úsečka CD vnějším a středním poměrem, je jejím větším dílem úsečka CB.",
+        "tools": [
+          "goldenCut"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 10,
+        "op_label": "Důkaz (j · 10/10)",
+        "grc_lat": "tēs GD ara eutheias akron kai meson logon temnomenēs to meizon tmēma estin hē GB.",
+        "claim": "Rozdělí-li se tedy úsečka CD vnějším a středním poměrem, je jejím větším dílem úsečka CB.",
+        "focus": [
+          "seg:CB",
+          "seg:CD"
+        ]
+      },
+      {
+        "step": 14,
+        "part": "conclusion",
+        "grc": "ἐὰν ἄρα εὐθεῖα γραμμὴ τμήματος ἑαυτῆς πενταπλάσιον δύνηται, τῆς διπλασίας τοῦ εἰρημένου τμήματος ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμα τὸ λοιπὸν μέρος ἐστὶ τῆς ἐξ ἀρχῆς εὐθείας· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Když je tedy čtverec přímky pateronásobkem čtverce z úsečky její, rozdělí-li se řečená úsečka zdvojnásobena jsouc poměrem krajním a středním, větší úsečka je zbývající částí přímky počáteční; což právě bylo dokázati.",
+        "cs_mod": "Je-li tedy čtverec nad úsečkou pětinásobkem čtverce nad některou její částí, pak při rozdělení dvojnásobku této části vnějším a středním poměrem je větším dílem zbývající část původní úsečky; což bylo dokázat.",
+        "tools": [
+          "goldenIdent",
+          "goldenCut"
+        ],
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.2)",
+        "grc_lat": "ean ara eutheia grammē tmēmatos heautēs pentaplasion dynētai, tēs diplasias tou eirēmenou tmēmatos akron kai meson logon temnomenēs to meizon tmēma to loipon meros esti tēs ex archēs eutheias; hoper edei deixai.",
+        "claim": "Je-li tedy čtverec nad úsečkou pětinásobkem čtverce nad některou její částí, pak při rozdělení…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AF"
+        ]
+      },
+      {
+        "step": 15,
+        "part": "specification",
+        "op_label": "Lemma — vymezení tvrzení",
+        "grc": "λῆμμα ὅτι δὲ ἡ διπλῆ τῆς ΑΓ μείζων ἐστὶ τῆς ΒΓ, οὕτως δεικτέον.",
+        "en": "Lemma. That the double of AC is greater than BC is to be proved thus.",
+        "cs": "Výtěžek. Že pak 2 AC > BC, takto třeba dokázati.",
+        "cs_mod": "Lemma. Že dvojnásobek úsečky AC je větší než úsečka BC, dokážeme takto.",
+        "tools": [
+          "transferSeg",
+          "goldenIdent"
+        ],
+        "geom_step": 1,
+        "grc_lat": "lēmma hoti de hē diplē tēs AG meizōn esti tēs BG, houtōs deikteon.",
+        "claim": "Lemma. Že dvojnásobek úsečky AC je větší než úsečka BC, dokážeme takto.",
+        "focus": [
+          "seg:AC",
+          "seg:CB"
+        ]
+      },
+      {
+        "step": 16,
+        "part": "proof",
+        "op_label": "Lemma — důkaz sporem (a · 1/3)",
+        "grc": "εἰ γὰρ μή, ἔστω, εἰ δυνατόν, ἡ ΒΓ διπλῆ τῆς ΓΑ. τετραπλάσιον ἄρα τὸ ἀπὸ τῆς ΒΓ τοῦ ἀπὸ τῆς ΓΑ· πενταπλάσια ἄρα τὰ ἀπὸ τῶν ΒΓ, ΓΑ τοῦ ἀπὸ τῆς ΓΑ.",
+        "en": "If not, let BC be, if possible, double of CA. Therefore the square on BC is quadruple of the square on CA; therefore the squares on BC, CA are five times the square on CA.",
+        "cs": "Nuže, není-li tomu tak, budiž, možno-li, BC = 2 CA. Tedy BC² = 4 CA²; tedy BC² + CA² = 5 CA².",
+        "cs_mod": "Není-li tomu tak, nechť je, je-li to možné, úsečka BC dvojnásobkem úsečky CA. Pak je čtverec nad BC čtyřnásobkem čtverce nad CA, a součet čtverců nad BC a CA je tudíž pětinásobkem čtverce nad CA.",
+        "tools": [
+          "squareOn",
+          "simArea"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "grc_lat": "ei gar mē, estō, ei dynaton, hē BG diplē tēs GA. tetraplasion ara to apo tēs BG tou apo tēs GA; pentaplasia ara ta apo tōn BG, GA tou apo tēs GA.",
+        "claim": "Není-li tomu tak, nechť je, je-li to možné, úsečka BC dvojnásobkem úsečky CA. Pak je čtverec nad BC…",
+        "focus": [
+          "seg:AC",
+          "seg:CB"
+        ]
+      },
+      {
+        "step": 17,
+        "part": "proof",
+        "op_label": "Lemma — důkaz sporem (b · 2/3)",
+        "grc": "ὑπόκειται δὲ καὶ τὸ ἀπὸ τῆς ΒΑ πενταπλάσιον τοῦ ἀπὸ τῆς ΓΑ· τὸ ἄρα ἀπὸ τῆς ΒΑ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΒΓ, ΓΑ· ὅπερ ἀδύνατον.",
+        "en": "But, by hypothesis, the square on BA is also five times the square on CA; therefore the square on BA is equal to the squares on BC, CA: which is impossible. [II. 4]",
+        "cs": "Podmínkou však jest, že BA² = 5 CA²; tedy BA² = BC² + CA², což právě nemožno (II. IV.).",
+        "cs_mod": "Podle předpokladu je však také čtverec nad BA pětinásobkem čtverce nad CA; čtverec nad celou úsečkou BA by se tedy rovnal součtu čtverců nad jejími částmi BC a CA, což je nemožné.",
+        "tools": [
+          "euclidAlg",
+          "squareOn"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "grc_lat": "hypokeitai de kai to apo tēs BA pentaplasion tou apo tēs GA; to ara apo tēs BA ison esti tois apo tōn BG, GA; hoper adynaton.",
+        "claim": "Podle předpokladu je však také čtverec nad BA pětinásobkem čtverce nad CA; čtverec nad celou úsečkou…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:CB"
+        ]
+      },
+      {
+        "step": 18,
+        "part": "proof",
+        "op_label": "Lemma — důkaz sporem (c · 3/3)",
+        "grc": "οὐκ ἄρα ἡ ΓΒ διπλασία ἐστὶ τῆς ΑΓ. ὁμοίως δὴ δείξομεν, ὅτι οὐδὲ ἡ ἐλάττων τῆς ΓΒ διπλασίων ἐστὶ τῆς ΓΑ· πολλῷ γὰρ μεῖζον τὸ ἄτοπον.",
+        "en": "Therefore CB is not double of AC. Similarly we can prove that neither is a straight line less than CB double of CA; for the absurdity is much greater.",
+        "cs": "Tedy není CB = 2 AC. Podobně ovšem dokážeme, že ani menší než CB není dvakrát větší než CA; neboť to je mnohem nemožnější.",
+        "cs_mod": "Úsečka CB tedy není dvojnásobkem úsečky AC. Podobně dokážeme, že dvojnásobkem úsečky CA není ani žádná úsečka menší než CB, neboť spor by byl ještě mnohem větší.",
+        "tools": [
+          "euclidAlg",
+          "ratioDef7"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.2#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "grc_lat": "ouk ara hē GB diplasia esti tēs AG. homoiōs dē deixomen, hoti oude hē elattōn tēs GB diplasiōn esti tēs GA; pollōi gar meizon to atopon.",
+        "claim": "Úsečka CB tedy není dvojnásobkem úsečky AC. Podobně dokážeme, že dvojnásobkem úsečky CA není ani…",
+        "focus": [
+          "seg:AC",
+          "seg:CB"
+        ]
+      },
+      {
+        "step": 19,
+        "part": "conclusion",
+        "op_label": "Lemma — závěr",
+        "grc": "ἡ ἄρα τῆς ΑΓ διπλῆ μείζων ἐστὶ τῆς ΓΒ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the double of AC is greater than CB. Q. E. D.",
+        "cs": "Tedy 2 AC > BC; což právě bylo dokázati.",
+        "cs_mod": "Dvojnásobek úsečky AC je tedy větší než úsečka CB; což bylo dokázat.",
+        "tools": [
+          "transferSeg",
+          "goldenIdent"
+        ],
+        "geom_step": 2,
+        "grc_lat": "hē ara tēs AG diplē meizōn esti tēs GB; hoper edei deixai.",
+        "claim": "Dvojnásobek úsečky AC je tedy větší než úsečka CB; což bylo dokázat.",
+        "focus": [
+          "seg:AC",
+          "seg:CB"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Obrácení věty XIII.1 a jeho užití pro desetiúhelník",
+        "text": "Věta XIII.2 je přesným obrácením věty XIII.1: z AB² = 5 AC² (kde AB = AC + CB) a CD = 2 AC odvozuje, že CB je větším dílem zlatého řezu úsečky CD (neboť CB = (√5 − 1) AC = ((√5 − 1)/2) CD). Eukleidés tuto větu využívá ve větě XIII.9 k důkazu, že součet strany šestiúhelníku a desetiúhelníku vepsaných do téže kružnice je rozdělen zlatým řezem."
+      },
+      {
+        "step": 12,
+        "source": "Role nerovnosti DC > CB v konstrukci",
+        "text": "Aby bod B skutečně dělil úsečku CD (odloženou od C směrem přes B) na části CB a BD = CD − CB, musí být CD = 2 AC přísně větší než CB. Z úměry DC : CB = CB : BD a nerovnosti DC > CB pak podle věty V.14 plyne i CB > BD, takže CB je větším dílem zlatého řezu."
+      },
+      {
+        "step": 15,
+        "source": "Původ Lemmatu (Servítův „Výtěžek“)",
+        "text": "Připojené Lemma (v Servítově terminologii z roku 1907 „Výtěžek“) dokazuje nerovnost 2 AC > BC (algebraicky 2 > √5 − 1, tj. 3 > √5) čistě elementárně sporem pomocí věty II.4: kdyby platilo BC ≥ 2 CA, pak by BA² = (BC + CA)² = BC² + CA² + 2 BC·CA > BC² + CA² ≥ 5 CA², což odporuje předpokladu BA² = 5 CA². Podle Heiberga a Heatha bylo toto lemma pravděpodobně doplněno už ve starověku (snad Hérónem) k formálnímu zajištění kroku 12."
+      }
+    ],
+    "title_en": "If the square on a straight line be five times the square on a segment of it, then, when the double of the said segment is cut in extreme and mean ratio, the greater segment is the remaining part of the original straight line.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:AF",
+        "seg:AH",
+        "seg:BE",
+        "seg:BG",
+        "seg:BH",
+        "seg:CB",
+        "seg:CD",
+        "seg:CG",
+        "seg:CH",
+        "seg:CK",
+        "seg:DB",
+        "seg:HF",
+        "seg:KB",
+        "seg:LH"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:MNO"
+      ]
+    }
+  },
+  {
+    "number": 3,
+    "id": "XIII.3",
+    "book": 13,
+    "roman": "III",
+    "kind": "theorem",
+    "title_cs": "Je-li úsečka rozdělena vnějším a středním poměrem, pak čtverec nad součtem menšího dílu a poloviny většího dílu je pětinásobkem čtverce nad polovinou většího dílu.",
+    "dependencies": {
+      "explicit": [
+        "Def.VI.3",
+        "VI.17",
+        "I.43",
+        "VI.1"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.VI.3 (zlatý řez — dělení vnějším a středním poměrem)",
+        "II.Def.2 (gnómon čtverce)",
+        "I.34 (protější strany rovnoběžníku)"
+      ]
+    },
+    "negative_conditions": [
+      "Úsečka AB musí být v bodě C rozdělena vnějším a středním poměrem tak, že AC je větší díl a CB menší díl, přičemž bod D půlí větší díl AC (AD = DC), takže BD = BC + ½ AC."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "ἐὰν εὐθεῖα γραμμὴ ἄκρον καὶ μέσον λόγον τμηθῇ, τὸ ἔλασσον τμῆμα προσλαβὸν τὴν ἡμίσειαν τοῦ μείζονος τμήματος πενταπλάσιον δύναται τοῦ ἀπὸ τῆς ἡμισείας τοῦ μείζονος τμήματος τετραγώνου.",
+        "en": "If a straight line be cut in extreme and mean ratio, the square on the lesser segment added to the half of the greater segment is five times the square on the half of the greater segment.",
+        "cs": "Když se rozdělí přímka poměrem krajním a středním, čtverec menší úsečky zvětšené o polovici úsečky větší rovná se pateronásobnému čtverci z polovice úsečky větší.",
+        "cs_mod": "Je-li úsečka rozdělena vnějším a středním poměrem, pak čtverec nad úsečkou tvořenou menším dílem a polovinou většího dílu je pětinásobkem čtverce nad polovinou většího dílu.",
+        "tools": [
+          "goldenCut",
+          "goldenIdent"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.3)",
+        "grc_lat": "ean eutheia grammē akron kai meson logon tmēthēi, to elasson tmēma proslabon tēn hēmiseian tou meizonos tmēmatos pentaplasion dynatai tou apo tēs hēmiseias tou meizonos tmēmatos tetragōnou.",
+        "claim": "Je-li úsečka rozdělena vnějším a středním poměrem, pak čtverec nad úsečkou tvořenou menším dílem a…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "εὐθεῖα γάρ τις ἡ ΑΒ ἄκρον καὶ μέσον λόγον τετμήσθω κατὰ τὸ Γ σημεῖον, καὶ ἔστω μεῖζον τμῆμα τὸ ΑΓ, καὶ τετμήσθω ἡ ΑΓ δίχα κατὰ τὸ Δ·",
+        "en": "For let any straight line AB be cut in extreme and mean ratio at the point C, let AC be the greater segment, and let AC be bisected at D;",
+        "cs": "Nuže rozdělme nějakou přímku AB v bodě C poměrem krajním a středním a větší úsečkou buď AC a buď AC v D rozpůlena;",
+        "cs_mod": "Nechť je libovolná úsečka AB v bodě C rozdělena vnějším a středním poměrem, nechť AC je její větší díl a nechť je úsečka AC v bodě D rozpůlena;",
+        "tools": [
+          "goldenCut",
+          "bisectSeg"
+        ],
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "eutheia gar tis hē AB akron kai meson logon tetmēsthō kata to G sēmeion, kai estō meizon tmēma to AG, kai tetmēsthō hē AG dicha kata to D;",
+        "claim": "Nechť je libovolná úsečka AB v bodě C rozdělena vnějším a středním poměrem, nechť AC je její větší…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "specification",
+        "grc": "λέγω, ὅτι πενταπλάσιόν ἐστι τὸ ἀπὸ τῆς ΒΔ τοῦ ἀπὸ τῆς ΔΓ.",
+        "en": "I say that the square on BD is five times the square on DC.",
+        "cs": "pravím, že BD² = 5 DC².",
+        "cs_mod": "tvrdím, že čtverec nad úsečkou BD je pětinásobkem čtverce nad úsečkou DC.",
+        "tools": [
+          "squareOn",
+          "goldenIdent"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti pentaplasion esti to apo tēs BD tou apo tēs DG.",
+        "claim": "tvrdím, že čtverec nad úsečkou BD je pětinásobkem čtverce nad úsečkou DC.",
+        "focus": [
+          "seg:BD",
+          "seg:DC"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "construction",
+        "grc": "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΕ, καὶ καταγεγράφθω διπλοῦν τὸ σχῆμα.",
+        "en": "For let the square AE be described on AB, and let the figure be drawn double.",
+        "cs": "Nuže narýsujme z AB čtverec AE a dvojitě vylinkujme.",
+        "cs_mod": "Sestrojme totiž nad úsečkou AB čtverec AE a narýsujme v něm dvojitý vnitřní dělicí obrazec.",
+        "tools": [
+          "squareOn",
+          "parallel"
+        ],
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "Anagegraphthō gar apo tēs AB tetragōnon to AE, kai katagegraphthō diploun to schēma.",
+        "claim": "Sestrojme totiž nad úsečkou AB čtverec AE a narýsujme v něm dvojitý vnitřní dělicí obrazec.",
+        "focus": [
+          "seg:AB",
+          "seg:AE"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "proof",
+        "grc": "ἐπεὶ διπλῆ ἐστιν ἡ ΑΓ τῆς ΔΓ, τετραπλάσιον ἄρα τὸ ἀπὸ τῆς ΑΓ τοῦ ἀπὸ τῆς ΔΓ, τουτέστι τὸ ΡΣ τοῦ ΖΗ.",
+        "en": "Since AC is double of DC, therefore the square on AC is quadruple of the square on DC, that is, RS is quadruple of FG.",
+        "cs": "Ježto AC = 2 DC, tedy AC² = 4 DC², t. j. RS = 4 FG.",
+        "cs_mod": "Protože úsečka AC je dvojnásobkem úsečky DC, je čtverec nad AC čtyřnásobkem čtverce nad DC, to jest čtverec RS je čtyřnásobkem čtverce FG.",
+        "tools": [
+          "squareOn",
+          "simArea"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 9,
+        "op_label": "Důkaz (a · 1/9)",
+        "grc_lat": "epei diplē estin hē AG tēs DG, tetraplasion ara to apo tēs AG tou apo tēs DG, toutesti to RS tou ZĒ.",
+        "claim": "Protože úsečka AC je dvojnásobkem úsečky DC, je čtverec nad AC čtyřnásobkem čtverce nad DC, to jest…",
+        "focus": [
+          "seg:AC",
+          "seg:DC",
+          "seg:FG",
+          "seg:RS"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ τὸ ὑπὸ τῶν ΑΒΓ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΓ, καί ἐστι τὸ ὑπὸ τῶν ΑΒΓ τὸ ΓΕ, τὸ ἄρα ΓΕ ἴσον ἐστὶ τῷ ΡΣ.",
+        "en": "And, since the rectangle AB, BC is equal to the square on AC, and CE is the rectangle AB, BC, therefore CE is equal to RS.",
+        "cs": "A ježto AB × BC = AC² a AB × BC = CE, tedy CE = RS.",
+        "cs_mod": "A protože obdélník sevřený úsečkami AB a BC se rovná čtverci nad úsečkou AC a CE je obdélník sevřený úsečkami AB a BC, rovná se obdélník CE čtverci RS.",
+        "tools": [
+          "goldenCut",
+          "meanProp"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 9,
+        "op_label": "Důkaz (b · 2/9)",
+        "grc_lat": "kai epei to hypo tōn ABG ison esti tōi apo tēs AG, kai esti to hypo tōn ABG to GE, to ara GE ison esti tōi RS.",
+        "claim": "A protože obdélník sevřený úsečkami AB a BC se rovná čtverci nad úsečkou AC a CE je obdélník sevřený…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:CE",
+          "seg:RS"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "τετραπλάσιον δὲ τὸ ΡΣ τοῦ ΖΗ· τετραπλάσιον ἄρα καὶ τὸ ΓΕ τοῦ ΖΗ.",
+        "en": "But RS is quadruple of FG; therefore CE is also quadruple of FG.",
+        "cs": "Avšak RS = 4 FG, tedy též CE = 4 FG.",
+        "cs_mod": "Čtverec RS je však čtyřnásobkem čtverce FG; proto je také obdélník CE čtyřnásobkem čtverce FG.",
+        "tools": [
+          "equimultiple",
+          "euclidAlg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 9,
+        "op_label": "Důkaz (c · 3/9)",
+        "grc_lat": "tetraplasion de to RS tou ZĒ; tetraplasion ara kai to GE tou ZĒ.",
+        "claim": "Čtverec RS je však čtyřnásobkem čtverce FG; proto je také obdélník CE čtyřnásobkem čtverce FG.",
+        "focus": [
+          "seg:CE",
+          "seg:FG",
+          "seg:RS"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "πάλιν ἐπεὶ ἴση ἐστὶν ἡ ΑΔ τῇ ΔΓ, ἴση ἐστὶ καὶ ἡ ΘΚ τῇ ΚΖ. ὥστε καὶ τὸ ΗΖ τετράγωνον ἴσον ἐστὶ τῷ ΘΛ τετραγώνῳ.",
+        "en": "Again, since AD is equal to DC, HK is also equal to KF. Hence the square GF is also equal to the square HL.",
+        "cs": "Ježto dále AD = DC, též HK = KF. Pročež také GF = HL.",
+        "cs_mod": "Dále, protože úsečka AD se rovná úsečce DC, rovná se také úsečka HK úsečce KF; proto se také čtverec GF rovná čtverci HL.",
+        "tools": [
+          "parallel",
+          "squareOn"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 9,
+        "op_label": "Důkaz (d · 4/9)",
+        "grc_lat": "palin epei isē estin hē AD tēi DG, isē esti kai hē THK tēi KZ. hōste kai to ĒZ tetragōnon ison esti tōi THL tetragōnōi.",
+        "claim": "Dále, protože úsečka AD se rovná úsečce DC, rovná se také úsečka HK úsečce KF; proto se také čtverec…",
+        "focus": [
+          "seg:AD",
+          "seg:DC",
+          "seg:FG",
+          "seg:HK",
+          "seg:HL",
+          "seg:KF"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "ἴση ἄρα ἡ ΗΚ τῇ ΚΛ, τουτέστιν ἡ ΜΝ τῇ ΝΕ· ὥστε καὶ τὸ ΜΖ τῷ ΖΕ ἐστιν ἴσον.",
+        "en": "Therefore GK is equal to KL, that is, MN to NE; hence MF is also equal to FE.",
+        "cs": "Tedy GK = KL, t. j. MN = NE, pročež také MF = FE.",
+        "cs_mod": "Úsečka GK se tudíž rovná úsečce KL, to jest MN se rovná NE; proto se i obdélník MF rovná obdélníku FE.",
+        "tools": [
+          "parallel",
+          "equimultiple"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 9,
+        "op_label": "Důkaz (e · 5/9)",
+        "grc_lat": "isē ara hē ĒK tēi KL, toutestin hē MN tēi NE; hōste kai to MZ tōi ZE estin ison.",
+        "claim": "Úsečka GK se tudíž rovná úsečce KL, to jest MN se rovná NE; proto se i obdélník MF rovná obdélníku FE.",
+        "focus": [
+          "seg:GK"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "ἀλλὰ τὸ ΜΖ τῷ ΓΗ ἐστιν ἴσον· καὶ τὸ ΓΗ ἄρα τῷ ΖΕ ἐστιν ἴσον.",
+        "en": "But MF is equal to CG; therefore CG is also equal to FE.",
+        "cs": "Avšak MF = CG, tedy též CG = FE.",
+        "cs_mod": "Obdélník MF se však rovná doplňku CG; proto se také obdélník CG rovná obdélníku FE.",
+        "tools": [
+          "complements"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 9,
+        "op_label": "Důkaz (f · 6/9)",
+        "grc_lat": "alla to MZ tōi GĒ estin ison; kai to GĒ ara tōi ZE estin ison.",
+        "claim": "Obdélník MF se však rovná doplňku CG; proto se také obdélník CG rovná obdélníku FE.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "κοινὸν προσκείσθω τὸ ΓΝ· ὁ ἄρα ΞΟΠ γνώμων ἴσος ἐστὶ τῷ ΓΕ.",
+        "en": "Let CN be added to each; therefore the gnomon OPQ is equal to CE.",
+        "cs": "Společným přičtěme CN; tedy soudélník OPQ = CE.",
+        "cs_mod": "Přičtěme k oběma společný obrazec CN; gnómon OPQ se tedy rovná obdélníku CE.",
+        "tools": [
+          "euclidAlg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 9,
+        "op_label": "Důkaz (g · 7/9)",
+        "grc_lat": "koinon proskeisthō to GN; ho ara XOP gnōmōn isos esti tōi GE.",
+        "claim": "Přičtěme k oběma společný obrazec CN; gnómon OPQ se tedy rovná obdélníku CE.",
+        "focus": [
+          "tri:OPQ",
+          "seg:CE"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "proof",
+        "grc": "ἀλλὰ τὸ ΓΕ τετραπλάσιον ἐδείχθη τοῦ ΗΖ· καὶ ὁ ΞΟΠ ἄρα γνώμων τετραπλάσιός ἐστι τοῦ ΖΗ τετραγώνου. ὁ ΞΟΠ ἄρα γνώμων καὶ τὸ ΖΗ τετράγωνον πενταπλάσιός ἐστι τοῦ ΖΗ.",
+        "en": "But CE was proved quadruple of GF; therefore the gnomon OPQ is also quadruple of the square FG. Therefore the gnomon OPQ and the square FG are five times FG.",
+        "cs": "Avšak dokázáno, že CE = 4 GF; tedy též soudélník OPQ = 4 FG. Pročež OPQ + FG = 5 FG.",
+        "cs_mod": "Bylo však dokázáno, že obdélník CE je čtyřnásobkem čtverce GF; gnómon OPQ je tedy rovněž čtyřnásobkem čtverce FG, a proto součet gnómonu OPQ a čtverce FG je pětinásobkem čtverce FG.",
+        "tools": [
+          "equimultiple",
+          "euclidAlg"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 9,
+        "op_label": "Důkaz (h · 8/9)",
+        "grc_lat": "alla to GE tetraplasion edeichthē tou ĒZ; kai ho XOP ara gnōmōn tetraplasios esti tou ZĒ tetragōnou. ho XOP ara gnōmōn kai to ZĒ tetragōnon pentaplasios esti tou ZĒ.",
+        "claim": "Bylo však dokázáno, že obdélník CE je čtyřnásobkem čtverce GF; gnómon OPQ je tedy rovněž čtyřnásobkem…",
+        "focus": [
+          "tri:OPQ",
+          "seg:CE",
+          "seg:FG"
+        ]
+      },
+      {
+        "step": 12,
+        "part": "proof",
+        "grc": "ἀλλὰ ὁ ΞΟΠ γνώμων καὶ τὸ ΖΗ τετράγωνόν ἐστι τὸ ΔΝ. καί ἐστι τὸ μὲν ΔΝ τὸ ἀπὸ τῆς ΔΒ, τὸ δὲ ΗΖ τὸ ἀπὸ τῆς ΔΓ.",
+        "en": "But the gnomon OPQ and the square FG are the square DN. And DN is the square on DB, and GF the square on DC.",
+        "cs": "Avšak OPQ + FG = DN. I jest DN = DB² a FG = DC²;",
+        "cs_mod": "Součet gnómonu OPQ a čtverce FG však tvoří čtverec DN; přitom DN je čtverec nad úsečkou DB a GF je čtverec nad úsečkou DC.",
+        "tools": [
+          "euclidAlg",
+          "squareOn"
+        ],
+        "geom_step": 2,
+        "orig_group": "XIII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 9,
+        "op_label": "Důkaz (i · 9/9)",
+        "grc_lat": "alla ho XOP gnōmōn kai to ZĒ tetragōnon esti to DN. kai esti to men DN to apo tēs DB, to de ĒZ to apo tēs DG.",
+        "claim": "Součet gnómonu OPQ a čtverce FG však tvoří čtverec DN; přitom DN je čtverec nad úsečkou DB a GF je…",
+        "focus": [
+          "tri:OPQ",
+          "seg:BD",
+          "seg:DC",
+          "seg:FG"
+        ]
+      },
+      {
+        "step": 13,
+        "part": "conclusion",
+        "grc": "τὸ ἄρα ἀπὸ τῆς ΔΒ πενταπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΔΓ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the square on DB is five times the square on DC. Q. E. D.",
+        "cs": "tedy DB² = 5 DC²; což právě bylo dokázati.",
+        "cs_mod": "Čtverec nad úsečkou DB je tedy pětinásobkem čtverce nad úsečkou DC; což bylo dokázat.",
+        "tools": [
+          "goldenIdent"
+        ],
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.3)",
+        "grc_lat": "to ara apo tēs DB pentaplasion esti tou apo tēs DG; hoper edei deixai.",
+        "claim": "Čtverec nad úsečkou DB je tedy pětinásobkem čtverce nad úsečkou DC; což bylo dokázat.",
+        "focus": [
+          "seg:BD",
+          "seg:D",
+          "seg:DC"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Druhá identita zlatého řezu a její důsledek",
+        "text": "Označíme-li polovinu většího dílu DC = c (takže AC = 2c) a menší díl CB = y, pak ze zlatého řezu (2c + y) · y = (2c)² = 4c² plyne y² + 2cy = 4c². Přičtením c² k oběma stranám dostáváme (y + c)² = 5c², tedy BD² = 5 DC². Odtud podle obrácené věty XIII.2 okamžitě plyne, že sám větší díl AC = 2 DC je bodem B' (kde CB' = CB) rozdělen opět ve zlatém řezu (soběpodobnost zlatého řezu, XIII.5)."
+      },
+      {
+        "step": 3,
+        "source": "„Dvojitý vnitřní obrazec“ (διπλοῦν τὸ σχῆμα)",
+        "text": "Obrat „nechť je narýsován dvojitý obrazec“ (Servít: „dvojitě vylinkujme“) znamená, že uvnitř čtverce AE nad AB vedeme rovnoběžky se stranami čtverce nejen bodem C, ale i bodem D (středem AC). Podél úhlopříčky tak vzniknou tři čtverce: čtverec HL nad AD, čtverec FG nad DC (dohromady tvořící čtverec RS nad AC) a čtverec nad CB (uvnitř čtverce DN nad DB)."
+      }
+    ],
+    "title_en": "If a straight line be cut in extreme and mean ratio, the square on the lesser segment added to the half of the greater segment is five times the square on the half of the greater segment.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:AD",
+        "seg:AE",
+        "seg:BC",
+        "seg:BD",
+        "seg:C",
+        "seg:CE",
+        "seg:D",
+        "seg:DC",
+        "seg:FG",
+        "seg:GK",
+        "seg:HK",
+        "seg:HL",
+        "seg:KF",
+        "seg:RS"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:OPQ"
+      ]
+    }
+  }
+]

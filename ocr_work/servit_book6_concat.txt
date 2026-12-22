@@ -1,0 +1,1354 @@
+=== PDF p.45R ===
+Neboť ježto BG:C= £H: F, tedy obráceně B
+C:BG= F:.EH. AH
+
+Ježtotedy AB:C= DE:FaC:BG=F:.EH,
+tedy po řadě AB: BG = DE: ZH. K:
+
+A ježto veličiny jsou úměrné rozdílově,
+též součetně budou úměrné (V.xvmr.); tedy E
+AG:GB=DH:HE.1 jest také BG: C=EH:F, | D—————-H
+tedy po řadě 4G:C= DH: F (V. xx11.).
+
+Když tedy první veličina má ke druhé týž A
+poměr — —.
+
+XXV.
+
+Když jsou čtyři veličiny úměrou, největší s nej-
+menší jest větší než dvě ostatní.
+
+Čtyřmi veličinami úměrnými buďtež AB, CD, Z, F, totiž buď
+AB:CD=  E:F, a největší z nich buď AB, nejmenší pak /; pravím,
+že (AB4+ F)>(CD+ E).
+
+Nuže dejme tomu, že E= AG a F=CH).
+
+Ježto AB:CD=E:F a E=AG a a
+F=CH, tedy AB:CD—= AG:CH. A ježto g— R BC F
+celek AB má se k celku CD jako část E F
+
+AG k části CH, tedy zbytek. GB bude
+se míti ke zbytku ZD jako celek AB k celku CD (V. x1x.).. Avšak
+AB > (CD, tedy GB > HD (V. xrv.). A ježto 4G= BE a CH=F, tedy
+AG4+F=BE-++CH. A když GB, HD jsou nestejné a GB > HD a ku
+GB přičteme 4G4-F, k HD pak přičteme CH ++ E, vychází z toho
+(AB+ F)>(CDYy E)
+
+v
+
+Když jsou tedy čtyři veličiny úměrou — —.
+
+D
+
+Kniha šestá.
+Výměry.
+
+1. Útvary přímkové jsou si podobny, které mají úhly jednotlivě
+* stejné a strany při stejných úhlech úměrné.
+
+[Zvratné (reciproké) jsou útvary, když v jednom i druhém z nich
+přední i zadní poměry. jsouj+).
+
+3. Pravíme, že přímka jest rozdělena poměrem krajním a středním,
+když větší úsečka má se k menší jako celá k větší).
+Výškou každého útvaru jest kolmice vedená od temene k základně.
+[Pravíme, že poměr z poměrů se skládá, když hodnoty poměrů
+samy sobě násobky jsouce činí nějaký poměr]+).
+
+bo
+
+vB
+
+*) Že AB jest největší, tedy též AB > E, to podmínkou; že CD > F, jde z úměry
+(srv. V. xrv.).
+
++) Vým. 2. nepochází od Eukl., také nejasný (srv. úkol xrv.) Výměr 5. podvržený,
+
+TT) Rozdělení »zlatým řezem«, kdež úsečka větší je střední úměrnou.
+
+=== PDF p.46L ===
+s
+
+I. MG
+
+Trojúhelníkyarovnoběžníky mající stejnouvýšku
+mají se k sobě jako základny.
+
+Buďtež trojúhelníky ABC, ACD a rovnoběžníky EC, CZF o téže
+výšce AC; pravím, že základna BC má se k CD jako A ABC k A ACD
+a rovnoběžník EC k rovnoběžníku CP.
+
+Nuže prodlužme BD na obě strany do bodů H, L a mějme BG, GH
+za rovné základně BC a několik základně CD za rovné, t. DX, KL,
+a veďme spojnice AG, AH, AK, AL.
+
+4 A ježto CB= Ba —= GH, také
+
+Er F A AHG = AGB= ABC (I. xxxvrr.).
+Tedy jakým násobkem základny BC
+je základna HC, takovým násobkem
+trojúhelníku ABC je též A AHC.
+
+/ Z téže příčiny ovšem, jakým násob-
+
+M kem základny CD jest AC, takovým ná-
+/ sobkem trojúhelníku ACD jetéž A ALC;
+H6G BC D K I ajestli HČSCI, též A AHO= ACL,
+a jestli HC > CL, též A AHC > ACL, a jestli HC < CZ, též A AHC <
+ACL. Když tedy jsou čtyři veličiny, dvě základny BC, CD a dva troj-
+úhelníky ABC, ACD, za stejné násobky zkladny BC a trojúhelníku
+ABC vzaty jsou základna HC a MA AHC, základny pak CD a troj-
+úhelníku ADC za jiné jakékoli násobky základna ZC a A ALC;
+a dokázáno, že, jestli HC>CL, též A AHC> ALC, a jest-li stejná,
+stejný, a jest-li menší, menší; tedy BC:CD=—= ABC: ACD.
+
+A ježto KC = 2 ABC a FC=2 ACD (l. xxxiv.) a části mají se
+k sobě jako stejné násobky, tedy A 4BC:4CD = EC: FC. Ježto ovšem
+bylo dokázáno, že BC:CD= ABC: ACD a ABC: ACD = EC: CF, tedy
+
+též BC:CD=—= EC.FO.
+Tedy trojúhelníky a rovnoběžníky mající stejnou výšku — —.
+
+II.
+
+Když se vtrojúhelníku zřídí k jedné straně rovno-
+běžka, protne strany (druhé) trojúhelníku úměrně;
+a když se strany trojúhelníku protnou úmérně, spoj-
+nice průsečíků bude rovnoběžkou (třetí) strany troj-
+úhelníku.')
+
+Nuže veďme v A 4BC k jedné straně BC rovnoběžku DZ;
+pravím, že BD:DA=— CE.EA.
+
+Nuže veďme spojnice BE, CD. .
+
+Tedy A BDE== CDE, neboť jsou na téže základně DJE a mezi
+týmiž rovnoběžkami DE, BC. Jiná pak jakási veličina jest A 4DE.
+Stejné však veličiny mají k témuž týž poměr; tedy A BDE:ADE =
+CDE:ADE. Avšak BDE: ADE=— BD: DA; neboť majíce touž výškou
+
+*.) Druhá část je pravdivá, jen když úměrné úsečky jsou stejnolehlé.
+
+=== PDF p.46R ===
+L]
+
+kolmici vedenou z F k AB mají se k sobě jako základny. Z téže
+příčiny ovšem CDE: ADE=— CE:EA; tedy též BD:DA=(CE: EA.
+
+Ale buďte již strany AB, AC troj- A ;
+úhelníku AC proťaty úměrně, BD: DA=
+CE: EA, a vedena spojnice DF; pravím,
+že jest DE || BC.
+
+Neboť vykonáme.li touž úpravu, ježto
+BD:DA — CE: EA, avšak BD:DA =
+A BDE:ADE a CE: EA = A CDE:ADE,
+tedy též BDE: ADE= CDFÉ:ADEF. Tedy
+A BDE i CDE mají k ADK týž poměr.
+Tedy A BDE= CDF; a jsou na téže
+základně DE. Stejné však trojúhelníky
+a na téže základně jsou též mezi týmiž“
+rovnoběžkami. Tedy DE || BC. B c
+
+Když se tedy v trojúhelníku zřídí k jedné straně — —.
+
+II.
+
+Když se úhel trojúhelníku (na temeni) rozpůlí a
+přímka úhel rozpolující seče též základnu, úsečky zá-
+kladny budou míti týž poměr jako zbývající strany
+trojúhelníku; a mají-li úsečky základny týž poměr
+jako zbývající strany trojúhelníku, přímka vedená od
+vrcholu k průsečíku bude úhel trojúhelníku rozpo-
+lovatíi.
+
+Trojúhelníkem buď ABC a A BAC buď přímkou AD rozpůlen;
+pravím, že BD:CD= BA: AČ.
+
+Nuže veďme z bodu C k DA rovnoběžku CE a prodlužmen BA
+do E. A ježto rovnoběžky AD, EC pro- .
+fala přímka AC, tedy X ACE = CAD. E
+Avšak XCAD vzat za stejný s BAD, :
+tedy též BAD = ACE. Dále. ježto rovno-
+běžky AD, EC proťala: přímka BAE, A
+vnější AX BAD — AEC vnitřnímu. Doká-
+záno pak, že též A AEC— BAD, tedy
+též A ACE — AÉČ ; pročež i strana
+AE= AC. A ježto v A BC k jedné
+straně EC vedena rovnoběžka AD, tedy
+BD:DC= BA:AE(Wl.1.). Avšak AE= B D c
+AC; tedy BD:DC—= BA: AC.
+
+Ale buď již BD:DC —= BA: AC a vedme spojnici 40; pravím, že
+přímka AD A BAC půlí.
+
+Neboť vykonáme-li touž úpravu, ježto BD:DC=—= BA: AC, ale
+též BD: DC = BA: AE, neboť v A BCE jest EC || AD; tedy BA: AC =
+BA:AE. Tedy 4C= AE; pročež i A AEC= ACE. Avšak ZABC =
+BAD vnějšímu. Úhel však 4CE=— CAD střídavému; tedy též X BAD —
+CAD. Tedy přímkou AD A BAC rozpůlen.
+
+Když se tedy (na temeni) úhel v trojúhelníku rozpůlí — —.
+
+=== PDF p.47L ===
+IV.
+
+Vstejnoúhlých trojúhelnícíchúměrné jsou strany
+při stejných úhlech stejnolehlé, které leží proti stej-
+ným úhlům.
+
+Stejnoúhlými trojúhelníky buďtež ABC, DCE' a buď AZ ABC ==
+DCE, XBAC=CDE, XACB = CED; pravím, že v trojúhelnících
+ABC, DCE úměrné jsou strany při stejných úhlech i stejnolehlé, které
+leží proti stejným úhlům.
+
+Nuže BC buď s CE v přímce. A ježto (ZA4BC+ ACB)< 2 R a
+A ACB== DEC, tedy (XABC-+ DEC) < 2 R, pročež BA, ED prodlou-
+žením se setkají. Buďte prodlouženy a stýkejte se v A
+
+r A ježto % DCE = ABC, jest BF || CD.
+
+Dále, ježto A ACB — DEC, jest AC || FE.
+
+-> Tedy FACD jest rovnoběžník; pročež
+
+A FA= DC, AC= FD. A ježto v A FBE
+
+vedena k FE rovnoběžka AC, tedy
+
+BA:AF= BC:CE. Avšak Ař— CD;
+
+tedy BA:CD — BO: CE a střídavě
+
+1D AB: BC—= DC: CZ. Dále, ježto CD || BP,
+
+tedy BC: CE= FD:DE. Avšak FD = AC,
+
+tedy BC:CE= AC: DE a střídavě
+
+BC:CA= CE: ED. Ježto tedy dokázáno,
+
+B c B že AB:BC=DC:CE a'BC:CA=
+CE: ED, stejnořadně tedy B4:40— CD: DE (V. xxI.).
+
+Tedy v stejnoúhlých trojúhelnících úměrné jsou strany — —.
+
+V.
+
+„Když mají dva trojúhelníky strany úměrné, budou
+tytrojúhelníky stejnoúhlé a budou míti tyúhly.stejné,
+proti nimž leží stejnolehlé strany.
+
+4 Buďtež ABC, DEF trojúhelníky mají-
+
+D cími úměrné strany, totiž AB:BC=—=
+
+DE:EF a BC:CA= EF:FD a též
+
+BA:4C= ED :DF); pravím, že A ABC
+
+je stejnoúhlý s A DEP a že úhly, proti
+
+nimž leží stejnolehlé Strany, budou míti
+
+X £ stejné, t. ABC = DEF, BCA = EFD,
+BAC = EDF.
+
+Nuže sestrojme na přímce EF v bodech
+na ní B, F A FEG = ABC a 4 EFG =
+ACB, tedy zbývající X A4— G.
+
+4 Tedy A ABC je stejnoúhlý s A EGF.
+Pročež v trojúhelnících ABC, EGF strany při stejných úhlech i stejnolehlé
+proti stejným úhlům ležící jsou úměrné; tedy AB:BC = GE:EP.
+Avšak dáno jest, že AB:BC—= DE:EF; tedy DE:EF— GE: EF. Tedy
+DE, GW mají k EF týž poměr; pročež DE=GE. Z téže příčiny ovšem
+
+2 C
+
+=== PDF p.47R ===
+87
+i DF= GF. Ježto tedy DL=HG a společnou 1F, dvě tedy DJů, BF
+dvěma GE, ÉF jednotlivě rovny jsou, i základna DF= FG; tedy
+A DEF=GEF a NA DEP=GEF i ostatní úhly rovny ostatním úhlům,
+proti nimž leží stejné strany. Tedy též ADFÉ=sGFE a Z BDF=
+EGF. A ježto A FPED—= G BEF, avšak GEF= ABC, tedy též X ABC =
+DEF. Z téže příčiny ovšem též A ACB= DFE a též A 4=D. Tedy
+A ABC je stejnoúhlý s ANA DEF.
+
+Když tedy mají dva trojúhelníky strany úměrné — —.
+
+VL.
+
+Když mají dvatrojúhelníky po jednou úhlu stejném
+a strany při stejných úhlech úměrné, ty trojúhelníky
+budou stejnoúhlé a budou míti ty úhly stejné, proti
+nimž leží stejnolehlé strany.
+
+Buďtež A4BC, DEF trojúhelníky majícími jeden úhel B4C jednomu
+úhlu EDF rovný a při stejných úhlech
+úměrné strany, tak že BA: AC— ED: DF; A D
+pravím, že A ABC je s A DEF stejno-
+úhlý a bude míti <X ABC stejný s DEF
+a AXACB s DFE.
+
+Nuže buď sestrojen na přímce DF a
+
+v bodech na ní DJ, F A FDG kterémukoli
+z úhlů BAC, EDF rovný a A DFG rovný
+úhlu ACB, tedy zbývající A B=G. Tedy
+A ABC je s A DGF stejnoúhlý. Tedy
+BA:4C=GD:DF.Dáno však, že BA:AC=
+ED:DF; tedy též ED:DF=GD:DF.
+Pročež ED=DG a společnou DF; obě B vd
+tedy ED, DF rovny oběma GD, DF
+i AX BDF=GDF, tedy základna EF=GF a A DEF= GDF, i ostatní úhly
+budou rovny ostatním, proti nimž leží stejné strany. Tedy A DFG =
+DFE, A DGF— DEF. Avšak A DFG=—= ACB, tedy též A ACB= DFE.
+Dáno však, že též A BAC= EDF; tedy též zbývající X B= E; tedy
+A ABC je s trojúhelníkem DEF stejnoúhlý.
+
+Když tedy mají dva trojúhelníky po jednom úhlu — —.
+
+VIL
+
+Když majídvatrojúhelníky pojednom úhlustejnénm
+strany pak při jiných úhlech úměrné, z ostatních pak
+úhlů jeden druhý zároveň buď menší nebo nemenší
+pravého, stejnoúhlé budou ty trojúhelníky a stejné
+budou míti ty úhly, při nichž úměrné jsou strany.
+
+Buďtež 4BČ, DEF trojúhelníky majícími po jednom úhlu stejném,
+t. AX BAC=—= EDF, a při jiných úhlech ABC, DEF úměrné strany,
+AB:BC= DE: EF, z ostatních pak úhlů C, F dříve oba zároveň menší
+
+-
+
+=== PDF p.48L ===
+pravého; pravím, že A ABC s DEF je stejnoúhlý i bude Z ABC =
+ZJEF i patrně úhel zbývající C= F.
+
+Neboť není-li AX ABC= DEF, jeden
+
+A
+D z nich je větší. Větším buď A ABC
+l sestrojme na přímce AB av bodě na
+ní BAABG = DEF. A ježto 3A4=D
+| a ABG = DEF, tedy zbývající A AGB =
+DFE. Tedy AABG je s *DEFstejnoúhlý;
+P pročež 4B: BG = DE: EF. Dáno však, že
+db i DE:EF— AB: BC, tedy AB má ku BC
+C
+B
+
+iku BG týž poměr; tedy BC= BG. Protož
+
+i XAC=BGC. Dáno však, že AC< R;
+
+tedy též A BGC < R; pročež úhel jeho
+
+vedlejší AGB > R. I dokázáno, že roven
+
+úhlu P; tedy též AX F> R. Dáno však,
+
+že jest pravého menší; což právě nesrovnalost. Tedy není A ABC
+nestejný s DEP, tedy je stejný. Jest pak i AXA =D, tedy též zbývající
+AlC= F. Tedy A4BCs DE je stejnoúhlý.
+
+A Nuže již dejme tomu, že zase i AC
+
+i XF není pravého menší; pravím opět,
+
+p že též takto A ABC je s A DEF stejno-
+
+úhlý. -
+
+Neboť vykonáme-li touž úpravu, po-
+dobně dokážeme, že BC=BG; pročež
+
+ZE i XC=BGC. Avšak XC není menší
+
+A než pravý, tedy ani AX BGC není pravého
+menší. Tedy v A BGC dva úhly nejsou
+
+G é menší dvou pravých; což právě nemožno.
+
+Tedy opět AX ABC není nestejný s X DEF,
+tedy je stejný. Jest pak i AX4= D; tedy
+zbývající AC= F. Pročež A ABC a DEF jsou stejnoúhlé,
+
+Když tedy mají dva trojúhelníky po jednom úhlu stejném — —,
+
+0
+
+(ad
+
+VIIL
+
+Když se v pravoúhlém trojúhelníku vede od pra-
+vého úhlu na základnu kolmice, trojúhelníky při kol-
+mici jsou podobny celému navzájem.
+
+Pravoúhlým trojúhelníkem buď ABC a jeho pravým úhlem BAC
+a vedme z A k BC kolmici AD; pravím, že A ABD i A ADC jsou
+podobny trojúhelníku ABC i také navzájem.
+
+Neboť ježto AX BAC — ADB, neboť oba bravé, a společným obou
+trojúhelníkův ABC i ABD jest 3 B, tedy zbývající A ACB — BAD;
+tedy A 4BC s A 4BD je stejnoúhlý; tedy ZC proti pravému úhlu
+v A ABC má se k BA proti pravému úhlu v A ABD jako sama 4B
+proti XC v A ABC k BD proti stejnému X BAD v A ABD a rovněž
+jako AC: AD proti X B, oběma trojúhelníkům společnému. Tedy
+A ABC s ABD je stejnoúhlý a má strany při stejných úhlech úměrné.
+
+=== PDF p.48R ===
+80
+
+Tedy A ABC ABD. Podobně ovšem.dokážeme, že též A ADC-v ABC;
+a tak ABD i ADC podoben je celému A BC.
+Pravím ovšem, že A 4BD a A ADC 4
+jsou si také navzájem podobny. .
+Neboť ježto A BDA = BR = A ADC,
+avšak zajisté dokázáno, že též X BAD =
+C, tedy také zbývající X B = DAC;
+pročež A ABD s A ADC je stejno- ú
+úhlý. Tedy jako se má BD proti Z Ď 4
+A BAD v NABC. k DA proti aAC
+(= X BAD) v A ADC, tak sama AD proti ZB v MA ABD k DC
+proti AX DAC v A ADC, stejnému s X B, a rovněž jako BA: AC
+proti úhlům pravým; tedy A ABD w A ADC. |
+
+Když se tedy v pravoúhlém trojúhelníku — —.
+
+Důsledek.
+
+Z toho zajisté patrno, že, když se v pravoúhlém trojúhelníku
+od úhlu pravého vede k základně kolmice, kolmice ta je střední
+úměrnou úseček základny ; což se právě mělo dokázati.
+
+IX.
+
+Odpřímky dané odřizni určenou několikátou část
+Danou přímkou buď 48; má se tedy od přímky AB určená
+několikátá část odříznoutí.
+Určena tedy buď třetina. Vedme z A c
+nějakou přímku AC. aby s AB svírala
+jakýkoliv úhel, a vezměme na AC jakýkoli
+bod D a buď A4D= DE= EC, i vedďme
+spojnici BC a z D rovnoběžku kní DF.
+Ježto tedy v A 4BC k jedné straně
+BCvedena rovnoběžka FD, tedy CD:DA=
+BF: FA, avšak CD=2 DA, tedy též
+BF=2 FA; pročež BA=3 A7.
+
+Tedy od přímky dané AB odříznuta — —.
+
+4 p. B
+
+X.
+
+Danou přímkou nerozdělenourozdělpodobnědané
+rozdělené. |
+
+Danou přímkou nerozdělenou buď AB, AC pak rozdělenou
+a bodech JD, ZS a postaveny buďte tak, aby svíraly jakýkoliv úhel,
+
+8
+
+=== PDF p.49L ===
+90
+
+a vedena buď spojnice CB a z D, Z, vedeny
+buďte rovnoběžky s BC, totiž DF, EG,
+a z D rovnoběžná s AB, t. DHK.
+Tedy FH i HB jsou rovnoběžníky ;
+pročež DH=FG, HK=GB. A ježto v
+A DKC k jedné straně KC vedena rovno-
+běžka HZ; tedy CE:ZD= KH: HD.
+Avšak KH=BG a HD=GFR. Tedy 3
+CE:FZD= BG:GF. Dále ježto VAÁAAGE 5
+k jedné straně GZ vedena rovnoběžka
+FD, tedy ED:DA= GF: FA. Dokázáno
+pak,že CF: ED= BG: GPF ;tedy CE:ED=
+BG:6GF a ED:DA=GF: FA,
+Tedy daná přímka nerozdělená AB rozdělena jest — —.
+
+Xl
+Dány-li dvě přímky, najdi třetí s nimi úměrnou.
+A Danými dvěma přímkami buďte BA, AC
+a buďte sestaveny, aby svíraly jakýkoliv
+úhel. Má se tedy ku přímkám BA, AC
+nalézti třetí úměrná.
+B, Nuže prodlužme je do bodů D, £ a buď
+c AC= BD avedďme spojnici BC a z D k ní
+rovnoběžku DZ.
+Ježto tedy Ý A 4DZ k jedné straně DE
+vedena rovnoběžka B0, AB:BD= AC :CZ.
+A BD= AC, Tedy AB: AC— AC: CZ.
+Dány-li tedy dvě přímky AB, AC nale-
+p zena — =.
+
+XIT.
+
+Ke třem daným přímkám najdi úměrnou čtvrtou.
+
+Danými třemi přímkami buďtež A, B,
+
+4: C; má se tedy k A, B, C nalézti čtvrtá
+(Z úměrná.
+
+Stranou buďte dvě přímky DE, DF
+a svírejte úhel £DPF, a buď A= DG,
+B= GE, C= DH; ake spojnici GH buď
+vedena z Z rovnoběžka ZP.
+
+Ježto tedy v A DEF k jedné straně
+Z£/' vedena rovnoběžka G H, tedy
+DG:GE= DH :HřF Avšak DG = A, GE=
+B a DH=C); tedy A4:B=C:HF.
+
+Ke třem tedy daným přímkám 4, B,
+D ad F C nalezena — —.
+
+") Ve vyd. Heibergově přímky A, B, C, při XI., náleží však patrně ke XU.
+
+=== PDF p.49R ===
+MF
+
+XIHT
+
+Ke dvěma daným přímkám najdi střední úměrnou.
+Danými dvěma přímkami buďtež AB, BC; má se tedy k AB, BC
+nalézti střední úměrná.
+Buďte v přímce, a na AC narýsujme polokruh ADC a veďme
+z bodu B na přímce AC kolmici BD a
+spojnice AD, DC. D
+Ježto X ADC je v polokruží, jest
+pravý. A ježto v pravoúhlém M ADC
+od pravého úhlu na základnu vedena
+kolmice, tedy DZ je střední úměrnou
+úseček základny AB, BC (VI. vm. důsl.).
+Ke dvěma tedy daným přímkám AB, 4 B o
+BO nalezena — —.
+
+XIV.
+
+Ve stejných a stejnoúhlých rovnoběžnících strany
+při stejných úhlech jsou k sobě v poměru obráceném;
+a rovnoběžníky stejnoúhlé, jichž strany při stejných
+úhlech jsou k sobě v poměru obráceném, jsou sirovny.
+
+Stejnými a stejnoúhlými rovnoběžníky buďtež 4B, BC a mějte
+stejné úhly při B, a DB, BE buďte v přímce, tedy v přímce jsou též
+FB, BG. Pravím, že v AB, BC strany při stejných úhlech jsou k sobě
+v obráceném poměru, t.j. že DB:BE=GB: BF.
+
+Nuže doplňme rovnoběžnik EF. Ježto F [9]
+tedy 4B= BC a jest mimo to FPE, tedy
+AB: FE= BC: FE. Avšak AB:FE=
+DB:BE a BC:FE=GB:BF (VI. 1).
+Pročež také DB:BE=:GB:BF. Tedy v
+rovnoběžnících AB, BC jsou strany při B G
+stejných úhlech v obráceném poměru.
+
+Avšak buď již DB:BE= GB:BF,
+pravim, že AB = BC.
+
+Neboť ježto DB:BE=—=GB:BF, avšak
+DB:BE—=— AB:FE a GB:BP—= BC.FE,
+tedy též AB: FE= BC: FF; pročež AB =
+BC. A D
+
+Tedy ve stejných a stejnoúhlých rovnoběžnících — —.
+
+XV.
+
+Ve stejných trojúhelnících, jež mají po jednom
+úhlu stejném, strany při stejných úhlech mají poměr
+obrácený; a trojúhelníky, jež mají po jednom úhlu
+stejném a jichž strany při stejných úhlech mají poměr
+obrácený, jsou si rovny.
+
+Stejnými trojúhelníky buďtež ABC, ADE abuď ZBAC= DAE,;
+
+=== PDF p.50L ===
+92
+
+pravím, že v trojúhelnících ABC, ADE strany při stejných úhlech jsou |
+k sobě v poměru obráceném, t. j. že CA4:A4D=—= EA: AB.
+Nuže buďte položeny tak, aby C4
+c s AD byla v přímce; v přímce je tedy *
+též HA s AB. I veďme spojnici BD.
+B Ježto A 4BC— "ADE a jiný jest BAD, i
+tedy CAB:BAD — EAD:BAD. Avšak |
+CAB:BAD = CA:AD a BAD: BAD = |
+EA: AB. Tedy CA:AD— EA:AB. Tedy
+v trojúhelnících ABC, ADF strany při
+stejných úhlech jsou k sobě v obráceném »
+poměru ;
+| Nuže již buďte v A 45C, ADE strany |
+m v obráceném poměru, a.to CA4:AD = |
+Ke E EA:AB; pravím, že A 4BC= ADE.
+Neboť vedeme:li opět spojnici BD,
+ježto CA4A:AD = EA: AB, avšak CA: AD—= BAC:BAD, a EA4:AB=
+BAD: BAD; tedy ABC:BAD = FAD:BÁAD. Tedy oba A ABC, EAD
+k BAD mají týž poměr. Tedy 4ABC— BAD.
+Tedy ve stejných trojúhelnících, jež mají — —.
+
+XVI.
+
+Když jsou čtyři přímky úměrou, pravoúhelník
+objímaný krajními rovnáse pravoúhelníku objímanému
+středními; a když pravoúhelník objímaný krajními
+rovná se pravoúhelníku objímanému středními, ty
+čtyři přímky budou úměrou.
+
+Buďtež úměrou čtyři přímky AB, CD, E, F, totiž AB:CD =
+Z: F; pravím, že pravoúhelník z AB, F rovná se pravoúhelníku z CD, E.
+
+Veďme z bodů A, C ku
+
+a 7 přímkám AB, CD kolmice AG,
+
+CH abuď AG = F aCH = F),
+
+i doplňme rovnoběžníky ZG,
+DH.
+
+A ježto AB:CD=E.F a
+
+A B BE=CH, F=AG, tedy AB:CD=
+
+C p CH:AG. Tedy v rovnoběžní-
+
+cích BG, DH strany při stej-
+
+FP, ných úhlech?%) jsou k sobě
+
+v poměru obráceném. Ve kte-
+
+rých však stejnoúhlých rovnoběžnících strany při stejných úhlech
+
+mají k sobě poměr obrácený, ty jsou si rovny (VI. x1v.); tedy BG —
+
+DH. I jest BG z AB, F, neboť 4G = F, a DH z CD, E, neboť K —
+
+CH. Tedy pravoúhelník z AB, F rovná se pravoúhelníku z CD, E.
+
+Avšak již buď pravoúhelník z 4B, F roven pravoúhelníku z CD,
+E; pravím, že ty čtyři přímky budou úměrou, t. AB:CD=H: F.
+
+o
+
+%) Všecky rovnoběžníky lze zajisté proměniti v stejnoúhlé.
+
+=== PDF p.50R ===
+va
+
+Neboť vykonáme-li touž úpravu; ježto ABxX F=CDxEaAB>x< F
+jest BG, neboť AG=F, a CD>wE jest DH, neboť CH= E; tedy
+
+'B(ř= DH, a jsou stejnoúhlé: V rovnoběžnících však stejných a stejno-
+
+úhlých strany při stejných úhlech mají se k sobě v obráceném poměru.
+Tedy 4B:CD = CH : AG. Avšak CH= E, AG = F stedy AB:CD=EBE:F.
+Když jsou tedy čtyři přímky úměrou, pravoúhlelník — —.
+
+XVII
+
+Když jsou tři přímky úměrou pravoúhelník objí-
+maný krajními rovná se čtverci ze střední; a když
+pravoúhelník objímaný krajními rovnáse čtverci ze
+střední, ty tři přímky budou úměrou.
+
+Buďtež úměrou tři přímky A, B, C, t. A:B= B:C; pravím, že
+pravoúhelník z A, C rovná se čtverci z B.
+
+Buď D—= B. A ježto 4: B=B:Ca B=D, A
+tedy A4: B = D:C. Když pak jsou čtyři
+přímky úměrou, právoúhelník z krajních B" D Mj
+rovná se pravoúhelníku ze středních ; tedy
+AxC=BxD. Avšak B>x D=B", neboť c—
+B= D; tedy A>wx(C= B.
+
+Avšak již buď 4>< C= B*; pravím, že A:B= B:C.
+
+Neboť vykonáme-li touž úpravu, ježto 4><C= B?, avšak B—
+B>D, nebot B=D), tedy AxXC=BxD. Když pak pravoúhelník
+z krajních roven provoúhelníku ze středních, ty čtyři přímky jsou
+úměrou. Tedy 4:B=D:C. Avšak B=D; tedy A:B=B.C.
+
+Když jsou tedy tři přímky úměrou, pravoúhelník — —.
+
+XVIII.
+
+Na dané přímce narýsuj útvar přímkový danému
+útvaru přímkovému podobný a podobně položený
+(stejnolehlý).
+
+Danou přímkou buď AB a daným útvarem přímkovým CE; má
+se tedy na přímce AB narýsovati útvar přímkový, útvaru CF podobný
+a podobně položený.
+
+Veďme spojnici D/F a zřiďme na přímce AB a v bodech na ní
+A, B úhel GABR=C a ZABG = CDF. E
+Tedy zbývající AXCFD=— AGB; pročež
+A FCD je s A GAB stejnoúhlý. Tedy r
+FD:GB=FO:GA= CD: AB. Opětzřiďme
+na přímce BG a v bodech na ní B, G
+A BGH = DFE a 4 GBH — FDE. Tedy G
+zbývající A F—= H; pročež A FDE s
+A GBH je stejnoúhlý; tedy FD:GB—=
+FE:GH= ED:HB. Dokázáno pak, že
+též FD: GB—= FC :GA=CD:AB;tedy též
+FC:AG=CD:AB=FE:GH= ED:HAB. © DA B
+A ježto ACFD=AGB a ADFE=BGH, tedy celý CFE= AGH.
+
+=== PDF p.51L ===
+pa
+
+Z téže příčiny ovšem též ACDE— ABH; jest pak též X C=4 a
+XE—H. Tedy AH s CE je stejnoúhlý, a mají strany při stejných
+
+úhlech úměrné. Tedy útvar přímkový AH jest podoben útvaru přímko-
+
+Tedy na dané přímce AB narýsován útvar přímkový — —.
+
+XIX.
+
+Podobné trojúhelníky mají se k sobě jako dvoj-
+moci stejnolehlých stran.)
+
+Podobnými trojúhelníky buďtež ABC, DEF a buď AXB8=ZFa
+AB : BC = DE: EF, takže BO je stejnolehlá s Z£ZF; pravím, že
+A ABC:DEF= BO: EF",
+
+Nuže vezměme k BC, EF za třetí úměrnou BC, tak aby byla
+BC: EF= EF:BG, a vedme spojnici AG.
+
+Ježto tedy 4B:BC — DE:EF, tedy
+
+p) střídavě 4B:DE= BC:EF. — Avšak
+
+A BC: EF—= EF: BG. Tedy též AB:DE=
+
+f£F: BG; tedy v trojúhelnících ABG,
+
+DEF strany při stejných úhlech jsou
+
+k sobě v obráceném poměru. Trojúhel-
+
+E PF níky pak mající po jednom úhlu stejném,
+
+když strany jejich při stejných úhlech
+
+mají k sobě poměr obrácený, jsou stejné.
+
+c Tedy A 4BG = DEF (VI. xy). A ježto
+
+B a BC: EF= EF:BG a když jsou tři pří
+
+: = : a když jsou tří přímky
+
+úměrou, první má se ke třetí jako čtverec
+
+prvé ke čtverci druhé (V. vým. 9.), tedy BC: BG — BC*:EF*. Avšak
+
+(B : BG —= M ABC : ABG; tedy též A ABC: 4BG = BC*: EF*.
+A A 4BG = DEF; tedy též A ABC: DEF— BC?: EF?
+Tedy podobné trojúhelníky mají se k sobě — —.
+
+Dáůsledek.
+
+Z toho zajisté patrno, když tři přímky jsou úměrou, že se má
+první ke třetí jako útvar z první k útvaru z druhé podobnému a
+podobně sestrojenému.*“)
+
+XX.
+
+Podobné mnohoúhelníky rozdělují se v trojúhel-
+níky podobné a počtem rovné is celky stejnolehlé; a
+mnohoúhelník má se k mnohoúhelníku (podobnému)
+
+jako dvojmoci stejnolehlých stran.
+
+*) Eukl. dí: šv čmAxolov. Aóye čo, t. j. M:N=axa:bxb.
+% Slovem útvar (stčog) dle výkladu předcházejlcího míní se číverec; důsledek však
+nevysvítá z výkladu, nýbrž zakládá se na vým. 9. knihy V., pravdivém, ale nedokázaném.
+
+=== PDF p.51R ===
+Ku)
+
+oř
+
+Podobnými mnohoúhelníky búďtěž ABCDÉ, FGHKL a buď AR
+stejnolehlou s FG; pravím, že mnohoúhelníky ABCDE, FGHKL voz-
+dělují se v trojúhelníky podobné a počtem rovné a s celky stejno:
+lehlé, a že ABCDE:FGHKL= AB":.FG".
+
+Veďdme BE, EC, GL, LH.
+
+A ježto ABCD w FGHKL, X BAE— GFL, a BA: AE==GF: FL.
+Ježto tedy dva trojúhelníky ABF, FGL
+mají po jednom úhlu stejném a strany
+při stejných úhlech úměrné, tedy A 4BE
+je s A FGL stejnoúhlý, pročež i podobný;
+tedy A ABE— FGL. Jest pak i celý
+A EBC= FGH pro podobnost mnoho-
+úhelníků, tedy zbývající A EBC= LGH.
+A ježto A ABE-VvFGL a proto EB:BA=
+LG: (F, avšak zajisté též pro podobnost
+mnohoúhelníkův 4B:BC= FG:GH, tedy
+po řadě EFB:BC=LG:GH i strany při stejných úhlech EBC, LGH
+jsou úměrné; tedy A EBC s LGH je stejnoúhlý, pročež i A EBC-LGH.
+Z téže příčiny ovšem též A ECD-wvLHK. Tedy podobné mnohoúhelníky
+ABCDE, FGHKL rozdělují se v trojúhelníky podobné a počtem rovné.
+
+Pravím, že také s celky stejnolehlé, t. j. tak, že úměrné jsou
+trojúhelníky a předními členy jsou ABE, EBC, ECD a jejich zadními
+FGL, LGH, LHK, a že ABCDE má se k FGHKL jako dvojmoci
+stejnolehlých stran t. j. AB% ku FG?
+
+Nuže veďme spojnice AC, FH. A ježto pro podobnost mnoho-
+úhelníkův A ABC= FGH a AB: BC= FG: GH, A ABC s FGH je stejno-
+úhlý; tedy ABAC= GFHa ZBCA=—GRP. A ježto 3 BAM = GFN a
+též ABM= FGN, tedy též zbývající Z AMB = == FNG. Tedy n ABM je
+s FGN stejnoúhlý. Podobně ovšem dokážeme, že též A BMC s GNH
+je stejnoúhlý. Uměrou tedy jest AM:MB= FN: NGaBM:MC= GN: NH,
+protož také po řadě AM: MC= FN:NH. Avšak AM:MC= ABM: MBC=
+AME: EMC, neboť mají se k sobě jako základny. Tedy též jako se
+má jeden z předních členů k jednomu zadnímu, tak součet předních
+ksoučtu zadních ; tedy D AMB:BMC—= ABE: CBE. Avšak AMB :BMC=
+AM:MC; tedy též AM:MC=20 ABE: BBC Z téže příčiny ovšem též
+FN:NH=FGL:GLH.Ijest AM:MC—= FN: NH;tedytéž NABE:BEC=
+FGL:GLH astřídavě A ABE:FGL= BEC:GLH. Podobně ovšem do-
+kážeme zřídíce spojnice BD, GK, že též BEC:LGH= ECD.LHK.
+A ježto DABE:FGL = EBC:LGH a rovněž ECD: LHK, tedy též jak
+se má jeden přední k jednomu zadnímu členu, tak součet předních
+k součtu zadních; tedy MA ABE:FGL—= ABCDE:FGHKL. Avšak
+A ABC:FGL= AB*:FG? — strany stejnolehlé čtverec ke čtverci strany
+stejnolehlé —; neboť podobné trojúhelníky mají se k sobě jako čtverce
+stejnolehlých stran (VI. x1x.). Tedy také ABCDE: FGHKL= AB*: FG?,
+
+Tedy podobné mnohoúhelníky rozdělují se — —.
+
+Důsledek.
+
+A rovněž tak i o čtyřúhelnících dokážeme, že se maií k sobě
+jako čtverce stejnolehlých stran. Dokázáno pak to také o trojúhel-
+
+=== PDF p.52L ===
+00
+
+nících; pročež i vůbec podobné útvary přímkové mají se k sobě jako
+čtverce stejnolehlých stran; což právě bylo dokázati.%)
+
+XXI.
+
+Útvary témuž útvaru přímkovému podobné jsou
+též navzájem podobné.
+Nuže buďtež oba útvary přímkové A,
+B útvaru C podobny; pravím, že též
+> Aw B.
+
+A Z Ježto totiž 4 w C, jsou stejnoúhlé a
+| mají strany při stejných úhlech úměrné.
+Dále, ježto BC, jsou stejnoúhlé a mají
+strany při stejných úhlech úměrné. Tedy
+A i B jsou s C stejnoúhlé a mají s ním
+strany při stejných úhlech úměrné (pročež
+C > | i A s B je stejnoúhlý a mají při stejných
+úhlech úměrné strany). Tedy Aw B, což
+
+právě bylo dokázati.
+
+XXII.
+
+Když jsou čtyři přímky úměrou, též přímkové
+útvary nanich podobné a podobně sestrojené budou
+úměrou; a když přímkové útvary nanich podobné a
+podobně sestrojené budou úměrou, též přímky samy
+budou úměrou.
+
+Čtyřmi přímkami úměrnými buďtež AB, CD, £F, GH, totiž
+AB:CD= EF:GH, a narýsujme na AB, CD útvary přímkové podobné
+
+a podobně položené KAB, LCD a na
+
+K z BEF, GH podobné a podobně položené
+MF, NH; pravím, že KAB: LCD —
+ZR MF:NH.
+Á c D Nuže za třetí úměrnou přímek AZ,
+M) CD vezměmež O a přímek EF, GH za
+v třetí úměrnou P. A ježto 4B:CD =
+
+EF:GH a CD:0= GH:P"), tedy po
+řadě 4B:0 —= fFKF:P (V.xxi.). Avšak
+zr AB:0—= KAB:LCDaEF:P= MF: NH9);
+
+S tedy KAB:LCD= MF: NH.
+/ | Avšak buď již KAB:LCD— MF:NH;
+7 R
+
+pravím, že též AB:(D= EF:GH. Neboť
+není-li AB:CD=EF:.GH,buď 4B:CD=
+FF:OR, a narýsujme na OF útvar přím-
+kový SR útvaru MF i NH podobný a podobně položený.
+
+o9
+
+*) Následuje ještě druhý důsledek, avšak nepochybně není Eukleidův.
+
+) AB:CD=CD:0, EF:GH=GH:P, a ježto AB:CD== EF:GH. z toho
+CD:0=GH.P.
+
+% To jde z úměr AB:CD= CD:0, EF:GH= GH: P (VL. xix. důsl.),
+
+=== PDF p.52R ===
+v7
+
+Ježto tedy AB:CD—— EF:OR a narýsovány na A5, CcD útvary
+podobné a podobně položené KAB, LCD a na EF, OR podobné a
+podobně položené MF, SR, tedy KAB:LCOCD= MF: SR. Podmínkou
+však, že též KAB:LCD = MF :NH; tedy též MF:SR=—= MF: NH. Tedy
+MF i k NH i k SR má týž poměr; tedy NH== SR. Jest pak mu
+i podoben i podobně položen; tedy GH== OR. A ježto AB:CD=
+EF:OR a OR=GH, tedy AB:CD=EBEF:GH.
+
+Když jsou tedy čtyři přímky úměrou, též přímkové — —.9
+
+XXIII.
+
+Stejnoúhlé rovnoběžníky mají se ksobě jako po-
+měry jejich stran.'9)
+Stejnoúhlými rovnoběžníky buďtež AC, CF, tak že Z BCD =
+ECG; pravím, že 4C má se k CF jako poměry jejich stran.
+Nuže buď BC s CG v přímce; tedy v přímce je též DC s CE.
+I doplňme rovnoběžník DG a buď vedle nějaká přímka K a buď
+BO:CG=K:LaDC:CE=L:M.
+Tedy poměry K:L a L:M A D H
+jsou stejné s poměry stran BC:CCG | |
+G
+
+a DC:CE. Avšak poměr K:M
+je složen z poměrů K:LaL:M,
+proto též K k M má poměr slo- Z [6] K
+
+žený z poměrů stran."") A ježto z
+BC:CG= AC:CH, avšak BC:CG= mmm
+K:L, tedy též K:L== AC:CH. M
+Dále, ježto DC:CE — CH.CHF, F P
+
+avšak DC:CE=—= L: M, tedy též
+
+L:M=CH:CF. Ježto tedy dokázáno, že K:1L=AC:CH a L:M=
+CH:CF, tedy po řadě K:M= AC:CF. Avšak Kk M má poměr slo-
+žený z poměrů stran, tedy též 4C k CF má poměr složený z poměrů
+stran.*?)
+
+Tedy stejnoúhlé rovnoběžníky mají se k sobě jako poměry jejich
+
+stran
+
+XXIV.
+
+V každém rovnoběžníkujsou rovnoběžníky, jimiž
+prochází úhlopříčka, podobny celémuisobě navzájem.
+
+9% Následuje »výtěžek< (Afipo), avšak nejspíše nikoliv Eukleidův.
+
+10) Míní se strany při stejných úhlech, aby krajními i vnitřními členy byly strany
+
+téhož rovnoběžníku.
+BC K CE M
+11) Eukl. čx zův mAsvpův m. čx Tov Těův zisvpěňv (se. Aóywy). T7IóoI
+
+BC CE
+tedy K:M=mp
+BC CE PAM 1X Ř s : xi
+1%) AČ: CF= =: =. Určitěji bylo by (též v záhlaví) 4C: CZ“ jako součiny:
+
+cG ' cD
+vlastních stran při stejných úhlech, t. AC: CF= BCx CcD:CE x (G.
+
+=== PDF p.53L ===
+va
+
+Buď rovnoběžníkem ABCD, úhlopříčkou jeho 4C a rovnoběžníky,
+jimiž AC prochází, buďtež EG, HK; pravím, že EG i HK jsou podobny
+celému ABCD i sobě navzájem.
+
+Neboť ježto -v A 4BC k jedné straně BC vedena rovnoběžka FP,
+úměrou BE:EA= CF:FA. Dále ježto v A ACD k jedné straně CD
+vedena rovnoběžka FG, úměrou CF:FA= DG :GA.
+
+Avšak dokázáno, že CF:FA= BE: EA;tedytéž BE:EA=DG:G4A,
+tedy též součetně BA: AE= DA:AG (V. xvi.) i střídavě BA: AD=
+
+p E p FA: AG. Tedy v rovnoběžnicích ABCD,
+EG strany při společném úhlu BAZ jsou
+
+M úměrné. A ježto GF|DC, X AFG = DCA,
+H  aADAC oběma AADC, AGF společný;
+tedy A ADC je s AGF stejnoúhlý. Z téže
+příčiny ovšem též A ACB je stejnoúhlý
+s A AFE, i celý rovnoběžník ABCD je
+s EG stejnoúhlý. Tedy úměrou 4D :DC0—
+
+D K C AG:GFaDC:0CA=GF:FA a AC: 0B=
+AF: FE a rovněž CB:BA=FE:EFEA. A ježto že dokázáno, DC: U(Á=
+GF:.FA a AC:CB= AF: FE, tedy po řadě DC: CB= GF: FE. Tedy
+v rovnoběžnících ABCD, olej strany při stejných úhlech jsou úměrné,
+tedy ABCD v HEG. Z téže příčiny ovšem též ABCD-vKH. Tedy EG
+i KH jsou podobny rovnoběžníku ABCD. Útvary však témuž útvaru
+přímkovému podobné jsou i navzájem podobny (VI. xx1.), tedy též
+EG HK.
+
+V každém tedy rovnoběžníku jsou — —.
+
+P
+
+c
+
+XXV.
+
+Sestav útvar přímkový danému podobný ajinému
+danému spolu rovný.
+
+Daným útvarem přímkovým, jemuž má se podobný sestaviti, buď
+
+ABC, a kterému rovný, buď DD; má se
+
+A *tedy sestaviti útvaru ABC podobný a
+
+Ň D zároveň útvaru D rovný.
+Nuže přistavme si k 8C rovnoběžník
+
+jř BE stejný s A 4BC ak CF rovnoběžník
+
+CM stejný s D v X/PFCE, jenž roven
+a úhlu CBL. Tedy jest BC s CF v přímce,
+K LE pak s EM"%. A k BC, CF buď střední
+úměrnou GH, a na GH narýsujme
+A KGH trojúhelníku ABC podobný a
+
+podobně položený.
+A ježto BC:GH= GH:CF a když
+G H i jsou tři přímky úměrou, první má se ke
+třetí jako útvar z první k útvaru z druhé
+podobnému a podobně sestrojenému (VI. x1x. důsl.), tedy BC:CF=
+A ABC: KGH. Avšak též BO:CF= BE: EF. Tedy také A 4BC:KGH =
+
+18) Třeba totiž BE i EF tak sestrojiti (l. XLIV..n.).
+
+=== PDF p.53R ===
+99
+
+BE: EF; pročež střídavě ABC: BE= KGH:EF. Avšak ABC= BE, tedy
+též KGH = EF. Avšak EF== D,tedy též KGH = D. Ajesti KÓH v ABC.
+Tedy sestaven jest útvar přímkový danému podobný — —.
+
+XXVI.
+
+Když se od rovnoběžníku oddělí rovnoběžník celému
+podobný a podobně položený, mající s ním společný
+úhel, má s celým touž úhlopříčku.
+
+Nuže od rovnoběžníku ABCD oddělme rovnoběžník AF celému
+ABCD podobný a podobně položený, mající X DAB s ním společný
+pravím, že ABCD má s A/ touž úhlo- D
+
+obách 4 G
+příčku.
+Nuže nebuď tak, nýbrž, možno-li,
+budiž úhlopříčkou AHC, a prodloužíce
+GF veďme do H a bodem H vedme
+HK| AD n. BC. K
+
+Ježto tedy ABCD má s KG touž
+úhlopříčku, tedy DA:AB= GA: AK.
+Avšak ABCD w EG a proto DA: A4B=
+GA:AE; tedy též GA:AK=GA:AE. B dí
+A tak GA i k AK i k AF má týž poměr. Tedy 4F= AK, menší
+stejná s větší, což právě nemožno. Nenl tedy možno, by ABCD a AF
+neměly téže úhlopříčky; tedy rovnoběžník 4BCD má s rovnoběžníkem
+AF touž úhlopříčku.
+
+Když se tedy od rovnoběžníku oddělí — —.
+
+XXVII.
+
+Ze všech rovnoběžníků ktéže přímcepřistavených,
+jimž scházejí'“) doplňovací rovnoběžníky podobné a
+stejnolehlé s tím, jenž sestrojen jest na polovině, nej-
+větší jestrovnoběžník přistavený kpolovině, podobný
+doplňku.
+
+Přímkou buď AB a buď rozpůlena v C, a ku přímce AB buď
+přistaven rovnoběžník AD, tak aby mu scházel doplňovací rovnoběžník
+DB, sestrojený na polovině přímky AB, t. j. na CB; pravím, že ze
+všech rovnoběžníků přistavených k 4B, jimž scházejí doplňovací útvary
+podobné a stejnolehlé s DB, největší jest
+
+AD.
+Nuže přistavme ku přímce AB rovno-
+běžník A/, jemuž schází doplněk FB
+podobný a stejnolehlý s DB; pravím, že od
+AD > AF.
+
+Neboť ježto DB v FB, mají touž úhlo-
+příčku. Veďme jejich úhlopříčku DB a útvar
+linkami vyznačme. Ježto tedy CF= FE (i,
+xLIII.), společným pak FB, tedy celý CH — A
+
+14) Totiž do zabrání celé přímky.
+
+=== PDF p.54L ===
+100
+
+KH, Avšak CH = CG, ježto též A0— CB. Tedy též CGE = KE. Společným
+buď CF; tedy AF roven je soudelníku LZMN; pročež DB, t. j. AD > AFP)
+
+Ze všech tedy rovnoběžníků k téže přímce — —.
+
+XXVIII.
+
+Přistav k dané přímce rovnoběžník útvaru danému
+přímkovému rovný, aby mu scházel doplňovací rovno-
+běžník danému podobný; daný však útvar přímkový
+nesmí býti větší než útvar (rovnoběžník) sestrojený na
+polovině, doplňku podobný.
+
+Danou přímkou buď A4B, daným pak útvarem přímkovým, jemuž
+rovný má se k AB přistavití, buď C, ne větším než sestrojený na
+polovině přímky AB, doplňku podobný, útvarem pak, jemuž podoben
+má býti doplněk, buď ĎD; má se tedy k dané přímce AB přistaviti
+rovnoběžník danému útvaru přímkovému C rovný, aby mu scházel
+doplňovací rovnoběžník danému ZD podobný.
+
+Nuže rozpolme AB v bodě F a narýsujme na HB EBFG útvaru
+D podobný a podobně položený a
+doplňme rovnoběžník 4G.
+
+Jest-li ovšem 4G= C, úkol byl
+by vykonán; neboť k dané přímce
+AB jest přistaven rovnoběžník 4G
+rovný danému útvaru přímkovému
+C, jemuž schází doplňovací rovno-
+běžník GB, podobný útvaru Z.
+Pakli tomu jinak, buď BJE>C. HE
+však = GB; tedy též GB>C. 0Oč
+tedy GB je větší než C; tomu roz-
+dílu rovný a útvaru JD rovněž podobný sestavme KLMN. Avšak
+Dow GB, tedy též KMw GB. Stejnolehlou tedy buď KT s GE a IM
+GF. A ježto GB=—=C-- KM, tedy GB'> KM, pročež také GE> KL a
+GF> IM. Buď GO = KL a GP= LM, i doplňme rovnoběžník OGPO,;
+tedy GOM KM. Tedy též GO w GB; pročež GO a GB mají touž
+úhlopříčku. Uhlopříčkou jejich buď GB, i vyznačme útvar linkami.
+
+Ježto tedy GB=—= C- KM, z čehož G=— KM, tedy zbývající
+soudélník UX V= C. A ježto PR = OS (Il. xLi1.), společným buď OB;
+tedy celý PB= OB. Avšak OB= TE, ježto také strana AF== EB,
+tedy též T7— PB. Společným buď OS; tedy celý 7S rovná se celému
+soudélníku UXV. Avšak dokázáno, že UXV= C; tedy též 7S=—C.
+
+Tedy k dané přímce AB přistaven rovnoběžník — —.
+
+XXIX.
+
+Přistav k dané přímce rovnoběžník obrazci danému
+přímkovému rovný, přesahující o útvar rovnoběžníku
+danému podobný.
+
+1“) Totéž podobně dokázati lze o každém jiném, že jest menší než AD.
+
+=== PDF p.54R ===
+101
+
+Danou přímkou buď 48, daným. pak útvarem přímkovým, jemuž
+rovný se má k AB přistaviti, buď C, ten pak, jemuž podobný má
+přesahovati, D; má se tedy ku přímce AB přistaviti rovnoběžník
+obrazci přímkovému Ú rovný, přesa-
+hující o útvar podobný rovnoběžníku D.
+
+Rozpolme AB v H a narýsujme
+na E£B rovnoběžník BF útvaru D po-
+dobný a podobně položený a zřidme
+GH, rovný součtu BFC a zároveň
+útvaru Z) podobný a podobně položený.
+Stejnolehlou pak buď KH s FL a KG
+s FE. A ježto GH>>FB, tedy též
+KH > FL a KG >FE. Prodlužme FL,
+FE a bud FLM—= KH a FEN= KG Ka S
+a doplňme MN; tedy MN2GH a M
+GHw EL, tedy též MN EL, tedy EL, MN mají touž úhlopříčku.
+Veďme jejich úhlopříčku FO a obrazec vyznačme.
+
+Ježto GH = EL 4+ C, avšak GH= MN, tedy též MN= EL+ C.
+Společný EL odečtěme, tedy zbývající soudélník UXV==C. A ježto
+AE=—= EB, též AN=—= NB= LP. Společným přičtěme WO; tedy celý
+A0 rovná se soudelníku UXV. Avšak soudélník UXV= C; tedy též
+A0 = C.
+
+Tedy k dané přímce AB přistaven rovnoběžník — —.
+
+XXX.
+
+Rozděl danou přímku omezenou poměrem krajním
+a středním (VI. vým. 3.) :
+Danou přímkou omezenou buď 48; má se tedy přímka AB roz-
+děliti poměrem krajním a středním. a
+Narýsujme na A2 čtverec BC a přistavme k AC C r
+rovnoběžník CD čtverci BC rovný, přesahující
+útvarem AD čtverci BSC podobným (VI. xxIx.).
+Jest pak BC čtverec, tedy též 4D je čtverec.
+A ježto BC= CD, společným odečtěme CZ; tedy
+zbývající BF—= AD. Jest pak s ním i stejnoúhlý;
+tedy v SPF, AD jsou strany při stejných úhlech 4 7 z
+k sobě v poměru obráceném (VI. xrv.); tedy
+FE:ED= AE:EB. Avšak FE= AB a ED= AU.
+Tedy BA:AÉ= AE:EB. 1 jest A4B>> AE, tedy též j7)
+AE> EB.
+Tedy přímka AB rozdělena jest v E poměrem krajním a středním
+a větší její úsečkou jest 4; což právě bylo vykonati.
+
+XXXI.
+
+V trojúhelnících pravoúhlých útvar sestrojenýna
+přeponě rovná se součtu útvarů podobných a stejno-
+lehlých, sestrojených na odvěsnách.
+
+=== PDF p.55L ===
+102
+
+Trojúhelníkem pravoúhlým buď ABC a měj pravý úhel BAC;
+pravím, že útvar na BC rovná se součtu útvarů podobných a stejno-
+lehlých, sestrojených na BA, AC.
+
+Veďme kolmici 4D. Ježto tedy v pravoúhlém A A450 od pravého
+úhlu při 4 na základnu BC vedena kolmice AD, trojúhelníky ABD,
+
+ADC jsou podobny celému ABC i navzá-
+
+jem. A ježto ABC ABD, tedy CB:BA—
+
+A AB: BD. A ježto jsou tři přímky úměrou,
+
+první má se ke třetí, jako útvar na první
+
+k útvaru na druhé podobnému a stejno-
+
+lehlému (VI. xx. důsl). Tedy CB:BD
+
+jako útvar na CB k útvaru na BA po-
+
+B D c dobnému a stejnolehlému. Z téže příčiny
+
+ovšem též BC: CD jako útvar na BC k útva-
+
+ru na CA6). Pročež také BC:(BD ++ DC)
+
+jako útvar na BC k útvarům na BA. AC
+
+podobným a stejnolehlým. Avšak BC=
+
+BD--DC; tedy též útvar na BC rovná se útvarům na BA, AC po-
+dobným a stejnolehlým?".)
+
+Tedy v trojúhelnících pravoúhlých útvar na přeponě — —.
+
+XXXII.
+
+Když se dva trojúhelníky mající dvě a dvě strany
+úměrné sestaviúhlem kúhlu tak, abysouhlasnéstrany
+byly též rovnoběžné, zbývající strany těch trojúhel-
+níků budou v přímce.
+
+Dvěma trojúhelníky buďtež ABC, DCE
+D a mějte dvě strany BA. AC úměrné se dvěma
+
+stranami DPC, DE'tak, že AB: AC— DC: DE,
+a AB | DC, AC || DE; pravím, že BC je s CE
+
+v přímce.
+A Neboť ježto AZ || DC a protíná je přímka
+AC, střídavé úhly BAC, ACD jsou si rovny.
+Z téže příčiny ovšem též CDE— ACD;
+pročež také BAC == CDE.A ježto dva trojúhel-
+níky ABC, DCE mají po jednom úhlu A, D
+stejném a strany při stejných úhlech úměrné,
+ž o pa t.BA:AC=CD:DE,tedy A ABCjes A DCE
+© stejnoúhlý; tedy A A4BČ—= DCE. Dokázáno
+pak, že též © 4CD== BAC; celý tedy X ACE= ABC- BAC. Společným
+
+9) Neboť ABCw ACD; BC:CA= CA: CD.
+
+1) Útvary na BC, AC, AB budďtež a, b,c. Dokázáno, že BC: CD= a:b, BC:BD=a: c;
+
+b .
+tedy CD:BD=b:c, součetně = + É. avšak Bo= BC ná
+a
+
+BC.a  b+c
+BC.c c
+
+; dosazením za BD bude
+
+; z tohoa= bc.
+
+=== PDF p.55R ===
+108
+
+buď AX ACB; tedy X ACE + ACB — ABC4+- BAC+- ACB. Avšak
+ABC4 BAC++ ACB = 2 R; tedy též ACE- ACB = 2 R. Na nějaké tedy
+přímce AC a v bodě na ní C dvě přímky BC, CE na protivných
+stranách ležíce činí úhly styčné ACF 4 ACB rovnými dvěma pravým;
+tedy BC s CE jsou v přímce (I. X1v.).
+
+Když se tedy dva trojúhelníky mající dvě a dvě — —.
+
+XXXIII.
+
+Vestejných kruzíchúhly mají sek sobě jak oblouky,
+na nichž stojí, ať jsou středové, ať obvodové.
+
+Stejnými kruhy buďtež ABC, DEF a úhly středovými pří G, H
+buďte BGC, EHř, obvodovými pak BAC, BEDF, pravím, že
+ABGC: EHF = obl. BC: obl. EF=A BAC: EDF.
+
+Nuže budiž oblouku C rovných po řadě několik CK, KL,
+oblouku pak EF rovných několik FM, MN, a veďme spojnice GK,
+GL, HM, HN.
+
+Ježto tedy obl. BC—= CK= KL, též ABGC=CGK= KCL,; tedy
+jakým násobkem oblouku ZC jest BL, takým násobkem úhlu BGC
+jest AX BGL. Z téže příčiny ovšem též, jakým násobkem oblouku HH
+jest VE, takým násobkem
+úhlu EHF jest NHZ. Jest-li
+
+tedy obl. BL = EN, je též D
+A BGL = EHN, pakli BL> A
+
+EN, též a BGL > EHL, 7
+pakli menší, menší. Když
+tedy jsou čtyři veličiny, dva
+oblouky BC, EF advaúhly p poj
+BGC, EHF, za stejné ná- z
+sobky ublouku BC a úhlu K F Mm NN
+BGC vzaty jsou obl. BL a
+A BGL, oblouku pak EF a úhlu EHI oblouk EN a A EHN. 1 do-
+kázáno, když obl. BL > EN, že též A BGL>> EHN, pakli roven,
+roven, pakli menší, menší. f['edy obl. BC: EF=ABGC:EHF. Avšak
+ABĚC:EHF = Z BAC: EDF (V. xv), neboť ony jsou dvojnásobky
+těchto (IIÍ. xx.). Tedy též obl. BC: EF= AX BGC:EHF= 3 BAC: EDF.
+Tedy ve stejných kruzích úhly mají se k sobě, jak oblouky, na
+nichž stojí, ať jsou středové, ať obvodové; což právě bylo dokázati.
+
+Kniha sedmá.
+Výměry.
+
+? 1. Jednotka jest, dle níž každé věci říká se jedna.
+9 2. Číslo pak je množství složené z jednotek.)
+
+1) Dle toho jednotka není číslo.

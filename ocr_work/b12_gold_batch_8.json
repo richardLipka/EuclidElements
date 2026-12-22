@@ -1,0 +1,1032 @@
+[
+  {
+    "number": 17,
+    "title_cs": "Jsou-li dány dvě soustředné koule, vepsat do větší koule mnohostěn, který se svým povrchem nedotýká menší koule.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Konstrukce sférického pásového mnohostěnu (XII.17)",
+        "text": "Jedna z technicky nejnáročnějších prostorových konstrukcí v celých Základech: pomocí XII.16 vepíše Eukleidés rovnostranný 4m-úhelník mezi rovníkové kruhy obou koulí a přenese jeho tětivy na poledníkové polokruhy, čímž vytvoří mnohostěn z lichoběžníkových a trojúhelníkových stěn, jehož vzdálenost AX od středu A převyšuje poloměr AG vnitřní koule."
+      },
+      {
+        "step": 9,
+        "source": "Značení pat kolmic u Heatha a u Servíta",
+        "text": "Řecká písmena Φ, Χ, Ψ přepisuje Heath jako V, W, X (kolmice PV, SW na rovník a kolmice AX na stěnu KBPS), kdežto Servít užívá V, X, Y (kolmice PV, SX a kolmice AY na stěnu KBPS)."
+      },
+      {
+        "step": 20,
+        "source": "Proč Eukleidova kolmice ΚΩ (KZ) splývá se Servítovou KV (Servítova pozn. 24)",
+        "text": "V řeckém textu a u Heatha spouští Eukleidés z bodu K na průměr BD kolmici ΚΩ (KZ) s novým písmenem Ω (Z). Servít v pozn. 24 bystře upozorňuje, že protože tětiva BP v polokruhu BOD se rovná tětivě BK ve shodném rovníkovém kruhu BCDE, má kolmice z K na BD tutéž patu V jako kolmice PV, a proto ve svém českém textu důsledně píše KV místo KΩ."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "sphereVol",
+          "platonicSolid"
+        ],
+        "grc": "δύο σφαιρῶν περὶ τὸ αὐτὸ κέντρον οὐσῶν εἰς τὴν μείζονα σφαῖραν στερεὸν πολύεδρον ἐγγράψαι μὴ ψαῦον τῆς ἐλάσσονος σφαίρας κατὰ τὴν ἐπιφάνειαν.",
+        "en": "Given two spheres about the same centre, to inscribe in the greater sphere a polyhedral solid which does not touch the lesser sphere at its surface.",
+        "cs": "Dány-li dvě koule soustředné, vpiš do větší koule mnohostěn, aby se povrchu menší koule nedotýkal.",
+        "cs_mod": "Jsou-li dány dvě soustředné koule, vepišme do větší koule mnohostěn, který se nedotýká povrchu menší koule.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.17)",
+        "grc_lat": "dyo sphairōn peri to auto kentron ousōn eis tēn meizona sphairan stereon polyedron engrapsai mē psauon tēs elassonos sphairas kata tēn epiphaneian.",
+        "claim": "Jsou-li dány dvě soustředné koule, vepišme do větší koule mnohostěn, který se nedotýká povrchu menší…",
+        "focus": [
+          "seg:A",
+          "seg:AO",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "Νενοήσθωσαν δύο σφαῖραι περὶ τὸ αὐτὸ κέντρον τὸ Α· δεῖ δὴ εἰς τὴν μείζονα σφαῖραν στερεὸν πολύεδρον ἐγγράψαι μὴ ψαῦον τῆς ἐλάσσονος σφαίρας κατὰ τὴν ἐπιφάνειαν.",
+        "en": "Let two spheres be conceived about the same centre A; thus it is required to inscribe in the greater sphere a polyhedral solid which does not touch the lesser sphere at its surface.",
+        "cs": "Mysleme si dvě koule kolem téhož středu A; má se tedy vepsati do větší koule mnohostěn, aby se povrchu menší koule nedotýkal.",
+        "cs_mod": "Představme si dvě koule se společným středem A; do větší koule máme vepsat mnohostěn tak, aby se nedotýkal povrchu menší koule.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "Nenoēsthōsan dyo sphairai peri to auto kentron to A; dei dē eis tēn meizona sphairan stereon polyedron engrapsai mē psauon tēs elassonos sphairas kata tēn epiphaneian.",
+        "claim": "Představme si dvě koule se společným středem A; do větší koule máme vepsat mnohostěn tak, aby se…",
+        "focus": [
+          "seg:A"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "sphereVol",
+          "compass"
+        ],
+        "grc": "τετμήσθωσαν αἱ σφαῖραι ἐπιπέδῳ τινὶ διὰ τοῦ κέντρου· ἔσονται δὴ αἱ τομαὶ κύκλοι, ἐπειδήπερ μενούσης τῆς διαμέτρου καὶ περιφερομένου τοῦ ἡμικυκλίου ἐγίγνετο ἡ σφαῖρα· ὥστε καὶ καθʼ οἵας ἂν θέσεως ἐπινοήσωμεν τὸ ἡμικύκλιον, τὸ διʼ αὐτοῦ ἐκβαλλόμενον ἐπίπεδον ποιήσει ἐπὶ τῆς ἐπιφανείας τῆς σφαίρας κύκλον. καὶ φανερόν, ὅτι καὶ μέγιστον, ἐπειδήπερ ἡ διάμετρος τῆς σφαίρας, ἥτις ἐστὶ καὶ τοῦ ἡμικυκλίου διάμετρος δηλαδὴ καὶ τοῦ κύκλου, μείζων ἐστὶ πασῶν τῶν εἰς τὸν κύκλον ἢ τὴν σφαῖραν διαγομένων εὐθειῶν.",
+        "en": "Let the spheres be cut by any plane through the centre; then the sections will be circles, inasmuch as the sphere was produced by the diameter remaining fixed and the semicircle being carried round it; [XI. Def. 14] hence, in whatever position we conceive the semicircle to be, the plane carried through it will produce a circle on the circumference of the sphere. And it is manifest that this circle is the greatest possible, inasmuch as the diameter of the sphere, which is of course the diameter both of the semicircle and of the circle, is greater than all the straight lines drawn across in the circle or the sphere.",
+        "cs": "Protněme koule středem nějakou rovinou; řezy zajisté budou kruhy, ježto právě tím, že průměr zůstával pevný a polokruh se otáčel, vznikala koule (XI. vým. 14.); a tak také, v jakékoli poloze si pomyslíme polokruh, rovina jím vedená bude činiti kruh. I jest na jevě, že také největší, ježto právě průměr kulový, kterýžto průměr, jak patrno, náleží i polokruhu i kruhu, jest větší než jakékoli přímky do kruhu nebo koule zapuštěné.",
+        "cs_mod": "Protněme obě koule libovolnou rovinou procházející středem; řezy budou kruhy, neboť koule vzniká otáčením polokruhu kolem pevného průměru (Def.XI.14), takže v jakékoli poloze polokruhu vytne jeho rovina na kulové ploše kružnici. Je přitom zřejmé, že jde o hlavní (největší) kruh, protože průměr koule — jenž je zároveň průměrem polokruhu i kruhu — je delší než kterákoli jiná tětiva v kruhu či kouli.",
+        "step": 2,
+        "geom_step": 2,
+        "orig_group": "XII.17#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Konstrukce (a · 1/3)",
+        "grc_lat": "tetmēsthōsan hai sphairai epipedōi tini dia tou kentrou; esontai dē hai tomai kykloi, epeidēper menousēs tēs diametrou kai peripheromenou tou hēmikykliou egigneto hē sphaira; hōste kai kath' hoias an theseōs epinoēsōmen to hēmikyklion, to di' autou ekballomenon epipedon poiēsei epi tēs epiphaneias tēs sphairas kyklon. kai phaneron, hoti kai megiston, epeidēper hē diametros tēs sphairas, hētis esti kai tou hēmikykliou diametros dēladē kai tou kyklou, meizōn esti pasōn tōn eis ton kyklon ē tēn sphairan diagomenōn eutheiōn.",
+        "claim": "Protněme obě koule libovolnou rovinou procházející středem; řezy budou kruhy, neboť koule vzniká…",
+        "focus": [
+          "seg:A",
+          "seg:AO",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "perpAt",
+          "circleExhaust"
+        ],
+        "grc": "ἔστω οὖν ἐν μὲν τῇ μείζονι σφαίρᾳ κύκλος ὁ ΒΓΔΕ, ἐν δὲ τῇ ἐλάσσονι σφαίρᾳ κύκλος ὁ ΖΗΘ, καὶ ἤχθωσαν αὐτῶν δύο διάμετροι πρὸς ὀρθὰς ἀλλήλαις αἱ ΒΔ, ΓΕ, καὶ δύο κύκλων περὶ τὸ αὐτὸ κέντρον ὄντων τῶν ΒΓΔΕ, ΖΗΘ εἰς τὸν μείζονα κύκλον τὸν ΒΓΔΕ πολύγωνον ἰσόπλευρον καὶ ἀρτιόπλευρον ἐγγεγράφθω μὴ ψαῦον τοῦ ἐλάσσονος κύκλου τοῦ ΖΗΘ, οὗ πλευραὶ ἔστωσαν ἐν τῷ ΒΕ τεταρτημορίῳ αἱ ΒΚ, ΚΛ, ΛΜ, ΜΕ,",
+        "en": "Let then BCDE be the circle in the greater sphere, and FGH the circle in the lesser sphere; let two diameters in them, BD, CE, be drawn at right angles to one another; then, given the two circles BCDE, FGH about the same centre, let there be inscribed in the greater circle BCDE an equilateral polygon with an even number of sides which does not touch the lesser circle FGH, let BK, KL, LM ME be its sides in the quadrant BE.",
+        "cs": "Mějme tedy ve větší kouli kruh BCDE, v menší pak kouli kruh FGH, a veďme v nich dva průměry na sobě kolmé BD, CE, a majíce dva kruhy soustředné BCDE, FGH vpišme do kruhu většího BCDE mnohoúhelník stejnostranný i sudostranný, aby se nedotýkal menšího kruhu FGH, a stranami jeho ve čtverníku BE buďte BK, KL, LM, ME,",
+        "cs_mod": "Nechť je tedy BCDE hlavní kruh ve větší kouli a FGH kruh v menší kouli; sestrojme v nich dva navzájem kolmé průměry BD a CE a do většího ze soustředných kruhů BCDE, FGH vepišme podle XII.16 rovnostranný mnohoúhelník o sudém počtu stran, jenž se nedotýká menšího kruhu FGH; jeho stranami v kvadrantu BE nechť jsou BK, KL, LM, ME.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XII.17#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Konstrukce (b · 2/3)",
+        "grc_lat": "estō oun en men tēi meizoni sphairai kyklos ho BGDE, en de tēi elassoni sphairai kyklos ho ZĒTH, kai ēchthōsan autōn dyo diametroi pros orthas allēlais hai BD, GE, kai dyo kyklōn peri to auto kentron ontōn tōn BGDE, ZĒTH eis ton meizona kyklon ton BGDE polygōnon isopleuron kai artiopleuron engegraphthō mē psauon tou elassonos kyklou tou ZĒTH, hou pleurai estōsan en tōi BE tetartēmoriōi hai BK, KL, LM, ME,",
+        "claim": "Nechť je tedy BCDE hlavní kruh ve větší kouli a FGH kruh v menší kouli; sestrojme v nich dva navzájem…",
+        "focus": [
+          "tri:BCDE",
+          "tri:FGH",
+          "seg:BD",
+          "seg:BE",
+          "seg:BK",
+          "seg:CE"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπιζευχθεῖσα ἡ ΚΑ διήχθω ἐπὶ τὸ Ν, καὶ ἀνεστάτω ἀπὸ τοῦ Α σημείου τῷ τοῦ ΒΓΔΕ κύκλου ἐπιπέδῳ πρὸς ὀρθὰς ἡ ΑΞ καὶ συμβαλλέτω τῇ ἐπιφανείᾳ τῆς σφαίρας κατὰ τὸ Ξ, καὶ διὰ τῆς ΑΞ καὶ ἑκατέρας τῶν ΒΔ, ΚΝ ἐπίπεδα ἐκβεβλήσθω· ποιήσουσι δὴ διὰ τὰ εἰρημένα ἐπὶ τῆς ἐπιφανείας τῆς σφαίρας μεγίστους κύκλους. ποιείτωσαν, ὧν ἡμικύκλια ἔστω ἐπὶ τῶν ΒΔ, ΚΝ διαμέτρων τὰ ΒΞΔ, ΚΞΝ.",
+        "en": "let KA be joined and carried through to N, let AO be set up from the point A at right angles to the plane of the circle BCDE, and let it meet the surface of the sphere at O, and through AO and each of the straight lines BD, KN let planes be carried; they will then make greatest circles on the surface of the sphere, for the reason stated. Let them make such, and in them let BOD, KON be the semicircles on BD, KN.",
+        "cs": "a spojnici KA prodlužme do N a vztyčme v bodě A na rovině kruhu BCDE kolmici AO, a ta stýkej se s povrchem kulovým v O, a přímkami AO, BD, KN proložme roviny; budou zajisté z důvodu řečeného činiti na povrchu koule největší kruhy. Čiňtež, a polokruhy jejich na průměrech BD, KN buďtež BOD, KON.",
+        "cs_mod": "Spojme poloměr KA a prodlužme jej na průměr KN, v bodě A vztyčme kolmici AO k rovině kruhu BCDE až do průsečíku O s kulovou plochou a přímkou AO spolu s každou z přímek BD a KN proložme roviny; ty vytnou na kulové ploše hlavní kruhy, jejichž polokruhy nad průměry BD a KN označme BOD a KON.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.17#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Konstrukce (c · 3/3)",
+        "grc_lat": "kai epizeuchtheisa hē KA diēchthō epi to N, kai anestatō apo tou A sēmeiou tōi tou BGDE kyklou epipedōi pros orthas hē AX kai symballetō tēi epiphaneiai tēs sphairas kata to X, kai dia tēs AX kai hekateras tōn BD, KN epipeda ekbeblēsthō; poiēsousi dē dia ta eirēmena epi tēs epiphaneias tēs sphairas megistous kyklous. poieitōsan, hōn hēmikyklia estō epi tōn BD, KN diametrōn ta BXD, KXN.",
+        "claim": "Spojme poloměr KA a prodlužme jej na průměr KN, v bodě A vztyčme kolmici AO k rovině kruhu BCDE až do…",
+        "focus": [
+          "tri:BCDE",
+          "tri:BOD",
+          "tri:KON",
+          "seg:A",
+          "seg:AO",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ ΞΑ ὀρθή ἐστι πρὸς τὸ τοῦ ΒΓΔΕ κύκλου ἐπίπεδον, καὶ πάντα ἄρα τὰ διὰ τῆς ΞΑ ἐπίπεδά ἐστιν ὀρθὰ πρὸς τὸ τοῦ ΒΓΔΕ κύκλου ἐπίπεδον· ὥστε καὶ τὰ ΒΞΔ, ΚΞΝ ἡμικύκλια ὀρθά ἐστι πρὸς τὸ τοῦ ΒΓΔΕ κύκλου ἐπίπεδον.",
+        "en": "Now, since OA is at right angles to the plane of the circle BCDE, therefore all the planes through OA are also at right angles to the plane of the circle BCDE; [XI. 18] hence the semicircles BOD, KON are also at right angles to the plane of the circle BCDE.",
+        "cs": "A ježto AO jest na rovině kruhu BCDE kolmo, tedy také všechny roviny kolmicí OA proložené jsou kolmo na rovině kruhu BCDE; a tak i polokruhy BOD, KON jsou na rovině kruhu BCDE kolmo.",
+        "cs_mod": "Protože OA je kolmá k rovině kruhu BCDE, jsou i všechny roviny procházející přímkou OA kolmé k rovině kruhu BCDE (XI.18); polokruhy BOD a KON jsou tudíž rovněž kolmé k rovině kruhu BCDE.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "kai epei hē XA orthē esti pros to tou BGDE kyklou epipedon, kai panta ara ta dia tēs XA epipeda estin ortha pros to tou BGDE kyklou epipedon; hōste kai ta BXD, KXN hēmikyklia ortha esti pros to tou BGDE kyklou epipedon.",
+        "claim": "Protože OA je kolmá k rovině kruhu BCDE, jsou i všechny roviny procházející přímkou OA kolmé k rovině…",
+        "focus": [
+          "tri:BCDE",
+          "tri:BOD",
+          "tri:KON",
+          "seg:AO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "compass",
+          "fitChord"
+        ],
+        "grc": "καὶ ἐπεὶ ἴσα ἐστὶ τὰ ΒΕΔ, ΒΞΔ, ΚΞΝ ἡμικύκλια· ἐπὶ γὰρ ἴσων εἰσὶ διαμέτρων τῶν ΒΔ, ΚΝ· ἴσα ἐστὶ καὶ τὰ ΒΕ, ΒΞ, ΚΞ τεταρτημόρια ἀλλήλοις. ὅσαι ἄρα εἰσὶν ἐν τῷ ΒΕ τεταρτημορίῳ πλευραὶ τοῦ πολυγώνου, τοσαῦταί εἰσι καὶ ἐν τοῖς ΒΞ, ΚΞ τεταρτημορίοις ἴσαι ταῖς ΒΚ, ΚΛ, ΛΜ, ΜΕ εὐθείαις.",
+        "en": "And, since the semicircles BED, BOD, KON are equal, for they are on the equal diameters BD, KN, therefore the quadrants BE, BO, KO are also equal to one another. Therefore there are as many straight lines in the quadrants BO, KO equal to the straight lines BK, KL, LM, ME as there are sides of the polygon in the quadrant BE.",
+        "cs": "A ježto polokruhy BED, BOD, KON jsou stejné (mají totiž stejné průměry BD, KN), také čtverníky BE, BO, KO jsou stejné. Kolik tedy je stran mnohoúhelníku ve čtverníku BE, tolik i ve čtverníku BO i v KO stejných s BK, KL, LM, ME.",
+        "cs_mod": "Protože polokruhy BED, BOD, KON jsou shodné (leží nad shodnými průměry BD, KN), jsou shodné i čtvrtkruhy BE, BO, KO. Do čtvrtkruhů BO a KO se tedy vejde právě tolik tětiv shodných s úsečkami BK, KL, LM, ME, kolik má mnohoúhelník stran ve čtvrtkruhu BE.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "kai epei isa esti ta BED, BXD, KXN hēmikyklia; epi gar isōn eisi diametrōn tōn BD, KN; isa esti kai ta BE, BX, KX tetartēmoria allēlois. hosai ara eisin en tōi BE tetartēmoriōi pleurai tou polygōnou, tosautai eisi kai en tois BX, KX tetartēmoriois isai tais BK, KL, LM, ME eutheiais.",
+        "claim": "Protože polokruhy BED, BOD, KON jsou shodné (leží nad shodnými průměry BD, KN), jsou shodné i…",
+        "focus": [
+          "tri:BED",
+          "tri:BOD",
+          "tri:KON",
+          "seg:BD",
+          "seg:BE",
+          "seg:BK"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "fitChord",
+          "planePerp"
+        ],
+        "grc": "ἐγγεγράφθωσαν καὶ ἔστωσαν αἱ ΒΟ, ΟΠ, ΠΡ, ΡΞ, ΚΣ, ΣΤ, ΤΥ, ΥΞ, καὶ ἐπεζεύχθωσαν αἱ ΣΟ, ΤΠ, ΥΡ, καὶ ἀπὸ τῶν Ο, Σ ἐπὶ τὸ τοῦ ΒΓΔΕ κύκλου ἐπίπεδον κάθετοι ἤχθωσαν· πεσοῦνται δὴ ἐπὶ τὰς κοινὰς τομὰς τῶν ἐπιπέδων τὰς ΒΔ, ΚΝ, ἐπειδήπερ καὶ τὰ τῶν ΒΞΔ, ΚΞΝ ἐπίπεδα ὀρθά ἐστι πρὸς τὸ τοῦ ΒΓΔΕ κύκλου ἐπίπεδον. πιπτέτωσαν, καὶ ἔστωσαν αἱ ΟΦ, ΣΧ, καὶ ἐπεζεύχθω ἡ ΧΦ.",
+        "en": "Let them be inscribed, and let them be BP, PQ, QR, RO and KS, ST, TU, UO, let SP, TQ, UR be joined, and from P, S let perpendiculars be drawn to the plane of the circle BCDE; [XI. 11] these will fall on BD, KN, the common sections of the planes, inasmuch as the planes of BOD, KON are also at right angles to the plane of the circle BCDE. [cf. XI. Def. 4] Let them so fall, and let them be PV, SW, and let WV be joined.",
+        "cs": "Vpišme je, a buďte to BP, PQ, QR, RO, KS, ST, TU, UO, a veďme spojnice SP, TQ, UR a z bodů P, S na rovinu kruhu BCDE spusťme kolmice; dopadnou zajisté na společné průseky rovin BD, KN, ježto právě též roviny BOD, KON jsou kolmo na rovině kruhu BCDE. Dopadejtež, a buďte to PV, SX, a veďme spojnici XV.",
+        "cs_mod": "Vepišme tyto tětivy jako BP, PQ, QR, RO a KS, ST, TU, UO, spojme úsečky SP, TQ, UR a z bodů P a S spusťme kolmice k rovině kruhu BCDE (XI.11); ty padnou na společné průsečnice rovin BD a KN, neboť roviny BOD a KON jsou kolmé k rovině kruhu BCDE. Nechť jsou to kolmice PV a SW a spojme úsečku WV.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "engegraphthōsan kai estōsan hai BO, OP, PR, RX, KS, ST, TY, YX, kai epezeuchthōsan hai SO, TP, YR, kai apo tōn O, S epi to tou BGDE kyklou epipedon kathetoi ēchthōsan; pesountai dē epi tas koinas tomas tōn epipedōn tas BD, KN, epeidēper kai ta tōn BXD, KXN epipeda ortha esti pros to tou BGDE kyklou epipedon. piptetōsan, kai estōsan hai OPH, SCH, kai epezeuchthō hē CHPH.",
+        "claim": "Vepišme tyto tětivy jako BP, PQ, QR, RO a KS, ST, TU, UO, spojme úsečky SP, TQ, UR a z bodů P a S…",
+        "focus": [
+          "tri:BCDE",
+          "tri:BOD",
+          "tri:KON",
+          "seg:BD",
+          "seg:BP",
+          "seg:KN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrASA",
+          "thalesParallel"
+        ],
+        "grc": "καὶ ἐπεὶ ἐν ἴσοις ἡμικυκλίοις τοῖς ΒΞΔ, ΚΞΝ ἴσαι ἀπειλημμέναι εἰσὶν αἱ ΒΟ, ΚΣ, καὶ κάθετοι ἠγμέναι εἰσὶν αἱ ΟΦ, ΣΧ, ἴση ἄρα ἐστὶν ἡ μὲν ΟΦ τῇ ΣΧ, ἡ δὲ ΒΦ τῇ ΚΧ. ἔστι δὲ καὶ ὅλη ἡ ΒΑ ὅλῃ τῇ ΚΑ ἴση· καὶ λοιπὴ ἄρα ἡ ΦΑ λοιπῇ τῇ ΧΑ ἐστιν ἴση· ἔστιν ἄρα ὡς ἡ ΒΦ πρὸς τὴν ΦΑ, οὕτως ἡ ΚΧ πρὸς τὴν ΧΑ· παράλληλος ἄρα ἐστὶν ἡ ΧΦ τῇ ΚΒ.",
+        "en": "Now since, in the equal semicircles BOD, KON, equal straight lines BP, KS have been cut off, and the perpendiculars PV, SW have been drawn, therefore PV is equal to SW, and BV to KW. [III. 27, I. 26] But the whole BA is also equal to the whole KA; therefore the remainder VA is also equal to the remainder WA; therefore, as BV is to VA, so is KW to WA; therefore WV is parallel to KB. [VI. 2]",
+        "cs": "A ježto v stejných polokruzích BOD, KON odříznuty stejné tětivy BP, KS a spuštěny kolmice PV, SX, tedy PV = SX a BV = KX (III. XXVII., I. XXVI.). Také však celá BA = KA; pročež i zbývající VA = XA. Tedy BV : VA = KX : XA; pročež XV ∥ KB.",
+        "cs_mod": "Protože ve shodných polokruzích BOD a KON byly odťaty shodné tětivy BP a KS a spuštěny kolmice PV a SW, platí PV = SW a BV = KW (III.27, I.26). Celý poloměr BA je však roven celému poloměru KA, takže i zbytek VA se rovná zbytku WA; platí tedy BV : VA = KW : WA, a proto je WV rovnoběžná s KB (VI.2).",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei en isois hēmikykliois tois BXD, KXN isai apeilēmmenai eisin hai BO, KS, kai kathetoi ēgmenai eisin hai OPH, SCH, isē ara estin hē men OPH tēi SCH, hē de BPH tēi KCH. esti de kai holē hē BA holēi tēi KA isē; kai loipē ara hē PHA loipēi tēi CHA estin isē; estin ara hōs hē BPH pros tēn PHA, houtōs hē KCH pros tēn CHA; parallēlos ara estin hē CHPH tēi KB.",
+        "claim": "Protože ve shodných polokruzích BOD a KON byly odťaty shodné tětivy BP a KS a spuštěny kolmice PV a…",
+        "focus": [
+          "tri:BOD",
+          "tri:KON",
+          "seg:BK",
+          "seg:BP",
+          "seg:KA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "parallel"
+        ],
+        "grc": "καὶ ἐπεὶ ἑκατέρα τῶν ΟΦ, ΣΧ ὀρθή ἐστι πρὸς τὸ τοῦ ΒΓΔΕ κύκλου ἐπίπεδον, παράλληλος ἄρα ἐστὶν ἡ ΟΦ τῇ ΣΧ. ἐδείχθη δὲ αὐτῇ καὶ ἴση· καὶ αἱ ΧΦ, ΣΟ ἄρα ἴσαι εἰσὶ καὶ παράλληλοι. καὶ ἐπεὶ παράλληλός ἐστιν ἡ ΧΦ τῇ ΣΟ, ἀλλὰ ἡ ΧΦ τῇ ΚΒ ἐστι παράλληλος, καὶ ἡ ΣΟ ἄρα τῇ ΚΒ ἐστι παράλληλος.",
+        "en": "And, since each of the straight lines PV, SW is at right angles to the plane of the circle BCDE, therefore PV is parallel to SW. [XI. 6] But it was also proved equal to it; therefore WV, SP are also equal and parallel. [I. 33] And, since WV is parallel to SP, while WV is parallel to KB, therefore SP is also parallel to KB. [XI. 9]",
+        "cs": "A ježto PV i SX jsou na rovině kruhu BCDE kolmo, jest PV ∥ SX. Bylo však dokázáno, že jsou i stejné; tedy XV, SP jsou i stejné i rovnoběžné (I. XXXIII.). A ježto XV ∥ SP, avšak XV ∥ KB, tedy též SP ∥ KB.",
+        "cs_mod": "Jelikož jsou obě úsečky PV a SW kolmé k rovině kruhu BCDE, je PV rovnoběžná se SW (XI.6), a protože jsou i shodné, jsou také úsečky WV a SP shodné a rovnoběžné (I.33). Protože WV je rovnoběžná jak s SP, tak s KB, je i SP rovnoběžná s KB (XI.9).",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "kai epei hekatera tōn OPH, SCH orthē esti pros to tou BGDE kyklou epipedon, parallēlos ara estin hē OPH tēi SCH. edeichthē de autēi kai isē; kai hai CHPH, SO ara isai eisi kai parallēloi. kai epei parallēlos estin hē CHPH tēi SO, alla hē CHPH tēi KB esti parallēlos, kai hē SO ara tēi KB esti parallēlos.",
+        "claim": "Jelikož jsou obě úsečky PV a SW kolmé k rovině kruhu BCDE, je PV rovnoběžná se SW (XI.6), a protože…",
+        "focus": [
+          "tri:BCDE",
+          "seg:BK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planeParallel"
+        ],
+        "grc": "καὶ ἐπιζευγνύουσιν αὐτὰς αἱ ΒΟ, ΚΣ· τὸ ΚΒΟΣ ἄρα τετράπλευρον ἐν ἑνί ἐστιν ἐπιπέδῳ, ἐπειδήπερ, ἐὰν ὦσι δύο εὐθεῖαι παράλληλοι, καὶ ἐφʼ ἑκατέρας αὐτῶν ληφθῇ τυχόντα σημεῖα, ἡ ἐπὶ τὰ σημεῖα ἐπιζευγνυμένη εὐθεῖα ἐν τῷ αὐτῷ ἐπιπέδῳ ἐστὶ ταῖς παραλλήλοις. διὰ τὰ αὐτὰ δὴ καὶ ἑκάτερον τῶν ΣΟΠΤ, ΤΠΡΥ τετραπλεύρων ἐν ἑνί ἐστιν ἐπιπέδῳ. ἔστι δὲ καὶ τὸ ΥΡΞ τρίγωνον ἐν ἑνὶ ἐπιπέδῳ.",
+        "en": "And BP, KS join their extremities; therefore the quadrilateral KBPS is in one plane, inasmuch as, if two straight lines be parallel, and points be taken at random on each of them, the straight line joining the points is in the same plane with the parallels. [XI. 7] For the same reason each of the quadrilaterals SPQT, TQRU is also in one plane. But the triangle URO is also in one plane. [XI. 2]",
+        "cs": "A spojují je BP, KS; pročež čtyřúhelník (čtyřstran) KBPS jest v jedné rovině, jelikož právě, když jsou dvě přímky rovnoběžné a na obou se vytknou nahodilé body, spojnice těch bodů jest v téže rovině jako rovnoběžky (XI. VII.). Z téže příčiny ovšem i čtyřúhelníky SPQT, TQRU jsou každý v jedné rovině; jest pak v jedné rovině i △URO.",
+        "cs_mod": "Jejich koncové body spojují úsečky BP a KS, a proto leží čtyřúhelník KBPS v jedné rovině — neboť spojnice bodů na dvou rovnoběžkách leží s nimi v téže rovině (XI.7). Ze stejného důvodu leží v jedné rovině i každý ze čtyřúhelníků SPQT a TQRU, a rovněž trojúhelník URO leží v jedné rovině (XI.2).",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "kai epizeugnyousin autas hai BO, KS; to KBOS ara tetrapleuron en heni estin epipedōi, epeidēper, ean ōsi dyo eutheiai parallēloi, kai eph' hekateras autōn lēphthēi tychonta sēmeia, hē epi ta sēmeia epizeugnymenē eutheia en tōi autōi epipedōi esti tais parallēlois. dia ta auta dē kai hekateron tōn SOPT, TPRY tetrapleurōn en heni estin epipedōi. esti de kai to YRX trigōnon en heni epipedōi.",
+        "claim": "Jejich koncové body spojují úsečky BP a KS, a proto leží čtyřúhelník KBPS v jedné rovině — neboť…",
+        "focus": [
+          "seg:BP"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "pyramidVol"
+        ],
+        "grc": "ἐὰν δὴ νοήσωμεν ἀπὸ τῶν Ο, Σ, Π, Τ, Ρ, Υ σημείων ἐπὶ τὸ Α ἐπιζευγνυμένας εὐθείας, συσταθήσεταί τι σχῆμα στερεὸν πολύεδρον μεταξὺ τῶν ΒΞ, ΚΞ περιφερειῶν ἐκ πυραμίδων συγκείμενον, ὧν βάσεις μὲν τὰ ΚΒΟΣ, ΣΟΠΤ, ΤΠΡΥ τετράπλευρα καὶ τὸ ΥΡΞ τρίγωνον, κορυφὴ δὲ τὸ Α σημεῖον.",
+        "en": "If then we conceive straight lines joined from the points P, S, Q, T, R, U to A, there will be constructed a certain polyhedral solid figure between the circumferences BO, KO, consisting of pyramids of which the quadrilaterals KBPS, SPQT, TQRU and the triangle URO are the bases and the point A the vertex.",
+        "cs": "Když si tedy pomyslíme z bodů P, S, Q, T, R, U do A vedené spojnice, sestaven bude jakýsi útvar mnohostěnný mezi oblouky BO, KO, složený z jehlanů, jejichž základnami jsou čtyřúhelníky KBPS, SPQT, TQRU a △URO, temenem pak bod A.",
+        "cs_mod": "Představíme-li si nyní úsečky spojené z bodů P, S, Q, T, R, U do středu A, vznikne mezi oblouky BO a KO mnohostěnný útvar složený z jehlanů se základnami ve čtyřúhelnících KBPS, SPQT, TQRU a trojúhelníku URO a se společným vrcholem A.",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XII.17#construction@11",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "ean dē noēsōmen apo tōn O, S, P, T, R, Y sēmeiōn epi to A epizeugnymenas eutheias, systathēsetai ti schēma stereon polyedron metaxy tōn BX, KX periphereiōn ek pyramidōn synkeimenon, hōn baseis men ta KBOS, SOPT, TPRY tetrapleura kai to YRX trigōnon, koryphē de to A sēmeion.",
+        "claim": "Představíme-li si nyní úsečky spojené z bodů P, S, Q, T, R, U do středu A, vznikne mezi oblouky BO a…",
+        "focus": [
+          "seg:A",
+          "seg:BO",
+          "seg:KO"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "platonicSolid",
+          "sphereVol"
+        ],
+        "grc": "ἐὰν δὲ καὶ ἐπὶ ἑκάστης τῶν ΚΛ, ΛΜ, ΜΕ πλευρῶν καθάπερ ἐπὶ τῆς ΒΚ τὰ αὐτὰ κατασκευάσωμεν καὶ ἔτι ἐπὶ τῶν λοιπῶν τριῶν τεταρτημορίων, συσταθήσεταί τι σχῆμα πολύεδρον ἐγγεγραμμένον εἰς τὴν σφαῖραν πυραμίσι περιεχόμενον, ὧν βάσεις μὲν τὰ εἰρημένα τετράπλευρα καὶ τὸ ΥΡΞ τρίγωνον καὶ τὰ ὁμοταγῆ αὐτοῖς, κορυφὴ δὲ τὸ Α σημεῖον.",
+        "en": "And, if we make the same construction in the case of each of the sides KL, LM, ME as in the case of BK, and further in the case of the remaining three quadrants, there will be constructed a certain polyhedral figure inscribed in the sphere and contained by pyramids, of which the said quadrilaterals and the triangle URO, and the others corresponding to them, are the bases and the point A the vertex.",
+        "cs": "Když pak také na každé z přímek KL, LM, ME jako právě na BK upravíme totéž a rovněž na ostatních třech čtvernících, sestaven bude jakýsi útvar mnohostěnný, vepsaný do koule, složený z jehlanů, jejichž základnami jsou řečené čtyřúhelníky a △URO i útvary stejnolehlé, temenem pak bod A.",
+        "cs_mod": "Provedeme-li tutéž konstrukci i nad každou ze stran KL, LM, ME stejně jako nad BK, a dále i ve zbývajících třech oktantech a na druhé polokouli, vznikne mnohostěn vepsaný do větší koule, složený z jehlanů se základnami v uvedených čtyřúhelnících a trojúhelnících a s vrcholem A.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XII.17#construction@11",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "ean de kai epi hekastēs tōn KL, LM, ME pleurōn kathaper epi tēs BK ta auta kataskeuasōmen kai eti epi tōn loipōn triōn tetartēmoriōn, systathēsetai ti schēma polyedron engegrammenon eis tēn sphairan pyramisi periechomenon, hōn baseis men ta eirēmena tetrapleura kai to YRX trigōnon kai ta homotagē autois, koryphē de to A sēmeion.",
+        "claim": "Provedeme-li tutéž konstrukci i nad každou ze stran KL, LM, ME stejně jako nad BK, a dále i ve…",
+        "focus": [
+          "seg:A",
+          "seg:BK",
+          "seg:KL",
+          "seg:LM",
+          "seg:ME"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "λέγω, ὅτι τὸ εἰρημένον πολύεδρον οὐκ ἐφάψεται τῆς ἐλάσσονος σφαίρας κατὰ τὴν ἐπιφάνειαν, ἐφʼ ἧς ἐστιν ὁ ΖΗΘ κύκλος.",
+        "en": "I say that the said polyhedron will not touch the lesser sphere at the surface on which the circle FGH is.",
+        "cs": "Pravím, že řečený mnohostěn se nedotýká povrchu koule menší, na níž jest kruh FGH.",
+        "cs_mod": "Tvrdím, že sestrojený mnohostěn se nedotkne povrchu menší koule, na němž leží kruh FGH.",
+        "step": 13,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti to eirēmenon polyedron ouk ephapsetai tēs elassonos sphairas kata tēn epiphaneian, eph' hēs estin ho ZĒTH kyklos.",
+        "claim": "Tvrdím, že sestrojený mnohostěn se nedotkne povrchu menší koule, na němž leží kruh FGH.",
+        "focus": [
+          "tri:FGH"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planePerp",
+          "ruler"
+        ],
+        "grc": "ἤχθω ἀπὸ τοῦ Α σημείου ἐπὶ τὸ τοῦ ΚΒΟΣ τετραπλεύρου ἐπίπεδον κάθετος ἡ ΑΨ καὶ συμβαλλέτω τῷ ἐπιπέδῳ κατὰ τὸ Ψ σημεῖον, καὶ ἐπεζεύχθωσαν αἱ ΨΒ, ΨΚ. καὶ ἐπεὶ ἡ ΑΨ ὀρθή ἐστι πρὸς τὸ τοῦ ΚΒΟΣ τετραπλεύρου ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ τοῦ τετραπλεύρου ἐπιπέδῳ ὀρθή ἐστιν. ἡ ΑΨ ἄρα ὀρθή ἐστι πρὸς ἑκατέραν τῶν ΒΨ, ΨΚ.",
+        "en": "Let AX be drawn from the point A perpendicular to the plane of the quadrilateral KBPS, and let it meet the plane at the point X; [XI. 11] let XB, XK be joined. Then, since AX is at right angles to the plane of the quadrilateral KBPS, therefore it is also at right angles to all the straight lines which meet it and are in the plane of the quadrilateral. [XI. Def. 3] Therefore AX is at right angles to each of the straight lines BX, XK.",
+        "cs": "Veďme z bodu A na rovinu čtyřúhelníku KBPS kolmici AY, a stýkej se s rovinou v bodě Y, a veďme spojnice YB, YK. A ježto AY ⊥ KBPS, tedy též na všech přímkách s ní se stýkajících a jsoucích v rovině čtyřúhelníku jest kolmo. Pročež AY ⊥ BY, AY ⊥ YK.",
+        "cs_mod": "Spusťme z bodu A kolmici AX na rovinu čtyřúhelníku KBPS s patou X (XI.11) a spojme úsečky XB a XK. Protože AX je kolmá k rovině čtyřúhelníku KBPS, je kolmá ke všem přímkám v této rovině procházejícím bodem X (Def.XI.3); AX je tedy kolmá k BX i k XK.",
+        "step": 14,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "ēchthō apo tou A sēmeiou epi to tou KBOS tetrapleurou epipedon kathetos hē APS kai symballetō tōi epipedōi kata to PS sēmeion, kai epezeuchthōsan hai PSB, PSK. kai epei hē APS orthē esti pros to tou KBOS tetrapleurou epipedon, kai pros pasas ara tas haptomenas autēs eutheias kai ousas en tōi tou tetrapleurou epipedōi orthē estin. hē APS ara orthē esti pros hekateran tōn BPS, PSK.",
+        "claim": "Spusťme z bodu A kolmici AX na rovinu čtyřúhelníku KBPS s patou X (XI.11) a spojme úsečky XB a XK.…",
+        "focus": [
+          "seg:A"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΑΚ, ἴσον ἐστὶ καὶ τὸ ἀπὸ τῆς ΑΒ τῷ ἀπὸ τῆς ΑΚ. καί ἐστι τῷ μὲν ἀπὸ τῆς ΑΒ ἴσα τὰ ἀπὸ τῶν ΑΨ, ΨΒ· ὀρθὴ γὰρ ἡ πρὸς τῷ Ψ· τῷ δὲ ἀπὸ τῆς ΑΚ ἴσα τὰ ἀπὸ τῶν ΑΨ, ΨΚ. τὰ ἄρα ἀπὸ τῶν ΑΨ, ΨΒ ἴσα ἐστὶ τοῖς ἀπὸ τῶν ΑΨ, ΨΚ. κοινὸν ἀφῃρήσθω τὸ ἀπὸ τῆς ΑΨ· λοιπὸν ἄρα τὸ ἀπὸ τῆς ΒΨ λοιπῷ τῷ ἀπὸ τῆς ΨΚ ἴσον ἐστίν· ἴση ἄρα ἡ ΒΨ τῇ ΨΚ.",
+        "en": "And, since AB is equal to AK, the square on AB is also equal to the square on AK. And the squares on AX, XB are equal to the square on AB, for the angle at X is right; [I. 47] and the squares on AX, XK are equal to the square on AK. [id.] Therefore the squares on AX, XB are equal to the squares on AX, XK. Let the square on AX be subtracted from each; therefore the remainder, the square on BX, is equal to the remainder, the square on XK; therefore BX is equal to XK.",
+        "cs": "A ježto AB = AK, též AB² = AK². A AB² = AY² + YB², neboť ∠Y jest pravý; a AK² = AY² + YK². Pročež AY² + YB² = AY² + YK². Odečtěme společné AY²; tedy zbývající BY² = YK²; proto BY = YK.",
+        "cs_mod": "Jelikož poloměry AB a AK jsou shodné, platí AB² = AK². Podle Pythagorovy věty (I.47) je však AX² + XB² = AB² a AX² + XK² = AK², takže AX² + XB² = AX² + XK². Po odečtení společného čtverce AX² zůstává BX² = XK², a tedy BX = XK.",
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@15",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "kai epei isē estin hē AB tēi AK, ison esti kai to apo tēs AB tōi apo tēs AK. kai esti tōi men apo tēs AB isa ta apo tōn APS, PSB; orthē gar hē pros tōi PS; tōi de apo tēs AK isa ta apo tōn APS, PSK. ta ara apo tōn APS, PSB isa esti tois apo tōn APS, PSK. koinon aphēirēsthō to apo tēs APS; loipon ara to apo tēs BPS loipōi tōi apo tēs PSK ison estin; isē ara hē BPS tēi PSK.",
+        "claim": "Jelikož poloměry AB a AK jsou shodné, platí AB² = AK². Podle Pythagorovy věty (I.47) je však AX² +…",
+        "focus": [
+          "seg:KA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "circumcircle"
+        ],
+        "grc": "ὁμοίως δὴ δείξομεν, ὅτι καὶ αἱ ἀπὸ τοῦ Ψ ἐπὶ τὰ Ο, Σ ἐπιζευγνύμεναι εὐθεῖαι ἴσαι εἰσὶν ἑκατέρᾳ τῶν ΒΨ, ΨΚ. ὁ ἄρα κέντρῳ τῷ Ψ καὶ διαστήματι ἑνὶ τῶν ΨΒ, ΨΚ γραφόμενος κύκλος ἥξει καὶ διὰ τῶν Ο, Σ, καὶ ἔσται ἐν κύκλῳ τὸ ΚΒΟΣ τετράπλευρον.",
+        "en": "Similarly we can prove that the straight lines joined from X to P, S are equal to each of the straight lines BX, XK. Therefore the circle described with centre X and distance one of the straight lines XB, XK will pass through P, S also, and KBPS will be a quadrilateral in a circle.",
+        "cs": "Podobně zajisté dokážeme, že také spojnice bodu Y s P, S jsou stejné s BY, YK. Tedy kruh rýsovaný ze středu Y a rozpětím YB neb YK zasáhne i body P, S, a čtyřúhelník KBPS bude v kruhu.",
+        "cs_mod": "Zcela obdobně dokážeme, že i spojnice bodu X s body P a S jsou rovny úsečkám BX a XK. Kružnice opsaná se středem X a poloměrem XB (či XK) tedy projde i body P a S, takže KBPS je tětivový čtyřúhelník.",
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@15",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "homoiōs dē deixomen, hoti kai hai apo tou PS epi ta O, S epizeugnymenai eutheiai isai eisin hekaterai tōn BPS, PSK. ho ara kentrōi tōi PS kai diastēmati heni tōn PSB, PSK graphomenos kyklos hēxei kai dia tōn O, S, kai estai en kyklōi to KBOS tetrapleuron.",
+        "claim": "Zcela obdobně dokážeme, že i spojnice bodu X s body P a S jsou rovny úsečkám BX a XK. Kružnice opsaná…",
+        "focus": [
+          "seg:A",
+          "seg:AO",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "circumcircle",
+          "pythagoras"
+        ],
+        "grc": "καὶ ἐπεὶ μείζων ἐστὶν ἡ ΚΒ τῆς ΧΦ, ἴση δὲ ἡ ΧΦ τῇ ΣΟ, μείζων ἄρα ἡ ΚΒ τῆς ΣΟ. ἴση δὲ ἡ ΚΒ ἑκατέρᾳ τῶν ΚΣ, ΒΟ· καὶ ἑκατέρα ἄρα τῶν ΚΣ, ΒΟ τῆς ΣΟ μείζων ἐστίν. καὶ ἐπεὶ ἐν κύκλῳ τετράπλευρόν ἐστι τὸ ΚΒΟΣ, καὶ ἴσαι αἱ ΚΒ, ΒΟ, ΚΣ, καὶ ἐλάττων ἡ ΟΣ, καὶ ἐκ τοῦ κέντρου τοῦ κύκλου ἐστὶν ἡ ΒΨ, τὸ ἄρα ἀπὸ τῆς ΚΒ τοῦ ἀπὸ τῆς ΒΨ μεῖζόν ἐστιν ἢ διπλάσιον.",
+        "en": "Now, since KB is greater than WV, while WV is equal to SP, therefore KB is greater than SP. But KB is equal to each of the straight lines KS, BP; therefore each of the straight lines KS, BP is greater than SP. And, since KBPS is a quadrilateral in a circle, and KB, BP, KS are equal, and PS less, and BX is the radius of the circle, therefore the square on KB is greater than double of the square on BX.",
+        "cs": "A ježto KB > XV a XV = SP, tedy KB > SP. Avšak KB = KS = BP; pročež i KS > SP, BP > SP. A ježto čtyřúhelník KBPS jest v kruhu a KB, BP, KS jsou stejné, PS však menší a BY jest poloměrem kruhu, tedy KB² > 2 BY².",
+        "cs_mod": "Protože KB je větší než WV a WV = SP, je KB > SP; a jelikož KB = KS = BP, jsou tři strany KB, BP, KS tětivového čtyřúhelníku KBPS shodné a čtvrtá strana PS je kratší. Odtud (neboť tětiva KB vytíná více než čtvrtkruh kružnice o poloměru BX) je čtverec nad KB větší než dvojnásobek čtverce nad poloměrem BX: KB² > 2·BX².",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@15",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "kai epei meizōn estin hē KB tēs CHPH, isē de hē CHPH tēi SO, meizōn ara hē KB tēs SO. isē de hē KB hekaterai tōn KS, BO; kai hekatera ara tōn KS, BO tēs SO meizōn estin. kai epei en kyklōi tetrapleuron esti to KBOS, kai isai hai KB, BO, KS, kai elattōn hē OS, kai ek tou kentrou tou kyklou estin hē BPS, to ara apo tēs KB tou apo tēs BPS meizon estin ē diplasion.",
+        "claim": "Protože KB je větší než WV a WV = SP, je KB > SP; a jelikož KB = KS = BP, jsou tři strany KB, BP, KS…",
+        "focus": [
+          "seg:BK",
+          "seg:BP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "perpDrop",
+          "euclidAlt"
+        ],
+        "grc": "ἤχθω ἀπὸ τοῦ Κ ἐπὶ τὴν ΒΦ κάθετος ἡ ΚΩ. καὶ ἐπεὶ ἡ ΒΔ τῆς ΔΩ ἐλάττων ἐστὶν ἢ διπλῆ, καί ἐστιν ὡς ἡ ΒΔ πρὸς τὴν ΔΩ, οὕτως τὸ ὑπὸ τῶν ΔΒ, ΒΩ πρὸς τὸ ὑπὸ τῶν ΔΩ, ΩΒ, ἀναγραφομένου ἀπὸ τῆς ΒΩ τετραγώνου καὶ συμπληρουμένου τοῦ ἐπὶ τῆς ΩΔ παραλληλογράμμου καὶ τὸ ὑπὸ ΔΒ, ΒΩ ἄρα τοῦ ὑπὸ ΔΩ, ΩΒ ἔλαττόν ἐστιν ἢ διπλάσιον. καί ἐστι τῆς ΚΔ ἐπιζευγνυμένης τὸ μὲν ὑπὸ ΔΒ, ΒΩ ἴσον τῷ ἀπὸ τῆς ΒΚ, τὸ δὲ ὑπὸ τῶν ΔΩ, ΩΒ ἴσον τῷ ἀπὸ τῆς ΚΩ· τὸ ἄρα ἀπὸ τῆς ΚΒ τοῦ ἀπὸ τῆς ΚΩ ἔλασσόν ἐστιν ἢ διπλάσιον.",
+        "en": "Let KZ be drawn from K perpendicular to BV. Then, since BD is less than double of DZ, and, as BD is to DZ, so is the rectangle DB, BZ to the rectangle DZ, ZB, if a square be described upon BZ and the parallelogram on ZD be completed, then the rectangle DB, BZ is also less than double of the rectangle DZ, ZB. And, if KD be joined, the rectangle DB, BZ is equal to the square on BK, and the rectangle DZ, ZB equal to the square on KZ; [III. 31, VI. 8 and Por.] therefore the square on KB is less than double of the square on KZ.",
+        "cs": "Veďme z K na BV kolmici KV. A ježto BD < 2 DV a BD : DV = DB × BV : DV × VB, narýsujeme-li z BV čtverec a doplníme-li na VD rovnoběžník, tedy též DB × BV < 2 DV × VB. A vedeme-li spojnici KD, jest DB × BV = BK² a DV × VB = KV²; pročež KB² < 2 KV².",
+        "cs_mod": "Spusťme z bodu K na průměr BV kolmici KZ. Protože průměr BD je menší než dvojnásobek úseku DZ a platí BD : DZ = (DB·BZ) : (DZ·ZB), je i obdélník DB·BZ menší než dvojnásobek obdélníku DZ·ZB. Spojíme-li KD, je v pravoúhlém trojúhelníku BKD (III.31, VI.8) obdélník DB·BZ roven BK² a obdélník DZ·ZB roven KZ²; proto je KB² < 2·KZ².",
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@15",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "ēchthō apo tou K epi tēn BPH kathetos hē KŌ. kai epei hē BD tēs DŌ elattōn estin ē diplē, kai estin hōs hē BD pros tēn DŌ, houtōs to hypo tōn DB, BŌ pros to hypo tōn DŌ, ŌB, anagraphomenou apo tēs BŌ tetragōnou kai symplēroumenou tou epi tēs ŌD parallēlogrammou kai to hypo DB, BŌ ara tou hypo DŌ, ŌB elatton estin ē diplasion. kai esti tēs KD epizeugnymenēs to men hypo DB, BŌ ison tōi apo tēs BK, to de hypo tōn DŌ, ŌB ison tōi apo tēs KŌ; to ara apo tēs KB tou apo tēs KŌ elasson estin ē diplasion.",
+        "claim": "Spusťme z bodu K na průměr BV kolmici KZ. Protože průměr BD je menší než dvojnásobek úseku DZ a platí…",
+        "focus": [
+          "seg:BD",
+          "seg:BK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras"
+        ],
+        "grc": "ἀλλὰ τὸ ἀπὸ τῆς ΚΒ τοῦ ἀπὸ τῆς ΒΨ μεῖζόν ἐστιν ἢ διπλάσιον· μεῖζον ἄρα τὸ ἀπὸ τῆς ΚΩ τοῦ ἀπὸ τῆς ΒΨ. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΒΑ τῇ ΚΑ, ἴσον ἐστὶ τὸ ἀπὸ τῆς ΒΑ τῷ ἀπὸ τῆς ΑΚ. καί ἐστι τῷ μὲν ἀπὸ τῆς ΒΑ ἴσα τὰ ἀπὸ τῶν ΒΨ, ΨΑ, τῷ δὲ ἀπὸ τῆς ΚΑ ἴσα τὰ ἀπὸ τῶν ΚΩ, ΩΑ· τὰ ἄρα ἀπὸ τῶν ΒΨ, ΨΑ ἴσα ἐστὶ τοῖς ἀπὸ τῶν ΚΩ, ΩΑ, ὧν τὸ ἀπὸ τῆς ΚΩ μεῖζον τοῦ ἀπὸ τῆς ΒΨ· λοιπὸν ἄρα τὸ ἀπὸ τῆς ΩΑ ἔλασσόν ἐστι τοῦ ἀπὸ τῆς ΨΑ.",
+        "en": "But the square on KB is greater than double of the square on BX; therefore the square on KZ is greater than the square on BX. And, since BA is equal to KA, the square on BA is equal to the square on AK. And the squares on BX, XA are equal to the square on BA, and the squares on KZ, ZA equal to the square on KA; [I. 47] therefore the squares on BX, XA are equal to the squares on KZ, ZA, and of these the square on KZ is greater than the square on BX; therefore the remainder, the square on ZA, is less than the square on XA.",
+        "cs": "Avšak KB² > 2 BY², tedy KV² > BY². A ježto BA = KA, tedy BA² = KA². A BA² = BY² + YA² a KA² = KV² + VA²; pročež BY² + YA² = KV² + VA², z čehož KV² > BY²; tedy zbývající VA² < YA².",
+        "cs_mod": "Bylo však dokázáno KB² > 2·BX², a proto KZ² > BX². Protože poloměry BA a KA jsou shodné, platí dle I.47 rovnost BX² + XA² = BA² = KA² = KZ² + ZA²; jelikož přitom KZ² > BX², je zbývající čtverec ZA² menší než čtverec XA².",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@15",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "alla to apo tēs KB tou apo tēs BPS meizon estin ē diplasion; meizon ara to apo tēs KŌ tou apo tēs BPS. kai epei isē estin hē BA tēi KA, ison esti to apo tēs BA tōi apo tēs AK. kai esti tōi men apo tēs BA isa ta apo tōn BPS, PSA, tōi de apo tēs KA isa ta apo tōn KŌ, ŌA; ta ara apo tōn BPS, PSA isa esti tois apo tōn KŌ, ŌA, hōn to apo tēs KŌ meizon tou apo tēs BPS; loipon ara to apo tēs ŌA elasson esti tou apo tēs PSA.",
+        "claim": "Bylo však dokázáno KB² > 2·BX², a proto KZ² > BX². Protože poloměry BA a KA jsou shodné, platí dle…",
+        "focus": [
+          "seg:BK",
+          "seg:KA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "μείζων ἄρα ἡ ΑΨ τῆς ΑΩ· πολλῷ ἄρα ἡ ΑΨ μείζων ἐστὶ τῆς ΑΗ. καί ἐστιν ἡ μὲν ΑΨ ἐπὶ μίαν τοῦ πολυέδρου βάσιν, ἡ δὲ ΑΗ ἐπὶ τὴν τῆς ἐλάσσονος σφαίρας ἐπιφάνειαν· ὥστε τὸ πολύεδρον οὐ ψαύσει τῆς ἐλάσσονος σφαίρας κατὰ τὴν ἐπιφάνειαν.",
+        "en": "Therefore AX is greater than AZ; therefore AX is much greater than AG. And AX is the perpendicular on one base of the polyhedron, and AG on the surface of the lesser sphere; hence the polyhedron will not touch the lesser sphere on its surface.",
+        "cs": "Pročež AY > AV; tedy o mnoho větší jest AY než AG. I dosahuje AY jedné základny mnohostěnu, AG pak povrchu menší koule; a tak mnohostěn povrchu menší koule nebude se dotýkati.",
+        "cs_mod": "Odtud je AX > AZ, a tím spíše je AX větší než poloměr AG vnitřní koule (neboť tětiva BK se vnitřního kruhu FGH nedotýká, takže AZ > AG). Úsečka AX je přitom kolmá vzdálenost stěny mnohostěnu od středu A a AG je poloměr menší koule; mnohostěn se tedy povrchu menší koule nedotýká.",
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@15",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "meizōn ara hē APS tēs AŌ; pollōi ara hē APS meizōn esti tēs AĒ. kai estin hē men APS epi mian tou polyedrou basin, hē de AĒ epi tēn tēs elassonos sphairas epiphaneian; hōste to polyedron ou psausei tēs elassonos sphairas kata tēn epiphaneian.",
+        "claim": "Odtud je AX > AZ, a tím spíše je AX větší než poloměr AG vnitřní koule (neboť tětiva BK se vnitřního…",
+        "focus": [
+          "tri:FGH",
+          "seg:A",
+          "seg:BK"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "sphereVol",
+          "platonicSolid"
+        ],
+        "grc": "δύο ἄρα σφαιρῶν περὶ τὸ αὐτὸ κέντρον οὐσῶν εἰς τὴν μείζονα σφαῖραν στερεὸν πολύεδρον ἐγγέγραπται μὴ ψαῦον τῆς ἐλάσσονος σφαίρας κατὰ τὴν ἐπιφάνειαν· ὅπερ ἔδει ποιῆσαι.",
+        "en": "Therefore, given two spheres about the same centre, a polyhedral solid has been inscribed in the greater sphere which does not touch the lesser sphere at its surface. Q. E. F.",
+        "cs": "Dány-li tedy dvě koule soustředné, do větší koule jest vepsán mnohostěn, takže se nedotýká povrchu koule menší; což právě bylo vykonati.",
+        "cs_mod": "Jsou-li tedy dány dvě soustředné koule, byl do větší koule vepsán mnohostěn, který se nedotýká povrchu menší koule; což bylo třeba sestrojit.",
+        "step": 21,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.17)",
+        "grc_lat": "dyo ara sphairōn peri to auto kentron ousōn eis tēn meizona sphairan stereon polyedron engegraptai mē psauon tēs elassonos sphairas kata tēn epiphaneian; hoper edei poiēsai.",
+        "claim": "Jsou-li tedy dány dvě soustředné koule, byl do větší koule vepsán mnohostěn, který se nedotýká…",
+        "focus": [
+          "seg:A",
+          "seg:AO",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "sphereVol",
+          "pyramidVol"
+        ],
+        "grc": "Πόρισμα ἐὰν δὲ καὶ εἰς ἑτέραν σφαῖραν τῷ ἐν τῇ ΒΓΔΕ σφαίρᾳ στερεῷ πολυέδρῳ ὅμοιον στερεὸν πολύεδρον ἐγγραφῇ, τὸ ἐν τῇ ΒΓΔΕ σφαίρᾳ στερεὸν πολύεδρον πρὸς τὸ ἐν τῇ ἑτέρᾳ σφαίρᾳ στερεὸν πολύεδρον τριπλασίονα λόγον ἔχει, ἤπερ ἡ τῆς ΒΓΔΕ σφαίρας διάμετρος πρὸς τὴν τῆς ἑτέρας σφαίρας διάμετρον. διαιρεθέντων γὰρ τῶν στερεῶν εἰς τὰς ὁμοιοπληθεῖς καὶ ὁμοιοταγεῖς πυραμίδας ἔσονται αἱ πυραμίδες ὅμοιαι.",
+        "en": "Porism. But if in another sphere also a polyhedral solid be inscribed similar to the solid in the sphere BCDE, the polyhedral solid in the sphere BCDE has to the polyhedral solid in the other sphere the ratio triplicate of that which the diameter of the sphere BCDE has to the diameter of the other sphere. For, the solids being divided into their pyramids similar in multitude and arrangement, the pyramids will be similar.",
+        "cs": "Důsledek. Když pak se vpíše i do jiné koule mnohostěn podobný mnohostěnu v kouli BCDE, mnohostěn v kouli BCDE má se k mnohostěnu v kouli druhé jako krychle z průměru koule BCDE ke krychli z průměru koule druhé. Neboť rozdělí-li se ta tělesa v jehlany stejného počtu a stejnolehlé, budou to jehlany podobné.",
+        "cs_mod": "Důsledek. Vepíšeme-li i do jiné koule mnohostěn podobný mnohostěnu v kouli BCDE, bude mít mnohostěn v kouli BCDE k mnohostěnu v druhé kouli trojnásobný poměr průměru koule BCDE k průměru druhé koule. Rozdělíme-li totiž oba mnohostěny na stejný počet odpovídajících jehlanů se společnými vrcholy ve středech koulí, budou si tyto jehlany podobné.",
+        "step": 22,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@22",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "Porisma ean de kai eis heteran sphairan tōi en tēi BGDE sphairai stereōi polyedrōi homoion stereon polyedron engraphēi, to en tēi BGDE sphairai stereon polyedron pros to en tēi heterai sphairai stereon polyedron triplasiona logon echei, ēper hē tēs BGDE sphairas diametros pros tēn tēs heteras sphairas diametron. diairethentōn gar tōn stereōn eis tas homoioplētheis kai homoiotageis pyramidas esontai hai pyramides homoiai.",
+        "claim": "Důsledek. Vepíšeme-li i do jiné koule mnohostěn podobný mnohostěnu v kouli BCDE, bude mít mnohostěn v…",
+        "focus": [
+          "tri:BCDE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pyramidVol"
+        ],
+        "grc": "αἱ δὲ ὅμοιαι πυραμίδες πρὸς ἀλλήλας ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ὁμολόγων πλευρῶν· ἡ ἄρα πυραμίς, ἧς βάσις μέν ἐστι τὸ ΚΒΟΣ τετράπλευρον, κορυφὴ δὲ τὸ Α σημεῖον, πρὸς τὴν ἐν τῇ ἑτέρᾳ σφαίρᾳ ὁμοιοταγῆ πυραμίδα τριπλασίονα λόγον ἔχει, ἤπερ ἡ ὁμόλογος πλευρὰ πρὸς τὴν ὁμόλογον πλευράν, τουτέστιν ἤπερ ἡ ΑΒ ἐκ τοῦ κέντρου τῆς σφαίρας τῆς περὶ κέντρον τὸ Α πρὸς τὴν ἐκ τοῦ κέντρου τῆς ἑτέρας σφαίρας. ὁμοίως καὶ ἑκάστη πυραμὶς τῶν ἐν τῇ περὶ κέντρον τὸ Α σφαίρᾳ πρὸς ἑκάστην ὁμοταγῆ πυραμίδα τῶν ἐν τῇ ἑτέρᾳ σφαίρᾳ τριπλασίονα λόγον ἕξει, ἤπερ ἡ ΑΒ πρὸς τὴν ἐκ τοῦ κέντρου τῆς ἑτέρας σφαίρας.",
+        "en": "But similar pyramids are to one another in the triplicate ratio of their corresponding sides; [XII. 8, Por.] therefore the pyramid of which the quadrilateral KBPS is the base, and the point A the vertex, has to the similarly arranged pyramid in the other sphere the ratio triplicate of that which the corresponding side has to the corresponding side, that is, of that which the radius AB of the sphere about A as centre has to the radius of the other sphere. Similarly also each pyramid of those in the sphere about A as centre has to each similarly arranged pyramid of those in the other sphere the ratio triplicate of that which AB has to the radius of the other sphere.",
+        "cs": "Podobné jehlany mají se k sobě jako krychle stejnolehlých hran (XII. VIII. důsl.); tedy jehlan, jehož základnou čtyřúhelník KBPS a temenem bod A, má se k stejnolehlému jehlanu v kouli druhé jako krychle stejnolehlé hrany ke krychli hrany stejnolehlé, t. j. jako krychle poloměru AB té koule, jejímž středem jest A, ke krychli poloměru koule druhé. Podobně i každý jehlan v kouli, jejímž středem jest A, ke každému stejnolehlému jehlanu v kouli druhé bude se míti tak, jako AB³ ke krychli poloměru koule druhé.",
+        "cs_mod": "Podobné jehlany jsou však k sobě v trojnásobném poměru odpovídajících hran (XII.8 Důsl.); proto má jehlan o základně KBPS a vrcholu A k odpovídajícímu jehlanu v druhé kouli trojnásobný poměr poloměru AB koule se středem A k poloměru druhé koule, a totéž platí pro každý další dílčí jehlan.",
+        "step": 23,
+        "geom_step": 2,
+        "orig_group": "XII.17#proof@22",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "hai de homoiai pyramides pros allēlas en triplasioni logōi eisi tōn homologōn pleurōn; hē ara pyramis, hēs basis men esti to KBOS tetrapleuron, koryphē de to A sēmeion, pros tēn en tēi heterai sphairai homoiotagē pyramida triplasiona logon echei, ēper hē homologos pleura pros tēn homologon pleuran, toutestin ēper hē AB ek tou kentrou tēs sphairas tēs peri kentron to A pros tēn ek tou kentrou tēs heteras sphairas. homoiōs kai hekastē pyramis tōn en tēi peri kentron to A sphairai pros hekastēn homotagē pyramida tōn en tēi heterai sphairai triplasiona logon hexei, ēper hē AB pros tēn ek tou kentrou tēs heteras sphairas.",
+        "claim": "Podobné jehlany jsou však k sobě v trojnásobném poměru odpovídajících hran (XII.8 Důsl.); proto má…",
+        "focus": [
+          "seg:A"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "ratioTrans",
+          "sphereVol"
+        ],
+        "grc": "καὶ ὡς ἓν τῶν ἡγουμένων πρὸς ἓν τῶν ἑπομένων, οὕτως ἅπαντα τὰ ἡγούμενα πρὸς ἅπαντα τὰ ἑπόμενα· ὥστε ὅλον τὸ ἐν τῇ περὶ κέντρον τὸ Α σφαίρᾳ στερεὸν πολύεδρον πρὸς ὅλον τὸ ἐν τῇ ἑτέρᾳ σφαίρᾳ στερεὸν πολύεδρον τριπλασίονα λόγον ἕξει, ἤπερ ἡ ΑΒ πρὸς τὴν ἐκ τοῦ κέντρου τῆς ἑτέρας σφαίρας, τουτέστιν ἤπερ ἡ ΒΔ διάμετρος πρὸς τὴν τῆς ἑτέρας σφαίρας διάμετρον· ὅπερ ἔδει δεῖξαι.",
+        "en": "And, as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents; [V. 12] hence the whole polyhedral solid in the sphere about A as centre has to the whole polyhedral solid in the other sphere the ratio triplicate of that which AB has to the radius of the other sphere, that is, of that which the diameter BD has to the diameter of the other sphere. Q. E. D.",
+        "cs": "A jako se má jeden člen přední k jednomu zadnímu, tak součet předních k součtu zadních; a tak celý mnohostěn v kouli, jejímž středem A, bude se míti k celému mnohostěnu v kouli druhé jako AB³ ke krychli poloměru koule druhé, t. j. jako krychle průměru BD ke krychli průměru koule druhé; což právě bylo dokázati.",
+        "cs_mod": "Podle věty o součtu úměrných veličin (V.12) má tudíž celý mnohostěn v kouli se středem A k celému mnohostěnu v druhé kouli trojnásobný poměr poloměru AB k poloměru druhé koule, tedy trojnásobný poměr průměru BD k průměru druhé koule; což bylo třeba dokázat.",
+        "step": 24,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.17)",
+        "grc_lat": "kai hōs hen tōn hēgoumenōn pros hen tōn hepomenōn, houtōs hapanta ta hēgoumena pros hapanta ta hepomena; hōste holon to en tēi peri kentron to A sphairai stereon polyedron pros holon to en tēi heterai sphairai stereon polyedron triplasiona logon hexei, ēper hē AB pros tēn ek tou kentrou tēs heteras sphairas, toutestin ēper hē BD diametros pros tēn tēs heteras sphairas diametron; hoper edei deixai.",
+        "claim": "Podle věty o součtu úměrných veličin (V.12) má tudíž celý mnohostěn v kouli se středem A k celému…",
+        "focus": [
+          "seg:A",
+          "seg:BD"
+        ]
+      }
+    ],
+    "id": "XII.17",
+    "book": 12,
+    "roman": "XVII",
+    "title_en": "Given two spheres about the same centre, to inscribe in the greater sphere a polyhedral solid which does not touch the lesser sphere at its surface.",
+    "kind": "construction",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:V",
+        "pt:W",
+        "pt:X"
+      ],
+      "segments": [
+        "seg:A",
+        "seg:AO",
+        "seg:BD",
+        "seg:BE",
+        "seg:BK",
+        "seg:BO",
+        "seg:BP",
+        "seg:CE",
+        "seg:KA",
+        "seg:KL",
+        "seg:KN",
+        "seg:KO",
+        "seg:LM",
+        "seg:ME",
+        "seg:N",
+        "seg:O"
+      ],
+      "circles": [
+        "circle:s1|S1",
+        "circle:s2|S2"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:BCDE",
+        "tri:BED",
+        "tri:BOD",
+        "tri:FGH",
+        "tri:KON"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "Def.XI.14",
+        "XI.18",
+        "XI.11",
+        "Def.XI.4",
+        "III.27",
+        "I.26",
+        "VI.2",
+        "XI.6",
+        "I.33",
+        "XI.9",
+        "XI.7",
+        "XI.2",
+        "Def.XI.3",
+        "I.47",
+        "III.31",
+        "VI.8",
+        "XII.8",
+        "V.12"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Vepsaný souměrný mnohostěn / mnohoúhelník se nesmí dotýkat vnitřní soustředné koule / kružnice."
+    ]
+  },
+  {
+    "number": 18,
+    "title_cs": "Koule jsou k sobě navzájem v trojnásobném poměru svých průměrů.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Vyvrcholení Knihy XII: objem koule V ~ d³ (XII.18)",
+        "text": "Závěrečná věta Eudoxovy teorie vyčerpání spojuje konstrukci mnohostěnu mezi soustřednými koulemi (XII.17) a kubický poměr podobných vepsaných mnohostěnů (XII.17 Důsl.) v krátký a elegantní dvojitý důkaz sporem, že V₁ : V₂ = d₁³ : d₂³."
+      },
+      {
+        "step": 4,
+        "source": "Opravy OCR v Servítově XII.18",
+        "text": "V surovém OCR Servítova překladu XII.18 byly opraveny zkomoleniny symbolů těles a třetích mocnin (A6(, A450 -> ABC; DEPF, JZF, DJEZF -> DEF; BC? : EF% -> BC³ : EF³; ZMN -> LMN a koncový artefakt PFW)."
+      },
+      {
+        "step": 8,
+        "source": "Použití lemmatu o čtvrté úměrné (XII.2 Lemma)",
+        "text": "Ve druhé větvi sporu (kdyby koule ABC měla poměr BC³ : EF³ k větší kouli LMN > DEF) přechází Eukleidés obrácením poměru k LMN : ABC = EF³ : BC³; protože LMN > DEF, existuje podle lemmatu k XII.2 (a V.14) koule menší než ABC, k níž má DEF týž poměr EF³ : BC³, což odporuje první větvi důkazu."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "αἱ σφαῖραι πρὸς ἀλλήλας ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ἰδίων διαμέτρων.",
+        "en": "Spheres are to one another in the triplicate ratio of their respective diameters.",
+        "cs": "Koule mají se k sobě jako krychle vlastních průměrů.",
+        "cs_mod": "Koule jsou k sobě navzájem v trojnásobném poměru svých průměrů.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.18)",
+        "grc_lat": "hai sphairai pros allēlas en triplasioni logōi eisi tōn idiōn diametrōn.",
+        "claim": "Koule jsou k sobě navzájem v trojnásobném poměru svých průměrů.",
+        "focus": [
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "Νενοήσθωσαν σφαῖραι αἱ ΑΒΓ, ΔΕΖ, διάμετροι δὲ αὐτῶν αἱ ΒΓ, ΕΖ· λέγω, ὅτι ἡ ΑΒΓ σφαῖρα πρὸς τὴν ΔΕΖ σφαῖραν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ.",
+        "en": "Let the spheres ABC, DEF be conceived, and let BC, EF be their diameters; I say that the sphere ABC has to the sphere DEF the ratio triplicate of that which BC has to EF.",
+        "cs": "Mysleme si koule ABC, DEF, průměry pak jejich BC, EF; pravím, že ABC : DEF = BC³ : EF³.",
+        "cs_mod": "Představme si koule ABC a DEF s průměry BC a EF; tvrdím, že koule ABC má ke kouli DEF trojnásobný poměr toho poměru, který má průměr BC k průměru EF.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "Nenoēsthōsan sphairai hai ABG, DEZ, diametroi de autōn hai BG, EZ; legō, hoti hē ABG sphaira pros tēn DEZ sphairan triplasiona logon echei ēper hē BG pros tēn EZ.",
+        "claim": "Představme si koule ABC a DEF s průměry BC a EF; tvrdím, že koule ABC má ke kouli DEF trojnásobný…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion"
+        ],
+        "grc": "εἰ γὰρ μὴ ἡ ΑΒΓ σφαῖρα πρὸς τὴν ΔΕΖ σφαῖραν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ, ἕξει ἄρα ἡ ΑΒΓ σφαῖρα πρὸς ἐλάσσονά τινα τῆς ΔΕΖ σφαίρας τριπλασίονα λόγον ἢ πρὸς μείζονα ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ.",
+        "en": "For, if the sphere ABC has not to the sphere DEF the ratio triplicate of that which BC has to EF, then the sphere ABC will have either to some less sphere than the sphere DEF, or to a greater, the ratio triplicate of that which BC has to EF.",
+        "cs": "Neboť, nemá-li se ABC : DEF = BC³ : EF³, bude se tedy míti koule ABC buď k nějaké kouli menší, než jest DEF, nebo k větší tak, jako BC³ k EF³.",
+        "cs_mod": "Nemá-li totiž koule ABC ke kouli DEF trojnásobný poměr BC k EF, bude mít koule ABC tento trojnásobný poměr buď k nějaké kouli menší než DEF, anebo k větší.",
+        "step": 2,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "ei gar mē hē ABG sphaira pros tēn DEZ sphairan triplasiona logon echei ēper hē BG pros tēn EZ, hexei ara hē ABG sphaira pros elassona tina tēs DEZ sphairas triplasiona logon ē pros meizona ēper hē BG pros tēn EZ.",
+        "claim": "Nemá-li totiž koule ABC ke kouli DEF trojnásobný poměr BC k EF, bude mít koule ABC tento trojnásobný…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "sphereVol",
+          "platonicSolid"
+        ],
+        "grc": "ἐχέτω πρότερον πρὸς ἐλάσσονα τὴν ΗΘΚ, καὶ νενοήσθω ἡ ΔΕΖ τῇ ΗΘΚ περὶ τὸ αὐτὸ κέντρον, καὶ ἐγγεγράφθω εἰς τὴν μείζονα σφαῖραν τὴν ΔΕΖ στερεὸν πολύεδρον μὴ ψαῦον τῆς ἐλάσσονος σφαίρας τῆς ΗΘΚ κατὰ τὴν ἐπιφάνειαν, ἐγγεγράφθω δὲ καὶ εἰς τὴν ΑΒΓ σφαῖραν τῷ ἐν τῇ ΔΕΖ σφαίρᾳ στερεῷ πολυέδρῳ ὅμοιον στερεὸν πολύεδρον· τὸ ἄρα ἐν τῇ ΑΒΓ στερεὸν πολύεδρον πρὸς τὸ ἐν τῇ ΔΕΖ στερεὸν πολύεδρον τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ.",
+        "en": "First, let it have that ratio to a less sphere GHK, let DEF be conceived about the same centre with GHK, let there be inscribed in the greater sphere DEF a polyhedral solid which does not touch the lesser sphere GHK at its surface, [XII. 17] and let there also be inscribed in the sphere ABC a polyhedral solid similar to the polyhedral solid in the sphere DEF; therefore the polyhedral solid in ABC has to the polyhedral solid in DEF the ratio triplicate of that which BC has to EF. [XII. 17, Por.]",
+        "cs": "Měj se dříve k menší GHK, a mysleme si DEF soustřednou s GHK a vpišme do větší koule DEF mnohostěn, tak aby se nedotýkal povrchu menší koule GHK (XII. XVII.), a vpišme rovněž do koule ABC mnohostěn mnohostěnu v kouli DEF podobný; tedy mnohostěn v ABC má se k mnohostěnu v DEF jako BC³ k EF³ (XII. XVII. důsl.).",
+        "cs_mod": "Nechť jej má nejprve k menší kouli GHK. Umístěme kouli DEF soustředně s koulí GHK, do větší koule DEF vepišme podle XII.17 mnohostěn, jenž se nedotýká povrchu menší koule GHK, a do koule ABC vepišme mnohostěn podobný mnohostěnu v kouli DEF; pak má mnohostěn v ABC k mnohostěnu v DEF trojnásobný poměr průměru BC k průměru EF (XII.17 Důsl.).",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "echetō proteron pros elassona tēn ĒTHK, kai nenoēsthō hē DEZ tēi ĒTHK peri to auto kentron, kai engegraphthō eis tēn meizona sphairan tēn DEZ stereon polyedron mē psauon tēs elassonos sphairas tēs ĒTHK kata tēn epiphaneian, engegraphthō de kai eis tēn ABG sphairan tōi en tēi DEZ sphairai stereōi polyedrōi homoion stereon polyedron; to ara en tēi ABG stereon polyedron pros to en tēi DEZ stereon polyedron triplasiona logon echei ēper hē BG pros tēn EZ.",
+        "claim": "Nechť jej má nejprve k menší kouli GHK. Umístěme kouli DEF soustředně s koulí GHK, do větší koule DEF…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "alternando"
+        ],
+        "grc": "ἔχει δὲ καὶ ἡ ΑΒΓ σφαῖρα πρὸς τὴν ΗΘΚ σφαῖραν τριπλασίονα λόγον ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ· ἔστιν ἄρα ὡς ἡ ΑΒΓ σφαῖρα πρὸς τὴν ΗΘΚ σφαῖραν, οὕτως τὸ ἐν τῇ ΑΒΓ σφαίρᾳ στερεὸν πολύεδρον πρὸς τὸ ἐν τῇ ΔΕΖ σφαίρᾳ στερεὸν πολύεδρον· ἐναλλὰξ ἄρα ὡς ἡ ΑΒΓ σφαῖρα πρὸς τὸ ἐν αὐτῇ πολύεδρον, οὕτως ἡ ΗΘΚ σφαῖρα πρὸς τὸ ἐν τῇ ΔΕΖ σφαίρᾳ στερεὸν πολύεδρον.",
+        "en": "But the sphere ABC also has to the sphere GHK the ratio triplicate of that which BC has to EF; therefore, as the sphere ABC is to the sphere GHK, so is the polyhedral solid in the sphere ABC to the polyhedral solid in the sphere DEF; and, alternately, as the sphere ABC is to the polyhedron in it, so is the sphere GHK to the polyhedral solid in the sphere DEF. [V. 16]",
+        "cs": "Avšak i koule ABC : GHK = BC³ : EF³; pročež má se koule ABC ku GHK jako mnohostěn v ABC k mnohostěnu v DEF; střídavě tedy koule ABC ke svému mnohostěnu jako koule GHK k mnohostěnu v DEF.",
+        "cs_mod": "Podle předpokladu má však i koule ABC ke kouli GHK trojnásobný poměr BC k EF; proto se koule ABC má ke kouli GHK jako mnohostěn v kouli ABC k mnohostěnu v kouli DEF (V.11), a po vystřídání členů (V.16) se koule ABC má k mnohostěnu v ní vepsanému jako koule GHK k mnohostěnu v kouli DEF.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "op_label": "Důkaz (a · 1/5)",
+        "grc_lat": "echei de kai hē ABG sphaira pros tēn ĒTHK sphairan triplasiona logon ēper hē BG pros tēn EZ; estin ara hōs hē ABG sphaira pros tēn ĒTHK sphairan, houtōs to en tēi ABG sphairai stereon polyedron pros to en tēi DEZ sphairai stereon polyedron; enallax ara hōs hē ABG sphaira pros to en autēi polyedron, houtōs hē ĒTHK sphaira pros to en tēi DEZ sphairai stereon polyedron.",
+        "claim": "Podle předpokladu má však i koule ABC ke kouli GHK trojnásobný poměr BC k EF; proto se koule ABC má…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "sphereVol",
+          "exhaustion"
+        ],
+        "grc": "μείζων δὲ ἡ ΑΒΓ σφαῖρα τοῦ ἐν αὐτῇ πολυέδρου· μείζων ἄρα καὶ ἡ ΗΘΚ σφαῖρα τοῦ ἐν τῇ ΔΕΖ σφαίρᾳ πολυέδρου. ἀλλὰ καὶ ἐλάττων· ἐμπεριέχεται γὰρ ὑπʼ αὐτοῦ.",
+        "en": "But the sphere ABC is greater than the polyhedron in it; therefore the sphere GHK is also greater than the polyhedron in the sphere DEF. But it is also less, for it is enclosed by it.",
+        "cs": "Koule ABC však jest větší než vepsaný mnohostěn; pročež i koule GHK jest větší než mnohostěn v DEF. Avšak i menší, neboť jest v něm obsažena.",
+        "cs_mod": "Koule ABC je však větší než mnohostěn v ní vepsaný, takže i koule GHK by musela být větší než mnohostěn v kouli DEF — je však zároveň menší, neboť je uvnitř něho obsažena.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "op_label": "Důkaz (b · 2/5)",
+        "grc_lat": "meizōn de hē ABG sphaira tou en autēi polyedrou; meizōn ara kai hē ĒTHK sphaira tou en tēi DEZ sphairai polyedrou. alla kai elattōn; emperiechetai gar hyp' autou.",
+        "claim": "Koule ABC je však větší než mnohostěn v ní vepsaný, takže i koule GHK by musela být větší než…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "οὐκ ἄρα ἡ ΑΒΓ σφαῖρα πρὸς ἐλάσσονα τῆς ΔΕΖ σφαίρας τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ διάμετρος πρὸς τὴν ΕΖ. ὁμοίως δὴ δείξομεν, ὅτι οὐδὲ ἡ ΔΕΖ σφαῖρα πρὸς ἐλάσσονα τῆς ΑΒΓ σφαίρας τριπλασίονα λόγον ἔχει ἤπερ ἡ ΕΖ πρὸς τὴν ΒΓ.",
+        "en": "Therefore the sphere ABC has not to a less sphere than the sphere DEF the ratio triplicate of that which the diameter BC has to EF. Similarly we can prove that neither has the sphere DEF to a less sphere than the sphere ABC the ratio triplicate of that which EF has to BC.",
+        "cs": "Tedy koule ABC nemá se ke kouli menší, než jest DEF, jako BC³ k EF³. Podobně zajisté dokážeme, že ani koule DEF nemá se ke kouli menší, než jest ABC, jako EF³ k BC³.",
+        "cs_mod": "Koule ABC tedy nemá k žádné kouli menší než DEF trojnásobný poměr průměru BC k průměru EF. Obdobně dokážeme, že ani koule DEF nemá k žádné kouli menší než ABC trojnásobný poměr průměru EF k průměru BC.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "op_label": "Důkaz (c · 3/5)",
+        "grc_lat": "ouk ara hē ABG sphaira pros elassona tēs DEZ sphairas triplasiona logon echei ēper hē BG diametros pros tēn EZ. homoiōs dē deixomen, hoti oude hē DEZ sphaira pros elassona tēs ABG sphairas triplasiona logon echei ēper hē EZ pros tēn BG.",
+        "claim": "Koule ABC tedy nemá k žádné kouli menší než DEF trojnásobný poměr průměru BC k průměru EF. Obdobně…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion"
+        ],
+        "grc": "λέγω δή, ὅτι οὐδὲ ἡ ΑΒΓ σφαῖρα πρὸς μείζονά τινα τῆς ΔΕΖ σφαίρας τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ. εἰ γὰρ δυνατόν, ἐχέτω πρὸς μείζονα τὴν ΛΜΝ· ἀνάπαλιν ἄρα ἡ ΛΜΝ σφαῖρα πρὸς τὴν ΑΒΓ σφαῖραν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΕΖ διάμετρος πρὸς τὴν ΒΓ διάμετρον.",
+        "en": "I say next that neither has the sphere ABC to any greater sphere than the sphere DEF the ratio triplicate of that which BC has to EF. For, if possible, let it have that ratio to a greater, LMN; therefore, inversely, the sphere LMN has to the sphere ABC the ratio triplicate of that which the diameter EF has to the diameter BC.",
+        "cs": "Pravím již, že koule ABC nemá se ani ke kouli větší, než jest DEF, jako BC³ k EF³. Nuže, možno-li, měj se k větší LMN; obráceně tedy LMN : ABC = EF³ : BC³.",
+        "cs_mod": "Dále tvrdím, že koule ABC nemá trojnásobný poměr BC k EF ani k žádné kouli větší než DEF. Kdyby jej totiž měla k větší kouli LMN, měla by obráceně koule LMN ke kouli ABC trojnásobný poměr průměru EF k průměru BC.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "op_label": "Důkaz (d · 4/5)",
+        "grc_lat": "legō dē, hoti oude hē ABG sphaira pros meizona tina tēs DEZ sphairas triplasiona logon echei ēper hē BG pros tēn EZ. ei gar dynaton, echetō pros meizona tēn LMN; anapalin ara hē LMN sphaira pros tēn ABG sphairan triplasiona logon echei ēper hē EZ diametros pros tēn BG diametron.",
+        "claim": "Dále tvrdím, že koule ABC nemá trojnásobný poměr BC k EF ani k žádné kouli větší než DEF. Kdyby jej…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LMN",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "exhaustion"
+        ],
+        "grc": "ὡς δὲ ἡ ΛΜΝ σφαῖρα πρὸς τὴν ΑΒΓ σφαῖραν, οὕτως ἡ ΔΕΖ σφαῖρα πρὸς ἐλάσσονά τινα τῆς ΑΒΓ σφαίρας, ἐπειδήπερ μείζων ἐστὶν ἡ ΛΜΝ τῆς ΔΕΖ, ὡς ἔμπροσθεν ἐδείχθη. καὶ ἡ ΔΕΖ ἄρα σφαῖρα πρὸς ἐλάσσονά τινα τῆς ΑΒΓ σφαίρας τριπλασίονα λόγον ἔχει ἤπερ ἡ ΕΖ πρὸς τὴν ΒΓ· ὅπερ ἀδύνατον ἐδείχθη.",
+        "en": "But, inasmuch as LMN is greater than DEF, therefore, as the sphere LMN is to the sphere ABC, so is the sphere DEF to some less sphere than the sphere ABC, as was before proved. [XII. 2, Lemma] Therefore the sphere DEF also has to some less sphere than the sphere ABC the ratio triplicate of that which EF has to BC: which was proved impossible.",
+        "cs": "Jako však LMN k ABC, tak se má koule DEF k nějaké menší kouli, než jest ABC, ježto právě LMN > DEF, jakož bylo svrchu dokázáno. Pročež také se má koule DEF k nějaké menší kouli, než jest ABC, jako EF³ k BC³; což právě dokázáno bylo nemožným.",
+        "cs_mod": "Protože však koule LMN je větší než koule DEF, má se koule LMN ke kouli ABC jako koule DEF k jisté kouli menší než ABC (XII.2 Lemma). Koule DEF by tedy měla k jisté kouli menší než ABC trojnásobný poměr EF k BC — což se již ukázalo jako nemožné.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "op_label": "Důkaz (e · 5/5)",
+        "grc_lat": "hōs de hē LMN sphaira pros tēn ABG sphairan, houtōs hē DEZ sphaira pros elassona tina tēs ABG sphairas, epeidēper meizōn estin hē LMN tēs DEZ, hōs emprosthen edeichthē. kai hē DEZ ara sphaira pros elassona tina tēs ABG sphairas triplasiona logon echei ēper hē EZ pros tēn BG; hoper adynaton edeichthē.",
+        "claim": "Protože však koule LMN je větší než koule DEF, má se koule LMN ke kouli ABC jako koule DEF k jisté…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LMN",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "οὐκ ἄρα ἡ ΑΒΓ σφαῖρα πρὸς μείζονά τινα τῆς ΔΕΖ σφαίρας τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ. ἐδείχθη δέ, ὅτι οὐδὲ πρὸς ἐλάσσονα. ἡ ἄρα ΑΒΓ σφαῖρα πρὸς τὴν ΔΕΖ σφαῖραν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the sphere ABC has not to any sphere greater than the sphere DEF the ratio triplicate of that which BC has to EF. But it was proved that neither has it that ratio to a less sphere. Therefore the sphere ABC has to the sphere DEF the ratio triplicate of that which BC has to EF. Q. E. D.",
+        "cs": "Proto koule ABC nemá se k žádné kouli větší, než jest DEF, jako BC³ k EF³. Dokázáno však, že ani k menší. Tedy ABC : DEF = BC³ : EF³; což právě bylo dokázati.",
+        "cs_mod": "Koule ABC tedy nemá trojnásobný poměr BC k EF k žádné kouli větší než DEF; bylo však dokázáno, že jej nemá ani k menší kouli. Koule ABC má tudíž ke kouli DEF trojnásobný poměr průměru BC k průměru EF; což bylo třeba dokázat.",
+        "step": 9,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.18)",
+        "grc_lat": "ouk ara hē ABG sphaira pros meizona tina tēs DEZ sphairas triplasiona logon echei ēper hē BG pros tēn EZ. edeichthē de, hoti oude pros elassona. hē ara ABG sphaira pros tēn DEZ sphairan triplasiona logon echei ēper hē BG pros tēn EZ; hoper edei deixai.",
+        "claim": "Koule ABC tedy nemá trojnásobný poměr BC k EF k žádné kouli větší než DEF; bylo však dokázáno, že jej…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:BC",
+          "seg:EF"
+        ]
+      }
+    ],
+    "id": "XII.18",
+    "book": 12,
+    "roman": "XVIII",
+    "title_en": "Spheres are to one another in the triplicate ratio of their respective diameters.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N"
+      ],
+      "segments": [
+        "seg:BC",
+        "seg:EF"
+      ],
+      "circles": [
+        "circle:s1|S1",
+        "circle:s2|S2"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:DEF",
+        "tri:GHK",
+        "tri:LMN"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XII.17",
+        "V.16",
+        "XII.2"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr nemůže být ani k menší, ani k větší veličině."
+    ]
+  }
+]

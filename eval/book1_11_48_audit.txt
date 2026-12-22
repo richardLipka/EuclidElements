@@ -1,0 +1,502 @@
+=== I.11 ===
+  [0|enunciation] EN:  To draw a straight line at right angles to a given straight line from a given point on it.
+  [0|enunciation] CS:  Na dané přímce buď z daného nanáboduvztýčena kolmice.
+  [0|enunciation] MOD: Nechť je na dané úsečce sestrojena kolmice z daného bodu na ní ležícího.
+  [1|setting_out] EN:  Let AB be the given straight line, and C the given point on it.
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť je úsečka AB daná přímka a bod C leží na ní.
+  [2|proof] EN:  Thus it is required to draw from the point C a straight line at right angles to the straight line AB. Let a point D be taken at random on AC; let CE be made equal to CD; [I. 3] on 
+  [2|proof] CS:  Danou přímkou buď AB a daným bodem na ní C; tož má se z bodu C na přímce AB vztýčiti kolmice. Vezměmež na AC kterýkoli bod D a odřízněme CE = CD a zřiďme na DE trojúhelník rovnostr
+  [2|proof] MOD: Nechť je úsečka AB daná přímka a bod C leží na ní. Z bodu C na přímce AB sestrojme kolmici. Vezměme libovolný bod D na úsečce AC a oddělme úsečku CE takovou, že CE = CD. Sestrojme trojúhelník FDE s rovnostrannými stranami a veďme úsečku FC. Tvrzení: Úsečka FC je kolmicí k dané přímce AB z bodu C na ní ležícího. Protože DC = CE a úsečka CF je společná, pak jsou strany DC, CF shodné se stranami EC, CF. Základna DF je rovna základně FE, tedy úhel DCF je roven úhlu ECF a jsou vedlejší. Pokud na přímku postavíme jinou přímku tak, že tvoří vedlejší úhly stejné velikosti, pak každý z těchto úhlů je pravý; tedy oba úhly DCF a FCE jsou pravé. Tím pádem sestrojili jsme kolmici k dané přímce AB z bodu C na ní ležícího; což bylo třeba sestrojit.
+  [3|conclusion] EN:  Therefore the straight line CF has been drawn at right angles to the given straight line AB from the given point C on it. Q. E. F.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Tím pádem je úsečka FC kolmicí k dané přímce AB z bodu C na ní ležícího. Q. E. F.
+=== I.12 ===
+  [0|enunciation] EN:  To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.
+  [0|enunciation] CS:  K dané přímce neomezené budiž z daného bodu mimo ni spuštěna kolmice.
+  [0|enunciation] MOD: Nechť je dána neomezená přímka a bod mimo ni. Z tohoto bodu sestrojme kolmici k dané přímce.
+  [1|setting_out] EN:  Let AB be the given infinite straight line, and C the given point which is not on it; thus it is required to draw to the given infinite straight line AB, from the given point C whi
+  [1|setting_out] CS:  Danou přímkou neomezenou budiž A2, daným pak bodem mimo ni C; tož má se k dané přímce neomezené AB z daného bodu C mimo ni spustiti kolmice.
+  [1|setting_out] MOD: Nechť je přímka *AB* daná a bod *C*, který na ní neleží, také daný; pak je třeba sestrojit kolmici k dané přímce *AB* z bodu *C*, který na ní neleží.
+  [2|proof] EN:  For let a point D be taken at random on the other side of the straight line AB, and with centre C and distance CD let the circle EFG be described; [Post. 3] let the straight line E
+  [2|proof] CS:  Nuže, vezměme na druhé straně přímky AB kterýkoli bod D a ze středu C poloměrem CD opišme kruh EFG a rozpolme přímku EG v H a veďme spojnice CG, CH, CE; pravím, že na danou přímku 
+  [2|proof] MOD: Nechť je na druhé straně přímky *AB* vybrán libovolný bod *D* a nechť je kružnice *EFG* opsána se středem *C* a poloměrem *CD*; nechť je úsečka *EG* rozdělena ve středu na body *H*; a nechť jsou spojeny úsečky *CG*, *CH* a *CE*. Tvrdím, že z daného bodu *C*, který neleží na přímce *AB*, byla ke kolmici *CH* spuštěna kolmice k dané přímce neomezené *AB*. Protože *GH* je rovna *HE* a *HC* je společná, pak jsou strany úseček *GH*, *HC* rovny stranám úseček *EH*, *HC*; a základna *CG* je rovna základně *CE*; proto je úhel *CHG* roven úhlu *EHC*. A jsou to sousední úhly. Ale, když na přímku spadne přímka taková, že vytvoří sousední úhly stejné velikosti, pak každý z těchto rovnostranných úhlů je pravý a přímka stojící na druhé straně se nazývá kolmice k té, na které stojí.
+         NOTE: Post. 3 označuje třetí postulát Euklidových Základ. I. 10 odkazuje na první knihu, větu čtrnáctou. Def. 10 je definice desátá.
+  [3|conclusion] EN:  Therefore CH has been drawn perpendicular to the given infinite straight line AB from the given point C which is not on it. Q. E. F.
+  [3|conclusion] CS:  Neboť ježto GH = HE, HC pak společná, patrně obě přímky GH, HC rovny jsou jednotlivě oběma EH, CH, též zá-kladna CG = CE; tedy úhel CHG = EHC. Když pak se postaví přímka na přímku 
+  [3|conclusion] MOD: Protože *GH* je rovna *HE*, a *HC* je společná, pak jsou strany úseček *CG*, *CH* rovny stranám úseček *EH*, *HC*; a základna *CG* je rovna základně *CE*; proto je úhel *CHG* roven úhlu *EHC*. Jsou to sousední úhly. Pokud na přímku spadne jiná přímka, která vytvoří sousední úhly stejné velikosti, pak každý z těchto úhlů je pravý a přímka postavená na druhé straně se nazývá kolmice k té první. K dané přímce neomezené *AB* byla tedy z bodu *C*, který neleží na ní, spuštěna kolmice *CH*; což jsme právě měli sestrojit.
+=== I.13 ===
+  [0|enunciation] EN:  If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.
+  [0|enunciation] CS:  Když přímka na přímku postavena jsouc tvoří úhly, buď dva pravé bude tvořiti, nebo dvěma pravým rovné.
+  [0|enunciation] MOD: Je-li na přímku položena jiná přímka, vytvoří úhly, které jsou buď oba pravé, nebo mají stejnou velikost jako dva pravé úhly.
+  [1|setting_out] EN:  For let any straight line AB set up on the straight line CD make the angles CBA, ABD;
+  [1|setting_out] CS:  Nuže, přímka nějaká AB na přímku CD postavena jsouc tvoříž úhly CBA, ABD;
+  [1|setting_out] MOD: Nuže, nechť je na přímku CD položena úsečka AB a tvoří úhly CBA a ABD.
+  [2|proof] EN:  I say that the angles CBA, ABD are either two right angles or equal to two right angles. Now, if the angle CBA is equal to the angle ABD, they are two right angles. [Def. 10] But, 
+  [2|proof] CS:  pravím, že úhly CBA, ABD jsou buď dva pravé, buď dvěma pravým rovné. Jestli tedy ∠CBA = ∠ABD, jsou to dva pravé. Pakli ne, veďme z bodu B ku přímce CD kolmici BE; tedy ∠CBE a ∠EBD 
+  [2|proof] MOD: Pravím, že úhly CBA a ABD jsou buď dva pravé, nebo dvěma pravým rovné. Jestliže ∠CBA = ∠ABD, pak jsou oba úhly pravé. Pokud tomu tak není, veďme z bodu B kolmici BE na přímku CD; tedy úhly CBE a EBD jsou pravé. A protože ∠CBE = ∠CBA + ∠ABE, přičtěme k oběma stranám ∠EBD; pak platí: ∠CBE + ∠EBD = ∠CBA + ∠ABE + ∠EBD. Dále, protože ∠DBA = ∠DBE + ∠EBA, přičtěme k oběma stranám ∠ABC; pak platí: ∠DBA + ABC = ∠DBE + ∠EBA + ABC. Tímto se ukázalo, že i ∠CBE + ∠EBD jsou rovny těm samým třem úhlům. Velíčiny, které jsou rovny stejné veličině, jsou rovny i mezi sebou; tedy také ∠CBE + ∠EBD = ∠DBA + ABC; avšak úhly ∠CBE a ∠EBD jsou pravé;
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  tedy též ∠DBA, ABC rovnají se dvěma pravým.
+  [3|conclusion] MOD: Tedy úhly DBA a ABC jsou rovny dvěma pravým.
+=== I.14 ===
+  [0|enunciation] EN:  If with any straight line, and at a point on it, two straight lines not lying on the same side make the adjacent angles equal to two right angles, the two straight lines will be in
+  [0|enunciation] CS:  Když na nějaké přímce v bodě na ní dvě přímky narozličných stranách ležící tvoří styčné úhly dvěma pravým rovné, ty přímky budou navzájem k sobě v přímce.
+  [0|enunciation] MOD: Když na nějaké úsečce v jejím bodě leží dvě úsečky na odlišných stranách a tvoří styčné úhly, které jsou rovny dvěma pravým úhlům, pak tyto úsečky leží ve stejné přímce.
+  [1|setting_out] EN:  For with any straight line AB, and at the point B on it, let the two straight lines BC, BD not lying on the same side make the adjacent angles ABC, ABD equal to two right angles;
+  [1|setting_out] CS:  Nuže na nějaké přímce AB a v bodě na ní B tvořte přímky BC, BD, na rozličných stranách ležící, styčné úhly ABC, ABD dvěma pravým rovné; pravím, že bude BD ku BC v přímce.
+  [1|setting_out] MOD: Nuže na přímce AB a v bodě B na ní tvořte úsečky BC a BD, ležící na odlišných stranách, tak aby styčné úhly ABC a ABD byly rovny dvěma pravým úhlům; dokážeme, že úsečka BD bude s úsečkou BC ve stejné přímce.
+  [2|proof] EN:  I say that BD is in a straight line with CB. For, if BD is not in a straight line with BC, let BE be in a straight line with CB. Then, since the straight line AB stands on the stra
+  [2|proof] CS:  
+  [2|proof] MOD: Říci budu, že úsečka BD leží ve stejné přímce s úsečkou BC. Jestliže by BD neležela ve stejné přímce s BC, nechť BE leží ve stejné přímce s BC. Pak, protože polopřímka AB stojí na přímce CBE, jsou úhly ABC a ABE rovny dvěma pravým úhlům. [I. 13] Ale úhly ABC a ABD jsou také rovny dvěma pravým úhlům; tedy úhly CBA a ABE jsou rovny úhlům CBA a ABD. [Post. 4 a C.N. 1] Odejměme od obou úhel CBA; pak zbývající úhel ABE je roven zbývajícímu úhlu ABD, [C.N. 3], menší většímu: což je nemožné. Tedy BE neleží ve stejné přímce s BC. Podobně lze dokázat, že ani jiná polopřímka, kromě BD, neleží ve stejné přímce s BC. Proto leží úsečka BC ve stejné přímce s úsečkou BD.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Neboť není-li BD ku BC v přímce, budiž BE ku BC v přímce. Ježto tedy přímka AB stojí na přímce CBE, tedy úhly ABC a ABE jsou rovny dvěma pravým; avšak též úhly ABC a ABD jsou rovny
+  [3|conclusion] MOD: Neboť jestliže úsečka BD neleží ve stejné přímce s úsečkou BC, nechť polopřímka BE leží ve stejné přímce s úsečkou BC. Protože polopřímka AB stojí na přímce CBE, pak jsou úhly ABC a ABE rovny dvěma pravým úhlům; avšak i úhly ABC a ABD jsou rovny dvěma pravým úhlům; tedy úhly CBA a ABE jsou rovny úhlům CBA a ABD. Odeberme od obou úhel CBA; zbývající úhel ABE je roven úhlu ABD, menší většímu, což je nemožné. Tedy polopřímka BE neleží ve stejné přímce s úsečkou BC. Podobně lze dokázat, že ani jiná polopřímka kromě BD neleží ve stejné přímce s BC. Proto leží úsečka BC ve stejné přímce s úsečkou BD.
+=== I.15 ===
+  [0|enunciation] EN:  If two straight lines cut one another, they make the vertical angles equal to one another.
+  [0|enunciation] CS:  Když se dvě přímkynavzájem protínají, tvoří úhly vrcholové navzájem rovné.
+  [0|enunciation] MOD: Když se dvě přímky protínají, tvoří úhly vrcholové shodné.
+  [1|setting_out] EN:  For let the straight lines AB, CD cut one another at the point E;
+  [1|setting_out] CS:  A nuže protínejte se navzájem dvě přímky AB, CD v bodě E;
+  [1|setting_out] MOD: Nechť se tedy protínají přímky AB a CD v bodě E.
+  [2|proof] EN:  I say that the angle AEC is equal to the angle DEB, and the angle CEB to the angle AED. For, since the straight line AE stands on the straight line CD, making the angles CEA, AED, 
+  [2|proof] CS:  pravím, že ∠AEC = ∠DEB a ∠CEB = ∠AED. Neboť přímka AE stojí na přímce CD tvoříc úhly CEA, AED, tedy ∠CEA + ∠AED = 2R; dále ježto přímka DE stojí na přímce AB tvoříc úhly ∠AED, ∠DEB
+  [2|proof] MOD: Pravím, že ∠AEC = ∠DEB a ∠CEB = ∠AED. Protože polopřímka AE leží na přímce CD a tvoří úhly ∠CEA a ∠AED, platí ∠CEA + ∠AED = 2R; dále, protože polopřímka DE leží na přímce AB a tvoří úhly ∠AED a ∠DEB, platí ∠AED + ∠DEB = 2R. Bylo tedy dokázáno, že ∠CEA + ∠AED = 2R; proto je ∠CEA = ∠BED.
+         NOTE: Zde se používá označení "2R" pro dva pravé úhly, což je v Servítově textu běžné.
+  [3|conclusion] EN:  [Porism. From this it is manifest that, if two straight lines cut one another, they will make the angles at the point of section equal to four right angles.
+  [3|conclusion] CS:  Podobně ovšem se dokáže, že též ∠CEB = ∠DEA.
+  [3|conclusion] MOD: Podobně lze dokázat, že též ∠CEB = ∠DEA.
+=== I.16 ===
+  [0|enunciation] EN:  In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.
+  [0|enunciation] CS:  V každém trojúhelníku, jehož jedna strana se prodlouží, vnější úhel větší jest než kterýkoli protější úhel vnitřní.
+  [0|enunciation] MOD: V každém trojúhelníku je vnější úhel větší než kterýkoli z protilehlých vnitřních úhlů, pokud jedna strana trojúhelníku bude prodloužena.
+  [1|setting_out] EN:  Let ABC be a triangle, and let one side of it BC be produced to D;
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť je △ABC trojúhelník a nechť strana BC bude prodloužena do bodu D.
+  [2|proof] EN:  I say that the exterior angle ACD is greater than either of the interior and opposite angles CBA, BAC. Let AC be bisected at E [I. 10], and let BE be joined and produced in a strai
+  [2|proof] CS:  Trojúhelníkem buď ABC, a prodloužena budiž i jedna jeho strana BC do D; říkám, že vnější úhel ACD větší jest než kterýkoli protější úhel vnitřní CBA, BAC. Rozpůlena budiž AC v E [I
+  [2|proof] MOD: Nechť je △ABC trojúhelník a nechť strana BC bude prodloužena do bodu D. Říkáme, že vnější úhel ACD je větší než kterýkoli protější vnitřní úhel CBA nebo BAC. Nechť AC bude rozděleno na polovinu v bodě E [I. 10], a nechť spojnice BE bude prodloužena do bodu F; nechť EF je rovno BE [I. 3]. Vedeme spojnici FC [Post. 1] a nechť AC bude prodlouženo do bodu G [Post. 2]. Protože AE je rovno EC a BE je rovno EF, pak strany AE a EB jsou rovny stranám CE a EF, a úhel AEB je roven úhlu FEC, neboť jsou to vrcholové úhly [I. 15]. Z toho plyne, že základna AB je rovna základně FC a trojúhelník ABE je roven trojúhelníku CFE, a zbývající úhly jsou po řadě rovny, protože leží proti stejným stranám [I. 4]; tedy úhel BAE je roven úhlu ECF. Avšak úhel ECD je větší než úhel ECF [C. N. 5], takže úhel ACD je větší než úhel BAE. Podobně lze dokázat, že když se BC rozdělí na polovinu, platí i ACD > ABC.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Protože úhel ECD je větší než úhel ECF, vyplývá z toho, že vnější úhel ACD je větší než vnitřní úhel BAC. Podobně lze dokázat, že i v případě rozdělení strany BC na polovinu platí, že vnější úhel BCD je větší než vnitřní úhel ABC. Tím je věta dokázána. Q. E. D.
+=== I.17 ===
+  [0|enunciation] EN:  In any triangle two angles taken together in any manner are less than two right angles.
+  [0|enunciation] CS:  V každém trojúhelníku součet kterýchkoli dvou úhlů jest menší dvou pravých.
+  [0|enunciation] MOD: V každém trojúhelníku je součet kterýchkoli dvou úhlů menší než dva pravé úhly.
+  [1|setting_out] EN:  Let ABC be a triangle; I say that two angles of the triangle ABC taken together in any manner are less than two right angles.
+  [1|setting_out] CS:  Trojúhelníkem budiž ABC;
+  [1|setting_out] MOD: Nechť je dán trojúhelník ABC.
+  [2|proof] EN:  For let BC be produced to D. [Post. 2] Then, since the angle ACD is an exterior angle of the triangle ABC, it is greater than the interior and opposite angle ABC. [I. 16] Let the a
+  [2|proof] CS:  pravím, že v trojúhelníku ABC součet kterýchkoli dvou úhlů jest menší dvou pravých. Nuže budiž BC prodloužena do D. A ježto v A ABC vnějším úhlem jest ACD, jest větší vnitřního a p
+  [2|proof] MOD: V každém trojúhelníku je součet kterýchkoli dvou úhlů menší než dva pravé úhly. Nuže nechť je strana BC prodloužena do bodu D. Protože je úhel ACD vnější úhel trojúhelníka ABC, je větší než vnitřní a protilehlý úhel ABC. Přičtěme k tomu úhel ACB; tedy (ACD + ACB) > (ABC + BCA). Avšak ACD + ACB jsou rovny dvěma pravým úhlům. Tedy (ABC + BCA) < 2R. Podobně lze dokázat, že i (BAC + ACB) < 2R a také (CAB + ABC) < 2R.
+         NOTE: Zde je použita zkratka "2R" pro dva pravé úhly, jak je uvedeno v původním textu.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Tedy v každém trojúhelníku — —.
+  [3|conclusion] MOD: Tedy v každém trojúhelníku součet kterýchkoli dvou úhlů jest menší než dva pravé úhly. Q. E. D.
+=== I.18 ===
+  [0|enunciation] EN:  In any triangle the greater side subtends the greater angle.
+  [0|enunciation] CS:  V každém trojúhelníku proti delší straně jest větší úhel.
+  [0|enunciation] MOD: V libovolném trojúhelníku leží proti delší straně větší úhel.
+  [1|setting_out] EN:  For let ABC be a triangle having the side AC greater than AB;
+  [1|setting_out] CS:  Nuže budiž ABC trojúhelníkem a měj stranu AC delší než AB;
+  [1|setting_out] MOD: Nechť je ABC trojúhelník, přičemž strana AC je delší než AB.
+  [2|proof] EN:  I say that the angle ABC is also greater than the angle BCA. For, since AC is greater than AB, let AD be made equal to AB [I. 3], and let BD bejoined. Then, since the angle ADB is 
+  [2|proof] CS:  pravím, že též úhel ABC jest větší než BCA. Nuže ježto AC > AB, odřízněme AD = AB a veďme BD. A ježto vnějším úhlem trojúhelníku BCD jest ADB, jest větší úhlu vnitřního protějšího 
+  [2|proof] MOD: Tedy říkám, že úhel ABC je také větší než úhel BCA. Protože AC je delší než AB, sestrojme AD takové délky, aby AD = AB [I. 3], a veďme polopřímku BD. Jelikož je úhel ADB vnějším úhlem trojúhelníka BCD, je větší než vnitřní protější úhel DCB [I. 16]. Ale úhel ADB je roven úhlu ABD, protože strana AB je rovna straně AD; tedy i úhel ABD je větší než úhel ACB. Proto je úhel ABC výrazně větší než úhel ACB.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  mnohem větší tedy jest ABC než ACB.
+  [3|conclusion] MOD: V každém trojúhelníku je úhel proti delší straně větší.
+=== I.19 ===
+  [0|enunciation] EN:  In any triangle the greater angle is subtended by the greater side.
+  [0|enunciation] CS:  V každém trojúhelníku protilehlá většímu úhlu leží delší strana.
+  [0|enunciation] MOD: V každém trojúhelníku leží proti většímu úhlu delší strana.
+  [1|setting_out] EN:  Let ABC be a triangle having the angle ABC greater than the angle BCA;
+  [1|setting_out] CS:  Trojúhelníkem budiž ABC a budiž ∠ABC > ∠BCA;
+  [1|setting_out] MOD: Nechť je dán trojúhelník ABC, přičemž platí, že ∠ABC > ∠BCA.
+  [2|proof] EN:  I say that the side AC is also greater than the side AB. For, if not, AC is either equal to AB or less. Now AC is not equal to AB; for then the angle ABC would also have been equal
+  [2|proof] CS:  pravím, že též strana AC delší je než strana AB. Neboť není-li tomu tak, buď ovšem AC = AB, nebo AC < AB. Stejnou zajisté není AC s AB, neboť stejným by byl též ∠ABC s ACB; avšak n
+  [2|proof] MOD: Protože AC není menší než AB, musí být delší než AB. Kdyby totiž AC bylo rovno AB, pak by byl i ∠ABC roven ∠ACB; avšak to neplatí [I. 5]. Kdyby navíc AC bylo menší než AB, pak by byl i ∠ABC menší než ∠ACB; ale to také neplatí [I. 18]. Protože tedy AC není rovno ani menší než AB, musí být delší než AB.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Jest tedy AC delší než AB.
+  [3|conclusion] MOD: V každém trojúhelníku leží proti většímu úhlu delší strana.
+=== I.20 ===
+  [0|enunciation] EN:  In any triangle two sides taken together in any manner are greater than the remaining one.
+  [0|enunciation] CS:  V každém trojúhelníku kterékoli dvě strany (součtem) jsou delší než strana zbývající.
+  [0|enunciation] MOD: V každém trojúhelníku je součet délek kterékoli dvou stran větší než délka strany zbývající.
+  [1|setting_out] EN:  For let ABC be a triangle; I say that in the triangle ABC two sides taken together in any manner are greater than the remaining one, namely BA, AC greater than BC, AB, BC greater t
+  [1|setting_out] CS:  Nuže budiž trojúhelníkem ABC; pravím, že v trojúhelníku ABC kterékoli dvě strany (dohromady) delší jsou než zbývající, t. j. (BA + AC) > BC, (AB + BC) > AC, (BC + CA) > AB.
+  [1|setting_out] MOD: Nuže nechť je trojúhelník ABC; tvrdím, že v trojúhelníku ABC součet délek kterékoli dvou stran je větší než délka zbývající strany, totiž (BA + AC) > BC, (AB + BC) > AC, (BC + CA) > AB.
+  [2|proof] EN:  For let BA be drawn through to the point D, let DA be made equal to CA, and let DC be joined. Then, since DA is equal to AC, the angle ADC is also equal to the angle ACD; [I. 5] th
+  [2|proof] CS:  Nuže budiž BA prodloužena do bodu D a učiňme AD = AC a veďme spojnici DC. Ježto tedy DA = AC, také ∠ADC = ∠ACD; tedy ∠BCD > ∠ADC; a ježto v trojúhelníku BCD ∠BCD > ∠BDC a proti vět
+  [2|proof] MOD: Nuže nechť je úsečka BA prodloužena do bodu D a nechť AD je rovna úsečce AC a nechť je spojena úsečka DC. Protože tedy DA je rovna AC, také ∠ADC = ∠ACD; proto ∠BCD jest větší než ∠ADC. A protože v trojúhelníku BCD je ∠BCD větší než ∠BDC a proti většímu úhlu leží delší strana, tedy úsečka DB jest delší než BC. Úsečka DA však je rovna AC; tedy součet délek úseček BA a AC jest větší než délka úsečky BC. Podobně dokážeme, že též (AB + BC) > CA jakož i (BC + CA) > AB.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Tedy v každém trojúhelníku — —.
+  [3|conclusion] MOD: Tedy v každém trojúhelníku dvě strany po sečtení jsou delší než strana zbývající.
+=== I.21 ===
+  [0|enunciation] EN:  If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than
+  [0|enunciation] CS:  Když sestavíme v trojúhelníku od mezných bodů jedné strany uvnitř dvě přímky, sestavené budou kratší než ostatní dvě strany trojúhelníku, budou však svíрати větší úhel.
+  [0|enunciation] MOD: Když v trojúhelníku sestrojíme od krajních bodů jedné strany dvě úsečky, které se protínají uvnitř trojúhelníku, pak budou tyto úsečky kratší než zbývající dvě strany trojúhelníku a svírají větší úhel.
+  [1|setting_out] EN:  On BC, one of the sides of the triangle ABC, from its extremities B, C, let the two straight lines BD, DC be constructed meeting within the triangle;
+  [1|setting_out] CS:  Nuže sestayme v A ABC na jedné straně BC od mezných bodů B, C, uvnitř dvě přímky BD, DC;
+  [1|setting_out] MOD: Nuže sestrojme v trojúhelníku ABC na straně BC od krajních bodů B a C dvě úsečky BD a DC, které se protínají uvnitř trojúhelníku.
+  [2|proof] EN:  I say that BD, DC are less than the remaining two sides of the triangle BA, AC, but contain an angle BDC greater than the angle BAC. For let BD be drawn through to E. Then, since i
+  [2|proof] CS:  pravím, že BD a DC jsou kratší než ostatní dvě strany trojúhelníku BA a AC, avšak svírají úhel BDC větší než BAC. Nuže prodlužme BD do HE. A ježto v každém trojúhelníku dvě strany 
+  [2|proof] MOD: Pravím, že úsečky BD a DC jsou kratší než ostatní dvě strany trojúhelníku BA a AC, avšak svírají úhel BDC větší než úhel BAC. Nuže prodlužme úsečku BD do bodu E. Protože v každém trojúhelníku jsou dvě strany delší než třetí strana, tedy v trojúhelníku ABE jsou strany AB a AE delší než BE. Přidejme k oběma stranám EC; tedy (AB + AC) > (BE + EC). Dále, protože v trojúhelníku CED jsou strany CE a ED delší než CD, přidejme k oběma stranám DB; tedy (CE + EB) > (CD + DB). Avšak ukázalo se, že (AB + AC) > (BE + EC);
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  tedy BA a AC mnohem delší jsou než BD a DC.
+  [3|conclusion] MOD: Tedy úsečky BA a AC jsou mnohem delší než úsečky BD a DC.
+=== I.22 ===
+  [0|enunciation] EN:  Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manne
+  [0|enunciation] CS:  Ze tří přímek, jež se rovnají třem daným přímkám, má se sestrojiti trojúhelník; nutno však, aby kterékoli dvě spolu byly větší než zbývající.
+  [0|enunciation] MOD: Ze tří úseček, které se rovnají třem daným úsečkám, sestrojíme trojúhelník; je však nutné, aby součet délek kterékoli dvou z nich byl vždy větší než délka té zbývající.
+  [1|setting_out] EN:  Let the three given straight lines be A, B, C, and of these let two taken together in any manner be greater than the remaining one, namely A, B greater than C, A, C greater than B,
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť jsou dány tři úsečky A, B a C, přičemž součet délek kterékoli dvou z nich je vždy větší než délka té zbývající; je třeba sestrojit trojúhelník z úseček rovných A, B a C.
+  [2|proof] EN:  Let there be set out a straight line DE, terminated at D but of infinite length in the direction of E, and let DF be made equal to A, FG equal to B, and GH equal to C. [I. 3] With 
+  [2|proof] CS:  
+  [2|proof] MOD: Nechť je na poločáře DE vyznačena úsečka s krajními body D a E, která se táhne do nekonečna ve směru E; nechť DF má délku rovnou A, FG délku rovnou B a GH délku rovnou C. Sestrojeď kružnici DKL s těžištěm F a poloměrem FD; poté sestroj kružnici KLH s těžištěm G a poloměrem GH a spoj úsečkami KF a KG. Tímto je trojúhelník KFG sestaven z úseček rovných A, B a C. Protože bod F je těžištěm kružnice DKL, platí FD = FK. Ale FD se rovná A; proto i KF se rovná A. Podobně, protože bod G je těžištěm kružnice LKH, platí GH = GK. Ale GH se rovná C; proto i KG se rovná C. A FG má délku rovnou B; tedy úsečky KF, FG a GK mají délky rovnající se úsečkám A, B a C.
+  [3|conclusion] EN:  Therefore out of the three straight lines KF, FG, GK, which are equal to the three given straight lines A, B, C, the triangle KFG has been constructed. Q. E. F.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Z úseček KF, FG a KG, které mají délky rovnající se daným úsečkám A, B a C, je sestaven trojúhelník KFG. K. E. F.
+=== I.23 ===
+  [0|enunciation] EN:  On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.
+  [0|enunciation] CS:  Na dané přímce a z daného na ní bodu má se sestrojiti přímkový úhel danému úhlu přímkovému rovný.
+  [0|enunciation] MOD: Na dané úsečce a z daného bodu na ní sestrojíme úhel, který je roven danému úhlu.
+  [1|setting_out] EN:  Let AB be the given straight line, A the point on it, and the angle DCE the given rectilineal angle;
+  [1|setting_out] CS:  Danou přímkou budiž AB, bodem na ní A a daným úhlem přímkovým DCE;
+  [1|setting_out] MOD: Nechť je AB daná úsečka, A bod na ní a DCE daný úhel.
+         NOTE: Používáme označení z anglické reference pro konzistenci.
+  [2|proof] EN:  thus it is required to construct on the given straight line AB, and at the point A on it, a rectilineal angle equal to the given rectilineal angle DCE. On the straight lines CD, CE
+  [2|proof] CS:  tož má se na dané přímce AB a v bodě na ní A sestrojiti úhel přímkový danému úhlu přímkovému DCE rovný. Vezměme na obou CD, CE kterékoli body D, E a veďme spojnici DE a ze tří přím
+  [2|proof] MOD: Na dané úsečce AB a v bodě A na ní sestrojme úhel přímkový rovný danému úhlu přímkovému DCE. Vezměme libovolné body D a E na spojnicích CD a CE, a sestrojme trojúhelník AFG (I. xx11.) tak, aby platilo CD = AF, CE = AG a DE = FG.
+  [3|conclusion] EN:  Therefore on the given straight line AB, and at the point A on it, the rectilineal angle FAG has been constructed equal to the given rectilineal angle DCE. Q. E. F.
+  [3|conclusion] CS:  Ježto tedy obě DC, CE rovnají se jednotlivě oběma FA, AG i základna DE = FG, tedy úhel DCE = FAG.
+  [3|conclusion] MOD: Protože úsečky DC a CE jsou po řadě rovny úsečkám FA a AG a také úsečka DE je rovna úsečce FG, pak úhel DCE je roven úhlu FAG.
+=== I.24 ===
+  [0|enunciation] EN:  If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also hav
+  [0|enunciation] CS:  XXIV.
+  [0|enunciation] MOD: Je-li dáno, že dva trojúhelníky mají dvě strany shodné se dvěma stranami druhého trojúhelníku, a úhel sevřený těmito shodnými stranami v jednom trojúhelníku je větší než úhel sevřený shodnými stranami v druhém trojúhelníku, pak bude základna prvního trojúhelníku delší než základna druhého trojúhelníku.
+  [1|setting_out] EN:  Let ABC, DEF be two triangles having the two sides AB, AC equal to the two sides DE, DF respectively, namely AB to DE, and AC to DF, and let the angle at A be greater than the angl
+  [1|setting_out] CS:  Když mají dvatrojúhelníky dvě strany dvěma stranám střídavě sobě rovné, úhel však stejnými přímkami sevřený jeden větší než druhý, bude také základna jednoho delší než druhého.
+  [1|setting_out] MOD: Je-li dáno dva trojúhelníky, ABC a DEF, které mají dvě strany shodné se dvěma stranami druhého trojúhelníku, konkrétně úsečku AB shodnou s úsečkou DE a úsečku AC shodnou s úsečkou DF, a úhel u vrcholu A je větší než úhel u vrcholu D, pak bude úsečka BC delší než úsečka EF.
+  [2|proof] EN:  I say that the base BC is also greater than the base EF. For, since the angle BAC is greater than the angle EDF, let there be constructed, on the straight line DE, and at the point
+  [2|proof] CS:  Dvěma trojúhelníky buďtež ABC, DEF a dvě strany AB, AC buďte střídavě stejné s DE, DF, totiž AB = DE, AC = DF, úhel pak buď při A větší než při D; pravím, že též základna BC je del
+  [2|proof] MOD: Nechť jsou dány dva trojúhelníky ABC a DEF takové, že úsečka AB je shodná s úsečkou DE, úsečka AC je shodná s úsečkou DF a úhel BAC je větší než úhel EDF. Dále sestrojme na přímce DE bod G takový, aby úhel EDG byl roven úhlu BAC a úsečka DG byla rovna úsečce AC (nebo DF). Spojme body E a G, a body F a G. Protože AB je shodná s DE a AC je shodná s DG, platí, že v trojúhelníku ADG jsou strany AD a AG shodné se stranám DE a DG, a úhel DAG je roven úhlu EDG. Z toho plyne, že úsečka AG je rovna úsečce EG. Protože DF je rovno DG, platí, že úhel DGF je roven úhlu DFG. Tudíž úhel DFG je větší než úhel EGF a proto je úhel EFG větší než úhel EGF. Jelikož v trojúhelníku EFG je úhel EFG větší než úhel EGF, pak strana EG je delší než strana EF. A protože EG je rovna BC, tak i BC je delší než EF.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Avšak EG = BC, tedy BC > EF.
+  [3|conclusion] MOD: Protože EG je rovna BC, platí, že BC je delší než EF.
+=== I.25 ===
+  [0|enunciation] EN:  If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal strai
+  [0|enunciation] CS:  Když mají dva trojúhelníky dvě strany dvěma stra- nám střídavě rovné, základnu však jeden delší než druhý, bude též úhel stejnými stranami sevřený v jed- nom větší než ve druhém.
+  [0|enunciation] MOD: Je-li u dvou trojúhelníků dvě strany po řadě rovny dvěma stranám druhého trojúhelníku, ale základna jednoho je delší než základna toho druhého, pak bude úhel sevřený těmito dvěma shodnými stranami v prvním trojúhelníku větší než ve druhém.
+  [1|setting_out] EN:  Let ABC, DEF be two triangles having the two sides AB, AC equal to the two sides DE, DF respectively, namely AB to DE, and AC to DF; and let the base BC be greater than the base EF
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť jsou △ABC a △DEF dva trojúhelníky, které mají dvě strany AB a AC rovny stranám DE a DF, přičemž platí, že AB je roven DE a AC je roven DF; a nechť základna BC je delší než základna EF.
+  [2|proof] EN:  I say that the angle BAC is also greater than the angle EDF. For, if not, it is either equal to it or less. Now the angle BAC is not equal to the angle EDF; for then the base BC wo
+  [2|proof] CS:  Dvěma trojúhelníky buďtež ABC, DEF a mějte dvě strany AB, AC střídavě rovné dvěma stranám DE, DF, totiž AB— DE, AC— DF, základna: však BC buď delší než EF; pravím, že též ∠BAC > ∠E
+  [2|proof] MOD: Nechť jsou △ABC a △DEF dva trojúhelníky, které mají strany AB a AC rovny stranám DE a DF, přičemž platí, že AB je roven DE a AC je roven DF; a nechť základna BC je delší než základna EF. Pravím, že úhel ∠BAC je také větší než úhel ∠EDF. Protože kdyby tomu tak nebylo, byl by buďto roven, nebo menší. Ale úhel ∠BAC není roven úhlu ∠EDF, protože pak by i základna BC byla rovna základně EF (I. 4.); a to však není pravda. Ani není úhel ∠BAC menší než úhel ∠EDF, protože pak by i základna BC byla menší než základna EF (I. 24.); což také není pravda. Tedy úhel ∠BAC není menší než úhel ∠EDF. Bylo však dokázáno, že ani nejsou rovny; tedy úhel ∠BAC je větší než úhel ∠EDF.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Kdyby dva trojúhelníky měly dvě strany po dvou střídavě rovné a základna jednoho byla delší než základna druhého, pak bude i úhel sevřený těmito dvěma stranami v jednom trojúhelníku větší než v druhém.
+=== I.26 ===
+  [0|enunciation] EN:  If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of
+  [0|enunciation] CS:  Když mají dva trojúhelníky dva úhly dvěma úhlům jednotlivě rovné a jednu stranu jedné straně rovnou, buď při stejných úhlech nebo proti jednomu ze stejných úhlů, budou míti též ost
+  [0|enunciation] MOD: Jestliže mají dva trojúhelníky dva úhly rovné dvěma úhlům a jednu stranu rovnou jedné straně, a to buďto strany přilehlé stejným úhlům, nebo stranu, která svírá jeden ze stejných úhlů, pak budou mít i ostatní strany rovny ostatním stranám a zbývající úhel rovný zbývajícímu úhlu.
+  [1|setting_out] EN:  Let ABC, DEF be two triangles having the two angles ABC, BCA equal to the two angles DEF, EFD respectively, namely the angle ABC to the angle DEF, and the angle BCA to the angle EF
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť jsou △ABC a △DEF dva trojúhelníky, které mají dva úhly ABC a BCA rovné dvěma úhlům DEF a EFD, konkrétně úhel ABC roven úhlu DEF a úhel BCA roven úhlu EFD; a nechť také mají jednu stranu rovnou jedné straně, nejdříve tu, která je přilehlá stejným úhlům, tedy BC rovnu EF.
+  [2|proof] EN:  I say that they will also have the remaining sides equal to the remaining sides respectively, namely AB to DE and AC to DF, and the remaining angle to the remaining angle, namely t
+  [2|proof] CS:  
+  [2|proof] MOD: Říkám, že též ostatní strany budou rovny ostatním stranám, konkrétně AB rovnou DE a AC rovnou DF, a zbývající úhel bude roven zbývajícímu úhlu, konkrétně ∠BAC roven ∠EDF. Protože kdyby AB nebylo rovno DE, pak by jedno z nich bylo větší. Nechť je AB větší a nechť na straně AB je sestrojena přímka BG taková, že BG se rovná DE; a nechť je spojeno GC. Pak, protože BG se rovná DE a BC se rovná EF, dvě strany GB a BC jsou rovny dvěma stranám DE a EF, a úhel GBC se rovná úhlu DEF; proto základna GC se rovná základně DF a trojúhelník GBC se rovná trojúhelníku DEF, a zbývající úhly budou rovny zbývajícím úhlům, konkrétně těm, které jsou sevřeny rovnými stranami. Proto úhel GCB se rovná úhlu DFE. Ale úhel DFE je podle předpokladu roven úhlu BCA; proto úhel BCG se rovná úhlu BCA, menšímu většímu: což je nemožné. Tedy AB není nerovné DE a je tedy DE rovno. Ale BC je také rovno EF; proto dvě strany AB a BC jsou rovny dvěma stranám DE a EF a úhel ABC se rovná úhlu DEF; proto základna AC se rovná základně DF a zbývající úhel BAC se rovná zbývajícímu úhlu EDF. Znovu, nechť strany, které sevřou stejné úhly, jsou rovny, jako AB k DE; říkám znovu, že zbývající strany budou rovny zbývajícím stranám, konkrétně AC
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Když mají dva trojúhelníky dva úhly dvěma úhlům jednotlivě rovné a jednu stranu jedné straně rovnou, ať už při stejných úhlech nebo proti jednomu ze stejných úhlů, pak budou mít i ostatní strany rovny ostatním stranám zbývajícímu úhlu zbývajícímu.
+=== I.27 ===
+  [0|enunciation] EN:  If a straight line falling on two straight lines make the alternate angles equal to one another, the straight lines will be parallel to one another.
+  [0|enunciation] CS:  Když přímka protínajíc přímky dvě tvoří střídavé úhly navzájem stejné, budou ty přímky navzájem rovnoběžné. Nuže přímka EF protínajíc dvě přímky AB, CD tvoř úhly střídavé AEF, EFD 
+  [0|enunciation] MOD: Když přímka protíná dvě přímky a tvoří střídavé úhly, které jsou si rovny, pak budou tyto přímky rovnoběžné. Například, nechť přímka EF protíná přímky AB a CD a tvoří střídavé úhly AEF a EFD, které jsou si rovny; říkám, že AB je rovnoběžná s CD.
+  [1|setting_out] EN:  For let the straight line EF falling on the two straight lines AB, CD make the alternate angles AEF, EFD equal to one another;
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť přímka EF protíná dvě přímky AB a CD a tvoří střídavé úhly AEF a EFD, které jsou si rovny.
+  [2|proof] EN:  I say that AB is parallel to CD. For, if not, AB, CD when produced will meet either in the direction of B, D or towards A, C. Let them be produced and meet, in the direction of B, 
+  [2|proof] CS:  
+  [2|proof] MOD: Říkám, že AB je rovnoběžná s CD. Protože kdyby nebyly rovnoběžné, přímky AB a CD po prodloužení by se protěly buď ve směru B a D, nebo ve směru A a C. Nechť se prodlouží a protnou ve směru B a D v bodě G. Pak v trojúhelníku GEF je vnější úhel AEF roven vnitřnímu protilehlému úhlu EFG: což je nemožné. [I. 16] Proto přímky AB a CD po prodloužení se neprotnou ve směru B a D. Podobně lze dokázat, že se ani neprotnou ve směru A a C. Ale přímky, které se v žádném směru neprotínají, jsou rovnoběžné; [Def. 23] proto je AB rovnoběžná s CD.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Protože přímka EF protíná přímky AB a CD a tvoří střídavé úhly AEF a EFD, které jsou si rovny, pak jsou přímky AB a CD rovnoběžné.
+=== I.28 ===
+  [0|enunciation] EN:  If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite angle on the same side, or the interior angles on the same side equal to
+  [0|enunciation] CS:  Když přímka protínajíc přímky dvě tvoří úhel vnější rovný úhlu vnitřnímu protějšímu na téže straně (souhlasné úhly) neb úhly vnitřní na téže straně (přilehlé) dvěma pravým rovné, b
+  [0|enunciation] MOD: Je-li přímka protínající dvě úsečky taková, že vytvoří vnější úhel roven vnitřnímu protějšímu na stejné straně (souhlasné úhly), nebo dva vnitřní úhly na stejné straně rovné dvojnásobku pravého úhlu, pak jsou tyto úsečky rovnoběžné.
+  [1|setting_out] EN:  For let the straight line EF falling on the two straight lines AB, CD make the exterior angle EGB equal to the interior and opposite angle GHD, or the interior angles on the same s
+  [1|setting_out] CS:  Nuže přímka EF protínajíc dvě přímky AB a CD tvoří úhel vnější EGB rovný úhlu vnitřnímu protějšímu GHD neb úhly vnitřní na téže straně BGH, GHD dvěma pravým rovné;
+  [1|setting_out] MOD: Nyní nechť přímka EF protíná úsečky AB a CD a tvoří vnější úhel EGB roven vnitřnímu protějšímu úhlu GHD, nebo dva vnitřní úhly na stejné straně, totiž BGH a GHD, rovné dvojnásobku pravého úhlu.
+  [2|proof] EN:  I say that AB is parallel to CD. For, since the angle EGB is equal to the angle GHD, while the angle EGB is equal to the angle AGH, [I. 15] the angle AGH is also equal to the angle
+  [2|proof] CS:  pravím, že AB || CD. Neboť ježto A EGB = GHD a EGB = AGH, tedy též AGH = GHD, a jsou střídavé; tedy AB || CD (I. xxvIr.). Dále, ježto BGH + GHD = 2 R, jsou pak též AGH + BGH = 2 R,
+  [2|proof] MOD: Nyní říkám, že úsečky AB a CD jsou rovnoběžné. Protože úhel EGB je roven úhlu GHD a úhel EGB je roven úhlu AGH, vyplývá z toho, že i úhel AGH je roven úhlu GHD; a tyto úhly jsou střídavé; tedy úsečky AB a CD jsou rovnoběžné. Dále, protože součet úhlů BGH a GHD je roven dvojnásobku pravého úhlu, platí také, že součet úhlů AGH a BGH je roven dvojnásobku pravého úhlu; tedy AGH + BGH = BGH + GHD. Odeberme společný úhel BGH z obou stran, zůstane nám, že úhel AGH je roven úhlu GHD, a tyto úhly jsou střídavé; proto úsečky AB a CD jsou rovnoběžné.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  tedy AB || CD.
+  [3|conclusion] MOD: Proto úsečky AB a CD jsou rovnoběžné.
+=== I.29 ===
+  [0|enunciation] EN:  A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior an
+  [0|enunciation] CS:  Přímka protínající rovnoběžky tvoří střídavé úhly navzájem stejné a úhel vnější rovný vnitřnímu protějšímu a vnitřní na téže straně dvěma pravým rovné.
+  [0|enunciation] MOD: Přímka protínající rovnoběžky vytváří střídavé úhly, které jsou si rovny, vnější úhel roven vnitřnímu protějšímu a dva vnitřní úhly na stejné straně jsou rovny dvěma pravým úhlům.
+  [1|setting_out] EN:  For let the straight line EF fall on the parallel straight lines AB, CD;
+  [1|setting_out] CS:  Nuže protínej rovnoběžky AB, CD přímka EF; pravím, že tvoří střídavé úhly AGH, GHD stejné a vnější úhel EGB rovný vnitřnímu protějšímu GHD a vnitřní na téže straně (přilehlé) BGH a
+  [1|setting_out] MOD: Nyní nechť přímka EF protíná rovnoběžky AB a CD; říkám, že tvoří střídavé úhly AGH a GHD stejné a vnější úhel EGB je roven vnitřnímu protějšímu GHD a dva vnitřní úhly na stejné straně, BGH a GHD, jsou rovny dvěma pravým.
+  [2|proof] EN:  I say that it makes the alternate angles AGH, GHD equal, the exterior angle EGB equal to the interior and opposite angle GHD, and the interior angles on the same side, namely BGH, 
+  [2|proof] CS:  
+  [2|proof] MOD: Říkám, že přímka EF tvoří střídavé úhly AGH a GHD stejné, vnější úhel EGB je roven vnitřnímu protějšímu úhlu GHD a dva vnitřní úhly na stejné straně, BGH a GHD, jsou rovny dvěma pravým. Protože kdyby byl úhel AGH různý od úhlu GHD, pak by jeden z nich byl větší. Nechť je úhel AGH větší. Přičtěme k oběma úhlům úhel BGH; tedy součet úhlů AGH a BGH je větší než součet úhlů BGH a GHD. Ale součet úhlů AGH a BGH se rovná dvěma pravým úhlům; [I. 13] tedy součet úhlů BGH a GHD je menší než dva pravé úhly. Ale přímky, které jsou prodlouženy do nekonečna z úhlů menších než dva pravé úhly, se protínají; [Post. 5] tedy přímky AB a CD, pokud by byly prodlouženy do nekonečna, by se protínaly; ale to není možné, protože jsou podle předpokladu rovnoběžné. Proto úhel AGH není různý od úhlu GHD a je mu roven. Opět platí, že úhel AGH je roven úhlu EGB; [I. 15] tedy i úhel EGB je roven úhlu GHD. [C.N. 1] Přičtěme k oběma úhlům úhel BGH; tedy součet úhlů EGB a BGH se rovná součtu úhlů BGH a GHD. [C.N. 2] Ale součet úhlů E
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Neboť není-li A AGH = GHD, jeden z nich jest větší. Větším buď AGH; společným buď BGH; tedy (AGH + BGH) > (BGH + GHD). Avšak AGH + BGH = 2R. Tedy (BGH + GHD) < 2R. Avšak ramena úhl
+  [3|conclusion] MOD: Neboť kdyby úhel AGH nebyl roven úhlu GHD, pak by jeden z nich byl větší. Nechť je úhel AGH větší. Přičtěme k oběma úhlům úhel BGH; tedy součet úhlů AGH a BGH je větší než součet úhlů BGH a GHD. Ale součet úhlů AGH a BGH se rovná dvěma pravým úhlům; [I. 13] tedy součet úhlů BGH a GHD je menší než dva pravé úhly. Protože ramena úhlů, která jsou menší než dva pravé úhly, pokud jsou prodloužena do nekonečna, se protínají; [Post. 5] tedy přímky AB a CD, pokud by byly prodlouženy do nekonečna, by se protínaly; ale to není možné, protože jsou podle předpokladu rovnoběžné. Proto úhel AGH není různý od úhlu GHD a je mu roven. Avšak úhel AGH je roven úhlu EGB; [I. 15] tedy i úhel EGB je roven úhlu GHD. Přičtěme k oběma úhlům úhel BGH; tedy součet úhlů EGB a BGH se rovná součtu úhlů BGH a GHD. Ale součet úhlů EGB a BGH se rovná dvěma pravým úhlům; [I. 13] tedy i součet úhlů BGH a GHD se rovná dvěma pravým úhlům.
+=== I.30 ===
+  [0|enunciation] EN:  Straight lines parallel to the same straight line are also parallel to one another.
+  [0|enunciation] CS:  Rovnoběžky téže přímky též vespolek jsou rovno-běžné.
+  [0|enunciation] MOD: Úsečky rovnoběžné se stejnou úsečkou jsou také rovnoběžné mezi sebou.
+  [1|setting_out] EN:  Let each of the straight lines AB, CD be parallel to EF; I say that AB is also parallel to CD.
+  [1|setting_out] CS:  Buď AB i CD rovnoběžná s EF;
+  [1|setting_out] MOD: Nechť jsou úsečky AB a CD rovnoběžné s úsečkou EF. Řekněme, že úsečka AB je také rovnoběžná s úsečkou CD.
+  [2|proof] EN:  For let the straight line GK fall upon them; Then, since the straight line GK has fallen on the parallel straight lines AB, EF, the angle AGK is equal to the angle GHF. [I. 29] Aga
+  [2|proof] CS:  pravím, že též AB je rovnoběžná s CD. Nuže protínej je přímka GK. A ježto rovnoběžky AB, EF protíná přímka GK, tedy ∠AGK = ∠GHF. Dále ježto rovnoběžky EF, CD protíná přímka GK, jes
+  [2|proof] MOD: Nechť jsou úsečky AB a CD rovnoběžné s úsečkou EF. Pak je úsečka AB rovnoběžná i s úsečkou CD. Předpokládejme, že přímka GK protíná tyto úsečky. Protože přímka GK protíná rovnoběžky AB a EF, platí ∠AGK = ∠GHF. Dále, protože přímka GK protíná rovnoběžky EF a CD, platí ∠GHF = ∠GKD. Bylo dokázáno, že ∠AGK = ∠GHF. Tedy i ∠AGK = ∠GKD a jsou střídavé.
+  [3|conclusion] EN:  Therefore AB is parallel to CD. Q. E. D.
+  [3|conclusion] CS:  Tedy AB je rovnoběžná s CD.
+  [3|conclusion] MOD: Tedy úsečka AB je rovnoběžná s úsečkou CD.
+=== I.31 ===
+  [0|enunciation] EN:  Through a given point to draw a straight line parallel to a given straight line.
+  [0|enunciation] CS:  A ježto AD protínajíc dvě přímky BC, EF tvoří úhly střídavě rovny, tedy EAF || BC.
+  [0|enunciation] MOD: Protože přímka AD protíná přímky BC a EF a tvoří střídavě rovné úhly, pak EF je rovnoběžná s BC.
+  [1|setting_out] EN:  Let A be the given point, and BC the given straight line; thus it is required to draw through the point A a straight line parallel to the straight line BC.
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť je bod A daný a přímka BC také daná; tedy jest třeba sestrojit přes bod A úsečku rovnoběžnou s přímkou BC.
+  [2|proof] EN:  Let a point D be taken at random on BC, and let AD be joined; on the straight line DA, and at the point A on it, let the angle DAE be constructed equal to the angle ADC [I. 23]; an
+  [2|proof] CS:  
+  [2|proof] MOD: Nechť je bod D libovolně vybrán na úsečce BC a nechť je spojena úsečka AD. Na úsečce DA, v bodě A na ní, sestrojme úhel DAE roven úhlu ADC [I. 23]. Prodloužme polopřímku AF z bodu A ve směru EA. Protože úsečka AD protíná dvě přímky BC a EF a tvoří střídavě rovné úhly EAD a ADC, pak je úsečka EF rovnoběžná s přímkou BC [I. 27].
+  [3|conclusion] EN:  Therefore through the given point A the straight line EAF has been drawn parallel to the given straight line BC. Q. E. F.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Protože polopřímka EAF prochází daným bodem A, byla sestrojena rovnoběžně s přímkou BC. K. E. F.
+=== I.32 ===
+  [0|enunciation] EN:  In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to tw
+  [0|enunciation] CS:  V každém trojúhelníku, prodlouží-li se jedna strana, vnější úhel rovná se dvěma vnitřním protějšíma;
+  [0|enunciation] MOD: V každém trojúhelníku, pokud se jedna strana prodlouží, vnější úhel se rovná součtu dvou vnitřních protilehlých úhlů.
+  [1|setting_out] EN:  Let ABC be a triangle, and let one side of it BC be produced to D;
+  [1|setting_out] CS:  tři úhly vnitřní rovnají se dvěma pravým.
+  [1|setting_out] MOD: Tři vnitřní úhly trojúhelníku jsou rovny dvěma pravým úhlům.
+  [2|proof] EN:  I say that the exterior angle ACD is equal to the two interior and opposite angles CAB, ABC, and the three interior angles of the triangle ABC, BCA, CAB are equal to two right angl
+  [2|proof] CS:  Trojúhelníkem buď ABC a jedna strana jeho BC prodloužena buď do D;
+  [2|proof] MOD: V každém trojúhelníku, pokud je jedna strana prodloužena, vnější úhel se rovná součtu dvou vnitřních protilehlých úhlů; a tři vnitřní úhly trojúhelníku jsou rovny dvěma pravým úhlům. Nechť ABC bude trojúhelník a strana BC bude prodloužena do bodu D.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  pravím, že se vnější úhel ACD rovná dvěma vnitřním protějším CAB a ABC, a tři vnitřní úhly trojúhelníku ABC, BCA a CAB rovnají se dvěma pravým.
+  [3|conclusion] MOD: Prohlásím tedy, že vnější úhel ACD je roven vnitřním protilehlým úhlům CAB a ABC, a tři vnitřní úhly trojúhelníku ABC – BCA a CAB – se rovnají dvěma pravým úhlům.
+=== I.33 ===
+  [0|enunciation] EN:  The straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are themselves also equal and parallel.
+  [0|enunciation] CS:  Přímky spojující dvě stejné rovnoběžky na téže straně též samy jsou stejné a rovnoběžné.
+  [0|enunciation] MOD: Úsečky spojující dvě stejné rovnoběžky na téže straně jsou rovny a rovnoběžné.
+  [1|setting_out] EN:  Let AB, CD be equal and parallel, and let the straight lines AC, BD join them (at the extremities which are) in the same directions (respectively); I say that AC, BD are also equal
+  [1|setting_out] CS:  Stejnými rovnoběžkami buďtež AB, CD a spojujtež je na téže straně přímky AC, BD;
+  [1|setting_out] MOD: Nechť jsou AB a CD rovny a rovnoběžné, a nechť je spojují přímky AC a BD.
+  [2|proof] EN:  Let BC be joined. Then, since AB is parallel to CD, and BC has fallen upon them, the alternate angles ABC, BCD are equal to one another. [I. 29] And, since AB is equal to CD, and B
+  [2|proof] CS:  pravím, že též AC, BD jsou stejné a rovnoběžné. Veďme spojnici BC. A ježto AB || CD a je protíná BC, jsou střídavé úhly ABC, BCD sobě rovny. A ježto AB = CD a společnou BC, tož obě
+  [2|proof] MOD: Nechť je spojnice BC vedena. Jelikož AB je rovnoběžná s CD a polopřímka BC na ně padá, střídavé úhly ABC a BCD jsou sobě rovny. [I. 29] A jelikož AB se rovná CD a BC je společná, pak strany AB, BC jsou rovny stranám DC, CB a úhel ABC se rovná úhlu BCD; tedy základna AC se rovná základně BD a trojúhelník ABC se rovná trojúhelníku DCB, a zbývající úhly budou jednotlivě rovny úhlům zbývajícím, proti nimž leží stejné strany, tedy úhel ACB se rovná úhlu CBD. [I. 4] A jelikož polopřímka BC padající na přímky AC a BD vytvořila střídavé úhly sobě rovné, pak AC je rovnoběžná s BD. [I. 27]
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Bylo však dokázáno, že jest jí též rovna.
+  [3|conclusion] MOD: Byla již dříve dokázána její rovnost.
+=== I.34 ===
+  [0|enunciation] EN:  In parallelogrammic areas the opposite sides and angles are equal to one another, and the diameter bisects the areas.
+  [0|enunciation] CS:  Buď rovnoběžníkem ACDB, úhlopříčkou jeho pak BC; pravím, že v rovnoběžníku ACDB protější strany i úhly jsou navzájem stejné a že úhlopříčka BC jej půlí.
+  [0|enunciation] MOD: Buď rovnoběžník ACDB a nechť BC je jeho úhlopříčka; tvrdím, že v rovnoběžníku ACDB jsou protější strany i úhly shodné a že úhlopříčka BC jej dělí napůl.
+  [1|setting_out] EN:  Let ACDB be a parallelogrammic area, and BC its diameter; I say that the opposite sides and angles of the parallelogram ACDB are equal to one another, and the diameter BC bisects i
+  [1|setting_out] CS:  
+  [1|setting_out] MOD: Nechť je ACDB rovnoběžník a nechť BC je jeho úhlopříčka; tvrdím, že protější strany i úhly v rovnoběžníku ACDB jsou shodné a že úhlopříčka BC jej dělí napůl.
+  [2|proof] EN:  For, since AB is parallel to CD, and the straight line BC has fallen upon them, the alternate angles ABC, BCD are equal to one another. [I. 29] Again, since AC is parallel to BD, a
+  [2|proof] CS:  
+  [2|proof] MOD: Protože AB je rovnoběžná s CD a přímka BC na ně padá, střídavé vnitřní úhly ABC a BCD jsou shodné. Stejně tak, protože AC je rovnoběžná s BD a BC na ně padá, střídavé vnitřní úhly ACB a CBD jsou shodné. Tedy △ABC a △DCB jsou dva trojúhelníky, které mají dva úhly ABC, BCA shodné se dvěma úhly DCB, CBD a jednu stranu shodnou s jednou stranou, totiž tu, která sousedí se shodnými úhly a je jim společná, BC; proto budou mít také zbývající strany shodné se zbývajícími stranami a zbývající úhel se zbývajícím úhlem. Proto strana AB je shodná s CD a AC s BD a dále úhel BAC je shodný s úhlem CDB. A protože úhel ABC je shodný s úhlem BCD a úhel CBD je shodný s úhlem ACB, celý úhel ABD je shodný s celým úhlem ACD. Proto v rovnoběžnících jsou protější strany i úhly shodné.
+  [3|conclusion] EN:  Therefore the diameter BC bisects the parallelogram ACDB. Q. E. D.
+  [3|conclusion] CS:  
+  [3|conclusion] MOD: Protože AB je shodná s CD a BC je společná, strany AB, BC jsou shodné se stranami DC, CB a úhel ABC je shodný s úhlem BCD, proto je i strana AC shodná s DB a △ABC je shodný s △DCB.
+=== I.35 ===
+  [0|enunciation] EN:  Parallelograms which are on the same base and in the same parallels are equal to one another.
+  [0|enunciation] CS:  Rovnoběžníky buďtež ABCD, EBCF na téže základně BC a mezi týmiž rovnoběžkami AF, BC;
+  [0|enunciation] MOD: Nechť jsou ABCD a EBCF dva rovnoběžníky na téže základně BC, mezi stejnými rovnoběžkami AF a BC.
+  [1|setting_out] EN:  Let ABCD, EBCF be parallelograms on the same base BC and in the same parallels AF, BC; I say that ABCD is equal to the parallelogram EBCF.
+  [1|setting_out] CS:  pravím, že ABCD jest rovno EBCF.
+  [1|setting_out] MOD: Říkám, že rovnoběžník ABCD je roven rovnoběžníku EBCF.
+  [2|proof] EN:  For, since ABCD is a parallelogram, AD is equal to BC. [I. 34] For the same reason also EF is equal to BC, so that AD is also equal to EF; [C.N. 1] and DE is common; therefore the 
+  [2|proof] CS:  Neboť ježto ABCD jest rovnoběžník, AD jest rovno BC, z téže příčiny ovšem též EF = BC, atak i AD = EF a společnou jest DE. Celá tedy AE jest rovna DF. Také však AB jest rovno DC; o
+  [2|proof] MOD: Neboť jestliže ABCD je rovnoběžník, pak AD je rovno BC. Stejným způsobem platí i EF = BC, a tedy AD = EF, přičemž DE je společná úsečka. Tudíž celá úsečka AE je rovna DF. Rovněž AB je rovno DC; obě strany EA a AB jsou tedy po řadě rovny stranám FD a DC, a ∠FDC je roven ∠EAB, vnějšímu úhlu vnitřnímu přilehlému. Tím pádem je základna EB rovna FC, a △EAB bude roven △DFC. Odeberme společně △DGE; zbylé lichoběžníky ABGD a EGCF jsou tedy rovny. Přičtěme společně △GBC;
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  celý tedy rovnoběžník ABCD rovná se celému rovnoběžníku EBCF.
+  [3|conclusion] MOD: Rovnoběžníky ABCD a EBCF leží na téže základně BC a jsou sevřeny stejnými rovnoběžkami AF a BC.
+=== I.36 ===
+  [0|enunciation] EN:  Parallelograms which are on equal bases and in the same parallels are equal to one another.
+  [0|enunciation] CS:  Buďtež ABCD, EFGH rovnoběžníky na stejných základnách BC, FG a mezi týmiž rovnoběžkami AH, BG;
+  [0|enunciation] MOD: Nechť jsou ABCD a EFGH rovnoběžníky na stejných základech BC a FG, a mezi týmiž rovnoběžkami AH a BG.
+  [1|setting_out] EN:  Let ABCD, EFGH be parallelograms which are on equal bases BC, FG and in the same parallels AH, BG; I say that the parallelogram ABCD is equal to EFGH.
+  [1|setting_out] CS:  pravím, že rovnoběžník ABCD jest roven EFGH.
+  [1|setting_out] MOD: Říkám, že rovnoběžník ABCD je roven rovnoběžníku EFGH.
+  [2|proof] EN:  For let BE, CH be joined. Then, since BC is equal to FG while FG is equal to EH, BC is also equal to EH. [C.N. 1] But they are also parallel. And EB, HC join them; but straight lin
+  [2|proof] CS:  Nuže veďme spojnice BE, CH, a ježto BC = FG, avšak FG = EH, tedy BC = EH. Jsou pak též rovnoběžné, a spojují je EB, HC; přímky pak, jež spojují stejné a rovnoběžné na téže straně, 
+  [2|proof] MOD: Nechť jsou ABCD a EFGH rovnoběžníky na stejných základech BC a FG a mezi týmiž rovnoběžkami AH a BG.
+         NOTE: MODERN: Nyní veďme spojnice BE a CH. Protože BC je rovno FG, a FG je rovno EH, pak je i BC rovno EH. NOTE: MODERN: Tyto úsečky jsou také rovnoběžné a spojují je EB a HC; přímky, které spojují stejné a rovnoběžné úsečky na téže straně, jsou shodné a rovnoběžné (I. 33). NOTE: MODERN: Tedy EBCH je rovnoběžník a je roven rovnoběžníku ABCD (I. 35), neboť má stejnou základnu BC a leží mezi týmiž rovnoběžkami AH a BG. NOTE:
+  [3|conclusion] EN:  For the same reason also EFGH is equal to the same EBCH; [I. 35] so that the parallelogram ABCD is also equal to EFGH. [C.N. 1] Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Z téže příčiny ovšem též EFGH = EBCH;, a tak i rovnoběžník ABCD = EFGH.
+  [3|conclusion] MOD: Z téže příčiny platí i EFGH = EBCH a tedy rovnoběžník ABCD je také roven EFGH.
+=== I.37 ===
+  [0|enunciation] EN:  Triangles which are on the same base and in the same parallels are equal to one another.
+  [0|enunciation] CS:  Trojúhelníky na téže základně a mezi týmiž rovnoběžkami jsousi rovny.
+  [0|enunciation] MOD: Trojúhelníky, které leží na stejné základně a mezi stejnými rovnoběžkami, jsou shodné.
+  [1|setting_out] EN:  Let ABC, DBC be triangles on the same base BC and in the same parallels AD, BC; I say that the triangle ABC is equal to the triangle DBC.
+  [1|setting_out] CS:  Buďtež ABC, DBC trojúhelníky na téže záklalně BC a mezi týmiž rovnoběžkami AD, BC;
+  [1|setting_out] MOD: Nechť jsou ABC a DBC trojúhelníky na stejné základně BC a mezi stejnými rovnoběžkami AD a BC.
+  [2|proof] EN:  Let AD be produced in both directions to E, F; through B let BE be drawn parallel to CA, [I. 31] and through C let CF be drawn parallel to BD. [I. 31] Then each of the figures EBCA
+  [2|proof] CS:  pravím, že trojúhelník ABC jest roven trojúhelníku DBC. Prodlužme AD na obě strany do E, F a z B vedme BE || CA, z C pak veďme CF || BD; tedy EBCA i DBCF jsou rovnoběžníky a jsou s
+  [2|proof] MOD: Pravím, že trojúhelník ABC je roven trojúhelníku DBC. Prodloužme AD na obě strany do bodů E a F a z B veďme polopřímku BE rovnoběžnou s CA, z C pak veďme polopřímku CF rovnoběžnou s BD; tedy EBCA i DBCF jsou rovnoběžníky a jsou shodné, neboť leží na stejné základně BC a mezi stejnými rovnoběžkami BC a EF. Trojúhelník ABC je polovina rovnoběžníku EBCA, protože úhlopříčka AB jej půlí (I. xxxrv.); a trojúhelník DBC je polovina rovnoběžníku DBCF, protože úhlopříčka DC jej půlí.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Tedy trojúhelník ABC jest roven trojúhelníku DBC.
+  [3|conclusion] MOD: Tedy trojúhelník ABC je roven trojúhelníku DBC.
+=== I.38 ===
+  [0|enunciation] EN:  Triangles which are on equal bases and in the same parallels are equal to one another.
+  [0|enunciation] CS:  Trojúhelníky na stejných základnách a mezi týmiž rovnoběžkami jsou si rovny.
+  [0|enunciation] MOD: Trojúhelníky, které mají stejnou základnu a leží mezi týmiž rovnoběžkami, jsou si rovny.
+  [1|setting_out] EN:  Let ABC, DEF be triangles on equal bases BC, EF and in the same parallels BF, AD; I say that the triangle ABC is equal to the triangle DEF.
+  [1|setting_out] CS:  Buďtež ABC, DEF trojúhelníky na stejných základnách BC, EF a mezi týmiž rovnoběžkami BF, AD;
+  [1|setting_out] MOD: Nechť jsou ABC a DEF trojúhelníky na stejných stranách BC a EF a mezi týmiž rovnoběžkami BF a AD.
+  [2|proof] EN:  For let AD be produced in both directions to G, H; through B let BG be drawn parallel to CA, [I. 31] and through F let FH be drawn parallel to DE. Then each of the figures GBCA, DE
+  [2|proof] CS:  H pravím, že trojúhelník ABC jest roven trojúhelníku DEF. Nuže prodlužme AD na obě strany do G, H a z B vedme BG ||CA, z F pak vedme FH || DE. Tedy GBCA i DEFH jsou rovnoběžníky, a
+  [2|proof] MOD: Nechť jsou ABC a DEF trojúhelníky na stejných stranách BC a EF a mezi týmiž rovnoběžkami BF a AD. Dokažme, že trojúhelník ABC je roven trojúhelníku DEF. Prodloužíme přímku AD na obě strany do bodů G a H a z bodu B vedeme polopřímku BG rovnoběžnou s CA, z bodu F pak vedeme polopřímku FH rovnoběžnou s DE. Tedy obrazce GBCA i DEFH jsou rovnoběžníky a GBCA je roven DEFH, neboť mají stejné strany BC a EF a leží mezi týmiž rovnoběžkami BF a GH. Trojúhelník ABC je polovina rovnoběžníku GBCA, protože úhlopříčka AB jej dělí na poloviny. Stejně tak trojúhelník FED je polovina rovnoběžníku DEFH, protože úhlopříčka DF jej dělí na poloviny. Protože poloviny rovnosti jsou rovny, trojúhelník ABC je roven trojúhelníku DEF.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Tedy trojúhelník ABC jest roven trojúhelníku DEF.
+  [3|conclusion] MOD: Tedy trojúhelník ABC je roven trojúhelníku DEF.
+=== I.39 ===
+  [0|enunciation] EN:  Equal triangles which are on the same base and on the same side are also in the same parallels.
+  [0|enunciation] CS:  Stejné trojúhelníky na téže základně a na téže straně jsou též mezi týmiž rovnoběžkami.
+  [0|enunciation] MOD: Stejné trojúhelníky, které leží na stejné základně a po stejné straně, leží také mezi týmiž rovnoběžkami.
+  [1|setting_out] EN:  Let ABC, DBC be equal triangles which are on the same base BC and on the same side of it; [I say that they are also in the same parallels.]
+  [1|setting_out] CS:  Buďtež ABC, DBC stejnými trojúhelníky na téže základně BC, a na téže straně (základny);
+  [1|setting_out] MOD: Nechť jsou ABC a DBC stejné trojúhelníky na téže základně BC a po stejné straně.
+  [2|proof] EN:  And [For] let AD be joined; I say that AD is parallel to BC. For, if not, let AE be drawn through the point A parallel to the straight line BC, [I. 31] and let EC be joined. Theref
+  [2|proof] CS:  pravím, že jsou též mezi týmiž rovnoběžkami. Nuže veďme spojnici AD; pravím, že AD || BC. Neboť není-li, buď z bodu A vedena přímka AE || BC a spojnice EC; tedy ABC = EBC, neboť js
+  [2|proof] MOD: Stejné trojúhelníky, které leží na stejné základně a po stejné straně, leží také mezi týmiž rovnoběžkami. Nechť jsou ABC a DBC stejné trojúhelníky na téže základně BC a po stejné straně. Pravím, že leží také mezi týmiž rovnoběžkami. Sestrojme spojnici AD; pravím, že AD je rovnoběžná s BC. Pokud by tomu tak nebylo, veďme z bodu A polopřímku AE rovnoběžnou s BC a spojme EC. Pak trojúhelník ABC je roven trojúhelníku EBC, neboť leží na stejné základně BC a mezi týmiž rovnoběžkami. Ale trojúhelník ABC je roven trojúhelníku DBC, tedy i trojúhelník DBC je roven trojúhelníku EBC, většímu menšímu; což je nemožné. Tedy polopřímka AE není rovnoběžná s BC. Podobně lze dokázat, že ani žádná jiná kromě AD; tedy AD je rovnoběžná s BC.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  tedy AD || BC.
+  [3|conclusion] MOD: Tedy AD je rovnoběžná s BC.
+=== I.40 ===
+  [0|enunciation] EN:  Equal triangles which are on equal bases and on the same side are also in the same parallels.
+  [0|enunciation] CS:  Stejné trojúhelníky na stejných základnách a na téže straně jsou též mezi týmiž rovnoběžkami.
+  [0|enunciation] MOD: Stejné trojúhelníky, které leží na stejných základenách a po stejné straně, leží také mezi týmiž rovnoběžkami.
+  [1|setting_out] EN:  Let ABC, CDE be equal triangles on equal bases BC, CE and on the same side.
+  [1|setting_out] CS:  Buďtež ABC a CDE stejnými trojúhelníky na stejných základnách BC, CE a na téže straně (základnách, jež činí jednu přímku); pravím, že jsou též mezi týmiž rovnoběžkami.
+  [1|setting_out] MOD: Nechť jsou △ABC a △CDE stejné trojúhelníky na stejných základenách BC a CE a po stejné straně. Tvrdím, že leží také mezi týmiž rovnoběžkami.
+  [2|proof] EN:  I say that they are also in the same parallels. For let AD be joined; I say that AD is parallel to BE. For, if not, let AF be drawn through A parallel to BE [I. 31], and let FE be 
+  [2|proof] CS:  
+  [2|proof] MOD: Nechť je spojena přímka AD; tvrdím, že AD je rovnoběžná s BE. Jestliže tomu tak není, nechť bude z bodu A vedena polopřímka AF rovnoběžná s BE [I. 31] a nechť je spojeno úsečka FE. Pak △ABC je shodný s △FCE; neboť leží na stejných základenách BC, CE a mezi týmiž rovnoběžkami BE, AF [I. 38]. Ale △ABC je shodný s △DCE; proto i △DCE je shodný s △FCE, což je nemožné, neboť větší trojúhelník by byl shodný s menším. Proto AF není rovnoběžná s BE.
+  [3|conclusion] EN:  Similarly we can prove that neither is any other straight line except AD; therefore AD is parallel to BE. Therefore etc. Q. E. D.]
+  [3|conclusion] CS:  Nuže veďme spojnici AD; pravím, že AD || BE. Neboť není-li; buď z A vedena AF || BE a spojnice FE. Tedy trojúhelník ABC jest roven trojúhelníku FCE, neboť jsou na stejných základná
+  [3|conclusion] MOD: Nuže nechť je spojena úsečka AD; tvrdím, že AD je rovnoběžná s BE. Jestliže tomu tak není, nechť bude z bodu A vedena polopřímka AF rovnoběžná s BE a nechť je spojeno úsečka FE. Pak △ABC je shodný s △FCE; neboť leží na stejných základenách BC, CE a mezi týmiž rovnoběžkami BE, AF [I. 38]. Ale △ABC je shodný s △DCE; proto i △DCE je shodný s △FCE, což je nemožné, protože větší trojúhelník by byl shodný s menším. Proto AF není rovnoběžná s BE. Podobně dokážeme, že ani žádná jiná úsečka kromě AD; tedy AD je rovnoběžná s BE.
+=== I.41 ===
+  [0|enunciation] EN:  If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.
+  [0|enunciation] CS:  Když má rovnoběžník s trojúhelníkem touž základnu a jest mezi týmiž rovnoběžkami, rovnoběžník je dvakrát větší než trojúhelník.
+  [0|enunciation] MOD: Když má rovnoběžník se trojúhelníkem tutéž základnu a nachází se mezi stejnými rovnoběžkami, je rovnoběžník dvojnásobně větší než trojúhelník.
+  [1|setting_out] EN:  For let the parallelogram ABCD have the same base BC with the triangle EBC, and let it be in the same parallels BC, AE;
+  [1|setting_out] CS:  Nuže rovnoběžník ABCD měj s trojúhelníkem EBC touž základu BC a buď mezi týmiž rovnoběžkami BC, AE;
+  [1|setting_out] MOD: Nuže nechť rovnoběžník ABCD má se trojúhelníkem EBC tutéž základnu BC a nachází se mezi stejnými rovnoběžkami BC a AE.
+  [2|proof] EN:  I say that the parallelogram ABCD is double of the triangle BEC. For let AC be joined. Then the triangle ABC is equal to the triangle EBC; for it is on the same base BC with it and
+  [2|proof] CS:  pravím, že rovnoběžník ABCD je dvakrát větší než trojúhelník BEC. Nuže veďme spojnici AC. Stejný zajisté je trojúhelník ABC s trojúhelníkem EBC, neboť jest na téže základně BC a me
+  [2|proof] MOD: Pravím, že rovnoběžník ABCD je dvakrát větší než trojúhelník BEC. Nechť spojíme úsečku AC. Stejný jest jistě trojúhelník ABC s trojúhelníkem EBC, neboť leží na stejné základně BC a mezi stejnými rovnoběžkami BC a AE (I. xxxvn.). Rovnoběžník ABCD je však dvakrát větší než trojúhelník ABC, protože úsečka AC jej dělí napůl; tím pádem je rovnoběžník ABCD také dvakrát větší než trojúhelník EBC.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  a tak rovnoběžník ABCD je dvakrát větší také než trojúhelník EBC.
+  [3|conclusion] MOD: Když má rovnoběžník se trojúhelníkem stejnou stranu a leží mezi stejnými rovnoběžkami, je rovnoběžník dvakrát větší než trojúhelník.
+=== I.42 ===
+  [0|enunciation] EN:  To construct, in a given rectilineal angle, a parallelogram equal to a given triangle.
+  [0|enunciation] CS:  Sestroj na daném úhlu přímkovém rovnoběžník danému trojúhelníku rovný.
+  [0|enunciation] MOD: Sestroj v zadaném úhlu rovnoběžník, který je roven danému trojúhelníku.
+  [1|setting_out] EN:  Let ABC be the given triangle, and D the given rectilineal angle; thus it is required to construct in the rectilineal angle D a parallelogram equal to the triangle ABC.
+  [1|setting_out] CS:  Buď daným trojúhelníkem ABC, daným pak úhlem přímkovým D; tož má se na daném úhlu přímkovém D sestrojiti rovnoběžník trojúhelníku ABC rovný.
+  [1|setting_out] MOD: Nechť je dán trojúhelník ABC a nechť je dán úhel D. Máme sestrojit v úhlu D rovnoběžník, který je roven trojúhelníku ABC.
+  [2|proof] EN:  Let BC be bisected at E, and let AE be joined; on the straight line EC, and at the point E on it, let the angle CEF be constructed equal to the angle D; [I. 23] through A let AG be
+  [2|proof] CS:  Rozpolme BC v E a vedďme spojnici AE a sestrojme na přímce EC a v bodě na ní ACEF = D a z A veďme AG || EC, z C pak veďme CG || EF; tedy FECG jest rovnoběžník. A ježto BE = EC, též
+  [2|proof] MOD: Rozdělme úsečku BC v bodě E a veďme spojnici AE. Na přímce EC sestrojme v bodě E úhel ACEF, který je roven danému úhlu D. Z bodu A veďme polopřímku AG rovnoběžnou s EC a z bodu C veďme polopřímku CG rovnoběžnou s EF. Tedy čtverec FECG je rovnoběžník. Protože BE je rovno EC, trojúhelník ABE je také roven trojúhelníku AEC, neboť leží nad stejnými základy BE a EC a mezi stejnými rovnoběžkami BC a AG. Tedy trojúhelník ABC je dvojnásobný proti trojúhelníku AEC. Rovnoběžník FECG je také dvojnásobný proti trojúhelníku AEC, neboť má stejnou základnu a leží mezi stejnými rovnoběžkami. Tedy rovnoběžník FECG je roven trojúhelníku ABC. A má úhel CEF rovný danému D.
+  [3|conclusion] EN:  Therefore the parallelogram FECG has been constructed equal to the given triangle ABC, in the angle CEF which is equal to D. Q. E. F.
+  [3|conclusion] CS:  Tedy na úhlu CEF, jenž je stejný s'D, sestrojen jest rovnoběžník FECG rovný danému trojúhelníku ABC; což právě bylo vykonati.
+  [3|conclusion] MOD: Tedy na úhlu CEF, který je roven danému úhlu D, sestrojíme rovnoběžník FECG rovný danému trojúhelníku ABC; což bylo třeba sestrojit.
+=== I.43 ===
+  [0|enunciation] EN:  In any parallelogram the complements of the parallelograms about the diameter are equal to one another.
+  [0|enunciation] CS:  V každém rovnoběžníku doplňky rovnoběžníků objímajících úhlopříčku jsou si rovny.
+  [0|enunciation] MOD: V každém rovnoběžníku jsou doplňky rovnoběžníků, které úhlopříčku obklopují, rovny sobě.
+  [1|setting_out] EN:  Let ABCD be a parallelogram, and AC its diameter; and about AC let EH, FG be parallelograms, and BK, KD the so-called complements;
+  [1|setting_out] CS:  Rovnoběžníkem buď ABCD, úhlopříčkou jeho AC, rovnoběžníky AC objímajícími budižtež EH, FG, tak řečené doplňky BK, KD;
+  [1|setting_out] MOD: Nechť je ABCD rovnoběžník a AC jeho úhlopříčka. Sestrojme rovnoběžníky EH a FG, které obsahují úsečku AC, a označme BK a KD doplňky.
+         NOTE: Slovo „doplňky“ zde znamená části trojúhelníku, které vzniknou odečtením plochy menšího útvaru od většího.
+  [2|proof] EN:  I say that the complement BK is equal to the complement KD. For, since ABCD is a parallelogram, and AC its diameter, the triangle ABC is equal to the triangle ACD. [I. 34] Again, s
+  [2|proof] CS:  pravím, že doplněk BK rovná se doplňku KD. Neboť ježto ABCD jest rovnoběžník, AC pak jeho úhlopříčka, trojúhelník ABC = trojúhelník ACD. Dále, ježto EH jest rovnoběžník, AK pak jeh
+  [2|proof] MOD: Pravím, že doplňky BK a KD jsou si rovny. Protože ABCD je rovnoběžník a AC jeho úhlopříčka, trojúhelník ABC je roven trojúhelníku ACD. Dále, protože EH je rovnoběžník a AK jeho úhlopříčka, trojúhelník AEK je roven trojúhelníku AHK. Stejně tak trojúhelník FKC je roven trojúhelníku KGC. Protože tedy trojúhelník AEK je roven trojúhelníku AHK a trojúhelník KFC je roven trojúhelníku KGC, pak trojúhelník AEK plus trojúhelník KGC je roven trojúhelníku AHK plus trojúhelníku KFC; tedy i celý trojúhelník ABC je roven celému trojúhelníku ADC.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  tedy zbývající doplněk BK rovná se zbývajícímu doplňku KD.
+  [3|conclusion] MOD: Tedy zbývající doplňky jsou si rovny.
+=== I.44 ===
+  [0|enunciation] EN:  To a given straight line to apply, in a given rectilineal angle, a parallelogram equal to a given triangle.
+  [0|enunciation] CS:  K dané přímce přistav daným úhlem přímkovým rovnoběžník rovný danému trojúhelníku. |
+  [0|enunciation] MOD: K dané úsečce sestroj rovnoběžník rovný danému trojúhelníku, přičemž úhel bude mít danou velikost.
+  [1|setting_out] EN:  Let AB be the given straight line, C the given triangle and D the given rectilineal angle; thus it is required to apply to the given straight line AB, in an angle equal to the angl
+  [1|setting_out] CS:  Danou přímkou buď AB, daným trojúhelníkem C, daným pak úhlem přímkovým D; tož má se k dané přímce AB úhlem stejným s D přistaviti rovnoběžník rovný danému trojúhelníku C.
+  [1|setting_out] MOD: K dané úsečce AB sestroj rovnoběžník rovný danému trojúhelníku C, přičemž úhel bude mít velikost daného úhlu D.
+  [2|proof] EN:  Let the parallelogram BEFG be constructed equal to the triangle C, in the angle EBG which is equal to D [I. 42]; let it be placed so that BE is in a straight line with AB; letFG be
+  [2|proof] CS:  Sestrojen buď rovnoběžník BEFG = A Č úhlem EBG, který jest štěný s D; i položen buď tak, aby BE s AB bylo v přímce, a prodloužena buď FG k H, a z bodu A vedena buď AH s kteroukoli 
+  [2|proof] MOD: K dané úsečce sestroj rovnoběžník BEFG rovný trojúhelníku C, přičemž úhel EBG bude mít velikost daného úhlu D. Nechť je rovnoběžník BEFG postaven tak, aby ležel na úsečce AB a prodluž polopřímku FG do bodu H. Z bodu A veď polopřímku AH rovnoběžnou s buďto BG nebo EF a spoj body H a B. Protože polopřímka HF protíná rovnoběžky AH a EF, platí ∠AHF + ∠HFE = 2R (dva pravé úhly). Tedy ∠BHG < ∠GFE < 2R; protože přímky vycházející z úhlů menších než dva pravé se protínají, polopřímky HB a FE se protnou. Nechť jsou prodlouženy a protínají se v bodě K. Z bodu K veď polopřímku KL rovnoběžnou s EA nebo FH a prodluž polopřímky HA a GB do bodů L a M. Tedy HLKF je rovnoběžník, HK jeho úhlopříčka, a AG a ME jsou rovnoběžníky, přičemž LB a BF jsou doplňky o HK; tedy LB = BF [podle I. xui111.]. Protože BF = trojúhelníku C, platí i LB = trojúhelníku C. A protože ∠GBE = ∠ABM a ∠GBE = D, pak i ∠ABM = D.
+  [3|conclusion] EN:  Therefore the parallelogram LB equal to the given triangle C has been applied to the given straight line AB, in the angle ABM which is equal to D. Q. E. F.
+  [3|conclusion] CS:  K dané tedy přímce AB daným úhlem ABM, který jest stejný s D, přistaven jest rovnoběžník rovný danému A C; což právě bylo vykonati.
+  [3|conclusion] MOD: K dané tedy úsečce AB, s daným úhlem ABM, který je roven D, přistaven jest rovnoběžník rovný danému trojúhelníku C; což právě bylo třeba sestrojit.
+=== I.45 ===
+  [0|enunciation] EN:  To construct, in a given rectilineal angle, a parallelogram equal to a given rectilineal figure.
+  [0|enunciation] CS:  Sestroj na daném úhlu přímkovém rovnoběžník rovný danému útvaru přímkovému.
+  [0|enunciation] MOD: Sestroj v zadaném úhlu rovnoběžník rovný danému útvaru.
+  [1|setting_out] EN:  Let ABCD be the given rectilineal figure and E the given rectilineal angle; thus it is required to construct, in the given angle E, a parallelogram equal to the rectilineal figure 
+  [1|setting_out] CS:  Daným útvarem přímkovým buď ABCD, daným pak úhlem přímkovým E; tož má se sestrojiti na daném úhlu rovnoběžník danému útvaru přímkovému ABCD rovný.
+  [1|setting_out] MOD: Nechť je dán útvar ABCD a úhel E. Je třeba sestrojit v daném úhlu E rovnoběžník rovný útvaru ABCD.
+  [2|proof] EN:  Let DB be joined, and let the parallelogram FH be constructed equal to the triangle ABD, in the angle HKF which is equal to E; [I. 42] let the parallelogram GM equal to the triangl
+  [2|proof] CS:  
+  [2|proof] MOD: Spojme úsečku DB a sestrojme rovnoběžník FH, který je roven trojúhelníku ABD, v úhlu HKF, který se rovná E; [I. 42]. Nechť rovnoběžník GM, rovný trojúhelníku DBC, bude položen na přímku GH, v úhlu GHM, který se rovná E. [I. 44] Protože je úhel E roven oběma úhlům HKF a GHM, jsou tyto dva úhly také rovny. [C.N. 1] Přičtěme k oběma úhlům úhel KHG; pak se úhly FKH a KHG rovnají úhlům KHG a GHM. Ale úhly FKH a KHG jsou rovny dvěma pravým úhlům; [I. 29], proto jsou i úhly KHG a GHM rovny dvěma pravým úhlům. Tedy s přímkou GH a v bodě H na ní, dvě polopřímky KH a HM neleží po stejné straně a tvoří vedlejší úhly, které se rovnají dvěma pravým úhlům; proto leží polopřímka KH na polopřímce HM. [I. 14] A protože přímka HG padá na rovnoběžky KM a FG, jsou střídavé vnitřní úhly MHG a HGF rovny. [I. 29] Přičtěme k oběma úhlům úhel HGL; pak se úhly MHG a HGL rovnají úhlům HGF a HGL. [C.N. 2] Ale úhly MHG a HGL jsou rovny dvěma pravým úhlům; [
+  [3|conclusion] EN:  Therefore the parallelogram KFLM has been constructed equal to the given rectilineal figure ABCD, in the angle FKM which is equal to the given angle E. Q. E. F.
+  [3|conclusion] CS:  Veďme spojnici DB a sestrojme rovnoběžník FH rovný trojúhelníku ABD na úhlu HKF, a přistavme ku přímce GH rovnoběžník GM rovný trojúhelníku DBC na úhlu GHM.
+  [3|conclusion] MOD: Veďme spojnici DB a sestrojme rovnoběžník FH rovný trojúhelníku ABD na úhlu HKF, a přistavme k přímce GH rovnoběžník GM rovný trojúhelníku DBC na úhlu GHM. Tímto způsobem byl sestrojován rovnoběžník KFLM rovný danému útvaru ABCD v úhlu FKM, který se rovná danému úhlu E. Q. E. F.
+=== I.46 ===
+  [0|enunciation] EN:  On a given straight line to describe a square.
+  [0|enunciation] CS:  Na dané přímce narýsuj čtverec.
+  [0|enunciation] MOD: Na dané úsečce sestroj čtverec.
+  [1|setting_out] EN:  Let AB be the given straight line; thus it is required to describe a square on the straight line AB.
+  [1|setting_out] CS:  Danou přímkou buď AB;
+  [1|setting_out] MOD: Nechť je daná úsečka AB.
+  [2|proof] EN:  Let AC be drawn at right angles to the straight line AB from the point A on it [I. 11], and let AD be made equal to AB; through the point D let DE be drawn parallel to AB, and thro
+  [2|proof] CS:  má se tedy na přímce AB narýsovati čtverec. Veďme ku přímce AB z bodu na ní A kolmici AC, a buď AD = AB; a z bodu D veďme DE || AB, z bodu B pak vedme BE || AD. Tedy ADEB jest rovn
+  [2|proof] MOD: Nechť je na dané úsečce AB narýsován čtverec. Z bodu A na přímce AB veďme kolmici AC a sestrojme AD = AB. Z bodu D veďme polopřímku DE rovnoběžnou s AB, a z bodu B veďme polopřímku BE rovnoběžnou s AD. Tedy čtverec ADEB je rovnoběžník; tedy AB = DE a AD = BE. Protože AB = AD, jsou všechny čtyři strany BA, AD, DE, EB rovny. Tudíž rovnoběžník ADEB je stejnostranný. Nyní ukážeme, že je i pravoúhlý. Jelikož polopřímka AD protíná rovnoběžky AB a DE, platí ∠BAD + ∠ADE = 2R. Protože ∠BAD je pravý, pak i ∠ADE je pravý. V rovnoběžnících jsou protější strany a úhly shodné; tedy i oba protější úhly ∠ABE a ∠BED jsou pravé. Tedy čtverec ADEB je pravoúhlý. Bylo dokázáno, že je také stejnostranný. Jedná se tedy o čtverec narýsovaný na úsečce AB.
+         NOTE: Zde je důležitá přesnost v terminologii a modernizace archaismů. Například "pravím ovšem" bylo nahrazeno "nyní ukážeme".
+  [3|conclusion] EN:  Therefore it is a square; and it is described on the straight line AB. Q. E. F.
+  [3|conclusion] CS:  což právě bylo vykonati.
+  [3|conclusion] MOD: Tím je čtverec narýsován na dané úsečce.
+=== I.47 ===
+  [0|enunciation] EN:  In right-angled triangles the square on the side subtending the right angle is equal to the squares on the sides containing the right angle.
+  [0|enunciation] CS:  V pravoúhlých trojúhelnících čtverec na straně proti úhlu pravému ležící rovná se čtvercům na stra- nách pravý úhel svírajících (»věta Pythagorova«).
+  [0|enunciation] MOD: V pravoúhlých trojúhelnících je čtverec na straně, která svírá pravý úhel, roven součtu čtverců na zbývajících dvou stranách. (»Pythagorova věta«)
+  [1|setting_out] EN:  Let ABC be a right-angled triangle having the angle BAC right;
+  [1|setting_out] CS:  Trojúhelníkem pravoúhlým buď ABC, maje pravý úhel BAC; pravím, že čtverec na BC rovná se součtem čtvercům na BA a na AC.
+  [1|setting_out] MOD: Nechť je △ABC pravoúhlý s pravým úhlem u vrcholu A; dokážeme, že čtverec na straně BC se rovná součtu čtverců na stranách BA a AC.
+  [2|proof] EN:  I say that the square on BC is equal to the squares on BA, AC. For let there be described on BC the square BDEC, and on BA, AC the squares GB, HC; [I. 46] through A let AL be drawn
+  [2|proof] CS:  
+  [2|proof] MOD: Říkám, že čtverec na straně BC se rovná součtu čtverců na stranách BA a AC. Nechť je na úsečce BC sestrojena čtvercová oblast BDEC a na úsečkách BA a AC čtvercové oblasti GB a HC; táhněme přes bod A polopřímku AL rovnoběžnou s BD nebo CE, a spojme body AD a FC. Protože každý z úhlů BAC a BAG je pravý, plyne z toho, že přímka BA a dva záramené na ni ležící úsečky AC a AG nedělí rovinu na stejné straně, takže sousední úhly tvoří dohromady dva pravé úhly; proto leží úsečka CA na přímce s úsečkou AG. [I. 14] Stejně tak i úsečka BA leží na přímce s úsečkou AH. A protože úhel DBC je roven úhlu FBA, neboť každý z nich je pravý, přičtěme k oběma úhlům ABC; pak celý úhel DBA se rovná celému úhlu FBC. [C.N. 2] Protože DB se rovná BC a FB BA, pak dvě strany AB a BD jsou rovny dvěma stranám FB a BC a úhel ABD je roven úhlu FBC; proto se základna AD rovná základně FC a △ABD se rovná △FBC. [I. 4] Nyní je čtyřúhelník BL dvojnásobkem △ABD, protože mají stejnou základnu BD a leží mezi stejnými rovnoběžkami BD a AL. [I. 41] A čtvercová oblast GB je dvojnásobkem △FBC, protože opět mají stejnou základnu FB a
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  Nuže buď narýrován na BC čtverec BDEC, na BA, AC pak GB, HC, a z bodu A vedena buď AZ || BD nebo CZF a spoj nice AD, FC. A ježto úhly BAC i BAG jsou pravé, tož na jakési přímce BA 
+  [3|conclusion] MOD: V pravoúhlých trojúhelnících je čtverec na přeponě roven součtu čtverců na odvěsnách.
+=== I.48 ===
+  [0|enunciation] EN:  If in a triangle the square on one of the sides be equal to the squares on the remaining two sides of the triangle, the angle contained by the remaining two sides of the triangle i
+  [0|enunciation] CS:  XLVIII.
+  [0|enunciation] MOD: Jestliže v trojúhelníku je obsah čtverce na jedné straně roven součtu obsahů čtverců na zbývajících dvou stranách, pak úhel svíraný těmito dvěma stranami je pravý.
+  [1|setting_out] EN:  For in the triangle ABC let the square on one side BC be equal to the squares on the sides BA, AC;
+  [1|setting_out] CS:  Když v trojúhelníku čtverec na jedné ze stran rovná se čtvercům na dvou ostatních stranách trojúhelníku, úhel ostatními dvěma stranami trojúhelníku sevřený jest pravý.
+  [1|setting_out] MOD: Je-li v trojúhelníku čtverec na jedné straně roven součtu čtverců na zbývajících dvou stranách, pak úhel svíraný těmito dvěma stranami je pravý.
+  [2|proof] EN:  I say that the angle BAC is right. For let AD be drawn from the point A at right angles to the straight line AC, let AD be made equal to BA, and let DC be joined. Since DA is equal
+  [2|proof] CS:  Nuže v ABC čtverec na jedné straně BC buď roven součtu čtverců na BA, AC; pravím, že ∠BAC jest pravý. Nuže veďme z bodu A ku přímce AC kolmici AD, a buď BA = AD, a veďme spojnici D
+  [2|proof] MOD: Nyní v trojúhelníku ABC nechť čtverec na straně BC je roven součtu čtverců na stranách BA a AC; říkám, že ∠BAC je pravý. Nechť z bodu A bude vedena kolmice AD k přímce AC a nechť se BA rovná AD, a nechť spojnice DC bude vedena. Protože DA je rovno AB, také čtverec na DA je roven čtverci na AB. Přičtěme ke každému z nich čtverec na AC; tedy DA² + AC² = BA² + AC². Avšak DC² = DA² + AC², neboť ∠DAC je pravý; a protože BC² = BA² + AC² (podle zadání), pak DC² = BC², takže též strana DC rovná se straně BC. A jelikož DA rovno AB, a AC je společnou stranou, patrně obě strany DA a AC jsou rovny oběma stranám BA a AC jednotlivě; a základna DC rovná se základně BC; tedy ∠DAC = ∠BAC. Úhel DAC je však pravý;
+         NOTE: Zde je důležité zachovat přesné označení bodů a úhlů, jak je uvedeno v původním textu.
+  [3|conclusion] EN:  Therefore etc. Q. E. D.
+  [3|conclusion] CS:  pravý tedy též ∠BAC.
+  [3|conclusion] MOD: Proto je i ∠BAC pravý.

@@ -1,0 +1,1019 @@
+=== PDF p.38L ===
+68
+
+Kn. III. x.
+
+inak.
+
+Nuže opět kruh 4BC protínej kruh DEF ve více než dvou bodech
+B, G, H, F a za střed kruhu ABC vezměme
+K a veďme spojnice KB, KG, KF.
+
+Ježto tedy v kruhu DEF vzat nějaký bod
+uvnitř K a z K na kruh DEA dopadá více
+než dvé stejných přímek KB, KF, KG, tedy“
+bod K£ je středem kruhu DEF. Jest pak K
+také středem kruhu ABC; tedy dva kruhy
+navzájem se protínající mají týž střed K; což
+právě jest nemožno (III. v.). Tedy kruh pro-
+tíná kruh ve více bodech než dvou; což právě
+bylo dokázati.
+
+Kn. II. x1.
+
+Nuže již dopadej jako GFC, i prodlužme
+přímým směrem CFG do bodu H a veďme
+spojnice AG, AF.
+
+Ježto tedy (4G 4- GF) > AF, avšak FA —
+FC = FH, společnou odečtěmež FG, tedy zbý-
+vající AG > GH, t. j. GD> GH, menší nad
+větší; což právě jest nemožno.
+
+Podobně dokážeme nemožnost toho, i když
+střed kruhu většího je vně malého.
+
+Kn. III. xxx.
+Jiný důkaz,
+že X BAC je pravý (vyobr. str. 51.).
+
+Ježto X ABC — 2 BAE (je zajisté roven: dvěma vnitřním pro-
+tějším), jest pak též AXAEB= 2 FAC; tedy A AEB + AEC = 2 BAC.
+Avšak XAEB4+ AEČ=2 R; pročež AX BAC jest pravý, což právě
+bylo dokázati. :
+
+Kniha patá.
+
+Výměry.
+1. Dílem veličiny větší jest veličína menší, když veličinu větší
+doměřuje. ") |
+2. Násobkem pak veličiny menší jest větší, když ji menší doměřuje.
+
+") Míní se beze zbytku.
+
+=== PDF p.38R ===
+00
+
+3. Poměrem jest nějaký vztah dvou stejnorodých veličin dle jejich
+
+kolikosti.
+
+4. Pravíme, že k sobě mají poměr veličiny, které násobeny jsouce
+
+mohou býti jedna druhé větší.
+
+5. Pravíme, že jsou veličiny v témž poměru k sobě, první ke druhé,
+
+a třetí ke čtvrté, když stejné násobky veličiny první a třetí nad
+
+stejné násobky druhé a čtvrté jsou dle jakékoli násobnosti buď
+
+jeden nad druhý zároveň větší buď zároveň stejné buď zároveň
+menší, jsouce vzaty ve vzájemném pořádku.?)
+
+Veličiny mající týž poměr nazývejme úměrou (úměrnými).
+
+Když ze stejných násobků násobek veličiny první jest větší než
+
+násobek druhé, násobek třetí však není větší než násobek čtvrté,
+
+tehdy pravíme, že první ke druhé jest v poměru větším než třetí
+
+ke čtvrté.
+
+8. Úměra o trojím členství jest nejmenší.?)
+
+9. Když jsou tři veličiny úměrou, pravíme, že se má první ke třetí
+jako dvojmoc první ke dvojmoci druhé.*)
+
+10. Když pak jsou čtyři veličiny (spojitě) úměrou, první má se ke
+čtvrté jako trojmoc první k trojmoci druhé, a tak stále po řadě
+týmž způsobem, jakoukoli máme úměršu.*)
+
+11. Pravíme, že souhlasnými veličinami (členy jsou přední s předními
+a zadní se zadními.
+
+12. Střídavým poměrem je sdružení členu predního s předním a
+
+* zadního se zadním.“)
+
+13. Zpětným poměrem je sdružení zadního na místě předním s před-
+ním na místě zadním.")
+
+14. Součetným poměrem je sdružení předního a spolu zadního se
+zadním samým.“)
+
+15. Rozdílovým poměrem jest sdružení rozdílu, oč přední člen je
+větší zadního, se zadním samým.)
+
+no
+
+2) Stejný poměr tedy jest, když ma L nb a zároveň me nd, a:b=c.1.
+% Z a, b, c bude a:b=b:c.
+
+/ p , p? a a?
+Y) a:b= gc, z toho a:c== a);:b?, nebo cms TT
+4.0 n3 : c? W.,
+")a:b==b:c==cid, ztoho a:d=sd:b, neboť d= p c= la „a Z toho
+Ť bi ted A ů Týmž způsobem z úměry a:b= b:c=c:d= d:e bude
+WA „go le0y Tm ge 2 p y a:b=zb:c=cd=sd: :
+dž bz ko očté ; bo
+a:e=sat:bí, neboť e=—, (= ma dle předešlého zde (5.) výsledku V z toho
+a at i
+Tm oatd.
+
+6) Z a, b, c, d budiž a:c==b:d.
+
+M) bia=dic
+
+8%) (24b) Ko4 d): a
+ (a—b):b=(c—d):d.
+
+=== PDF p.39L ===
+70
+
+16. Zvratným poměrem je sdružení členu prvního s rozdílem, oč
+přední člen je větší zadního.)
+
+17. Stejnořadným poměrem jest, jest-li více členův a jiné jim počtem
+rovné a berou-li se po dvou v témž poměru, když se má jako
+v prvních členech první k poslednímu, tak ve druhých členech
+první k poslednímu; nebo jinak: sdružení krajních s vypuštěním
+středních.!*
+
+18. Nestejnořadným poměrem jest, když jsou členy a:jiné jim počtem
+rovné a jako v prvních členech má se přední k zadnímu, tak
+ve druhých členech přední k zadnímu a jako v prvních členech
+zadní k jinému, tak ve druhých členech jiný ku přednímu "*)
+
+I.
+
+Když několik veličin několika veličin počtem
+stejných jest každá každé stejným násobkem, jakým
+násobkem jest jedna jedné, takým bude i součet
+součtu
+
+Buď několik veličin 4B, CD (dvě) několika veličin počtem stejných
+Z, F každá každé stejným násobkem; pravím, že, jakým násobkem
+jest 4B veličiny E, takovým bude A4B4- CD součtu F- F.
+
+Neboť ježto AB je stejným násobkem
+4———————— o poveličiny E jako CD veličiny F; tedy kolik
+v AB jest veličin stejných s ZE, tolik
+i v CD stejných v F. Rozdělme AB na
+veličiny stejné s HW, totiž AG, GB; CD
+pak na veličiny stejné s F, totiž CH, HD,
+C z" D bude zajisté počet veličin 4G, GB počtu
+CH, HD roven. A ježto JG = Fa CH =
+| F, tedy AG+ CH= E- F. Z téže pří-
+P činy GB= EaGB+ HD= E- F. Tedy
+kolik veličin jest v 4B stejných s Z, tolikéž i v AB- CD stejných
+s E4+- F. Tedy jakým násobkem jest AB veličiny E, takovým bude
+též AB CD veličiny E- F.
+Tedy když několik veličin několika veličin — —.
+
+B
+
+JIM
+
+Když první veličina je stejným násobkem druhé
+jako třetí čtvrté a pátá stejným násobkem druhé jako
+šestá čtvrté, též součet prvé s pátou bude stejným
+násobkem druhé jako součet třetí se šestou čtvrté.!9
+
+Nuže buď první AB stejným násobkem druhé C jako třetí DE
+
+W a:(a—b)=c:(c—d.
+
+1) Z a:b:c=su:f:y bude a:c==«:y (srv. V. xx,
+
+M) Z a, b, c; a, p, x bude a:b==f:y i bossa: f dtd. (srv. V. xxun)
+
+W a:b=c:d, e:b=f:d; bude (4+ ):b = (c4- f):d; neboť be = ad,
+bf == de, sečtením bc 4+ bf== ad + de, z toho b(c + f;= d(a4b o), z toho(e+ A) :b=
+(c+/): A.
+
+=== PDF p.39R ===
+71
+
+čtvrté veličiny F a buď také pátá BG stejným násobkem druhé ve-
+ličiny C jako šestá EH čtvrté F; pravím, že též součet první a páté
+Al(7 bude. stejným násobkem veličiny B
+druhé C jako součet třetí a šesté DH A4- G
+veličiny čtvrté P. |
+
+Neboť ježto 45 je stejným násobkem
+veličiny C jako DF veličiny F, tedy ry
+kolik dílů má AB stejných s C, tolik též
+DE stejných s F. Z téže příčiny ovšem P
+kolik má jich 8G stejných s C, tolik též £EH stejných s F; tedy
+kolik je v celku AG stejných s C, tolik též v celku DH stejných s F;
+jakým tedy násobkem jest 4G veličiny C, takovým bude též DH ve-
+ličiny PF. Tedy též součet první a páté 4G bude stejným násobkem
+veličiny C jako třeti a šesté DH veličiny P.
+
+Když tedy první veličina je stejným násobkem — 7
+
+m) S
+
+UI.
+
+Když první veličina je stejným násobkem druhé
+jako třetí čtvrté a vezmeme stejný násobek první a
+třetí, bude též z obdržených po řadě násobků první
+stejn'ým násobkem druhé jako druhý čtvrté.)
+
+Nuže buď první A stejným násobkem druhé B jako třetí C
+čtvrté D a za stejné násobky veličin A, C vezměme EF, GH; pravím,
+že EF je stejným násobkem veličiny B jako GH veličiny D.
+
+Neboť ježto £F je stejným násobkem
+veličiny A jako GH veličiny C, tedy já
+kolik dílů má EHF stejných s A, tolik p
+též GH steiných s (C. Rozdělme EF na K
+EK, KF stejné s A, GH pak na GL, E F
+LH stejné s C; bude zajisté počet EK, |
+KF s počtem GL, NH stejný. A ježto A 0
+je stejným násobkem veličiny B jako C
+veličiny D, avšak EK= A a GL=C, D—
+tedy. EK je stejným násobkem veličiny „ L HT
+B jako GL veličinyD. Z téže příčiny |
+ovšem APF je stejným násobkem veličiny B jako LH veličiny D. Ježto
+tedy první EK je stejným násobkem veličiny druhé B jako třetí GL
+čtvrté D, jest pak i pátá KPF stejným násobkem druhé B jako šestá
+LH čtvrté D, tedy též součet první a páté E/' je stejným násobkem
+druhé B jako součet třetí a šesté GH čtvrté B (V. 11.)
+
+Když tedy první veličina je stejným násobkem — —.
+
+IV.
+
+Když se má první veličina ke druhé jako třetí ke
+čtvrté, též stejné násobky první a třetí ke stejným
+
+19 a:b=mc:d, bude též na:b== ne: d.
+
+=== PDF p.40L ===
+72
+
+násobkům druhé a čtvrté dle jakékoli násobnosti
+budou, po řadě vzaty jsouce, míti týž poměr.)
+
+Nuže buď 4:B=0C:D a vezměme veličin A, C stejné násobky
+Z, F a veličin B, D jiné jakékoli stejné násobky G, H; pravím, že
+
+FE:G=F.H.
+
+Al, B Nuže vezméme veličin E, F stejné
+. | násobky KX, LZ a veličin G, H jiné jaké-
+
+Tm | M————6 koli stejné násobky M, N.
+| nK A ježto £ je stejným násobkem ve-
+M ličiny A jako F veličiny C a za stejné
+C D. | © násobky veličin: E, F jsme vzali X, Z,
+n -. tedy stejnými násobky jsou K veličiny
+mý -ma A a L veličiny C. Z téže příčiny ovšem
+Z je stejným násobkem M veličiny 8 jako
+N N veličiny D. A ježto A:B—=C:D a K,
+
+, L vzaty jsou za stejné násobky veličin
+
+A, C a za jiné jakékoli stejné násobky
+
+veličin B, D vzaty M, N, jest-li ovšem K>M, je též L > M, pakli
+
+stejné ono, stejné toto, pakli menší ono, menší toto. I jsou X, Z
+
+veličin Z, F stejnými násobky, jako M, N jinými nahodilými stejnými
+násobky veličin G, H; tedy E:G= F: H (srv. V. 11.).
+Když se má tedy první veličina ke druhé — —.
+
+V.
+
+Když jest veličina veličiny stejným násobkem
+jako část odečtená odečtené, též zbytek zbytku bude
+stejným násobkem jakým celá celé.'6)
+
+Nuže buď AZ veličiny CD stejným násobkem jako část odečtená
+AE odečtené CF; pravím, že též zbytek EB bude stejným násobkem
+zbytku FD jako celek AB celku CD.
+
+éal Nuže jakým násobkem jest AE veličiny
+A F i t 8 CPF, takovým násobkem buď též EB veli-
+
+C činy CG.
+
+S“ D A ježto AE je stejným násobkem veličiny
+CF jako ZB veličiny GC, tedy AF je stejným násobkem veličiny CF
+jako AJ veličiny GF (V. 1.) Jest pak AE vzato za stejný násobek
+veličiny CF jako AB veličiny CD. Tedy AB je stejným násobkem
+veličiny GPF i CD; tedy GF= CD. Odečtěme společné CH; tedy zbý-
+vající GC = FD. A ježto AE je stejným násobkem veličiny CF jako
+ZB veličiny GC a GC = DF, tedy AE bude stejným násobkem veličiny
+C/' jako ZB veličiny FD. AF však vzato za stejný násobek veličiny
+CF jako AB veličíny CZ; tedy EB je stejným násobkem veličiny FD
+jako AB veličiny CD. Tedy také zbytek £B bude stejným násobkem
+veličiny FD jako celek AB celku CP.
+
+Když je tedy veličina veličiny stejným násobkem — —.
+
+") Z a:b=c:d bude am:bn=:cm: dnu.
+'") a:b=4:v; též bude (a—w):(b—v=a:b.
+
+=== PDF p.40R ===
+VI.
+
+Když jsou dvě veličiny dvou veličin stejnými ná-
+ sobky a nějaké části od nich odečtené jsou týchž ve-
+" ličin (druhých) stejnými násobky, též zbytky týmž
+(druhým) veličinám buď jsourovny nebo jsoustejnými
+jejich násobky.)
+| Nuže buďte dvě veličiny AB, CD dvou veličin: E, F stejnými
+| násobky a části odečtené AG, CH buďte stejnými násobky týchž ve-
+ ličin E, F; pravím, že též zbytky GAZ, HD veličinám E, F buď jsou
+rovny buď jsou stejnými jejich násobky.
+Í
+
+Nuže buď dříve GB== W; pravím, že
+< též HD= F. 4 mm —B
+Nuže buď CK== F. Ježto AG je stejným z
+násobkem veličiny F jako CH veličiny F c z
+a GB veličiny W jako KC veličiny W; tedy K—m——-———— D
+
+AB je stejným násobkem veličiny ZE jako
+KH veličiny F. Vzali jsme však AB za
+stejný násobek veličiny E jako CD veličiny F; tedy KH je stejným ná-
+sobkem veličiny F jako CD veličiny P. Ježto tedy KH i CD jsou
+stejnými násobky veličiny /) tedy KH= CD. Společným odečteno
+buď CH, tedy zbývající KC == HD. Avšak F— KC, tedy též HD= F.
+Pročež jest-li GB== E, bude též HD= F.
+
+Podobně ovšem dokážeme, i když GB je násobkem veličiny E,
+že též HD je týmž násobkem veličiny Z.
+
+Když jsou tedy dvě veličiny dvou veličin — —.
+
+P
+
+VII.
+
+Stejné veličiny k témuž mají stejný poměr i totéž
+stejný k veličinám stejným.)
+
+Stejnými veličinami buďtež A, B, jinou pak jakoukoli veličinou C;
+pravím, že A i B má k C týž poměr
+i C k A jako k B. A= D
+
+Nuže vezměme 2), E za stejné ná-
+sobky veličin A, B a za jiný jakýkoli
+násobek veličiny C vezměme F.
+
+Ježto tedy D je stejným násobkem
+veličiny A jako E veličiny B a A4= B,
+tedy též ) = E. A jinou veličinou jakou-
+koli jest F. Jest-li tedy D>>F, též E>/, 0. F , a :
+pak-li D= F, též F= F, pak-li D<7/,
+též E < F. I jsou 2), E stejné násobky veličin A, B; F pak jiným
+jakýmkoli násobkem veličiny C; tedy A:C= B.C.
+
+Pravím, že též C% k A i B má týž poměr.
+
+M a:b=cid.u:b=sv: dýibude buď (a — w)=b,(c-— v) == dnebo (a—w):b=
+(c—v):d.
+
+18) Budiž a== a,, bude a:x = a,:x a též x:a=x:a,.
+
+19) V orig. jest E; má býti patrně T. neboť tu se počíná druhý důkaz.
+
+6
+
+=== PDF p.41L ===
+Neboť vykonajíce touž úpravu podobně dokážeme, že D— E.
+
+A jinou veličinou jest F; jest-li tedy PŘD, též PŘE I jest F ná-
+sobkem veličiny C, a D, E jinými jakýmikoli stejnými násobky veličin
+A, B; tedy C:A= C.: B.
+
+Stejné tedy veličiny k témuž mají — —.
+
+Důsledek.
+
+Z toho zajisté patrno, že veličiny, když mají nějaký poměr
+k sobě, též opačně budou úměrny; což právě bylo dokázati.
+
+VII.
+
+Z nestejných veličin větší ktémuž má poměr větší
+
+než veličina menší; a totéž k menší má větší poměr
+nežli k větší.?0)
+
+A B B Nestejnými veličinami buďtež AB, C
+
+a buď AB >> C, jinou pak jakoukoli s
+
+C - buď D; pravím, že AB:D> CD a |
+
+Neboť ježto 45> C, budiž BE= C.
+
+Kk Menší zajisté veličina než AE, EB ná-
+sobena jsouc bude někdy větší než D.
+D Buď dříve 4F < FB, i buď AF znásobena,
+Lr- a násobkem jejím buď G, větším než
+D, a učiňmež, aby FG: AE= G H:EB==
+W K:C, a buď L—=2D, M=3D a dále
+
+N vždy o D více, až veličina bude násobkem
+veličiny D, a to prvním větším než K.
+
+I budiž to M a buď čtyřnásobkem veličiny ZD), a to prvním větším než X.
+Ježto tedy K jest menší než první N, tedy není K < M. A ježto
+FG:AE = GH : EB, tedy FG : AE =
+
+4——] zp FH : AB, avšak FG : AE = K : C, tedy
+FH:AB= K:L. Tedy FH, K jsou stejné
+
+C-— násobky veličin 4B, C. Dále, ježto
+G GH:EB=K:Ca EB=C,tedy GH=K.
+
+Avšak není K<<-M, tedy není ani GH < A.
+Avšak FG > D, tedy celá FPH > (D+ M).
+Ale D+ M—=N, ježto právě W=3D a
+Do.. M-+ D=40D, jest pak i N—= 4D; tedy
+
+L M- D= N. Avšak FH >(M-+4+-D), tedy
+
+FH>>N. K však není větší než N. Jsou
+M pak FH, K stejnými násobky veličin
+M Ň AB, C a N jiným jakýmkoli násobkem
+
+veličiny D; tedy AB:D>C.:D.
+Pravím ovšem, že též D:C>> D: AB:
+
+%) Buď v > m, mimo to s; bude v:s>m:s. ale simo>s:v
+M tí
+
+=== PDF p.41R ===
+75
+
+Neboť stejnou úpravu vykonajíce**) podobně dokážeme, že
+N> KX, nikoli však M> FH. I jest M násobkem veličiny D a FH,
+K jinými jakýmikoli stejnými násobky veličin AB,C; tedy D:C> D: AB.
+Ae již buď 4E> £B. Menší zajisté EB znásobena jsouc bude někdy
+větší než D. Buď znásobena, a buď GH násobkem veličiny £B, větším |
+však než D; a buď GH:EB= FG:A4E== K:C. Podobně ovšem doká-
+žeme, že FH, K jsou stejnými násobky veličin AB, C; a vezměme
+podobně MN za násobek veličiňy D, první větší než G; pročež opět
+není FG < M. Avšak GH > D. Tedy celá FH > (D4 M), t.j. FH>> N.
+K však není větší než MN, ježto právě též FG, větší jsouc než GH,
+t. j. K, není větší než N. A rovněž jako svrchu postupujíce dokončíme
+důkaz.
+
+"Tedy z nestejných veličin větší k témuž — —.
+
+IX.
+
+Veličiny mající k témuž týž poměr jsou sirovny
+a ke kterým totéž má týž poměr, ty jsou si rovny.
+Nuže měj každá z veličin A4, B k C :
+
+týž poměr; pravím, že 4— B. A -B m—
+Neboť nebýti tak, neměla by každá
+z veličin A, B k (C poměru téhož; má C
+
+však; tedy 4== 2.
+Měj již opět C k A4 i k B týž poměr; pravím, že 4=—= B.
+Neboť nebýti tak, nebyla by C k A4 i B v poměru témž; jest
+však, tedy 4= A,
+
+Tedy veličiny mající k témuž týž poměr — —.
+
+X.
+
+Z veličin k témuž poměr majících ta, jež má větší
+poměr, jest větší; ke které však totéž má větší poměr;
+ta jest menší. ?)
+
+Nuže buď A:C>B:C; pravím, že
+
+A>B. ár- Br———
+Neboť není-li tak, jest buď 4== F buď
+A < B. Není ovšem A— B, neboť 4 i B c
+
+by měla k C týž poměr (V. vIr.); némá
+však ; tedy není 4— B. Ani zajisté není 4< B, neboť 4 by měla
+k C menší poměr než B k C (V. vin.); nemá však; tedy není A < B.
+Dokázano však, že nejsou ani stejné; tedy A4> 2.
+
+Buď již opět C:B>>C: A; pravím, že B< A.
+
+Neboť není-li tak, buď B= A buď B> A. Není ovšem B= 4,
+neboť C by měla k 4 i 8 týž poměr; nemá však, tedy není B== A.
+Ani zajisté není B>> A, neboť by bylo C: B<<C: A (V. vim.); avšak
+
+2) T, j. aby opět bylo AE > EB.
+W a:nb:n, tely a >b; n:bon:a, teey b<Za.
+
+=== PDF p.42L ===
+76
+
+není tak. Tedy není B>> 4. Dokázáno však, že ani stejné nejsou;
+tedy B<A. >
+"Tedy z veličin k témuž poměr majících — —.
+
+XI.
+Poměry témuž poměru rovné jsousi též navzájem
+rovny. :
+Nuže buď A:B=(C:D a (C:D= E:F; pravím, že A: B=E:F
+A— C. B Nuže vezměme veličin A, C, E stejné
+násobky ©, H, K, veličin pak B, D, F
+jiné jakékoli stejné násobky Z, M, N.
+B D7 P pe nm:
+A ježto 4:B=(C:D a za stejné ná-
+G H JČ sobky veličin A, C vzali jsme G, H, ve-
+m“ | ličín pak B, D jiné jakékoli stejné ná-
+L M M sobky Z, M, jest-li tedy G>L, je též
+u n " "T" H>M,ajestliG= L,je H= M, a jest-li
+
+G<L, je H<M. Ježto dále C:D=E:F
+a za stejné násobky veličin C, E vzali jsme H, K, veličin pak D, F jiné
+jakékoli stejné násobky M, M, jest-li tedy H>M, je též K>M, a jest-li
+H= M, je K=N, a jestli H< M, je K< N. Avšak byla-li veličina
+H> M, byla též G >L, a byla-li H= M, tu též GE = I, pakli H< M,
+též G < L; pročež také jest-li G>L, je též K>M, pakli G== LI, též
+K== N, pakli G <L, též K<N. A G, K jsou stejnými násobky ve-
+ličin A, E a L, N jinými jakýmikoli stejnými násobky veličin B, F;
+tedy A:B=E:F.
+
+Tedy poměry témuž poměru rovné — —.
+
+XII.
+
+Když jest několik veličin úměrou, jako se má
+jeden člen přední ke svému zadnímu, tak se bude míti
+součet předních k součtu zadních.
+
+Buď úměrou několik veličin A, B, C, D, E, F, aby bylo A: B=—
+C:D=E:.F; pravím, že 4A:B=(A+C+B):(B+D+ P).
+
+Nuže za stejné násobky veličin A, C,
+
+A C p— E vezměme G, H, K a veličin B, D, F
+jiné jakékoli stejné násobky Z, M, N.
+
+A ježto 4:B=C:D=E:Fazastejné
+
+. násobky veličin A, C, E vzali jsme G,
+
+G L H, K a veličin B, D, F jiné jakékoli
+
+stejné násobky Z, M, MN; tedy jest-li
+
+H M G>L, je též H>M a K>N,; pakli
+
+, m ! G= L, je též H=M a K=N, pakli
+
+G< XK, též H< M, K< N. Pročež také
+
+K, X. jestli G>L, je též (G 4+ H+ K) > +
+
+M+k- N), pakli G = L, jsou součty stejné,
+
+pakli G< £, je první součet menší. I jsou © jakož i G4+ H+ K
+
+=== PDF p.42R ===
+?7
+
+stejnými násobky veličin A i 4- ČF, ježto právě, když je několik
+
+veličin několika veličin počtem stejných každá každé stejným násobkem,
+
+Jnkým násobkem jest jedna veličiny jedné, takovým bude též součet
+
+součtu (V. 1.). Z téže příčiny ovšem též LaL4 M4- NN jsou stejnými
+
+nůsobky veličin B a B+ D+ F; tedy A: B=(A+4+ C+ E): (B+ D4 F).
+Když jest tedy několik veličin úměrou, — —.
+
+XIII.
+
+Když bude míti veličina první ke druhétýž poměr
+jako třetí ke čtvrté, třetí pak ke čtvrté bude mítipoměr
+větší než pátá k šesté, též první ke druhé bude míti
+poměr větší než páták šesté.
+
+Budiž 4:B=C:D, avšak C:D> E:F; pravím, že též A:B> BR. F.
+
+Neboť ježto C, £ mají nějaké stejné násobky a D, F jiné jaké-
+koli stejné násobky a násobek veličiny
+(* jest větší než veličiny D, násobek 4. c z
+však veličiny E není větší než veličiny
+F, vezměme stejné násobky. veličin C, B p p
+F a buďte jimi G, H, veličin pak D, F
+jinými jakýmikoli stejnými násobky K, M G H
+L, tak aby byla GG > K a nikoli H>L, 77 n
+a jakým násobkem jest G veličiny C, N K p.
+takovým buďtéž Mveličiny 4, a jakým K +- n m
+veličiny D, takovým buďtéž N veličiny B.
+
+A ježto A:B==C:D a za stejné násobky veličin A, C vzaty
+M, G a veličin B, D za jiné jakékoli stejné násobky M, K tedy jest-li
+M>N je též G>K, pakli W= N, též G= K, pakli W<L, též
+G < K. Avšak G>K, tedy též M>N. Není však H>L; a M, H
+jsou stejné násobky veličin A, E a N, L jiné jakékoli stejné násobky
+veličin B, F. Tedy A:B> E: F.
+
+Když tedy bude míti veličina první ke druhé — —.
+
+XIV.
+
+Když bude míti veličina první ke druhé týž po-
+měr jako třetí ke čtvrté, první však bude větší než
+třetí, též druhá bude větší čtvrté; a když stejná, bude
+stejná, a když menší, bude menší.
+
+Nuže buď 4:B— 0:D abuď 4>C; pravím, že též B>D.
+
+Neboť ježto 4>C a jinou jakoukoli 4 a (0 4
+
+veličinou jest B, tedy 4:5 > C: B (V.vmit.).
+Avšak A4A:B=0:D, tedy též C:D>C:B.
+K čemu však totéž má větší poměr, to
+jest menší; tedy D< B; pročež B>D.
+Podobně ovšem dokážeme, když 4— C, že též B—= D, a když
+A<C, že též B<D.
+Když tedy bude míti veličina první ke druhé, — —.
+
+—— Dr-
+
+=== PDF p.43L ===
+XV.
+
+| Části mají po řadě vzaty jsouce týž poměr jako
+stejné násobky.
+Nuže buď 48 stejným násobkem veličiny C jako DE veličiny
+F; pravím, že C: F— AB:DE. :
+Neboť ježto AB je stejným násobkem veličiny C a DE veličiny F, |
+tedy kolik veličin jest v AB stejných s C)
+4— T ZB 0c——— tolikéž v DE stejných s F. Rozdělme
+AB v části 4G, GH, HB stejné s C a
+DE v části DK, KL, LE stejné s P.
+KL Bude zajisté počet veličin AG, GH, HB
+DE P- stejný s počtem veličin DK, KL, LZ.
+A ježto 4G= GH = HB, ije též DK—
+KL= LE; tedy AG:DK=GH:KL=HB:LE. Tedy jako se má jedna veli-
+čina přední ke své zadní, tak též součet předních k součtu zadních (V.x11.)
+tedy AG: DK= AB: DE. Avšak 4G=CaDK=F. Tedy C:F— AB: DE
+Tedy části mají po řadě vzaty jsouce — —.
+
+XVI.
+
+Když jsou čtyři veličiny úměrou, také střídavě
+budou úměrou (srv. vým. 12 )%8)
+Buďtež úměrou čtyři veličiny 4, B, C, D, totiž 4:B=(C:D,
+pravím, že též střídvě bude A:C=— B: D.
+Nuže za stejné násobky veličin A, B, vezměme £, F, veličin
+pak C, D za jiné jakékoli stejné násobky G, H,
+A ježto £ je stejným násobkem veličiny A jako F veličiny
+B a části mají týž poměr jako stejné násobky (V. xv.), tedy A:B= E: F..
+Avšak A4:B=C:D, tedy též C:D=
+Ar (— E:F. Dále, ježto G, H jsou stejné ná-
+sobky veličin C, D, tedy C:D=G:H.
+| Také však C:D—E:F, tedy též E:F—=
+um D—- G : H. Když pak čtyři veličiny jsou
+úměrou, první však je větší než třetí, též
+druhá bude větší nežli čtvrtá; pakli stejná,
+stejná; pakli menší, menší. Jest-li tedy
+. : E >G, též F>> H; pakli stejná, stejná;
+P SH + pakli menší, menší. I jsou E, F stejnými
+násobky veličin A, B a G, H jinými
+jakýmikoli stejnými násobky veličin C, D; tedy A:C= B: D.
+Když jsou tedy čtyři veličiny úměrou — —.
+
+XVII
+
+Když jsou veličiny součetně úměrou, budou též
+rozdílově úměrou.)
+
+9) Když a:b=c:d bude též a:cz=b:.
+; *) K tomu viz vým. 14. a 15. Míní se takto: buď S=a+b, T=c+d; jest-li
++ :b(e4+d):d,tj. SibosTid;budetéža:bsacid, t.j. (Sb). cb m (T—4): d.
+
+=== PDF p.43R ===
+79
+
+Buďte součetně úměrnými veli- p
+činami AB, BF, CD, DF, totiž a— Rp
+AB:B= CD:DF; pravím, že též
+rozdílově bude AK: EB=CF:DF. m F p
+Nuže za stejné násobky veličin
+AF, EB, CF, FD vezměme GH, HK, H K
+LM, MN, veličin pak EB, FD za © r : mmm í
+jiné jakékoli stejné násobky KO, NP.
+A ježto GH je stejným násobkem 7 „2M NP
+veličiny AE jako HK veličiny ZB,
+ledy GH je stejným násobkem ve-
+ličiny AE jako GK veličiny AB, a GH je stejným násobkem veličiny
+AE jako ZM veličiny CF, tedy GK je stejným násobkem veličiny AB
+jako ZM veličiny CF. Dále, ježto ZM je stejným násobkem veličiny
+CF jako MN veličiny FD, tedy ZM je stejným násobkem veličiny
+OF, jako ZN veličiny CD. LM však bylo stejným násobkem veličiny
+CF jako GK veličiny AB; tedy GK je stejným násobkem. veličiny
+AB jako ZN veličiny CD. Tedy GK, LN jsou stejné násobky veličin
+AB, CD. (
+
+Dále, ježto HK je stejným násobkem veličiny EB jako MN
+veličiny FD a též KO stejným veličiny HB jako NP veličiny FD, též
+HO je stejným násobkem veličiny EB jako MP veličiny FD. A ježto
+AB:BE= CD:DF a za stejné násobky veličin: 4B, CD vzali jsme
+GK, LN a AO, MP za stejné násobky veličir EB, FD, tedy jest-li
+GK> HO, též LN> MP; pakli stejná, stejná; pakli menší, menší.
+Nuže budiž GK> HO, aodečteme:li společnou HK, tedy též GH > KO.
+Ale bylo-li GK > HO, byla též LN> MP; a odečteme-li společnou MN,
+tedy též ZM> NP. Podobně ovšem dokážeme, když GH= KO, že
+bude též LZM= NP, pakli menší, bude menší. A GH, LM jsou stejné
+násobky veličin AH, CF a KO, NP veličin KB, FD jiné jakékoli stejné
+násobky. Tedy AE: EHB= CF: FD. p
+
+Když tedy jsou veličiny součetně úměrou — —.
+
+XVII.
+
+Když jsou veličiny rozdílově úměrou, budoutéž
+součetně úměrou. |
+
+Rozdilově úměrou buďte veličiny AE, EB, CF, FD, totiž AK EB=
+CF: FD; pravím, že budou též součetně úměrou, totiž AB:BE==CD.FD.
+
+Neboť není-li 4B: BE— CD:DF, bude se míti 4B k BE jako
+CD buď k něčemu menšímu než DF nebo
+většímu. i A z z
+
+Měj se prve k menšímu DG. A ježto AB:BE—=
+
+CD: DG, veličiny součetně jsou úměrou, pročež ra
+i rozdílově budou úměrou. Tedy AE:EB= pg——- -4D
+CG:GD. Je však podmínkou, že též AE: EB =
+CF: FD; také tedy CG:GD= CF: FD. Avšak první člen CG je větší
+než třetí CF; tedy též druhý GD větší než čtvrtý FD. Ale též menší,
+
+2%) Tohoto vyobr. ve vyd. Heibergově není; doplnil jsem tedy sám.
+
+=== PDF p.44L ===
+80
+
+což právě jest nemožno. Tedy AB k BE nemá se jako CD k menšímu
+než FD. Podobně ovšem dokážeme, že ani k většímu; tedy právě k FD.
+Když jsou tedy veličiny rozdílově úměrou, — —.
+
+XIX.
+
+Když se má část k části jako celek k celku, též
+zbytek bude se míti ke zbytku jako celek k celkuž?6.)
+Nuže buď AE:CF= AB:CD; pravím, že
+
+E bude též FKB:FD= AB: CD.
+4 + B Neboť ježto AE:CF— AB:CD, také
+střídavě BA:AE = DC:CF. A ježto sou-
+c PF D četně veličiny jsou uměrné, též rozdílově
+
+budou úměrné, totiž DF:CF=BE:FA, a
+střídavě EA:FC = BE: DF. Avšak pod-
+mínkou jest, že AB:CD — AE:CF, tedy též zbytek [B bude se
+miti ke zbytku FD jako celek AB k celku CD.
+
+Když se tedy má část k části jako celek k celku, — —.
+
+Důsledek.
+
+Z toho zajisté patrno, když jsou veličiny součetně úměrou, že
+též obráceně budou úměrou. [Což právě bylo dokázati].
+
+XX.
+
+Když jsou tři veličiny a jiné jim počtem rovné
+
+a jsou po dvoubrány jsouce také vtémž poměru, první
+
+však po řadě větší jest nežtřetí, také čtvrtá bude větší
+
+než šestá, akdyž stejná budestejná a když menší bude
+menší.?"7)
+
+Třemi veličinami buďtež A, B, C a jinými
+
+Arou Dm jim počtem rovnými D, E, F a buďte po dvou
+brány jsouce v témž poměru, totiž A:B= D:E
+Br p- a B:C=BE:FW a buď po řadě 4> C; pravím,
+
+že budetéž D>F, a když 4=C, též D— F,
+| P— a když 4<C, též D< F.
+
+C
+
+Neboť ježto 4>C a jinou nějakou veličinou jest Z, větší
+k témuž má větší poměr než veličina menší, tedy 4:8>C: 5. Avšak
+A:B=D:K aobráceně C:B= F:E, tedy též D:K>F.: EB. Z veličin
+však k témuž poměr majících která má větší poměr, jest větší; tedy
+D.>F. Podobně ovšem dokážeme, když 4= C, že bude též D— F,
+a když A4<C, též D< F. .
+
+Když tedy jsou tři veličiny a jiné jim počtem rovné — —.
+
+8) Buď M==a-)b, N=c+4+d; kdyža:c=e M: N, bude též b:d= M:N.
+"m Buďtež a,b,c; d,ce,f; buďa:b=d:ejb:c=e:f; jest li ae, bude též E.
+
+pa
+
+=== PDF p.44R ===
+81
+
+XXI.
+
+Když jsou tři veličiny a jiné jim počtem rovné
+po dvou brány jsouce také v témž poměru a jest úměra
+jejich nestejnořadná, po řadě však jest první větší
+nežtřetí, také čtvrtá budevětšínež šestá a když stejná,
+bude stejná, a když menší, bude menší?
+
+Třemi veličinami buďtež A, 5, C, a jinými
+jim počtem rovnými D, E, F a po dvou brány A" Dn
+jsouce také v témž poměru, buď však úměra
+jejich nestejnořadná, totiž A:B= E:FaB:C= gp—- £
+D:E a po řadě buď A4> C; pravím, že bude
+též D>> F, a když stejná, bude stejná, a když C
+menší, bude menší.
+
+Neboť ježto 4 > C, jinou pak nějakou veličinou B, tedy A:B>C. B.
+Avšak A:B=— E:F a obráceně C:B= £:D. Tedy též E:F >E:D.
+K čemu však totéž má větší poměr, to jest menší; tedy F< D, pročež
+D> F. Podobně ovšem dokážeme, když 4— C, že též D— F, a když
+4< C, že též D< F.
+
+Když jsou „tedy tři veličiny a jiné jim počtem rovné —- —.
+
+Pr
+
+XXII.
+
+Když jest několik veličin a jiné jim počtemrovné
+po dvou brány jsouce také vtémž poměru, též stejno
+řadně budou vtémž poměru.
+
+Buď několik veličin A, B, C a jiné jim počtem rovné D, E, F po
+dvou brány jsouce v témž poměru, totiž A: B—= D:E a B:C=E:F;
+pravím, že též stejnořadně budou v témž poměru.
+
+Nuže za stejné násobky ve- A B c
+ličin A, D vezměme ©, H, veli-
+čin B, E za jiné jakékoli stejné
+
+násobky X, L a ještě M, M za D—— B P-
+jiné jakékoli násobky veličin C, F k v
+A ježto A:B=D:E aG, H © 4 Mí, m“ , ;
+vzaty za stejné násobky veličin
+A, D a XK, L za jiné jakékoli IT. Z i N , :
+
+stejné násobky veličin B, E, tedy
+G:K=— H.L. Z téže příčiny ovšem též K: WM= L:N. Ježto tedy jsou
+tři veličiny G, K, M ajiné jim počtem rovné H, L, N po dvou brány
+jsouce také v témž poměru, tedy po řadě, jest-li G>> M, též H> N,
+pakli stejná, bude stejná, pakli menší, bude menší. I jsou G, H, veličin
+A; D stejnými násobky a M, N jinými jakýmikoli stejnými násobky
+veličin C, F, tedy A :C=D.F.
+
+Když jest tedy několik veličin a jiné jim počtem rovné — —.
+
+p
+28) Bůďtež a,b,c; d,e,f,;bvuďa:b=e:f,b:czzd: 0; bude-li S. 6, bude téžďšř,
+29) Buďtež a, b, c; d, e, f; jestli a:b=ed.c, b:c=e:f, bude též a:csad.f.
+7
+
+=== PDF p.45L ===
+82
+
+XXIII.
+
+Když jsou tři veličiny a jiné jim počtem rovné
+po dvou brány jsouce v témž poměru a mají úměru
+nestejnořadnou, také stejnořadně v témž poměru
+budou.)
+
+Buďte tři veličiny A, B, C a jiné jim počtem rovné po dvou
+
+brány jsouce v témž poměru D), E, F
+a mějtež úměru nestejnořadnou, totiž
+
+A4 B- (C—- A:B=E:FaB:C=D:E); pravím,
+že A:C=D.F.
+p— Fa Pa Vezměme G, H, K za stejné
+
+násobky veličin A, B,D a I, M, N
+za jiné jakékoli stejné násobky ve-
+
+G Hm Ž—— jičin C, E, F.
+A ježto G, H jsou stejné násob-
+Kam Mm- V, ky veličin A, B a části mají se
+
+stejnými násobky týž poměr (V. xv.),
+
+tedy 4:B —=G:H. Z téže příčiny
+ovšem též F: F= M:N; i jest A:B= E:F; tedy též G:H=M.:N.
+A ježto B:C=D:E, též střídavě B:D=C:E. A ježto H, K jsou
+stejné násobky veličin B, D a části se stejnými násobky mají stejný
+poměr, tedy B:D—= H:K. Avšak B:D=C: Z, tedy též H:K=C: E.
+Dále, ježto Z, M jsou stejné násobky veličin C, E, tedy C:EF=
+L:M. Avšak C: W== H:K, tedy též H:K—=—L:M a střídavě H:L =
+K: M. Bylo pak dokázáno, že G:H = M:N. Ježto tedy jsou
+tři veličiny G, H, L a jiné jim počtem rovné K, M, N po dvou brány
+jsouce v témž poměru a mají úměru nestejnořadnou, stejnořadně tedy,
+jestli G > L, je též K>>N, pakli stejná, stejná, pakli menší, menší.
+l jsou G, K stejnými násobky veličin A, D a L, N veličin C, P.
+Tedy 4A:C= D.F.
+
+Když tedy jsou tři veličiny a jiné jim počtem rovné — —
+
+XXIV.
+
+Když první veličina má kedruhé týž poměr jako
+třetí ke čtrté a též pátá ke druhé má týž poměr jako
+šestá ke čtvrté, také součet první s pátou bude míti
+ke druhé týž poměr jako součet třetí se šestou ke
+čtvrté.)
+
+Nuže buď AB:C—=— DE:F a též BG:C= EH:F; pravím, že
+též AG :C= DH.:F.
+
+%) Buďtež a, b, c; d, e, f; jest-li a:b=ze:f, b:cssdic; bude též a:c= df.
+
+1) Buďtež a, b, c; d, e, f; jest-li a:b==c:d, e:b=f:d, bude též (4+ e):b=
+(c-Pb):d; neboť aď = bc, ed==b/, sečtením dia+ky)=sb(c+ f)
+
+=== PDF p.45R ===
+Neboť ježto BG:C= £H: F, tedy obráceně B
+C:BG= F:.EH. AH
+
+Ježtotedy AB:C= DE:FaC:BG=F:.EH,
+tedy po řadě AB: BG = DE: ZH. K:
+
+A ježto veličiny jsou úměrné rozdílově,
+též součetně budou úměrné (V.xvmr.); tedy E
+AG:GB=DH:HE.1 jest také BG: C=EH:F, | D—————-H
+tedy po řadě 4G:C= DH: F (V. xx11.).
+
+Když tedy první veličina má ke druhé týž A
+poměr — —.
+
+XXV.
+
+Když jsou čtyři veličiny úměrou, největší s nej-
+menší jest větší než dvě ostatní.
+
+Čtyřmi veličinami úměrnými buďtež AB, CD, Z, F, totiž buď
+AB:CD=  E:F, a největší z nich buď AB, nejmenší pak /; pravím,
+že (AB4+ F)>(CD+ E).
+
+Nuže dejme tomu, že E= AG a F=CH).
+
+Ježto AB:CD=E:F a E=AG a a
+F=CH, tedy AB:CD—= AG:CH. A ježto g— R BC F
+celek AB má se k celku CD jako část E F
+
+AG k části CH, tedy zbytek. GB bude
+se míti ke zbytku ZD jako celek AB k celku CD (V. x1x.).. Avšak
+AB > (CD, tedy GB > HD (V. xrv.). A ježto 4G= BE a CH=F, tedy
+AG4+F=BE-++CH. A když GB, HD jsou nestejné a GB > HD a ku
+GB přičteme 4G4-F, k HD pak přičteme CH ++ E, vychází z toho
+(AB+ F)>(CDYy E)
+
+v
+
+Když jsou tedy čtyři veličiny úměrou — —.
+
+D
+
+Kniha šestá.
+Výměry.
+
+1. Útvary přímkové jsou si podobny, které mají úhly jednotlivě
+* stejné a strany při stejných úhlech úměrné.
+
+[Zvratné (reciproké) jsou útvary, když v jednom i druhém z nich
+přední i zadní poměry. jsouj+).
+
+3. Pravíme, že přímka jest rozdělena poměrem krajním a středním,
+když větší úsečka má se k menší jako celá k větší).
+Výškou každého útvaru jest kolmice vedená od temene k základně.
+[Pravíme, že poměr z poměrů se skládá, když hodnoty poměrů
+samy sobě násobky jsouce činí nějaký poměr]+).
+
+bo
+
+vB
+
+*) Že AB jest největší, tedy též AB > E, to podmínkou; že CD > F, jde z úměry
+(srv. V. xrv.).
+
++) Vým. 2. nepochází od Eukl., také nejasný (srv. úkol xrv.) Výměr 5. podvržený,
+
+TT) Rozdělení »zlatým řezem«, kdež úsečka větší je střední úměrnou.

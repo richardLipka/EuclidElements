@@ -1,0 +1,2251 @@
+
+=== PAGE 122L ===
+A jestli ovšem FH*>> FK? o čtverec přímky s FA souměřitelné
+a žádná z přímek FH, FK není dle délky souměřitelná s danou
+změrnou FG, KH jest úsečnice třetí (vým. tř. č. 8). KZ však je
+změrná, a pravoúhelník, jejž objímají přímka změrná a úsečnice třetí,
+jest nezměrný a přímka ve dvojmoci jemu rovná nezměrná jest,
+i slove střednicová úsečnice druhá (X. xcnr.); a tak i přímka ve dvoj-
+moci s LH, t. j. s EC, stejná je střednicová úsečnice druhá.
+
+Pakli FH*>> FK* o čtverec nesouměřitelné a žádná z přímek
+HF, FK není s FG dle délky souměřitelná, KH jest úsečnice šestá
+(vým. tř. č. 6.). Přímka pak ve dvojmoci stejná s útvarem, jejž objí-
+mají přímka změrná a úsečnice šestá, jest základnice útvaru se střed-
+ním celku střednímu rovného (X. xcvr.). Tedy přímka ve dvojmoci
+stejná s LH, t. j. s EC, jest základnice útvaru se středním celku střed-
+nímu rovného; což právě bylo dokázati.
+
+CXI.
+
+Úsečnice není stejnás dvoučástnicí.
+Usečnicí budiž 4B; pravím, že AB není stejná s dvoučástnicí.
+Nuže, možno-li, budiž; i dána buď změrná DC ak CD přístavme
+pravoúhelník CE stejný s AB?, šířkou činící DE Ježto tedy AB jest
+úsečnice, DE jest úsečnice první (X. xcvri.). K ní příslušej HF; tedy
+DF, FF jsou změrné, jen ve dvojmoci souměřitelné, a DF*> FE?
+o čtverec přímky s DF souměřitelné a DF
+
+A——————————p je dle délky souměřitelná s danou změrnou
+DC (vým. tř. č. 1.). Dále, ježto AB je dvou-
+D G EB T částnice, DE je tedy dvoučástnice první
+
+(X. Lx.). Rozdělena buď ve své části v G
+a větší částí buď DG; proto DG, GE jsou
+změrné, jen ve dvojmoci souměřitelné, a
+DG*> GE? o čtverec přímky s DG sou-
+měřitelné a větší část DG je dle délky sou-
+měřitelná s danou změrnou DC (vým. dr.
+č. 1.). Tedy také DF je d'e délky souměři-
+telná s DG; pročež i zbývající GF jest sou-
+měřitelná dle dělky s DF. (Ježto tedy DP
+jest souměřitelná s GF a DF je změrná,
+proto jest i G/' změrná. Ježto tedy DF je dle délky souměřitelná
+s GF) a DF je dle délky nesouměřitelná s EF; nesouměřitelná tedy
+dle délky s EF jest i WG. Pročež GF, FE jsou změrné, jen ve dvoj-
+moci souměřitelné; tedy EG jest úsečnice. Avšak i změrná; což právě
+jest nemožné.
+Tedy úsečnice není stejná s dvoučástnicí; což bylo dokázati.
+
+c
+
+Úsečnice a přímky nezměrné od ní odvozené nejsou ani se střed-
+nicí ani vespolek stejné. Neboť čtverec střednice, přistaven jsa ke
+změrné, šířkou činí přímku změrnou a s tou, k níž jest přistaven,
+dle délky nesouměřitelnou (X. xxi.); čtverec pak úsečnice, přistaven
+jsa ke změrné, šířkou činí úsečnici první (X. xovmm.); a čtverec střed-
+
+=== PAGE 122R ===
+m7
+
+nicové úsečnice, přistaven jsa ke změrné, šířkou činí úsečnici druhou
+(X. xecvmnu.); a čtverec střednicové úsečniíce druhé, přistaven jsa ke
+změrné, šířkou činí úsečnici třetí (X. xcIx.); čtverec pak nezměrné
+menší, přistaven jsa ke změrné, šířkou činí úsečnici čtvrtou (X, c.);
+čtverec pak základnice útvaru se změrným celku střednímu rovného,
+přistaven jsa ke změrné, šířkou činí úsečnici pátou (X. c1.); a čtverec
+základnice útvaru se středním celku střednímu rovného, přistaven jsa
+ke změrné, šířkou činí úsečnici šestou (X. cm.). Ježto tedy řečené
+šířky jak od první tak i navzájem se liší, od první, jelikož to přímka
+změrná, navzájem pak, ježto nejsou v. pořadí tytéž, patrno, že i samy
+přímky nezměrné navzájem se liší. A ježto bylo dokázáno, že úseč-
+nice není stejná s dvoučástnicí, a přímky od úsečnice odvozené, při-
+staveny jsouce ke změrné. šířkami činí úsečnice, každá dle svého po-
+řadí, přímky pak od dvoučástnice odvozené činí dvoučástnice i samy
+dle svého pořadí; jedny tedy jsou odvozeninami úsečnice a druhé od-
+vozeninami dvoučástnice, takže všech nezměrných přímek je v pořadí
+třináct :
+
+střednice,
+
+dvoučástnice,
+
+dvoustřednice první,
+
+dvoustřednice druhá,
+
+nezměrná větší, M
+
+základnice útvaru změrného a středního,
+
+základnice dvou útvarů středních,
+
+úsečnice,
+
+střednicová úsečnice první,
+
+10. střednicová úsečnice druhá,
+
+11. nezměrná menší,
+
+12. základnice útvaru se změrným celku střednímu rovného,
+13. základnice útvaru se středním celku střednímu rovného.*)
+
+PABrNXNÁMNnNo
+
+Kniha jedenáctá.
+Výměry.
+
+9 1. Těleso jest, co má délku a šířku a výšku.
+
+A2. Hranicí pak tělesa plocha.
+
+3. Přímka jest na rovině kolmo, když se všemi přímkami, s ní se
+stýkajícími a jsoucími v rovině, tvoří úhly pravé.
+
+4. Rovina jest na rovině kolmo, když přímky v jedné z rovin, ve-
+
+dené kolmo na společnou průsečnici rovin, jsou na druhé rovině »
+
+kolmo.
+
+Sklonem přímky k rovině jest, když se od vyvýšeného konce
+
+přímky spustí na rovinu kolmice a od paty její k patě přímky
+
+na rovině se vede spojnice, úhel sevřený spojnicí a přímkou vztý-
+
+čenou.
+
+o
+
+*) Dále jsou ve vyd. Heibg. ještě poučky CXII,—CXV,, nepochybně dodavek cizí.
+
+=== PAGE 123L ===
+238
+
+o%
+
+10.
+
+11.
+
+ke]
+
+» 14.
+
+15.
+
+16.
+17.
+
+9 18.
+
+19.
+
+20.
+» 21.
+
+22.
+23.
+
+24.
+
++25.
+26.
+
+13.
+
+. Sklonem roviny k rovině jest úhel sevřený kolmicemi v obou ro-
+
+vinách vedenými k témuž bodu na společné průsečnici.
+
+Pravíme, že jest rovina k rovině stejně skloněna jako jiná k jiné,
+když jsou řečené úhly sklonů navzájem sobě rovny.
+Rovnoběžné jsou roviny nesbíhavé.
+
+.Ť Podobny jsou útvary tělesové omezené podobnými rovinami, na
+
+počet stejnými.
+
+Stejné pak i podobné (shodné) jsou útvary tělesové omezené ro-
+vinami podobnými, stejnými počtem i velikostí.
+
+Tělesový úhel je sklon více než dvou čar navzájem se stýka-
+jících, a to v netéže ploše, ke všem těm čarám.*) Jinak: tělesový
+úhel jest úhel sevřený více než dvěma úhly rovinnými, v netéže
+rovině jsoucími, v jednom bodě vrcholícími.
+
+. Jehlan jest útvar tělesový omezený rovinami od jedné roviny
+
+k jednomu bodu se sbíhajícími.
+
+Hranol jest útvar tělesový omezený rovinami, z nichž dvě pro-
+tější jsou stejné i podobné a rovnoběžné, ostatní pak rovno-
+běžníky.
+
+Koule jest útvar omezený tím, že se kolem pevného průměru
+polokruhu polokruh otočí, až se opět vrátí na totéž místo, odkud
+se počal otáčeti.
+
+Osou koule jest ona přímka pevná, kolem níž se polokruh
+otáčí (14.).
+
+Střed koule je týž jako polokruhu (14.).
+
+Průměrem pak koule jest nějaká přímka vedená středem a na
+obou stranách zakončená povrchem koule.
+
+Kužel jest útvar omezený tím, že se trojúhelník pravoúhlý otočí
+kolem pevné jedné ze střan pravý úhel svírajících, až se opět
+vrátí na totéž místo, odkud se počal otáčeti. A když pevná přímka
+se rovná druhé při úhlu pravém se otáčející, kužel bude pravo-
+úhlým, pakli je menší, tupoúhlým, pakli větší, ostroúhlým.**)
+Osou kužele jest pevná přímka, kolem níž se otáčí ten troj-
+úhelník (18,).
+
+Základnou pak kruh rýsovaný otáčenou přímkou (18.). .
+
+Válec jest útvar omezený tím, že se rovnoběžník pravoúhlý
+otočí kolem pevné jedné ze stran rovnoběžníku pravý úhel sví-
+rajících, až se opět vrátí na totéž místo, odkud se počal otáčeti.
+Osou válce jest pevná přímka, kolem níž se otáčí ten rovno-
+běžník (21.).
+
+Základnami pak jsou kruhy rýsované pohybem dvou přímek pro-
+tějších (21.).
+
+Podobny jsou kůžele a válce, které mají úměrné osy a průměry
+základen.
+
+Krychle jest útvar tělesový omezený šesti stejnými čtverci.
+Osmistěn jest útvar tělesový omezený osmi trojúhelníky stejnými
+a stejnostrannými.
+
+*) Snad od některého Eukleidova předchůdce.
+**) Hledí se k úhlu v temeni.
+
+=== PAGE 123R ===
+" 27. Dvacetistěn jest útvar tělesový omezený dvaceti trojúhelníky atej-
+nými a stejnostrannými.
+
+9 28. Dvanáctistěn jest útvar tělesový omezený dvanácti pětiúhelníky
+stejnými a stejnostrannými i stejnoúhlými.
+
+I.
+
+Není možno, by nějaká část
+přímky byla na roviněpoložené, ně-
+jaká pak část na zvýšené.
+
+Nuže buď, možno-li, nějaká část AB
+přímky ABC na rovině položené a nějaká
+část BC na zvýšené. :
+
+Bude tedy nějaká přímka s přímkou AB
+nepřetržitě v přímce na rovině položené. Buď
+to BD; dvou tedy přímek ABC, ABD spo-
+lečnou úsečkou jest 48; což práve' nemožno,
+jelikož průměry, když ze středu B a rozpětím
+AB narýsujeme kruh"), zaberou nestejné
+oblouky kruhu.
+
+Tedy není možno, by nějaká část přímky — —'
+
+II.
+
+Když se dvě přímky navzájem protínají, jsou v je-
+diné rovině, a každý trojúhelník jest v jediné rovině.
+
+Nuže protínejte se navzájem přímky
+AB, CD v bodě Z; pravím, že AB, CD
+jsou v jediné rovině a každý trojúhelník
+jest v jediné rovině.
+
+Nuže vytkněme na EC, ZB naho-
+dilé body F, © a veďme spojnice CB,
+FG a protněme je přímkami FH, GK;
+pravím nejprve, že A ECZ jest v jediné
+rovině. Neboť jestli část trojúhelníku
+ECB, buď FHC nebo GBK, v rovině po-
+ložené, ostatek pak v jiné, také nějaká
+část přímky EC nebo EB bude vrovině C H K B
+položené, druhá pak v jiné; pakli část
+FCBG trojúhelníku ECB jest v rovině položené, ostatek pak v jiné,
+také nějaká část přímky EC i EB bude v rovině položené, druhá pak
+v jiné; což dokázáno nesmyslným (XI. 1). Tedy A ECB jest v jediné
+rovině. Ve které však je A ECB, v té také EC i EB; ve které však
+MWC i EB, v té též AB, CD. Pročež přímky AB, CD jsou v jediné ro-
+vině i každý trojúhelník jest v jediné rovině; což právě bylo do-
+kázati.
+
+1) Totiž v rovině ACD, oblouk AC je menší, obl. ACD větší.
+
+=== PAGE 124L ===
+240
+
+I.
+
+Když se dvě roviny navzájem protínají, společný
+průsek jejich jest přímka.
+
+Nuže protínejte se navzájem roviny
+AB, BC a společným průsekem jejich
+budiž čára DZ; pravím, že čára DB je
+přímka.
+
+Nuže, není-li, spojme 2 a B vro-
+vině 4B přímkou DEB a v rovině BC
+přímkou FB. Budou míti zajisté obě
+přímky DEB a DFB společné konce a
+4 budou patrně objímati plochu ; což právě
+
+nesmyslné. Tedy DEB, DFB nejsou
+
+Č přímky. Podobně zajisté dokážeme, že
+
+ani žádná jiná z D do B vedená čára
+nebude přímka kromě ZB, společného to průseku rovin AZ, BC.
+
+Když se tedy dvě roviny navzájem protínají, společný průsek
+jejich je přímka; což právě bylo dokázati.
+
+IV.
+Když se postaví přímka na přímky dvě navzájem
+se protínající ve společném průseku kolmo, i na je-
+
+jich?) rovině bude kolmo.
+
+Nuže budiž z E vztýčena nějaká přímka ZZ na dvou přímkách
+AB, CD navzájem v bodě £' se protínajících kolmo; pravím, že EF
+: jest kolmo i na rovině přímek AB, CD.
+
+Nuže odřízněmež úsečky navzájem
+stejné AF, Eb, CE, ED a veďme bodem £
+jakkoli přímku GEH a spojnice AD, CB a
+ještě z nahodilého bodu 8) veďme spoj-
+nice FA, FG, FD, FC, FH, FB. A ježto dvě
+strany AE, ED jsou stejné s CZ, EB a
+svírají stejné úhly (vrcholové), tedy základna
+AD=CB a bude A AED= CEB; a tak
+iXA DAFE—= EBC. Také však X AEG == BEH.
+Oba zajisté trojúhelníky AGE, BEH maji po
+dvou úhlech střídavě stejných a po jedné .
+straně stejné při stejných úhlech, t. AEF=
+EB; pročež i ostatní strany budou míti s ostatními stranami stejné.
+Tedy GE= EH, AG= BH. A ježto AE — EB, společnou pak kolmiče
+FE, tedy základna FA =— FB. Z téže příčiny ovšem i FC = FD. A ježto
+AD= (CB a též FA= FB, jest zajisté po dvou stranách, F4, AD a
+FB, BC, střídavě stejných ; také dokázáno, že základna FD= FC;
+pročež i A FA4D — FBC. A ježto dále bylo dokázáno, že 4G= BH,
+avšak zajisté i F4= FB; obě tedy FA, AG jsou s FB, BH střídavě
+
+2) Eukl. vě či uůzěv čmnéče, na rovině jimi proložené.
+") Ovšem na kolmici EF, třebas i prodloužené
+
+=== PAGE 124R ===
+st
+
+stejné. Také dokázáno, že A FAGR = FBH; tedy základna FGra FH,
+A ježto dále bylo dokázáno, že GE= EH, společnou pak ZPF, obě
+zajisté GE, EF jsou střídavě stejné s HE, EF; i základna FG = FH;
+pročež A GEF=— HEF. Tedy A GEF= HEF= R. Proto FI? na HH,
+nahodile bodem E vedené, jest kolmo. Podobně zajisté dokážeme, že
+FE i se všemi přímkami s ní se stýkajícími a jsoucími v položené
+rovině bude činiti úhly pravé. Přímka pak jest na rovině kolmo, když
+se všemi přímkami s ní se stýkajícími a jsoucími v téže rovině činí
+úhly pravé; tedy FE stojí na položené rovině kolmo. Položená pak
+rovina je ta, jež proložena přímkami AB, CD. Tedy FE jest na ro-
+vině přímek AB, CD kolmo.
+
+Když se tedy postaví přímka na přímky dvě navzájem se protí-
+nající ve společném průseku kolmo, i na jejich rovině bude kolmo;
+což právě bylo dokázati.
+
+V.
+
+Když se přímka na třech přímkách navzájem se
+stýkajících ve společném průseku postaví kolmo, ty
+tři přímky jsou vjediné rovině.
+
+Nuže postavme nějakou přímku AB na třech přímkách BC, BD,
+BE ve styčném bodě B kolmo; pravím, že BC, BD, BE jsou v je-
+diné rovině.
+
+Nuže nebuďte, nýbrž, možno-li, buďte BD, BEv rovině položené,
+BC však ve zvýšené, a proložme přímkami AB, BC rovinu; bude za-
+jisté společným průsekem v položené ro-
+vině přímka (XI. i11.). Budiž jí BF. Pročež
+jsou v jediné rovině, proložené přímkami
+AB, BO, tři přímky AB, BC, BF. A ježto
+AB jest na BD i BE kolmo, tedy jest AB
+kolmo také na rovině přímek BD, BE. Ro-
+vina pak přímek BD, BE jest položená;
+pročež AB jest kolmo na rovině položené.
+A tak i se všemi přímkami s ní se stýka-
+jícími a jsoucími v té položené rovině či-
+niti bude AZ pravé úhly. Stýká pak se s ní
+BF, jsouc v rovině položené; tedy ABF=
+R. Dáno však, že též 4BC—= R; pročež
+A ABF— ABC. A jsou v jediné rovině*); což právě jest nemožné.
+Tedy přímka BC není v rovině zvýšené; pročež tři přímky BC, BD,
+BE jsou v jediné rovině.
+
+Když se tedy přímka — —%).
+
+VI.
+
+Když jsou dvě přímky na téže rovině kolmo, ty
+přímky budou rovnoběžné.
+
+4) Totiž ABFC.
+*) Slova ze záhlaví tuto se opakují s dodavkem, »což právě bylo dokázati«.
+
+16
+
+=== PAGE 125L ===
+Nuže buďte dvě přímky AB, CD na položené rovině kolmo;
+pravím, že A4B || CD. .
+Nuže sbíhejte se s položenou rovinou v bodech B, D, i veďme
+spojnici BD a zřiďme na položené rovině DE | BD a budiž DE=
+AB a veďdme spojnice BE, AE, AD.
+
+c A A ježto AB jest na položené rovině
+kolmo, také se všemi přímkami s ní se stý-
+kajícími a jsoucími v položené rovině bude
+činiti úhly pravé. Stýkají pak se s AB
+i BD i BF, jsouce v položené rovině; pročež
+AXABD—= ABE= R. Z téže příčiny ovšem
+
+B i AXCDB=CDE=R. A ježto 4B— DE a
+
+p společnou B/), obě zajisté strany AB, BD
+
+jsou střídavě stejné s ED, DB, a svírají
+
+úhly pravé; tedy základna 4D — BE. A ježto
+
+F AB= DĚ, avšak též AD— BE, obě zajisté
+
+AB, BEZ jsou střídavě stejné s ED, DA; a
+
+základna jejich AE je společná; tedy A ABE— EDA. Avšak ABE —
+
+R, pročež i AX EDA= R; tedy jest ED | DA. Je však kolmo též na
+
+BD i DC; tedy ED stojí kolmo na třech přímkách BD, DA, DC
+
+v bodě styčném. Pročež tři přímky BD, DA, DC jsou v jediné rovině
+
+(XI. v.). Ve které však jsou DB, D4, v té také AB, neboť každý troj-
+
+úhelník jest v jediné rovině; jsou tedy přímky AB, BD, DC v jediné
+rovině. A X ABD, BDO jsou pravé; pročež AB|| CD U. xxvirr.).
+
+Když jsou tedy dvě přímky — —
+
+VIL
+
+Když jsou dvě přímky rovnoběžné a vytkne se na
+obou po nahodilém bodě, spojnice těch bodů je v téže
+rovinějako ty rovnoběžky.
+
+Dvěma přímkami rovnoběžnými buďtež AB, CD, a vytkněme na
+
+obou nahodilé body E, /; pravím, že
+A E ZB spojnice bodův ZE, F je v téže rovině
+jako ty rovnoběžky.
+
+Nuže nebuď, nýbrž, možno-li, budiž
+ve zvýšené jako EGF, a veďme přímkou
+EGF rovinu; průsekem zajisté činiti bude
+v rovině položené přímku (XI. 111.). Buď
+jí EF; atak dvě přímky EGF, EF budou
+c F D objímati plochu ; což právě jest nemožné.
+
+Tedy spojnice bodův Z, F není v rovině
+zvýšené; pročež přímka body E, F spojující jest v rovině rovnoběžek
+AB, CD.
+
+Když jsou tedy dvě přímky rovnoběžné — —
+
+VIII.
+
+Když jsou dvě přímky rovnoběžné a jedna z nich
+jest na nějaké rovině kolmo, i zbývající bude na téže
+rovině kolnro.
+
+6M
+
+=== PAGE 125R ===
+240
+
+Dvěma přímkami rovnoběžnými buďtež 4B, CD, jedna pak z nich
+AB, buď na položené rovině kolmo; pravím, že také zbývající 0D
+bude na téže rovině kolmo.
+
+Nuže stýkejte se 4B, CD s rovinou položenou v bodech B, D,
+a veďme spojnici BD; tedy AB, CD, BD jsou v jediné rovině (XI. v11.).
+Veďme k BD v položené rovině kolmici DF a buď Di? — AB a veďme
+spojnice BZ, AE, AD. A ježto AB jest na ro-
+vině položené kolmo, tož i na všech přímkách A 0
+s ní se stýkajících a jsoucích v položené ro-
+vině jest 4B kolmo; pročež X ABD — ABE =
+R. A ježto přímka BD prochází rovnoběž-
+kami AB, CD, tedy Z ABD 4+ CDB=2 R.
+ABD však jest úhel pravý; pročež i ACDB
+jest pravý; tedy CD | BD. A ježio AB = DZ,
+společnou pak BD, obě zájisté 4B, BD jsou D
+s ED, DB střídavě stejné a AX ABD = EDB,
+neboť jsou oba pravé; tedy základna AD =
+BE. A ježto AB = DE a BE= AD, obě za-
+jisté AB, BE jsou střídavě stejné s ED, AD fol
+a základnou jejich společnou AE; pročež
+A ABE= EDÁ. ABE však jest pravý, pravý tedy též EDA; tedy
+BED | AD. Avšak jest kolmo též na DB; pročež ED jest kolmo i na-
+rovině přímek BD, DA. Také tedy se všemi přímkami s ní se stýka-
+jícími a jsoucími v rovině BDA bude činiti ED úhly pravé. Avšak
+v rovině BDA jest DC, jelikož právě v rovině BDA jsou AB, BD, a
+ve které AB, BD, v té jest i DC. Tedy ED | DC; a tak i CD | DE.
+Avšak i CD | BD. Pročež CD stojí na dvou přímkách DE, DB, na-
+vzájem se protínajících, v průseku D kolmo; a tak CD jest kolmo
+též na rovině DF, DB. Rovina pak přímek DE, DB jest položená;
+pročež CD jest na rovině položené kolmo.
+
+Když jsou tedy dvě přímky rovnoběžné — —
+
+1X.
+
+Přímky s touž přímkou rovnoběžné ikdyž s ní ne-
+jsou vtéže rovině, také navzájem jsou rovnoběžné.
+
+Nuže buďtež 4B, CD rovnoběžné s EF, nejsouce s ní v téže ro-
+vině; pravím, že AB || CD.
+
+Nuže vytkněme na ZF nahodilý A
+bod G a v něm na rovině přímek EP, H
+AB veďme k E£F kolmici GH, v ro-
+vině pak přímek FE, CD veďme opět p E
+
+k EF kolmici GK. A ježto EF jest na
+GH i GK kolmo, tedy ZF jest kolmo
+
+též na rovině přímek GH, GK (XI. 1v.). F
+A EF || 4B; pročež také AB jest kolmo
+
+na rovině HGK (XI. vim). Z téže *
+příčiny ovšem i CD jest kolmo na ro-
+
+vině ZGK; tedy AB i CD jsou na D
+
+(43
+
+16*
+
+=== PAGE 126L ===
+244
+
+rovině HGK kolmo. Když pak jsou dvě přímky na téže rovině kolmo,
+ty přímky jsou rovnoběžné (XI. v1.); pročež AB || CD; což právě bylo
+dokázati.
+
+X.
+
+Když dvě přímky navzájem se stýkající jsou
+rovnoběžné se dvěma přímkami navzájem se stýkají-
+cími a nejsou s nimi v téže rovině, budou svíratíi
+stejné úhly.
+
+Nuže buďte dvě přímky navzájem se stýkající AB, BC rovno-
+běžné se dvěma přímkami navzájem se stýkajícími DH, EF a nebuďte
+s nimi v téže rovině ; pravím, že X ABC =
+DEF.
+
+Nuže vezměme BA, BC a ED, EF
+střídavě za stejné a veďme spojnice AD),
+CF, BH, AC, DF. A ježto B4 = ED a jsou
+rovnoběžné, též AD je s BE stejná a rovno-
+běžná (I. xxx1m.). Z téže příčiny ovšem
+i CF je s BE stejná a rovnoběžná; tedy
+AD, CF jsou s BE stejné i rovnoběžné.
+Přímky pak s touž přímkou rovnoběžné,
+byť i nebyly s ní v téže rovině, jsou i na-
+vzájem rovnoběžné (XI. 1x.); pročež AZ je
+s CF rovnoběžná a stejná. A stýkají se
+s nimi AC, DF; tedy též AC je s DF stejná
+i rovnoběžná. A ježto obě strany AB, BC jsou s DE, EF střídavě
+stejné i základna 4C = DF, proto A ABC = DEF.
+
+Když tedy dvě přímky navzájem se stýkající — —
+
+XI.
+
+Z daného bodu zvýšeného spusť na danou rovinu
+kolmici.
+
+Daným bodem zvýšeným budiž A, danou pak rovinou položená;
+má se tedy z bodu A na položenou rovinu spustiti kolmice.
+
+Nuže veďme v položené rovině ně-
+jakou nahodilou přímku BC a z bodu
+A zřiďme na BC kolmici AD (I. xm1).
+Jestli tedy 42 kolmo i na položené ro-
+vině, byl by úkol vykonán. Pakli ne,
+veďme z bodu JD na položené rovině
+k BC kolmici DE a veďme z A k DE
+kolmici AF a bodem F veďme GH rovno-
+běžně s BC
+
+A ježto BC jest na DA i DE kolmo,
+"tedy BC jest i na rovině EDA kolmo.-
+A s ní rovnoběžná jest GH; když pak
+jsou dvě přímky rovnoběžné a jedna
+
+l:
+A
+
+=== PAGE 126R ===
+0)
+
+z nich jest na nějaké rovině kolmo, i zbývající na téže rovině bude
+kolmo (XI. vit.); pročež i GH jest kolmo na rovině přímek ED, D4,
+I na všech tedy přímkách s ní se stýkajících a jsoucích v rovlně
+přímek ED, DA jest GH kolmo. Stýká však se s ní A/, jsouo v ro-
+vině přímek ED, DA; pročež GH jest na FA kolmo; a tak i FA
+HG. Také však AF | DE; tedy AF jest kolmo na ©GH i DE. Kdy.
+pak se postaví přímka na dvě přímky navzájem se stýkající ve styčném
+bodě kolmo, také na jejich rovině bude kolmo. Tedy HA jest kolmo
+na rovině přímek E£ZD, GH. Rovina pak přímek ED, GH jest rovina
+položená; pročež AF jest na položené rovině kolmo.
+
+Z daného tedy bodu zvýšeného 4 spuštěna jest na položenou
+rovinu kolmice AF; což právě bylo vykonati.
+
+XII.
+
+Vztyč na dané rovině z daného na ní bodu kol-
+mici.
+
+Danou rovinou budiž rovina položená a bodem na ní buď 4;
+má se tedy z bodu A na položené rovině
+vztýčiti kolmice. 2 B
+
+* Mysleme si nějaký zvýšený bod B9)
+
+a z B spustme na položenou rovinu kol-
+mici BC (XI. x1.) a z bodu A veďme AD
+rovnoběžně s BC.
+
+Ježto tedy dvě přímky AD, CB jsou
+rovnoběžné a jedna z nich BC jest na po-
+ložené rovině kolmo, proto i zbývající AD
+jest na položené rovině kolmo (XI. vm).
+
+Tedy jest na dané rovině z bodu na
+ní 4 vztýčena kolmice 4D; což právě bylo vykonati.
+
+XI.
+
+V témž bodě na téže rovině nepostavíš dvou pří-
+mek kolmo na téže straně.
+
+Nuže, možno-li, buďte v témž bodě Bc
+A na položené rovině postaveny na téže
+straně přímky dvě AB, AC a proložme
+přímkami AB, AC rovinu; průsekem za-
+jisté bodem A v položené rovině činiti
+bude přímku. Buď jí DAE; tedy AB, AC,
+DAZ jsou v jediné rovině. A ježto CA
+jest na položené rovině kolmo, tedy též A
+se všemi přímkami s ní se stýkajícími
+a jsoucími v položené rovině bude činiti
+pravé úhly. Stýká pak se s ní DAE,
+jsouc v položené rovině; proto XCA4FE=R. Z téže příčiny ovšem
+
+boj
+
+6) Bod B jsem položil nahoru, C dolů (u Heiberga opačně) ; neboť B bod zvýšený,
+
+=== PAGE 127L ===
+246
+
+i AX BAB= R; pročež AXCAE=— BAE. A jsou v téže rovině; což
+právě jest nemožné.
+Tedy v témž bodě na téže rovině — —
+
+XIV.
+
+Na kterých rovinách táž přímka jest kolmo, ty ro-
+víny budou rovnoběžné.
+
+Nuže buď nějaká přímka AB kolmo na rovinách CD i ZF;
+
+pravím, že jsou ty roviny rovno-
+G běžné.
+
+Neboť, nejsou-li, prodlužo-
+vány jsouce setkají se. Stýkejte
+se; budou zajisté společným prů-
+sekem činiti přímku. Budiž to
+GH; a vytkněme na GH naho-
+dilý bod K« a veďme spojnice
+AK, BK. A ježto AB jest kolmo
+na rovině EF, tedy také na přímce
+BK. která jest v prodloužené ro-
+oj H vině EF, jest 4B kolmo; pročež
+
+A 4ABK= R Ztéže příčiny ovšem
+i AX BAK= R. Tedy v A 4BX součet dvou úhlů ABK-- BAK jest
+roven dvěma pravým; což právě jest nemožné. Pročež roviny CD, EP
+prodlužovány jsouce se nesetkají ; jsou tedy roviny CD, EF rovnoběžné.
+
+Na kterých tedy rovinách — —
+
+XV.
+
+Když jsou dvě přímky navzájem se stýkající se
+dvěma přímkami navzájem se stýkajícími rovno-
+běžné, nejsouce s nimi v téže rovině, roviny jejich
+jsou rovnoběžné.?7) .
+
+Nuže buďie dvě přímky navzájem se stý-
+kající AB, BC rovnoběžné se dvěma přímkami
+navzájem se stýkajícími DZ, EF, nejsouce s nimi
+v téže rovině; pravím, že roviny přímek AB, BC
+a DE, EF prodlužovány. jsouce navzájem se ne-
+setkají. 9)
+
+Nuže veďme z bodu B na rovinu přímek
+DE, EF kolmici BG a ta dopadej na rovinu
+v bodě G a z G veďme GH|| ED a GK| ZPF.
+A ježto BG jest kolmo na rovině přímek DE,
+EF, tedy také se všemi přímkami s ní se stý-
+kajícími a jsoucími v rovině přímek DE, EF
+bude činiti úhly pravé. Stýkají se pak s ní GH
+i GK, jsouce v rovině přímek DE, EF; pročež Z BAH=BGK= R.
+
+7) Totiž roviny obou dvojic, Měný
+8) Nesmí ovšem úhel přímkami sevřený býti 2X ani 4 R.
+
+=== PAGE 127R ===
+ldd
+
+A ježto ABR||GH (X1. 1x), tedy AX (GBA -p BGH = 2 R. Avšak
+A BGH = R, tedy též A (žBA= Ii; pročež GB L. BA. Z téže příčin,
+
+ovšem GB LBC. Ježto tedy přímka GB na dvou přímkách 54, B
+
+vzájemně se stýkajících stojí kolmo, proto GB jest i na rovině přímek
+BA, BC kolmo.?) Na kterých však rovinách táž přímka jest kolmo
+ty roviny jsou rovnoběžné (XI. xrv.); pročež rovina přímek AA, BC
+je s rovinou přímek DZ, EF rovnoběžná.
+
+Když jsou tedy dvě přímky navzájem — —
+
+' XVI.
+
+Když dvě roviny rovnoběžné protíná nějaká ro-
+vina, společné jejich průseky jsou rovnoběžné.
+
+Nuže protínei dvě rovnoběžné roviny AB, CD rovina ZRAH a
+společnými jejich průseky buďtež EF, GH; pravím, že EF || GH.
+
+Nuže, není-li tomu tak, EF, GH jsouce prodlužovány setkají se
+buď na straně F, H buď na straně £, G. Prodlouženy buďte na straně
+F, H a stýkejte se nejprve v K.
+A ježto EWFK jest v rovině AB,
+proto i všechny body na EFK
+jsou v rovině AB. A jedním
+z bodů na přímce E/'K jest K;
+tedy K jest v rovině AB. Z téže
+příčiny ovšem jest Ki v rovině
+CD; pročež roviny 4B, CD jsouce
+prodlužovány setkají se. Nestý-
+kají se však, jelikož dáno jest,
+že jsou rovnoběžné; tedy přímky
+EF, GH jsouce prodlužovány na
+straně F, HA se nesetkají. Po-
+dobně ovšem dokážeme, žepřímky
+EF, GH jsouce prodlužovány nesetkají se ani na straně E, G. Přímky
+pak na žádné straně se nestýkající jsou rovnoběžné ; pročež EF || HO.
+
+Když tedy dvě rovnoběžné roviny — —
+
+XVII.
+
+Když jsou dvě přímky pro-
+tínányrovnoběžnýmirovinami,
+budou protínány v týchž po-
+měrech
+
+Nuže buďte přímky AB, CD protí-
+nány rovnoběžnými rovinami GH, KL,
+MN v bodech A, E, B), C, F, D; pravím,
+že AE:EB = CF: FD
+
+Nuže veďme spojnice AC, BD, AD
+a protínej AD rovinu KL v bodě 0 a
+veďme spojnice EO, OF. A ježto dvě ro-
+
+9) Následuje několik řádků zbytečných, ne-
+pochybně cizích.
+
+=== PAGE 128L ===
+248
+
+viny rovnoběžné KL, MN protíná rovina EBDO, společné jejich prů-
+seky EO, BD jsou rovnoběžné (X. xvr.). Z téže příčiny ovšem, ježto
+dvě roviny rovnoběžné GH, KL protíná rovina 40FC, společné jejich
+průseky AC, OF jsou rovnoběžné. A ježto v A ABD jest EO || BD),
+tedy AF: EB= A0:0D (VI. m1). Ježto dále v A 4DC jest OF || 4C,
+A40:0D=CF:FD. Bylo však dokázáno, že též 40:0D— AE:EB;
+pročež také AE: EB= CF: FD.
+Když jsou tedy dvě přímky protínány — —
+
+XVIII.
+
+Když je přímka na nějaké rovině kolmo, také
+všecky roviny jí proložené budou na téže rovině
+kolmo.
+
+Nuže buď nějaká přímka AB na položené rovině kolmo; pravím,
+že také všecky roviny přímkou AB proložené jsou na položené ro-
+vině kolmo.
+
+Nuže proložme přímkou AB rovinu DF a společným průsekem
+roviny DE a roviny položené budiž CZ, a vytkněme na CE nahodilý
+bod F a z F vztyčme na CE v rovině DE
+kolmici FG. A ježto AB jest na položené
+rovině kolmo, proto i na všech přímkách
+s ní se stýkajících a jsoucích v položené
+rovině jest 48 kolmo (vým. 3.), a tak i na
+CE jest kolmo; tedy AX A4BF= R. Avšak
+i JYGFB= R; pročež A4B||FG. AB však
+jest kolmo na rovině položené; tedy též
+Fc jest kolmo na rovině položené (XI. v111.).
+I jest rovina na'rovině kolmo, když přímky
+v jedné rovině vedené kolmo na společný
+průsek rovin jsou na rovině druhé kolmo (vým. 4.). A dokázáno bylo,
+že FG v jedné z rovin, t. v DE, na společném průseku jejich CE
+vztýčena byvši kolmo, jest kolmo na rovině položené; pročež rovina
+DE jest na položené kolmo. Podobně zajisté se dokáže, že také všecky
+roviny přímkou AB proložené jsou na rovině položené kolmo.
+
+Když je tedy přímka na nějaké rovině — —
+
+XIX.
+
+Když jsou dvě roviny na-
+vzájem se protínající na ně-
+jaké rovině kolmo, také spo-
+lečný jejich průsek na téže ro-
+vině bude kolmo.
+
+Nuže buďte dvě roviny AB, BC
+kolmo na rovině položené, společným
+pak jejich průsekem BD; pravím, že BD
+
+jest kolmo na rovině položené.
+Nuže nebuď tak a z bodu DD vztyčme
+v rovině AB na přímce AD kolmici DE,
+
+A [a v rovině pak BC na CD kolmici DP.
+
+%
+
+=== PAGE 128R ===
+s“
+
+A ježto rovina AB jest na položené kolmo a na společném průseku
+jejich 4D vztýčena v rovině AB kolmice DZ, tedy DE jest kolmo na
+rovině položené (vým. 4.). Podobně ovšem dokážeme, že i DPF Jest na
+položené rovině kolmo. Pročež jsou z téhož bodu ZD na rovině polo-
+žené dvě přímky vztýčeny kolmo na téže straně; což právě jest ne-
+možné (XI. xm1.). Proto na položené rovině z bodu JD nevztýčíš kol-
+mice kromě DB, společného to průseku rovin AB, BC.
+Když jsou tedy dvě roviny navzájem se protínající — —
+
+XX.
+
+Když úhel tělesový svírají tři úhly rovinné, dva
+kterékoli, jakkoli střídány jsouce, jsou větší než zbý-
+vající.
+
+Nuže svírejtež úhel tělesový A tři úhly rovinné BAC, CAD, DAB;
+pravím, že z úhlův BAC, CAD, DAB dva kterékoli, jakkoli střídány
+jsouce, jsou větší než zbývající.
+
+Jsou-li ovšem úhly BAC, CAD, DAB navzájem stejné, patrno,
+že dva kterékoli jsou větší než zbývající. Pakli ne, větší buď B4C"),
+a zřiďme na přímce AZ z bodu na ní A
+v rovině 54C BAE stejný s DAB a
+budiž 4E— AD, a bodem E prodloužena D
+jsouc BEC protínej přímky AB, AC
+v bodech B, (C, a veďme spojnice DB,
+DC. A ježto D4=— AZ, společnou pak
+AB, dvě střídavě dvěma rovné, i Z DAB =
+BAE; tedy základna DB=— BE. A ježto
+(8D DC)>> BC, z nichžto, jak doká-
+záno, DB— BE, proto zbývající DC>> KC.
+A ježto DA= AF a společnou AC a zá-
+kladna DC>> EC, tedy A DAC>> FAC (I. xxv.)) Bylo pak dokázáno,
+že též A DAB= BAE; pročež (JZDAB+ DAC)> BAC). Podobně
+zajisté dokážeme, že též ostatní po dvou brány jsouce jsou větší než
+zbývající.
+
+Když tedy úhel tělesový — —
+
+B rl
+
+XXI.
+
+Každý tělesovýúhelsvírají c
+úhly rovinné menší než čtyři
+
+pravé. ň
+Tělesový úhel A svírejtež úhly ro- p
+
+vinné BAC, CAD, DAB; pravím, že
+součet A BAC +4- CAD ++ DAB jest menší
+než čtyři pravé.
+Nuže vytkněme na přímkách AB,
+AC, AD nahodilé body B, C, Davedme B
+19) Totiž větší než BAD.
+11) K nerovnosti < DAC>> ZAC příičtěme na obou stranách 4 ZAB(— DAB),
+bude (DAB + DAC) > (£AB +4 BAC) neboli (DAB+ DAC) > BAC.
+
+=== PAGE 129L ===
+to
+or
+o
+
+spojnice BC, CD, DB. A ježto tělesový úhel B objímají tři úhly ro-
+vinné CBA, ABD, CBD, dva kterékoli jsou větší než zbývající (XI. xx.);
+pročež (AXCBA-+ ABD)>> CBD. Z téže příčiny ovšem i (I BCA+
+ACD)> BCD a (CDA ADB)> CDB; tedy šest úhlů (CBA+
+ABD+ BCA+ ACD + CDA + ADB) >(0BD+ BOD + CDB). Avšak
+ACBD + BCD+4+- BDC=—=2 A (I. xxxmn.); pročež oněch šest (CBA +
+ABD+ BCA4+ ACD 4+CDA-+ ADB)>> 2 l. A ježto v každém z troj-
+úhelníkův ABC, ACD, ADB tři úhly (vnitřní) rovnají se dvěma pravým,
+tedy v těch třech trojúhelnících devět úhlů CBA+ ACB + BAC+
+ACD+ CDA4+ CAD ADB 4+ DBA BAD = 6R, z nichžto šest
+(ABC+4 BCA- ACD 4+ CDA4+ ADB- DBA)>> 2 R; pročež tři zbý-
+vající BAC + CAD ++ DAB, jež svírají úhel tělesový, jsou menší než
+čtyři pravé.
+Každý tedy tělesový úhel svírají — —
+
+XXII.
+
+Když jsou tři úhly rovinné, z nichžto dva jakkoli
+střídány jsouce jsou větší než zbývající, a svírají je
+ramena stejná, ze spojnic těch stejných ramen jest
+možno sestaviti trojúhelník.
+
+"Třemi úhly rovinnými buďtež ABC, DEF, GHX, z nichžto dva,
+jakkoli střídány jsouce, jsou větší než zbývající, totiž. (AX ABC+
+
+DEF)> GHKE, (A DEF +- GHK) > ABC
+
+B atéž (AGHK-+ ABC) >> DEF, a ramena
+AB, BČ, DE, EF, GH, HK budte stejná,
+
+H i veďme spojnice AC, DF, GK; pravím,
+
+že možno je z přímek stejných s AC, DF,
+
+GK sestaviti trojúhelník, t. j. že dvě kte-
+
+rékoli z přímek A0, DF, GX jsou delší
+
+pal E 0 než zbývající.
+Jsou-li ovšem A ABC, DEF, GHK
+G K stejné, patrno, že též AC, DF, GK jsou
+
+stejné a že ze stejných AC, DF, GK
+
+možno jest sestaviti trojúhelník. Pak-li
+
+PF ne, buďtež nestejné, a zřiďme na přímce
+HK při bodě na ní H A KHL stejný
+
+s ABC, a budiž HL rovna některému z ramen AB, BC, DZ, EF,
+GH, HK a veďme spojnice KL, LG'%. A ježto dvě strany AB, BC
+jsou, s KH, HL stejné a AX B— KHL, tedy
+
+H záklafina 4C— KL. A ježto (AX ABC- G HK)
+
+L > DEP a AABC= Klil, tedy ZGHL>
+
+DEF. A ježto dvě strany G//, HT; se dvěma
+
+DE, EF jsou stejné a A GHL > DEF, proto
+
+základna GL >> DF. Avšak (GK KL) > GL;
+
+tedy GK-p KL jest mnohem větší než DF.
+
+G K KL však je stejná s AC; pročež AC+4+- GK
+jest větší než zbývající DF. Podobně ovšem
+
+12) Vyobr. druhé, u Heiberga nesprávné, tuto jest opraveno.
+
+=== PAGE 129R ===
+01
+
+dokážeme, že také (4C-4+ DF)>> GK a rovněž (DF-PGK)> AC. Tedy
+jest možno z přímek stejných s A0, Dr, Gk sestaviti trojúhelník;
+což právě bylo dokázati.
+
+XXI.
+
+Ze tří rovinných úhlů, z nichžto dva jakkoli stří-
+dány jsouce jsou větší než zbývající, sestav úhel tě-
+lesový; nutno jest ovšem, aby ty tři byly čtyř pravých
+menší.
+
+Danými třemi úhly rovinnými buďtež ABC, DBF, GHK, z nichžto
+dva jakkoli střídány jsouce jsou větší než zbývající a mimo to ty tři
+čtyř pravých menší; má se tedy 'z úhlů
+stejných s 4BC, DEF, GHK sestaviti B
+úhel tělesový.
+
+Odřízněme ramena stejná AB,
+
+BC, DE, EF, GH, HK a veďme spoj- £
+
+nice AC, DF, GK; tedy jest možno
+z přímek stejných s AC, DF, GK se-
+staviti trojúhelník (XI. xxm). Se-
+stavmež LMN, tak, aby byla AC= H r
+LM, DF= MN a též GK=NL, a
+
+opišme kolem A LMN kruh LMN a
+
+vytkněme střed jeho a budiž to O a
+
+veďme spojnice LO, MO, NO; pravím. G K
+
+že AB>> LO. Neboť, není-li, jest AB
+
+buď stejná s LO nebo jest menší. Budiž nejprve stejná, A ježtod B =
+LO, avšak AB— BC a OL— OM; dvě tedy AB, BC jsou se dvěma
+LO, OM stejné i základna AC položena za stejnou 'S LM; pročež
+AA4BC= LOM. Z téže příčiny ovšem i A DEF= MON a rovněž
+AGHK= NOD; tedy tři úhly ABC, DEF,
+GHK jsou jednotlivě stejné s LOM, MON,
+NOL. Avšak tři A LOM 4+ MON + NOL= 4 R.
+pročež i tři A ABC + DEF + GHK= 4 Ř.
+Podmínkou však, že jsou také menší než čtyři
+pravé; což právě nesrovnalé. Tedy není AB =
+LO. Pravím již, že AB není ani menší než
+LO. Nuže, možno-li; budiž, a vezměmež OP
+za stejnou s AB a 0 za stejnou s BC a
+veďme spojnici PO. A ježto AB = BC, také
+OP—= 00, a tak i zbývající LP— OM. Pročež
+LM|| PO a A DMO s POO stejnoúhlý (I. xxIX.);
+tedy OL:ILM—= OP: PO; střídavě LO: OP=
+LM: P. Avšak LO > OP, pročež i ZM > PO.
+Avšak LM vzata za stejnou s 40, tedy AC >> PO.
+Ježto tedy dvě AB, BC se dvěma PO, Od jsou stejné a základna
+AC> PO), proto AXABC> PO. Podobně ovšem dokážeme, že
+i ADEF>MON a X GHK> NOL. Tedy tři (X ABC + DEF 4-
+GHK)>(ZLOM+ NON- NOL). Avšak podmínkou jest, že (ABC
+
+=== PAGE 130L ===
+252
+
+<- DEF+4+ GIIK) < 4 R; pročež součet ALOM+ MON+NOL jes
+o mnoho menší nežli 4.£. Avšak též stejný; což právě nesmyslné!
+Tedy není 4B< LO. Bylo pak dokázáno, že ani stejná; pročež
+AB> LO.
+
+Vztyčme tedy v bodě O v rovině kruhové ZMN kolmici OB, a
+budiž 4B*— LO?*= OR* a veďme spojnice RL, RM, RN. A ježto RO
+jest kolmo na rovině kruhové ZMN, tedy též na každé z přímek ZO,
+MO, NO jest RO kolmo. A ježto L0— OM, společnou pak jest kol-
+mice Of, proto základna RL=— RM. Z téže příčiny ovšem také PVN=
+RL—= RM; tedy tři RL, RM, RN jsou navzájem stejné. A ježto 4B*—
+L0*—= OR*, tedy AB*= LO*4 OR? Součet pak LO?+ OR*—= LRY,
+neboť AZ0R= R; pročež AB*—= LZR?; tedy AB= RL. Avšak 4B=
+BC= DE== EF=GH= HK a RL= RM= RN; a tak AB, BC, DE,
+EF, GH, HK, RL, RM, RN jsou stejné. A ježto dvě ZR, RM jsou
+stejné se dvěma AB, BC a podmínkou jest, že základna ZM— AC,
+tedy XLRM= ABC. Z téže příčiny ovšem i AXMRN= DEF a
+LRN= GHX.
+
+: Ze tří tedy úhlů rovinných LZRM, MRN, NRL, jež jsou stejné
+se třemi danými X ABC, DEF, GHK, sestaven jest úhel tělesový X,
+jejž svírají úhly LM, MRN, NRL; což právě bylo vykonati.
+
+Výtěžek.
+
+Jakým však způsobem AB*—-L0?% možno vzíti za stejné s OK,
+dokážeme takto: Mějme přímky AB, LO a
+budiž AB větší a zřiďme na ní polokruh
+ABC a v polokruh ABC zapustmež AC
+stejnou s ZO, jež není větší '3%) než průměr
+AB, a veďme spojnici CB. Ježto tedy JZ ACB
+je v polokruží ACB, tedy ZACB=R
+A B (MI. xxxr.). Pročež AB?*— AC? 4 CB?. A tak
+
+AB- AC? = CB. Avšak 4C= LO; tedy
+AB- LO0*=—= CB? Vezmeme-li tedy OR za stejnou s BC, bude 4B*—
+LO0?*—= OR?; což se mělo vykonati.
+
+XXIV.
+
+Když těleso omezují roviny rovnoběžné, (protější
+roviny jeho jsou stejné rovnoběžníky").
+
+Nuže omezujtež těleso CDHG roviny rovnoběžné AC a GF,
+rovnoběžníky.
+
+Neboť ježto dvě roviny rovnoběžné BG, CE protíná rovina AC,
+společné průseky jejich jsou rovnoběžné; tedy AB|| DC. Dále, ježto
+
+19) Ba dokonce menší býti musí,
+
+1) Výrok jen za některých podmínek pravdivý. Tak na př. o osmistěnu, kdež
+také dvě a dvě protější roviny jsou rovnoběžné, výrok ten platnosti nemá. Eukl. patrně
+míní plochami meznými šest čtyřúhelníků.
+
+=== PAGE 130R ===
+238
+
+dvě roviny rovnoběžné BF, AH pro-
+tíná rovina AC, společné průseky je-
+jich jsou rovnoběžné) tedy BC || AD.
+Bylo pak dokázáno, že též AB || DC;
+tedy AC jest rovnoběžník. Podobně
+zajisté dokážeme, že také DF, FG,
+GB, BF, AF jsou rovnoběžníky !%).
+
+Veďme spojnice AH, DF. A ježto
+AB || DC, BH || CF, dvě tedy přímky
+AB, BH navzájem se stýkající jsou
+rovnoběžné se dvěma přímkami DC,
+CF v netéže rovině; pročež budou
+svírati stejné úhly (XI. xv.); tedy AXABH=— DCF. A ježto AB, BH
+jsou se dvěma DC, CF střídavě stejné a Z ABH= DCF, tedy zá-
+kladna AH=—= DF a A ABH= DCF. 1 jest rovnoběžník BG=2 ABH
+a CE== 2 DCF; pročež rovnoběžník BG = CE. Podobně ovšem doká-
+žeme, že také AC= GF a BF= AE.
+
+Když tedy těleso omezují roviny rovnoběžné, — —
+
+XXV.
+
+Když rovnoběžnostěn'6) protne rovina rovno-
+běžná s rovinami protějšími, bude se míti základna
+k základně jako těleso k tělesu.
+
+Nuže protínej rovnoběžnostěn 4BCD rovina FG, rovnoběžná
+s protějšími rovinami RA, DH; pravím že AEFV:EHCF= ABFU:
+EGCD.
+
+Nuže prodlužme AH na obě strany, a buď s přímkou AE ně-
+kolik stejných AK, KL a s EH několik stejných HM, MN, a do-
+plňme rovnoběžníky LP, KV, HX,
+Ms a tělesa LO, KR. DM, MT. A ježto
+LK= KA = AE, také rovnoběžníky
+LP, KV, AF jsou si rovny, rovněž
+KO, KB, AG a též LY, KO, AR;
+neboť jsou protější (XI. xxIv.). Z téže
+příčiny ovšem také rovnoběžníky BEC,
+HX, MS jsou si rovny, rovněž HG, V ata zam 4
+HI, IN a též DH, MŽ, NT; tedy tři Z OK A BHNN
+roviny těles L©, KR, 4U jsou třem
+rovinám rovny. Avšak ty tři jsou rovny třem rovinám protějším;
+pročež ta tři tělesa L, KR, AU jsou si rovna (XI. xxrv.). Z téže
+příčiny ovšem i tři tělesa ED, DM, MT jsou si rovna. Tedy kolikrát
+větší jest ZF než základna AT, tolikrát větší je též těleso LU než
+AU. Z téže příčiny ovšem, kolikrát větší jest základna NF než FH,
+tolikrát větší je též těleso 'NU než HU. A jestli základna LF= NF,
+
+75) Kdyby však bylo boků na př. šest, také po dvou protějších rovnoběžných,
+byly by roviny SG CE třebas také rovnoběžné, avšak šestiúhelníky.
+
+16) Těleso omezené šesti rovnoběžníky, z nichž dva a dva protější rovnoběžné
+(viz vyobr. předešlé).
+
+=== PAGE 131L ===
+2514
+
+také těleso Z U = NU, a jestli základna Z >> NF, také těleso Z U > NU,
+a jestli menší, menší. Když jsou tedy čtyři veličiny, dvě základny
+AF, FHA a dvě tělesa 4U, UH, vzata jest základna LF a těleso LU
+za stejný násobek základny AF a tělesa AU i základna NPF a těleso
+NU za stejný násobek základny HF a tělesa HU; také dokázáno
+jest, jestli základna ZF větší než FN, že také těleso ZU jest větší
+než NU, pakli stejná; stejné, pakli menší, menší. Tedy základna AF
+má se k základně FH jako těleso 40 k tělesu JH; což právě bylo
+dokázati.
+
+XXVI.
+
+Na dané přímce a při bodě na ní sestav úhel těle-
+sový danému úhlu tělesovému rovný.
+
+Danou přímkou buď AB a daným na ní bodem A, daným pak
+úhlem tělesovým JD, jejž svírají úhly rovinné EDC, FDF, FDC;
+má se tedy na přímce AB při bodě na ní A sestaviti úhel tělesový
+rovný úhlu tělesovému 2.
+
+Nuže vytkněme DF nahodilý bod F a spusťme z F na rovinu
+přímek ED, DC kolmici FG, a dopadej na rovinu v G, a veďme spoj-
+nici DG i sestavme na přímce AB v bodě na ní A ABAZ stejný
+s EDC a ABAK stejný s EDG, a budiž 4K— DG, a vzžtyčme z bodu
+
+K na rovinu BAL kolmici KH, a budiž
+
+T KH== FG, i vedme spojnici HA; pravím,
+
+a A že tělesový X4, sevřený úhly BAZ,
+
+MA 7 BAH, HAL, roven jest úhlu tělesovému
+í : D, sevřenému úbly EDC, EDF, FDC.
+
+Nuže odřízněme stejná ramena AB,
+DE a vedme spojnice HB, KB, FE, GE.
+A ježto FCž jest na rovině položené kolmo,
+tedy také se všemi přímkami s ní se stý-
+kajícími a jsoucími v rovině položené či-
+niti bude úhly pravé; pročež A FGD =
+FGE== R. Z téže příčiny ovšem i A HKA
+= HKB = R. A ježto strany KA, AZ jsou
+střídavě stejné s GD, DE a svírají stejné úhly, tedy základna KB=
+GE. Avšak též KH=— GF, a svírají (t. KH s KB a FG s GE) stejné
+úhly; pročež HB=— FE. Dále ježto 4K, KH jsou střídavě stejné s DG,
+GF a svírají stejné úhly, tedy základna 4H=— FD. Jest pak také 48 =
+DE; pročež /74, AB jsou sřídavě stejné s DF, DE, i základna HB =
+FE; tedy AZ BAH== EDF. Z téže příčiny ovšem i ZHAL= FDC").
+Jest pak i X BAL = EDC).
+
+Na dané tedy přímce AB v bodě na ní A sestaven jest úhel tě-
+lesový A stejný s daným úhlem tělesovým DD; což právě bylo vy-
+konati.
+
+17) Následuje část zbytečná a beze vší pochybnosti cizí.
+18) Tedy sestav ený úhel tělesový jest sevřen stejnými úhly rovinnými jako daný.
+Že takové úhly tělesové jsou stejné, jest tu axiomatem.
+
+=== PAGE 131R ===
+255
+
+XXVII.
+
+Na dané přímce narýsuj rovnoběžnostěn danému
+rovnoběžnostěnu podobný a podobně položený.
+
+Danou přímkou budiž 4B, daným pak rovnoběžnostěnem CZ) ; má
+se tedy na dané přímce AB narýsovati rovnoběžnostěn danému rovno-
+běžnostěnu CD podobný a podobně
+položený.
+
+Nuže sestavme na přímce A8
+při bodě na ní A tělesový úhel
+stejný s C, sevřený úhly BAH,
+HAK. KAB, tak aby A BAH byl
+stejný ECF, BAK s ECG a KAH
+s KCF (XI. xxvrI.); i učiňmež EC:
+CG= BA:AKaGC:CF= KA: AH.
+Tedy také stejnořadně EFC:CF=
+BA: AH. A doplňme rovnoběžník
+HB i těleso AL.
+
+A ježto EC: CG — BA: AK a strany při stejných A BCG, BAK
+jsou úměrné, tedy rovnoběžník GE KB. Z téže příčiny ov šem i rovno-
+běžník KHo-oGF a rovněž FExoHB; tři tedy rovnoběžníky tělesa
+CD podobny jsou třem rovnoběžníkům tělesa AZ. Avšak jedna trojice
+jest rovna i podobna třem rovinám protějším i druhá trojice jest rovna
+i podobna třem rovinám protějším ; pročež celé těleso CDwv AL.
+
+Tedy na dané přímce AB jest narýsován rovnoběžnostěn AL,
+danému rovnoběžnostěnu CZ) podobný a podobně položený ; což právě
+bylo vykonati.
+
+XXVIII.
+
+Když se rovnoběžnostěn protne rovinou úhlo-
+příček protějších rovin, těleso
+tou rovinou se rozpůlí.
+
+Nuže protněme rovnoběžnostěn AB
+rovinou CDEF úhlopříček protějších rovin
+CF, DE; pravím, že těleso AB rovinou
+CDEF se rozpůlí.
+
+Neboť, ježto A CGF= CFB a NADE
+= DEH. také však rovnoběžník CA=— EB
+(neboť jsou protější) a GE= CH, tedy
+ji hranol omezený dvěma trojúhelníky CGF,
+AD/: a třemi rovnoběžníky GE, AC, CE
+roven jest hranolu omezenému dvěma troj-
+úhelníky CFB, DEH a třemi rovnoběžníky CH, BE, CE, neboť jsou
+omezeny rovinami počtem i velikostí stejnými (vým. 10.). Pročež
+celé těleso AB rovinou CDE jest rozpůleno; což právě bylo do-
+kázati.
+
+=== PAGE 132L ===
+256
+
+XXIX.
+
+Rovnoběžnostěny o téže základně a téže výšce,
+jejichžto přímky zvýšené) stýkají se s týmiž přím-
+kami, jsou si rovny.
+
+Rovnoběžnostěny CM, CN mějte touž základnu AB a touž výšku
+a zvýšené přímky jejich AG, AF, LM, LN, CD, CE, BH, BK stý-
+kejte se s týmiž přímkami FN, DK; pravím, že těleso CM=— CN.
+
+Neboť, ježto CH i CK jsou rovno-
+běžníky, CB je stejné s DH i s EK,
+a tak i DH== EK. Společnou EZH ode-
+čtěme; tedy zbývající DF=— HK. A tak
+i A DCE= HBK a rovnoběžník DG
+— HN. Z téže příčiny ovšem také
+A AFG = MLN. Jest pak i rovno-
+běžník CF= BM a CG= BN, neboť
+jsou protější; pročež i hranol ome-
+zený dvěma A AFG, DCE a třemi
+rovnoběžníky AD, DG, CG jest roven
+hranolu omezenému dvěma A MLN,
+HBXK a třemi rovnoběžníky BM, HN, BN. Přičtěme společné těleso,
+jehož základnou jest rovnoběžník A8 a protější rovinou EGHM; celý
+tedy rovnoběžnostěn CM = CN.
+
+Tedy rovnoběžnostěny o téže základně a téže výšce, — —
+
+XXX.
+
+Rovnoběžnostěny o téže základně a téže výšce,
+jejichžto přímky zvýšené) nestýkají se s týmiž přím-
+kami, jsou si rovny.
+
+Rovnoběžnostěny CM, CN mějte touž základnu AB i touž výšku
+a zvýšené přímky jejich AF, AG,
+LM, LN, CD, CE, BH, BK nestý-
+kejte se s týmiž přímkami ; pravím
+že těleso CM= CN.
+
+Nuže prodlužme NK, DH a
+stýkejte se v R, a ještě prodlužme
+FM, GE do P, © a veďme spoj-
+nice A0, LPŮ„CO, BR. Tu těleso
+; CM, jehož základnou jest rovno-
+
+/ ý / běžník ACBLD a protější rovinou
+
+L 7 B / její FDHM, rovno je tělesu CP,
+v y jehož základnou jest ACBZ a pro-
+
+tější rovinou její OORP; neboť
+jsou na téže základně ACBZ a mají
+touž výšku a zvýšené přímky jejich
+AF, AO, ZM, LP, CD, C0, BH, BR stýkají se s týmiž přímkami
+
+N
+
+r
+
+19) Míní se hrany poboční.
+
+=== PAGE 132R ===
+267
+
+FP, DR (X. xxix.). Avšak těleso CP, jehož zákládnou jest rovno-
+běžník ACBL a protější rovinou její OORP, jest rovno tělesu CN,
+jehož základnou rovnoběžník: ACBL, protější pak rovinou GEKN;
+neboť opět jsou na téže základně ACBL i mají touž výšku a zvýšené
+přímky jejich AG, A0, CE, CO, LN, LP, BK, BR stýkají se s týmiž
+přímkami GA, NR. A tak i těleso GM= CN.
+
+Tedy rovnoběžníky o téže základně a téže výšce, — —
+
+XXXI.
+
+Rovnoběžnostěňy o stejných základnách a téže
+výšce jsou si rovny.
+
+Rovnoběžnostěny AE, C/ mějte stejné základny AB, CD a touž
+výšku; pravím, že těleso AE =— CF.
+
+Dříve tedy buďte zvýšené přímky HK, BE, AG, LM a PO, DF,
+CO, RS*) na základnách AB, CD kolmo, a prodlužme CR přímo
+o KT a sestayme na přímce RT a při bodě na ní R 7RU stejný
+s ALB, a budiž R7= AL a RU== LB, á doplňme základnu KX a
+těleso YU. A ježto dvě strany TR, KU jsou střídavě stejné s AL,
+LB a svírají stejné úhly, tedy rovnoběžník RX HL (VL. xrv.).
+A ježto dále AL = RT a LM =
+RS a svírají úhly pravé, tedy
+rovnoběžník KRYM AM. Z téže
+příčiny ovšem též LE SU.
+Pročež tři rovnoběžníky tělesa
+AE jsou se třemi rovnoběžníky
+tělesa YU stejné a jim podobné
+(t. j. shodné). Avšak jedna i
+druhá trojice je shodná jedno-
+tlivě se třemi rovinami protějšími;
+tedy celý rovnoběžnostěn AF =
+YU. Prodlužme DR, XU, astý-
+kejte se v Z, a bodem 7 veďme
+s DZ rovnoběžku aTe a pro-
+dlužme PD do a a doplňme tě-
+tesa ZY, K£I. Těleso YZ, jehož základnou jest rovnoběžník RY, pro-
+tější pak rovinou její Zd, zajisté rovná se tělesu YU, jehož základnou
+jest rovnoběžník RY, protější pak rovinou UV; neboť jsou na téže zá-
+kladně RY a mají touž výšku a zvýšené přímky jejich RZ, RU, Te,
+TX, Sb, Sc, Yd, YV stýkají se s týmiž přímkami ZX, SV. Avšak tě-
+leso VU == AE; pročež i těleso VZ— AEZ. A ježto rovnoběžník RUXT=
+ZT, neboť mají touž základnu KT a jsou mezi týmiž rovnoběžkami
+RT, ZX, avšak RUXT= CD; tedy též rovnoběžník ZT= CD. Jiný
+pak jest DT; pročež základna CD: DT = ZT: DF. A ježto rovnoběžno-
+stěn C1 protíná rovina £F, rovnoběžná s rovinami protějšími, základna
+CD má se k DT jako těleso CF k RI. Z téže příčiny ovšem, ježto
+rovnoběžnostěn ZZ protíná rovina RY, rovnoběžná s rovinámi pro-
+
+*) Tak má býti v hořejší části obrázce m. RP.
+17
+
+=== PAGE 133L ===
+258
+
+tějšími, základna ZT má se k TP'jako těleso ZY k KI. Avšak CD:DT—=
+ZT:DF;' tedy také CF: RI— ZY: RI. Pročež CF i ZY mají k R1 Ab
+poměr; tedy těleso CF= ZY. Avšak bylo dokázáno, že ZV =
+pročež také AE = CF.
+
+Nebuďte již přímky zvýšené AG, HK, BE, LM, CN%),;' PO, DF,
+RS (vyobr. druhé) kolmo na zá-
+kladnách AB, CD; pravím opět, že
+AE= CF. Nuže spustme z bodů XK,
+E, G, M, ©, F, N, Sna rovinu po-
+loženou kolmice KO, BET, GU, MY,
+a ©X, FY, NZ, SI, a stýkejte se
+v rovině v bodech 0, T, U, Va
+X, Y, Z, I, a veďme spojnice OT,
+OU, UY, TV a XY, XZ, ZI, IY.
+" Jest zajisté těleso KV= I, neboť
+jsou na stejných základnách KM,
+09S a mají touž výšku a zvýšené
+: přímky jsou na základnách -kolmo.
+Avšak těleso KV—= AE a 0I=— CF,
+neboť mají touž základnu a touž
+výšku a zvýšené přímký nestýkají se s týmiž přímkami (XI. xxx.).
+Pročež také těleso AE= CF.
+
+Tedy rovnoběžnostěny o stejných základnách — —
+
+XXXII.
+Rovnoběžnostěny o téže výšce mají sek sobějako
+základny.
+M Rovnoběžnostěny,. AB, CD mějte
+EEE touž výšku; pravím, že rovnoběžno-
+stěny: 4B, CD mají se k sobě jako
+základny, t. j. AB:CD= AE: CF.
+d Nuže k FG přistavme FH, stejné
+A s AE, a na základně FH do téže výšky
+
+K jako CD doplňme rovnoběžnostěn GK.
+
+H No Těleso 4B zajisté je stejné s GK, neboť
+
+/ / jsou na stejných základnách AE, FH
+d
+
+a mají touž výšku. A ježto rovnoběž-
+Ň nostěn CK protíná rovina DG, rovno-
+va HI běžná s rovinami protějšími, tedy: zá-
+
+kladna CF:FH= CD:DH (XI. xxv.).
+Avšak základna FH = AE a těleso DH= AB; pročež také AB:CD=
+
+AE: CF.
+"Tedy rovnoběžnostěny o téže výšce — —
+
+XXXIII
+
+Podobné rovnoběžnostěnňny majíse k sobě jako
+trojmoci stejnolehlých hran.
+
+9) Ve vyd. Heibg. písmena/v textu s písmeny v obr. se neshodují.
+
+=== PAGE 133R ===
+259
+
+Podobnými rovnoběžnostěny buďtež AB, CD*) a budiž AL s CF
+stejnolehlou; pravím, že AB:CD= AE). CFS,
+
+Nuže prodlužme přímo AE, GE, HE o úsečky EK, EL, EM a
+budiž :EK=— CF, EL= FN a rovněž EM= FR a doplňme rovnoběžník
+KZ i těleso KP. A ježto dvě strany KE, EL dvěma CHF, FN jsou. stří-
+davě rovny; avšak i X KEL= CFN, jelikož právě pro podobnost těles
+AB, CD i ZAEG = CFN, tedy rovnoběžník KZ) CN.. Z téže příčiny
+ovšem také rovnoběžník KU CR a rovněž EPR DF; tedy tři rovno-
+běžníky tělesa KP jsou shodné se třemi
+rovnoběžníky tělesa CD. Avšak jedna
+i druhá trojice je shodná jednotlivě se
+třemi rovinami protějšími; tedy celé těleso
+KPM CD. Doplňme rovnoběžník GK a na
+základnách GF, KL do stejné výšky jako
+AB doplňme tělesa EO, ZE. - A ježto pro
+podobnost těles AB, CD máse AE:CF=
+EG:FN= EH:FR a CF="EBK, FN= El,
+FR= kM, tedy AE: EK = GE:EFL = HE:
+ZM. Avšak AE:EK= AG :GK a GE:
+EL=GK:KL a HE: EM= OE:KM; pro-
+čež také rovnoběžník AG: GK=—= GK:KL =
+OF: KM. Avšak AGrGK= AB:FO a GK: : : i -
+KL=OB:0L a OE:KM= OL: KP. (XI. xxxu.); tedy. též. AB: HO =
+E0:0L= OL: KP. Když pak jsou čtyři veličiny spojitě úměrné, první
+se má ke čtvrté jako trojmoc z první ke trojmoci z druhé ' (V. vým.
+10. pozn. 5.); pročež AB: KP— AB?': EOS, Avšak AB:FO—=— AG:GK=
+AB: EK; a tak i těleso AB: KP=—— AE9:EKS. : Avšak těleso KP CD
+a hrana ZK— CF; proto-těleso: 4B má se k tělesu CD jako trojmoc
+stejnolehlé hrany jeho AE ke trojmóci stejnolehlé hrany CF.
+
+"Tedy podobné roynoběžnostěny mají se k sobě — —
+
+Důsledek.)
+
+Z toho zajisté patrno, když jsou čtyři přímky úměrné (spojitě),
+že první bude se míti ke čtýrté jako rovnoběžnostěn z první k rovno-
+běžnostěnu z druhé podobnému a podobně sestrojenému, ježto: také
+první má se ke čtvrté jako trřojmoc 'z první ke trojmoci: z druhé
+
+XXXIV.
+
+Základny stejných rovnoběžnostěnů mají se ksobě
+obráceným poměrem výšek; a kterých rovnoběžno-
+stěnů základny mají se k sobě obráceným. poměrem
+výšek, ty jsou :stejné. :
+
+Stejnými rovnoběžnostěny: buďtež AB, CD; pravím, že základny
+rovnoběžnostěnňův AZ, CD mají se k sobě Obřáceným poměrém výšek,
+
+*) Na-konci prodloužené KE budiž roh označen A (omylem vypuštěno).
+2) Nejspíše cizí. : :
+
+17*
+
+=== PAGE 134L ===
+260
+
+a to základna EH k základně NO jako výška tělesa CD k výšce tě-
+lesa AB.
+
+Nuže buďte dříve zvýšené přímky AG, ZF, LB, HK a CM, NO,
+PPD, ©R na základnách jejich kolmo; pravím, že základna EH:NO09 =
+CM: AG.
+
+Jest-li tedy základna EH== NOC, jest pak i těleso AB=— CD, bude
+též CM=—= AG. Neboť rovnoběžnostěny o stejné výšce mají se k sobě
+jako základny (XI. xxxm.*%) I bude zá-
+kladna EH: NE = CM: AG, i patrno, že
+základny rovnoběžnostěnů mají sek sobě
+obráceným poměrem výšek.?%)
+
+Nebuď již základna EH = NE, nýbrž
+větší buď EH. Jest pak i těleso 4B=
+CD; pročež i CM>> 4G.*%) Budiž tedy
+AG= CT, a doplňme na základně NÉ
+do výšky CTrovnoběžnostěn CV. A ježto
+těleso 4B== CD, vedle toho pak jest CV,
+stejné pak veličiny mají k témuž poměr
+týž, tedy AB :CV=CD:CV. Avšak AB:
+CV= EH:NGE (XI. xxxm.), neboť tělesa AB, CV jsou stejně vysoká;
+a CD:0V= MO :TO = CM: CT; pročež i základna EH:NA = MC: CTP.
+Avšak CT—=— AG; pročež i základna EH:NE=— MC: AG. Tedy zá-
+kladny rovnoběžnostěnův AB, CD mají se k sobě obráceným poměrem
+výšek.
+
+Mějte se již naopak základny rovnoběžnostěnův AB, CD k sobě
+obráceným poměrem výšek, a to měj se EH k NO jako výška tělesa
+CD k výšce tělesa 48; pravím, že těleso 4B= CD.
+
+Buďtež opět přímky zvýšené na základnách kolmo. A jestli EH —
+NO, a má se EH k NO© jako výška tělesa CD k výšce tělesa AB, tedy
+je také výška tělesa CD rovna výšce tělesa 4B. Rovnoběžnostěny však
+o stejných základnách a o téže výšce jsou si rovny (XI. xxxI.); pročež
+těleso 4B= CD.
+
+Nebuď již základna EH= NO, nýbrž větší buď EH; větší tedy
+jest i výška tělesa CD než výška tělesa AB, t.j CM> AG. Budiž
+opět 4G =: CT a podobně doplňme těleso CV. Ježto EH:NE = MC:
+A4G a 4G= CT, tedy EH:NE= CM:CT. Avšak EH:NEOE = AB: CV,
+nebot jsou tělesa AB, CV stejně vysoká; a CM:CT= ME:C0CT= CD:
+CV. Proto také AB:CV= CD:CV; tedy AB, CD mají k CV týž poměr.
+Tedy těleso 4AB= CD. :
+
+Nebuďte již přímky zvýšené [vyobr. druhé 4) FE, BL, GA, HK.,
+a ON, DP, MC, R*) na základnách jejich kolmo, i veďme z bodův
+F, G, B, K a O, M, D, R na roviny FH, NGO) kolmice, a stýkejte
+
+22) Následující, tuto vynechané řádky jsou asi podvrženy.
+
+18) V tomto případě i poměrem přímým, jelikož výšky jsou stejné.
+
+2) V obrazci dolejším za kolmý pokládám hranol DY, ne naopak, jako u Heibga;
+dle toho jsem písmena zaměnil,
+
+*) Označení rohu © (RO, PO, CO) budiž doplněno (nedopatřením vypuštěno.
+
+2%) Pro lepší zřetelnost otoč dolejší obr. rovinou DOMR nahoru.
+
+=== PAGE 134R ===
+261
+
+se s rovinami v bodech 8, 7, U, Va X, I, Z, m, a doplňme tělesa
+FV, OZ; pravím, že i tak, jestli AB- CD, základny mají se k sobě
+obráceným poměrem výšek, a to EH k NO jako výška tělesa CD
+k výšce tělesa AB.
+
+Ježto 4B=— CD, avšak A4B= BT, neboť mají touž základnu PK
+a touž výšku, a CD = DY, neboť opět mají touž základnu R£0a touž
+výšku; tedy B7T— DY. Pročež FK má se k OZ jako výška tělesa
+DY k výšce tělesa BT. Avšak FK = ZH a
+OR= NO; tedy základna EH má se k zá-
+kladně VO jako výška tělesa DY k výšce
+tělesa BT. Tělesa však DY s DC a BT
+s BA mají touž výšku; pročež EH má se
+k NO jako výška tělesa DC k výšce tělesa
+AB*). Tedy základny rovnoběžnostěnův
+AB, CD maji se k sobě obráceným po-
+měrem výšek.
+
+Mějte se již naopak základny rovno-
+běžnostěnův 48, CD k sobě obráceným
+poměrem výšek, a to základna EH měj se
+k NG jako výška tělesa CD k výšce tě-
+lesa 48; pravím, že těleso AB= CD.
+
+Neboť, vykonáme-li touž úpravu, ježto
+EH má se k NO jako výška tělesa CD k výšce tělesa AB a EH==
+FK, jakož i N0=— OR; tedy ZK má se k OA jako výška tělesa cD
+k výšce tělesa 4B. Avšak tělesa AB s BA a OD s DY mají touž
+výšku; pročež FK má se k OR jako výška tělesa DY k výšce tělesa
+BT. Tedy základny rovnoběžnostěnů 87, DY mají se k sobě obrá-
+ceným poměrem výšek; pročež těleso BT—= DY. Avšak BT—= BA,
+neboť mají touž základnu FK a touž výšku. A těleso DY=DC";
+tedy jest i těleso AB= CD; což právě bylo dokázati.
+
+XXXV.
+
+Když jsou dva rovinné úhly stejné a vztýčíme na
+jejich vrcholích přímky, svírající s přímkami počá-
+tečními střídavě stejné úhly, a vytkneme napřímkách
+vztýčených nahodilé body a z nich na roviny počá-
+tečních úhlů spustíme kolmice az bodů vzniklých na
+rovinách vedeme k počátečním úhlům (vrcholům)
+spojnice, svírati budou s přímkami vztýčenými stejné
+úhly.
+
+Dvěma stejnými úhly přímkovými buďte BAC, EDF, a v bodech
+A, D vztyčme přímky AG. DM, aby svíraly s přímkami počátečními*")
+střídavě stejné úhly, MDE stejný s GAB, MDF s GAC, a vytkněme
+na AG, DM nahodilé body G, M a spustíme z bodů G, M na roviny
+BAC, EDF kolmice GZ, MN, a stýkejte se s rovinami v NM, D, a
+veďme spojnice LA, ND; pravím, že A GAL = MDN.
+
+26) Jako by to byly rovnoběžnostěny kolmé.
+27) Totiž s rameny těch úhlův.
+
+=== PAGE 135L ===
+Budiž DMWM—= AH, a bodem H veďdmě HK rovnoběžně s GL; GL
+však jest kolmo na rovině BAC, pročež i HK. jest na rovině "BAC
+kolmo. Veďme z bodů X, N na AB, AC, DF, DE kolmice KC, NF,
+KB, NE a spojnice HC, "CB "), MF, FE). Ježto HA*= HK*A kab
+a KA*=KC*+4 CA), tedy též HA= HR) + KO PCM. A HK
+KC*— HC?*; pročež Har- HC? + C4*; tedy A ACA jest pravý. Z téže
+příčiny ovšem i AX DFM jest pravý. Proto
+A ACH = DFM. Jest pak též 4 HAC =
+MDF. Jsou tedy dva trojúhelníky HAC,
+MDF, kteréž mají po dvou úhlech stří-
+davě stejných a po jedné stejné straně
+při jednom ze stejných úhlů, t. HA=
+MD; budou tedy míti též ostatní strany
+ostatním stranám střídavě rovné. Pro-
+čež AC=— DF. Podobně zajisté doká-
+žeme, že též AB= DE*%. Ježto tedy
+AC= DF a AB = DZ, dvě strany tedy
+CA, AB jsou střídavě rovny dvěma stra-
+nám FD, DE. Avšak i X CAB— FDE;
+pročež základna BC— EF a trojúhelník
+trojúhelníku "a ostatní úhly ostathím úhlům; tedy AX ACB —= DFE.
+Jest pak i pravý ACK roven pravému DFN; pročež i zbývající BCK=
+kFN. Z téže příčiny ovšem i AXCBK= FEN. Dva jsou tedy troj-
+úhelníky BCK, EFN, kteréž mají po dvou úhlech střídavě stejných
+a po jedné stejné straně při stejných úhlech, t. BC= EF; pročež
+i ostatní' strany. ostatním stranám budou míti rovné. Tedy CK=
+ZN. Jest pak též A4C= DF; dvě tedy AC, CK jsou střídavě
+rovny dvěma DF, FN; a svírají stejné úhly. Proto základna AK=
+DN..A ježto AH = Du, také AH?= DM?*. Avšak A/?— AK? KH,
+neboť ZAKH=R, a DW = DN*+ NM! neboť ADNM= R; tedy
+AK + KT = DN NM, z čehož AK?— DN; tedy zbývající KH =
+NM?*; pročež HK = NM. A ježto dvě strany HA, AK jsou střídavě
+rovny dvěma MD, DN i základna HK, jak bylo dokázáno, je stejná
+s MN, proto 3 HAK = MDN.
+
+Když jsou tedy dva rovinné úhly stejné — —
+
+Důsledek.
+
+Z toho zajisté patrno, když dva úhly rovinné jsou stejné a
+vztýčí se na nich stejné přímky, svírající s přímkami počátečními stří-
+davě stejné úhly, že kolmice %) od nich spuštěné na.roviny, v nichžto
+jsou póčáteční úhly, jsou si rovny (což právě bylo dokázati).
+
+XXXVI. | Ň
+
+Jsou-li tři přímky (spojitě) úměrné, rovnoběžno«
+
+19) U Heiberga v obr. vynechána.
+29% V úkolu předešlém jsou to KH, NM.
+
+=== PAGE 135R ===
+263
+
+stěn z těch tří rovná se:róvnoběžnostěnu z prostřední,
+stejnostrannému a s řečeným stejnoúhlému. n.
+
+Třemi úměrnými přímkami buďtež A, B, C,t. 4: B= B:C; pravím,
+že těleso z A, Z, C rovná se tělesu z B; stejnostrannému a s řečeným
+stejnoúhlému“*).
+
+Mějme tělesový úhel při E, jejž svírají úhly DEG, GEF, FED,
+a budiž DE— GE= EF= B, a doplňme rovnoběžnostěn EK, a budiž
+L M= A, a sestavme na přímce LM při bodě na ní Z úhel tělesový
+stejný s E, aby jej svíraly úhly NLO, OLM, MLN, a budiž L0= B
+.a LZN—= C. A ježto A:B=B:C a A= )
+LM, B= L0O= ED, C= LN; tedy ZM: H K o
+EF— DE:LN. A tak strany při stejných
+
+úhlech NEM, DEF mají se k sobě po- NEEKŇ X A ;
+
+měrem obráceným ; pročež rovnoběžník
+
+MN=— DF (VI. xrv.). A ježto dva ro-
+
+vinné úhly přímkové DEF, NLZM- jsou
+
+si rovny a z nich (t. z vrcholů jejich)
+
+vztýčeny jsou přímdy LO, EG a sví- X L F
+rají s počátečními přímkami střídavě | 47T)
+stejné úhly, tedy kolmice spuštěné z bodů
+G, O na roviny MLN, -„DEF) jsou si
+rovny (XI. xxxv. důsl.); pročež tělesa | C
+
+LH, EK mají stejnou výšku. Rovnoběž-
+
+nostěnyv pak mající stejné základny a stejné výšky jsou si rovny (XI.
+xxx1.); proto těleso HL-— EK. A těleso LH je z A, B, C a těleso EK
+z B; tedy rovnoběžnostěn z A, B, C jest roven tělesu z B, stejno-
+strannému a s řečeným stejnoúhlému; což právě bylo dokázati.
+
+XXXVII.
+
+Když jsou čtyři přímky úměrou, také rovnoběžno-
+stěny z nich podobné a podobně sestrojené budou
+úměrou; a když rovnoběžnostěny '
+z nich podobné a podobně sestro-
+jené jsou úměrou, i samy přímky
+budou úměrou.
+
+Buďtež úměrou čtyři přímky AB, CD,
+EF, GH, tak že AB: CD = EF:GH, a se-
+strojme z AB, CD, EF, GH rovnoběžnostěny
+podobné a podobně položené KA, LC, ME,
+NG; pravím, že KA:LC= ME:NG.
+
+Neboť, ježto rovnoběžnostěn KA moll,
+tedy KA:LC— AB*: CD? (XI. xxxnu1.). Z téže
+příčiny. ovšem též ME:NG = EF'*:GH?.
+Také 4B:CD= EF:GH; pročež také AK:
+LC= ME: NG99). G H
+
+3%) Z vyobr. u Heiberga patrno, že to nejsou tělesa stejná; opravil jsem.
+
+si) Roviny MLN, DEF třeba si mysliti položenými. MR 000
+
+AB ZF AB V ZF V.
+32 „li iž — 1 é — =|——
+) Jest-li totiž CD =- jp jest také (4%) -(%z) |
+
+=== PAGE 136L ===
+204
+
+Avšak již se měj těleso AK:LC—= ME:NG; pravím že přímka
+AB:CD= EF:GH.
+
+Neboť, poněvadž opět KA:LC= AB'*:CD% a též ME:NG=
+ÉFW:GHP a KA:LC—= ME:NG, tedy též AB:CD=— EF:GH.
+
+Když jsou tedy čtyři přímky úměrou, — —
+
+XXXVIII.
+
+Když sev krychli rozpůlí strany protějších rovin
+a body rozpolovacími se proloží roviny, společný prů-
+sek rovin a úhlopříčka té krychle navzájem se půlí.
+Nuže rozpolme v krychli AF strany protějších rovin CF, AH
+v bodech X, Z, M, N, O, P, ©, R a body rozpolovacími proložme
+roviny AW, OR, a společným průsekem
+D K F rovin budiž US a uhlopříčkou krychle
+| v p PTL DG; pravím, že UT—= TS a
+o C>+k | Nuže veďme spojnice DU, UZ, BS,
+[4] L SG. A ježto DO || PB, střídavé úhly DOU,
+, UPZ jsou si rovny (I. xxrx.). A ježto
+1 DO= PEF, OU= UP a svírají stejné úhly,
+tedy základna DU= UE a A DOU je
+M) za stejný s A PU i ostatní úhly jsou stejné
+KOV s s úhly ostatními ; pročež X 0OUD =PŮE.
+l) Je Proto zajisté DUFF jest přímka (I. xrv.)
+Z téže příčiny ovšem i BSG jest přímka
+A M W a BS= SG. A ježto CA je s DB stejná
+i rovnoběžná, avšak CA je také s FG
+stejná i rovnoběžná, tedy je též JB stejná i rovnoběžná s EG. A spo-
+jují (protínají) je přímky DE, BG; pročež DĚE|| BG (I. xxxmir.). Proto
+A EDT= BET, neboť jsou střídavé, a ADTU= GTS. Tedy DTU,
+GTS jsou dva trojúhelníky, jež mají po dvou stejných úhlech a po
+jedné stejné straně při jednom ze stejných úhlů, t. D7U=—= GS, neboť
+jsou to poloviny přímek DE, RG; i ostatní strany budou míti s ostat-
+ními stranami stejné. A tak DT— TG a UT=— TS.
+Když se tedy v krychli rozpůlí strany — —
+
+XXXIX.
+pom Po ; „Když kA dva hranoly
+stejnou výšku ajeden má za
+o NZ“ základnu rovnoběžník, druhý
+pak trojúhelník a rovnoběž-
+a ok | ník je dvojnásobkem trojúhel-
+p níku, ty hranoly budou stejné?),
+Nd "Dvěma hranoly o stejné výšce
+a FG K budtež ABCDEF a GHKLMN a onen
+
+9%) Hranolem, jehož základnou jest rovnoběžník, míní se tu klín, s jehož základnou
+jest rovnoběžná přímka, nikoli rovina.
+
+=== PAGE 136R ===
+205
+
+měj za základnu rovnoběžník APF, tento pak trojúhelník GHK, a budiž
+AF= 2 GHK; pravím, že hranol ABCDEF jest roven hranolu GHKLMN.
+
+Doplňme tělesa 40, GP. Ježto rovnoběžník AF=2 A GHK a
+též rovnoběžník HK=—=2 A GHK, tedy AF=— HK. Rovnoběžnostěny
+pak o stejných základnách a téže výšce jsou si rovny (XI. xxxr.);
+pročež těleso 40= GP. 1 jest hranol ABCDEF polovinou tělesa AO
+
+a polovinou tělesa GP hranol GHKLMN; tedy hranol ABCDEF=
+GHELMN.
+
+Když tedy mají dva hranoly stejnou výšku — —
+
+Kniha dvanáctá.
+
+L.
+
+Podobné mnohoúhelníky do kruhů vepsané mají
+se k sobějako čtverce průměrů.
+
+Kruhy buďtež ABC, FGH a v nich podobnými mnohoúhelníky
+buďtež ABCDE, FGHKL, průměry pak těch kruhů buďte BM, GN;
+pravím, že ABCDE:FGHKL= BM? :GN*",
+
+Nuže veďme spojnice BÉ, AM, GL, FN. A poněvadž ABCDE
+FGHKL, také Z BAE= GFL a BA: AE= GF:FL. Jsou tedy dva
+trojúhelníky BAF, GFL, kteréž mají
+po jednom úhlu stejném, X BAR = A
+GFL, a při stejných úhlech úměrné
+strany; pročež A ABE je s A FGL
+stejnoúhlý (VI. v1). Tedy AZA4FEB=
+FTr.G. Avšak JA AEB= AMB, neboť
+jsou na témž oblouku (III. xxvm.), a M
+AFLG= FNG; pročež i XAMB= a
+FNG. Jest pak také ZBAM=R= C
+GFN; tedy též zbývající je zbývajícímu G L
+roven. Pročež A ABM je s AFGN
+stejnoúhlý. Tedy BM:GN= BA:GF. N
+Avšak dvojmocně větší než BM:GN
+jest BM?: GN, a dvojmocně větší než ká K
+BA: GFjest ABCDE:FGHKL(VI. xx2;
+pročež také ABCDE:FGHKL= BM*: GN?
+
+Tedy podobné mnohoúhelníky do kruhů vepsané — —
+
+II.
+
+Kruhy mají se k sobě jako čtverce průměrů.
+
+Kruhy buďtež ABCD, EFGH, průměry pak jejich BD, FH,
+pravím, že ABCD: EFGH = BD*: FH.
+
+Neboť nemá-li se ABCD :EFGH = BD*. FH?, bude se míti BD*
+k FH* jako kruh ABCD buď k menšímu útvaru než je kruh EFGH nebo
+k většímu. Měj se dříve jako k menšímu, totiž k S. I vpišme do kruhu
+
+»
+
+=== PAGE 137L ===
+260
+
+EFGH čtvěrec EFGH*); vepsaný čtverec je zajisté větší ' něž polovina
+kruhu EFGH, ježto právě, když body E, F, G, H, vedeme tečné kruhu,
+polovina čtverce kolem kruhu opsaného je čtverec EZFGH*) a kruh
+jest menší než opsaný :čtverec; pročež vepsaný čtverec EFGH jest
+větší než polovina kruhu EFGH9). Rozpolme oblouky EF, EG, GH,
+HE v bodech K, L, M; Na veďme spojnice EK,-KF, FL, LG, Gx,
+MH, HN, NE; jest tedy. i každý z trojúhelníkův EKF, FLG, GMH;,
+HNE větší než příslušné úseče kruhové, ježto právě, když body X,
+LD, M, N vedeme tečné kruhu a doplníme na přímkách EF, £G, GH,
+HE rovnoběžníky, každý z trojúhel-
+níkův EZKF, FLG, GMH, HNE bude
+polovinou příslušného rovnoběžníku,
+avšak příslušná úseč jest rovnoběž-
+níku menší; a tak každý z trojúhel-
+níkův EKF. FLG, GMH, HNE jest
+větší než polovina příslušné úseče kru-
+hové. Tedy rozpolujíce zbývající
+oblouky a vedouce spojnice a to stále
+činíce ostavíme nějaké úsečnice kru-
+hové, které budou menší než rozdíl
+kruhů ZFG// a útvaru S.  Dokázáno
+bylo totiž v první poučce knihy de-
+sáté, dány-li dvě veličiny nestejné,
+když se od větší odečte část větší něž
+polovina a od zbytku větší než polo-
+vina a to stále se děje, že zbude nějaká veličina, jež bude menší než
+daná veličína menší. Zbývej tedy, a buďtež úseče EK, KF, FL. LG,
+GM, MH, HN, NE kruhu ZFGH menší než rozdíl kruhu EFGH a
+útvaru 4. Pročež zbývající mnohoúhelník EKFLGMHN >> S. Vpišme
+též do kruhu ABCD mnohoúhelník 4OBPCODR podobný mnoho-
+úhelníku EKFZGMRAN; tedy BD?*: FH*— AOBPCgDR: EKFLGMAN.
+Avšak též BD*:FH*= kruh ABCD:S; pročež i kruh ABCD:S=
+mnohoúhelník AOBPCODR: EKFLGMHN; tedy střídavě kruh ABCD
+má se ke svému mnohoúhelníku jako útvar S k mnohoúhelníku
+ZKFLGMHN. Ale kruh ABCD jest větší než mnohoúhelník vepsaný,
+pročež i útvar S>> EKFZLGMHN. Avšak i menší; což právě jest ne-
+možné. Tedy BD"* nemá se k FHA* jako kruh ABCD k nějakému útvaru
+menšímu než jest kruh EFGH. Podobně zajisté dokážeme, že nemá
+se ani FH*'k BD? jako kruh EFGH k nějakému útvaru menšímu
+než jest kruh ABCD.
+
+Pravím již, že nemá se BD% k FH* ani jako kruh ABCD k ně-
+jakému útvaru většímu než jest kruh EFWGH.
+
+1) Naznačil jsem přímkami čárkovanými (u Heiberga vůbec nenaznačen).
+") Neboť čtverec opsaný, třebas Z, jest čtverec průměru, t. d%, čtverec vepsaný z
+2
+
+4
+jest- (viz I. xLvu,); tedy s =- Dotud nedokázáno.
+
+3) Neboť, jestli (pozn. 2.) Z== 2z a jestli 2z větší než celý kruh, bude z větší
+než polovina kruhu,
+
+=== PAGE 137R ===
+267
+
+Nuže, možno-li, měj se jako k většímu 7.) Obráceně tedy má
+se FH* k DB* jako útvar T ke kruhu ABCD. Avšak útvar 7 má se
+ke kruhu ABCD jako kruh EFGH k nějakému útvaru: menšímu než
+jest kruh A5CD; „pročež také FH* má se k BD* jako kruh EFGH
+k útvaru menšímu než jest kruh, ABC; což právě dokázáno ne-
+možným. Tedy nemá se 8D% k FH* jako kruh ABCD k nějakému
+útvaru většímu než jest kruh EFGH. Dokázáno pak bylo, že ani jako,
+k menšímu; a tak BD?*: FH*= kruh ABCD: EFGH.
+
+Tedy kruhy mají se k sobě — —)
+
+IN.
+
+Každý jehlan, mající za základnu trojúhelník,
+dělí se ve dva jehlany stejné a navzájem i celému po-
+dobné, jež mají za základny trojúhelníky), ave dva
+stejné hranoly; a ty dva hranoly jsou větší než polo-
+vina celého jehlanu.
+
+Mějme jehlan, jehož základnou jest A ABC, temenem pak bod
+D; pravím že jehlan ABCD dělí se ve dva jehlany navzájem stejné,
+mající za základny trojúhelníky, a celému podobné a ve dva stejné
+hranoly; a ty dva hranoly jsou větší než polovina celého jehlanu.
+
+Nuže rozpolme AB, BC, CA, AD, DB, DC v bodech E, F, G,
+H, K, L avedme spojnice: HE, EG, GH, HK, KL, LH, /KF, FG. Ježto
+AE= EB, AH= DH, tedy EH|| BK (VI. 11.). Z téže příčiny ovšem
+i HK||AB.' Pročež HEBK jest rovnoběžník; tedy HK== EB.. Avšak
+EB= EA; pročež také AE=— HK. Jest pak také AH== HD; obě tedy
+EA, AH jsou oběma AH, HD střídavě rovny; i X ZAH = KHD; pročež
+EH=— KD. Proto též A AEH 2 HKD. Z téže příčiny ovšem i A ARG 2
+HLD. A ježto dvě přímky navzájem se stýkající EH, HG jsou rovno-
+běžné se dvěma přímkami navzájem se stýkajícími KD, DL v netéže
+rovině, budou svírati stejné úhly (XI. x.). Pročež A EHG= KDL
+A ježto dvě přímky (strany) EH, HG jsou
+se dvěma KD, DLstřídavě stejné a Z EHG =
+KDL, tedy základna FG= KL; pročež
+NA EHG we KDL. Z téže příčiny ovšem
+i A 4EGw HKL. Tedy jehlan, jehož zá-
+kladnou je A 4EG a temenem bod H, jest
+roven i podoben jehlanu, jehož základnou
+jest A HKL a temenem bod D (XI. vým.
+10.). A ježto v A 4DB jest vedena k jedné
+straně 4B rovnoběžka HK, A ADB jes DK
+stejnoúhlý, a mají strany úměrné; pročež
+A ADB DHK. 7Z téže příčiny zajisté
+i NDBCww DKLa NA ADC DLH. A ježto
+dvě přímky navzájem se stýkající BA, AC A
+
+4%) Eukl. má tu opět S, takže S pokládá poprvé za menší, podruhé za větší;
+přizpůsobil jsem obrazec i označení, aby rozdílnost byla patrná.
+
+5) Následuje výtěžek nepochybně cizí.
+
+8% Dodavek zbytečný; jsouť celému podobny.
+
+=== PAGE 138L ===
+268
+
+jsou rovnoběžné se dvěma přímkami navzájem se stýkajícími KH, HL
+v netéže rovině, svírati budou stejné úhly. Tedy ZXBAC== KHL.
+A BA: AC= KH: HL; pročež A ABC w AL. Tedy též jehlan, jehož
+základnou A ABC a temenem bod DJ), podoben jest- jehlanu, jehož zá-
+kladnou A HAKL a temenem bod DJ. Avšak dokázáno bylo, že jehlan,
+jehož základnou A HAT a temenem bod D, jest podoben jehlanu,
+jehož základnou A AFČ a temenem bod H [takže i jehlan, jehož zá-
+kladnou A ABC a temenem D, podoben jest jehlanu, jehož základnou
+A AEG a temenem H]. Pročež oba jehlany AEGH i HKLD jsou po-
+dobny celému jehlanu ABCD.
+
+A ježto BF= FC, rovnoběžník EBFG==2GFC. A poněvadž,
+když jsou dva hranoly stejné výšky a jeden má za základnu rovno-
+běžník, druhý pak trojúhelník, a rovnoběžník je dvakrát větší než
+trojúhelník, ty hranoly jsou stejné (XL. xxxIx. a pozn.); tedy hranol
+omezený dvěma trojúhelníky BAF, EHG a třemi rovnoběžníky EBFG,
+EBKH, HKFG rovná se hranolu omezenému dvěma trojúhelníky GFC,
+HKL a třemi rovnoběžníky KFCL, LCGH, HKFG. 1 jest patrno, že
+i hranol, jehož základnou rovnoběžník EBFG a jí protilehlou přímka
+HK, i ten, jehož základnou A GFC a protilehlým A HKL, jest větší
+než jeden z jehlanů, jejichžto základnami jsou MN AEG, HKL a te-
+meny body H, D, ježto právě, když vedeme spojnice EF, EK, hranol,
+jehož základnou rovnoběžník EBFG a protilehlou HK, větší jest než
+jehlan, jehož základnou A EBF a temenem bod K. Avšak jehlan, jehož
+základnou A EBF a temenem bod X, rovná se jehlanu, jehož základnou
+A 4EG a temenem bod HT; neboť je omezují shodné roviny. A tak
+i hranol, jehož základnou rovnoběžník FEBFG a protilehlou přímka
+HK, větší jest než jehlan, jehož základnou A 4FG a temenem bod H.
+Avšak hranol, jehož základnou rovnoběžník EA8FG a protilehlou přímka
+HK, rovná se hranolu, jehož základnou A GFC a protilehlým A HAL;
+jehlan pak, jehož základnou A 4ZG a temenem bod H, rovná se je-
+hlanu, jehož základnou A HKXL a temenem bod 2). Pročež řečené dva
+hranoly jsou větší než řečené dva jehlany, jejichžto základnami A 4KG,
+H«KL a temeny body H, D.
+
+Tedy celý jehlan, jehož základnou A 4BC a temenem bod D,
+dělí se ve dva jehlany navzájem stejné a ve dva stejné hranoly, a ty
+dva hranoly jsou větší než polovina jehlanu celého; což právě bylo
+dokázati.
+
+IV.
+
+Když jsou dva jehlany téže výšky, mající za zá-
+kladny trojúhelníky, a jeden i druhý serozdělí ve dva
+jehlany stejné a celému podobné a ve dva stejné hra-
+noly, základna jednoho jehlanu bude se míti k zá-
+kladně jehlanu druhého jako součet hranolů vjehlaně
+jednom k součtu hranolů stejného počtu v jehlaně
+druhém.
+
+Mějme dva jehlany téže výšky, jež mají za základny A ABC,
+DEF, za temena pak body G, H, a rozdělen buď jeden i druhý ve
+
+=== PAGE 138R ===
+260
+
+dva jehlany stejné a celému podobné a ve dva stejné hranoly ; pravím,
+že se má základna ABC k DEF jako součet hranolů v jehlaně ABCG
+k součtu hranolů stejného počtu v jehlaně DEFH.
+
+Nebot, ježto B0—= OC, AL—= LC, tedy LO || AB a Z ABC w LOC.
+Z téže příčiny ovšem i A DEFw© RVF. A ježto BC—=2C0 a EF=
+2FYV, tedy BC:C0O = EF: FV. A sestrojeny jsou při BC, CO podobné
+a podobně položené útvary přímkové ABC, LOC a při EF, FV po-
+dobné a podobně položené DEF, RVF; pročež MAABC:LOC=
+DEF:RVF; střídavě tedy ABC:DEF= LOC:RVF (VI. xxmn.). Avšak
+jako se má A ZOC k RYVF, tak hranol, jehož základnou A LOC a
+protilehlým PMN, k hranolu, jehož
+základnou A RVF a protilehlým STU
+(viz násl. výt.); pročež také A ABC
+má se k DEF jako hranol, jehož zá-
+kladnou A LOC a protilehlým PMN,
+k hranolu, jehož základnou A RVF
+a protilehlým STU. A jako se mají
+k sobě řečené hranoly, tak hranol,
+jehož základnou rovnoběžník KBOZ
+a protilehlou: přímka PM, k hranolu,
+jehož základnou rovnoběžník OZVR
+a protilehlou přímka ST (XI. xxxIx.
+XII. i11.). Tedy také dva hranoly, ten,
+jehož základnou rovnoběžník KBOL a
+protilehlou přímka PM, a ten, jehož
+základnou A ZŽOC a protilehlým PMN, mají se k hranolům, z nichž
+jednomu základnou OEVXR a protilehlou přímka ST a druhému zá-
+kladnou A RVF a protilehlým STU (V. xu.). Pročež i základna ABC
+má se k DEF jako řečené dva hranoly k řečeným dvěma hranolům.
+
+A podobně, když se rozdělí jehlany PMNG, STUH každý ve
+dva hranoly a dva jehlany, bude se míti základna PMN k STU jako
+dva hranoly v jehlaně PMNG ke dvěma hranolům v jehlaně STUH.
+Avšak základna PMN: STU= ABC: DEF, neboť A PMN= LOC,
+STU= RVF. Tedy také jako A4BC:DEF, tak ty čtyři hranoly k oněm
+čtyřem hranolům (V. x11.). Podobně pak, i když rozdělíme zbývající
+jehlany (při temenech) každý ve dva jehlany a ve dva hranoly, zá-
+kladna ABC bude se míti k základně DEF, jako součet hranolů v je-
+hlaně 4BCG k součtu hranolů stejného počtu v jehlaně DEFH; což
+právě bylo dokázati.
+
+Výtěžek?).
+
+Že však má se A LOC k RVF jako hranol, jehož základnou
+A LOC a protilehlým PMN, k hranolu, jehož základnou RVP a proti-
+lehlým STU, dlužno dokázati takto.
+
+Nuže mysleme si v témž vyobr. z bodů G, H na roviny ABC,
+DEF spuštěné kolmice, právě stejné, jak patrno z toho, že ty jehlance
+
+7) Sotva Eukleidův.
+
+=== PAGE 139L ===
+270
+
+předem položeny za stejně vysoké. A ježto dvě přímky, t GC az G
+spuštěnou kolmici, protínají rovnoběžné roviny ABC, PMN, protínati
+je budou v týchž poměrech (XI. xvIr.). I jest GC rovinou PMN v N
+rozpůlena, tedy též kolmice z G spuštěná na rovinu ABC bude ro-
+vinou PMN rozpůlena. Z téže příčiny ovšem i kolmice spuštěná z A
+na rovinu DEF bude rozpůlena rovinou STU. Také :kolmice z bodů
+G, H na roviny ABC, DEF spuštěné jsou stejné; pročež stejné jsou
+i kolmice spuštěné z trojúhelníků PMN, STU na roviny ABC, DEF.
+Tedy hranoly, jimž jsou základnami A LOC, RVF a protějšími 'PMN,
+STU, mají stejné výšky. A tak i rovnoběžnostěny z řečených hranolů
+sestrojené jsou stejně „vysoké a mají se k sobě jako základny (XI.
+
+jako základna LOC k RVT; což : právě bylo dokázáti.
+
+V.
+
+Jehlany stejně vysoké, mající za základny troj-
+úhelníky, mají sek sobějako základny.
+
+Mějme stejně vysoké jehlany, jež mají za základny A ABC, DEF
+a za temena body G, H (vyobr. jako k poučce [V.); pravím že ABC:
+DEF= ABCG: DEFH.
+
+Neboť nemá-li se ABC: DEF = ABCG : DEFH, bude se míti 4BC
+k DZF jako jehlan A4BCG k tělesu menšímu než je DEFH nebo k vět-
+šímu. Měj se dříve jako k menšímu X (vyobr. zde), a rozdělme jehlan
+DEFH ve dva jehlany stejné a celému podobné a ve dva stejné hra-
+noly; ty dva hranoly zajisté jsou větší než polovina celého jehlanu
+(XII. 111.). A jehlany vzniklé rozdělením opět po-
+dobně rozdělmež a to stále čiňmež, až zbudou
+z jehlanu DEFH nějaké jehlany, které jsou menší
+než rozdíl jehlanu DEFH a tělesa X. Zbývejtež,
+a buďte to třebas DORS a STUH; tedy zbýva-
+jící hranoly v jehlaně DEFH jsou větší než tě-
+leso X. Rozdělmež i jehlan 4BCG podobně a
+stejným počtem jako jehlan DEFG; tedy základna
+ABC má se k DZEF jako hranoly v jehlaně A4BCG k hranolům v je-
+hlaně DEFH (XII. iv). Avšak též ABC: DEF = ABCG : X ; pročež také
+ABCG k X jako hranoly v jehlaně 4BCG k hranolům v jehlaně DEFH;
+tedy střídavě jehlan 4BCG ke svým hranolům jako těleso Xk hra-
+nolům v jehlaně DEFH. Jehlan však A4BCG jest větší než jeho hra-
+noly, pročež i těleso X je větší než hranoly v jehlaně DEFH. Avšak
+i menší; což právě jest nemožné. Tedy nemá se základna ABC k DEF
+jako jehlan ABCG k nějakému tělesu menšímu než je DEFH. Podobně
+zajisté dokážeme, že ani se nemá základna DEF K ABC jako jehlan
+DEFH k nějakému tělesu menšímu než jest A BCG.
+
+Pravím již, že nemá se ABCG ani k žádnému tělesu většímu
+ňež je DEFH jako základna ABC k DEF.
+© © Nuže, možno-li, měj se k většímu X; obráceně tedy DEF:ABC=
+
+3%) Rozuměj: poloviny oněch rovnoběžnostěnů.
+
+=== PAGE 139R ===
+271
+
+X: A4BCG. A jako se má. X'k jehlanu 4BCG, tak jehlan DEFH k ně-
+čemu menšímu než jest 4BCG, jak svrchu bylo dokázáno; pročež
+také DEF má se k 4BC jako DEFH k něčemu menšímu než jest
+ABCG; což právě dokázáno nesmyslným. Tedy nemá se ABC k DEF
+jako ABCG k nějakému většímu tělesu než je DEFH. Dokázáno pak
+bylo, že ani jako k menšímu. Pročež. ABC: DEF— ABCG : DEFH,;
+což právě bylo dokázati. : .
+
+VI.
+
+Jehlany stejně vysoké, i když mají za základny
+mnohoúbhelníky, mají sek sobějako základny.
+
+- Mějme stejně vysoké jehlany, jež mají za základny mnohoúhel-
+níky ABCDE, FGHKL a za temena body M, N; pravím, že ABCDEM:
+FGHKLN= ABCDE:FGHKL.
+
+Nuže veďme spojnice 40, AD, FH, FK. Ježto tedy jsou dva je-
+hlany ABCM, ACDM, jež mají za zá-
+
+kladny trojúhelníky a stejnou výšku,
+mají se k sobě jako základny (XII. v.);
+pročež ABC : ACD = ABCM : ACDM.
+
+A součetně ABCD:ACD —= ABCDM:- M
+ACDM. Avšak též ACD: ADE = ACDM:
+
+ADEM. Tedystejnořadně ABCD: ADE =
+
+ABCDM: ADEM. A opět součetně
+
+ABCDE: ADE= ABCDEM: ADEM Po-
+
+„dobně ovšem dokážeme, že též FGHKL:
+
+FGH= FGHKLN:FGHN. A ježto jsou
+
+dva jehlany ADEM, FGHN, které mají: D B Va
+za základny trojúhelníky a stejnou výšku,
+
+tedy ADE:FGH= ADEM:FGHN. Avšak pol A
+ADE:ABCDE= ADEM:.ABCDEM. Pro-
+
+čež stejnořadně: ABCDE:FGH= ABCDEM: FGHN. Avšak zajisté
+j FGH:FGHKL== FGHN:FGHKLN. Tedy stejnořadně: ABCDE:
+FGHKL= ABCDEM: FGHKLN; což právě bylo dokázati.
+
+VII
+
+Každý hranol, jenž má za základnu trojúhelník,
+dělí se ve tři stejné jehlany, jež mají za základny troj-
+úhelníky. :
+
+Mějme hranol, jehož základnou je A 4BC a protilehlým DEF;
+pravím, že hranol ABCDEF dělí se ve tří stejné jehlany, jež mají za
+základny trojúhelníky. :
+
+Věďme spojnice BD, EC, CD. Ježto ABED jest rovnoběžník a
+úhlopříčkou jeho BD, tedy A 4BD — EBD; pročež i jehlan, jehož zá-
+kladnou je A 48D a temenem bod C, rovná se jehlanu, jehož zá-
+kladnou je A DZB a temenem bod C. Avšak jehlan, jehož základnou
+je A DEB a temenem -bod C; je týž jako jehlan, jehož základnou je
+A EBC a temenem D, neboť jest omezen týmiž rovinami. | Tedy též
+jehlan, jehož základnou A ABD a temenem bod D, rovná se jehlanu,

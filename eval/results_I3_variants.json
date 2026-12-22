@@ -1,0 +1,293 @@
+{
+  "model": "jirictrnacty/OpenEuroLLM-Czech-FIX:latest",
+  "proposition": "I.3",
+  "variants": {
+    "A_baseline": {
+      "avg_score": 81.6,
+      "total_score": 408,
+      "max_score": 500,
+      "duration_s": 17.6,
+      "steps": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "modern": "Dány dvě přímky nestejné, odečti od větší přímku rovnou menší.",
+          "note": "",
+          "score": 70,
+          "issues": [
+            "použito 'přímka' (2×)",
+            "chybí slovo 'úsečka'"
+          ],
+          "seconds": 3.2
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "modern": "Nechť jsou AB a C dvě dané přímky nestejné, přičemž větší je AB. Sestrojme úsečku AD taková, aby AD byla rovna C.",
+          "note": "",
+          "score": 88,
+          "issues": [
+            "použito 'přímka' (1×)"
+          ],
+          "seconds": 3.2
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "modern": "Sestrojme úsečku AD taková, aby AD byla rovna přímce C a ležela na přímce AB. Narýsujme kružnici s těžištěm A a poloměrem AD.",
+          "note": "[I. 2] – Použití postulaátu o sestrojování rovných úseček. [Post. 3] – Použití postulaátu o narýsování kružnice.",
+          "score": 85,
+          "issues": [
+            "archaismy: Narýsujme",
+            "chybí písmena: DEF"
+          ],
+          "seconds": 4.0
+        },
+        {
+          "step": 3,
+          "part": "proof",
+          "modern": "Jelikož bod A je středem kružnice DEF, platí AE = AD. Tedy přímky AE a C jsou rovny AD, a proto i AE = C.<sup>1</sup>",
+          "note": "Definice 15 říká, že střed kružnice je bod, ze kterého vycházejí všechny poloměry stejně dlouhé. Konstrukce \"C.N.\" (Common Notion) označuje obecně platný princip.",
+          "score": 65,
+          "issues": [
+            "použito 'přímka' (1×)",
+            "chybí slovo 'úsečka'",
+            "artefakt formátování (<...> / prázdné)"
+          ],
+          "seconds": 4.0
+        },
+        {
+          "step": 4,
+          "part": "conclusion",
+          "modern": "Ze dvou daných přímek AB a C, kde AB je větší než C, odeberme z AB úsečku AE rovnou C. Tím jsme dosáhli požadovaného výsledku.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.2
+        }
+      ]
+    },
+    "B_segment_rule": {
+      "avg_score": 100.0,
+      "total_score": 500,
+      "max_score": 500,
+      "duration_s": 16.7,
+      "steps": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "modern": "Je-li dány dvě úsečky různých délek, odeber od delší úsečky úsečku rovnou té kratší.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.1
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "modern": "Nechť jsou AB a C dvě dané úsečky různých délek, přičemž AB je delší. Máme tedy odečíst od úsečky AB úsečku rovnou úsečce C.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.3
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "modern": "Z bodu A nechť vychází úsečka AD, která je rovna úsečce C; sestroje kružnici DEF se středem v A a poloměrem AD.",
+          "note": "Používáme konstrukční postupy I.2 (rovnost úseček) a III.3 (sestrojit kružnici).",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.7
+        },
+        {
+          "step": 3,
+          "part": "proof",
+          "modern": "Jelikož je bod A středem kružnice DEF, platí AE = AD. Protože také úsečka C je rovna úsečce AD, pak platí AE = C.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.2
+        },
+        {
+          "step": 4,
+          "part": "conclusion",
+          "modern": "Z dvou daných nestejných úseček AB a C je od větší úsečky AB odebrána úsečka AE, která se rovná menší úsečce C; což jsme měli právě dosáhnout.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.3
+        }
+      ]
+    },
+    "C_segment_glossary": {
+      "avg_score": 96.8,
+      "total_score": 484,
+      "max_score": 500,
+      "duration_s": 18.7,
+      "steps": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "modern": "Dány dvě různě dlouhé úsečky, oddělme od té delší úsečku rovnou té kratší.",
+          "note": "Používáme \"různě dlouhé\" místo \"nestejné\". Slovo \"odejměte\" nahrazujeme aktivním tvarem \"oddělme\", což je v geometrii přirozenější. Změna \"přímka\" na \"úsečka\" dle pokynů.",
+          "score": 100,
+          "issues": [],
+          "seconds": 4.2
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "modern": "Nechť jsou dány dvě různě dlouhé úsečky AB a C, přičemž AB je delší. Sestrojme na úsečce AB úsečku rovnou úsečce C.",
+          "note": "Použit výraz \"sestrojme\" pro vyjádření geometrické konstrukce.",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.7
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "modern": "Sestrojme na úsečce AB úsečku AD rovnou úsečce C. Ze středu A a poloměru AD popišme kružnici DEF.",
+          "note": "Použitý postup I.2 a Post.3 je uveden pro úplnost, není nutné ho v moderní terminologii uvádět.",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.7
+        },
+        {
+          "step": 3,
+          "part": "proof",
+          "modern": "Protože bod A je středem kružnice DEF, platí AE = AD. Tedy úsečka AE i úsečka AC jsou rovny úsečce AD a proto také AE = AC.",
+          "note": "Použitý přechod \"Tedy\" je v tomto kontextu vhodný pro plynulost textu.",
+          "score": 92,
+          "issues": [
+            "chybí písmena: C"
+          ],
+          "seconds": 3.7
+        },
+        {
+          "step": 4,
+          "part": "conclusion",
+          "modern": "Z dvou daných různě dlouhých úseček AB a AC oddělme od větší úsečky AB úsečku AE, která je rovna menší úsečce AC; což bylo třeba sestrojit.",
+          "note": "Q.E.F.",
+          "score": 92,
+          "issues": [
+            "chybí písmena: C"
+          ],
+          "seconds": 3.5
+        }
+      ]
+    },
+    "D_segment_fewshot": {
+      "avg_score": 96.8,
+      "total_score": 484,
+      "max_score": 500,
+      "duration_s": 17.5,
+      "steps": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "modern": "Nechť jsou dány dvě úsečky nestejné délky. Sestroj úsečku na větší úsečce tak, aby byla rovna menší úsečce.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.5
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "modern": "Nechť jsou AB a C dvě dané úsečky nestejné délky, přičemž AB je delší. Sestroj na úsečce AB úsečku taková délky, aby byla rovna úsečce C.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.5
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "modern": "V bodě A nechť leží úsečka AD, která má délku rovnou úsečce C; se středem A a poloměrem AD sestrojme kružnici DEF.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.3
+        },
+        {
+          "step": 3,
+          "part": "proof",
+          "modern": "Protože bod A je středem kružnice DEF, úsečka AE má stejnou délku jako úsečka AD (AE = AD). Úsečka AC také má stejnou délku jako úsečka AD. Tedy úsečka AE má stejnou délku jako úsečka AC (AE = AC).",
+          "note": "",
+          "score": 92,
+          "issues": [
+            "chybí písmena: C"
+          ],
+          "seconds": 3.7
+        },
+        {
+          "step": 4,
+          "part": "conclusion",
+          "modern": "Z dvou daných nestejných úseček AB a AC odeber z větší úsečky úsečku o délce menší úsečky AC, čímž vznikne úsečka AE. To je přesně to, co bylo třeba sestrojit.",
+          "note": "",
+          "score": 92,
+          "issues": [
+            "chybí písmena: C"
+          ],
+          "seconds": 3.5
+        }
+      ]
+    },
+    "E_hybrid_strict": {
+      "avg_score": 97.0,
+      "total_score": 485,
+      "max_score": 500,
+      "duration_s": 17.0,
+      "steps": [
+        {
+          "step": 0,
+          "part": "enunciation",
+          "modern": "Dány-li dvě úsečky nestejné délky, odděl od té delší úsečku rovnou té kratší.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.3
+        },
+        {
+          "step": 1,
+          "part": "setting_out",
+          "modern": "Nechť jsou dány dvě nestejné úsečky AB a C, přičemž větší je AB. Máme tedy oddělit od AB úsečku rovnou úsečce C.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.3
+        },
+        {
+          "step": 2,
+          "part": "construction",
+          "modern": "V bodě A nechť leží úsečka AD rovnající se úsečce C; sestrojeďme kružnici DEF se středem v A a poloměrem AD.",
+          "note": "Používáme postulat 3 pro konstrukci kružnice.",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.5
+        },
+        {
+          "step": 3,
+          "part": "proof",
+          "modern": "Jelikož je bod A středem kružnice DEF, platí AE = AD. Tedy každá z úseček AE a C se rovná úsečce AD, a proto i AE = C.",
+          "note": "",
+          "score": 85,
+          "issues": [
+            "chybí slovo 'úsečka'"
+          ],
+          "seconds": 3.6
+        },
+        {
+          "step": 4,
+          "part": "conclusion",
+          "modern": "Z dvou daných úseček AB a C, kde AB je delší než C, byla oddělena úsečka AE, která se rovná úsečce C; což bylo třeba sestrojit.",
+          "note": "",
+          "score": 100,
+          "issues": [],
+          "seconds": 3.3
+        }
+      ]
+    }
+  }
+}

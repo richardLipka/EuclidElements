@@ -1,0 +1,147 @@
+{
+  "file": "data/book2_aligned.json",
+  "propositions_checked": 14,
+  "errors": [
+    "[II.2#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.2#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.5#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.5#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.6#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.6#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.7#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.7#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.8#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.8#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.9#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.9#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.10#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.10#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.11#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.11#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.12#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.12#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.13#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.13#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[II.14#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[II.14#step3(conclusion)] Chybí vrstva 'cs'."
+  ],
+  "warnings": [
+    "[II.1] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.2] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.3] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.3#step1(setting_out)] Přežívající archaismus z r. 1907 v cs_mod: 'pravím'",
+    "[II.4] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.4#step1(setting_out)] Přežívající archaismus z r. 1907 v cs_mod: 'pravím'",
+    "[II.4#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (118/1608 znaků, poměr 0.07) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.4#step2(proof)] Přežívající archaismus z r. 1907 v cs_mod: 'pravím'",
+    "[II.5] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.5#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (274/858 znaků, poměr 0.32) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.6] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.6#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (172/879 znaků, poměr 0.20) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.7] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.7#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (310/782 znaků, poměr 0.40) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.8] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.8#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (169/2003 znaků, poměr 0.08) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.9] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.9#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (303/2359 znaků, poměr 0.13) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.10] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.10#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (377/2675 znaků, poměr 0.14) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.11] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.11#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (225/1145 znaků, poměr 0.20) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.12] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.12#step3(conclusion)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 47'",
+    "[II.13] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.13#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (264/670 znaků, poměr 0.39) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.14] Chybí definice negativních podmínek (negative_conditions).",
+    "[II.14#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (380/1428 znaků, poměr 0.27) — zkontrolujte uříznutí OCR/Gemma!",
+    "[II.14#step3(conclusion)] Nevhodný překlad / kalk v cs_mod: 'K. E. F.'"
+  ],
+  "stats": {
+    "II.1": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.2": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 1
+    },
+    "II.3": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "II.4": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 4
+    },
+    "II.5": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.6": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.7": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.8": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.9": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.10": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.11": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.12": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.13": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "II.14": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 3
+    }
+  },
+  "total_segments": 56,
+  "total_footnotes": 0
+}

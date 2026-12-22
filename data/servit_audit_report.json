@@ -1,0 +1,5520 @@
+{
+  "summary": {
+    "foundations": 53,
+    "propositions": 115,
+    "segments": 605,
+    "total_issues": 449,
+    "by_type": {
+      "high_overlap": 66,
+      "stray_symbol": 245,
+      "length_ratio_mod": 54,
+      "unknown_point_label": 57,
+      "length_ratio_en": 24,
+      "footnote_marker": 1,
+      "stray_quotes": 1,
+      "bad_punct": 1
+    },
+    "by_book": {
+      "1": 188,
+      "2": 79,
+      "3": 123,
+      "4": 59
+    }
+  },
+  "issues": [
+    {
+      "book": 1,
+      "loc": "I.1[step=3,part=construction]",
+      "type": "high_overlap",
+      "other": "I.1[step=2,part=construction]",
+      "overlap": 0.83,
+      "cs": "a opět ze středu B poloměrem BA buď narýsován kruh ACE,",
+      "other_cs": "Ze středu A poloměrem AB buď narýsován kruh BCD,"
+    },
+    {
+      "book": 1,
+      "loc": "I.1[step=6,part=proof]",
+      "type": "high_overlap",
+      "other": "I.1[step=5,part=proof]",
+      "overlap": 0.83,
+      "cs": "ježto dále bod B je středem kruhu CAE, jest BC stejné s BA.",
+      "other_cs": "A ježto bod A je středem kruhu CDB, AC je stejné s AB;"
+    },
+    {
+      "book": 1,
+      "loc": "I.1[step=8,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.1[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Je tedy trojúhelník ABC rovnostranný a postaven jest na dané přímce omezené AB; což právě bylo vykonati.",
+      "other_cs": "Na dané přímce omezené postav trojúhelník rovnostranný."
+    },
+    {
+      "book": 1,
+      "loc": "I.2[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy bod B je středem kruhu CGH, BC = BG. Ježto dále bod D je středem kruhu GKL, DL = DG, z čehož DA = DB. Zbytek tedy AL = BG. Bylo pak dokázáno, že též "
+    },
+    {
+      "book": 1,
+      "loc": "I.3[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto bod A je středem kruhu DEF, AE = AD. Tedy každá z přímek AE a C rovná se AD, a tak i AE = C."
+    },
+    {
+      "book": 1,
+      "loc": "I.4[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť přikládáme-li △ABC na △DEF a klademe-li bod A na bod D a přímku AB na DE, také bod B bude krýti E, ježto AB = DE:"
+    },
+    {
+      "book": 1,
+      "loc": "I.4[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "a když AB bude krýti DE, též přímka AC bude krýti DF, ježto ∠BAC = ∠EDF; a tak i bod C bude krýti bod F, protože opět AC = DF."
+    },
+    {
+      "book": 1,
+      "loc": "I.4[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "a tak i celý trojúhelník ABC bude se krýti s celým △DEF a bude mu roven, i ostatní úhly budou se krýti s úhly ostatními a budou jim rovny, ∠ABC = ∠DEF, ∠ACB = ∠"
+    },
+    {
+      "book": 1,
+      "loc": "I.4[step=6,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "[",
+      "cs": "Když tedy mají dva trojúhelníky — —. [Pozn. Servíta: Eukl. opakuje do slova jako v záhlaví.]"
+    },
+    {
+      "book": 1,
+      "loc": "I.5[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Trojúhelníkem rovnoramenným buď ABC, rameno AB buď = AC, a prodlouženy buďte přímky AB, AC o přímky BD, CE; pravím, že ∠ABC = ∠ACB a ∠CBD = ∠BCE."
+    },
+    {
+      "book": 1,
+      "loc": "I.5[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy AF = AG, jakož i AB = AC, obě ovšem strany FA, AC střídavě stejné jsou s oběma GA, AB; také společný úhel svírají, totiž ∠FAG; základna tedy FC = BG "
+    },
+    {
+      "book": 1,
+      "loc": "I.5[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto celé AF rovno celému AG, z čehož AB = AC, zbytek tedy BF = CG. Dokázáno však, že též FC = GB, patrně obě, BF i FC, oběma, CG i GB, střídavě se rovnají; "
+    },
+    {
+      "book": 1,
+      "loc": "I.5[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy celý ∠ABG úhlu ACF ukázal se rovným, z nichž ∠CBG = ∠BCF, zbývající tedy ∠ABC rovná se zbývajícímu ∠ACB, a jsou při základně trojúhelníku ABC. Dokázá"
+    },
+    {
+      "book": 1,
+      "loc": "I.6[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Trojúhelníkem, majícím ∠ABC = ∠ACB, budiž ABC; pravím, že i strana AB = AC."
+    },
+    {
+      "book": 1,
+      "loc": "I.6[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy DB = AC a společnou jest BC, tož DB a BC s AC a CB jednotlivě stejné jsou, a ∠DBC = ∠ACB; tedy základna DC = AB, a △DBC = △ACB, menší většímu, což ne"
+    },
+    {
+      "book": 1,
+      "loc": "I.7[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť možno-li to, zřízeny buďte na téže přímce AB týmž dvěma přímkám AC, CB jiné jednotlivě rovné přímky AD, DB z jiného a jiného bodu C a D, na téže straně ty"
+    },
+    {
+      "book": 1,
+      "loc": "I.7[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy AC = AD, též ∠ACD = ∠ADC; větší tedy jest ∠ADC než ∠DCB, tedy ∠CDB jest mnohem větší než ∠DCB."
+    },
+    {
+      "book": 1,
+      "loc": "I.7[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto zase CB = DB, také ∠CDB = ∠DCB; ukázalo se však, že nad něj dokonce mnohem jest větší; což právě jest nemožné."
+    },
+    {
+      "book": 1,
+      "loc": "I.7[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.15,
+      "len_cs": 24,
+      "len_mod": 161,
+      "cs": "Tedy na téže přímce — —.",
+      "cs_mod": "Na téže úsečce tedy nelze na téže straně ze dvou různých bodů sestrojit dvě jiné úsečky po řadě rovné původním se stejnými krajními body, což bylo třeba dokázat"
+    },
+    {
+      "book": 1,
+      "loc": "I.8[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dvěma trojúhelníky buďtež ABC a DEF a mějte dvě strany AB, AC dvěma stranám DE, DF střídavě rovné, totiž AB = DE, AC = DF, a mějtež i základnu BC rovnu základně"
+    },
+    {
+      "book": 1,
+      "loc": "I.8[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť přiložíme-li △ABC na △DEF, kladuce bod B na bod E a přímku BC na EF, také bod C bude se krýti s bodem F, ježto BC = EF."
+    },
+    {
+      "book": 1,
+      "loc": "I.8[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.19,
+      "len_cs": 36,
+      "len_mod": 187,
+      "cs": "Když mají tedy dva trojúhelníky — —.",
+      "cs_mod": "Když mají tedy dva trojúhelníky △ABC a △DEF dvě a dvě strany shodné, a také základny BC a EF jsou shodné, pak i úhly sevřené těmito shodnými stranami budou shod"
+    },
+    {
+      "book": 1,
+      "loc": "I.9[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť ježto AD = AE a AF společnou, tož obě přímky DA, AF oběma EA, AF střídavě rovny jsou. Též základna DF rovná se základně EF; tedy ∠DAF = ∠EAF (I. VIII.)."
+    },
+    {
+      "book": 1,
+      "loc": "I.10[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť ježto AC = CB, společnou pak CD, obě tedy AC, CD oběma BC, CD jsou střídavě rovny; též ∠ACD = ∠BCD; tedy základna AD rovná se základně BD."
+    },
+    {
+      "book": 1,
+      "loc": "I.11[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Vezměmež na AC kterýkoli bod D a odřízněme CE = CD a zřiďme na DE trojúhelník rovnostranný FDE a veďme FC; pravím, že CF na dané přímce AB z daného na ní bodu C"
+    },
+    {
+      "book": 1,
+      "loc": "I.11[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tož obě strany DC, CF jsou střídavě rovny oběma EC, CF a základna DF = FE, tedy úhel DCF = ECF a jsou vedlejší (výplňkové). Když pak se postaví přímka na přímku"
+    },
+    {
+      "book": 1,
+      "loc": "I.12[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.12[step=0,part=enunciation]",
+      "overlap": 0.89,
+      "cs": "Danou přímkou neomezenou budiž AB, daným pak bodem mimo ni C; tož má se k dané přímce neomezené AB z daného bodu C mimo ni spustiti kolmice.",
+      "other_cs": "K dané přímce neomezené budiž z daného bodu mimo ni spuštěna kolmice."
+    },
+    {
+      "book": 1,
+      "loc": "I.12[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť ježto GH = HE, HC pak společná, patrně obě přímky GH, HC rovny jsou jednotlivě oběma EH, CH, též základna CG = CE; tedy úhel CHG = EHC. Když pak se postav"
+    },
+    {
+      "book": 1,
+      "loc": "I.12[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.12[step=0,part=enunciation]",
+      "overlap": 0.89,
+      "cs": "K dané tedy přímce neomezené AB z daného mimo ni bodu C spuštěna jest kolmice CH; což právě bylo vykonati.",
+      "other_cs": "K dané přímce neomezené budiž z daného bodu mimo ni spuštěna kolmice."
+    },
+    {
+      "book": 1,
+      "loc": "I.13[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že úhly CBA, ABD jsou buď dva pravé, buď dvěma pravým rovné. Jestli tedy ∠CBA = ∠ABD, jsou to dva pravé. Pakli ne, veďme z bodu B ku přímce CD kolmici B"
+    },
+    {
+      "book": 1,
+      "loc": "I.13[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dále, ježto ∠DBA = ∠DBE + ∠EBA, k oběma přičtěme ABC; tedy ∠DBA + ABC = ∠DBE + ∠EBA + ABC. Ukázalo pak se, že i ∠CBE + ∠EBD týmž třem se rovnají. Veličiny však "
+    },
+    {
+      "book": 1,
+      "loc": "I.13[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ABC",
+      "unknown_chars": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "tedy též ∠DBA, ABC rovnají se dvěma pravým."
+    },
+    {
+      "book": 1,
+      "loc": "I.13[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "DBA",
+      "unknown_chars": [
+        "B",
+        "A"
+      ],
+      "ref_pts": [],
+      "cs": "tedy též ∠DBA, ABC rovnají se dvěma pravým."
+    },
+    {
+      "book": 1,
+      "loc": "I.14[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "BD",
+      "unknown_chars": [
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "Podobně ovšem dokážeme, že žádná jiná kromě BD; tedy CB je v přímce ku BD."
+    },
+    {
+      "book": 1,
+      "loc": "I.14[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "CB",
+      "unknown_chars": [
+        "C",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "Podobně ovšem dokážeme, že žádná jiná kromě BD; tedy CB je v přímce ku BD."
+    },
+    {
+      "book": 1,
+      "loc": "I.15[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že ∠AEC = ∠DEB a ∠CEB = ∠AED. Neboť přímka AE stojí na přímce CD tvoříc úhly CEA, AED, tedy ∠CEA + ∠AED = 2R; dále ježto přímka DE stojí na přímce AB tv"
+    },
+    {
+      "book": 1,
+      "loc": "I.15[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy ∠AED = ∠AED - ∠DEB. Odečten buď společný ∠AED; zbývající tedy ∠CEA = ∠BED."
+    },
+    {
+      "book": 1,
+      "loc": "I.15[step=4,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Podobně ovšem se dokáže, že též ∠CEB = ∠DEA."
+    },
+    {
+      "book": 1,
+      "loc": "I.15[step=4,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.28,
+      "len_cs": 44,
+      "len_en": 156,
+      "cs": "Podobně ovšem se dokáže, že též ∠CEB = ∠DEA.",
+      "en": "[Porism. From this it is manifest that, if two straight lines cut one another, they will make the angles at the point of section equal to four right angles."
+    },
+    {
+      "book": 1,
+      "loc": "I.15[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.28,
+      "len_cs": 44,
+      "len_mod": 158,
+      "cs": "Podobně ovšem se dokáže, že též ∠CEB = ∠DEA.",
+      "cs_mod": "Protínají-li se tedy dvě přímky, jsou vrcholové úhly rovny, což bylo třeba dokázat. [Dodatek: součet všech úhlů kolem průsečíku se rovná čtyřem pravým úhlům.]"
+    },
+    {
+      "book": 1,
+      "loc": "I.15[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "CEB",
+      "unknown_chars": [
+        "C",
+        "E",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "Podobně ovšem se dokáže, že též ∠CEB = ∠DEA."
+    },
+    {
+      "book": 1,
+      "loc": "I.15[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "DEA",
+      "unknown_chars": [
+        "D",
+        "E",
+        "A"
+      ],
+      "ref_pts": [],
+      "cs": "Podobně ovšem se dokáže, že též ∠CEB = ∠DEA."
+    },
+    {
+      "book": 1,
+      "loc": "I.16[step=1,part=setting_out]",
+      "type": "length_ratio_en",
+      "ratio": 2.33,
+      "len_cs": 154,
+      "len_en": 66,
+      "cs": "Trojúhelníkem buď ABC, a prodloužena budiž i jedna jeho strana BC do D; říkám, že vnější úhel ACD větší jest než kterýkoli protější úhel vnitřní CBA, BAC.",
+      "en": "Let ABC be a triangle, and let one side of it BC be produced to D;"
+    },
+    {
+      "book": 1,
+      "loc": "I.16[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "[",
+      "cs": "Rozpůlena budiž AC v E [I. 10], a spojnice BE prodloužena budiž (v přímce) do F; ať EF jest rovno BE[I. 3], vedena budiž spojnice FC [Post. 1], a buď AC prodlou"
+    },
+    {
+      "book": 1,
+      "loc": "I.16[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "[",
+      "cs": "Ježto tedy AE jest rovno EC, a BE rovno EF, pak strany AE, EB jsou rovny stranám CE, EF, a úhel AEB jest roven úhlu FEC, neboť jsou vrcholové; [I. 15] zčehož pa"
+    },
+    {
+      "book": 1,
+      "loc": "I.16[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "[",
+      "cs": "Avšak úhel ECD jest větší než úhel ECF; [C. N. 5] tehdy úhel ACD jest větší než úhel BAE. Podobně ovšem, když se rozpůlí BC, též úhel BCG, t. j."
+    },
+    {
+      "book": 1,
+      "loc": "I.16[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.09,
+      "len_cs": 10,
+      "len_mod": 117,
+      "cs": "ACD > ABC.",
+      "cs_mod": "V každém trojúhelníku je tedy vnější úhel větší než každý z obou protilehlých vnitřních úhlů, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.16[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ABC",
+      "unknown_chars": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "ACD > ABC."
+    },
+    {
+      "book": 1,
+      "loc": "I.16[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ACD",
+      "unknown_chars": [
+        "A",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "ACD > ABC."
+    },
+    {
+      "book": 1,
+      "loc": "I.17[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.17[step=0,part=enunciation]",
+      "overlap": 0.89,
+      "cs": "Trojúhelníkem budiž ABC; pravím, že v trojúhelníku ABC součet kterýchkoli dvou úhlů jest menší dvou pravých.",
+      "other_cs": "V každém trojúhelníku součet kterýchkoli dvou úhlů jest menší dvou pravých."
+    },
+    {
+      "book": 1,
+      "loc": "I.17[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže budiž BC prodloužena do D. A ježto v △ABC vnějším úhlem jest ACD, jest větší vnitřního a protějšího ABC, spolu pak přičtěme ACB; tedy (ACD + ACB) > (ABC + "
+    },
+    {
+      "book": 1,
+      "loc": "I.17[step=3,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.29,
+      "len_cs": 31,
+      "len_mod": 108,
+      "cs": "Tedy v každém trojúhelníku — —.",
+      "cs_mod": "V každém trojúhelníku je tedy součet kterýchkoli dvou úhlů menší než dva pravé úhly, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.18[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že též úhel ABC jest větší než BCA. Nuže ježto AC > AB, odřízněme AD = AB a veďme BD. A ježto vnějším úhlem trojúhelníku BCD jest ADB, jest větší úhlu v"
+    },
+    {
+      "book": 1,
+      "loc": "I.18[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.18[step=2,part=proof]",
+      "overlap": 0.86,
+      "cs": "mnohem větší tedy jest ABC než ACB.",
+      "other_cs": "pravím, že též úhel ABC jest větší než BCA. Nuže ježto AC > AB, odřízněme AD = AB a veďme BD. A ježto vnějším úhlem trojúhelníku BCD jest AD"
+    },
+    {
+      "book": 1,
+      "loc": "I.18[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ABC",
+      "unknown_chars": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "mnohem větší tedy jest ABC než ACB."
+    },
+    {
+      "book": 1,
+      "loc": "I.18[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ACB",
+      "unknown_chars": [
+        "A",
+        "C",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "mnohem větší tedy jest ABC než ACB."
+    },
+    {
+      "book": 1,
+      "loc": "I.19[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že též strana AC delší je než strana AB. Neboť není-li tomu tak, buď ovšem AC = AB, nebo AC < AB. Stejnou zajisté není AC s AB, neboť stejným by byl též"
+    },
+    {
+      "book": 1,
+      "loc": "I.19[step=3,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.3,
+      "len_cs": 26,
+      "len_mod": 88,
+      "cs": "Jest tedy AC delší než AB.",
+      "cs_mod": "V každém trojúhelníku tedy leží proti většímu úhlu delší strana, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.19[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AB",
+      "unknown_chars": [
+        "A",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "Jest tedy AC delší než AB."
+    },
+    {
+      "book": 1,
+      "loc": "I.19[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AC",
+      "unknown_chars": [
+        "A",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "Jest tedy AC delší než AB."
+    },
+    {
+      "book": 1,
+      "loc": "I.20[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže budiž trojúhelníkem ABC; pravím, že v trojúhelníku ABC kterékoli dvě strany (dohromady) delší jsou než zbývající, t. j. (BA + AC) > BC, (AB + BC) > AC, (BC"
+    },
+    {
+      "book": 1,
+      "loc": "I.20[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.20[step=0,part=enunciation]",
+      "overlap": 0.73,
+      "cs": "Nuže budiž trojúhelníkem ABC; pravím, že v trojúhelníku ABC kterékoli dvě strany (dohromady) delší jsou než zbývající, t. j. (BA + AC) > BC,",
+      "other_cs": "V každém trojúhelníku kterékoli dvě strany (součtem) jsou delší než strana zbývající."
+    },
+    {
+      "book": 1,
+      "loc": "I.20[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže budiž BA prodloužena do bodu D a učiňme AD = AC a veďme spojnici DC. Ježto tedy DA = AC, také ∠ADC = ∠ACD; tedy ∠BCD > ∠ADC; a ježto v trojúhelníku BCD ∠BC"
+    },
+    {
+      "book": 1,
+      "loc": "I.20[step=3,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.29,
+      "len_cs": 31,
+      "len_mod": 107,
+      "cs": "Tedy v každém trojúhelníku — —.",
+      "cs_mod": "V každém trojúhelníku je tedy součet kterýchkoli dvou stran větší než strana třetí, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "spolu přibeřme EC; tedy (BA + AC) > (BE + EC)."
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=3,part=proof]",
+      "type": "length_ratio_en",
+      "ratio": 0.17,
+      "len_cs": 46,
+      "len_en": 276,
+      "cs": "spolu přibeřme EC; tedy (BA + AC) > (BE + EC).",
+      "en": "therefore BA, AC are greater than BE, EC. Again, since, in the triangle CED, the two sides CE, ED are greater than CD, let DB be added to each; therefore CE, EB"
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Dále, ježto v △CED dvě strany CE a ED jsou větší než CD, spolu přibeřme DB; tedy (CE + EB) > (CD + DB). Avšak ukázalo se, že (BA + AC) > (BE + EC);"
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.25,
+      "len_cs": 43,
+      "len_mod": 170,
+      "cs": "tedy BA a AC mnohem delší jsou než BD a DC.",
+      "cs_mod": "Úsečky sestrojené uvnitř trojúhelníku od krajních bodů jedné strany mají tedy menší součet délek než zbývající dvě strany, ale svírají větší úhel, což bylo třeb"
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AC",
+      "unknown_chars": [
+        "A",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "tedy BA a AC mnohem delší jsou než BD a DC."
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "BA",
+      "unknown_chars": [
+        "B",
+        "A"
+      ],
+      "ref_pts": [],
+      "cs": "tedy BA a AC mnohem delší jsou než BD a DC."
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "BD",
+      "unknown_chars": [
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "tedy BA a AC mnohem delší jsou než BD a DC."
+    },
+    {
+      "book": 1,
+      "loc": "I.21[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "DC",
+      "unknown_chars": [
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "tedy BA a AC mnohem delší jsou než BD a DC."
+    },
+    {
+      "book": 1,
+      "loc": "I.22[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Buďte danými třemi přímkami A, B, C, z nichž dvě kterékoli spolu větší buďte než zbývající, tedy (A + B) > C, (A + C) > B a též (B + C) > A; tož má se z přímek "
+    },
+    {
+      "book": 1,
+      "loc": "I.22[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Mějme nějakou přímku DE, při D omezenou, při E pak neomezenou a odřízněme DF = A, FG = B, GH = C, a ze středu F poloměrem FD opišme kruh DKL; dále ze středu G p"
+    },
+    {
+      "book": 1,
+      "loc": "I.22[step=3,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že ze tří přímek, stejných s A, B, C, je sestrojen trojúhelník KFG. Neboť ježto F je středem kruhu DKL, jest FD = FK; avšak FD = A; tedy i KF = A."
+    },
+    {
+      "book": 1,
+      "loc": "I.22[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dále, ježto G je středem kruhu LKH, jest GH = GK; avšak GH = C, tedy i GK = C. Avšak i FG = B; tedy tři přímky KF, FG, GK stejné jsou s A, B, C."
+    },
+    {
+      "book": 1,
+      "loc": "I.23[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tož má se na dané přímce AB a v bodě na ní A sestrojiti úhel přímkový danému úhlu přímkovému DCE rovný. Vezměme na obou CD, CE kterékoli body D, E a veďme spojn"
+    },
+    {
+      "book": 1,
+      "loc": "I.23[step=2,part=proof]",
+      "type": "high_overlap",
+      "other": "I.23[step=0,part=enunciation]",
+      "overlap": 0.82,
+      "cs": "tož má se na dané přímce AB a v bodě na ní A sestrojiti úhel přímkový danému úhlu přímkovému DCE rovný. Vezměme na obou CD, CE kterékoli bod",
+      "other_cs": "Na dané přímce a z daného na ní bodu má se sestrojiti přímkový úhel danému úhlu přímkovému rovný."
+    },
+    {
+      "book": 1,
+      "loc": "I.23[step=3,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy obě DC, CE rovnají se jednotlivě oběma FA, AG i základna DE = FG, tedy úhel DCE = FAG."
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dvěma trojúhelníky buďtež ABC, DEF a dvě strany AB, AC buďte střídavě stejné s DE, DF, totiž AB = DE, AC = DF, úhel pak buď při A větší než při D; pravím, že té"
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 2.29,
+      "len_cs": 195,
+      "len_mod": 85,
+      "cs": "Dvěma trojúhelníky buďtež ABC, DEF a dvě strany AB, AC buďte střídavě stejné s DE, DF, totiž AB = DE, AC = DF, úhel pak buď při A větší než při D; pravím, že té",
+      "cs_mod": "Nechť jsou △ABC a △DEF dva trojúhelníky, v nichž AB = DE, AC = DF a úhel ∠BAC > ∠EDF."
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť ježto BAC > EDF, sestrojme na přímce DE a z bodu D na ní ∠EDG = ∠BAC a veďme DG = AC = DF a spojnice EG, FG. Ježto tedy AB = DE a AC = DG, tož obě BA, AC "
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "také úhel BAC = EDG; tedy základna BC = EG. Dále, ježto DF = DG, totiž též úhel DGF = DFG; tedy úhel DFG > EGF, tedy mnohem větší jest úhel EFG než EGF. A ježto"
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=3,part=proof]",
+      "type": "unknown_point_label",
+      "token": "BAC",
+      "unknown_chars": [
+        "A"
+      ],
+      "ref_pts": [
+        "BC",
+        "DF",
+        "DFG",
+        "DG",
+        "DGF",
+        "EF",
+        "EFG",
+        "EG",
+        "EGF"
+      ],
+      "cs": "také úhel BAC = EDG; tedy základna BC = EG. Dále, ježto DF = DG, totiž též úhel DGF = DFG; tedy úhel DFG > EGF, tedy mnohem větší jest úhel EFG než EGF. A ježto"
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=4,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Avšak EG = BC, tedy BC > EF."
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.22,
+      "len_cs": 28,
+      "len_mod": 128,
+      "cs": "Avšak EG = BC, tedy BC > EF.",
+      "cs_mod": "Má-li tedy jeden ze dvou trojúhelníků se dvěma rovnými stranami větší sevřený úhel, má i delší základnu, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "BC",
+      "unknown_chars": [
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "Avšak EG = BC, tedy BC > EF."
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "EF",
+      "unknown_chars": [
+        "F"
+      ],
+      "ref_pts": [],
+      "cs": "Avšak EG = BC, tedy BC > EF."
+    },
+    {
+      "book": 1,
+      "loc": "I.24[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "EG",
+      "unknown_chars": [
+        "G"
+      ],
+      "ref_pts": [],
+      "cs": "Avšak EG = BC, tedy BC > EF."
+    },
+    {
+      "book": 1,
+      "loc": "I.25[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dvěma trojúhelníky buďtež ABC, DEF a mějte dvě strany AB, AC střídavě rovné dvěma stranám DE, DF, totiž AB = DE, AC = DF, základna však BC buď delší než EF; pra"
+    },
+    {
+      "book": 1,
+      "loc": "I.25[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť není-li tomu tak, buď jest mu roven buď menší; stejný ovšem není ∠BAC jako ∠EDF, neboť byla by též základna BC = EF (I. IV.); není však. Tedy není ∠BAC = "
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dvěma trojúhelníky buďtež ABC, DEF a mějtež úhly ABC, BCA dvěma úhlům DEF, EFD střídavě rovné, totiž ∠ABC = ∠DEF a ∠BCA = ∠EFD a mějtež i jednu stranu jedné str"
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 2.5,
+      "len_cs": 363,
+      "len_mod": 145,
+      "cs": "Dvěma trojúhelníky buďtež ABC, DEF a mějtež úhly ABC, BCA dvěma úhlům DEF, EFD střídavě rovné, totiž ∠ABC = ∠DEF a ∠BCA = ∠EFD a mějtež i jednu stranu jedné str",
+      "cs_mod": "Nechť mají trojúhelníky △ABC a △DEF rovny úhly ∠ABC = ∠DEF a ∠BCA = ∠EFD, a nejprve nechť se rovnají strany přilehlé k těmto úhlům, tedy BC = EF."
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť není-li AB = DE, jedna z nich jest větší. Buď větší AB a buď BG = DE a vedena buď spojnice GC. Ježto tedy BG = DE, jakož i BC = EF, obě ovšem BG, BC s DE,"
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=2,part=proof]",
+      "type": "length_ratio_mod",
+      "ratio": 3.12,
+      "len_cs": 453,
+      "len_mod": 145,
+      "cs": "Neboť není-li AB = DE, jedna z nich jest větší. Buď větší AB a buď BG = DE a vedena buď spojnice GC. Ježto tedy BG = DE, jakož i BC = EF, obě ovšem BG, BC s DE,",
+      "cs_mod": "Tvrdím, že pak platí i AB = DE, AC = DF a ∠BAC = ∠EDF. Kdyby AB ≠ DE, byla by jedna z nich delší; nechť je delší AB, oddělme BG = DE a spojme GC."
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy stejná. Jest pak též BC = EF; tož obě AB, BC oběma DE, EF jednotlivě rovny jsou, i ∠ABC = ∠DEF; základna tedy AC = DF, i zbývající ∠BAC roven zbývajícímu ∠"
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím opět, že též zbývající strany zbývajícím stranám budou rovny, tj. AC = DF, BC = EF, a rovněž zbývající úhel ∠BAC = ∠EDF. Neboť není-li BC = EF, jedna z n"
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=4,part=proof]",
+      "type": "length_ratio_mod",
+      "ratio": 3.75,
+      "len_cs": 499,
+      "len_mod": 133,
+      "cs": "pravím opět, že též zbývající strany zbývajícím stranám budou rovny, tj. AC = DF, BC = EF, a rovněž zbývající úhel ∠BAC = ∠EDF. Neboť není-li BC = EF, jedna z n",
+      "cs_mod": "Dále nechť se rovnají strany ležící proti stejným úhlům, tedy AB = DE. Kdyby BC ≠ EF, nechť je delší BC, oddělme BH = EF a spojme AH."
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tož v △AHC vnější ∠BHA rovná se vnitřnímu protějšímu ∠BCA; což právě nemožno (I. XVI.). Tedy BC není nestejná s EF. Avšak AB = DE. Obě patrně AB, BC jsou střída"
+    },
+    {
+      "book": 1,
+      "loc": "I.26[step=6,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.24,
+      "len_cs": 36,
+      "len_mod": 150,
+      "cs": "Když mají tedy dva trojúhelníky — —.",
+      "cs_mod": "Dva trojúhelníky se dvěma stejnými úhly a jednou odpovídající stranou stejnou mají tedy rovny i zbývající strany a třetí úhel, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.27[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AB",
+      "unknown_chars": [
+        "A",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "Tedy přímky AB a CD jsou rovnoběžné; což bylo dokázati."
+    },
+    {
+      "book": 1,
+      "loc": "I.27[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "CD",
+      "unknown_chars": [
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "Tedy přímky AB a CD jsou rovnoběžné; což bylo dokázati."
+    },
+    {
+      "book": 1,
+      "loc": "I.28[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.28[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Nuže přímka EF protínajíc dvě přímky AB a CD tvoří úhel vnější EGB rovný úhlu vnitřnímu protějšímu GHD neb úhly vnitřní na téže straně BGH, ",
+      "other_cs": "Když přímka protínajíc přímky dvě tvoří úhel vnější rovný úhlu vnitřnímu protějšímu na téže straně (souhlasné úhly) neb úhly vnitřní na téže"
+    },
+    {
+      "book": 1,
+      "loc": "I.28[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že AB ∥ CD. Neboť ježto ∠EGB = ∠GHD a ∠EGB = ∠AGH, tedy též ∠AGH = ∠GHD, a jsou střídavé; tedy AB ∥ CD (I. XXVII.). Dále, ježto BGH + GHD = 2 R, jsou pa"
+    },
+    {
+      "book": 1,
+      "loc": "I.28[step=3,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.17,
+      "len_cs": 13,
+      "len_mod": 77,
+      "cs": "tedy AB ∥ CD.",
+      "cs_mod": "V obou případech jsou tedy přímky AB a CD rovnoběžné, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=1,part=setting_out]",
+      "type": "length_ratio_en",
+      "ratio": 2.83,
+      "len_cs": 204,
+      "len_en": 72,
+      "cs": "Nuže protínej rovnoběžky AB, CD přímka EF; pravím, že tvoří střídavé úhly AGH, GHD stejné a vnější úhel EGB rovný vnitřnímu protějšímu GHD a vnitřní na téže str",
+      "en": "For let the straight line EF fall on the parallel straight lines AB, CD;"
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.29[step=0,part=enunciation]",
+      "overlap": 0.89,
+      "cs": "Nuže protínej rovnoběžky AB, CD přímka EF; pravím, že tvoří střídavé úhly AGH, GHD stejné a vnější úhel EGB rovný vnitřnímu protějšímu GHD a",
+      "other_cs": "Přímka protínající rovnoběžky tvoří střídavé úhly navzájem stejné a úhel vnější rovný vnitřnímu protějšímu a vnitřní na téže straně dvěma pr"
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=1,part=setting_out]",
+      "type": "unknown_point_label",
+      "token": "AGH",
+      "unknown_chars": [
+        "G",
+        "H"
+      ],
+      "ref_pts": [
+        "AB",
+        "CD",
+        "EF"
+      ],
+      "cs": "Nuže protínej rovnoběžky AB, CD přímka EF; pravím, že tvoří střídavé úhly AGH, GHD stejné a vnější úhel EGB rovný vnitřnímu protějšímu GHD a vnitřní na téže str"
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=1,part=setting_out]",
+      "type": "unknown_point_label",
+      "token": "BGH",
+      "unknown_chars": [
+        "G",
+        "H"
+      ],
+      "ref_pts": [
+        "AB",
+        "CD",
+        "EF"
+      ],
+      "cs": "Nuže protínej rovnoběžky AB, CD přímka EF; pravím, že tvoří střídavé úhly AGH, GHD stejné a vnější úhel EGB rovný vnitřnímu protějšímu GHD a vnitřní na téže str"
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=1,part=setting_out]",
+      "type": "unknown_point_label",
+      "token": "EGB",
+      "unknown_chars": [
+        "G"
+      ],
+      "ref_pts": [
+        "AB",
+        "CD",
+        "EF"
+      ],
+      "cs": "Nuže protínej rovnoběžky AB, CD přímka EF; pravím, že tvoří střídavé úhly AGH, GHD stejné a vnější úhel EGB rovný vnitřnímu protějšímu GHD a vnitřní na téže str"
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=1,part=setting_out]",
+      "type": "unknown_point_label",
+      "token": "GHD",
+      "unknown_chars": [
+        "G",
+        "H"
+      ],
+      "ref_pts": [
+        "AB",
+        "CD",
+        "EF"
+      ],
+      "cs": "Nuže protínej rovnoběžky AB, CD přímka EF; pravím, že tvoří střídavé úhly AGH, GHD stejné a vnější úhel EGB rovný vnitřnímu protějšímu GHD a vnitřní na téže str"
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť není-li ∠AGH = ∠GHD, jeden z nich jest větší. Větším buď AGH; společným buď BGH; tedy (AGH + BGH) > (BGH + GHD). Avšak AGH + BGH = 2R."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=2,part=proof]",
+      "type": "length_ratio_en",
+      "ratio": 0.26,
+      "len_cs": 140,
+      "len_en": 545,
+      "cs": "Neboť není-li ∠AGH = ∠GHD, jeden z nich jest větší. Větším buď AGH; společným buď BGH; tedy (AGH + BGH) > (BGH + GHD). Avšak AGH + BGH = 2R.",
+      "en": "I say that it makes the alternate angles AGH, GHD equal, the exterior angle EGB equal to the interior and opposite angle GHD, and the interior angles on the sam"
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Tedy (BGH + GHD) < 2R. Avšak ramena úhlů menších než dva pravé, prodlužovány jsouce do nekonečna, se stýkají; tedy AB, CD, prodlužovány jsouce do nekonečna, se "
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy roven. Avšak AGH = EGB; tedy též EGB = GHD. Společným buď BGH; tedy EGB + BGH = BGH + GHD."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=5,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Avšak EGB + BGH = 2R; tedy též AGH + GHD = 2R."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.29[step=4,part=proof]",
+      "overlap": 1.0,
+      "cs": "Avšak EGB + BGH = 2R; tedy též AGH + GHD = 2R.",
+      "other_cs": "tedy roven. Avšak AGH = EGB; tedy též EGB = GHD. Společným buď BGH; tedy EGB + BGH = BGH + GHD."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AGH",
+      "unknown_chars": [
+        "A",
+        "G",
+        "H"
+      ],
+      "ref_pts": [],
+      "cs": "Avšak EGB + BGH = 2R; tedy též AGH + GHD = 2R."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "BGH",
+      "unknown_chars": [
+        "B",
+        "G",
+        "H"
+      ],
+      "ref_pts": [],
+      "cs": "Avšak EGB + BGH = 2R; tedy též AGH + GHD = 2R."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "EGB",
+      "unknown_chars": [
+        "G",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "Avšak EGB + BGH = 2R; tedy též AGH + GHD = 2R."
+    },
+    {
+      "book": 1,
+      "loc": "I.29[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "GHD",
+      "unknown_chars": [
+        "G",
+        "H"
+      ],
+      "ref_pts": [],
+      "cs": "Avšak EGB + BGH = 2R; tedy též AGH + GHD = 2R."
+    },
+    {
+      "book": 1,
+      "loc": "I.30[step=1,part=setting_out]",
+      "type": "length_ratio_en",
+      "ratio": 0.3,
+      "len_cs": 28,
+      "len_en": 94,
+      "cs": "Buď AB i CD rovnoběžná s EF;",
+      "en": "Let each of the straight lines AB, CD be parallel to EF; I say that AB is also parallel to CD."
+    },
+    {
+      "book": 1,
+      "loc": "I.30[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že též AB je rovnoběžná s CD. Nuže protínej je přímka GK. A ježto rovnoběžky AB, EF protíná přímka GK, tedy ∠AGK = ∠GHF. Dále ježto rovnoběžky EF, CD pr"
+    },
+    {
+      "book": 1,
+      "loc": "I.31[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Vezměme na BC kterýkoli bod D a veďme spojnici AD; a sestrojen buď na přímce DA a v bodě na ní A ∠DAE = ∠ADC a přímka EA prodloužena buď o AF. A ježto AD protín"
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Trojúhelníkem buď ABC a jedna strana jeho BC prodloužena buď do D; pravím, že se vnější úhel ACD rovná dvěma vnitřním protějším CAB a ABC, a tři vnitřní úhly tr"
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=1,part=setting_out]",
+      "type": "length_ratio_en",
+      "ratio": 3.02,
+      "len_cs": 199,
+      "len_en": 66,
+      "cs": "Trojúhelníkem buď ABC a jedna strana jeho BC prodloužena buď do D; pravím, že se vnější úhel ACD rovná dvěma vnitřním protějším CAB a ABC, a tři vnitřní úhly tr",
+      "en": "Let ABC be a triangle, and let one side of it BC be produced to D;"
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 2.55,
+      "len_cs": 199,
+      "len_mod": 78,
+      "cs": "Trojúhelníkem buď ABC a jedna strana jeho BC prodloužena buď do D; pravím, že se vnější úhel ACD rovná dvěma vnitřním protějším CAB a ABC, a tři vnitřní úhly tr",
+      "cs_mod": "Nechť je dán trojúhelník △ABC a nechť je jeho strana BC prodloužena do bodu D."
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.32[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Trojúhelníkem buď ABC a jedna strana jeho BC prodloužena buď do D; pravím, že se vnější úhel ACD rovná dvěma vnitřním protějším CAB a ABC, a",
+      "other_cs": "V každém trojúhelníku, prodlouží-li se jedna strana, vnější úhel rovná se dvěma vnitřním protějším a tři úhly vnitřní rovnají se dvěma pravý"
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=2,part=construction]",
+      "type": "length_ratio_en",
+      "ratio": 0.3,
+      "len_cs": 116,
+      "len_en": 388,
+      "cs": "Nuže budiž bodem C vedena CE rovnoběžně s AB. A ježto AB ∥ CE a je protíná AC, střídavé úhly BAC, ACE jsou si rovny.",
+      "en": "I say that the exterior angle ACD is equal to the two interior and opposite angles CAB, ABC, and the three interior angles of the triangle ABC, BCA, CAB are equ"
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dále, ježto AB ∥ CE a je protíná přímka BD, vnější úhel ECD rovná se vnitřnímu protějšímu ABC (úhly souhlasné, I.29). Bylo však dokázáno, že též úhel ACE = BAC;"
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Společným buď úhel ACB; tedy úhly ACD + ACB = ABC + BCA + CAB. Avšak ACD + ACB = 2R; tedy též ACB + CBA + BAC = 2R."
+    },
+    {
+      "book": 1,
+      "loc": "I.32[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.32[step=0,part=enunciation]",
+      "overlap": 1.0,
+      "cs": "V každém tedy trojúhelníku, prodlouží-li se jedna strana, vnější úhel rovná se dvěma vnitřním protějším a tři vnitřní úhly rovnají se dvěma ",
+      "other_cs": "V každém trojúhelníku, prodlouží-li se jedna strana, vnější úhel rovná se dvěma vnitřním protějším a tři úhly vnitřní rovnají se dvěma pravý"
+    },
+    {
+      "book": 1,
+      "loc": "I.33[step=2,part=construction]",
+      "type": "length_ratio_en",
+      "ratio": 0.27,
+      "len_cs": 139,
+      "len_en": 512,
+      "cs": "pravím, že též AC, BD jsou stejné a rovnoběžné. Veďme spojnici BC. A ježto AB ∥ CD a je protíná BC, jsou střídavé úhly ABC, BCD sobě rovny.",
+      "en": "Let BC be joined. Then, since AB is parallel to CD, and BC has fallen upon them, the alternate angles ABC, BCD are equal to one another. [I. 29] And, since AB i"
+    },
+    {
+      "book": 1,
+      "loc": "I.33[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto AB = CD a společnou BC, tož obě strany AB, BC rovnají se oběma stranám BC, CD, a úhel ABC = úhlu BCD; základna tedy AC rovná se základně BD a trojúhelní"
+    },
+    {
+      "book": 1,
+      "loc": "I.34[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.34[step=0,part=enunciation]",
+      "overlap": 0.78,
+      "cs": "Buď rovnoběžníkem ACDB, úhlopříčkou jeho pak BC; pravím, že v rovnoběžníku ACDB protější strany i úhly jsou navzájem stejné a že úhlopříčka ",
+      "other_cs": "Rovnoběžníky mají protější strany i úhly navzájem stejné a úhlopříčkou se půlí."
+    },
+    {
+      "book": 1,
+      "loc": "I.34[step=2,part=proof]",
+      "type": "length_ratio_en",
+      "ratio": 0.18,
+      "len_cs": 156,
+      "len_en": 883,
+      "cs": "Neboť ježto AB ∥ CD a je protíná přímka BC, střídavé úhly ABC, BCD jsou si rovny. Dále, ježto AC ∥ BD a je protíná BC, střídavé úhly ACB, CBD jsou si rovny.",
+      "en": "For, since AB is parallel to CD, and the straight line BC has fallen upon them, the alternate angles ABC, BCD are equal to one another. [I. 29] Again, since AC "
+    },
+    {
+      "book": 1,
+      "loc": "I.34[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Oba zajisté trojúhelníky ABC, BCD mají dva úhly ABC, BCA dvěma BCD, CBD jednotlivě stejné a jednu stranu jedné straně rovnou, totiž společnou BC při stejných úh"
+    },
+    {
+      "book": 1,
+      "loc": "I.34[step=3,part=proof]",
+      "type": "high_overlap",
+      "other": "I.34[step=0,part=enunciation]",
+      "overlap": 0.89,
+      "cs": "Oba zajisté trojúhelníky ABC, BCD mají dva úhly ABC, BCA dvěma BCD, CBD jednotlivě stejné a jednu stranu jedné straně rovnou, totiž společno",
+      "other_cs": "Rovnoběžníky mají protější strany i úhly navzájem stejné a úhlopříčkou se půlí."
+    },
+    {
+      "book": 1,
+      "loc": "I.35[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.35[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Rovnoběžníky buďtež ABCD, EBCF na téže základně BC a mezi týmiž rovnoběžkami AF, BC; pravím, že ABCD jest rovno EBCF.",
+      "other_cs": "Rovnoběžníky na téže základně a mezi týmiž rovnoběžkami jsou si rovny."
+    },
+    {
+      "book": 1,
+      "loc": "I.35[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť ježto ABCD jest rovnoběžník, AD jest rovno BC, z téže příčiny ovšem též EF = BC, a tak i AD = EF a společnou jest DE. Celá tedy AE jest rovna DF. Také vša"
+    },
+    {
+      "book": 1,
+      "loc": "I.35[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ABCD",
+      "unknown_chars": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "celý tedy rovnoběžník ABCD rovná se celému rovnoběžníku EBCF."
+    },
+    {
+      "book": 1,
+      "loc": "I.35[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "EBCF",
+      "unknown_chars": [
+        "B",
+        "C",
+        "F"
+      ],
+      "ref_pts": [],
+      "cs": "celý tedy rovnoběžník ABCD rovná se celému rovnoběžníku EBCF."
+    },
+    {
+      "book": 1,
+      "loc": "I.36[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.36[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Buďtež ABCD, EFGH rovnoběžníky na stejných základnách BC, FG a mezi týmiž rovnoběžkami AH, BG; pravím, že rovnoběžník ABCD jest roven EFGH.",
+      "other_cs": "Rovnoběžníky na stejných základnách a mezi týmiž rovnoběžkami jsou si rovny."
+    },
+    {
+      "book": 1,
+      "loc": "I.36[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme spojnice BE, CH, a ježto BC = FG, avšak FG = EH, tedy BC = EH. Jsou pak též rovnoběžné, a spojují je EB, HC; přímky pak, jež spojují stejné a rovnobě"
+    },
+    {
+      "book": 1,
+      "loc": "I.36[step=3,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Z téže příčiny ovšem též EFGH = EBCH; a tak i rovnoběžník ABCD = EFGH."
+    },
+    {
+      "book": 1,
+      "loc": "I.37[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.37[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Buďtež ABC, DBC trojúhelníky na téže základně BC a mezi týmiž rovnoběžkami AD, BC;",
+      "other_cs": "Trojúhelníky na téže základně a mezi týmiž rovnoběžkami jsou si rovny."
+    },
+    {
+      "book": 1,
+      "loc": "I.37[step=2,part=proof]",
+      "type": "high_overlap",
+      "other": "I.37[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "pravím, že trojúhelník ABC jest roven trojúhelníku DBC. Prodlužme AD na obě strany do E, F a z B veďme BE ∥ CA, z C pak veďme CF ∥ BD; tedy ",
+      "other_cs": "Trojúhelníky na téže základně a mezi týmiž rovnoběžkami jsou si rovny."
+    },
+    {
+      "book": 1,
+      "loc": "I.37[step=2,part=proof]",
+      "type": "high_overlap",
+      "other": "I.37[step=1,part=setting_out]",
+      "overlap": 0.78,
+      "cs": "pravím, že trojúhelník ABC jest roven trojúhelníku DBC. Prodlužme AD na obě strany do E, F a z B veďme BE ∥ CA, z C pak veďme CF ∥ BD; tedy ",
+      "other_cs": "Buďtež ABC, DBC trojúhelníky na téže základně BC a mezi týmiž rovnoběžkami AD, BC;"
+    },
+    {
+      "book": 1,
+      "loc": "I.37[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.37[step=2,part=proof]",
+      "overlap": 1.0,
+      "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DBC.",
+      "other_cs": "pravím, že trojúhelník ABC jest roven trojúhelníku DBC. Prodlužme AD na obě strany do E, F a z B veďme BE ∥ CA, z C pak veďme CF ∥ BD; tedy "
+    },
+    {
+      "book": 1,
+      "loc": "I.37[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ABC",
+      "unknown_chars": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DBC."
+    },
+    {
+      "book": 1,
+      "loc": "I.37[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "DBC",
+      "unknown_chars": [
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DBC."
+    },
+    {
+      "book": 1,
+      "loc": "I.38[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.38[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Buďtež ABC, DEF trojúhelníky na stejných základnách BC, EF a mezi týmiž rovnoběžkami BF, AD;",
+      "other_cs": "Trojúhelníky na stejných základnách a mezi týmiž rovnoběžkami jsou si rovny."
+    },
+    {
+      "book": 1,
+      "loc": "I.38[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že trojúhelník ABC jest roven trojúhelníku DEF. Nuže prodlužme AD na obě strany do G, H a z B veďme BG ∥ CA, z F pak veďme FH ∥ DE. Tedy GBCA i DEFH jso"
+    },
+    {
+      "book": 1,
+      "loc": "I.38[step=2,part=proof]",
+      "type": "high_overlap",
+      "other": "I.38[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "pravím, že trojúhelník ABC jest roven trojúhelníku DEF. Nuže prodlužme AD na obě strany do G, H a z B veďme BG ∥ CA, z F pak veďme FH ∥ DE. ",
+      "other_cs": "Trojúhelníky na stejných základnách a mezi týmiž rovnoběžkami jsou si rovny."
+    },
+    {
+      "book": 1,
+      "loc": "I.38[step=2,part=proof]",
+      "type": "high_overlap",
+      "other": "I.38[step=1,part=setting_out]",
+      "overlap": 0.78,
+      "cs": "pravím, že trojúhelník ABC jest roven trojúhelníku DEF. Nuže prodlužme AD na obě strany do G, H a z B veďme BG ∥ CA, z F pak veďme FH ∥ DE. ",
+      "other_cs": "Buďtež ABC, DEF trojúhelníky na stejných základnách BC, EF a mezi týmiž rovnoběžkami BF, AD;"
+    },
+    {
+      "book": 1,
+      "loc": "I.38[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.38[step=2,part=proof]",
+      "overlap": 1.0,
+      "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DEF.",
+      "other_cs": "pravím, že trojúhelník ABC jest roven trojúhelníku DEF. Nuže prodlužme AD na obě strany do G, H a z B veďme BG ∥ CA, z F pak veďme FH ∥ DE. "
+    },
+    {
+      "book": 1,
+      "loc": "I.38[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "ABC",
+      "unknown_chars": [
+        "A",
+        "B",
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DEF."
+    },
+    {
+      "book": 1,
+      "loc": "I.38[step=3,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "DEF",
+      "unknown_chars": [
+        "F"
+      ],
+      "ref_pts": [],
+      "cs": "Tedy trojúhelník ABC jest roven trojúhelníku DEF."
+    },
+    {
+      "book": 1,
+      "loc": "I.39[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že jsou též mezi týmiž rovnoběžkami. Nuže veďme spojnici AD; pravím, že AD ∥ BC. Neboť není-li, buď z bodu A vedena přímka AE ∥ BC a spojnice EC; tedy A"
+    },
+    {
+      "book": 1,
+      "loc": "I.39[step=3,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.19,
+      "len_cs": 13,
+      "len_mod": 69,
+      "cs": "tedy AD ∥ BC.",
+      "cs_mod": "Přímka AD je tedy rovnoběžná se základnou BC, což bylo třeba dokázat."
+    },
+    {
+      "book": 1,
+      "loc": "I.40[step=1,part=setting_out]",
+      "type": "length_ratio_en",
+      "ratio": 2.23,
+      "len_cs": 167,
+      "len_en": 75,
+      "cs": "Buďtež ABC a CDE stejnými trojúhelníky na stejných základnách BC, CE a na téže straně (základnách, jež činí jednu přímku); pravím, že jsou též mezi týmiž rovnob",
+      "en": "Let ABC, CDE be equal triangles on equal bases BC, CE and on the same side."
+    },
+    {
+      "book": 1,
+      "loc": "I.40[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.40[step=0,part=enunciation]",
+      "overlap": 0.91,
+      "cs": "Buďtež ABC a CDE stejnými trojúhelníky na stejných základnách BC, CE a na téže straně (základnách, jež činí jednu přímku); pravím, že jsou t",
+      "other_cs": "Stejné trojúhelníky na stejných základnách a na téže straně jsou též mezi týmiž rovnoběžkami."
+    },
+    {
+      "book": 1,
+      "loc": "I.41[step=2,part=proof]",
+      "type": "high_overlap",
+      "other": "I.41[step=0,part=enunciation]",
+      "overlap": 0.77,
+      "cs": "pravím, že rovnoběžník ABCD je dvakrát větší než trojúhelník BEC. Nuže veďme spojnici AC. Stejný zajisté je trojúhelník ABC s trojúhelníkem ",
+      "other_cs": "Když má rovnoběžník s trojúhelníkem touž základnu a jest mezi týmiž rovnoběžkami, rovnoběžník je dvakrát větší než trojúhelník."
+    },
+    {
+      "book": 1,
+      "loc": "I.41[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.41[step=2,part=proof]",
+      "overlap": 0.78,
+      "cs": "a tak rovnoběžník ABCD je dvakrát větší také než trojúhelník EBC.",
+      "other_cs": "pravím, že rovnoběžník ABCD je dvakrát větší než trojúhelník BEC. Nuže veďme spojnici AC. Stejný zajisté je trojúhelník ABC s trojúhelníkem "
+    },
+    {
+      "book": 1,
+      "loc": "I.42[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.42[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Buď daným trojúhelníkem ABC, daným pak úhlem přímkovým D; tož má se na daném úhlu přímkovém D sestrojiti rovnoběžník trojúhelníku ABC rovný.",
+      "other_cs": "Sestroj na daném úhlu přímkovém rovnoběžník danému trojúhelníku rovný."
+    },
+    {
+      "book": 1,
+      "loc": "I.42[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Rozpolme BC v E a veďme spojnici AE a sestrojme na přímce EC a v bodě na ní E ∠CEF = D a z A veďme AG ∥ EC, z C pak veďme CG ∥ EF; tedy FECG jest rovnoběžník."
+    },
+    {
+      "book": 1,
+      "loc": "I.42[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto BE = EC, též trojúhelník ABE = AEC. Je však také rovnoběžník FECG = 2 AEC, neboť má touž základnu a jest mezi týmiž rovnoběžkami (I. XLI.); tedy rovnobě"
+    },
+    {
+      "book": 1,
+      "loc": "I.43[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že doplněk BK rovná se doplňku KD. Neboť ježto ABCD jest rovnoběžník, AC pak jeho úhlopříčka, trojúhelník ABC = trojúhelník ACD. Dále, ježto EH jest rov"
+    },
+    {
+      "book": 1,
+      "loc": "I.44[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.44[step=0,part=enunciation]",
+      "overlap": 0.9,
+      "cs": "Danou přímkou buď AB, daným trojúhelníkem C, daným pak úhlem přímkovým D; tož má se k dané přímce AB úhlem stejným s D přistaviti rovnoběžní",
+      "other_cs": "K dané přímce přistav daným úhlem přímkovým rovnoběžník rovný danému trojúhelníku."
+    },
+    {
+      "book": 1,
+      "loc": "I.44[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Sestrojen buď rovnoběžník BEFG = △C úhlem EBG, který jest stejný s D; i položen buď tak, aby BE s AB bylo v přímce, a prodloužena buď FG k H, a z bodu A vedena "
+    },
+    {
+      "book": 1,
+      "loc": "I.44[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Tedy HLKF jest rovnoběžníkem a HK jeho úhlopříčkou, a tuto HK objímají rovnoběžníky AG, ME, a tak řečené doplňky jsou LB, BF; tedy LB = BF (I. XLIII.). Avšak BF"
+    },
+    {
+      "book": 1,
+      "loc": "I.45[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "I.45[step=0,part=enunciation]",
+      "overlap": 0.78,
+      "cs": "Daným útvarem přímkovým buď ABCD, daným pak úhlem přímkovým E; tož má se sestrojiti na daném úhlu E rovnoběžník danému útvaru přímkovému ABC",
+      "other_cs": "Sestroj na daném úhlu přímkovém rovnoběžník rovný danému útvaru přímkovému."
+    },
+    {
+      "book": 1,
+      "loc": "I.45[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme spojnici DB a sestrojme rovnoběžník FH rovný trojúhelníku ABD na úhlu HKF = E a přistavme ku přímce GH rovnoběžník GM rovný trojúhelníku DBC na úhlu GHM ="
+    },
+    {
+      "book": 1,
+      "loc": "I.45[step=2,part=construction]",
+      "type": "length_ratio_en",
+      "ratio": 0.22,
+      "len_cs": 169,
+      "len_en": 778,
+      "cs": "Veďme spojnici DB a sestrojme rovnoběžník FH rovný trojúhelníku ABD na úhlu HKF = E a přistavme ku přímce GH rovnoběžník GM rovný trojúhelníku DBC na úhlu GHM =",
+      "en": "Let DB be joined, and let the parallelogram FH be constructed equal to the triangle ABD, in the angle HKF which is equal to E; [I. 42] let the parallelogram GM "
+    },
+    {
+      "book": 1,
+      "loc": "I.45[step=3,part=construction]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Společným buď úhel KHG; tedy úhly FKH + KHG = KHG + GHM. Avšak FKH + KHG = 2R; tedy též KHG + GHM = 2R. Tedy KH, HM jsou v přímce (I. XIV.); a ježto rovnoběžky "
+    },
+    {
+      "book": 1,
+      "loc": "I.45[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Tedy FG, GL činí přímku. A ježto FK = HG a s ní jest rovnoběžná, avšak i GH = ML a s ní jest rovnoběžná, tedy též KF = ML a KF ∥ ML. A spojují je KM, FL; tedy K"
+    },
+    {
+      "book": 1,
+      "loc": "I.45[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "I.45[step=0,part=enunciation]",
+      "overlap": 0.78,
+      "cs": "Tedy na daném úhlu FKM, jenž se rovná danému úhlu E, sestrojen jest rovnoběžník KFLM rovný danému útvaru přímkovému ABCD: což právě bylo vyk",
+      "other_cs": "Sestroj na daném úhlu přímkovém rovnoběžník rovný danému útvaru přímkovému."
+    },
+    {
+      "book": 1,
+      "loc": "I.46[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme ku přímce AB z bodu na ní A kolmici AC, a buď AD = AB; a z bodu D veďme DE ∥ AB, z bodu B pak veďme BE ∥ AD. Tedy ADEB jest rovnoběžník; tedy AB = DE, AD "
+    },
+    {
+      "book": 1,
+      "loc": "I.46[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Pravím ovšem, že též pravoúhlý. Neboť ježto rovnoběžky AB, DE proťala přímka AD, tedy ∠BAD + ∠ADE = 2 R. Avšak ∠BAD jest pravý, tedy jest pravý též ∠ADE. V rovn"
+    },
+    {
+      "book": 1,
+      "loc": "I.46[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.29,
+      "len_cs": 24,
+      "len_mod": 82,
+      "cs": "což právě bylo vykonati.",
+      "cs_mod": "Útvar ADEB je tedy čtverec sestrojený na dané úsečce AB; což bylo třeba sestrojit."
+    },
+    {
+      "book": 1,
+      "loc": "I.47[step=6,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto ∠DBC = ∠FBA, oba totiž jsou pravé; společný přičtěmež ∠ABC; tedy celý ∠DBA = ∠FBC."
+    },
+    {
+      "book": 1,
+      "loc": "I.47[step=7,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto DB = BC a FB = BA, jsou ovšem strany DB, BA oběma FB, BC jednotlivě rovny, a ∠DBA = ∠FBC; tedy základna AD = FC a △ABD = △FBC;"
+    },
+    {
+      "book": 1,
+      "loc": "I.47[step=8,part=proof]",
+      "type": "stray_symbol",
+      "match": "[",
+      "cs": "a dvakrát větší než △ABD jest rovnoběžník BL, neboť mají touž základnu a jsou mezi týmiž rovnoběžkami BD, AL (I. XLI.); a dvakrát větší než △FBC je čtverec GB, "
+    },
+    {
+      "book": 1,
+      "loc": "I.47[step=10,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Celý tedy čtverec BDEC rovná se součtu obou čtverců GB, HC. I jest čtverec BDEC narýsován na BC, a GB, HC na BA, AC. Tedy BC² = BA² + AC². Tedy v pravoúhlých tr"
+    },
+    {
+      "book": 1,
+      "loc": "I.48[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme z bodu A ku přímce AC kolmici AD, a buď BA = AD, a veďme spojnici DC. Ježto DA = AB, také čtverec na DA roven čtverci na AB."
+    },
+    {
+      "book": 1,
+      "loc": "I.48[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Společným přičtěme čtverec na AC; tedy DA² + AC² = BA² + AC². Avšak DC² = DA² + AC², neboť ∠DAC jest pravý; čtverce však BA² + AC² = BC², to jest totiž podmínko"
+    },
+    {
+      "book": 1,
+      "loc": "I.48[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto DA = AB, a AC jest společnou, patrně obě strany DA, AC jsou oběma stranám BA, AC jednotlivě rovny; a základna DC = BC; tedy ∠DAC = ∠BAC. Úhel však DAC j"
+    },
+    {
+      "book": 1,
+      "loc": "I.48[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.27,
+      "len_cs": 20,
+      "len_mod": 73,
+      "cs": "pravý tedy též ∠BAC.",
+      "cs_mod": "Úhel ∠BAC sevřený stranami BA a AC je tedy pravý, což bylo třeba dokázat."
+    },
+    {
+      "book": 2,
+      "loc": "II.1[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme z B k BC kolmici BF, a budiž BG = A, a z G veďme GH ∥ BC, a z D, E, C veďme DK, EL, CH rovnoběžně s BG. Patrně BH = BK + DL + EH. A BH jest z A, BC, "
+    },
+    {
+      "book": 2,
+      "loc": "II.1[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "BK jest z A, BD, neboť sevřen jest přímkami GB, BD, a BG = A; DL je z A, DE, neboť DK, t. j. BG = A. A podobně ještě EH je z A, EC; tedy pravoúhelník z A, BC ro"
+    },
+    {
+      "book": 2,
+      "loc": "II.1[step=4,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.23,
+      "len_cs": 30,
+      "len_en": 131,
+      "cs": "Když jsou tedy dvě přímky — —.",
+      "en": "Therefore the rectangle A, BC is equal to the rectangle A, BD, the rectangle A, DE and the rectangle A, EC. Therefore etc. Q. E. D."
+    },
+    {
+      "book": 2,
+      "loc": "II.1[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.24,
+      "len_cs": 30,
+      "len_mod": 126,
+      "cs": "Když jsou tedy dvě přímky — —.",
+      "cs_mod": "Obdélník o stranách A a BC má tedy stejný obsah jako součet obdélníků o stranách A, BD; A, DE a A, EC, což bylo třeba dokázat."
+    },
+    {
+      "book": 2,
+      "loc": "II.2[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže narýsujme z AB čtverec ADEB a z C veďme CF rovnoběžně s AD nebo BE. Je patrné, že AE rovná se AF + CE. I jest AE čtverec z AB; AF pak pravoúhelník z BA, AC"
+    },
+    {
+      "book": 2,
+      "loc": "II.3[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže narýsujme z CB čtverec CDEB, prodlužme ED do F a z A veďme AF ∥ CD nebo BE. Patrně AE = AD + CE; a jest AE pravoúhelník z AB, BC, neboť sevřen je přímkami "
+    },
+    {
+      "book": 2,
+      "loc": "II.3[step=3,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.19,
+      "len_cs": 42,
+      "len_en": 224,
+      "cs": "Když se tedy přímka libovolně rozdělí — —.",
+      "en": "AD is the rectangle AC, CB, for DC is equal to CB; and DB is the square on CB. Therefore the rectangle contained by AB, BC is equal to the rectangle contained b"
+    },
+    {
+      "book": 2,
+      "loc": "II.3[step=3,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.22,
+      "len_cs": 42,
+      "len_mod": 190,
+      "cs": "Když se tedy přímka libovolně rozdělí — —.",
+      "cs_mod": "Obdélník AD má strany AC a DC = CB, a DB je čtverec nad CB. Obdélník o stranách AB a BC má tedy stejný obsah jako součet obdélníku o stranách AC, CB a čtverce n"
+    },
+    {
+      "book": 2,
+      "loc": "II.4[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto CF ∥ AD a protíná je BD, ∠CGB = ∠ADB = ∠ABD, tedy BC = CG; i protější strany jsou si rovny a všechny úhly pravé, tedy CGKB jest čtverec z CB. Z téže pří"
+    },
+    {
+      "book": 2,
+      "loc": "II.4[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto AG = GE (I. XLIII.) a jest AG z AC, CB, neboť GC = CB, tedy též GE = AC × CB; tedy AG + GE = 2 AC × CB."
+    },
+    {
+      "book": 2,
+      "loc": "II.4[step=6,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "[",
+      "cs": "Když se tedy přímka libovolně rozdělí — —. [Důsledek: Z toho zajisté patrno, že ve čtvercích rovnoběžníky objímající úhlopříčku jsou čtverce.]"
+    },
+    {
+      "book": 2,
+      "loc": "II.5[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže rozdělme jakousi přímku AB na úsečky stejné v C a nestejné v D; pravím, že AD × DB + CD² = CB²."
+    },
+    {
+      "book": 2,
+      "loc": "II.5[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto doplněk CH rovná se doplňku HF (I. XLIII.), společným přičtěme DM; tedy celý CM = DF. Avšak CM = AL, ježto též AC = CB (I. XXXVI.); tedy též AL = DF."
+    },
+    {
+      "book": 2,
+      "loc": "II.5[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Společným přičtěme CH; celý tedy AH rovná se soudélníku NOP. Avšak AH je z AD, DB, neboť DH = DB; tedy též soudélník NOP = AD × DB. Společným přičtěme LG, jenž "
+    },
+    {
+      "book": 2,
+      "loc": "II.5[step=6,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.24,
+      "len_cs": 50,
+      "len_en": 207,
+      "cs": "Když se tedy přímka rozdělí v úsečky stejné a — —.",
+      "en": "But the gnomon NOP and LG are the whole square CEFB, which is described on CB; therefore the rectangle contained by AD, DB together with the square on CD is equ"
+    },
+    {
+      "book": 2,
+      "loc": "II.5[step=6,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.27,
+      "len_cs": 50,
+      "len_mod": 186,
+      "cs": "Když se tedy přímka rozdělí v úsečky stejné a — —.",
+      "cs_mod": "Gnómon NOP spolu se čtvercem LG však tvoří celý čtverec CEFB nad CB; obdélník o stranách AD, DB spolu se čtvercem nad CD má tedy stejný obsah jako čtverec nad C"
+    },
+    {
+      "book": 2,
+      "loc": "II.5[step=6,part=conclusion]",
+      "type": "high_overlap",
+      "other": "II.5[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Když se tedy přímka rozdělí v úsečky stejné a — —.",
+      "other_cs": "Když se přímka rozdělí v úsečky stejné a nestejné, pravoúhelník nestejnými úsečkami celé sevřený se čtvercem úsečky mezi průsečíky rovná se "
+    },
+    {
+      "book": 2,
+      "loc": "II.6[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže buď nějaká přímka AB rozpůlena v bodě C a k ní v přímém směru připojena přímka BD; pravím, že AD × DB + CB² = CD²."
+    },
+    {
+      "book": 2,
+      "loc": "II.6[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže buď narýsován z CD čtverec CEFD a spojnice DE, a z bodu B veďme BG ∥ EC nebo DF, a z bodu H veďme KM ∥ AB nebo EF a rovněž z A veďme přímku AK ∥ CL nebo DM"
+    },
+    {
+      "book": 2,
+      "loc": "II.6[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "XXXVI.); avšak CH = HF (I. XLIII.); tedy též AL = HF. Společným přičtěme CM; celý tedy AM rovná se soudélníku NOP. Avšak AM je z AD, DB, neboť DM = DB; tedy též"
+    },
+    {
+      "book": 2,
+      "loc": "II.6[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Společným přičtěmež LG = BC²; tedy AD × DB + CB² = NOP + LG. Avšak NOP + LG je čtverec CEFD celý, jenž jest z CD; tedy AD × DB + CB² = CD²."
+    },
+    {
+      "book": 2,
+      "loc": "II.6[step=5,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.22,
+      "len_cs": 45,
+      "len_en": 207,
+      "cs": "Když se tedy rozpůlí přímka a připojí se — —.",
+      "en": "But the gnomon NOP and LG are the whole square CEFD, which is described on CD; therefore the rectangle contained by AD, DB together with the square on CB is equ"
+    },
+    {
+      "book": 2,
+      "loc": "II.6[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.24,
+      "len_cs": 45,
+      "len_mod": 186,
+      "cs": "Když se tedy rozpůlí přímka a připojí se — —.",
+      "cs_mod": "Gnómon NOP spolu se čtvercem LG však tvoří celý čtverec CEFD nad CD; obdélník o stranách AD, DB spolu se čtvercem nad CB má tedy stejný obsah jako čtverec nad C"
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže rozdělme nějakou přímku AB v bodě C; pravím, že AB² + BC² = 2 AB × BC + CA²."
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže narýsujme z AB čtverec ADEB a útvar budiž linkami vyznačen. Ježto zajisté AG = GE (I. XLIII.), společným přičtěme CF."
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=2,part=construction]",
+      "type": "unknown_point_label",
+      "token": "AG",
+      "unknown_chars": [
+        "G"
+      ],
+      "ref_pts": [
+        "AB",
+        "ADEB",
+        "BC",
+        "BD",
+        "CA"
+      ],
+      "cs": "Nuže narýsujme z AB čtverec ADEB a útvar budiž linkami vyznačen. Ježto zajisté AG = GE (I. XLIII.), společným přičtěme CF."
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=2,part=construction]",
+      "type": "unknown_point_label",
+      "token": "CF",
+      "unknown_chars": [
+        "F"
+      ],
+      "ref_pts": [
+        "AB",
+        "ADEB",
+        "BC",
+        "BD",
+        "CA"
+      ],
+      "cs": "Nuže narýsujme z AB čtverec ADEB a útvar budiž linkami vyznačen. Ježto zajisté AG = GE (I. XLIII.), společným přičtěme CF."
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=2,part=construction]",
+      "type": "unknown_point_label",
+      "token": "GE",
+      "unknown_chars": [
+        "G"
+      ],
+      "ref_pts": [
+        "AB",
+        "ADEB",
+        "BC",
+        "BD",
+        "CA"
+      ],
+      "cs": "Nuže narýsujme z AB čtverec ADEB a útvar budiž linkami vyznačen. Ježto zajisté AG = GE (I. XLIII.), společným přičtěme CF."
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy celý AF = CE; tedy AF + CE = 2 AF. Avšak AF + CE jest soudélník KLM a CF čtverec; tedy soudélník KLM + CF = 2 AF. Jest pak 2 AB × BC = 2 AF, neboť BF = BC;"
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=3,part=proof]",
+      "type": "unknown_point_label",
+      "token": "DG",
+      "unknown_chars": [
+        "D"
+      ],
+      "ref_pts": [
+        "AB",
+        "AF",
+        "AG",
+        "BC",
+        "BF",
+        "CE",
+        "CF",
+        "GE",
+        "KLM"
+      ],
+      "cs": "tedy celý AF = CE; tedy AF + CE = 2 AF. Avšak AF + CE jest soudélník KLM a CF čtverec; tedy soudélník KLM + CF = 2 AF. Jest pak 2 AB × BC = 2 AF, neboť BF = BC;"
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "tedy soudélník KLM + BG + GD = 2 AB × BC + AC². Avšak KLM + BG + GD = ADEB + CF, což jsou čtverce z AB a BC; tedy AB² + BC² = 2 AB × BC + AC²."
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=5,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.17,
+      "len_cs": 42,
+      "len_en": 248,
+      "cs": "Když se tedy přímka libovolně rozdělí — —.",
+      "en": "But the gnomon KLM and the squares BG, GD are the whole ADEB and CF, which are squares described on AB, BC; therefore the squares on AB, BC are equal to twice t"
+    },
+    {
+      "book": 2,
+      "loc": "II.7[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.18,
+      "len_cs": 42,
+      "len_mod": 235,
+      "cs": "Když se tedy přímka libovolně rozdělí — —.",
+      "cs_mod": "Gnómon KLM spolu se čtverci BG a GD však tvoří celý čtverec ADEB nad AB a čtverec CF nad BC; součet čtverců nad AB a BC má tedy stejný obsah jako dvojnásobek ob"
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=1,part=setting_out]",
+      "type": "length_ratio_en",
+      "ratio": 2.73,
+      "len_cs": 161,
+      "len_en": 59,
+      "cs": "Nuže rozdělme libovolně nějakou přímku AB v bodě C; pravím, že čtyřnásobný pravoúhelník z AB, BC spolu s čtvercem z AC rovná se čtverci z AB, BC v jedno vzatých",
+      "en": "For let a straight line AB be cut at random at the point C;"
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 3.35,
+      "len_cs": 161,
+      "len_mod": 48,
+      "cs": "Nuže rozdělme libovolně nějakou přímku AB v bodě C; pravím, že čtyřnásobný pravoúhelník z AB, BC spolu s čtvercem z AC rovná se čtverci z AB, BC v jedno vzatých",
+      "cs_mod": "Nechť je úsečka AB libovolně rozdělena v bodě C."
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme dále přímým směrem BD a budiž BD = CB, a narýsujme z AD čtverec AEFD, a útvar vyznačme dvojími linkami. Ježto tedy CB = BD, avšak CB = GK a BD = KN, "
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=2,part=construction]",
+      "type": "unknown_point_label",
+      "token": "GK",
+      "unknown_chars": [
+        "G",
+        "K"
+      ],
+      "ref_pts": [
+        "AB",
+        "AC",
+        "AD",
+        "AEFD",
+        "BC",
+        "BD",
+        "CB",
+        "DE"
+      ],
+      "cs": "Nuže veďme dále přímým směrem BD a budiž BD = CB, a narýsujme z AD čtverec AEFD, a útvar vyznačme dvojími linkami. Ježto tedy CB = BD, avšak CB = GK a BD = KN, "
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=2,part=construction]",
+      "type": "unknown_point_label",
+      "token": "KN",
+      "unknown_chars": [
+        "K",
+        "N"
+      ],
+      "ref_pts": [
+        "AB",
+        "AC",
+        "AD",
+        "AEFD",
+        "BC",
+        "BD",
+        "CB",
+        "DE"
+      ],
+      "cs": "Nuže veďme dále přímým směrem BD a budiž BD = CB, a narýsujme z AD čtverec AEFD, a útvar vyznačme dvojími linkami. Ježto tedy CB = BD, avšak CB = GK a BD = KN, "
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=2,part=construction]",
+      "type": "unknown_point_label",
+      "token": "QR",
+      "unknown_chars": [
+        "Q",
+        "R"
+      ],
+      "ref_pts": [
+        "AB",
+        "AC",
+        "AD",
+        "AEFD",
+        "BC",
+        "BD",
+        "CB",
+        "DE"
+      ],
+      "cs": "Nuže veďme dále přímým směrem BD a budiž BD = CB, a narýsujme z AD čtverec AEFD, a útvar vyznačme dvojími linkami. Ježto tedy CB = BD, avšak CB = GK a BD = KN, "
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=2,part=construction]",
+      "type": "unknown_point_label",
+      "token": "RP",
+      "unknown_chars": [
+        "R",
+        "P"
+      ],
+      "ref_pts": [
+        "AB",
+        "AC",
+        "AD",
+        "AEFD",
+        "BC",
+        "BD",
+        "CB",
+        "DE"
+      ],
+      "cs": "Nuže veďme dále přímým směrem BD a budiž BD = CB, a narýsujme z AD čtverec AEFD, a útvar vyznačme dvojími linkami. Ježto tedy CB = BD, avšak CB = GK a BD = KN, "
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto BC = BD a GK = KN, tedy též CK = KD a GR = RN (I. XXXVI.). Avšak CK = RN, neboť jsou to doplňky rovnoběžníku CP (I. XLIII.); tedy též KD = GR; tedy všec"
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto CG = GQ a QR = RP, též AG = MQ a QL = RF (I. XXXVI.). Avšak MQ = QL, neboť jsou to doplňky rovnoběžníku ML (I. XLIII.); tedy též AG = RF; tedy ty čtyři "
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=4,part=proof]",
+      "type": "high_overlap",
+      "other": "II.8[step=3,part=proof]",
+      "overlap": 0.88,
+      "cs": "A ježto CG = GQ a QR = RP, též AG = MQ a QL = RF (I. XXXVI.). Avšak MQ = QL, neboť jsou to doplňky rovnoběžníku ML (I. XLIII.); tedy též AG ",
+      "other_cs": "A ježto BC = BD a GK = KN, tedy též CK = KD a GR = RN (I. XXXVI.). Avšak CK = RN, neboť jsou to doplňky rovnoběžníku CP (I. XLIII.); tedy té"
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto AK jest z AB a BD, neboť BK = BD, tedy 4 AB × BD = 4 AK. Dokázáno však bylo, že též soudélník STU = 4 AK; tedy 4 AB × BD = STU. Společným přičtěme OH, c"
+    },
+    {
+      "book": 2,
+      "loc": "II.8[step=6,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "BD však rovná se BC; tedy 4 AB × BC + AC² = AD², t. j. čtverci z AB a BC v jedno vzatých. Když se tedy přímka libovolně rozdělí — —."
+    },
+    {
+      "book": 2,
+      "loc": "II.9[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže z C vedena buď přímka CE kolmo k AB a buď CE = AC nebo CB, a spojnice EA, EB, a z D veďme DF ∥ EC a z F přímku FG ∥ AB a spojnici AF. A ježto AC = CE, též "
+    },
+    {
+      "book": 2,
+      "loc": "II.9[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "a ježto úhel při C jest pravý, tedy ostatní ∠EAC + ∠AEC = R a jsou stejné; tedy každý z úhlů ∠CEA, ∠CAE jest polovina pravého. Z téže příčiny ovšem ∠CEB i ∠EBC "
+    },
+    {
+      "book": 2,
+      "loc": "II.9[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "a tak též strana EG = GF. Ježto dále úhel při B jest R/2 a ∠FDB = R, neboť se rovná opět vnitřnímu souhlasnému ∠ECB, tedy zbývající ∠BFD = R/2; tedy ∠B = ∠DFB, "
+    },
+    {
+      "book": 2,
+      "loc": "II.9[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy EA² = 2 AC². Dále, ježto EG = GF, také EG² + GF² = 2 GF². Avšak EG² + GF² = EF²; tedy EF² = 2 GF². GF však se rovná CD; tedy EF² = 2 CD². Jest pak i EA² = "
+    },
+    {
+      "book": 2,
+      "loc": "II.9[step=5,part=proof]",
+      "type": "high_overlap",
+      "other": "II.9[step=4,part=proof]",
+      "overlap": 0.75,
+      "cs": "tedy EA² = 2 AC². Dále, ježto EG = GF, také EG² + GF² = 2 GF². Avšak EG² + GF² = EF²; tedy EF² = 2 GF². GF však se rovná CD; tedy EF² = 2 CD",
+      "other_cs": "a tak též strana EG = GF. Ježto dále úhel při B jest R/2 a ∠FDB = R, neboť se rovná opět vnitřnímu souhlasnému ∠ECB, tedy zbývající ∠BFD = R"
+    },
+    {
+      "book": 2,
+      "loc": "II.9[step=6,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "DF však rovná se DB; tedy AD² + DB² = 2(AC² + CD²). Když se tedy rozdělí přímka na úsečky stejné a nestejné — —."
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže buď nějaká přímka AB rozpůlena v C a k ní ve směru přímém připojena jiná BD; pravím, že AD² + DB² = 2(AC² + CD²)."
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže z bodu C veďme CE kolmou na AB a buď CE = AC nebo CB, a spojme EA, EB, a z E veďme EF ∥ AD a z D veďme přímku FD ∥ CE. A ježto rovnoběžky EC, FD protíná ně"
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=2,part=construction]",
+      "type": "footnote_marker",
+      "match": " 5)",
+      "cs": "Nuže z bodu C veďme CE kolmou na AB a buď CE = AC nebo CB, a spojme EA, EB, a z E veďme EF ∥ AD a z D veďme přímku FD ∥ CE. A ježto rovnoběžky EC, FD protíná ně"
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto AC = CE, též ∠EAC = ∠AEC = R/2. Z téže příčiny ovšem ∠CEB = ∠EBC = R/2, tedy ∠AEB = R. A ježto ∠EBC = R/2, tedy též ∠DBG = R/2 (I. XV.). Jest pak i ∠BDG"
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=3,part=proof]",
+      "type": "length_ratio_en",
+      "ratio": 0.26,
+      "len_cs": 205,
+      "len_en": 787,
+      "cs": "A ježto AC = CE, též ∠EAC = ∠AEC = R/2. Z téže příčiny ovšem ∠CEB = ∠EBC = R/2, tedy ∠AEB = R. A ježto ∠EBC = R/2, tedy též ∠DBG = R/2 (I. XV.). Jest pak i ∠BDG",
+      "en": "[I. Post. 5] therefore EB, FD, if produced in the direction B, D, will meet. Let them be produced and meet at G, and let AG be joined. Then, since AC is equal t"
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy zbývající ∠DGB = R/2, pročež ∠DGB = ∠DBG; a tak i strana BD = GD. Dále, ježto ∠EGF = R/2 a úhel při F = R, neboť se rovná protějšímu při C, tedy zbývající "
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=4,part=proof]",
+      "type": "unknown_point_label",
+      "token": "BD",
+      "unknown_chars": [
+        "B"
+      ],
+      "ref_pts": [
+        "AC",
+        "ACE",
+        "CA",
+        "CD",
+        "CE",
+        "EA",
+        "EC",
+        "EF",
+        "EFG",
+        "EGF",
+        "FE",
+        "FEG",
+        "FG",
+        "GF"
+      ],
+      "cs": "tedy zbývající ∠DGB = R/2, pročež ∠DGB = ∠DBG; a tak i strana BD = GD. Dále, ježto ∠EGF = R/2 a úhel při F = R, neboť se rovná protějšímu při C, tedy zbývající "
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=4,part=proof]",
+      "type": "unknown_point_label",
+      "token": "DBG",
+      "unknown_chars": [
+        "B"
+      ],
+      "ref_pts": [
+        "AC",
+        "ACE",
+        "CA",
+        "CD",
+        "CE",
+        "EA",
+        "EC",
+        "EF",
+        "EFG",
+        "EGF",
+        "FE",
+        "FEG",
+        "FG",
+        "GF"
+      ],
+      "cs": "tedy zbývající ∠DGB = R/2, pročež ∠DGB = ∠DBG; a tak i strana BD = GD. Dále, ježto ∠EGF = R/2 a úhel při F = R, neboť se rovná protějšímu při C, tedy zbývající "
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=4,part=proof]",
+      "type": "unknown_point_label",
+      "token": "DGB",
+      "unknown_chars": [
+        "B"
+      ],
+      "ref_pts": [
+        "AC",
+        "ACE",
+        "CA",
+        "CD",
+        "CE",
+        "EA",
+        "EC",
+        "EF",
+        "EFG",
+        "EGF",
+        "FE",
+        "FEG",
+        "FG",
+        "GF"
+      ],
+      "cs": "tedy zbývající ∠DGB = R/2, pročež ∠DGB = ∠DBG; a tak i strana BD = GD. Dále, ježto ∠EGF = R/2 a úhel při F = R, neboť se rovná protějšímu při C, tedy zbývající "
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy EA² = 2 AC². Ježto dále FG = EF, také FG² + FE² = 2 EF². Avšak GF² + FE² = EG²; tedy EG² = 2 EF². Avšak EF = CD; tedy EG² = 2 CD². Bylo pak dokázáno, že té"
+    },
+    {
+      "book": 2,
+      "loc": "II.10[step=6,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "DG pak = DB; tedy AD² + DB² = 2(AC² + CD²). Když se tedy přímka rozpůlí a připojí se — —."
+    },
+    {
+      "book": 2,
+      "loc": "II.11[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "II.11[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Danou přímkou buď AB; má se tedy AB rozděliti, aby pravoúhelník z celé a z jedné úsečky rovnal se čtverci úsečky zbývající.",
+      "other_cs": "Rozděl danou přímku tak, aby pravoúhelník z celé a z jedné úsečky rovnal se čtverci úsečky zbývající."
+    },
+    {
+      "book": 2,
+      "loc": "II.11[step=3,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "a prodlužme CA do F, a buď EF = BE, a narýsujme z AF čtverec FH a prodlužme GH do K; pravím, že AB jest rozdělena v H, takže činí pravoúhelník z AB, BH rovným č"
+    },
+    {
+      "book": 2,
+      "loc": "II.11[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Neboť AC rozpůlena jest v E a připojena k ní FA, tedy CF × FA + AE² = EF² (II. VI.) = EB² = BA² + AE² (I. XLVII.). Odečtěme společný AE², tedy CF × FA = AB², či"
+    },
+    {
+      "book": 2,
+      "loc": "II.11[step=5,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Odečten buď společný AK, zbývající tedy FH = HD."
+    },
+    {
+      "book": 2,
+      "loc": "II.11[step=6,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Jest HD = AB × BH, neboť AB = BD; a FH = AH²; tedy pravoúhelník z AB, BH rovná se čtverci z HA. Tedy daná přímka AB rozdělena je v H, takže pravoúhelník AB a BH"
+    },
+    {
+      "book": 2,
+      "loc": "II.12[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Tupoúhlým trojúhelníkem budiž ABC a měj tupý úhel BAC, a vedena buď z bodu B na prodlouženou CA kolmice BD; pravím, že BC² jest větší než BA² + AC² o 2 CA × AD."
+    },
+    {
+      "book": 2,
+      "loc": "II.12[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť ježto přímka CD nahodile rozdělena v bodě A, tedy DC² = CA² + AD² + 2 CA × AD (II. IV.). Společným přičtěme DB²; tedy CD² + DB² = CA² + AD² + DB² + 2 CA ×"
+    },
+    {
+      "book": 2,
+      "loc": "II.12[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Avšak CD² + DB² = CB², neboť ∠D = R (I. XLVII.); avšak AD² + DB² = AB²; tedy CB² = CA² + AB² + 2 CA × AD; a tak CB² jest větší než CA² + AB² o 2 CA × AD."
+    },
+    {
+      "book": 2,
+      "loc": "II.12[step=4,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.09,
+      "len_cs": 37,
+      "len_en": 393,
+      "cs": "Tedy v trojúhelnících tupoúhlých — —.",
+      "en": "But the square on CB is equal to the squares on CD, DB, for the angle at D is right; [I. 47] and the square on AB is equal to the squares on AD, DB; [I. 47] the"
+    },
+    {
+      "book": 2,
+      "loc": "II.12[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.13,
+      "len_cs": 37,
+      "len_mod": 280,
+      "cs": "Tedy v trojúhelnících tupoúhlých — —.",
+      "cs_mod": "Protože úhel při D je pravý, platí podle Pythagorovy věty (I.47) rovnosti CD² + DB² = CB² a AD² + DB² = AB². Odtud plyne CB² = CA² + AB² + 2 · (CA · AD), takže "
+    },
+    {
+      "book": 2,
+      "loc": "II.13[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Ostroúhlým trojúhelníkem budiž ABC a měj ostrý úhel při B, a vedena buď z bodu A na BC kolmice AD; pravím, že AC² jest menší než CB² + BA² o 2 CB × BD."
+    },
+    {
+      "book": 2,
+      "loc": "II.13[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Neboť ježto přímka CB jest nahodile rozdělena v D, tedy CB² + BD² = 2 CB × BD + DC² (II. VII.). Společným přičtěme DA²."
+    },
+    {
+      "book": 2,
+      "loc": "II.13[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "tedy CB² + BD² + DA² = 2 CB × BD + AD² + DC². Avšak BD² + DA² = AB², neboť ∠D = R (I. XLVII.); čtverce pak AD² + DC² = AC²; tedy CB² + BA² = AC² + 2 CB × BD."
+    },
+    {
+      "book": 2,
+      "loc": "II.13[step=4,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "A tak pouhý AC² jest menší než CB² + BA² o dvojnásobný pravoúhelník z CB, BD. Tedy v trojúhelnících ostroúhlých — —."
+    },
+    {
+      "book": 2,
+      "loc": "II.14[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Jestliže BE = ED, byl by úkol vykonán; pakli ne, buď větší BE a prodloužena buď do F, a buď ED = EF, a rozpolme BF v G a ze středu G narýsujme poloměrem GB nebo"
+    },
+    {
+      "book": 2,
+      "loc": "II.14[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Ježto tedy BF rozdělena v G na díly stejné a v E na nestejné, tedy BE × EF + EG² = GF² (II. V.) = GH² = HE² + EG² (I. XLVII.). Odečtěme společný GE²; tedy BE × "
+    },
+    {
+      "book": 2,
+      "loc": "II.14[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "II.14[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Tedy danému útvaru přímkovému A rovný čtverec, jenž bude narýsován z EH, jest sestrojen; což právě bylo vykonati.",
+      "other_cs": "Sestroj čtverec rovný danému útvaru přímkovému."
+    },
+    {
+      "book": 3,
+      "loc": "III.1[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme v něm libovolně nějakou přímku AB a rozpolme ji v bodě D a z D veďme DC ⊥ AB a prodlužme do E a rozpolme CE v F; pravím, že F je střed kruhu ABC. Nuže, ne"
+    },
+    {
+      "book": 3,
+      "loc": "III.1[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.31,
+      "len_cs": 353,
+      "len_mod": 153,
+      "cs": "Veďme v něm libovolně nějakou přímku AB a rozpolme ji v bodě D a z D veďme DC ⊥ AB a prodlužme do E a rozpolme CE v F; pravím, že F je střed kruhu ABC. Nuže, ne",
+      "cs_mod": "Vezměme v kružnici libovolnou tětivu AB, rozpůlme ji v bodě D (I.10), v bodě D vztyčme kolmici DC prodlouženou do E (I.11) a rozpůlme úsečku CE v bodě F."
+    },
+    {
+      "book": 3,
+      "loc": "III.1[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy ∠ADG = ∠GDB. Když pak přímka na přímce postavena jsouc tvoří stýkavé úhly navzájem sobě rovné, jest každý ten úhel pravý; tedy ∠GDB = R. Jest pak i ∠FDB = "
+    },
+    {
+      "book": 3,
+      "loc": "III.1[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 2.45,
+      "len_cs": 162,
+      "len_mod": 66,
+      "cs": "Z toho zajisté patrno, že když v kruhu nějaká přímka přímku nějakou v polovici a kolmo protíná, střed kruhu jest na přímce protínající. — Což právě bylo vykonat",
+      "cs_mod": "Bod F je tedy středem dané kružnice ABC, což bylo třeba sestrojit."
+    },
+    {
+      "book": 3,
+      "loc": "III.2[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "III.2[step=0,part=enunciation]",
+      "overlap": 0.82,
+      "cs": "Kruhem budiž ABC, a na obvodě jeho vezměme dva kterékoli body A, B; pravím, že přímka spojující A s B padne dovnitř kruhu.",
+      "other_cs": "Když se vezmou na obvodě kruhu kterékoli dva body, přímka ty body spojující padne dovnitř kruhu."
+    },
+    {
+      "book": 3,
+      "loc": "III.2[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže nebuď tak, nýbrž, možno-li, padni vně jako AEB, a za střed kruhu vezměme D a veďme spojnice DA, DB a prodlužme DF do E. Ježto tedy DA = DB, tedy ∠DAE = ∠DB"
+    },
+    {
+      "book": 3,
+      "loc": "III.2[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Avšak ∠DAE = ∠DBE, tedy ∠DEB > ∠DBE. Proti většímu však úhlu leží delší strana; tedy DB > DE. DB však = DF, tedy DF > DE, kratší nad delší; což právě nemožno. T"
+    },
+    {
+      "book": 3,
+      "loc": "III.3[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme střed kruhu ABC, a tím buď E, a veďme spojnice EA, EB. A ježto AF = FB, společnou pak FE, dvě jsou rovny dvěma, a základna EA = BE, tedy ∠AFE = ∠BF"
+    },
+    {
+      "book": 3,
+      "loc": "III.3[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže nyní CD protínej přímku AB kolmo; pravím, že ji též půlí, tj. že AF = FB. Neboť když touž úpravu vykonáme, ježto EA = EB, též ∠EAF = ∠EBF; jest pak pravý ∠"
+    },
+    {
+      "book": 3,
+      "loc": "III.3[step=4,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "zbývající strany zbývajícím stranám budou míti rovné; tedy AF = FB. Když tedy nějaká přímka v kruhu — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.3[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AF",
+      "unknown_chars": [
+        "A",
+        "F"
+      ],
+      "ref_pts": [],
+      "cs": "zbývající strany zbývajícím stranám budou míti rovné; tedy AF = FB. Když tedy nějaká přímka v kruhu — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.3[step=4,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "FB",
+      "unknown_chars": [
+        "F",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "zbývající strany zbývajícím stranám budou míti rovné; tedy AF = FB. Když tedy nějaká přímka v kruhu — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.4[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže, možno-li, rozpolujte se navzájem, tak aby bylo AE = EC, BE = ED, a vezměme střed kruhu ABCD, a buď jím F, a veďme spojnici FE. Ježto tedy přímka nějaká st"
+    },
+    {
+      "book": 3,
+      "loc": "III.5[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť, možno-li, buď jím E a vedena buď spojnice CE a prodloužena buď EFG jakkoli. A ježto bod E je středem kruhu ABC, jest EC = EF. Dále, ježto E je středem kr"
+    },
+    {
+      "book": 3,
+      "loc": "III.6[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť, možno-li, buď jím F a vedena buď spojnice FC a prodloužena libovolně FEB. Ježto tedy bod F je středem kruhu ABC, jest FC = FB. Dále, ježto bod F je střed"
+    },
+    {
+      "book": 3,
+      "loc": "III.7[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže veďme spojnice BE, CE, GE; a ježto v každém trojúhelníku dvě strany delší jsou než třetí, tedy (EB + EF) > BF. Avšak BE = AE, tedy AF > BF. Dále, ježto BE "
+    },
+    {
+      "book": 3,
+      "loc": "III.7[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Odečtěme společnou EF; tedy zbývající GF > FD; nejkratší pak jest FD, FB však > FC, a FC > FG. Pravím také, že z bodu F pouze dvě (a dvě) stejné dopadnou na kru"
+    },
+    {
+      "book": 3,
+      "loc": "III.7[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "též ∠GEF = ∠HEF; tedy základna FG = FH. Pravím ovšem, že jiná stejná s FG nedopadne na kružnici z bodu F. Neboť, možno-li, dopadej FK. A ježto FK = FG, avšak FG"
+    },
+    {
+      "book": 3,
+      "loc": "III.7[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.23,
+      "len_cs": 33,
+      "len_mod": 141,
+      "cs": "Když se tedy na průměr kruhu — —.",
+      "cs_mod": "FA je tedy nejdelší, FD nejkratší, platí FB > FC > FG a k FG existuje jediná rovná úsečka FH na druhé straně průměru, což bylo třeba dokázat."
+    },
+    {
+      "book": 3,
+      "loc": "III.8[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 3.64,
+      "len_cs": 408,
+      "len_mod": 112,
+      "cs": "Kruhem buď ABC, a vezměme vně kruhu ABC nějaký bod D a z něho veďme nějaké přímky DA, DE, DF, DC, středem pak jdi DA; pravím, že z přímek na dutou část kružnice",
+      "cs_mod": "Nechť je ABC kružnice se středem M a bod D leží vně; nechť jsou z D vedeny přímky DA (přes střed M), DE, DF, DC."
+    },
+    {
+      "book": 3,
+      "loc": "III.8[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme střed kruhu ABC, a buď jím M, a veďme spojnice ME, MF, MC, MK, ML, MH. A ježto MA = EM, společnou přičtěme MD, tedy AD = EM + MD, avšak (EM + MD) >"
+    },
+    {
+      "book": 3,
+      "loc": "III.8[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "A ježto (MK + KD) > MD, MG = MK, tedy zbývající KD > GD, a tak GD < KD, a ježto v △MLD na jedné straně MD uvnitř byly sestrojeny dvě přímky, totiž MK, KD, tedy "
+    },
+    {
+      "book": 3,
+      "loc": "III.8[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Sestrojen buď na přímce MD a v bodě jejím M ∠DMB = ∠KMD a spojnice DB. A ježto MK = MB, společnou pak MD, zajisté KM, MD = BM, MD a ∠KMD = ∠BMD; tedy základna D"
+    },
+    {
+      "book": 3,
+      "loc": "III.8[step=4,part=proof]",
+      "type": "length_ratio_mod",
+      "ratio": 2.43,
+      "len_cs": 511,
+      "len_mod": 210,
+      "cs": "Sestrojen buď na přímce MD a v bodě jejím M ∠DMB = ∠KMD a spojnice DB. A ježto MK = MB, společnou pak MD, zajisté KM, MD = BM, MD a ∠KMD = ∠BMD; tedy základna D",
+      "cs_mod": "Sestrojme na druhé straně přímky DM úhel ∠DML = ∠DMK (I.23) a spojme DL. Protože MK = ML a MD je společná, platí podle I.4 rovnost DL = DK. Žádná třetí stejně d"
+    },
+    {
+      "book": 3,
+      "loc": "III.8[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.29,
+      "len_cs": 44,
+      "len_mod": 152,
+      "cs": "Když se tedy vezme nějaký bod vně kruhu — —.",
+      "cs_mod": "Na vzdálenější části tedy platí DA > DE > DF > DC, na bližší DG < DK < DL a z D existují právě dvě symetrické úsečky dané délky, což bylo třeba dokázat."
+    },
+    {
+      "book": 3,
+      "loc": "III.8[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.8[step=0,part=enunciation]",
+      "overlap": 0.86,
+      "cs": "Když se tedy vezme nějaký bod vně kruhu — —.",
+      "other_cs": "Když se vezme nějaký bod vně kruhu a z toho bodu ke kruhu se vedou nějaké přímky, z nichž jedna středem, ostatní pak jakkoli, z přímek dopad"
+    },
+    {
+      "book": 3,
+      "loc": "III.9[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme spojnice AB, BC a buďte rozpůleny v bodech E, F a spojnice ED, FD prodlouženy buďte do bodů G, K a H, L. Ježto tedy AE = EB, společnou pak ED, ovšem "
+    },
+    {
+      "book": 3,
+      "loc": "III.9[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.59,
+      "len_cs": 277,
+      "len_mod": 107,
+      "cs": "Nuže veďme spojnice AB, BC a buďte rozpůleny v bodech E, F a spojnice ED, FD prodlouženy buďte do bodů G, K a H, L. Ježto tedy AE = EB, společnou pak ED, ovšem ",
+      "cs_mod": "Spojme AB a BC, rozpůlme je v bodech E a F (I.10) a spojnice DE, DF prodlužme k obvodu jako přímky GK a HL."
+    },
+    {
+      "book": 3,
+      "loc": "III.9[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.9[step=0,part=enunciation]",
+      "overlap": 0.86,
+      "cs": "Když se tedy vezme nějaký bod uvnitř kruhu — —.",
+      "other_cs": "Když se vezme nějaký bod uvnitř kruhu a z toho bodu na kružnici dopadá více než dvě přímek stejných, vzatý bod je středem kruhu."
+    },
+    {
+      "book": 3,
+      "loc": "III.10[step=1,part=setting_out]",
+      "type": "unknown_point_label",
+      "token": "KC",
+      "unknown_chars": [
+        "K"
+      ],
+      "ref_pts": [
+        "ABC",
+        "DEF"
+      ],
+      "cs": "Nuže, možno-li, kruh ABC protínej kruh DEF ve více bodech než ve dvou, totiž v B, G, F, H a spojnice BG, BH buďte rozpolovány v bodech K, L, a z K, L na BH, BG "
+    },
+    {
+      "book": 3,
+      "loc": "III.10[step=1,part=setting_out]",
+      "type": "unknown_point_label",
+      "token": "LM",
+      "unknown_chars": [
+        "L",
+        "M"
+      ],
+      "ref_pts": [
+        "ABC",
+        "DEF"
+      ],
+      "cs": "Nuže, možno-li, kruh ABC protínej kruh DEF ve více bodech než ve dvou, totiž v B, G, F, H a spojnice BG, BH buďte rozpolovány v bodech K, L, a z K, L na BH, BG "
+    },
+    {
+      "book": 3,
+      "loc": "III.10[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.10[step=0,part=enunciation]",
+      "overlap": 1.0,
+      "cs": "Tedy kruh kruhu neprotíná ve více bodech než ve dvou; což právě bylo dokázati.",
+      "other_cs": "Kruh kruhu neprotíná ve více bodech než ve dvou."
+    },
+    {
+      "book": 3,
+      "loc": "III.11[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Nuže nebuď tak, nýbrž, možno-li, dopadej jako FGH a vedeny buďte spojnice AF, AG. Ježto tedy (AG + GF) > FA, tj. FH, odečtěme společnou FG; zbývající tedy AG > "
+    },
+    {
+      "book": 3,
+      "loc": "III.11[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.11[step=0,part=enunciation]",
+      "overlap": 0.86,
+      "cs": "Když se tedy dva kruhy navzájem uvnitř dotýkají — —.",
+      "other_cs": "Když se dva kruhy navzájem uvnitř dotýkají a vezmeme jejich středy, přímka spojující středy jejich prodloužena jsouc padne do bodu dotyčného"
+    },
+    {
+      "book": 3,
+      "loc": "III.12[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže, není-li tak, nýbrž, možno-li, jdi jako FCDG, a veďme spojnice AF, AG. Ježto tedy bod F je středem kruhu ABC, FA = FC. Dále, ježto bod G je středem kruhu A"
+    },
+    {
+      "book": 3,
+      "loc": "III.12[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.12[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Když se tedy dva kruhy budou navzájem — —.",
+      "other_cs": "Když se dva kruhy budou navzájem dotýkati vně, spojnice jejich středů půjde bodem dotyčným."
+    },
+    {
+      "book": 3,
+      "loc": "III.13[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Tedy spojnice GH padne do B a D (III. XI.). Padni jako BGHD. A ježto bod G je středem kruhu ABCD, BG = GD, tedy BG > HD, tedy BH o mnoho delší než HD. Dále, jež"
+    },
+    {
+      "book": 3,
+      "loc": "III.13[step=2,part=proof]",
+      "type": "high_overlap",
+      "other": "III.13[step=0,part=enunciation]",
+      "overlap": 0.8,
+      "cs": "Tedy spojnice GH padne do B a D (III. XI.). Padni jako BGHD. A ježto bod G je středem kruhu ABCD, BG = GD, tedy BG > HD, tedy BH o mnoho del",
+      "other_cs": "Kruh kruhu se nedotýká ve více bodech než v jednom, ať se dotýká vnitř ať vně."
+    },
+    {
+      "book": 3,
+      "loc": "III.13[step=3,part=proof]",
+      "type": "high_overlap",
+      "other": "III.13[step=0,part=enunciation]",
+      "overlap": 0.9,
+      "cs": "Nuže, možno-li, kruh ACK dotýkej se kruhu ABCD vně ve více bodech než v jednom, totiž v A, C, a vedena buď spojnice AC. Ježto tedy v kruzích",
+      "other_cs": "Kruh kruhu se nedotýká ve více bodech než v jednom, ať se dotýká vnitř ať vně."
+    },
+    {
+      "book": 3,
+      "loc": "III.13[step=3,part=proof]",
+      "type": "high_overlap",
+      "other": "III.13[step=1,part=setting_out]",
+      "overlap": 0.79,
+      "cs": "Nuže, možno-li, kruh ACK dotýkej se kruhu ABCD vně ve více bodech než v jednom, totiž v A, C, a vedena buď spojnice AC. Ježto tedy v kruzích",
+      "other_cs": "Nuže, možno-li, kruh ABCD dotýkej se kruhu EBFD ve více bodech než v jednom, totiž v D a B. A za střed kruhu ABCD vezměme G, kruhu EBFD H."
+    },
+    {
+      "book": 3,
+      "loc": "III.13[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.13[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Tedy kruh kruhu se nedotýká ve více bodech — —.",
+      "other_cs": "Kruh kruhu se nedotýká ve více bodech než v jednom, ať se dotýká vnitř ať vně."
+    },
+    {
+      "book": 3,
+      "loc": "III.13[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.13[step=2,part=proof]",
+      "overlap": 1.0,
+      "cs": "Tedy kruh kruhu se nedotýká ve více bodech — —.",
+      "other_cs": "Tedy spojnice GH padne do B a D (III. XI.). Padni jako BGHD. A ježto bod G je středem kruhu ABCD, BG = GD, tedy BG > HD, tedy BH o mnoho del"
+    },
+    {
+      "book": 3,
+      "loc": "III.13[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.13[step=3,part=proof]",
+      "overlap": 1.0,
+      "cs": "Tedy kruh kruhu se nedotýká ve více bodech — —.",
+      "other_cs": "Nuže, možno-li, kruh ACK dotýkej se kruhu ABCD vně ve více bodech než v jednom, totiž v A, C, a vedena buď spojnice AC. Ježto tedy v kruzích"
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme střed kruhu, a buď jím E, z bodu E k AB, CD veďme kolmice EF, EG a spojnice AE, EC. Ježto tedy nějaká přímka středem vedená EF nějakou přímku mimos"
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ale AE² = AF² + EF², neboť ∠F = R; a EC² = EG² + GC², neboť ∠G = R; tedy AF² + FE² = CG² + GE², z nichž AF² = CG², neboť AF = CG; zbývající tedy FE² = EG²; tedy"
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ale buďte již přímky AB, CD od středu stejně vzdáleny, tj. buď EF = EG; pravím, že též AB = CD. Neboť po téže úpravě podobně dokážeme, že AB = 2 AF a CD = 2 CG,"
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=5,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "zbývající tedy AF² = CG²; tedy AF = CG; a AB = 2 AF, CD pak = 2 CG; tedy AB = CD. Tedy v kruhu stejné přímky (tětivy) jsou — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AB",
+      "unknown_chars": [
+        "A",
+        "B"
+      ],
+      "ref_pts": [],
+      "cs": "zbývající tedy AF² = CG²; tedy AF = CG; a AB = 2 AF, CD pak = 2 CG; tedy AB = CD. Tedy v kruhu stejné přímky (tětivy) jsou — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "AF",
+      "unknown_chars": [
+        "A",
+        "F"
+      ],
+      "ref_pts": [],
+      "cs": "zbývající tedy AF² = CG²; tedy AF = CG; a AB = 2 AF, CD pak = 2 CG; tedy AB = CD. Tedy v kruhu stejné přímky (tětivy) jsou — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "CD",
+      "unknown_chars": [
+        "C"
+      ],
+      "ref_pts": [],
+      "cs": "zbývající tedy AF² = CG²; tedy AF = CG; a AB = 2 AF, CD pak = 2 CG; tedy AB = CD. Tedy v kruhu stejné přímky (tětivy) jsou — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.14[step=5,part=conclusion]",
+      "type": "unknown_point_label",
+      "token": "CG",
+      "unknown_chars": [
+        "C",
+        "G"
+      ],
+      "ref_pts": [],
+      "cs": "zbývající tedy AF² = CG²; tedy AF = CG; a AB = 2 AF, CD pak = 2 CG; tedy AB = CD. Tedy v kruhu stejné přímky (tětivy) jsou — —."
+    },
+    {
+      "book": 3,
+      "loc": "III.15[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme ze středu E k BC, FG kolmice EH, EK. A ježto BC je středu blíže, FG pak od něho dále, tedy EK > EH. Buď EL = EH a na bod L k EK spuštěná kolmice LM p"
+    },
+    {
+      "book": 3,
+      "loc": "III.15[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dále, ježto AE = EM, ED = EN, tedy AD = ME + EN. Avšak (ME + EN) > MN (a AD > MN), MN pak = BC, tedy AD > BC. A ježto dvě ME, EN rovnají se jednotlivě dvěma FE,"
+    },
+    {
+      "book": 3,
+      "loc": "III.16[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže nebuď tak, nýbrž, možno-li, dopadej dovnitř jako CA, a vedena buď spojnice DC. Ježto DA = DC, též ∠DAC = ∠ACD. ∠DAC však je pravý, tedy též ∠ACD = R. V △AC"
+    },
+    {
+      "book": 3,
+      "loc": "III.16[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto ∠AGD = R, ∠DAG však jest menší, tedy AD > DG (I. XIX.). Avšak DA = DH, tedy DH > DG, kratší nad delší, což právě nemožno. Tedy v prostor mezi kolmicí (t"
+    },
+    {
+      "book": 3,
+      "loc": "III.17[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vzato buď za střed kruhu E, veďme spojnici AE a ze středu E poloměrem EA narýsujme kruh AFG a z D k EA veďme kolmici DF a spojnice EF, AB; pravím, že z bod"
+    },
+    {
+      "book": 3,
+      "loc": "III.17[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "obě ovšem AE, EB stejné jsou s FE, ED, též úhel společný při E svírají; tedy základna DF = AB a △DEF = △EBA a zbývající úhly rovny úhlům zbývajícím; tedy ∠EDF ="
+    },
+    {
+      "book": 3,
+      "loc": "III.18[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže není-li tak, veďme z F k DE kolmici FG. Ježto tedy ∠FGC je pravý, tedy ∠FCG jest ostrý; proti většímu pak úhlu leží delší strana, tedy FC > FG. FC však = F"
+    },
+    {
+      "book": 3,
+      "loc": "III.18[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.18[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Když se tedy nějaká přímka kruhu dotýká — —.",
+      "other_cs": "Když se nějaká přímka kruhu dotýká a ze středu k bodu dotyčnému povede se spojnice, spojnice bude kolmicí k tečné."
+    },
+    {
+      "book": 3,
+      "loc": "III.19[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "pravím, že na AC je střed kruhu. Nuže nebuď tak, nýbrž, možno-li, buď jím F a buď vedena spojnice CF. Ježto kruhu ABC dotýká se nějaká přímka DE a ze středu k b"
+    },
+    {
+      "book": 3,
+      "loc": "III.19[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.19[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Když se tedy kruhu nějaká přímka dotýká — —.",
+      "other_cs": "Když se kruhu nějaká přímka dotýká a sestrojí se v bodě dotyčném k tečné kolmice, na kolmici bude střed kruhu."
+    },
+    {
+      "book": 3,
+      "loc": "III.19[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.19[step=2,part=proof]",
+      "overlap": 0.83,
+      "cs": "Když se tedy kruhu nějaká přímka dotýká — —.",
+      "other_cs": "pravím, že na AC je střed kruhu. Nuže nebuď tak, nýbrž, možno-li, buď jím F a buď vedena spojnice CF. Ježto kruhu ABC dotýká se nějaká přímk"
+    },
+    {
+      "book": 3,
+      "loc": "III.20[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Kruhem buď ABC a úhlem jeho středovým BEC, obvodovým pak BAC, a mějte za základnu týž oblouk BC; pravím, že ∠BEC = 2 ∠BAC."
+    },
+    {
+      "book": 3,
+      "loc": "III.20[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže spojnice AE buď prodloužena do F. Ježto tedy EA = EB a ∠EAB = ∠EBA, tedy ∠EAB + ∠EBA = 2 ∠EAB. Úhel pak BEF = ∠EAB + ∠EBA, tedy též ∠BEF = 2 ∠EAB. Z téže p"
+    },
+    {
+      "book": 3,
+      "loc": "III.20[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Tedy celý ∠BEC = 2 ∠BAC. Tož dále budiž úhel odehnut a druhým úhlem buď BDC a spojnice DE buď prodloužena do G. Podobně ovšem dokážeme, že ∠GEC = 2 ∠EDC, z nich"
+    },
+    {
+      "book": 3,
+      "loc": "III.21[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Kruhem buď ABCD, a na téže úseči BAED buďtež ∠BAD, ∠BED; pravím, že ∠BAD = ∠BED."
+    },
+    {
+      "book": 3,
+      "loc": "III.21[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme střed kruhu ABCD, a buď jím F, a veďme spojnice BF, FD. A ježto ∠BFD je středový a ∠BAD obvodový a mají za základnu týž oblouk BCD, tedy ∠BFD = 2 ∠"
+    },
+    {
+      "book": 3,
+      "loc": "III.22[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme spojnice AC, BD. Ježto tedy v každém trojúhelníku tři úhly (vnitřní) rovnají se dvěma pravým (I. XXXII.), tedy v △ABC tři úhly CAB, ABC, BCA rovnají se dv"
+    },
+    {
+      "book": 3,
+      "loc": "III.22[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "∠ACB však = ∠ADB, neboť jsou na téže úseči ADCB; tedy celý ∠ADC = ∠BAC + ∠ACB. Společným přičtěme ∠ABC; tedy ∠ABC + ∠BAC + ∠ACB = ∠ABC + ∠ADC. Avšak ∠ABC + ∠BAC"
+    },
+    {
+      "book": 3,
+      "loc": "III.23[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy úseč ACB podobna jest úseči ADB; podobné však úseče kruhů jsou ty, které objímají stejné úhly; tedy ∠ACB = ADB, vnější vnitřnímu, což právě nemožno."
+    },
+    {
+      "book": 3,
+      "loc": "III.24[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže buďte na stejných přímkách AB, CD podobné úseče kruhové AEB, CFD; pravím, že úseč AEB = CFD."
+    },
+    {
+      "book": 3,
+      "loc": "III.24[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť položíme-li úseč AEB na CFD a připadne-li bod A na C a přímka AB na CD, bude se krýti též bod B s bodem D, ježto AB = CD; když pak AB pokryje CD, také úse"
+    },
+    {
+      "book": 3,
+      "loc": "III.25[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže rozpolme AC v D a veďme z bodu D kolmici k AC, totiž DB, a spojnici AB; tedy ∠ABD >, = neb < ∠BAD. a) Buď nejprve větší, a sestrojen buď ku přímce BA a z b"
+    },
+    {
+      "book": 3,
+      "loc": "III.25[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.9,
+      "len_cs": 406,
+      "len_mod": 140,
+      "cs": "Nuže rozpolme AC v D a veďme z bodu D kolmici k AC, totiž DB, a spojnici AB; tedy ∠ABD >, = neb < ∠BAD. a) Buď nejprve větší, a sestrojen buď ku přímce BA a z b",
+      "cs_mod": "Rozpůlme tětivu AC v bodě D (I.10), vztyčme v D kolmici DB k oblouku (I.11) a spojme AB. Úhel ∠ABD je buď větší, roven, nebo menší než ∠BAD."
+    },
+    {
+      "book": 3,
+      "loc": "III.25[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "základna tedy EA = CE. Avšak dokázáno bylo, že AE = BE, tedy též BE = CE; tedy tři: AE, EB, EC jsou si navzájem rovny; tedy kruh ze středu E poloměrem AE neb EB"
+    },
+    {
+      "book": 3,
+      "loc": "III.25[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "b) Podobně též, bude-li ∠ABD = ∠BAD, stane-li se AD stejnou s BD nebo DC, tři: DA, DB, DC budou si navzájem rovny, a bude D středem kruhu doplněného a bude ABC "
+    },
+    {
+      "book": 3,
+      "loc": "III.25[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.25[step=3,part=proof]",
+      "overlap": 0.73,
+      "cs": "Tedy k dané úseči kruhové přirýsován jest kruh; což právě bylo vykonati.",
+      "other_cs": "základna tedy EA = CE. Avšak dokázáno bylo, že AE = BE, tedy též BE = CE; tedy tři: AE, EB, EC jsou si navzájem rovny; tedy kruh ze středu E"
+    },
+    {
+      "book": 3,
+      "loc": "III.26[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Buďte stejnými kruhy ABC, DEF, a v nich buďte stejnými úhly středovými BGC, EHF, obvodovými pak BAC, EDF; pravím, že oblouk BKC = ELF."
+    },
+    {
+      "book": 3,
+      "loc": "III.26[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme spojnice BC, EF. A ježto kruhy ABC, DEF jsou stejné, jsou též poloměry stejné; tedy BG, GC stejné s EH, HF a ∠BGC = ∠EHF, tedy třetí přímka BC = EF."
+    },
+    {
+      "book": 3,
+      "loc": "III.26[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto ∠A = ∠D, tedy úseč BAC podobna úseči EDF, a jsou na stejných přímkách; podobné však úseče kruhové na stejných přímkách jsou si navzájem rovny (III. XXIV"
+    },
+    {
+      "book": 3,
+      "loc": "III.27[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže ve stejných kruzích ABC, DEF na stejných obloucích BC, EF stůjte při středech G, H středové úhly BGC, EHF a při obvodech BAC, EDF; pravím, že ∠BGC = ∠EHF a"
+    },
+    {
+      "book": 3,
+      "loc": "III.27[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť není-li ∠BGC = ∠EHF, jeden z nich je větší. Buď větším BGC, a sestrojen buď na přímku BG a z bodu na ní G ∠BGK = ∠EHF; stejné však úhly stojí na stejných "
+    },
+    {
+      "book": 3,
+      "loc": "III.27[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto ∠A = ½∠BGC a ∠D = ½∠EHF, tedy též ∠A = ∠D."
+    },
+    {
+      "book": 3,
+      "loc": "III.27[step=3,part=proof]",
+      "type": "length_ratio_en",
+      "ratio": 0.15,
+      "len_cs": 50,
+      "len_en": 344,
+      "cs": "A ježto ∠A = ½∠BGC a ∠D = ½∠EHF, tedy též ∠A = ∠D.",
+      "en": "But EF is equal to BC; therefore BK is also equal to BC, the less to the greater : which is impossible. Therefore the angle BGC is not unequal to the angle EHF;"
+    },
+    {
+      "book": 3,
+      "loc": "III.28[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Stejnými kruhy buďtež ABC, DEF, a v těch kruzích stejnými tětivami buďtež AB, DE a odtínejtež oblouky větší ACB, DFE a menší AGB, DHE; pravím, že větší oblouk A"
+    },
+    {
+      "book": 3,
+      "loc": "III.28[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 2.4,
+      "len_cs": 187,
+      "len_mod": 78,
+      "cs": "Stejnými kruhy buďtež ABC, DEF, a v těch kruzích stejnými tětivami buďtež AB, DE a odtínejtež oblouky větší ACB, DFE a menší AGB, DHE; pravím, že větší oblouk A",
+      "cs_mod": "Nechť jsou ve shodných kružnicích ABC a DEF dány stejně dlouhé tětivy AB a DE."
+    },
+    {
+      "book": 3,
+      "loc": "III.28[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme za středy kruhů K, L a veďme spojnice AK, KB, DL, LE. A ježto jsou kruhy stejné, stejné jsou též poloměry; obě tedy AK, KB = oběma DL, LE a třetí A"
+    },
+    {
+      "book": 3,
+      "loc": "III.28[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Stejné pak úhly stojí na stejných obloucích, když jsou středové; tedy oblouk AGB = DHE. Jest pak též celý kruh ABC roven kruhu DEF, tedy též oblouk zbývající AC"
+    },
+    {
+      "book": 3,
+      "loc": "III.29[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Stejnými kruhy buďtež ABC, DEF a v nich odťaty buďte stejné oblouky BGC, EHF, a veďme spojnice BC, EF; pravím, že BC = EF."
+    },
+    {
+      "book": 3,
+      "loc": "III.29[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme středy kruhův, a buďte jimi K, L, a veďme spojnice BK, KC, EL, LF. A poněvadž oblouk BGC = EHF, též ∠BKC = ∠ELF. A ježto kruhy ABC, DEF jsou stejné"
+    },
+    {
+      "book": 3,
+      "loc": "III.29[step=3,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.29[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Tedy ve stejných kruzích proti stejným obloukům — —.",
+      "other_cs": "Ve stejných kruzích proti stejným obloukům leží stejné tětivy."
+    },
+    {
+      "book": 3,
+      "loc": "III.30[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto AC = CB, společnou pak CD, obě patrně AC, CD = BC, CD, též ∠ACD = ∠BCD, neboť oba jsou pravé; tedy třetí AD = DB. Stejné však tětivy odtínají oblouky st"
+    },
+    {
+      "book": 3,
+      "loc": "III.30[step=4,part=conclusion]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy oblouk AD = DB; což právě bylo vykonati."
+    },
+    {
+      "book": 3,
+      "loc": "III.31[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 2.55,
+      "len_cs": 214,
+      "len_mod": 84,
+      "cs": "Kruhem buď ABCD, průměrem jeho BC a středem E, a veďme spojnice BA, AC, AD, DC; pravím, že ∠BAC na polokruží jest pravý, v úseči pak ABC, polokruhu větší, jest ",
+      "cs_mod": "Nechť je ABCD kružnice s průměrem BC a středem E; nechť jsou spojeny BA, AC, AD, DC."
+    },
+    {
+      "book": 3,
+      "loc": "III.31[step=2,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme spojnici AE a prodlužme BA do F. A ježto BE = EA, též ∠ABE = ∠BAE. Dále, ježto CE = EA, též ∠ACE = ∠CAE. Tedy celý ∠BAC = ∠ABC + ∠ACB. Také však ∠FAC, vně"
+    },
+    {
+      "book": 3,
+      "loc": "III.31[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "A ježto v kruhu je čtyřúhelník ABCD a protější úhly čtyřúhelníků v kruzích rovnají se dvěma pravým (III. XXII.) (tedy ∠ABC + ∠ADC = 2 R) a ∠ABC < R; tedy zbývaj"
+    },
+    {
+      "book": 3,
+      "loc": "III.32[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 3.75,
+      "len_cs": 304,
+      "len_mod": 81,
+      "cs": "Nuže kruhu ABCD dotýkej se nějaká přímka EF v bodě B, a z bodu B veďme nějakou přímku BD do kruhu ABCD jej sekoucí; pravím, že úhly, jež tvoří BD s tečnou, budo",
+      "cs_mod": "Nechť se přímka EF dotýká kružnice ABCD v bodě B a nechť je z B vedena tětiva BD."
+    },
+    {
+      "book": 3,
+      "loc": "III.32[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Tedy BA je průměr kruhu ABCD, tedy ∠ADB jsa v polokruží je pravý. Tedy ostatní ∠BAD + ∠ABD = R. Jest však také ∠ABF = R; tedy ∠ABF = ∠BAD + ∠ABD. Odečtěme spole"
+    },
+    {
+      "book": 3,
+      "loc": "III.32[step=3,part=proof]",
+      "type": "unknown_point_label",
+      "token": "ABCD",
+      "unknown_chars": [
+        "C"
+      ],
+      "ref_pts": [
+        "ABD",
+        "ABF",
+        "ADB",
+        "BAD",
+        "DBF"
+      ],
+      "cs": "Tedy BA je průměr kruhu ABCD, tedy ∠ADB jsa v polokruží je pravý. Tedy ostatní ∠BAD + ∠ABD = R. Jest však také ∠ABF = R; tedy ∠ABF = ∠BAD + ∠ABD. Odečtěme spole"
+    },
+    {
+      "book": 3,
+      "loc": "III.32[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Jsou pak též ∠DBF + ∠DBE = 2 R; tedy úhly ∠DBF + ∠DBE = ∠BAD + ∠BCD, z nichž ∠BAD, jak bylo dokázáno, roven úhlu DBF; tedy zbývající ∠DBE = ∠DCB, střídavě v kru"
+    },
+    {
+      "book": 3,
+      "loc": "III.33[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Úhel C jest ovšem buď ostrý buď pravý buď tupý. a) Buď nejprve ostrý a buď jako v prvním vyobrazení sestrojen na přímce AB a z bodu A ∠BAD = C, tedy též BAD jes"
+    },
+    {
+      "book": 3,
+      "loc": "III.33[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 3.48,
+      "len_cs": 737,
+      "len_mod": 212,
+      "cs": "Úhel C jest ovšem buď ostrý buď pravý buď tupý. a) Buď nejprve ostrý a buď jako v prvním vyobrazení sestrojen na přímce AB a z bodu A ∠BAD = C, tedy též BAD jes",
+      "cs_mod": "Je-li daný úhel C ostrý, sestrojme na úsečce AB v bodě A úhel ∠BAD = C (I.23), vztyčme v A kolmici AG k AD (I.11), rozpůlme AB v F (I.10) a v F vztyčme kolmici "
+    },
+    {
+      "book": 3,
+      "loc": "III.33[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Avšak ∠DAB = C, tedy též ∠C = ∠AEB. Tedy k dané přímce AB narýsována úseč kruhová AEB, obsahující ∠AEB rovný danému ∠C. b) Nuže buď již ∠C pravým, a buď opět úk"
+    },
+    {
+      "book": 3,
+      "loc": "III.33[step=3,part=proof]",
+      "type": "high_overlap",
+      "other": "III.33[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Avšak ∠DAB = C, tedy též ∠C = ∠AEB. Tedy k dané přímce AB narýsována úseč kruhová AEB, obsahující ∠AEB rovný danému ∠C. b) Nuže buď již ∠C p",
+      "other_cs": "Narýsuj na dané přímce úseč kruhovou obsahující úhel (obvodový) rovný úhlu danému přímkovému."
+    },
+    {
+      "book": 3,
+      "loc": "III.33[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "c) Nuže buď již C tupým, a sestrojen buď jemu rovný na přímce AB z bodu A, totiž BAD, jak ukazuje vyobrazení třetí, a k AD veďme kolmici AE a rozpolme opět AB v"
+    },
+    {
+      "book": 3,
+      "loc": "III.34[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "III.34[step=0,part=enunciation]",
+      "overlap": 0.8,
+      "cs": "Daným kruhem buď ABC, daným úhlem přímkovým ∠D; tož má se od kruhu ABC odtíti úseč obsahující úhel úhlu danému přímkovému D rovný.",
+      "other_cs": "Odetniž od kruhu daného úseč obsahující úhel úhlu danému přímkovému rovný."
+    },
+    {
+      "book": 3,
+      "loc": "III.34[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme bodem B k ABC tečnou EF a sestrojme na přímce FB v bodě na ní B ∠FBC = D."
+    },
+    {
+      "book": 3,
+      "loc": "III.34[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy kruhu ABC dotýká se nějaká přímka EF a z bodu dotyčného B vedena BC, tedy ∠FBC rovná se úhlu sestrojenému střídavě v úseči BAC, tj. ∠A. Avšak ∠FBC = "
+    },
+    {
+      "book": 3,
+      "loc": "III.35[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 2.81,
+      "len_cs": 166,
+      "len_mod": 59,
+      "cs": "Nuže v kruhu ABCD protínejte se dvě přímky AC, BD navzájem v bodě E; pravím, že pravoúhelník sevřený úsečkami AE, EC rovná se pravoúhelníku sevřenému úsečkami D",
+      "cs_mod": "Nechť se v kružnici ABCD protínají tětivy AC a BD v bodě E."
+    },
+    {
+      "book": 3,
+      "loc": "III.35[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Jdou-li ovšem AC, BD středem, tak aby E bylo středem kruhu ABCD; patrno, ježto AE = EC = DE = EB, že též pravoúhelník AE × EC = DE × EB. Nejdětež tedy AC, DB st"
+    },
+    {
+      "book": 3,
+      "loc": "III.35[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto nějaká přímka GF středem jdoucí na nějaké přímce mimostředné AC stojí kolmo, též ji půlí; tedy AG = GC. Ježto tedy přímka AC rozdělena jest na díly stej"
+    },
+    {
+      "book": 3,
+      "loc": "III.35[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "tedy AE × EC + GE² + GF² = CG² + GF². Avšak EG² + GF² = FE² a CG² + GF² = FC²; tedy AE × EC + FE² = FC². FC však = FB; tedy AE × EC + EF² = FB². Z téže příčiny "
+    },
+    {
+      "book": 3,
+      "loc": "III.35[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.35[step=0,part=enunciation]",
+      "overlap": 0.86,
+      "cs": "Když se tedy v kruhu dvě přímky navzájem protínají — —.",
+      "other_cs": "Když se v kruhu dvě přímky navzájem protínají, pravoúhelník sevřený úsečkami jedné rovná se pravoúhelníku sevřenému úsečkami druhé."
+    },
+    {
+      "book": 3,
+      "loc": "III.36[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme nějaký bod D vně kruhu ABC, a z D na kruh ABC dopadejte dvě přímky DCA, DB a DCA protínej kruh ABC, BD pak se ho dotýkej; pravím, že AD × DC = DB²."
+    },
+    {
+      "book": 3,
+      "loc": "III.36[step=1,part=setting_out]",
+      "type": "length_ratio_mod",
+      "ratio": 2.46,
+      "len_cs": 160,
+      "len_mod": 65,
+      "cs": "Nuže vezměme nějaký bod D vně kruhu ABC, a z D na kruh ABC dopadejte dvě přímky DCA, DB a DCA protínej kruh ABC, BD pak se ho dotýkej; pravím, že AD × DC = DB².",
+      "cs_mod": "Nechť je D bod vně kružnice ABC a z D vedou sečna DCA a tečna DB."
+    },
+    {
+      "book": 3,
+      "loc": "III.36[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "DAC zajisté jde buď středem buď mimo. Jdiž nejprve středem, a buď F středem kruhu ABC, a veďme spojnici FB; tedy ∠FBD = R. A ježto přímka AC v F jest rozpůlena "
+    },
+    {
+      "book": 3,
+      "loc": "III.36[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "zbývající tedy AD × DC rovná se čtverci z tečné DB. Avšak již nejdi DCA středem kruhu ABC, a vezměme za střed E a veďme z E k AC kolmici EF a spojnice EB, EC, E"
+    },
+    {
+      "book": 3,
+      "loc": "III.36[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "Společným buď FE²; tedy AD × DC + FC² + FE² = FD² + FE². Avšak CF² + FE² = EC², neboť ∠EFC = R; DF² + FE² však = ED²; tedy AD × DC + EC² = ED². Avšak EC = EB; t"
+    },
+    {
+      "book": 3,
+      "loc": "III.36[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "III.36[step=0,part=enunciation]",
+      "overlap": 0.86,
+      "cs": "Když se tedy vezme nějaký bod vně kruhu — —.",
+      "other_cs": "Když se vezme nějaký bod vně kruhu a budou z něho na kruh dopadati dvě přímky a jedna z nich bude kruh protínati, druhá pak se ho dotýkati, "
+    },
+    {
+      "book": 3,
+      "loc": "III.37:title",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Platí-li pro sečnu DCA a úsečku DB z vnějšího bodu rovnost AD·DC = DB², pak je DB tečnou kružnice."
+    },
+    {
+      "book": 3,
+      "loc": "III.37[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže vezměme nějaký bod D vně kruhu ABC a z D na kruh ABC dopadejte dvě přímky DCA, DB a DCA protínej kruh, DB pak ho dosahuj a buď pravoúhelník AD × DC = DB²; "
+    },
+    {
+      "book": 3,
+      "loc": "III.37[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže veďme k ABC tečnu DE a vezměme střed kruhu ABC, a buď jím F a veďme spojnice FE, FB, FD. Tedy ∠FED = R. A ježto DE je tečná kruhu ABC, DCA pak sečná, tedy "
+    },
+    {
+      "book": 3,
+      "loc": "III.37[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Také však FE = FB; tož DE, EF = DB, BF; a základna jejich společná FD; tedy ∠DEF = ∠DBF. Avšak ∠DEF = R; tedy též ∠DBF = R. I jest FB, prodloužena jsouc, průměr"
+    },
+    {
+      "book": 4,
+      "loc": "IV.1[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme v kruhu ABC průměr BC. Jest-li ovšem BC = D, byla by úloha vykonána; zapuštěna zajisté do kruhu ABC přímka BC stejná s D. Pakli BC > D, buď CE = D, a z C "
+    },
+    {
+      "book": 4,
+      "loc": "IV.1[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy bod C je středem kruhu EAF, jest CA = CE. Avšak CE = D; tedy též D = CA."
+    },
+    {
+      "book": 4,
+      "loc": "IV.2[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme ke kruhu ABC tečnou GH v A a sestrojme na přímce AH a v bodě na ní A ∠HAC = ∠DEF, na AG v bodě na ní A ∠GAB = ∠DFE a spojnici BC."
+    },
+    {
+      "book": 4,
+      "loc": "IV.2[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Ježto tedy kruhu ABC dotýká se nějaká přímka GH a z bodu dotyčného A do kruhu vedena přímka AC, tedy ∠HAC = ∠ABC střídavě v úseči kruhu (III. XXXII.). Avšak ∠HA"
+    },
+    {
+      "book": 4,
+      "loc": "IV.3[step=1,part=setting_out]",
+      "type": "high_overlap",
+      "other": "IV.3[step=0,part=enunciation]",
+      "overlap": 0.75,
+      "cs": "Daným kruhem buď ABC, daným trojúhelníkem DEF; má se tedy kolem kruhu ABC opsati trojúhelník s trojúhelníkem DEF stejnoúhlý.",
+      "other_cs": "Opiš kolem daného kruhu trojúhelník s trojúhelníkem daným stejnoúhlý."
+    },
+    {
+      "book": 4,
+      "loc": "IV.3[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Prodlužme EF na obě strany do bodů G, H a za střed kruhu ABC vezměme K a veďme libovolně přímku KB a sestrojme na přímce KB v bodě na ní K ∠BKA = ∠DEG a ∠BKC = "
+    },
+    {
+      "book": 4,
+      "loc": "IV.3[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "+",
+      "cs": "A ježto ve čtyřúhelníku AMBK čtyři úhly rovnají se čtyřem pravým a úhly KAM, KBM jsou pravé, tedy zbývající ∠AKB + ∠AMB = 2 R. Jsou pak též ∠DEG + ∠DEF = 2 R; t"
+    },
+    {
+      "book": 4,
+      "loc": "IV.3[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "IV.3[step=3,part=proof]",
+      "overlap": 0.83,
+      "cs": "Kolem daného tedy kruhu jest opsán — —.",
+      "other_cs": "A ježto ve čtyřúhelníku AMBK čtyři úhly rovnají se čtyřem pravým a úhly KAM, KBM jsou pravé, tedy zbývající ∠AKB + ∠AMB = 2 R. Jsou pak též "
+    },
+    {
+      "book": 4,
+      "loc": "IV.4[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Úhly ABC, ACB buďte rozpůleny přímkami BD, CD a ty stýkejte se v bodě D, a vedeny buďte z D k AB, BC, CA kolmice DE, DF, DG. A ježto ∠ABD = ∠CBD, jest pak i ∠BE"
+    },
+    {
+      "book": 4,
+      "loc": "IV.4[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 3.25,
+      "len_cs": 452,
+      "len_mod": 139,
+      "cs": "Úhly ABC, ACB buďte rozpůleny přímkami BD, CD a ty stýkejte se v bodě D, a vedeny buďte z D k AB, BC, CA kolmice DE, DF, DG. A ježto ∠ABD = ∠CBD, jest pak i ∠BE",
+      "cs_mod": "Rozpůlme úhly ∠ABC a ∠ACB přímkami BD a CD (I.9), které se protnou v bodě D. Z bodu D spusťme kolmice DE na AB, DF na BC a DG na CA (I.12)."
+    },
+    {
+      "book": 4,
+      "loc": "IV.5[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto AD = DB, společnou pak kolmice DF, tedy třetí AF = FB. Podobně ovšem dokážeme, že CF = AF, a tak též FB = FC, tedy všecky tři FA, FB, FC jsou si rovny. "
+    },
+    {
+      "book": 4,
+      "loc": "IV.5[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto opět AD = DB, společnou pak kolmice DF, tedy třetí AF = BF. Podobně ovšem dokážeme, že též CF = AF, a tak též BF = FC; tedy kruh ze středu F rozpětím FA"
+    },
+    {
+      "book": 4,
+      "loc": "IV.5[step=4,part=proof]",
+      "type": "high_overlap",
+      "other": "IV.5[step=3,part=proof]",
+      "overlap": 0.81,
+      "cs": "A ježto opět AD = DB, společnou pak kolmice DF, tedy třetí AF = BF. Podobně ovšem dokážeme, že též CF = AF, a tak též BF = FC; tedy kruh ze ",
+      "other_cs": "A ježto AD = DB, společnou pak kolmice DF, tedy třetí AF = FB. Podobně ovšem dokážeme, že CF = AF, a tak též FB = FC, tedy všecky tři FA, FB"
+    },
+    {
+      "book": 4,
+      "loc": "IV.5[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 2.81,
+      "len_cs": 315,
+      "len_mod": 112,
+      "cs": "I jest patrno, že, když dopadá střed kruhu dovnitř trojúhelníku, ∠BAC, jsa právě v úseči nad polokruh větší, jest menší než pravý; když pak dopadá střed na přím",
+      "cs_mod": "Kružnice opsaná ze středu F poloměrem FA tedy prochází všemi vrcholy trojúhelníku ABC, což bylo třeba sestrojit."
+    },
+    {
+      "book": 4,
+      "loc": "IV.6[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme v kruhu ABCD dva průměry navzájem kolmé AC, BD a spojnice AB, BC, CD, DA. A ježto BE = ED, neboť E je střed, a společnou kolmice EA, tedy třetí AB = AD. Z"
+    },
+    {
+      "book": 4,
+      "loc": "IV.6[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Neboť ježto přímka BD je průměrem kruhu ABCD, tedy BAD jest polokruhem, pročež ∠BAD = R. Z téže ovšem příčiny také každý z úhlův ABC, BCD, CDA jest pravý; tedy "
+    },
+    {
+      "book": 4,
+      "loc": "IV.6[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 0.3,
+      "len_cs": 25,
+      "len_mod": 84,
+      "cs": "Tedy do kruhu daného — —.",
+      "cs_mod": "Čtyřúhelník ABCD je tedy čtverec vepsaný do dané kružnice, což bylo třeba sestrojit."
+    },
+    {
+      "book": 4,
+      "loc": "IV.7[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme v kruhu ABCD dva průměry navzájem kolmé AC, BD a v bodech A, B, C, D veďme ke kruhu ABCD tečné FG, GH, HK, KF. Ježto tedy FG se dotýká kruhu ABCD a ze stř"
+    },
+    {
+      "book": 4,
+      "loc": "IV.7[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.42,
+      "len_cs": 390,
+      "len_mod": 161,
+      "cs": "Veďme v kruhu ABCD dva průměry navzájem kolmé AC, BD a v bodech A, B, C, D veďme ke kruhu ABCD tečné FG, GH, HK, KF. Ježto tedy FG se dotýká kruhu ABCD a ze stř",
+      "cs_mod": "Najděme střed E kružnice (III.1), veďme dva navzájem kolmé průměry AC a BD (I.11) a v bodech A, B, C, D sestrojme ke kružnici tečny FG, GK, KH, HF (III.16 por.)"
+    },
+    {
+      "book": 4,
+      "loc": "IV.7[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Podobně ovšem dokážeme, že také GF, HK jsou s BD rovnoběžné. Tedy GK, GC, AK, FB, BK jsou rovnoběžníky; tedy GF = HK, GH = FK. A ježto AC = BD, avšak též AC = G"
+    },
+    {
+      "book": 4,
+      "loc": "IV.8[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Buďtež AD, AB rozpůleny v bodech E, F, a z bodu E veďme EH ∥ AB nebo CD, z bodu F pak veďme FK ∥ AD nebo BC; tedy AK, KB, AH, HD, AG, GC, BG, GD jsou samé rovno"
+    },
+    {
+      "book": 4,
+      "loc": "IV.8[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.58,
+      "len_cs": 410,
+      "len_mod": 159,
+      "cs": "Buďtež AD, AB rozpůleny v bodech E, F, a z bodu E veďme EH ∥ AB nebo CD, z bodu F pak veďme FK ∥ AD nebo BC; tedy AK, KB, AH, HD, AG, GC, BG, GD jsou samé rovno",
+      "cs_mod": "Rozpůlme strany AD a AB v bodech E a F (I.10), bodem E veďme přímku EK rovnoběžnou s AB a bodem F přímku FH rovnoběžnou s AD (I.31); jejich průsečík označme G."
+    },
+    {
+      "book": 4,
+      "loc": "IV.8[step=4,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 2.85,
+      "len_cs": 191,
+      "len_en": 67,
+      "cs": "Tedy kruh ze středu G rozpětím E, F, H neb K rýsovaný nebude protínati přímek AB, BC, CD, DA. Bude se jich tedy dotýkati a bude vepsán do čtverce ABCD. Tedy do ",
+      "en": "Therefore in the given square a circle has been inscribed. Q. E. F."
+    },
+    {
+      "book": 4,
+      "loc": "IV.9[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže protínejte se spojnice AC, BD v E. A ježto DA = AB, společnou pak AC, obě tedy DA, AC = BA, AC a základna DC = BC; tedy ∠DAC = ∠BAC; tedy ∠DAB přímkou AC j"
+    },
+    {
+      "book": 4,
+      "loc": "IV.9[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 3.5,
+      "len_cs": 259,
+      "len_mod": 74,
+      "cs": "Nuže protínejte se spojnice AC, BD v E. A ježto DA = AB, společnou pak AC, obě tedy DA, AC = BA, AC a základna DC = BC; tedy ∠DAC = ∠BAC; tedy ∠DAB přímkou AC j",
+      "cs_mod": "Sestrojme obě úhlopříčky AC a BD čtverce ABCD a označme jejich průsečík E."
+    },
+    {
+      "book": 4,
+      "loc": "IV.9[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto ∠DAB = ∠ABC a ∠EAB = ½∠DAB, ∠EBA = ½∠ABC, tedy též ∠EAB = ∠EBA; a tak též strana EA = EB. Podobně ovšem dokážeme, že též EA = EC = ED, EB = EC = ED. Ted"
+    },
+    {
+      "book": 4,
+      "loc": "IV.10:title",
+      "type": "stray_quotes",
+      "match": "°",
+      "cs": "Sestrojit rovnoramenný trojúhelník, jehož každý úhel u základny je dvojnásobkem úhlu při vrcholu (36°–72°–72°)."
+    },
+    {
+      "book": 4,
+      "loc": "IV.10[step=1,part=setting_out]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Stranou buď nějaká přímka AB a buď rozdělena v bodě C tak, aby pravoúhelník AB × BC = CA² (dle II. XI.); a ze středu A rozpětím AB buď narýsován kruh BDE a zapu"
+    },
+    {
+      "book": 4,
+      "loc": "IV.10[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto AB × BC = AC² a AC = BD, tedy AB × BC = BD². A ježto vzat jest nějaký bod B mimo kruh ACD a z B na kruh ACD dopadají dvě přímky BA, BD, a jedna z nich j"
+    },
+    {
+      "book": 4,
+      "loc": "IV.10[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "A ježto tedy BD je tečná a z bodu dotyčného D vedena jest DC, tedy ∠BDC = ∠DAC střídavě v úseči kruhu (III. XXXII.). Ježto tedy ∠BDC = ∠DAC, společným přičtěme "
+    },
+    {
+      "book": 4,
+      "loc": "IV.10[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Avšak ∠BDA = ∠CBD, ježto také strana AD = AB; a tak též ∠DBA = ∠BCD. Tedy ∠BDA = ∠DBA = ∠BCD. A ježto ∠DBC = ∠BCD, též strana BD = DC. Avšak BD vzata za stejnou"
+    },
+    {
+      "book": 4,
+      "loc": "IV.11[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Vedle buď trojúhelník rovnoramenný FGH mající úhly při G, H jednotlivě dvakrát větší úhlu při F; a vpišme do kruhu ABCDE △ACD s △FGH stejnoúhlý, tak aby ∠F = ∠C"
+    },
+    {
+      "book": 4,
+      "loc": "IV.11[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Stejným však obloukům náleží stejné tětivy; tedy tětivy AB, BC, CD, DE, EA jsou si rovny; pročež pětiúhelník ABCDE je stejnostranný. Pravím ovšem, že též stejno"
+    },
+    {
+      "book": 4,
+      "loc": "IV.11[step=5,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 0.28,
+      "len_cs": 37,
+      "len_en": 134,
+      "cs": "Tedy do kruhu daného vepsán jest — —.",
+      "en": "But it was also proved equilateral; therefore in the given circle an equilateral and equiangular pentagon has been inscribed. Q. E. F."
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Dejme tomu, že v pětiúhelníku vepsaném jsou body úhlů (vrcholy) A, B, C, D, E, tak aby oblouky AB, BC, CD, DE, EA byly stejné; a body A, B, C, D, E veďme tečné "
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.74,
+      "len_cs": 587,
+      "len_mod": 214,
+      "cs": "Dejme tomu, že v pětiúhelníku vepsaném jsou body úhlů (vrcholy) A, B, C, D, E, tak aby oblouky AB, BC, CD, DE, EA byly stejné; a body A, B, C, D, E veďme tečné ",
+      "cs_mod": "Vepišme do kružnice pravidelný pětiúhelník s vrcholy A, B, C, D, E (IV.11), najděme střed F (III.1) a v bodech A, B, C, D, E veďme tečny GH, HK, KL, LM, MG (III"
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "zbývající tedy CK² = BK². Tedy BK = CK. A ježto FB = FC a společná FK, tedy BF, FK = CF, FK a základna BK = CK, tedy ∠BFK = ∠KFC a ∠BKF = ∠FKC, tedy ∠BFC = 2 ∠K"
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=3,part=proof]",
+      "type": "length_ratio_mod",
+      "ratio": 2.21,
+      "len_cs": 538,
+      "len_mod": 243,
+      "cs": "zbývající tedy CK² = BK². Tedy BK = CK. A ježto FB = FC a společná FK, tedy BF, FK = CF, FK a základna BK = CK, tedy ∠BFK = ∠KFC a ∠BKF = ∠FKC, tedy ∠BFC = 2 ∠K",
+      "cs_mod": "Podle III.18 jsou úhly ∠FCK a ∠FDK pravé. V pravoúhlých trojúhelnících FCK a FDK je společná přepona FK a shodné poloměry FC = FD, takže podle I.47 je KC² = KD²"
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Tedy KC = CL a ∠FKC = ∠FLC. A ježto KC = CL, tedy KL = 2 KC. Týmž způsobem zajisté se dokáže, že též HK = 2 BK. I jest BK = KC, tedy též HK = KL. Podobně ovšem "
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=4,part=proof]",
+      "type": "length_ratio_mod",
+      "ratio": 2.22,
+      "len_cs": 625,
+      "len_mod": 281,
+      "cs": "Tedy KC = CL a ∠FKC = ∠FLC. A ježto KC = CL, tedy KL = 2 KC. Týmž způsobem zajisté se dokáže, že též HK = 2 BK. I jest BK = KC, tedy též HK = KL. Podobně ovšem ",
+      "cs_mod": "Protože oblouky BC = CD, jsou středové úhly ∠BFC = ∠CFD rovny (III.27), a tedy i jejich poloviny ∠CFH = ∠CFK. Podle I.26 jsou trojúhelníky FCH a FCK shodné, tak"
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=4,part=proof]",
+      "type": "unknown_point_label",
+      "token": "ABCDE",
+      "unknown_chars": [
+        "A",
+        "E"
+      ],
+      "ref_pts": [
+        "BC",
+        "BFC",
+        "BK",
+        "CD",
+        "CFD",
+        "CFH",
+        "CFK",
+        "CK",
+        "CL",
+        "FCH",
+        "FCK",
+        "FHC",
+        "FKC",
+        "FLC",
+        "GHK",
+        "GHKLM",
+        "GM",
+        "GML",
+        "HC",
+        "HG",
+        "HGM",
+        "HK",
+        "HKL",
+        "KC",
+        "KD",
+        "KHG",
+        "KL",
+        "KLM",
+        "LMG",
+        "MGH",
+        "ML"
+      ],
+      "cs": "Tedy KC = CL a ∠FKC = ∠FLC. A ježto KC = CL, tedy KL = 2 KC. Týmž způsobem zajisté se dokáže, že též HK = 2 BK. I jest BK = KC, tedy též HK = KL. Podobně ovšem "
+    },
+    {
+      "book": 4,
+      "loc": "IV.12[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "IV.12[step=4,part=proof]",
+      "overlap": 0.83,
+      "cs": "Tedy kolem daného kruhu opsán jest — —.",
+      "other_cs": "Tedy KC = CL a ∠FKC = ∠FLC. A ježto KC = CL, tedy KL = 2 KC. Týmž způsobem zajisté se dokáže, že též HK = 2 BK. I jest BK = KC, tedy též HK "
+    },
+    {
+      "book": 4,
+      "loc": "IV.13[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Nuže rozpolme ∠BCD a ∠CDE dvěma přímkami CF, DF a z bodu F, v němž přímky CF, DF se stýkají, veďme spojnice FB, FA, FE. A ježto BC = DC, společnou pak CF, tedy "
+    },
+    {
+      "book": 4,
+      "loc": "IV.13[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 3.94,
+      "len_cs": 777,
+      "len_mod": 197,
+      "cs": "Nuže rozpolme ∠BCD a ∠CDE dvěma přímkami CF, DF a z bodu F, v němž přímky CF, DF se stýkají, veďme spojnice FB, FA, FE. A ježto BC = DC, společnou pak CF, tedy ",
+      "cs_mod": "Rozpůlme dva sousední úhly ∠BCD a ∠CDE přímkami CF a DF (I.9), které se protnou v bodě F. Spojme F se zbývajícími vrcholy B, A, E a spusťme z F kolmice FG, FH, "
+    },
+    {
+      "book": 4,
+      "loc": "IV.13[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "tedy též ostatní strany budou míti rovné ostatním stranám; tedy kolmice FH = FK. Podobně ovšem dokážeme, že též každá z kolmic FL, FM, FG každé z kolmic FH, FK "
+    },
+    {
+      "book": 4,
+      "loc": "IV.14[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Rozpolme tedy úhly BCD, CDE přímkami CF, DF a z bodu F, v němž se přímky stýkají, k bodům B, A, E veďme spojnice FB, FA, FE. Podobně ovšem jako předešle (XIII.)"
+    },
+    {
+      "book": 4,
+      "loc": "IV.14[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.47,
+      "len_cs": 294,
+      "len_mod": 119,
+      "cs": "Rozpolme tedy úhly BCD, CDE přímkami CF, DF a z bodu F, v němž se přímky stýkají, k bodům B, A, E veďme spojnice FB, FA, FE. Podobně ovšem jako předešle (XIII.)",
+      "cs_mod": "Rozpůlme dva sousední vnitřní úhly ∠BCD a ∠CDE přímkami CF a DF (I.9), jejichž průsečík označme F, a spojme FA, FB, FE."
+    },
+    {
+      "book": 4,
+      "loc": "IV.14[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "a tak též strana FC = FD. Podobně ovšem dokážeme, že též FB, FA, FE každá je stejná s FC i FD, tedy FA = FB = FC = FD = FE. Tedy kruh rýsovaný z bodu F a rozpět"
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=2,part=construction]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Veďme v kruhu ABCDEF průměr AD a vezměme za střed kruhu G a ze středu D rozpětím DG narýsujme kruh EGCH a spojnice EG, CG prodlužme do bodů B, F a veďme spojnic"
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=2,part=construction]",
+      "type": "length_ratio_mod",
+      "ratio": 2.39,
+      "len_cs": 564,
+      "len_mod": 236,
+      "cs": "Veďme v kruhu ABCDEF průměr AD a vezměme za střed kruhu G a ze středu D rozpětím DG narýsujme kruh EGCH a spojnice EG, CG prodlužme do bodů B, F a veďme spojnic",
+      "cs_mod": "Najděme střed G kružnice (III.1) a veďme průměr AD. Ze středu D poloměrem DG opišme kružnici EGCH protínající danou kružnici v bodech E a C. Spojme EG, CG a pro"
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=3,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "a tři úhly v trojúhelníku rovnají se dvěma pravým; tedy ∠EGD = 2R/3. Podobně ovšem dokážeme, že též ∠DGC = 2R/3. A ježto CG na EB postavena jsouc, činí úhly stý"
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=4,part=proof]",
+      "type": "stray_symbol",
+      "match": "=",
+      "cs": "Na stejných však obloucích jsou stejné tětivy; tedy šestiúhelník ABCDEF je stejnostranný. Pravím ovšem, že též stejnoúhlý. Neboť ježto obl. FA = ED, společným p"
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=4,part=proof]",
+      "type": "high_overlap",
+      "other": "IV.15[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Na stejných však obloucích jsou stejné tětivy; tedy šestiúhelník ABCDEF je stejnostranný. Pravím ovšem, že též stejnoúhlý. Neboť ježto obl. ",
+      "other_cs": "Do daného kruhu vpiš šestiúhelník stejnostranný i stejnoúhlý."
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=5,part=conclusion]",
+      "type": "bad_punct",
+      "match": ".,",
+      "cs": "Podobně pak, jako při pětiúhelníku, když vedeme v bodech kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu šestiúhelník stejnostranný i stejnoúhlý tak,"
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=5,part=conclusion]",
+      "type": "length_ratio_en",
+      "ratio": 2.24,
+      "len_cs": 368,
+      "len_en": 164,
+      "cs": "Podobně pak, jako při pětiúhelníku, když vedeme v bodech kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu šestiúhelník stejnostranný i stejnoúhlý tak,",
+      "en": "And further by means similar to those explained in the case of the pentagon we can both inscribe a circle in a given hexagon and circumscribe one about it. Q. E"
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=5,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 2.79,
+      "len_cs": 368,
+      "len_mod": 132,
+      "cs": "Podobně pak, jako při pětiúhelníku, když vedeme v bodech kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu šestiúhelník stejnostranný i stejnoúhlý tak,",
+      "cs_mod": "Do dané kružnice je tedy vepsán pravidelný šestiúhelník ABCDEF (a jeho strana je rovna poloměru kružnice), což bylo třeba sestrojit."
+    },
+    {
+      "book": 4,
+      "loc": "IV.15[step=5,part=conclusion]",
+      "type": "high_overlap",
+      "other": "IV.15[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Podobně pak, jako při pětiúhelníku, když vedeme v bodech kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu šestiúhelník stejnostran",
+      "other_cs": "Do daného kruhu vpiš šestiúhelník stejnostranný i stejnoúhlý."
+    },
+    {
+      "book": 4,
+      "loc": "IV.16[step=4,part=conclusion]",
+      "type": "length_ratio_mod",
+      "ratio": 2.46,
+      "len_cs": 313,
+      "len_mod": 127,
+      "cs": "Podobně pak jako při pětiúhelníku, když vedeme v bodech kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu patnáctiúhelník stejnostranný i stejnoúhlý. M",
+      "cs_mod": "Zapuštěním tětivy BE (1/15 obvodu) dokola po celé kružnici je tedy vepsán pravidelný patnáctiúhelník, což bylo třeba sestrojit."
+    },
+    {
+      "book": 4,
+      "loc": "IV.16[step=4,part=conclusion]",
+      "type": "high_overlap",
+      "other": "IV.16[step=0,part=enunciation]",
+      "overlap": 0.83,
+      "cs": "Podobně pak jako při pětiúhelníku, když vedeme v bodech kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu patnáctiúhelník stejnostr",
+      "other_cs": "Do daného kruhu vpiš patnáctiúhelník stejnostranný i stejnoúhlý."
+    }
+  ],
+  "ocr_word_suspects": [
+    [
+      "nepřetržitě",
+      2,
+      [
+        "I.Post.2",
+        "IV.16[step=3,part=proof]"
+      ]
+    ],
+    [
+      "něž",
+      2,
+      [
+        "II.12[step=0,part=enunciation]",
+        "II.13[step=0,part=enunciation]"
+      ]
+    ],
+    [
+      "pět",
+      2,
+      [
+        "IV.11[step=3,part=proof]",
+        "IV.16[step=2,part=construction]"
+      ]
+    ],
+    [
+      "rovině",
+      2,
+      [
+        "I.Def.8",
+        "I.Def.23"
+      ]
+    ],
+    [
+      "rovně",
+      1,
+      [
+        "I.2[step=3,part=construction]"
+      ]
+    ],
+    [
+      "rozděl",
+      1,
+      [
+        "II.11[step=0,part=enunciation]"
+      ]
+    ],
+    [
+      "společně",
+      1,
+      [
+        "I.14[step=3,part=proof]"
+      ]
+    ],
+    [
+      "úpravě",
+      1,
+      [
+        "III.14[step=4,part=proof]"
+      ]
+    ]
+  ],
+  "hapax_words": [
+    [
+      "anestejné",
+      "II.9[step=1,part=setting_out]"
+    ],
+    [
+      "bez",
+      "I.Def.2"
+    ],
+    [
+      "budižtež",
+      "I.43[step=1,part=setting_out]"
+    ],
+    [
+      "běžné",
+      "I.30[step=0,part=enunciation]"
+    ],
+    [
+      "celek",
+      "I.C.N.8"
+    ],
+    [
+      "celkem",
+      "II.10[step=0,part=enunciation]"
+    ],
+    [
+      "celky",
+      "I.C.N.2"
+    ],
+    [
+      "celým",
+      "I.4[step=5,part=proof]"
+    ],
+    [
+      "daných",
+      "I.3[step=4,part=conclusion]"
+    ],
+    [
+      "delšího",
+      "I.5[step=2,part=construction]"
+    ],
+    [
+      "dle",
+      "IV.10[step=1,part=setting_out]"
+    ],
+    [
+      "dohromady",
+      "I.20[step=1,part=setting_out]"
+    ],
+    [
+      "dopadají",
+      "IV.10[step=2,part=construction]"
+    ],
+    [
+      "doplněného",
+      "III.25[step=4,part=proof]"
+    ],
+    [
+      "dosahovati",
+      "III.37[step=0,part=enunciation]"
+    ],
+    [
+      "dosahuj",
+      "III.37[step=1,part=setting_out]"
+    ],
+    [
+      "dosahuje",
+      "IV.10[step=2,part=construction]"
+    ],
+    [
+      "dotkne",
+      "IV.4[step=3,part=proof]"
+    ],
+    [
+      "dotyčné",
+      "III.13[step=3,part=proof]"
+    ],
+    [
+      "dotyčném",
+      "III.19[step=0,part=enunciation]"
+    ],
+    [
+      "dotyčný",
+      "III.12[step=2,part=proof]"
+    ],
+    [
+      "druhého",
+      "I.24[step=0,part=enunciation]"
+    ],
+    [
+      "druhém",
+      "I.25[step=0,part=enunciation]"
+    ],
+    [
+      "druhému",
+      "I.16[step=3,part=proof]"
+    ],
+    [
+      "druhým",
+      "III.20[step=3,part=proof]"
+    ],
+    [
+      "dvojnásobky",
+      "I.47[step=8,part=proof]"
+    ],
+    [
+      "dvojími",
+      "II.8[step=2,part=construction]"
+    ],
+    [
+      "dvé",
+      "IV.16[step=2,part=construction]"
+    ],
+    [
+      "dány",
+      "I.3[step=0,part=enunciation]"
+    ],
+    [
+      "délka",
+      "I.Def.2"
+    ],
+    [
+      "délku",
+      "I.Def.5"
+    ],
+    [
+      "délkám",
+      "I.22[step=1,part=setting_out]"
+    ],
+    [
+      "dílu",
+      "I.Def.1"
+    ],
+    [
+      "dílů",
+      "II.1[step=0,part=enunciation]"
+    ],
+    [
+      "důkaz",
+      "III.37[step=4,part=conclusion]"
+    ],
+    [
+      "důsl",
+      "III.9[step=3,part=proof]"
+    ],
+    [
+      "eukl",
+      "I.4[step=6,part=conclusion]"
+    ],
+    [
+      "gnómon",
+      "II.Def.2"
+    ],
+    [
+      "hned",
+      "III.31[step=4,part=proof]"
+    ],
+    [
+      "jakousi",
+      "II.5[step=1,part=setting_out]"
+    ],
+    [
+      "jakákoli",
+      "I.Def.17"
+    ],
+    [
+      "jakési",
+      "I.47[step=5,part=proof]"
+    ],
+    [
+      "jakých",
+      "IV.16[step=2,part=construction]"
+    ],
+    [
+      "jediná",
+      "III.7[step=4,part=proof]"
+    ],
+    [
+      "její",
+      "Def.IV.7"
+    ],
+    [
+      "jejím",
+      "III.8[step=4,part=proof]"
+    ],
+    [
+      "jinak",
+      "I.27[step=2,part=proof]"
+    ],
+    [
+      "jinou",
+      "III.3[step=0,part=enunciation]"
+    ],
+    [
+      "jiných",
+      "I.7[step=0,part=enunciation]"
+    ],
+    [
+      "každou",
+      "II.1[step=0,part=enunciation]"
+    ],
+    [
+      "každému",
+      "IV.12[step=4,part=proof]"
+    ],
+    [
+      "každým",
+      "I.Post.3"
+    ],
+    [
+      "klademe",
+      "I.4[step=2,part=proof]"
+    ],
+    [
+      "kladuce",
+      "I.8[step=2,part=proof]"
+    ],
+    [
+      "kolmou",
+      "II.10[step=2,part=construction]"
+    ],
+    [
+      "kosodélník",
+      "I.Def.22"
+    ],
+    [
+      "kosočtverec",
+      "I.Def.22"
+    ],
+    [
+      "kruhovému",
+      "III.16[step=5,part=conclusion]"
+    ],
+    [
+      "kruhových",
+      "III.23[step=0,part=enunciation]"
+    ],
+    [
+      "kruhův",
+      "III.29[step=2,part=proof]"
+    ],
+    [
+      "kryje",
+      "I.C.N.7"
+    ],
+    [
+      "krylo",
+      "I.4[step=4,part=proof]"
+    ],
+    [
+      "kterou",
+      "Def.III.5"
+    ],
+    [
+      "kteroukoli",
+      "I.44[step=2,part=construction]"
+    ],
+    [
+      "kterákoli",
+      "III.7[step=0,part=enunciation]"
+    ],
+    [
+      "kterémukoli",
+      "IV.11[step=4,part=proof]"
+    ],
+    [
+      "leč",
+      "III.19[step=2,part=proof]"
+    ],
+    [
+      "ležiž",
+      "I.3[step=2,part=construction]"
+    ],
+    [
+      "ležíc",
+      "IV.4[step=2,part=construction]"
+    ],
+    [
+      "ležíce",
+      "I.Def.23"
+    ],
+    [
+      "ležících",
+      "I.Def.8"
+    ],
+    [
+      "ležícího",
+      "I.Def.15"
+    ],
+    [
+      "lichoběžník",
+      "I.35[step=3,part=proof]"
+    ],
+    [
+      "lichoběžníku",
+      "I.35[step=3,part=proof]"
+    ],
+    [
+      "lichoběžníky",
+      "I.Def.22"
+    ],
+    [
+      "maje",
+      "I.47[step=1,part=setting_out]"
+    ],
+    [
+      "majících",
+      "I.7[step=0,part=enunciation]"
+    ],
+    [
+      "majícím",
+      "I.6[step=1,part=setting_out]"
+    ],
+    [
+      "menšího",
+      "III.16[step=4,part=proof]"
+    ],
+    [
+      "mez",
+      "I.Def.13"
+    ],
+    [
+      "mezemi",
+      "I.Def.14"
+    ],
+    [
+      "mezné",
+      "Def.IV.7"
+    ],
+    [
+      "mezným",
+      "Def.III.8"
+    ],
+    [
+      "mnohostranné",
+      "I.Def.19"
+    ],
+    [
+      "mohla",
+      "I.Post.1"
+    ],
+    [
+      "místo",
+      "I.4[step=4,part=proof]"
+    ],
+    [
+      "mějme",
+      "I.22[step=2,part=construction]"
+    ],
+    [
+      "mělo",
+      "I.9[step=5,part=conclusion]"
+    ],
+    [
+      "nahodilé",
+      "III.13[step=3,part=proof]"
+    ],
+    [
+      "najdi",
+      "III.1[step=0,part=enunciation]"
+    ],
+    [
+      "najíti",
+      "III.1[step=1,part=setting_out]"
+    ],
+    [
+      "narozličných",
+      "I.14[step=0,part=enunciation]"
+    ],
+    [
+      "narýsovaný",
+      "III.33[step=4,part=proof]"
+    ],
+    [
+      "nebudou",
+      "I.8[step=3,part=proof]"
+    ],
+    [
+      "nejdi",
+      "III.36[step=3,part=proof]"
+    ],
+    [
+      "nejdětež",
+      "III.35[step=2,part=construction]"
+    ],
+    [
+      "nejsou",
+      "I.25[step=2,part=proof]"
+    ],
+    [
+      "nekryla",
+      "III.24[step=2,part=proof]"
+    ],
+    [
+      "nekryly",
+      "I.8[step=4,part=proof]"
+    ],
+    [
+      "nemají",
+      "III.9[step=3,part=proof]"
+    ],
+    [
+      "nemožné",
+      "I.7[step=3,part=proof]"
+    ],
+    [
+      "nerovná",
+      "I.19[step=2,part=proof]"
+    ],
+    [
+      "nerozdělenou",
+      "II.1[step=0,part=enunciation]"
+    ],
+    [
+      "nesejdou",
+      "I.Def.23"
+    ],
+    [
+      "nesestrojíš",
+      "III.23[step=0,part=enunciation]"
+    ],
+    [
+      "nesetkají",
+      "I.27[step=2,part=proof]"
+    ],
+    [
+      "nesmyslné",
+      "I.6[step=3,part=proof]"
+    ],
+    [
+      "nesrovnalost",
+      "III.13[step=3,part=proof]"
+    ],
+    [
+      "nestýkají",
+      "I.29[step=3,part=proof]"
+    ],
+    [
+      "nestýkající",
+      "I.27[step=2,part=proof]"
+    ],
+    [
+      "nezřídíš",
+      "I.7[step=0,part=enunciation]"
+    ],
+    [
+      "nutno",
+      "I.22[step=0,part=enunciation]"
+    ],
+    [
+      "nyní",
+      "III.3[step=3,part=proof]"
+    ],
+    [
+      "náhodou",
+      "III.37[step=4,part=conclusion]"
+    ],
+    [
+      "náleží",
+      "IV.11[step=4,part=proof]"
+    ],
+    [
+      "ním",
+      "III.16[step=5,part=conclusion]"
+    ],
+    [
+      "něj",
+      "I.7[step=3,part=proof]"
+    ],
+    [
+      "několik",
+      "II.1[step=0,part=enunciation]"
+    ],
+    [
+      "obdélník",
+      "I.Def.22"
+    ],
+    [
+      "objímající",
+      "II.4[step=6,part=conclusion]"
+    ],
+    [
+      "objímajících",
+      "I.43[step=0,part=enunciation]"
+    ],
+    [
+      "objímajícími",
+      "I.43[step=1,part=setting_out]"
+    ],
+    [
+      "obloukův",
+      "III.30[step=3,part=proof]"
+    ],
+    [
+      "obsahují",
+      "Def.III.11"
+    ],
+    [
+      "obsahujících",
+      "II.8[step=4,part=proof]"
+    ],
+    [
+      "obsaženo",
+      "I.Def.14"
+    ],
+    [
+      "obsaženy",
+      "I.Def.19"
+    ],
+    [
+      "obvodech",
+      "III.27[step=1,part=setting_out]"
+    ],
+    [
+      "obvodovými",
+      "III.26[step=1,part=setting_out]"
+    ],
+    [
+      "odehnut",
+      "III.20[step=3,part=proof]"
+    ],
+    [
+      "odejmi",
+      "I.3[step=0,part=enunciation]"
+    ],
+    [
+      "odetniž",
+      "III.34[step=0,part=enunciation]"
+    ],
+    [
+      "odečte",
+      "I.C.N.3"
+    ],
+    [
+      "odečteno",
+      "III.35[step=4,part=proof]"
+    ],
+    [
+      "odníti",
+      "I.3[step=1,part=setting_out]"
+    ],
+    [
+      "odtínejtež",
+      "III.28[step=1,part=setting_out]"
+    ],
+    [
+      "odtíti",
+      "III.34[step=1,part=setting_out]"
+    ],
+    [
+      "odňata",
+      "I.3[step=4,part=conclusion]"
+    ],
+    [
+      "odříznuta",
+      "I.6[step=2,part=construction]"
+    ],
+    [
+      "odříznutým",
+      "I.Def.18"
+    ],
+    [
+      "odřízněmež",
+      "I.9[step=2,part=construction]"
+    ],
+    [
+      "odťata",
+      "III.34[step=4,part=conclusion]"
+    ],
+    [
+      "odťaty",
+      "III.29[step=1,part=setting_out]"
+    ],
+    [
+      "omezovati",
+      "I.4[step=4,part=proof]"
+    ],
+    [
+      "opakuje",
+      "I.4[step=6,part=conclusion]"
+    ],
+    [
+      "osm",
+      "II.8[step=4,part=proof]"
+    ],
+    [
+      "ostroúhlý",
+      "I.Def.21"
+    ],
+    [
+      "ostroúhlým",
+      "II.13[step=1,part=setting_out]"
+    ],
+    [
+      "ostré",
+      "I.Def.21"
+    ],
+    [
+      "ostrého",
+      "II.13[step=0,part=enunciation]"
+    ],
+    [
+      "ostrém",
+      "II.13[step=0,part=enunciation]"
+    ],
+    [
+      "ostrému",
+      "II.13[step=0,part=enunciation]"
+    ],
+    [
+      "padla",
+      "III.13[step=3,part=proof]"
+    ],
+    [
+      "padnou",
+      "III.7[step=0,part=enunciation]"
+    ],
+    [
+      "patnáct",
+      "IV.16[step=2,part=construction]"
+    ],
+    [
+      "patnáctinou",
+      "IV.16[step=3,part=proof]"
+    ],
+    [
+      "patnáctiúhelníku",
+      "IV.16[step=4,part=conclusion]"
+    ],
+    [
+      "patrné",
+      "II.2[step=2,part=proof]"
+    ],
+    [
+      "plochy",
+      "I.Def.6"
+    ],
+    [
+      "podmínkou",
+      "I.48[step=3,part=proof]"
+    ],
+    [
+      "podobný",
+      "III.37[step=4,part=conclusion]"
+    ],
+    [
+      "podobných",
+      "III.23[step=0,part=enunciation]"
+    ],
+    [
+      "pokládáme",
+      "I.29[step=3,part=proof]"
+    ],
+    [
+      "polokružnice",
+      "III.30[step=3,part=proof]"
+    ],
+    [
+      "poloměru",
+      "IV.15[step=4,part=proof]"
+    ],
+    [
+      "polovici",
+      "III.1[step=4,part=conclusion]"
+    ],
+    [
+      "položen",
+      "I.44[step=2,part=construction]"
+    ],
+    [
+      "položí",
+      "I.8[step=4,part=proof]"
+    ],
+    [
+      "postav",
+      "I.1[step=0,part=enunciation]"
+    ],
+    [
+      "postaven",
+      "I.1[step=8,part=conclusion]"
+    ],
+    [
+      "postaveny",
+      "I.8[step=3,part=proof]"
+    ],
+    [
+      "pouhý",
+      "II.13[step=4,part=conclusion]"
+    ],
+    [
+      "povede",
+      "III.18[step=0,part=enunciation]"
+    ],
+    [
+      "pověděno",
+      "IV.15[step=5,part=conclusion]"
+    ],
+    [
+      "pozn",
+      "I.4[step=6,part=conclusion]"
+    ],
+    [
+      "požaduje",
+      "I.Post.1"
+    ],
+    [
+      "pravidelného",
+      "IV.15[step=4,part=proof]"
+    ],
+    [
+      "pravoúhelníky",
+      "II.2[step=0,part=enunciation]"
+    ],
+    [
+      "pravoúhlém",
+      "II.Def.1"
+    ],
+    [
+      "pravoúhlým",
+      "I.47[step=1,part=setting_out]"
+    ],
+    [
+      "procházeti",
+      "III.12[step=2,part=proof]"
+    ],
+    [
+      "prodlouženou",
+      "II.12[step=1,part=setting_out]"
+    ],
+    [
+      "prodloužiti",
+      "I.Post.2"
+    ],
+    [
+      "prodlužují",
+      "I.44[step=3,part=construction]"
+    ],
+    [
+      "protilehlá",
+      "I.19[step=0,part=enunciation]"
+    ],
+    [
+      "prvním",
+      "III.33[step=2,part=construction]"
+    ],
+    [
+      "prvotní",
+      "I.7[step=0,part=enunciation]"
+    ],
+    [
+      "pythagorova",
+      "I.47[step=0,part=enunciation]"
+    ],
+    [
+      "pětinou",
+      "IV.16[step=2,part=construction]"
+    ],
+    [
+      "pětiúhelnících",
+      "IV.16[step=4,part=conclusion]"
+    ],
+    [
+      "předešle",
+      "IV.14[step=2,part=construction]"
+    ],
+    [
+      "přikládáme",
+      "I.4[step=2,part=proof]"
+    ],
+    [
+      "přiložíme",
+      "I.8[step=2,part=proof]"
+    ],
+    [
+      "připadá",
+      "III.25[step=3,part=proof]"
+    ],
+    [
+      "přirýsovati",
+      "III.25[step=1,part=setting_out]"
+    ],
+    [
+      "přirýsuj",
+      "III.25[step=0,part=enunciation]"
+    ],
+    [
+      "přistav",
+      "I.44[step=0,part=enunciation]"
+    ],
+    [
+      "přistaven",
+      "I.44[step=5,part=conclusion]"
+    ],
+    [
+      "přistaviti",
+      "I.44[step=1,part=setting_out]"
+    ],
+    [
+      "přistavme",
+      "I.45[step=2,part=construction]"
+    ],
+    [
+      "přičte",
+      "I.C.N.2"
+    ],
+    [
+      "přičten",
+      "I.35[step=3,part=proof]"
+    ],
+    [
+      "přímkové",
+      "I.Def.19"
+    ],
+    [
+      "přímkového",
+      "Def.IV.1"
+    ],
+    [
+      "přímkynavzájem",
+      "I.15[step=0,part=enunciation]"
+    ],
+    [
+      "přímým",
+      "II.8[step=2,part=construction]"
+    ],
+    [
+      "příslušné",
+      "IV.15[step=3,part=proof]"
+    ],
+    [
+      "půlkruh",
+      "I.Def.18"
+    ],
+    [
+      "půlkruhu",
+      "I.Def.18"
+    ],
+    [
+      "rameno",
+      "I.5[step=1,part=setting_out]"
+    ],
+    [
+      "rovina",
+      "I.Def.7"
+    ],
+    [
+      "rovnoběžka",
+      "I.31[step=1,part=setting_out]"
+    ],
+    [
+      "rovnoběžku",
+      "I.31[step=0,part=enunciation]"
+    ],
+    [
+      "rovnoběžnících",
+      "I.46[step=3,part=proof]"
+    ],
+    [
+      "rovnoběžníkovém",
+      "II.Def.2"
+    ],
+    [
+      "rovnoramenným",
+      "I.5[step=1,part=setting_out]"
+    ],
+    [
+      "rovnu",
+      "I.8[step=1,part=setting_out]"
+    ],
+    [
+      "rovně",
+      "I.2[step=3,part=construction]"
+    ],
+    [
+      "rozděl",
+      "II.11[step=0,part=enunciation]"
+    ],
+    [
+      "rozděliti",
+      "II.11[step=1,part=setting_out]"
+    ],
+    [
+      "rozpol",
+      "III.30[step=0,part=enunciation]"
+    ],
+    [
+      "rozpolovací",
+      "III.9[step=3,part=proof]"
+    ],
+    [
+      "rozpolovány",
+      "III.10[step=1,part=setting_out]"
+    ],
+    [
+      "rozpoluj",
+      "III.3[step=1,part=setting_out]"
+    ],
+    [
+      "rozpolujte",
+      "III.4[step=2,part=proof]"
+    ],
+    [
+      "rozpolují",
+      "IV.14[step=2,part=construction]"
+    ],
+    [
+      "rozpolujíc",
+      "III.3[step=2,part=proof]"
+    ],
+    [
+      "rýsovaného",
+      "IV.5[step=3,part=proof]"
+    ],
+    [
+      "rýsován",
+      "IV.9[step=3,part=proof]"
+    ],
+    [
+      "různostranný",
+      "I.Def.20"
+    ],
+    [
+      "samy",
+      "I.33[step=0,part=enunciation]"
+    ],
+    [
+      "samé",
+      "IV.8[step=2,part=construction]"
+    ],
+    [
+      "servíta",
+      "I.4[step=6,part=conclusion]"
+    ],
+    [
+      "sestavené",
+      "I.21[step=0,part=enunciation]"
+    ],
+    [
+      "sestavíme",
+      "I.21[step=0,part=enunciation]"
+    ],
+    [
+      "sestrojená",
+      "IV.4[step=3,part=proof]"
+    ],
+    [
+      "sestrojený",
+      "III.33[step=2,part=construction]"
+    ],
+    [
+      "sestrojíme",
+      "III.25[step=4,part=proof]"
+    ],
+    [
+      "setkejte",
+      "IV.5[step=2,part=construction]"
+    ],
+    [
+      "setkávají",
+      "I.44[step=3,part=construction]"
+    ],
+    [
+      "sevřeného",
+      "III.16[step=4,part=proof]"
+    ],
+    [
+      "seče",
+      "IV.10[step=2,part=construction]"
+    ],
+    [
+      "sešly",
+      "I.Post.5"
+    ],
+    [
+      "sklon",
+      "I.Def.8"
+    ],
+    [
+      "slova",
+      "I.4[step=6,part=conclusion]"
+    ],
+    [
+      "slujtež",
+      "I.Def.22"
+    ],
+    [
+      "spojnic",
+      "I.47[step=9,part=proof]"
+    ],
+    [
+      "spojujtež",
+      "I.33[step=1,part=setting_out]"
+    ],
+    [
+      "spojíce",
+      "IV.16[step=3,part=proof]"
+    ],
+    [
+      "společné",
+      "III.35[step=4,part=proof]"
+    ],
+    [
+      "společného",
+      "III.9[step=3,part=proof]"
+    ],
+    [
+      "společně",
+      "I.14[step=3,part=proof]"
+    ],
+    [
+      "spustiti",
+      "I.12[step=1,part=setting_out]"
+    ],
+    [
+      "spuštěná",
+      "III.15[step=2,part=construction]"
+    ],
+    [
+      "srv",
+      "IV.16[step=2,part=construction]"
+    ],
+    [
+      "stojící",
+      "III.27[step=0,part=enunciation]"
+    ],
+    [
+      "stranou",
+      "IV.10[step=1,part=setting_out]"
+    ],
+    [
+      "stýkající",
+      "III.16[step=5,part=conclusion]"
+    ],
+    [
+      "stýkajících",
+      "I.Def.8"
+    ],
+    [
+      "středech",
+      "III.27[step=1,part=setting_out]"
+    ],
+    [
+      "středovým",
+      "III.20[step=1,part=setting_out]"
+    ],
+    [
+      "středovými",
+      "III.26[step=1,part=setting_out]"
+    ],
+    [
+      "středů",
+      "III.12[step=0,part=enunciation]"
+    ],
+    [
+      "střídavý",
+      "II.10[step=3,part=proof]"
+    ],
+    [
+      "stůjte",
+      "III.27[step=1,part=setting_out]"
+    ],
+    [
+      "svírati",
+      "I.21[step=0,part=enunciation]"
+    ],
+    [
+      "svírá",
+      "Def.III.7"
+    ],
+    [
+      "takových",
+      "IV.16[step=2,part=construction]"
+    ],
+    [
+      "tehdy",
+      "I.16[step=4,part=proof]"
+    ],
+    [
+      "tečnu",
+      "III.37[step=2,part=construction]"
+    ],
+    [
+      "trojstranné",
+      "I.Def.19"
+    ],
+    [
+      "tupoúhlý",
+      "I.Def.21"
+    ],
+    [
+      "tupoúhlým",
+      "II.12[step=1,part=setting_out]"
+    ],
+    [
+      "tupého",
+      "II.12[step=0,part=enunciation]"
+    ],
+    [
+      "tupém",
+      "II.12[step=0,part=enunciation]"
+    ],
+    [
+      "tupému",
+      "II.12[step=0,part=enunciation]"
+    ],
+    [
+      "tupým",
+      "III.33[step=4,part=proof]"
+    ],
+    [
+      "tuto",
+      "I.44[step=4,part=proof]"
+    ],
+    [
+      "tvoř",
+      "I.27[step=1,part=setting_out]"
+    ],
+    [
+      "tvořiti",
+      "I.13[step=0,part=enunciation]"
+    ],
+    [
+      "tvořte",
+      "I.14[step=1,part=setting_out]"
+    ],
+    [
+      "tvoříž",
+      "I.13[step=1,part=setting_out]"
+    ],
+    [
+      "táž",
+      "I.Def.17"
+    ],
+    [
+      "témž",
+      "III.10[step=2,part=construction]"
+    ],
+    [
+      "tím",
+      "III.3[step=2,part=proof]"
+    ],
+    [
+      "týchž",
+      "I.47[step=8,part=proof]"
+    ],
+    [
+      "těmi",
+      "II.1[step=0,part=enunciation]"
+    ],
+    [
+      "třetinou",
+      "IV.16[step=2,part=construction]"
+    ],
+    [
+      "třetího",
+      "IV.10[step=0,part=enunciation]"
+    ],
+    [
+      "uchylovati",
+      "I.8[step=3,part=proof]"
+    ],
+    [
+      "uchýlí",
+      "III.24[step=2,part=proof]"
+    ],
+    [
+      "ukázal",
+      "I.5[step=5,part=proof]"
+    ],
+    [
+      "ukázáno",
+      "IV.16[step=4,part=conclusion]"
+    ],
+    [
+      "utvoří",
+      "III.16[step=4,part=proof]"
+    ],
+    [
+      "učiňme",
+      "I.20[step=2,part=proof]"
+    ],
+    [
+      "vedením",
+      "I.47[step=9,part=proof]"
+    ],
+    [
+      "vedle",
+      "IV.11[step=2,part=construction]"
+    ],
+    [
+      "vejde",
+      "III.16[step=4,part=proof]"
+    ],
+    [
+      "veličin",
+      "I.47[step=8,part=proof]"
+    ],
+    [
+      "ven",
+      "III.24[step=2,part=proof]"
+    ],
+    [
+      "vepsaném",
+      "IV.12[step=2,part=construction]"
+    ],
+    [
+      "vepsaný",
+      "IV.4[step=3,part=proof]"
+    ],
+    [
+      "vezmeme",
+      "III.11[step=0,part=enunciation]"
+    ],
+    [
+      "vjedno",
+      "II.8[step=0,part=enunciation]"
+    ],
+    [
+      "vložena",
+      "III.16[step=2,part=proof]"
+    ],
+    [
+      "vnějšímu",
+      "IV.10[step=3,part=proof]"
+    ],
+    [
+      "vpřímém",
+      "II.6[step=0,part=enunciation]"
+    ],
+    [
+      "vrcholy",
+      "IV.12[step=2,part=construction]"
+    ],
+    [
+      "vykonáme",
+      "III.3[step=3,part=proof]"
+    ],
+    [
+      "vykonán",
+      "II.14[step=2,part=construction]"
+    ],
+    [
+      "vykonána",
+      "IV.1[step=2,part=construction]"
+    ],
+    [
+      "vyznačen",
+      "II.7[step=2,part=construction]"
+    ],
+    [
+      "vyznačme",
+      "II.8[step=2,part=construction]"
+    ],
+    [
+      "vzata",
+      "IV.10[step=4,part=proof]"
+    ],
+    [
+      "vzaty",
+      "III.13[step=3,part=proof]"
+    ],
+    [
+      "vzatý",
+      "III.9[step=0,part=enunciation]"
+    ],
+    [
+      "vzdálené",
+      "III.14[step=0,part=enunciation]"
+    ],
+    [
+      "vztýčiti",
+      "I.11[step=1,part=setting_out]"
+    ],
+    [
+      "vým",
+      "I.27[step=2,part=proof]"
+    ],
+    [
+      "výplňkové",
+      "I.11[step=3,part=proof]"
+    ],
+    [
+      "výsečí",
+      "Def.III.10"
+    ],
+    [
+      "věta",
+      "I.47[step=0,part=enunciation]"
+    ],
+    [
+      "většího",
+      "III.16[step=4,part=proof]"
+    ],
+    [
+      "všech",
+      "II.8[step=4,part=proof]"
+    ],
+    [
+      "všechny",
+      "II.4[step=4,part=proof]"
+    ],
+    [
+      "zabírají",
+      "Def.III.9"
+    ],
+    [
+      "zabíraným",
+      "Def.III.10"
+    ],
+    [
+      "zapouštíme",
+      "Def.IV.7"
+    ],
+    [
+      "zapustiti",
+      "IV.1[step=1,part=setting_out]"
+    ],
+    [
+      "zapustíme",
+      "IV.16[step=3,part=proof]"
+    ],
+    [
+      "zapusť",
+      "IV.1[step=0,part=enunciation]"
+    ],
+    [
+      "zasahuje",
+      "Def.III.2"
+    ],
+    [
+      "zasahujíce",
+      "Def.III.3"
+    ],
+    [
+      "zase",
+      "I.7[step=3,part=proof]"
+    ],
+    [
+      "zbytky",
+      "I.C.N.3"
+    ],
+    [
+      "zbývajícími",
+      "III.25[step=3,part=proof]"
+    ],
+    [
+      "zde",
+      "IV.11[step=3,part=proof]"
+    ],
+    [
+      "zove",
+      "I.12[step=3,part=proof]"
+    ],
+    [
+      "záhlaví",
+      "I.4[step=6,part=conclusion]"
+    ],
+    [
+      "zčehož",
+      "I.16[step=3,part=proof]"
+    ],
+    [
+      "zřiď",
+      "I.2[step=0,part=enunciation]"
+    ],
+    [
+      "zříditi",
+      "I.2[step=1,part=setting_out]"
+    ],
+    [
+      "zřízeny",
+      "I.7[step=1,part=setting_out]"
+    ],
+    [
+      "zřízená",
+      "III.16[step=0,part=enunciation]"
+    ],
+    [
+      "úhlopříčce",
+      "II.Def.2"
+    ],
+    [
+      "úkol",
+      "II.14[step=2,part=construction]"
+    ],
+    [
+      "úkolem",
+      "III.33[step=3,part=proof]"
+    ],
+    [
+      "úloha",
+      "IV.1[step=2,part=construction]"
+    ],
+    [
+      "úpravu",
+      "III.3[step=3,part=proof]"
+    ],
+    [
+      "úpravě",
+      "III.14[step=4,part=proof]"
+    ],
+    [
+      "úsečka",
+      "III.7[step=0,part=enunciation]"
+    ],
+    [
+      "čar",
+      "I.Def.8"
+    ],
+    [
+      "čarou",
+      "I.Def.15"
+    ],
+    [
+      "čeho",
+      "I.Def.13"
+    ],
+    [
+      "čili",
+      "II.11[step=4,part=proof]"
+    ],
+    [
+      "čtvercích",
+      "II.4[step=6,part=conclusion]"
+    ],
+    [
+      "čtyřem",
+      "IV.3[step=3,part=proof]"
+    ],
+    [
+      "čtyřstranných",
+      "I.Def.22"
+    ],
+    [
+      "čtyřúhelníkem",
+      "III.22[step=1,part=setting_out]"
+    ],
+    [
+      "čtyřúhelníku",
+      "IV.3[step=3,part=proof]"
+    ],
+    [
+      "řečeno",
+      "IV.15[step=5,part=conclusion]"
+    ],
+    [
+      "říkám",
+      "I.16[step=1,part=setting_out]"
+    ],
+    [
+      "šířku",
+      "I.Def.5"
+    ],
+    [
+      "šířky",
+      "I.Def.2"
+    ],
+    [
+      "žádné",
+      "I.27[step=2,part=proof]"
+    ],
+    [
+      "žádného",
+      "III.9[step=3,part=proof]"
+    ]
+  ]
+}

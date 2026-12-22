@@ -1,0 +1,674 @@
+[
+  {
+    "number": 12,
+    "title_cs": "Podobné kužely a válce jsou k sobě navzájem v trojnásobném poměru průměrů svých základen.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Kubický zákon podobných kuželů a válců (XII.12)",
+        "text": "Podobné kolmé kužely a válce (Def.XI.24: jejich osy a průměry základen jsou úměrné) mají objemy v trojnásobném (kubickém) poměru průměrů základen, V₁ : V₂ = d₁³ : d₂³. Důkaz kombinuje Eudoxovo vyčerpání (X.1) s větou XII.8 o podobných trojbokých jehlanech."
+      },
+      {
+        "step": 8,
+        "source": "Značení vrcholů mnohoúhelníků a kolmost os (Servítova pozn. 1)",
+        "text": "Řecké body Ξ, Π, Χ přepisuje Heath jako O, Q, W (mnohoúhelníky EPFQGRHS a ATBUCVDW), kdežto Servít užívá O, Q, X (ATBUCVDX). Jak Servít připomíná v pozn. 1, Eukleidés uvažuje kolmé kužely a válce, neboť v kroku podobnosti trojúhelníků LKT a NMP užívá pravých úhlů TKL a PMN mezi osou a poloměrem základny."
+      },
+      {
+        "step": 19,
+        "source": "Očištění Servítova textu od přesahující poznámky 18",
+        "text": "V Servítově tisku z roku 1907 byla přímo za znění věty XII.12 zalomena poznámka „18) Bylo totiž připuštěno, že O > EN; tedy čtvrtý člen nutně jest menší než druhý (V. XIV.)“, patřící k závěru XII.11 (a analogicky využitá i v druhé části důkazu XII.12); z vlastního textu věty byla vyčleněna."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "coneCylinder",
+          "simPoly"
+        ],
+        "grc": "οἱ ὅμοιοι κῶνοι καὶ κύλινδροι πρὸς ἀλλήλους ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ἐν ταῖς βάσεσι διαμέτρων.",
+        "en": "Similar cones and cylinders are to one another in the triplicate ratio of the diameters in their bases.",
+        "cs": "Podobné kužele a válce mají se k sobě jako krychle z průměrů základen.",
+        "cs_mod": "Podobné kužely a válce jsou k sobě navzájem v trojnásobném poměru průměrů svých základen.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.12)",
+        "grc_lat": "hoi homoioi kōnoi kai kylindroi pros allēlous en triplasioni logōi eisi tōn en tais basesi diametrōn.",
+        "claim": "Podobné kužely a válce jsou k sobě navzájem v trojnásobném poměru průměrů svých základen.",
+        "focus": [
+          "seg:BD",
+          "seg:EF",
+          "seg:EP"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἔστωσαν ὅμοιοι κῶνοι καὶ κύλινδροι, ὧν βάσεις μὲν οἱ ΑΒΓΔ, ΕΖΗΘ κύκλοι, διάμετροι δὲ τῶν βάσεων αἱ ΒΔ, ΖΘ, ἄξονες δὲ τῶν κώνων καὶ κυλίνδρων οἱ ΚΛ, ΜΝ·",
+        "en": "Let there be similar cones and cylinders, let the circles ABCD, EFGH be their bases, BD, FH the diameters of the bases, and KL, MN the axes of the cones and cylinders;",
+        "cs": "Mějme podobné kužele a válce, jejichž základnami kruhy ABCD, EFGH a průměry základen BD, FH, osami pak kuželův i válců KL, MN;",
+        "cs_mod": "Nechť jsou dány podobné kužely a válce, jejichž základnami jsou kruhy ABCD a EFGH, průměry základen úsečky BD a FH a osami kuželů i válců úsečky KL a MN;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan homoioi kōnoi kai kylindroi, hōn baseis men hoi ABGD, EZĒTh kykloi, diametroi de tōn baseōn hai BD, ZTH, axones de tōn kōnōn kai kylindrōn hoi KL, MN;",
+        "claim": "Nechť jsou dány podobné kužely a válce, jejichž základnami jsou kruhy ABCD a EFGH, průměry základen…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH",
+          "seg:KL",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "λέγω, ὅτι ὁ κῶνος, οὗ βάσις μὲν ἐστιν ὁ ΑΒΓΔ κύκλος, κορυφὴ δὲ τὸ Λ σημεῖον, πρὸς τὸν κῶνον, οὗ βάσις μὲν ἐστιν ὁ ΕΖΗΘ κύκλος, κορυφὴ δὲ τὸ Ν σημεῖον, τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ.",
+        "en": "I say that the cone of which the circle ABCD is the base and the point L the vertex has to the cone of which the circle EFGH is the base and the point N the vertex the ratio triplicate of that which BD has to FH.",
+        "cs": "pravím, že kužel, jehož základnou kruh ABCD a temenem bod L, má se ke kuželi, jehož základnou EFGH a temenem N, jako BD³ k FH³.",
+        "cs_mod": "tvrdím, že kužel o základně v kruhu ABCD a vrcholu L má ke kuželu o základně v kruhu EFGH a vrcholu N trojnásobný poměr toho poměru, který má průměr BD k průměru FH.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti ho kōnos, hou basis men estin ho ABGD kyklos, koryphē de to L sēmeion, pros ton kōnon, hou basis men estin ho EZĒTh kyklos, koryphē de to N sēmeion, triplasiona logon echei ēper hē BD pros tēn ZTH.",
+        "claim": "tvrdím, že kužel o základně v kruhu ABCD a vrcholu L má ke kuželu o základně v kruhu EFGH a vrcholu N…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:BD",
+          "seg:FH",
+          "seg:L",
+          "seg:N"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion"
+        ],
+        "grc": "εἰ γὰρ μὴ ἔχει ὁ ΑΒΓΔΛ κῶνος πρὸς τὸν ΕΖΗΘΝ κῶνον τριπλασίονα λόγον ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ, ἕξει ὁ ΑΒΓΔΛ κῶνος ἢ πρὸς ἔλασσόν τι τοῦ ΕΖΗΘΝ κώνου στερεὸν τριπλασίονα λόγον ἢ πρὸς μεῖζον. ἐχέτω πρότερον πρὸς ἔλασσον τὸ Ξ,",
+        "en": "For, if the cone ABCDL has not to the cone EFGHN the ratio triplicate of that which BD has to FH, the cone ABCDL will have that triplicate ratio either to some solid less than the cone EFGHN or to a greater. First, let it have that triplicate ratio to a less solid O.",
+        "cs": "Neboť, nemá-li se ABCDL : EFGHN = BD³ : FH³, bude se míti, jako BD³ k FH³, tak kužel ABCDL buďto k menšímu nějakému tělesu, než jest EFGHN, nebo k většímu. Měj se dříve k menšímu O,",
+        "cs_mod": "Nemá-li totiž kužel ABCDL ke kuželu EFGHN trojnásobný poměr BD k FH, bude mít kužel ABCDL tento trojnásobný poměr buď k nějakému tělesu menšímu než kužel EFGHN, anebo k většímu. Nechť jej má nejprve k menšímu tělesu O.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "ei gar mē echei ho ABGDL kōnos pros ton EZĒThN kōnon triplasiona logon ēper hē BD pros tēn ZTH, hexei ho ABGDL kōnos ē pros elasson ti tou EZĒThN kōnou stereon triplasiona logon ē pros meizon. echetō proteron pros elasson to X,",
+        "claim": "Nemá-li totiž kužel ABCDL ke kuželu EFGHN trojnásobný poměr BD k FH, bude mít kužel ABCDL tento…",
+        "focus": [
+          "tri:ABCDL",
+          "tri:EFGHN",
+          "seg:BD",
+          "seg:FH",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "squareOn",
+          "pyramidVol"
+        ],
+        "grc": "καὶ ἐγγεγράφθω εἰς τὸν ΕΖΗΘ κύκλον τετράγωνον τὸ ΕΖΗΘ· τὸ ἄρα ΕΖΗΘ τετράγωνον μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ ΕΖΗΘ κύκλου. καὶ ἀνεστάτω ἐπὶ τοῦ ΕΖΗΘ τετραγώνου πυραμὶς τὴν αὐτὴν κορυφὴν ἔχουσα τῷ κώνῳ· ἡ ἄρα ἀνασταθεῖσα πυραμὶς μείζων ἐστὶν ἢ τὸ ἥμισυ μέρος τοῦ κώνου.",
+        "en": "Let the square EFGH be inscribed in the circle EFGH; [IV. 6] therefore the square EFGH is greater than the half of the circle EFGH. Now let there be set up on the square EFGH a pyramid having the same vertex with the cone; therefore the pyramid so set up is greater than the half part of the cone.",
+        "cs": "a vpišme do kruhu EFGH čtverec EFGH; tedy čtverec EFGH jest větší než polovina kruhu EFGH. A postavme na čtverci EFGH jehlan, mající s kuželem totéž temeno; tož jest postavený jehlan větší než polovina kužele (XII. X.).",
+        "cs_mod": "Vepišme do kruhu EFGH čtverec EFGH (IV.6); čtverec EFGH je pak větší než polovina kruhu EFGH. Nad čtvercem EFGH sestrojme jehlan se stejným vrcholem, jaký má kužel; sestrojený jehlan je tedy větší než polovina kužele.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.12#construction@4",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Konstrukce (a · 1/3)",
+        "grc_lat": "kai engegraphthō eis ton EZĒTh kyklon tetragōnon to EZĒTh; to ara EZĒTh tetragōnon meizon estin ē to hēmisy tou EZĒTh kyklou. kai anestatō epi tou EZĒTh tetragōnou pyramis tēn autēn koryphēn echousa tōi kōnōi; hē ara anastatheisa pyramis meizōn estin ē to hēmisy meros tou kōnou.",
+        "claim": "Vepišme do kruhu EFGH čtverec EFGH (IV.6); čtverec EFGH je pak větší než polovina kruhu EFGH. Nad…",
+        "focus": [
+          "tri:EFGH"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "bisectArc",
+          "circleExhaust"
+        ],
+        "grc": "τετμήσθωσαν δὴ αἱ ΕΖ, ΖΗ, ΗΘ, ΘΕ περιφέρειαι δίχα κατὰ τὰ Ο, Π, Ρ, Σ σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΕΟ, ΟΖ, ΖΠ, ΠΗ, ΗΡ, ΡΘ, ΘΣ, ΣΕ. καὶ ἕκαστον ἄρα τῶν ΕΟΖ, ΖΠΗ, ΗΡΘ, ΘΣΕ τριγώνων μεῖζόν ἐστιν ἢ τὸ ἥμισυ μέρος τοῦ καθʼ ἑαυτὸ τμήματος τοῦ ΕΖΗΘ κύκλου.",
+        "en": "Let the circumferences EF, FG, GH, HE be bisected at the points P, Q, R, S, and let EP, PF, FQ, QG, GR, RH, HS, SE be joined. Therefore each of the triangles EPF, FQG, GRH, HSE is also greater than the half part of that segment of the circle EFGH which is about it.",
+        "cs": "Rozpolme již oblouky EF, FG, GH, HE v bodech P, Q, R, S a veďme spojnice EP, PF, FQ, QG, GR, RH, HS, SE. Tedy též každý z trojúhelníkův EPF, FQG, GRH, HSE jest větší než polovina příslušné úseče kruhu EFGH.",
+        "cs_mod": "Rozpůlme oblouky EF, FG, GH, HE v bodech P, Q, R, S a spojme úsečky EP, PF, FQ, QG, GR, RH, HS, SE. Každý z trojúhelníků EPF, FQG, GRH, HSE je pak rovněž větší než polovina příslušné úseče kruhu EFGH.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.12#construction@4",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Konstrukce (b · 2/3)",
+        "grc_lat": "tetmēsthōsan dē hai EZ, ZĒ, ĒTH, THE periphereiai dicha kata ta O, P, R, S sēmeia, kai epezeuchthōsan hai EO, OZ, ZP, PĒ, ĒR, RTH, THS, SE. kai hekaston ara tōn EOZ, ZPĒ, ĒRTH, THSE trigōnōn meizon estin ē to hēmisy meros tou kath' heauto tmēmatos tou EZĒTh kyklou.",
+        "claim": "Rozpůlme oblouky EF, FG, GH, HE v bodech P, Q, R, S a spojme úsečky EP, PF, FQ, QG, GR, RH, HS, SE.…",
+        "focus": [
+          "tri:EFGH",
+          "tri:EPF",
+          "seg:EF",
+          "seg:EP",
+          "seg:FG",
+          "seg:GH"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "pyramidVol"
+        ],
+        "grc": "καὶ ἀνεστάτω ἐφʼ ἑκάστου τῶν ΕΟΖ, ΖΠΗ, ΗΡΘ, ΘΣΕ τριγώνων πυραμὶς τὴν αὐτὴν κορυφὴν ἔχουσα τῷ κώνῳ· καὶ ἑκάστη ἄρα τῶν ἀνασταθεισῶν πυραμίδων μείζων ἐστὶν ἢ τὸ ἥμισυ μέρος τοῦ καθʼ ἑαυτὴν τμήματος τοῦ κώνου.",
+        "en": "Now on each of the triangles EPF, FQG, GRH, HSE let a pyramid be set up having the same vertex with the cone; therefore each of the pyramids so set up is also greater than the half part of that segment of the cone which is about it.",
+        "cs": "I postavme na △EPF, FQG, GRH, HSE jehlany téže výšky jako kužel; pročež i každý z postavených jehlanů větší jest než polovina příslušného úseku kuželového.",
+        "cs_mod": "Nad každým z trojúhelníků EPF, FQG, GRH, HSE sestrojme jehlan se stejným vrcholem, jaký má kužel; každý z těchto jehlanů je pak větší než polovina příslušného úseku kužele.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.12#construction@4",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Konstrukce (c · 3/3)",
+        "grc_lat": "kai anestatō eph' hekastou tōn EOZ, ZPĒ, ĒRTH, THSE trigōnōn pyramis tēn autēn koryphēn echousa tōi kōnōi; kai hekastē ara tōn anastatheisōn pyramidōn meizōn estin ē to hēmisy meros tou kath' heautēn tmēmatos tou kōnou.",
+        "claim": "Nad každým z trojúhelníků EPF, FQG, GRH, HSE sestrojme jehlan se stejným vrcholem, jaký má kužel;…",
+        "focus": [
+          "tri:EPF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion",
+          "pyramidVol"
+        ],
+        "grc": "τέμνοντες δὴ τὰς ὑπολειπομένας περιφερείας δίχα καὶ ἐπιζευγνύντες εὐθείας καὶ ἀνιστάντες ἐφʼ ἑκάστου τῶν τριγώνων πυραμίδας τὴν αὐτὴν κορυφὴν ἐχούσας τῷ κώνῳ καὶ τοῦτο ἀεὶ ποιοῦντες καταλείψομέν τινα ἀποτμήματα τοῦ κώνου, ἃ ἔσται ἐλάσσονα τῆς ὑπεροχῆς, ᾗ ὑπερέχει ὁ ΕΖΗΘΝ κῶνος τοῦ Ξ στερεοῦ. λελείφθω, καὶ ἔστω τὰ ἐπὶ τῶν ΕΟ, ΟΖ, ΖΠ, ΠΗ, ΗΡ, ΡΘ, ΘΣ, ΣΕ· λοιπὴ ἄρα ἡ πυραμίς, ἧς βάσις μέν ἐστι τὸ ΕΟΖΠΗΡΘΣ πολύγωνον, κορυφὴ δὲ τὸ Ν σημεῖον, μείζων ἐστὶ τοῦ Ξ στερεοῦ.",
+        "en": "Thus, bisecting the circumferences so left, joining straight lines, setting up on each of the triangles pyramids having the same vertex with the cone, and doing this continually, we shall leave some segments of the cone which will be less than the excess by which the cone EFGHN exceeds the solid O. [X. 1] Let such be left, and let them be the segments on EP, PF, FQ, QG, GR, RH, HS, SE; therefore the remainder, the pyramid of which the polygon EPFQGRHS is the base and the point N the vertex, is greater than the solid O.",
+        "cs": "Rozpolujíce tedy zbývající oblouky a vodíce spojnice a stavějíce na trojúhelnících jehlany téže výšky jako kužel a to stále činíce ostavíme nějaké úseky kuželové, jež budou menší než rozdíl kužele EFGHN a tělesa O. Ostavmež, a buďte to ty, které jsou na EP, PF, FQ, QG, GR, RH, HS, SE; pročež zbývající jehlan, jehož základnou mnohoúhelník EPFQGRHS a temenem bod N, větší jest než těleso O.",
+        "cs_mod": "Opakovaným půlením zbývajících oblouků, spojováním tětiv a sestrojováním jehlanů se stejným vrcholem zůstanou podle X.1 jisté úseky kužele menší než přebytek, o nějž kužel EFGHN převyšuje těleso O. Nechť jsou to úseky nad EP, PF, FQ, QG, GR, RH, HS, SE; zbývající jehlan o základně EPFQGRHS a vrcholu N je pak větší než těleso O.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "temnontes dē tas hypoleipomenas periphereias dicha kai epizeugnyntes eutheias kai anistantes eph' hekastou tōn trigōnōn pyramidas tēn autēn koryphēn echousas tōi kōnōi kai touto aei poiountes kataleipsomen tina apotmēmata tou kōnou, ha estai elassona tēs hyperochēs, hēi hyperechei ho EZĒThN kōnos tou X stereou. leleiphthō, kai estō ta epi tōn EO, OZ, ZP, PĒ, ĒR, RTH, THS, SE; loipē ara hē pyramis, hēs basis men esti to EOZPĒRThS polygōnon, koryphē de to N sēmeion, meizōn esti tou X stereou.",
+        "claim": "Opakovaným půlením zbývajících oblouků, spojováním tětiv a sestrojováním jehlanů se stejným vrcholem…",
+        "focus": [
+          "tri:EFGHN",
+          "seg:EP",
+          "seg:N",
+          "seg:O",
+          "seg:PF"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "simPoly",
+          "ruler"
+        ],
+        "grc": "ἐγγεγράφθω καὶ εἰς τὸν ΑΒΓΔ κύκλον τῷ ΕΟΖΠΗΡΘΣ πολυγώνῳ ὅμοιόν τε καὶ ὁμοίως κείμενον πολύγωνον τὸ ΑΤΒΥΓΦΔΧ, καὶ ἀνεστάτω ἐπὶ τοῦ ΑΤΒΥΓΦΔΧ πολυγώνου πυραμὶς τὴν αὐτὴν κορυφὴν ἔχουσα τῷ κώνῳ, καὶ τῶν μὲν περιεχόντων τὴν πυραμίδα, ἧς βάσις μέν ἐστι τὸ ΑΤΒΥ ΓΦΔΧ πολύγωνον, κορυφὴ δὲ τὸ Λ σημεῖον, ἓν τρίγωνον ἔστω τὸ ΛΒΤ, τῶν δὲ περιεχόντων τὴν πυραμίδα, ἧς βάσις μέν ἐστι τὸ ΕΟΖΠΗΡΘΣ πολύγωνον, κορυφὴ δὲ τὸ Ν σημεῖον, ἓν τρίγωνον ἔστω τὸ ΝΖΟ, καὶ ἐπεζεύχθωσαν αἱ ΚΤ, ΜΟ.",
+        "en": "Let there be also inscribed in the circle ABCD the polygon ATBUCVDW similar and similarly situated to the polygon EPFQGRHS, and let there be set up on the polygon ATBUCVDW a pyramid having the same vertex with the cone; of the triangles containing the pyramid of which the polygon ATBUCVDW is the base and the point L the vertex let LBT be one, and of the triangles containing the pyramid of which the polygon EPFQGRHS is the base and the point N the vertex let NFP be one; and let KT, MP be joined.",
+        "cs": "Vpišme také do kruhu ABCD mnohoúhelník ATBUCVDX podobný mnohoúhelníku EPFQGRHS a podobně položený a postavme na mnohoúhelníku ATBUCVDX jehlan, mající totéž temeno jako kužel, a jedním z trojúhelníkův omezujících jehlan, jehož základnou ATBUCVDX a temenem bod L, budiž LBT, z těch pak trojúhelníků, jež omezují jehlan, jehož základnou EPFQGRHS a temenem N, jedním buď NFP, a veďme spojnice KT, MP.",
+        "cs_mod": "Vepišme také do kruhu ABCD mnohoúhelník ATBUCVDW podobný a podobně položený k mnohoúhelníku EPFQGRHS a vztyčme nad ním jehlan se stejným vrcholem, jaký má kužel; z bočních trojúhelníků jehlanu o základně ATBUCVDW a vrcholu L buď jedním LBT a z bočních trojúhelníků jehlanu o základně EPFQGRHS a vrcholu N buď jedním NFP; spojme poloměry KT a MP.",
+        "step": 8,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "engegraphthō kai eis ton ABGD kyklon tōi EOZPĒRThS polygōnōi homoion te kai homoiōs keimenon polygōnon to ATBYGPhDCh, kai anestatō epi tou ATBYGPhDCh polygōnou pyramis tēn autēn koryphēn echousa tōi kōnōi, kai tōn men periechontōn tēn pyramida, hēs basis men esti to ATBY GPhDCh polygōnon, koryphē de to L sēmeion, hen trigōnon estō to LBT, tōn de periechontōn tēn pyramida, hēs basis men esti to EOZPĒRThS polygōnon, koryphē de to N sēmeion, hen trigōnon estō to NZO, kai epezeuchthōsan hai KT, MO.",
+        "claim": "Vepišme také do kruhu ABCD mnohoúhelník ATBUCVDW podobný a podobně položený k mnohoúhelníku EPFQGRHS…",
+        "focus": [
+          "tri:ABCD",
+          "seg:L",
+          "seg:N"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "alternando",
+          "simSAS"
+        ],
+        "grc": "καὶ ἐπεὶ ὅμοιός ἐστιν ὁ ΑΒΓΔΛ κῶνος τῷ ΕΖΗΘΝ κώνῳ, ἔστιν ἄρα ὡς ἡ ΒΔ πρὸς τὴν ΖΘ, οὕτως ὁ ΚΛ ἄξων πρὸς τὸν ΜΝ ἄξονα. ὡς δὲ ἡ ΒΔ πρὸς τὴν ΖΘ, οὕτως ἡ ΒΚ πρὸς τὴν ΖΜ· καὶ ὡς ἄρα ἡ ΒΚ πρὸς τὴν ΖΜ, οὕτως ἡ ΚΛ πρὸς τὴν ΜΝ. καὶ ἐναλλὰξ ὡς ἡ ΒΚ πρὸς τὴν ΚΛ, οὕτως ἡ ΖΜ πρὸς τὴν ΜΝ. καὶ περὶ ἴσας γωνίας τὰς ὑπὸ ΒΚΛ, ΖΜΝ αἱ πλευραὶ ἀνάλογόν εἰσιν· ὅμοιον ἄρα ἐστὶ τὸ ΒΚΛ τρίγωνον τῷ ΖΜΝ τριγώνῳ.",
+        "en": "Now, since the cone ABCDL is similar to the cone EFGHN, therefore, as BD is to FH, so is the axis KL to the axis MN. [XI. Def. 24] But, as BD is to FH, so is BK to FM; therefore also, as BK is to FM, so is KL to MN. And, alternately, as BK is to KL, so is FM to MN. [V. 16] And the sides are proportional about equal angles, namely the angles BKL, FMN; therefore the triangle BKL is similar to the triangle FMN. [VI. 6]",
+        "cs": "A ježto kužel ABCDL ∼ EFGHN, tedy BD : FH = osa KL : MN (XI. vým. 24.). A BD : FH = BK : FM; pročež i BK : FM = KL : MN. Také střídavě BK : KL = FM : MN. Také strany při stejných úhlech BKL, FMN jsou úměrné; tedy △BKL ∼ FMN (VI. VI.).",
+        "cs_mod": "Protože kužel ABCDL je podobný kuželu EFGHN, platí BD : FH = KL : MN (Def.XI.24). Jako BD k FH, tak se má poloměr BK k poloměru FM, takže BK : FM = KL : MN a po vystřídání členů BK : KL = FM : MN (V.16). Strany kolem shodných pravých úhlů BKL a FMN jsou tedy úměrné, a proto je trojúhelník BKL podobný trojúhelníku FMN (VI.6).",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 13,
+        "op_label": "Důkaz (a · 1/13)",
+        "grc_lat": "kai epei homoios estin ho ABGDL kōnos tōi EZĒThN kōnōi, estin ara hōs hē BD pros tēn ZTH, houtōs ho KL axōn pros ton MN axona. hōs de hē BD pros tēn ZTH, houtōs hē BK pros tēn ZM; kai hōs ara hē BK pros tēn ZM, houtōs hē KL pros tēn MN. kai enallax hōs hē BK pros tēn KL, houtōs hē ZM pros tēn MN. kai peri isas gōnias tas hypo BKL, ZMN hai pleurai analogon eisin; homoion ara esti to BKL trigōnon tōi ZMN trigōnōi.",
+        "claim": "Protože kužel ABCDL je podobný kuželu EFGHN, platí BD : FH = KL : MN (Def.XI.24). Jako BD k FH, tak…",
+        "focus": [
+          "tri:ABCDL",
+          "tri:EFGHN",
+          "seg:BD",
+          "seg:FH",
+          "seg:KL",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simSAS"
+        ],
+        "grc": "πάλιν, ἐπεί ἐστιν ὡς ἡ ΒΚ πρὸς τὴν ΚΤ, οὕτως ἡ ΖΜ πρὸς τὴν ΜΟ, καὶ περὶ ἴσας γωνίας τὰς ὑπὸ ΒΚΤ, ΖΜΟ, ἐπειδήπερ, ὃ μέρος ἐστὶν ἡ ὑπὸ ΒΚΤ γωνία τῶν πρὸς τῷ Κ κέντρῳ τεσσάρων ὀρθῶν, τὸ αὐτὸ μέρος ἐστὶ καὶ ἡ ὑπὸ ΖΜΟ γωνία τῶν πρὸς τῷ Μ κέντρῳ τεσσάρων ὀρθῶν· ἐπεὶ οὖν περὶ ἴσας γωνίας αἱ πλευραὶ ἀνάλογόν εἰσιν, ὅμοιον ἄρα ἐστὶ τὸ ΒΚΤ τρίγωνον τῷ ΖΜΟ τριγώνῳ.",
+        "en": "Again, since, as BK is to KT, so is FM to MP, and they are about equal angles, namely the angles BKT, FMP, inasmuch as, whatever part the angle BKT is of the four right angles at the centre K, the same part also is the angle FMP of the four right angles at the centre M; since then the sides are proportional about equal angles, therefore the triangle BKT is similar to the triangle FMP. [VI. 6]",
+        "cs": "Ježto dále BK : KT = FM : MP a při stejných úhlech BKT, FMP (ježto právě, jakým dílem jest ∠BKT čtyř pravých kolem středu K, týmž dílem jest i ∠FMP čtyř pravých kolem středu M), ježto tedy při stejných úhlech strany jsou úměrné, tedy △BKT ∼ FMP.",
+        "cs_mod": "Dále platí BK : KT = FM : MP a tyto strany svírají shodné středové úhly BKT a FMP (neboť jakou částí čtyř pravých úhlů kolem středu K je úhel BKT, touž částí čtyř pravých úhlů kolem středu M je úhel FMP); proto je trojúhelník BKT podobný trojúhelníku FMP (VI.6).",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 13,
+        "op_label": "Důkaz (b · 2/13)",
+        "grc_lat": "palin, epei estin hōs hē BK pros tēn KT, houtōs hē ZM pros tēn MO, kai peri isas gōnias tas hypo BKT, ZMO, epeidēper, ho meros estin hē hypo BKT gōnia tōn pros tōi K kentrōi tessarōn orthōn, to auto meros esti kai hē hypo ZMO gōnia tōn pros tōi M kentrōi tessarōn orthōn; epei oun peri isas gōnias hai pleurai analogon eisin, homoion ara esti to BKT trigōnon tōi ZMO trigōnōi.",
+        "claim": "Dále platí BK : KT = FM : MP a tyto strany svírají shodné středové úhly BKT a FMP (neboť jakou částí…",
+        "focus": [
+          "seg:BD",
+          "seg:EF",
+          "seg:EP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simSAS"
+        ],
+        "grc": "πάλιν, ἐπεὶ ἐδείχθη ὡς ἡ ΒΚ πρὸς τὴν ΚΛ, οὕτως ἡ ΖΜ πρὸς τὴν ΜΝ, ἴση δὲ ἡ μὲν ΒΚ τῇ ΚΤ, ἡ δὲ ΖΜ τῇ ΟΜ, ἔστιν ἄρα ὡς ἡ ΤΚ πρὸς τὴν ΚΛ, οὕτως ἡ ΟΜ πρὸς τὴν ΜΝ. καὶ περὶ ἴσας γωνίας τὰς ὑπὸ ΤΚΛ, ΟΜΝ· ὀρθαὶ γάρ· αἱ πλευραὶ ἀνάλογόν εἰσιν· ὅμοιον ἄρα ἐστὶ τὸ ΛΚΤ τρίγωνον τῷ ΝΜΟ τριγώνῳ.",
+        "en": "Again, since it was proved that, as BK is to KL, so is FM to MN, while BK is equal to KT, and FM to PM, therefore, as TK is to KL, so is PM to MN; and the sides are proportional about equal angles, namely the angles TKL, PMN, for they are right; therefore the triangle LKT is similar to the triangle NMP. [VI. 6]",
+        "cs": "Dále, ježto bylo dokázáno, že BK : KL = FM : MN a BK = KT, FM = PM, tedy TK : KL = PM : MN. A při stejných úhlech TKL, PMN (neboť jsou pravé) strany jsou úměrné; pročež △LKT ∼ NMP.",
+        "cs_mod": "Protože bylo dále dokázáno BK : KL = FM : MN a přitom BK = KT a FM = PM, platí TK : KL = PM : MN; tyto strany svírají shodné úhly TKL a PMN (neboť jsou pravé), a proto je i trojúhelník LKT podobný trojúhelníku NMP (VI.6).",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 13,
+        "op_label": "Důkaz (c · 3/13)",
+        "grc_lat": "palin, epei edeichthē hōs hē BK pros tēn KL, houtōs hē ZM pros tēn MN, isē de hē men BK tēi KT, hē de ZM tēi OM, estin ara hōs hē TK pros tēn KL, houtōs hē OM pros tēn MN. kai peri isas gōnias tas hypo TKL, OMN; orthai gar; hai pleurai analogon eisin; homoion ara esti to LKT trigōnon tōi NMO trigōnōi.",
+        "claim": "Protože bylo dále dokázáno BK : KL = FM : MN a přitom BK = KT a FM = PM, platí TK : KL = PM : MN;…",
+        "focus": [
+          "seg:KL",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exAequali"
+        ],
+        "grc": "καὶ ἐπεὶ διὰ τὴν ὁμοιότητα τῶν ΛΚΒ, ΝΜΖ τριγώνων ἐστὶν ὡς ἡ ΛΒ πρὸς τὴν ΒΚ, οὕτως ἡ ΝΖ πρὸς τὴν ΖΜ, διὰ δὲ τὴν ὁμοιότητα τῶν ΒΚΤ, ΖΜΟ τριγώνων ἐστὶν ὡς ἡ ΚΒ πρὸς τὴν ΒΤ, οὕτως ἡ ΜΖ πρὸς τὴν ΖΟ, διʼ ἴσου ἄρα ὡς ἡ ΛΒ πρὸς τὴν ΒΤ, οὕτως ἡ ΝΖ πρὸς τὴν ΖΟ. πάλιν, ἐπεὶ διὰ τὴν ὁμοιότητα τῶν ΛΤΚ, ΝΟΜ τριγώνων ἐστὶν ὡς ἡ ΛΤ πρὸς τὴν ΤΚ, οὕτως ἡ ΝΟ πρὸς τὴν ΟΜ, διὰ δὲ τὴν ὁμοιότητα τῶν ΤΚΒ, ΟΜΖ τριγώνων ἐστὶν ὡς ἡ ΚΤ πρὸς τὴν ΤΒ, οὕτως ἡ ΜΟ πρὸς τὴν ΟΖ, διʼ ἴσου ἄρα ὡς ἡ ΛΤ πρὸς τὴν ΤΒ, οὕτως ἡ ΝΟ πρὸς τὴν ΟΖ.",
+        "en": "And since, owing to the similarity of the triangles LKB, NMF, as LB is to BK, so is NF to FM, and, owing to the similarity of the triangles BKT, FMP, as KB is to BT, so is MF to FP, therefore, ex aequali, as LB is to BT, so is NF to FP. [V. 22] Again since, owing to the similarity of the triangles LTK, NPM, as LT is to TK, so is NP to PM, and, owing to the similarity of the triangles TKB, PMF, as KT is to TB, so is MP to PF; therefore, ex aequali, as LT is to TB, so is NP to PF. [V. 22]",
+        "cs": "A ježto pro podobnost trojúhelníkův LKB, NMF LB : BK = NF : FM a pro podobnost △BKT, FMP, KB : BT = MF : FP, proto stejnořadně LB : BT = NF : FP. Dále, ježto pro podobnost △LTK, NPM LT : TK = NP : PM a pro podobnost △TKB, PMF KT : TB = MP : PF, tedy stejnořadně LT : TB = NP : PF.",
+        "cs_mod": "Z podobnosti trojúhelníků LKB a NMF plyne LB : BK = NF : FM a z podobnosti trojúhelníků BKT a FMP plyne KB : BT = MF : FP, odkud ex aequali LB : BT = NF : FP (V.22). Podobně z podobnosti trojúhelníků LTK, NPM (LT : TK = NP : PM) a trojúhelníků TKB, PMF (KT : TB = MP : PF) plyne ex aequali LT : TB = NP : PF (V.22).",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 13,
+        "op_label": "Důkaz (d · 4/13)",
+        "grc_lat": "kai epei dia tēn homoiotēta tōn LKB, NMZ trigōnōn estin hōs hē LB pros tēn BK, houtōs hē NZ pros tēn ZM, dia de tēn homoiotēta tōn BKT, ZMO trigōnōn estin hōs hē KB pros tēn BT, houtōs hē MZ pros tēn ZO, di' isou ara hōs hē LB pros tēn BT, houtōs hē NZ pros tēn ZO. palin, epei dia tēn homoiotēta tōn LTK, NOM trigōnōn estin hōs hē LT pros tēn TK, houtōs hē NO pros tēn OM, dia de tēn homoiotēta tōn TKB, OMZ trigōnōn estin hōs hē KT pros tēn TB, houtōs hē MO pros tēn OZ, di' isou ara hōs hē LT pros tēn TB, houtōs hē NO pros tēn OZ.",
+        "claim": "Z podobnosti trojúhelníků LKB a NMF plyne LB : BK = NF : FM a z podobnosti trojúhelníků BKT a FMP…",
+        "focus": [
+          "seg:PF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exAequali",
+          "simSSS"
+        ],
+        "grc": "ἐδείχθη δὲ καὶ ὡς ἡ ΤΒ πρὸς τὴν ΒΛ, οὕτως ἡ ΟΖ πρὸς τὴν ΖΝ. διʼ ἴσου ἄρα ὡς ἡ ΤΛ πρὸς τὴν ΛΒ, οὕτως ἡ ΟΝ πρὸς τὴν ΝΖ. τῶν ΛΤΒ, ΝΟΖ ἄρα τριγώνων ἀνάλογόν εἰσιν αἱ πλευραί· ἰσογώνια ἄρα ἐστὶ τὰ ΛΤΒ, ΝΟΖ τρίγωνα· ὥστε καὶ ὅμοια.",
+        "en": "But it was also proved that, as TB is to BL, so is PF to FN. Therefore, ex aequali, as TL is to LB, so is PN to NF. [V. 22] Therefore in the triangles LTB, NPF the sides are proportional; therefore the triangles LTB, NPF are equiangular; [VI. 5] hence they are also similar. [VI. Def. I]",
+        "cs": "Bylo však dokázáno, že i TB : BL = PF : FN. Pročež stejnořadně TL : LB = PN : NF. Tedy v △LTB, NPF jsou strany úměrné; pročež △LTB, NPF jsou stejnoúhlé, a tím i podobné.",
+        "cs_mod": "Bylo však již dokázáno i TB : BL = PF : FN, takže ex aequali platí také TL : LB = PN : NF (V.22). V trojúhelnících LTB a NPF jsou tudíž všechny strany úměrné, trojúhelníky LTB a NPF jsou rovnoúhlé (VI.5), a tedy i podobné (Def.VI.1).",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 13,
+        "op_label": "Důkaz (e · 5/13)",
+        "grc_lat": "edeichthē de kai hōs hē TB pros tēn BL, houtōs hē OZ pros tēn ZN. di' isou ara hōs hē TL pros tēn LB, houtōs hē ON pros tēn NZ. tōn LTB, NOZ ara trigōnōn analogon eisin hai pleurai; isogōnia ara esti ta LTB, NOZ trigōna; hōste kai homoia.",
+        "claim": "Bylo však již dokázáno i TB : BL = PF : FN, takže ex aequali platí také TL : LB = PN : NF (V.22). V…",
+        "focus": [
+          "seg:PF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pyramidVol"
+        ],
+        "grc": "καὶ πυραμὶς ἄρα, ἧς βάσις μὲν τὸ ΒΚΤ τρίγωνον, κορυφὴ δὲ τὸ Λ σημεῖον, ὁμοία ἐστὶ πυραμίδι, ἧς βάσις μὲν τὸ ΖΜΟ τρίγωνον, κορυφὴ δὲ τὸ Ν σημεῖον· ὑπὸ γὰρ ὁμοίων ἐπιπέδων περιέχονται ἴσων τὸ πλῆθος. αἱ δὲ ὅμοιαι πυραμίδες καὶ τριγώνους ἔχουσαι βάσεις ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ὁμολόγων πλευρῶν. ἡ ἄρα ΒΚΤΛ πυραμὶς πρὸς τὴν ΖΜΟΝ πυραμίδα τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΚ πρὸς τὴν ΖΜ.",
+        "en": "Therefore the pyramid of which the triangle BKT is the base and the point L the vertex is also similar to the pyramid of which the triangle FMP is the base and the point N the vertex, for they are contained by similar planes equal in multitude. [XI. Def. 9] But similar pyramids which have triangular bases are to one another in the triplicate ratio of their corresponding sides. [XII. 8] Therefore the pyramid BKTL has to the pyramid FMPN the ratio triplicate of that which BK has to FM.",
+        "cs": "Tedy též jehlan, jehož základnou △BKT a temenem bod L, jest podoben jehlanu, jehož základnou △FMP a temenem N; neboť je omezují roviny podobné a počtem stejné (XI. vým. 9.). Podobné však jehlany, mající za základny trojúhelníky, mají se k sobě jako krychle ze stejnolehlých stran (XII. VIII.). Pročež jehlan BKTL : FMPN = BK³ : FM³.",
+        "cs_mod": "Proto je i jehlan o základně BKT a vrcholu L podobný jehlanu o základně FMP a vrcholu N, neboť jsou ohraničeny stejným počtem podobných rovinných stěn (Def.XI.9). Podobné trojboké jehlany jsou však v trojnásobném poměru odpovídajících hran (XII.8), a tak má jehlan BKTL k jehlanu FMPN trojnásobný poměr BK k FM.",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 13,
+        "op_label": "Důkaz (f · 6/13)",
+        "grc_lat": "kai pyramis ara, hēs basis men to BKT trigōnon, koryphē de to L sēmeion, homoia esti pyramidi, hēs basis men to ZMO trigōnon, koryphē de to N sēmeion; hypo gar homoiōn epipedōn periechontai isōn to plēthos. hai de homoiai pyramides kai trigōnous echousai baseis en triplasioni logōi eisi tōn homologōn pleurōn. hē ara BKTL pyramis pros tēn ZMON pyramida triplasiona logon echei ēper hē BK pros tēn ZM.",
+        "claim": "Proto je i jehlan o základně BKT a vrcholu L podobný jehlanu o základně FMP a vrcholu N, neboť jsou…",
+        "focus": [
+          "seg:L",
+          "seg:N"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ruler",
+          "pyramidVol"
+        ],
+        "grc": "ὁμοίως δὴ ἐπιζευγνύντες ἀπὸ τῶν Α, Χ, Δ, Φ, Γ, Υ ἐπὶ τὸ Κ εὐθείας καὶ ἀπὸ τῶν Ε, Σ, Θ, Ρ, Η, Π ἐπὶ τὸ Μ καὶ ἀνιστάντες ἐφʼ ἑκάστου τῶν τριγώνων πυραμίδας τὴν αὐτὴν κορυφὴν ἐχούσας τοῖς κώνοις δείξομεν, ὅτι καὶ ἑκάστη τῶν ὁμοταγῶν πυραμίδων πρὸς ἑκάστην ὁμοταγῆ πυραμίδα τριπλασίονα λόγον ἕξει ἤπερ ἡ ΒΚ ὁμόλογος πλευρὰ πρὸς τὴν ΖΜ ὁμόλογον πλευράν, τουτέστιν ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ.",
+        "en": "Similarly, by joining straight lines from A, W, D, V, C, U to K, and from E, S, H, R, G, Q to M, and setting up on each of the triangles pyramids which have the same vertex with the cones, we can prove that each of the similarly arranged pyramids will also have to each similarly arranged pyramid the ratio triplicate of that which the corresponding side BK has to the corresponding side FM, that is, which BD has to FH.",
+        "cs": "Podobně zajisté, spojujíce A, X, D, V, C, U s K a E, S, H, R, G, Q s M a stavíce na trojúhelnících jehlany, mající táž temena jako kužele, dokážeme, že i každý ze stejnolehlých jehlanů má se ke každému z jehlanů stejnolehlých jako krychle ze stejnolehlých stran BK³ k FM³, t. j. BD³ k FH³.",
+        "cs_mod": "Spojíme-li obdobně body A, W, D, V, C, U se středem K a body E, S, H, R, G, Q se středem M a sestrojíme-li nad každým trojúhelníkem jehlan se stejným vrcholem jako kužel, dokážeme, že každý z odpovídajících dílčích jehlanů má k odpovídajícímu jehlanu trojnásobný poměr BK k FM, tedy trojnásobný poměr průměru BD k průměru FH.",
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 13,
+        "op_label": "Důkaz (g · 7/13)",
+        "grc_lat": "homoiōs dē epizeugnyntes apo tōn A, CH, D, PH, G, Y epi to K eutheias kai apo tōn E, S, TH, R, Ē, P epi to M kai anistantes eph' hekastou tōn trigōnōn pyramidas tēn autēn koryphēn echousas tois kōnois deixomen, hoti kai hekastē tōn homotagōn pyramidōn pros hekastēn homotagē pyramida triplasiona logon hexei ēper hē BK homologos pleura pros tēn ZM homologon pleuran, toutestin ēper hē BD pros tēn ZTH.",
+        "claim": "Spojíme-li obdobně body A, W, D, V, C, U se středem K a body E, S, H, R, G, Q se středem M a…",
+        "focus": [
+          "seg:BD",
+          "seg:FH",
+          "seg:R",
+          "seg:S"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "pyramidVol"
+        ],
+        "grc": "καὶ ὡς ἓν τῶν ἡγουμένων πρὸς ἓν τῶν ἑπομένων, οὕτως ἅπαντα τὰ ἡγούμενα πρὸς ἅπαντα τὰ ἑπόμενα· ἔστιν ἄρα καὶ ὡς ἡ ΒΚΤΛ πυραμὶς πρὸς τὴν ΖΜΟΝ πυραμίδα, οὕτως ἡ ὅλη πυραμίς, ἧς βάσις τὸ ΑΤΒΥΓΦΔΧ πολύγωνον, κορυφὴ δὲ τὸ Λ σημεῖον, πρὸς τὴν ὅλην πυραμίδα, ἧς βάσις μὲν τὸ ΕΟΖΠΗΡΘΣ πολύγωνον, κορυφὴ δὲ τὸ Ν σημεῖον· ὥστε καὶ πυραμίς, ἧς βάσις μὲν τὸ ΑΤΒΥΓΦΔΧ, κορυφὴ δὲ τὸ Λ, πρὸς τὴν πυραμίδα, ἧς βάσις μὲν τὸ ΕΟΖΠΗΡΘΣ πολύγωνον, κορυφὴ δὲ τὸ Ν σημεῖον, τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ.",
+        "en": "And, as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents; [V. 12] therefore also, as the pyramid BKTL is to the pyramid FMPN, so is the whole pyramid of which the polygon ATBUCVDW is the base and the point L the vertex to the whole pyramid of which the polygon EPFQGRHS is the base and the point N the vertex; hence also the pyramid of which ATBUCVDW is the base and the point L the vertex has to the pyramid of which the polygon EPFQGRHS is the base and the point N the vertex the ratio triplicate of that which BD has to FH.",
+        "cs": "A jako přední člen k zadnímu, tak se má součet předních k součtu zadních (V. XII.). Pročež také, jako se má jehlan BKTL k FMPN, tak celý jehlan, jehož základnou ATBUCVDX a temenem L, k celému jehlanu, jehož základnou EPFQGRHS a temenem N; a tak i jehlan, jehož základnou ATBUCVDX a temenem L, má se k jehlanu, jehož základnou EPFQGRHS a temenem N, jako BD³ k FH³.",
+        "cs_mod": "A protože jak se má jeden přední člen k jednomu zadnímu, tak se má součet všech předních k součtu všech zadních (V.12), má se i celý jehlan o základně ATBUCVDW a vrcholu L k celému jehlanu o základně EPFQGRHS a vrcholu N jako jehlan BKTL k jehlanu FMPN, tedy v trojnásobném poměru průměru BD k průměru FH.",
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 13,
+        "op_label": "Důkaz (h · 8/13)",
+        "grc_lat": "kai hōs hen tōn hēgoumenōn pros hen tōn hepomenōn, houtōs hapanta ta hēgoumena pros hapanta ta hepomena; estin ara kai hōs hē BKTL pyramis pros tēn ZMON pyramida, houtōs hē holē pyramis, hēs basis to ATBYGPhDCh polygōnon, koryphē de to L sēmeion, pros tēn holēn pyramida, hēs basis men to EOZPĒRThS polygōnon, koryphē de to N sēmeion; hōste kai pyramis, hēs basis men to ATBYGPhDCh, koryphē de to L, pros tēn pyramida, hēs basis men to EOZPĒRThS polygōnon, koryphē de to N sēmeion, triplasiona logon echei ēper hē BD pros tēn ZTH.",
+        "claim": "A protože jak se má jeden přední člen k jednomu zadnímu, tak se má součet všech předních k součtu…",
+        "focus": [
+          "seg:BD",
+          "seg:FH",
+          "seg:L",
+          "seg:N"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans"
+        ],
+        "grc": "ὑπόκειται δὲ καὶ ὁ κῶνος, οὗ βάσις μὲν ὁ ΑΒΓΔ κύκλος, κορυφὴ δὲ τὸ Λ σημεῖον, πρὸς τὸ Ξ στερεὸν τριπλασίονα λόγον ἔχων ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ· ἔστιν ἄρα ὡς ὁ κῶνος, οὗ βάσις μέν ἐστιν ὁ ΑΒΓΔ κύκλος, κορυφὴ δὲ τὸ Λ, πρὸς τὸ Ξ στερεόν, οὕτως ἡ πυραμίς, ἧς βάσις μὲν τὸ ΑΤΒΥΓΦΔΧ πολύγωνον, κορυφὴ δὲ τὸ Λ, πρὸς τὴν πυραμίδα, ἧς βάσις μέν ἐστι τὸ ΕΟΖΠΗΡΘΣ πολύγωνον, κορυφὴ δὲ τὸ Ν·",
+        "en": "But, by hypothesis, the cone of which the circle ABCD is the base and the point L the vertex has also to the solid O the ratio triplicate of that which BD has to FH; therefore, as the cone of which the circle ABCD is the base and the point L the vertex is to the solid O, so is the pyramid of which the polygon ATBUCVDW is the base and L the vertex to the pyramid of which the polygon EPFQGRHS is the base and the point N the vertex;",
+        "cs": "Připustili jsme však, že i kužel, jehož základnou kruh ABCD a temenem L, má se k tělesu O jako BD³ k FH³; tedy kužel, jehož základnou kruh ABCD a temenem L, má se k tělesu O jako jehlan, jehož základnou ATBUCVDX a temenem L, k jehlanu, jehož základnou EPFQGRHS a temenem N;",
+        "cs_mod": "Podle předpokladu má však také kužel o základně ABCD a vrcholu L k tělesu O trojnásobný poměr BD k FH; proto se kužel o základně ABCD a vrcholu L má k tělesu O stejně jako jehlan o základně ATBUCVDW a vrcholu L k jehlanu o základně EPFQGRHS a vrcholu N (V.11);",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 13,
+        "op_label": "Důkaz (i · 9/13)",
+        "grc_lat": "hypokeitai de kai ho kōnos, hou basis men ho ABGD kyklos, koryphē de to L sēmeion, pros to X stereon triplasiona logon echōn ēper hē BD pros tēn ZTH; estin ara hōs ho kōnos, hou basis men estin ho ABGD kyklos, koryphē de to L, pros to X stereon, houtōs hē pyramis, hēs basis men to ATBYGPhDCh polygōnon, koryphē de to L, pros tēn pyramida, hēs basis men esti to EOZPĒRThS polygōnon, koryphē de to N;",
+        "claim": "Podle předpokladu má však také kužel o základně ABCD a vrcholu L k tělesu O trojnásobný poměr BD k…",
+        "focus": [
+          "tri:ABCD",
+          "seg:BD",
+          "seg:FH",
+          "seg:L",
+          "seg:N",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "alternando",
+          "exhaustion"
+        ],
+        "grc": "ἐναλλὰξ ἄρα, ὡς ὁ κῶνος, οὗ βάσις μὲν ὁ ΑΒΓΔ κύκλος, κορυφὴ δὲ τὸ Λ, πρὸς τὴν ἐν αὐτῷ πυραμίδα, ἧς βάσις μὲν τὸ ΑΤΒΥΓΦΔΧ πολύγωνον, κορυφὴ δὲ τὸ Λ, οὕτως τὸ Ξ στερεὸν πρὸς τὴν πυραμίδα, ἧς βάσις μέν ἐστι τὸ ΕΟΖΠΗΡΘΣ πολύγωνον, κορυφὴ δὲ τὸ Ν. μείζων δὲ ὁ εἰρημένος κῶνος τῆς ἐν αὐτῷ πυραμίδος· ἐμπεριέχει γὰρ αὐτήν. μεῖζον ἄρα καὶ τὸ Ξ στερεὸν τῆς πυραμίδος, ἧς βάσις μέν ἐστι τὸ ΕΟΖΠΗΡΘΣ πολύγωνον, κορυφὴ δὲ τὸ Ν. ἀλλὰ καὶ ἔλαττον· ὅπερ ἐστὶν ἀδύνατον.",
+        "en": "therefore, alternately, as the cone of which the circle ABCD is the base and L the vertex is to the pyramid contained in it of which the polygon ATBUCVDW is the base and L the vertex, so is the solid O to the pyramid of which the polygon EPFQGRHS is the base and N the vertex. [V. 16] But the said cone is greater than the pyramid in it; for it encloses it. Therefore the solid O is also greater than the pyramid of which the polygon EPFQGRHS is the base and N the vertex. But it is also less: which is impossible.",
+        "cs": "pročež střídavě kužel, jehož základnou kruh ABCD a temenem L, k jehlanu v něm obsaženému, jehož základnou ATBUCVDX a temenem L, jako O k jehlanu, jehož základnou EPFQGRHS a temenem N. Rečený však kužel jest větší než příslušný jehlan, neboť ten je v něm obsažen; proto větší jest i těleso O než jehlan, jehož základnou EPFQGRHS a temenem N. Avšak i menší; což právě jest nemožné.",
+        "cs_mod": "po vystřídání členů (V.16) se tedy kužel o základně ABCD a vrcholu L má k jehlanu v něm obsaženému o základně ATBUCVDW jako těleso O k jehlanu o základně EPFQGRHS a vrcholu N. Zmíněný kužel je však větší než jehlan v něm obsažený, takže i těleso O by muselo být větší než jehlan o základně EPFQGRHS a vrcholu N — je však zároveň menší, což je nemožné.",
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 13,
+        "op_label": "Důkaz (j · 10/13)",
+        "grc_lat": "enallax ara, hōs ho kōnos, hou basis men ho ABGD kyklos, koryphē de to L, pros tēn en autōi pyramida, hēs basis men to ATBYGPhDCh polygōnon, koryphē de to L, houtōs to X stereon pros tēn pyramida, hēs basis men esti to EOZPĒRThS polygōnon, koryphē de to N. meizōn de ho eirēmenos kōnos tēs en autōi pyramidos; emperiechei gar autēn. meizon ara kai to X stereon tēs pyramidos, hēs basis men esti to EOZPĒRThS polygōnon, koryphē de to N. alla kai elatton; hoper estin adynaton.",
+        "claim": "po vystřídání členů (V.16) se tedy kužel o základně ABCD a vrcholu L má k jehlanu v něm obsaženému o…",
+        "focus": [
+          "tri:ABCD",
+          "seg:L",
+          "seg:N",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder",
+          "exhaustion"
+        ],
+        "grc": "οὐκ ἄρα ὁ κῶνος, οὗ βάσις ὁ ΑΒΓΔ κύκλος, κορυφὴ δὲ τὸ Λ σημεῖον, πρὸς ἔλαττόν τι τοῦ κώνου στερεόν, οὗ βάσις μὲν ὁ ΕΖΗΘ κύκλος, κορυφὴ δὲ τὸ Ν σημεῖον, τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ. ὁμοίως δὴ δείξομεν, ὅτι οὐδὲ ὁ ΕΖΗΘΝ κῶνος πρὸς ἔλαττόν τι τοῦ ΑΒΓΔΛ κώνου στερεὸν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΖΘ πρὸς τὴν ΒΔ.",
+        "en": "Therefore the cone of which the circle ABCD is the base and L the vertex has not to any solid less than the cone of which the circle EFGH is the base and the point N the vertex the ratio triplicate of that which BD has to FH: Similarly we can prove that neither has the cone EFGHN to any solid less than the cone ABCDL the ratio triplicate of that which FH has to BD.",
+        "cs": "Tedy kužel, jehož základnou kruh ABCD a temenem L, nemá se k žádnému tělesu menšímu, než jest kužel, jehož základnou kruh EFGH a temenem N, tak jako BD³ k FH³. Podobně zajisté dokážeme, že nemá se ani kužel EFGHN k žádnému tělesu menšímu, než jest kužel ABCDL, tak jako FH³ k BD³.",
+        "cs_mod": "Kužel o základně ABCD a vrcholu L tedy nemá k žádnému tělesu menšímu než kužel o základně EFGH a vrcholu N trojnásobný poměr BD k FH. Obdobně dokážeme, že ani kužel EFGHN nemá k žádnému tělesu menšímu než kužel ABCDL trojnásobný poměr FH k BD.",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 11,
+        "substep_total": 13,
+        "op_label": "Důkaz (k · 11/13)",
+        "grc_lat": "ouk ara ho kōnos, hou basis ho ABGD kyklos, koryphē de to L sēmeion, pros elatton ti tou kōnou stereon, hou basis men ho EZĒTh kyklos, koryphē de to N sēmeion, triplasiona logon echei ēper hē BD pros tēn ZTH. homoiōs dē deixomen, hoti oude ho EZĒThN kōnos pros elatton ti tou ABGDL kōnou stereon triplasiona logon echei ēper hē ZTH pros tēn BD.",
+        "claim": "Kužel o základně ABCD a vrcholu L tedy nemá k žádnému tělesu menšímu než kužel o základně EFGH a…",
+        "focus": [
+          "tri:ABCD",
+          "tri:ABCDL",
+          "tri:EFGH",
+          "tri:EFGHN",
+          "seg:BD",
+          "seg:FH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "exhaustion"
+        ],
+        "grc": "λέγω δή, ὅτι οὐδὲ ὁ ΑΒΓΔΛ κῶνος πρὸς μεῖζόν τι τοῦ ΕΖΗΘΝ κώνου στερεὸν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ. εἰ γὰρ δυνατόν, ἐχέτω πρὸς μεῖζον τὸ Ξ. ἀνάπαλιν ἄρα τὸ Ξ στερεὸν πρὸς τὸν ΑΒΓΔΛ κῶνον τριπλασίονα λόγον ἔχει ἤπερ ἡ ΖΘ πρὸς τὴν ΒΔ.",
+        "en": "I say next that neither has the cone ABCDL to any solid greater than the cone EFGHN the ratio triplicate of that which BD has to FH. For, if possible, let it have that ratio to a greater solid O. Therefore, inversely, the solid O has to the cone ABCDL the ratio triplicate of that which FH has to BD.",
+        "cs": "Pravím již, že kužel ABCDL nemá se ani k žádnému většímu tělesu, než jest kužel EFGHN, jako BD³ k FH³. Nuže, možno-li, měj se k většímu O. Obráceně tedy O : ABCDL = FH³ : BD³.",
+        "cs_mod": "Dále tvrdím, že kužel ABCDL nemá trojnásobný poměr BD k FH ani k žádnému tělesu většímu než kužel EFGHN. Kdyby jej totiž měl k většímu tělesu O, mělo by obráceně těleso O ke kuželu ABCDL trojnásobný poměr FH k BD.",
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 12,
+        "substep_total": 13,
+        "op_label": "Důkaz (l · 12/13)",
+        "grc_lat": "legō dē, hoti oude ho ABGDL kōnos pros meizon ti tou EZĒThN kōnou stereon triplasiona logon echei ēper hē BD pros tēn ZTH. ei gar dynaton, echetō pros meizon to X. anapalin ara to X stereon pros ton ABGDL kōnon triplasiona logon echei ēper hē ZTH pros tēn BD.",
+        "claim": "Dále tvrdím, že kužel ABCDL nemá trojnásobný poměr BD k FH ani k žádnému tělesu většímu než kužel…",
+        "focus": [
+          "tri:ABCDL",
+          "tri:EFGHN",
+          "seg:BD",
+          "seg:FH",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "coneCylinder"
+        ],
+        "grc": "ὡς δὲ τὸ Ξ στερεὸν πρὸς τὸν ΑΒΓΔΛ κῶνον, οὕτως ὁ ΕΖΗΘΝ κῶνος πρὸς ἔλαττόν τι τοῦ ΑΒΓΔΛ κώνου στερεόν. καὶ ὁ ΕΖΗΘΝ ἄρα κῶνος πρὸς ἔλαττόν τι τοῦ ΑΒΓΔΛ κώνου στερεὸν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΖΘ πρὸς τὴν ΒΔ· ὅπερ ἀδύνατον ἐδείχθη. οὐκ ἄρα ὁ ΑΒΓΔΛ κῶνος πρὸς μεῖζόν τι τοῦ ΕΖΗΘΝ κώνου στερεὸν τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ. ἐδείχθη δέ, ὅτι οὐδὲ πρὸς ἔλαττον. ὁ ΑΒΓΔΛ ἄρα κῶνος πρὸς τὸν ΕΖΗΘΝ κῶνον τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ.",
+        "en": "But, as the solid O is to the cone ABCDL, so is the cone EFGHN to some solid less than the cone ABCDL. Therefore the cone EFGHN also has to some solid less than the cone ABCDL the ratio triplicate of that which FH has to BD: which was proved impossible. Therefore the cone ABCDL has not to any solid greater than the cone EFGHN the ratio triplicate of that which BD has to FH. But it was proved that neither has it this ratio to a less solid than the cone EFGHN. Therefore the cone ABCDL has to the cone EFGHN the ratio triplicate of that which BD has to FH.",
+        "cs": "Jako však těleso O ke kuželi ABCDL, tak se má kužel EFGHN k nějakému tělesu menšímu, než jest kužel ABCDL. Pročež i kužel EFGHN má se k nějakému tělesu menšímu, než jest ABCDL, jako FH³ k BD³; což právě se ukázalo nemožným. Tedy nemá se kužel ABCDL k žádnému většímu tělesu, než jest EFGHN, tak jako BD³ k FH³. Bylo pak dokázáno, že ani k menšímu. Pročež ABCDL : EFGHN = BD³ : FH³.",
+        "cs_mod": "Jako se však má těleso O ke kuželu ABCDL, tak se má menší kužel EFGHN k jistému tělesu menšímu než kužel ABCDL; kužel EFGHN by tedy měl k tělesu menšímu než ABCDL trojnásobný poměr FH k BD — což se již ukázalo jako nemožné. Kužel ABCDL tedy nemá trojnásobný poměr BD k FH ani k většímu, ani k menšímu tělesu, a proto jej má přímo ke kuželu EFGHN.",
+        "step": 21,
+        "geom_step": 2,
+        "orig_group": "XII.12#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 13,
+        "substep_total": 13,
+        "op_label": "Důkaz (m · 13/13)",
+        "grc_lat": "hōs de to X stereon pros ton ABGDL kōnon, houtōs ho EZĒThN kōnos pros elatton ti tou ABGDL kōnou stereon. kai ho EZĒThN ara kōnos pros elatton ti tou ABGDL kōnou stereon triplasiona logon echei ēper hē ZTH pros tēn BD; hoper adynaton edeichthē. ouk ara ho ABGDL kōnos pros meizon ti tou EZĒThN kōnou stereon triplasiona logon echei ēper hē BD pros tēn ZTH. edeichthē de, hoti oude pros elatton. ho ABGDL ara kōnos pros ton EZĒThN kōnon triplasiona logon echei ēper hē BD pros tēn ZTH.",
+        "claim": "Jako se však má těleso O ke kuželu ABCDL, tak se má menší kužel EFGHN k jistému tělesu menšímu než…",
+        "focus": [
+          "tri:ABCDL",
+          "tri:EFGHN",
+          "seg:BD",
+          "seg:FH",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ὡς δὲ ὁ κῶνος πρὸς τὸν κῶνον, ὁ κύλινδρος πρὸς τὸν κύλινδρον· τριπλάσιος γὰρ ὁ κύλινδρος τοῦ κώνου ὁ ἐπὶ τῆς αὐτῆς βάσεως τῷ κώνῳ καὶ ἰσοϋψὴς αὐτῷ. καὶ ὁ κύλινδρος ἄρα πρὸς τὸν κύλινδρον τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΔ πρὸς τὴν ΖΘ. οἱ ἄρα ὅμοιοι κῶνοι καὶ κύλινδροι πρὸς ἀλλήλους ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ἐν ταῖς βάσεσι διαμέτρων· ὅπερ ἔδει δεῖξαι.",
+        "en": "But, as the cone is to the cone, so is the cylinder to the cylinder, for the cylinder which is on the same base as the cone and of equal height with it is triple of the cone; [XII. 10] therefore the cylinder also has to the cylinder the ratio triplicate of that which BD has to FH. Therefore etc. Q. E. D.",
+        "cs": "Avšak jako kužel ke kuželi, tak se má válec k válci; neboť válec na téže základně jako kužel a stejně vysoký je třikrát větší než kužel. Proto též válec má se k válci jako BD³ k FH³. Tedy podobné kužele a válce — —",
+        "cs_mod": "Avšak jak se má kužel ke kuželu, tak se má i válec k válci, neboť válec o téže základně a výšce je trojnásobkem kužele (XII.10); proto má i válec k válci trojnásobný poměr BD k FH. Podobné kužely a válce jsou tedy k sobě navzájem v trojnásobném poměru průměrů svých základen; což bylo třeba dokázat.",
+        "step": 22,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.12)",
+        "grc_lat": "hōs de ho kōnos pros ton kōnon, ho kylindros pros ton kylindron; triplasios gar ho kylindros tou kōnou ho epi tēs autēs baseōs tōi kōnōi kai isoupsēs autōi. kai ho kylindros ara pros ton kylindron triplasiona logon echei ēper hē BD pros tēn ZTH. hoi ara homoioi kōnoi kai kylindroi pros allēlous en triplasioni logōi eisi tōn en tais basesi diametrōn; hoper edei deixai.",
+        "claim": "Avšak jak se má kužel ke kuželu, tak se má i válec k válci, neboť válec o téže základně a výšce je…",
+        "focus": [
+          "seg:BD",
+          "seg:FH"
+        ]
+      }
+    ],
+    "id": "XII.12",
+    "book": 12,
+    "roman": "XII",
+    "title_en": "Similar cones and cylinders are to one another in the triplicate ratio of the diameters in their bases.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:W"
+      ],
+      "segments": [
+        "seg:BD",
+        "seg:EF",
+        "seg:EP",
+        "seg:FG",
+        "seg:FH",
+        "seg:GH",
+        "seg:HE",
+        "seg:KL",
+        "seg:L",
+        "seg:MN",
+        "seg:N",
+        "seg:O",
+        "seg:P",
+        "seg:PF",
+        "seg:R",
+        "seg:S"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABCD",
+        "tri:ABCDL",
+        "tri:EFGH",
+        "tri:EFGHN",
+        "tri:EPF"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "IV.6",
+        "X.1",
+        "Def.XI.24",
+        "V.16",
+        "VI.6",
+        "V.22",
+        "VI.5",
+        "Def.XI.9",
+        "XII.8",
+        "V.12",
+        "XII.10"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr nemůže být ani k menší, ani k větší veličině."
+    ]
+  }
+]

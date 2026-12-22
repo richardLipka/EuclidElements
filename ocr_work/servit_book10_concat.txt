@@ -1,0 +1,4961 @@
+
+=== PAGE 83L ===
+158
+
+Důsledek.*)
+
+I jest patrno také, že jako se má výseč k výseči, tak se má též
+úhel k úhlu.
+Obecně VII. xx.
+Když jsou tři čísla úměrou, součin krajních rovná se čtverci
+středního; a když součin krajních rovná se
+„A „B | čtverci středního, ta tři čísla jsou úměrou.
+Buďtež úměrou tři čísla A, B, C, takže
+A:B= B:C; pravím, že 4X C= B". Nuže
+c D budiž B—D; tedy A:B= D:C. Pročež
+m u AX C= BXD (VIL x1x.). Avšak BX D=
+B*", neboť B— D. Tedy AX C=— B*.
+Avšak buď již AX C= B?; Pravím, že 4:B= B:C. Neboť ježto
+AXC=B'* a B'= BxD, tedy A: B=D:C. Avšak B= D, pročež
+A:B= B:C; což právě bylo dokázati.
+
+Obecně VII. xx1r.
+
+Když jsou tři čísla a jiná jim počtem rovná, po dvou brána
+jsouce a v témž poměru, úměra pak je-
+
+Ar —— 4 jich jest nestejnořadná, také stejnořadně
+budou v témž poměru.
+Birma Třemi čísly buďtež A, B, C a jinými
+jima počtem rovnými D, Z, F, po dvou
+C T—— brána jsouce v témž poměru, a úměra
+jejich buď nestejnořadná, t. A:B=E:F
+Dr a B:C= D:E£; pravím, že také stejno-
+řadně A:C=D:F.
+Brmmmm—m—m—— Nebot ježto 4A:B— E: F, tedy AX F=
+; BE. Dále, ježto B:C—= D:E, tedy
+dom DxC= BX E. Bylo pak dokázáno, že
+
+též A>< F— B x E, pročež také 4x F=
+D>x(C. Tedy 4:C= D:F; což právě bylo dokázati.
+
+VII. xxx.
+
+„ Jinak. .
+Složeným číslem buď A; pravím, že nějaké číslo kmenné jest
+mu měrou.
+Neboť ježto A je složené, bude mu číslo
+měrou; i budiž nejmenší z měr jeho B;
+pravím, že B jest číslo kmenné. Neboť
+není-li, jest složené; bude mu tedy nějaké
+číslo měrou. Budiž mu měrou C. Pročež
+C— C<-B. A ježto C jest měrou čísla B, B
+však jest měrou čísla A, tedy též C jest
+měrou čísla A, jsouc 'menší než B; což nemožno. Pročež B není slo-
+žené; tedy kmenné; což právě bylo dokázati **).
+
+A
+
+Br
+
+*) Důsl. snad rovněž Theonův.
+**) Následuje scholion k VI. XXXIX., nesprávné a nejasné.
+
+=== PAGE 83R ===
+159
+
+Scholion !).
+
+Poměr složený z poměrů najedeme dle VIII. v. ; rozložíme poměr
+(složený) takto: budiž A4:8=—2:1 (vlastně 4— 2858), a od toho (po-
+měru) má se odděliti 3:1%. Budiž 4:C= 3:1. Zbývá činitel C: B.
+Pravím, že C: B jest poměr půldruhadílný 3). Nuže nebuď tak, nýbrž
+možno-li, budiž C— 28. Je však též 4— 3C, bude tedy též 4— 6 B.
+Podmínkou však, že 4— 228; což nesrovnalé.* Nebude tedy C= 2B.
+Podobně ovšem dokážeme, že ani jiného poměru nemá C: B*) kromě
+půldruhadílného.
+
+«
+
+IX. xxII. !
+Jinak. |
+
+Nebo též takto: ježto tedy AB jest liché, odejměmež od něko
+jednotku FB; tedy zbývající AF jest sudé.
+Dále, ježto BU jest liché a FZ jest jednotka, FB c DE
+tedy FC jest sudé; je však též AF sudé, m——-H—++©—--—4
+pročež i celé AC jest sudé. Z téže příčiny
+ovšem i CE jest sudé. A tak i celek AF sudý jest.
+
+Kniha desátá.
+
+Výměry.
+
+1. Soumčěřitelnými zovou se veličiny, které touž měrou se měří;
+nesouměřitelnými pak, jimž míra žádná nemůže státi se
+společnou.
+
+2. Přímky jsou dvojmocně souměřitelné, když čtverce z nich
+touž plochou měřiti lze; nesouměřitelné, když čtvercům z nich
+nemůže žádná plocha státi se měrou společnou ').
+
+3. Uznáno-li toto, vysvítá z toho, že s danou přímkou jest nekonečné
+množství přímek souměřitelných, jakož i nesouměřitelných, dílem
+jen dle délky, dílem i dvojmocně. Nazývejme tedy danou přímku
+změrnou a přímky s ní souměřitelné, buďsi dle délky i dvoj-
+moci, buďsi jen dvojmocně, změrný mi, nesouměřitelné pak s ní
+nazývejme nezměrnými.
+
+4. I čtverec dané přímky nazývejme změrným a s ním souměřitelné
+změrnými, s ním pak nesouměřitelné nezměrnými, i přímky,
+jejichžto čtverce jsou jim rovny, nezměrnými, a to byly-li by
+
+1) Snad k VIII. v,
+*) T. j. má se nalézti druhý činitel složeného poměru 2x7, jehož jeden činitel jest
+0A:B 211
+8:1. Stan: se dělením „z 3.1 C:B=2:3.
+3) T. j. druhý člen jest 1'/„krát větší než první.
+4) Ve vyd. Heiberg. B:TP (t. j. B: C)= 2:3, — chybně, snad chyba tisková.
+1) Plochou — xwptov — rozumí se obyč. čtverec.
+
+=== PAGE 84L ===
+160
+
+to čtverce, strany samy, pakli jiné nějaké útvary přímkové, strany
+čtverců jim rovných.
+
+I.
+
+Jsou-li dány dvě veličiny nestejné, když od větší
+odečteme část větší než polovina a od zbytku opět
+větší než polovina a tak stále budeme činiti, zbude ně-
+jaká veličina, jež bude menší než daná veličina menší.
+
+Buďte dvěma veličinami nestejnými AB, C, z nichž větší AB;
+pravím, že, když od AB odečteme část větší než polovina a od zbytku
+opět větší než polovina a tak stále budeme činiti, zbude nějaká veli-
+čina, jež bude menší než veličina C.
+
+Neboť C znásobena jsouc bude někdy větší než 48. Buď zná-
+sobena a buď DE násobkem veličiny C, větším však než AB, a roz-
+
+dělme DE v díly s C stejné DF, FG,
+
+A KH Bo GE a od AB odřízněme BH, větší než
+
+Ii je polovina, od AH pak HK, větší než
+
+je polovina, a to stále čiňme, dokud ne-
+
+M P G E bude v AB tolik částí, kolik má jich DE.
+
+Buďtež tedy 4K, KH, HB na počet
+
+stejné s DF, FH, GE, a ježto DE > AB
+
+a od DF odříznuta část KG, menší než polovina, od AZ pak BH,
+
+větší než polovina, tedy zbytek GD> AH. A ježto GD>> AH a od
+
+GD odříznuta polovina, t. GF, od AH pak HK, větší než polovina,
+
+tedy zbytek DF> AK. Avšak DF—=C, tedy též C>> AK. Pročež
+AK< C.
+
+Tedy z veličiny 4B zbývá veličina 4K, menší jsouc než daná
+veličina menší C; což právě bylo dokázati. — A podobně dokážeme,
+i když budou části odčítané polovinami.
+
+I.
+
+Když ze dvou nestejných veličin střídavě se od-
+čítá pokaždé menší od větší a zbytek nikdy nedomě-
+řuje části předcházející, budou ty veličiny nesoumě-
+řitelné.
+
+Nuže jsou-li dvě veličiny AB, CD nestejné a menší jest AB a
+odčítáme-li vždy menší od větší, zbytek nikdy nedoměřuj části před-
+
+cházející ; pravím, že veličiny AB, CD
+
+G jsou nesouměřitelné.
+
+Er A momjmníB Neboť jsou-li souměřitelné, bude je
+nějaká veličina měřiti. Měř je, možno-li,
+
+ci F ; D a buď to E; a AB doměřujíc FD osta-
+| | vuj menší sebe CF, CF pak doměřujíc BG
+ostavuj menší sebe 4G, a to děj se stále,
+
+dokud nezbude nějaká veličina, jež je menší než E. Staň se, a zbývej
+AG, menší než E. Ježto tedy E měří 4B, AB však měří DF, tedy
+
+=== PAGE 84R ===
+161
+
+též E bude měřití DF. Měří však i celou CD, -bude tedy též zbytek
+CF měřiti. Avšak CPF měří veličinu BG, tedy též E měří BG. Měří
+však i celou AB, tedy bude měřití též zbytek AG, větší veličina veli-
+činu menší; což právě nemožno. Tedy veličin AB, CD nebude měřiti
+veličina žádná; pročež veličiny AB, CD jsou nesouměřitelné. :
+
+Když tedy ze dvou nestejných veličin atd.
+
+11.
+
+Jsou-li dány dvě veličiny souměřitelné, najdi nej-
+větší jejich společnou míru.
+
+Dvěma veličinami souměřitelnými buďtež AB, CD, z nichžto
+menší A8; má se tedy veličinám AB, CD najíti největší společná míra;
+
+AB zajisté veličinu CD buď doměřuje buď nikoli. Doměřuje-li
+tedy, doměřuje pak i sebe, tedy AB je společnou měrou veličin AB,
+CD; i patrno, že též největší. Neboť větší než AB veličiny 4B mě-
+řiti nebude. :
+
+Neměř již AB veličiny CD. 'A když střídavě budeme odčítati
+vždy menší od většího, zbytek jednou bude doměřovati část předchá-
+zející, ježto 4B, CD nejsou nesouměřitelné ;
+
+i ostavuj 4B doměřujíc ED menší sebe KC, G F
+EC pak doměřujíc FB ostavuj menší sebe AF, A M
+AF pak CE doměřuj.
+
+Ježto tedy AF měří CE, CE však měří FB, cock
+tedy též AF měří FB. Měří však i sebe, pro-
+čež bude AF měřiti i celou 458. Avšak AB 20
+měří DE, tedy též AF bude měřiti DE; měří však i CZ, tedy
+měří též celou CD. Tedy AF je společnou měrou veličin AB,-CD.
+Pravím ovšem, že též největší. Neboť sice bude nějaká veličina větší
+než AF, jež bude měřiti 4B, CD. Budiž to G. Ježto tedy' G měří 4Bj
+AB však měří ED, tedy též G bude měřiti ZD. Měří však i celou CD;
+tedy G bude měřiti též zbytek CE. Avšak CE měří FB, tedy též G
+bude měřiti FB. Měří však i celou AB, i zbytek A4/' bude měřiti, větší
+veličina veličinu menší; což právě nemožno. Tedy žádná veličina
+větší než A/' nebude měřiti AB, CD; pročež AF je největší společnou
+měrou veličin AB, CD.
+
+Nalezena tedy největší společná míra dvou daných veličin sou-
+měřitelných AB, CD; což právě bylo dokázati (vykonati). :
+
+Důsledek.
+Z toho zajisté patrno, když je veličina měrou veličin dvou, že
+měřiti bude též největší jejich společnou míru.
+IV.
+Jsou-li dány tři veličiny souměřitelné, najdi nej-
+
+větší jejich společnou míru.
+la
+
+=== PAGE 85L ===
+16%
+
+Danými třemi veličinami souměřitelnými buďtež A, B, C; má se
+tedy veličinám A, Z, C najíti největší společná míra.
+
+Nuže mějme největší společnou míru dvou veličin A, B (X. n.)
+a buď jí D; D zajisté veličině C buď jest měrou buď není. Buď dříve
+měrou. Ježto tedy D měří C, měří však též A, B, tedy D měří A,
+B, C; pročež D je společnou měrou veličin A, B, C. I patrno, že též
+největší; neboť veličina větší než D veličin A, S neměří.
+
+Nebuď již D měrou veličiny C. Pravím nejprve, že C a D jsou
+souměřitelné. Neboť ježto A, B, C jsou souměřitelné, bude je měřiti
+nějaká veličina, jež patrně i A, B bude měřiti, pročež i největší spo-
+lečnou míru veličin A, B, totiž DJ, bude měřiti. Měří však i C; tedy
+řečená veličina bude měřiti C, D. Vezměme tedy jejich největší spo-
+lečnou míru a buď jí E. Ježto tedy E měří D), D však měří A, B,
+tedy též F bude měřiti 4, B. Měří však i veličinu C. Tedy E měří
+
+A, B, C; pročež £ je společnou měrou ve-
+A „ ličin A, B, C. Pravím ovšem, že též nej-
+větší. Nuže buď, možno-li, nějaká veličina
+F, větší než E, a měř A, B, C. A ježto F
+
+B měří A, B, C, tedy též 4, B bude měřiti,
+jakož i největší společnou míru veličin A,
+C 0, B (X. m. důsl). Největší však společná
+
+míra veličin A, B jest D; F tedy měří D.
+
+M E M Měří však i veličinu C'; tedy F měří C, D;
+
+km P M74 pročež bude F měřiti též největší společnou
+
+míru veličin C, D. Jest pak to E; tedy F
+
+bude měřiti £, větší veličina veličinu menší; což právě nemožno.
+
+"Tedy žádná veličina nad E větší neměří veličin 4, B, C. Pročež E
+
+jest největší společnou měrou veličin A, B, C, když D veličiny C ne-
+měří; pakli měří, tož samo P.
+
+Největší tedy společná míra daných tří veličin souměřitelných
+jest nalezena.
+
+Důsledek.
+
+Z toho zajisté patrno, když veličina měří tři veličiny, že bude
+měřiti též největší jejich společnou míru.
+
+Podobně ovšem najde se i při větším počtu (veličin) největší
+společná míra, i důsledek bude míti platnost. Což právě bylo do-
+kázati.
+
+V.
+
+Veličiny souměřitelné mají se k sobějako číslo
+k číslu.
+
+Veličinami souměřitelnými buďtež A, B; pravím, že A má se
+k B jako číslo k číslu.
+
+Mal
+K]
+
+=== PAGE 85R ===
+163
+
+Neboť ježto A, B jsou souměřitelné, nějaká veličina bude je mě-
+řiti. Měř je a buď to C. A kolikrát C je obsaženo v A, tolik jednotek
+buď v D, a kolikrát obsaženo C v 2, tolik jednotek buď v Z.
+
+Ježto tedy C měří A dle jednotek v D a též jednotka měří D
+dle jednotek jeho, tedy jednotka je tolikrát
+-obsažena v čísle D jako veličina C v A; pro- A M M
+čež C:A4=1:D; tedy zpětně A4:C—=D:1. m+a -4
+Dále ježto C měří B dle jednotek v E a též :
+jednotka měří F dle jednotek jeho, tedy jed-
+notka je tolikrát obsažena v Z jako C v B; m) | ME
+pročež C: B=— 1: E. Dokázáno však, že též
+A:C= D:1; tedy stejnořadně 4A:B= D.: E.
+
+Tedy souměřitelné veličiny A, B mají se k sobě jako číslo D
+k číslu £; což právě bylo dokázati.
+
+4
+
+VI
+
+Když se mají dvě veličiny k sobě, jako číslo k číslu,
+ty veličiny budou souměřitelné.
+
+Nuže mějte se k sobě dvě veličiny A, B, jako číslo D k číslu
+E; pravím, že jsou veličiny A, B soumě-
+řitelné. A B c
+Nuže kolik je v D jednotek, v tolik pohon mě !
+*tejných dílů rozdělme A, a jednomu z nich
+buď rovno 0; a kolik je v F jednotek, z to-
+lika veličin stejných s (C skládej se PF. ————D F
+Ježto tedy, kolik jednotek má D), tolik
+je též v A veličin stejných s C, tedy jakou M
+částí veličiny D jest jednotka, takovou jest a )
+i C veličiny A; pročež C: A= 1:D. Jed-
+notka pak měří číslo D, tedy též C měří
+A. A ježto C:A4= 1:D, tedy zpětně 4:C=—= D:1. Ježto dále, kolik
+jednotek má Z, tolik má též F stejných s C, tedy C: F= 1: E. Do-
+kázáno pak, že též 4:C= D:1; tedy stejnořadně 4: W—D: E. Avšak
+D:EB=—= A:B, tedy též A má se stejně ku B jako k F. Má tedy A
+ik Bi F týž poměr; tedy B== F. C však měří F, pročež měří i B.
+„Avšak zajisté též A; tedy C měří A, B. Jest tedy A s B souměřitelné.
+
+Když se tedy mají dvě veličiny k sobě, atd.
+
+Důsledek.
+
+Z toho zajisté patrno, když máme dvě čísla, na př. D, E, a
+wřímku, na př. 4, že jest možno učiniti, by se číslo DJ mělo k Z,
+
+*) Ve vyd. Heiberg. jest ve vyobr. ještě jedna úsečka (H), jež nemá účelu.
+11*
+
+=== PAGE 86L ===
+164
+
+-ln i P jako ta přímka k jiné (na př. F). — Když
+
+k pak vezmeme též střední úměrnou veličin.
+p , A, F, na př. B, bude A4: F— A?*: B) t. j.
+———4 B jako se má první ke třetí, tak se má útvar
+
+(na př. čtverec) z první k útvaru z druhé
+podobnému a podobně sestrojenému (stejno-
+lehlému; dle V.vým. 9. a VI. xx. důsl.). Avšak
+A: F=D: Z; učiněno tedy, že též DJ: W—= A: B*; což právě bylo
+dokázati.?) vŮ:
+
+VII.
+
+Veličíny nesouměřitelné nemají se k sobě jako
+„číslo k číslu.
+
+A Veličinami nesouměřitelnými buďtež A,
+
+Hmmm" B; pravím, že nemá se A ku B jako číslo
+k číslu.
+
+B Neboť má-li se 4 ku Z jako číslo
+
+k číslu, bude A s 'B souměřitelným. Není
+však; tedy nemá se A ku Z jako číslo k číslu.
+
+Tedy veličiny nesouměřitelné nemají se k sobě atd.
+
+VIII.
+
+Když se nemají dvě veličiny.k sobě jako číslo
+k číslu, budou ty veličiny nesouměřitelné (vyobr. jako
+předešlé). |
+„ Nuže nemějte se veličiny 4, B k sobě jako číslo k číslu ; pravím,
+
+že jsou veličiny A, B nesouměřitelné.
+
+Neboť budou-li souměřitelné, bude se míti A4 ku 2 jako číslo
+k číslu. Nemá se však. Tedy veličiny A, B jsou nesouměřitelné.
+
+Když se tedy nemají dvě veličiny atd.
+
+IX.
+
+Čtverce z přímek dle délky souměřitelných mají
+se k sobě jako číslo čtvercové k číslu čtvercovému;
+a čtverce, jež se mají k sobě jako číslo! čtvercové
+k číslu čtvercovému, též strany budou míti dle délky
+souměřitelné. Čtverce pak z přímek dle délky nesou-
+měřitelných nemají se k sobě jako číslo čtvercové
+k číslu čtvercovému; a čtverce, jež se nemají k sobě
+jako číslo čtvercové k číslu čtvercovému, ani stran
+nebudou míti dle délky souměřitelných.
+
+8%) Vyobr. předešlé sem se nehodí, neboť onde B== F, zde však B má býti střední
+úměrnou veličin A,- F. Proto jsem příslušné sem vyobr. přidal.
+
+=== PAGE 86R ===
+165
+
+Nuže buďtež A, B dle délky souměřitelné; pravím, že čtverec
+'*ž A má se'ke čtverci z B jako číslo čtver- “ KE:
+cové k číslu čtveřcovému.  - . p ao
+
+Neboť ježto 4 je s B dle délky sou- © m
+měřitelná, tedy A4 se má ku £ jako číslo KaK
+k číslu. Měj se jako C k D. Ježto tedy
+
+A:B= C: D, avšak poměr čtverce z A C
+ke čtverci z B je dvojmocně větší než
+
+A: B, — neboť útvary podobné mají se
+
+k sobě jako dvojmoci stejnolehlých stran D
+(VI. xx. důsl.) —, a poměr čtverce. z C mm—
+
+ke čtverci z 2 je dvojmocně větší než
+
+C: D, neboť dvě čísla čtvercová mají jedno číslo za střední úměrnou
+a čtverec ke čtverci má poměr dvojmocně větší než strana ke straně
+(VII. x1.) —, tedy též A: B (3: D0.
+
+Nuže měj se již A*: B*= (?: D*; pravím, že A je s B souměři-
+'telná dle délky.
+
+Neboť ježto 4*: B*=(?:D"*, avšak poměr čtverce z A ke čtverci
+z B je dvojmocně větší než A4:B a poměr čtverce z C ke čtverci z D
+je dvojmocně větší než C: D, tedy též 4A:B= C:D. Tedy se má A
+k / jako číslo Ck číslu D; pročež A s B je dle délky souměřitelná.
+
+Nuže buď již 4 s B dle délky nesouměřitelná; pravím, že nemá
+se A* k B? jako číslo čtvercové k číslu čtvercovému.
+
+Neboť má-li se 4% k-B? jako číslo čtvercové k číslu čtvercovému,
+bude A s B souměřitelné:: Není však; tedy A% nemá se k B* jako
+číslo čtvercové k číslu čtvercovému. i
+
+Neměj se již naopák A?* k B* jako číslo čtvercové k číslu čtver-
+covému; pravím, že A je s B dle délky nesouměřitelná.
+
+Neboť jest-li 4 s B souměřitelná, bude se míti 4% k B* jako číslo
+čtvercové k číslu čtvercovému. Nemá se však; pročež A není s B
+dle délky souměřitelná.
+
+Tedy čtverce z přímek dle délky souměřitelných atd.
+
+Důsledek.
+
+U
+I bude z toho, což dokázáno, patrno, že přímky souměřitelné dle
+délky jsou vesměs i dle dvojmoci, ty pak, jež dle dvojmoci, ne vesměs
+ú dle délky.*)
+
+Výtěžek.
+Dokázáno v oddíle arithmetickém*%), že se čísla podobných rovin
+„mají k sobě jako číslo čtvercové k číslu čtvercovému, a když se dvě
+
+čísla mají k sobě jako číslo čtvercové k číslu čtvercovému, jsou
+
+*) Co následuje, nepochybně nepochází od Eukl.
+) Srv. VIII. xxvrI.
+
+=== PAGE 87L ===
+to čísla podobných rovin. A z toho patrno, že čísla nepodobných
+rovin, t. j. která nemají úměrných stran, nemají se k sobě jako číslo
+čtvercové k číslu čtvercovému. Neboť budou- se míti, budou to po-
+dobné roviny; to však proti podmínce. Tedy čísla nepodobných rovin.
+nemají se k sobě jako číslo čtvercové k číslu čtvercovému.
+
+X.
+
+K dané přímce najdi dvě přímky s ní nesouměři-
+telné, jednu jen dle délky, druhou i dle dvojmoci.
+
+Danou přímkou budiž 4; mají se tedy k A nalézti dvě přímky
+s ní nesouměřitelné, jedna jen dle délky, druhá i dle dvojmoci.
+
+Nuže mějme dvě čísla B, C, jež se
+nemají k sobě jako číslo čtvercové k číslu
+čtvercovému, t. j. roviny nepodobné, a
+učiňmež, aby se mělo B:C= A; p?
+
+W (tomu zajisté jsme se naučili%)); tedy A4%
+
+a D*?* jsou veličiny souměřitelné (X. v1.).
+
+F A ježto se nemá B k €' jako číslo čtver-
+
+cové k číslu čtvercovému, tož ani A*
+
+nemá se k D* jako' číslo čtvercové k číslu
+
+čtvercovému; jest tedy A s D dle délky
+
+nesouměřitelná (X. 1x.) Za střední úměr-
+
+4 nou přímek 4, D vezměmež £; tedy A4:
+
+D—= A*: E* (V. výměr 9). Avšak A je
+
+s D dle délky nesouměřitelná; pročež i 4* a E? jsou veličiny nesou-
+měřitelné. Tedy 4 je s E dle dvojmoci nesouměřitelná.
+
+Jsou tedy ku přímce dané A nalezeny dvě přímky s ní nesou-
+
+měřitelné D, E, jen dle délky D, dle dvojmoci pak a ovšem i dle
+
+délky BE; [což právě bylo dokázati].
+
+-Hu ———-"
+
+XI.
+
+Když jsou čtyři veličiny úměrou a první s druhou
+jest souměřitelná, i třetí bude souměřitelná se čtvrtou;
+a když první s druhou jest nesouměřitelná, nesoumě-
+řitelná bude i třetí se čtvrtou.
+
+Buďtež úměrou čtyři veličiny A, B, C, D, tak že A:B=C:D,
+
+a budíž A s B souměřitelnou; pravím,
+
+A B že i C je s D souměřitelná.
+MJ Neboť ježto A s B jest souměři-
+telná, má se tedy A k B jako číslo
+
+[0 D k číslu. Také se má A:B= C:D; tedy
+M a také C má se k D jako číslo k číslu;
+
+pročež © je s D souměřitelná (X. vI.).
+
+Avšak buď již A s B nesouměřitelná; pravím, že i C bude s D
+
+nesouměřitelná.
+
+6) Viz X. vi. důsl.
+
+=== PAGE 87R ===
+167
+
+Neboť ježto A s B jest nesouměřitelná, tedy se nemá Ak B
+jako číslo k číslu. A 4:8=C:D; pročež nemá se ani C k D jako
+číslo k číslu; tedy C je s D nesouměřitelná.
+
+Když jsou tedy čtyři veličiny atd.
+
+XII.
+
+Veličiny s touž veličinou souměřitelné jsou i na-
+vzájem souměřitelné.
+
+Nuže budiž A i B souměřitelnou s C; pravím, že jé též A4 s B
+souměřitelná.
+
+Neboť ježto jsou veličiny A, C sou- á B
+měřitelné, má se tedy A k C jako číslo
+k číslu. Měj se k ní jako D k E. Dále, > - C .
+ježto C jest souměřitelná s B, tedy Cmá
+se k B jako číslo k číslu. Měj se k ní
+jako F Ku G. A když je dáno několik
+poměrů, D: E a F:G, za čísla po řadě
+v daných poměrech vezměme H, K, L. tak
+aby se mělo D:E—=— H:KaF:G=K:L. „F 7
+
+Ježto tedy 4:C= D:E, avšak D:
+
+E=— R:K, tedy též A:C= H:K. Ae G
+ježto C:B=F:G, avšak F:G=K:L
+
+tedy 16ž C: B == K:L. Také však A4: c=
+H: k; stejnořadně tedy A: B=— H:L. Pročež A má se k B jako číslo
+
+H k číslu £. Tedy A je s B souměřitelná.
+
+Tedy veličiny s touž veličinou souměřitelné i navzájem soumě-
+řitelné jsou ; což právě bylo dokázati.
+
+XIII.
+
+Když jsou dvě veličiny souměřitelné a jedna z nich
+
+je s nějakou veličinou nesou-
+
+měřitelná, i zbývající bude s ní
+
+nesouměřitelná. A————————-Š
+Dvěma veličinami souměřitelnými
+
+buďtež A, B a jedna z nich A s jinou (Cm-————————
+
+nějakou C buď nesouměřitelnou; pravím,
+
+že i zbývající B je s C nesouměřitelná.  Z+ +
+Neboť jest-li B s C souměřitelná,
+
+také však A s B jest souměřitelná, tedy
+
+souměřitelná je též A s C"). Avšak jest i nesoůměřitelná; což právě
+
+nemožné. Není tedy £ s C souměřitelná; pročež nesouúměřitelná.
+
+Když jsou tedy dvě veličiny souměřitelné atd.
+
+7) Dvě veličiny A a C s veličinou B souměřitelné (X. xi1.).
+
+=== PAGE 88L ===
+168
+
+Výtěžek.
+
+Dány-li dvě přímky nestejné, najdi, oč vyniká čtverec přímky
+delší nad čtverec přímky kratší.
+
+Dvěma danými přímkami nestejnými buďtež AB, C, z nichžto
+delší budiž 48; má se tedy najíti, oč AB*>>C?.
+
+Budiž na 4B narýsován polokruh
+ADB-a do něho zapustme AD stejnou
+s C aveďme spojnici JB. Patrno zajisté,
+že X ADB jest pravý a že 4B*— AD?
+(t.j. C4 DB? |
+
+Podobně pak, i když dány dvě
+přímky, najde se takto přímka, jejížto
+čtverec je čtvercům jejich (součtu) roven.
+
+Dvěmadanými přímkami buďtež AD,
+DB a budiž úkolem najíti přímku, jejížto
+čtverec je čtvercům jejich roven. Nuže
+postavme je na sebe kolmo, tak aby svíraly pravý úhel ADZ, a veďme
+spojnici 45; patrno opět, že 4B*—= AD*4- DB; což právě bylo do-
+kázati.
+
+XIV.
+
+Když jsou čtyři přímky úměrou a rozdíl čtverců
+z první a druhé je čtverec přímky souměřitelné [dle
+délky] s první, také rozdíl čtverců ze třetí a čtvrté
+bude čtverec přímky souměřitelné [dle délky] s třetí.
+A když rozdíl čtverců z první a druhé je čtverec přímky
+nesouměřitelné [dle délky] s první, také rozdíl čtverců
+ze třetí a čtvrté bude čtverec
+přímky nesouměřitelné [dle délky]
+s třetí.
+Buďtež úměrou čtyři přímky A, B,
+C, D, tak že 4:B=0:D, a budiž 4*—=
+B+ B? a (= D*4- F"*; pravím, jest-li
+p As FE souměřitelná, že je také Cs Fsou-
+měřitelná, pak-li A s EZ nesouměřitelná, že
+jest i C s F nesouměřitelná. .
+Neboť ježto 4: B=—= C: D, tedy též
+D A2: Bl C3: D? (VÍ. xxnn.). Avšak A4%*—=
+E*4+ B? a C?— D4- F. Tedy (E24 B9):
+B*= (D* 4 F*): D*. Pročež. odečtením
+(V. xvIn) E*: 5%2— F*: D*; tedy též E: B—= F:D, a tak též obráceně
+B: K=D.:F. Také však A4:B=—C:D; pročež stejnořadně A: E=C: F.
+Jest-li tedy A s FWsouměřitelná, jest souměřitelná i C s F, pakli As E
+nesouměřitelná, nesouměřitelná jest i C s P.
+
+F
+
+A B 10
+
+Když jsou tedy atd.
+
+=== PAGE 88R ===
+169
+
+XV.
+
+Když se sečtou dvě veličiny souměřitelné, též
+celek bude s kteroukoli z nich souměřitelný; a když
+jest celek s jednou z nich souměřitelný, také počáteční
+veličiny budou souměřitelné.
+
+Nuže buďte sečteny dvě veličiny souměřitelné AB, BC; pravím,
+že i celek AC bude s AB i s BC soumě-
+řitelný.
+
+Nebot ježto 4B, BC jsou souměřitelné,  ; m "el
+bude jim nějaká veličina měrou. Budiž měrou
+a budiž to D. Ježto tedy D jest měrou veličin
+AB, BC, bude měrou i celku AC. Je však > DD
+měrou i veličin AB, BC; tedy D jest měrou
+veličin AB, BC, AC. Pročež AC jest souměřitelná s AB i s BC.
+
+Avšak již buď AC souměřitelnou s 48; pravím již, že též AB,
+BC jsou souměřitelné.
+
+Neboť ježto AC. AB jsou souměřitelné, bude jim nějaká veličina
+měrou. Budiž měrou a budiž to D. Ježto tedy DJ jest měrou veličin
+AC, AMR, tedy též zbytku BC bude měrou. Jest pak měrou i veličiny
+AB; tedy D jest měrou veličin AB, BC; pročež AB, BC jsou soumě-
+řitelné.
+
+Když se tedy sečtou dvě veličiny atd.
+
+XVL
+
+Když se sečtou dvě veličiny nesouměřitelné, též
+celek bude skteroukoli znich nesouměřitelný;akdyž
+jest celek s jednou z nich nesouměřitelný,
+
+také počáteční veličiny budou nesoumě- Ta
+řitelné. D
+Nuže buďte sečteny dvě veličiny nesouměřitelné
+
+AB, BC; pravím, že též celek AC jest s AB i s BC
+nesouměřitelný.
+
+Neboť nejsou-li CA, AB nesouměřitelné, bude jim
+nějaká veličina měrou. Budiž měrou, možno-li, a budiž B
+to D. Ježto tedy D jest měrou veličin CA, AB, bude
+měrou i zbytku BC. Je však měrou i veličiny AB; D
+jest tedy měrou veličin AB, BC. Pročež AB, BC jsou
+souměřitelné. Je však podmínkou, že jsou též nesou- 10
+měřitelné ; což právě jest nemožné. Tedy veličinám C4,
+AB nebude žádná veličina měrou; pročež CA, AB jsou nesouměřitelné.
+Podobně zajisté dokážeme, že též AC, CB jsou nesouměřitelné. Jest
+tedy AC s AB i s BC nesouměřitelná
+
+Avšak buď již 4C s jednou z veličin 45, BC nesouměřitelnou.
+Budiž tedy nejprve s AB; pravím, že též AB, BC jsou nesouměřitelné.
+Neboť jsou-li souměřitelné, bude jim nějaká veličina měrou. Buď jim
+měrou a budiž to 2. Ježto tedy D jest měrou veličin AB, BC, bude
+též celku AC měrou. Jest však měrou i veličiny 4B; D jest tedy
+
+=== PAGE 89L ===
+170
+
+měrou veličin CA, AB. Pročež CA, AB jsou souměřitelné; bylo však
+podmínkou, že jsou též nesouměřitelné; co právě jest nemožné. Tedy
+veličinám AB, BC nebude měrou veličina žádná; pročež 4B, BC jsou
+nesouměřitělné. |
+
+Když se tedy sečtou dvě veličiny atd.
+
+Výtěžek.
+
+Když se k nějaké přímce přistaví rovnoběžník, tak že se mu ne-
+nedostává doplňku čtvercového, přista-
+pD vený útvar jest roven obdélníku z úseček
+
+přímky přistavením vzniklých.
+
+Nuže budiž ku přímce AB přistaven
+rovnoběžník AD, tak aby še mu nedo-
+stávalo doplňku čtvercového DB; pravím,
+že AD—= AC:xCB.
+
+I jest to samo sebou zřejmé; neboť
+ežto DB je čtverec, DC = CB a AD= AC X CD, t. j. AC 'X CB.
+
+Když se tedy k nějaké přímce atd.
+
+A [47 B
+
+XVII.
+
+Když jsou dvě přímky nestejné a k delší se přistaví
+útvar rovný čtvrtině čtverce přímky kratší, tak aby se
+mu nedostávalo doplňku čtvercového, a přímku dělí
+v části souměřitelné dle délky, rozdíl čtverců z delší
+a z kratší přímky bude čtverec přímky [dle délky] sou-
+měřitelné s přímkou delší. A když rozdíl čtverců
+z delší a z kratší přímky je čtverec přímky [dle délky]
+souměřitelné s přímkou delší a když se ku přímce
+delší přistaví útvar rovný čtvrtině čtverce přímky
+kratší, tak aby se mu nedostávalo doplňku čtverco-
+vého, dělí ji v části souměřitelné dle délky.
+
+Nestejnými dvěma přímkami buďtež A, BC, z nichžto delší BC,
+a přistaven buď k BC útvar rovný čtvrtině čtverce kratší přímky A,
+
+AV:
+tj (6) , tak aby se mu nedostávalo
+
+2
+———A < doplňku čtvercového, a budiž to BD.x
+DC8), BD pak budiž s DC dle délky sou-
+pom měřitelnou; pravím, že BC*>> A? o čtve- -
+t i rec přímky souměřitelné s BO.
+BF BD Nuže.
+
+Nuže budiž BCyv bodě Z rozpůlena
+a buď DFE= EF; tedy zbýtek DC= BF.
+A ježto přímka BC rozdělena jest v £ na části stejné, v D pak na
+nestejné, tedy pravoúhelník BDX DC++ ED*= EC* (II. v.), a čtyřná-
+sobně 4 BDX DC+ 4 D49 4 EC. Avšak 4 BDxXxDC= A* a 4 DE*=
+DF? neboť DF=2DE; a 4 EC*= BC, neboť BC=—=20CE. Pročež
+
+Š) Třebas dle II. Xiv, postupem opačným.
+
+=== PAGE 89R ===
+171:
+
+A4 DF*= BC?; a tak BC*> A? o DF?; tedy čtverec z BC jest větší
+nežli čtverec z A o čtverec z DP. Dokázati jest, že BC je též sou-
+měřitelná s DF. Ježto totiž BD jest dle délky souměřitelná s DC, také
+tedy BC jest souměřitelná s CD dle délky (X. xv.). Avšak CZ jest
+dle délky souměřitelná s CD a BF, neboť CD== BF. Tedy též BC jest
+dle délky souměřitelná s BC a CD; a tak i zbývající FD jest dle délky
+souměřitelná s BC. Pročež BC*> A* o čtverec přímky souměřitelné.
+
+Avšak buď již BC*>> 4? o čtverec přímky souměřitelné a k BC
+přistaven buď útvar rovný čtvrtině A?, tak aby se mu nedostávalo do-
+plňku čtvercového, a budiž to BD>< DC. Dokázati jest, že jest BD
+dle délky s DC souměřitelná.
+
+Touž úpravu vykonajíce zajisté podobně dokážeme, že BC* > A*
+o FD?. Jest pak BC?2%> A? o čtverec přímky souměřitelné. Tedy BC
+je s FD dle délky souměřitelná; a tak BC je dle délky souměřitelná
+i s úsečkami zbývajícími BF DC. Avšak BF++ DC jsou [dle délky]
+souměřitelné s DC. Pročež i BC je s CD dle délky souměřitelná; tedy
+též odčetně BD jest dle délky s DC souměřitelná.
+
+Když jsou tedy dvě přímky nestejné atd.
+
+XVIII.
+
+Když jsou dvě přímky nestejné a k delší se při-
+staví útvar rovný čtvrtině čtverce přímky kratší, tak
+aby se mu nedostávalo doplňku čtvercového, apřímku
+dělí v části nesouměřitelné [dle délky), rozdíl čtverců
+z delší a z kratší přímky bude čtverec přímky nesou-
+měřitelné s přímkou delší. A když rozdíl čtverců z delší
+az kratší přímky je čtverec přímky nesouměřitelné
+s přímkou delší a když se ku přímce delší přistaví
+útvar rovný čtvrtině čtverce přímky kratší, tak aby se“
+mu nedostávalo doplňku čtvercového, dělí
+ji v části nesouměřitelné [dle délky).
+
+Nestejnými dvěma přímkami buďtež A4, BC, z nichžto jd
+větší BC; a k SC přistaven budiž útvar rovný čtvrtině FP
+čtverce přímky kratší A, tak aby se mu nedostávalo do- A
+plňku čtvercového, a budiž to BDX DC, a buď BD
+s DC dle délky nesouměřitelnou; pravím, že BC? > 4* E
+o čtverec přímky nesouměřitelné.
+
+Neboť touž úpravu jako dříve vykonajíce podobně
+dokážeme, že BC* > A? o FD?, Má se dokázati, že BC p
+
+je s DF dle délky nesouměřitelná. Ježto BD jest zajisté
+s DC dle délky nesouměřitelná, tedy též BC je s CD
+dle délky nesouměřitelná (X xv1). Avšak DC jest sou-
+měřitelná s BF i DC; pročež i BC jest nesouměřitelná s BF i DC..
+A tak i se zbývající FD jest /;C dle délky nesouměřitelná. A B(C?*> A?
+o FD?; pročež BC*> A? o čtverec přímky nesouměřitelné.
+
+Buď již naopak BC* > A? o čtverec přímky nesouměřitelné a k BC
+přistaven budiž útvar rovný čtvrtině čtverce přímky A, tak aby se mu.
+
+=== PAGE 90L ===
+172
+
+nedostávalo doplňku čtvercového, a budiž to BDX DC; má se doká-
+kázati, že jest BD s DC dle délky nesouměřitelná. !
+
+'Touž zajisté úpravu vykonajíce podobně dokážeme, že BCr> As
+o P) Avšak BC* > A? o čtverec přímky nesouměřitelné.. Tedy BC
+je s Z) dle délky nesouměřitelná; a tak BC i se zbývajícím součtem
+Bl 4 DC jest nesouměřitelná (X. xv1.). Avšak BF +4- DŮ je s DC dle
+délky nesouměřitelné; tedy též BC je s DC dle délky nesouměřitelná;
+a tak i odčetně BD jest dle délky nesouměřitelná s DC.
+
+Když jsou tedy dvě přímky atd.
+
+Výtěžek.
+
+Ježto dokázáno jest, že přímky souměřitelné dle délky jsou vesměš
+i dle dvojmoci souměřitelné, které však dle dvojmoci, nejsou vesměs
+
+i dle délky, nýbrž mohou ovšem dle délky býti i souměřitelné i ne-
+
+souměřitelné; patrno, když s danou změrnou jest nějaká dle délky
+souměřitelná, že se nazývá změrnou a s ní souměřitelnou nejeň dle
+délky, nýbrž i dle dvojmoci, ježto souměřitelné dle délky jsou vesměs
+i dle dvojmoci souměřitelné.
+
+Pakli s danou změrnou jest nějaká souměřitelná dle dvojmoci
+jest-li také dle délky, zove se i takto změrnou a s ní souměřitelnou
+dle délky i dvojmoci; pakli naopak nějaká přímka, s danou změrnou
+souměřitelná jsouc' dle dvojmoci, je s ní dle délky nesouměřitelná,
+zove se i takto změrnou, jen dle dvojmoci souměřitelnou.
+
+XIX.
+
+Pravoúhelník objímaný přímkami změrnými a dle
+některého z řečených způsobů
+(v. výtěžek) dle délky souměřitel-
+
+p nými je změrný.
+Nuže objímejte pravoúhelník: AČ
+c přímky .změrné a dle délky souměřitelné
+
+AB, BC; pravím, že jest 4C změrné.
+
+Nuže buď narýsován z AB čtverec
+AD; tedy jest AD změrné. A ježto AB
+jest dlé délky s BC souměřitelná a 4B=
+BD, tedy BD je s BC souměřitelná dle
+délky. Také BD:BC—= DA: AC. Pročež
+A B DA je s AC souměřitelné. Avšak DA je
+
+změrné; změrné je tedy též AC.
+Tedy pravoúhelník objímaný přímkami atd
+
+XX.
+
+Když se přistaví změrný útvar ku přímce změrné,
+šířkou činí přímku změrnou a stou, k níž přistaven
+jest, dle délky souměřitelnou.
+
+=== PAGE 90R ===
+1784
+
+Nuže přistavme ku přímce AB, opět dle ně: p
+kterého z řečených způsobů (X. XvI. výt.) změrné,
+útvar změrný AC, šířkou činící přímku BC; pravím,
+že BC je změrná a s BA dle délky souměřitelná.
+
+Nuže narýsujme na AB čtverec AD; tedy
+AD je změrné. Změrné však je též AC; pročež
+D4 je s' 4C souměřitelné. A DA:AC= DB.: BC;
+tedy též DB je s BC souměřitelná. Avšak DB= BA;
+pročež AB je souměřitelná s BC. AB však je změrná;
+tedy i BC je změrná a s AG dle délky souměři-
+telná.
+
+c“
+
+Když se tedy přistaví změrný útvar ku přímce změrné atd.
+
+XXI.
+
+Pravoúhelník objímaný přímkami změrnými a jen
+ve dvojmoci souměřitelnými jest nezměrný,
+a přímka, jejížto čtverec jest mu roven, jest
+nezměrná, i nazývej se siřeďní (střednicí).
+
+Nuže objímejte pravoúhelník AC přímky změrné
+a jen ve dvojmoci souměřitelné AB, BC; pravím, že
+AČ jest nezměrné a přímka ve dvojmoci jemu rovná
+jest nezměrná, i nazývej se střední.
+
+Nuže narýsujme na AB čtverec AD; čtverec AD
+je tedy změrný. A ježto 4B, BC dle délky jsou nesou-
+měřitelné (vzali jsme je totiž za souměřitelné jen dle A ked
+dvojmoci) a AB = BD, také DB je s BC dle délky ne-
+souměřitelná. A DB: BC= AD: AC (VI. 1.). Tedy DA je
+s. 4C nesouměřitelné (X. x1.). Avšak D4 je změrné, D
+pročež AC jest nezměrné. A tak také přímka ve dvoj- |
+moci s AC stejná jest nezměrná; i nazývej se střední %); což právě-
+bylo dokázati. :
+
+Výtěžek.
+
+Když jsou dvě přímky, první má se ke druhé jako čtverec z první-
+k pravouhelníku z obou přímek.
+
+c
+% Budiž AB>x BC=S*, AB:S= S:BC; proto
+zajisté Eukl. přímku S nazývá nezměrnou »střední«. — J :
+Sestrojiti možno takto: měj se CB: BE(== BF) jako 4
+čísla nečtvercová; CZ: AB=— AB: BF, z toho CB: BF= F
+
+CB*: AB?, tedy. CB, AB jsou jen ve dvojmoci soumě-
+řitelné. AB wx BC—= BDx BC—= BG*; přímka tedy,
+jejížto čtverec je stejný s AC, jest BG a nazývá se i. :
+nezměrnou střední. c B FD
+
+=== PAGE 91L ===
+174
+
+Dvěma přímkami buďtež FE, EG;
+pravím, že FE:FG= FE*:. FE x EG.
+Nuže narýsován buď z FPF čtverec
+Dř a budiž doplněno GD. Ježto tedy
+FE:EG= FD:DG a FD= FE, DG =
+D DEX EG= FE X EG, tedy FE:EG =
+FE*: FE'X EG. Podobně též GEX EF
+
+fF*= GD:FD= GE:EF; což právě bylo dokázati.*0)
+
+>)
+
+s B
+
+XXII.
+
+Čtverec přímky střední přistavený"') ke změrné
+činí šířkou přímku změrnou astou, kníž přistaven,
+dle délky nesouměřitelnou.
+
+Přímkou střední budiž A, změrnou pak CB, a k BC přistavme
+pravoúhelník s A* stejný o šířce CD; pravím, že CD je změrná a s CB
+dle délky nesouměřitelná.
+
+Neboť ježto A je střední, čtverec její rovná se pravoúhelníku,
+
+:'objímanému přímkami změrnými, jen ve dvojmoci souměřitelnými
+
+(X. xx1.). Čtverec ten budiž stejný s GF;
+B A avšak je stejný též s BD; tedy BD =
+| GF. Jsou však i stejnoúhlé ; ve stejných
+
+G pak astejnoúhlých rovnoběžnících strany
+při stejnolehlých úhlech jsou k sobě
+| v poměru obráceném (VI. x1v.): pročež
+| BC:EG=EF:CD. Tedy též BC: BG? —
+
+EF*:CD*?. Avšak CB" je s EG? soumě-
+á řitelné, neboť obé je změrné; tedy též
+EF* je s CD* souměřitelné. Avšak EF?
+je změrné, pročež i CD* je změrné; tedy
+c DE PF CD je změrná. A ježto EF je s EG dle
+délky nesouměřitelná, neboť jsou jen ve
+dvojmoci souměřitelné, a EF: EG — EF*: FE X EG, tedy EF* je sSVYrEXx
+EG nesouměřitelné.. Avšak s £/* jest souměřitelné CD*, neboť jsou
+to veličiny ve dvojmoci změrné, a s FEx EG je DCX CB souměři-
+telné, neboť jsou stejná s A% tedy též CD* je s DCxCB nesoumě-
+řitelné. Avšak CD*:DCxCB= DC:CB; pročež DC je s CB dle délky
+nesouměřitelná. Tedy CD je změrná a s CB dle délky nesouměřitelná;
+což právě bylo dokázati.
+
+XXII.
+
+Přímka se střední souměřitelná je střední.
+
+Přímkou střední budiž A a souměřitelnou s A budiž B; pravím, .
+že též B je střední. :
+
+1) Algebr. kratčeji: a:b==a:b; násobením poměru druhého veličinou a bude:
+a:b=a?*:ab.
+
+1) Ovšem ve tvaru stejného obdélníku.
+
+=== PAGE 91R ===
+175
+
+Nuže mějme změrnou CD a k CD přistavme pravoúhelník CE
+stejný s A% jenžto šířkou činí přímku EZ; pročež £ZD je změrná a
+s CD dle délky nesouměřitelná (X. xx1.).
+
+A přistavme k CD pravoúhelník CF s B? A B
+stejný, jenžto šířkou činí DF. c n Jj
+
+Ježto tedy A je s B souměřitelná, též
+A? je s B* souměřitelné. Avšak 4?= EC c
+a B*—= CF; tedy EC je s CF souměřitelné.
+A EC:CF= ED:DF; jest ED s DF dle
+délky souměřitelná. ED však je změrná a
+s' DC dle délky nesouměřitelná; pročež
+i DF je změrná a s DC dle délky nesou-
+měřitelná (X. xu1); tedy CD, DF jsou
+změrné jen ve dvojmoci souměřitelné. t.j DF
+Přímka pak, jejížto čtverec jest roven pravo-
+úhelníku objímanému přímkami změrnými a jen ve dvojmoci soumě-
+řitelnými, je střední (X. xxr.). A přímka rovná ve dvojmoci útvaru
+CD'X DF jest B; tedy B je střední.
+
+Důsledek.
+
+Z toho zajisté patrno, že útvar útvaru střednímu rovný je střední.
+Výtěžek.
+
+A rovněž tak, jako bylo při změrných přímkách řečeno, má plat-
+nost i při středních, že přímka se střední dle délky souměřitelná slove
+střední a s ní souměřitelnou nejen dle délky, nýbrž i dle dvojmoci,
+jelikož vůbec přímky souměřitelné dle délky jsou vesměs i dle dvoj-
+moci souměřitelné. Když pak je s přimkou střední nějaká souměři-
+telná dle dvojmoci, jest-li též dle délky, též takto se zovou středními
+a dle délky i dvojmoci souměřitelnými, pakli jen dle dvojmoci (t. jsou
+souměřitelné), zovou se středními a jen ve dvojmoci souměřitelnými.
+
+XXIV.
+
+Pravoúhelník objímaný přímkami p
+středními, dle délky některým z řeče-
+ných způsobů souměřitelnými, je střední.
+
+Nuže objímejte pravoúhelník AC přímky střední
+AB, AC, souměřitelné dle délky; pravím, že AC je
+střední.
+
+Nuže narýsujme z AZ čtverec AD; tedy AD |
+je střední. A ježto AB je s BC dle délky souměři-
+telná a s BD stejná, tedy též DB je s BC dle délky
+souměřitelná; a tak i DA je s AC souměřitelné
+(X. x1.). Avšak DA je střední, pročež také AC je l
+střední, což právě bylo dokázati. c
+
+=== PAGE 92L ===
+XXV.
+
+Pravoúhelník objímaný přímkami středními a jen
+ve dvojmoci souměřitelnými, je buď změrný nebo střední,
+Nuže objímejte pravoúhelník AC přímky střední AB, BC, jen ve
+dvojmoci souměřitelné; pravím, že AC je buď změrné nebo střední.
+Nuže narýsujme z AB, BC čtverce 4D, BE; tedy AD i BĚ jsou
+střední. 4 dána buď změrná Fe a k FG přistavme pravoúhlý rovno-
+běžník GH s AD stejný, jenžto šířkou
+A PF G činí FH, a k HM přistavme pravoúhlý
+rovnoběžník MKs AC stejný, jenžto šířkou
+činí AK, a ještě podobně ke AN při-
+stavme NZ, stejný s BBE, jenžto šířkou
+D z CH M činí KL;tedy FH, HK, KL jsou v přímce.
+Ježto tedy JD a BE jsou střední a AD =
+o E « N GH a BR = NL, tedy též GH a NL jsou
+střední. I jsou to útvary přistavené ke
+L změrné FG, pročež FH i KL jsou změrné
+as FG dle délky nesouměřitelné (X. xx1r.).
+A ježto 42) s BE jest souměřitelné, tedy též (*H jest souměřitelné s NL.
+A GHR:NL=FH:KL; pročež FH je s KL dle délky souměřitelná
+(X. x1.). Tedy FH, KL jsou změrné a dle délky souměřitelné; pročež
+FH'X KL je změrné (X. x1x.). A ježto DB== BA a OB— BC, tedy
+DB:BC—= AB:BO. Avšak DB: BC= DA:AC a AB:BO= AC:CO;
+pročež DA:AC= AC:CO. Avšak AD—=GH, AC—= MK, CO= NL;
+tedy GH:MK=— MK:NL; pročež také FH:HK= HK: KL. Proto FH X
+KL= HK*. Avšak FH>< KL je změrné, tedy změrné jest i HK?;
+pročež HK je změrná. A jest-li souměřitelná dle délky s FG, jest HN
+změrné; pakli s FG jest dle délky nesouměřitelná; KH a HM jsou
+toliko ve dvojmoci souměřitelné; tu AN je střední. Tedy ZN je buďto
+změrné nebo střední. ZN však rovno AC; pročež AC je buďto změrné
+nebo střední.
+
+Tedy pravoúhelník objímaný přímkami středními atd.
+
+XXVI.
+
+A Rozdíl útvarů středních není změrný.
+
+Nuže, možno-li, budiž střední AB větší než
+střední 4C o změrné DB, a dána buď změrná Eř,
+a k EF přistavme pravoúhlý rovnoběžník FH s AB
+; B stejný o šířce EH a odečtěme FG stejné s AC,
+F B tedy zbývající BD— KH. DB pak je změrné ; změrné
+je tedy též KH. Ježto tedy útvary 4B, AC jsou
+střední a AB = FH, AC= FG, tedy též útvary £H,
+FG jsou střední. [I jsou přistaveny ke změrné EF,
+K G pročež HF, EG jsou změrné a s EF dle délky ne-
+souměřitelné (X. xxm.). A ježto DB je změrné'a
+nm stejné s KH, tedy změrné jest i KH. I jest přista-
+
+=== PAGE 92R ===
+177
+
+veno ke změrné EF; pročež GH je změrná a s E/' dle délky soumě-
+řitelná (X. xx.). Avšak i EG je změrná a s EF dle délky nesouměři-
+telná; pročež EG je s GH dle délky nesouměřitelná (X. x111.) A Ed:
+GH= EKG*:EGX GH; tedy EG* je s EG>< GH nesouměřitelné. Avšak
+s EG* jsou čtverce EG*—4 GH* souměřitelné (neboť obé je změrné);
+s EG>x GH však souměřitelné jest 2 KG X GH (neboť jest to dvojná-
+sobek); tedy GE*4 GH?* je s 2. EG'X GH nesouměřitelné. Proto též
+součet KG*4+ GH* 4+2 EG'X GH, což jest EHM, je s BG* A- GH" ne-
+souměřitelný (X xvr). Avšak EG*4 GH?* je změrné; pročež E£I1? jest
+nezměrné (X. vým. 4.). Tedy EH jest nezměrná. Avšak také změrná;
+což právě jest nemožné.
+
+Tedy rozdíl útvarů středních není změrný; což právě bylo do-
+kázati.
+
+XXVII.
+
+Najdi přímky střední jen ve dvojmoci souměři-
+telné, aby objímaly útvar změrný.
+
+Mějme za dvě přímky změrné, jen ve dvojmoci souměřitelné, A,
+B a za střední úměrnou přímek A, B vezměme C a učiňme A:B=
+C: D.
+
+A ježto A, B jsou změrné a jen ve dvoj-
+moci souměřitelné, tedy A> B, tj. C*, je
+střední (X. xx1.). Pročež C je střední (2.).
+A ježto 4:B= C: D, avšak A, B jsou jen ve
+dvojmoci souměřitelné, tedy též C, D jsou jen
+ve dvojmoci souměřitelné. I jest C střední;
+pročež i P je střední (X. xxmm.). Tedy Ca
+D jsou střední, jen ve dvojmoci souměřitelné.
+Pravím, že objímají útvar změrný. Neboť ježto
+A:B=C:D, střídavě tedy 4:0=— B: DP. Avšak
+A:C= C: B, pročež C:B= B:D. Tedy Cx
+D= B*; B“ však je změrné, pročež i CX D A B
+je změrné.
+
+Jsou tedy nalezeny přímky střední, jen ve dvojmoci souměřitelné,
+takže objímají útvar změrný; což právě bylo dokázati.
+
+10 D
+
+XXVIII.
+
+Najdi přímky střední, jen ve
+dvojmoci souměřitelné, aby ob-
+jímaly útvar střední (srv. X. xxv.)
+
+Přímkami změrnými, jen ve dvoj- $$ D,
+moci souměřitelnými, buďtež A, B, Ca B———e
+za střední úměrnou přímek A, B vezměme
+D a učiňme B:C=D.:E. F
+
+Ježto A, B jsou změrné, jen ve dvoj-
+moci souměřitelné, jest tedy A> A, tj.
+
+Ape
+
+=== PAGE 93L ===
+178
+
+P), střední (X. xx1.); tedy D je střední. A ježto B, C jsou jen ve
+uvojmoci souměřitelné a B:C= D.E, tedy také D, EF jsou jen ve dvoj-
+moci souměřitelné. Avšak Z je střední, pročež i E je střední (X. xxr11.);
+tedy D, £ jsou střední, jen ve dvojmoci souměřitelné. Pravím již, že
+též objímají útvar střední. Neboť ježto B:C— D: E, střídavě tedy B:
+D=(C:g; avšak B:D=D:A, pročež i D:A=C:E. Tedy AX C=
+D'X E; A'XC však je střední, pročež i D'x Z je střední.
+
+Jsou tedy nalezeny přímky střední, jen ve dvojmoci souměřitelné,
+takže objímají útvar střední, což právě bylo dokázati.
+
+Výtěžek 1.
+
+TA Najdi dvě čísla čtvercová, by též součet jejich byl čtvercový.
+Mějme dvě čísla 4B, BC, a buďtež (pokaždé obě) buďto
+sudá buďto lichá. A ježto zbytek jest sudý, ať se odečte sudé
+od sudého, ať liché od lichého; zbytek tedy AC jest sudý.
+7D Rozpolme 4C v D. Buďte pak též AB, BC buďto podobné ro-
+viny buďto čtverce, jež i samy jsou podobné roviny. Tedy
+AB'X BC+ CD*— BD? (II. v1.). I jest AB >< BC čtverec, ježto
+bylo dokázáno (IX. 1.), když dvě podobné roviny??) vespolek
+c se znásobí, že vzniklé číslo je čtverec. Jsou tedy nalezena dvě
+čísla óétvercová 4B'X BC a CD?, jejichžto součet je čtverec BD?.
+I jest patrno, že opět nalezeny jsou dva čtverce BD? a
+B CD" takže rozdíl jejich AB >< BC je čtverec, jsou li 4B, BC
+podobné roviny. Pakli to nejsou podobné roviny, nalezeny
+jsou dva čtverce BD?, DC", jejichžto rozdíl AB'X BC není čtverec; což
+právě bylo dokázati.
+
+Výtěžek IL.
+
+A Najdi dvě čísla čtvercová, by součet jejich nebyl čtvercový.
+G Nuže budiž 48x BC, jak jsme pravili (výt. I.), čtvercem
+a CA sudým a rozpolme CA v D; patrno zajisté, že AB>x
+„ BC+4+ CD*= BD? (výt. I.). Odečtěme jednotku DE; tedy (AB x
+D BC- CE) < BD*?. Pravím již, že součet čtverců AB'xX BC+
+| CZ? není čtverec.
+Neboť bude-li to čtverec, buď jest roven čtverci BE? buď
+Hc jest menší než B/?, nikoli však také větší, aby se jednotka
+nestala zlomkem.*%)
+Budiž dříve, možno-li;, AB'X BC+- CEF*—= SE? a budiž
+B GA=2DE. A ježto celek 4C—2CD, z čehož 4G—=2 DE,
+tedy též zbytek GC=2 EC; pročež GC jest v F rozpůleno.
+Tedy GB>x BC + CE*= BH? (II. vr.). Avšak dle podmínky též 4AB X
+BC+ CE*= BE" Tedy GBX BC+CE"*=— AB'X BC+ CEF*; a ode-
+
+12) T. čísla plošného obsahu dvou podobných rovin.
+19) Neboť součet jest menší než BD?, a byl-li by větší než BE'*, byl by rozdíl
+909 » yl-li by y
+menší než jednotka, tedy zlomek,
+
+=== PAGE 93R ===
+179
+
+čteme-li společné CE, nabýváme výsledku, že 4B=— GB; což právě
+nemožné. Pročež A4B'X BC- CE" nerovná se čtverci BH? Pravím již,
+že není ani menší než BE*. Nuže, možno-li, budiž to rovno čtverci
+BF* a HA=—=2 DF, i dospějeme opět toho, že HC=2CF; ataki CH
+jest rozpůleno v F, a proto HR>w BC- FC*— Bř?. Je však dle pod-
+mínky též ABxBC+- CE*— BF. Tedy bude též HB'x BC+ FCO*=
+AB'X BC + CE*; což právé nemožné. Tedy ABX BC+ CE* není
+rovno čtverci menšímu než SE% Bylo pak dokázáno, že ani čtverci
+BE*. Pročež AB'X BC- CE? není čtverec ;'*) což právě bylo dokázati.
+
+XXIX.
+
+Najdi dvě přímky změrné, jen ve dvojmoci soumě:-
+řitelné, tak aby rozdíl čtverců z delší a z kratší byl
+čtverec přímky s delší souměřitelné dle délky.
+
+Nuže mějme nějakou změrnou AB a dvě čísla čtvercová CD, DE,
+tak aby rozdíl jejich CE nebyl čtverec a narýsován buď na AB polo-
+kruh AFB a učiňme DC:CE= BA?
+AF* (X. vi. důsl.) a veďme spojnici FB.
+
+Ježto BA?*: AF*— DC:CZ, tedy
+BA* má se k AF* jako číslo JC k číslu
+CE; pročež BA* je s AF* souměřitelné.
+Avšak APB" je změrné, změrné tedy je
+též AF? pročež je změrná též AF. A ježto
+DC nemá se k CE jako čtvercové číslo
+k číslu čtvercovému, nemá se tedy ani
+BA? k AF* jako čtvercové číslo k číslu
+čtvercovému ; pročež AB je s AF dle t D
+délky nesouměřitelná (X. 1x.); tedy AB,
+AF jsou změrné, jen ve dvojmoci sou-
+měřitelné. A ježto DC:CE — BA*: AF*, tedy zvratně CD: DE = AP?*:
+AF* (V. vým. 16.). CD však má se k DE jako čtvercové číslo k číslu
+čtvercovému, pročež také 4B?% má se k BF? jako čtvercové číslo k číslu
+čtvercovému; tedy AB je s B/ dle délky souměřitelná (X. 1x.). I jest
+AB*= AF*4+ FB? Pročež AB*> AF* o čtverec z SF s AB soumě-
+řitelné.
+
+Nalezeny jsou tedy dvě přímky změrné, jen ve dvojmoci soumě-
+řitelné BA, AF, takže rozdíl čtverců z delší a z kratší je čtverec přímky
+s delší souměřitelné dle délky; což právě bylo dokázati.
+
+XXX.
+
+Najdi dvě přímky změrné, jen ve dvojmoci soumě-
+řitelné, tak aby rozdíl čtverců z delší az kratší byl
+čtverec přímky s delší nesouměřitelné dle délky.
+
+Mějme změrnou AB a dvě čísla čtvercová CE, ED, tak aby součet
+
+14) Další asi tři řádky nepocházející od Eukl,
+12*
+
+=== PAGE 94L ===
+Tk80
+
+jejich CD nebyl čtverec a narýsujme na AB polokruh AFB a učiňme
+DC:CE= BA*: AF* (X. vr. důsl.) a veďme spojnici FB.
+
+Podobně zajisté jako svrchu dokážeme, že BA, AF jsou změrné,
+
+jen ve dvojmoci souměřitelné. A ježto
+
+r DC:CE=—= BA*: AF? tedy zvratně CD:
+
+DE== AB*: BF? (V. vým. 16). Avšak CD
+
+nemá se k DF jako čtvercové číslo k číslu
+
+čtvercovému; ani tedy AB* nemá se
+
+k BF? jako čtvercové číslo k číslu čtver-
+
+A B covému. Pročež AB je s BF dle délky
+nesouměřitelná. I jest 4B*>> AF? o čtve-
+č + 7 rec přímky FB s AB nesouměřitelné.
+
+Jsou tedy AB, AF změrné, jen ve
+dvojmoci souměřitelné a AB*> AP
+o čtverec přímky B s AB dle délky nesouměřitelné; což právě bylo
+dokázati.
+
+XXXI.
+
+Najdi dvě přímky střední, jen ve dvojmoci soumě-
+řitelné, aby objímaly útvar změrný a rozdíl čtverců
+z delší a z kratší aby byl čtverec přímky s delší sou-
+měřitelné dle délky.
+
+Mějme dvě přímky změrné, jen ve dvojmoci souměřitelné, A, B,
+tak aby rozdíl čtverců přímky delší A a kratší B byl čtverec přímky
+
+s delší souměřitelné dle délky (X. xx1x.). I budiž
+
+T (*= A'X B. Avšak 4'X B je střední (X. xx1.);
+tedy též C* je střední. A budiž CX D= P';
+B* však je změrné, pročež i CX D je změrné.
+A ježto 4A:B= A 'X B: B" avšak 4X B= C?
+a B'=CXD, tedy 4:B=(C*:CXD. Avšak
+(*:C>xD=C:D; pročež také A:B=C.:D.
+Jest pak A s B jen ve dvojmoci souměřitelná;
+pročež i C je s D souměřitelná jen ve dvoj-
+moci. I jest C střední; střední je tedy též D
+(X. xxinm). A ježto A4:B=C:D a A*> p"
+L o čtverec přímky s A souměřitelné, také C? >
+A BO D D* o čtverec přímky s C souměřitelné (X. x1v.)
+Jsou tedy nalezeny dvě přímky střední,
+
+jen ve „dvojmoci souměřitelné, C, D, jež objímají útvar změrný, a rozdíl
+čtverců z přímek Ca D je čtverec přímky s C souměřitelné dle délky.
+
+Podobně ovšem dokážeme také, že rozdíl je čtverec přímky ne-
+souměřitelné, když A*?> B? o čtverec přímky s A nesouměřitelné (viz
+X. XXx.).
+
+XXXI.
+
+Najdi dvě přímky střední, jen ve dvojmoci sou-
+měřitelné, aby objímaly útvar střední a rozdíl čtverců
+
+=== PAGE 94R ===
+181
+
+z přímky delší a kratší aby byl čtverec přímky s delší
+souměřitelné.
+
+Mějme tři přímky změrné, jen ve dvojmoci souměřitelné, A, B,
+C, tak aby byla 4%% C? o čtverec přímky s A souměřitelné (X. xx1x.),
+abudiž 4X B=— D?. Pročež D? je střední;
+
+i Dje tedy střední. Budiž pak BXC=
+
+DX E. A ježto AXB:BxC=4A:C, Am
+avšak AxB=D'* a BxXxC=DXE,
+
+tedy A: C—= D*:DXZE. Avšak D*:Dx
+
+E= D:E;, pročežtaké 4:C= D:E. Jest g— -o
+pak 4s C ve dvojmoci souměřitelná; tedy p
+též Ds £ jen ve dvojmoci souměřitelná. Br
+Avšak D je střední, střední je tedy též ,
+
+E (X. xxi1). A ježto 4:C= D: E, A? Cr
+
+pak > C* o čtverec přímky s A sou-
+
+měřitelné, tedy bude též DJ*> E? o čtverec přímky s D souměřitelné.
+Pravím již, že také je D'XE střední. Neboť ježto B>x(C=DXEZE,
+B>< C však je střední (X. xx1.) [neboť B, C jsou změrné, jen ve dvoj-
+moci souměřitelné]; pročež i Dx E je střední.
+
+Jsou tedy nalezeny dvě přímky střední, jen ve dvojmoci soumě-
+řitelné, D, E, objímající útvar střední, takže rozdíl čtverců z přímky
+delší a kratší je čtverec přímky s delší souměřitelné.
+
+Podobně ovšem opět dokážeme také, že rozdíl je čtverec přímky
+nesouměřitelné, když 4A%>> C? o čtverec přímky s A nesouměřitelné
+(viz X. xxx.).
+
+Výtěžek 9)
+
+Budiž ABC trojúhelníkem pravoúhlým, jenž má pravý úhel A,
+a veďme kolmici AD; pravím, že CB'x
+BD= BA? BOX CD=CA* a BDx
+DC—= AD* a též BCX AD = BA X AČ. k.
+A nejprve, že CB>wx BD = BA?. H
+Neboť ježto v trojúhelníku pravo-
+úhlém jest od pravého úhlu na základnu
+vedena kolmice AD, A ABD v A ADC
+NA ABC. A ježto A 4BC v ABD, GSN
+tedy CB: BA—=— BA: BD; pročež CB X GSE
+
+BD = AB% K
+Z téže příčiny ovšem i BCx ov
+CD = AC*. F
+
+A ježto v trojúhelníku pravoúhlém,
+když se vede od úhlu pravého na základnu kolmice, ta je střední
+úměrnou úseček základny, tedy BD:DA— DA:DC; pročež BDX
+DC—= DA?
+
+Pravím, že též BC'X AD = BA'X AC. Neboť ježto jest, jak jsme
+
+15) Náleží jinam, nepochybně do kn. VI.
+
+=== PAGE 95L ===
+182
+
+pravili, ABC ABD, tedy BC: CA = BA: AD. Pročež BCX AD—= BAX
+AC'; což právě bylo dokázati.
+
+XXXIII.
+
+Najdi dvě přímky ve dvojmoci nesouměřitelné,
+aby součet čtverců jejich byl změrný, pravoúhelník
+však střední.
+
+Mějme dvě přímky změrné, jen ve dvojmoci souměřitelné, AB,
+BC, tak aby čtverec z delší, t. 457, byl větší nežli čtverec přímky
+
+kratší, t. BC?, o čtverec přímky s AB
+
+nesouměřitelné (X. xxx.) a rozpolme
+
+P BC v D a ku přímce AB přistavme
+
+rovnoběžník, tak aby se mu nedostá-
+
+valo doplňku čtvercového (VI. xxvIm1.),
+
+- + 4 a budiž to 4EX Ef, a narýsujme na
+4 r B D 0€ AB polokruh AFB a vztyčme na AB
+kolmici ZF a veďme spojnice AZ, FB.
+
+A ježto přímky AB, BC jsou nestejné a AB*> BC? o čtverec
+přímky s AB nesouměřitelné a ku přímce AB přistaven jest rovno-
+
+2
+běžník?6) rovný čtvrtině čtverce BC, t.j. () „ a nedostává se mu
+
+doplňku čtvercového a je to AEX BB, tedy jest APE s EB 'nesoumě-
+řitelná (X. xvmnm.). I má se AE:EB=—= BA>x AE: AB'X BE; a BAX
+AE= AF AB'X BE= BF*", pročež jsou čtverce AF? a FA" nesou-
+měřitelné (X. x1.); tedy A/, FB jsou ve dvojmoci nesouměřitelné.
+A ježto 4B je změreá, změrný tedy jest i čtverec 4B?; pročež i součet
+AF* + FB* je změrný (I. xLvm.). A ježto dále AE X EB= £F* a dle
+podmínky též AE> EB=— BD", tedy FE=— BD; pročež BC=2 FB.
+A tak též ABX BC jest s ABX EF souměřitelné. ABX BC však je
+střední (X. xx1.); pročež i AB'X EF je střední. Avšak ABX EF=
+AFXx FB; tedy též AF'X FB je střední. Bylo pak také dokázáno, že
+součet čtverců jejich je změrný. .
+
+Jsou tedy nalezeny dvě přímky ve dvojmoci nesouměřitelné AF,
+FB. takže součet čtverců jejich je změrný, pravoúhelník (součin) však
+střední; což právě bylo dokázati.
+
+XXXIV.
+
+Najdi dvě přímky ve dvojmoci nesouměřitelné,
+aby součet čtverců jejich byl střední, pravoúhelník
+však změrný.
+
+Mějme dvě přímky střední, jen ve dvojmoci souměřitelné, AB,
+BO, aby jejich pravoúhelník byl změrný a byla 4B*>> BC? o čtverec
+přímky s AB nesouměřitelné (X. xxxI.), a narýsujme na AB polokruh
+ADB a rozpolme BC v E a přistavme ku přímce AB rovnoběžník
+AF >< FB, stejný se čtvercem B/?, tak aby se mu nedostávalo doplňku
+
+16) Třeba si na obrazci domysliti.
+
+=== PAGE 95R ===
+180
+
+čtvercového (VI. xxvImn.); tu jest 4F s B dle délky nesouměřitelná
+(X. xvim.). I vztyčme v F na AB kol-
+mici FD a veďme spojnice AD, DB.
+
+Ježto AF je s FB nesouměřitelná,
+tedy též BA'X AF jest s AB'X BF ne-
+souměřitelné. Avšak BA'X AF= AD?,
+AB> BF == DB*; pročež také AD? je a
+s DB“ nesouměřitelné. A ježto 4AB*je A FB Pc
+střední, tedy též součet AD? DB? je
+střední. A ježto BC— 2 DF, tedy též AB'X BC=2 ABX FD. ABx
+BC však je změrné, směrné jest tedy také AB FD. Avšak ABx<
+FD= AD'X DB; pročež také 4D> DB je změrné.
+
+Jsou tedy nalezeny dvě přímky ve dvojmoci nesouměřitelné AD,
+DB, takže součet čtverců jejich je střední, pravoúhelník však změrný ;
+což právě bylo dokázati.
+
+D
+
+XXXV.
+
+Najdi dvě přímky ve dvojmoci nesouměřitelné,
+aby součet čtverců jejich byl střední a pravoúhelník
+střední a mimo to se součtem čtverců jejich nesoumě-
+řitelný. :
+
+Mějme dvě přímky střední ve dojmoci nesouměřitelné AB, BC,?)
+aby objímaly útvar střední a rozdíl čtverců jejich aby byl čtverec
+přímky s AB nesouměřitelné (X. xxxI1.), a narýsujme na AB polo-
+kruh ADB a ostatek upravme podobně jako svrchu.
+
+A ježto AF je s FB dle délky nesouměřitelná, jest také AD s DB
+ve dvojmoci nesouměřitelná (X. x1.). A ježto 45? je střední, tedy též
+součet AD*4- DB" je střední. A ježto A4F>< FB= BE*— DfF?, jest
+tedy BE=— DF; pročež BC—= 2 FD; atak též AB>x BC=2 ABx FD.
+Avšak ABX BC je střední, pročež také AB'X FD je střední. I je stejné
+ADX DB; tedy též AD'X DB je střední. A ježto AB je s BC dle
+délky nesouměřitelná, CB však s BE souměřitelná, tedy též AB je
+s BE dle délky nesouměřitelná; a tak i čtverec AB? je s AB>x BE
+nesouměřitelný. Avšak AD*4+ DB*= AB* a ABX HD, t.j. ADX
+DB= AB BE; pročež součet AD*4 DB* je s AD:wx DB nesoumě-
+řitelný.
+
+Jsou tedy nalezeny dvě přímky AD, DB ve dvojmoci nesoumě-
+řitelné, takže součet čtverců jejich je střední i pravoúhelník z nich je
+střední a mimo to se součtem čtverců jejich nesouměřitelný ; což právě
+bylo dokázati.
+
+XXXVI.
+Když se sečtou dvě přímky změrné, jen ve dvoj-
+moci souměřitelné, celájest nezměrná; i nazývejme
+ji dvoučástnou (dvoučástnicí).
+
+17) Dle vyobr, předešlého.
+
+=== PAGE 96L ===
+184
+
+Nuže buďte sečteny dvě přímky změrné AB, BC, jen ve dvojmoci
+souměřitelné; pravím, že celá AC jest nezměrná.
+
+Neboť ježto 48 je s BC dle délky nesouměřitelná (neboť jsou
+
+jen ve dvojmoci souměřitelné) a AB:BC—= AB'X 5C:BCO*, tedy jest
+
+ABX BC s BC“ nesouměřitelné. Avšak
+
+p s AB BC je 2AB'X BC souměřitelné a
+
+A B C s BC* jest souměřitelný součet 4B*++ BC"
+
+(neboť 4B, BC jsou změrné, jen ve dvojmoci
+
+souměřitelné); tedy 2 AB >< BC je s A4B*—-- BC? nesouměřitelné. A sou-
+
+četně 2 AB X BC AB*+4 BC!, t. j. AC?, je s AB*4- BC? nesouměři-
+
+telné (X. xv1.). Avšak A4B*-- BC? je změrné, pročež 40C* je nezměrné;
+
+a tak též AC jest nezměrná, i nazývejme ji dvoučástnou ; což právě bylo
+
+dokázati.*8)
+
+XXXVII.
+
+Když se sečtou dvě přímky střední, jen ve dvoj-
+moci souměřitelné, jež objímají útvar změrný, celá
+jest nezměrná; i nazývejmeji dvoustřednicí první.
+
+Nuže buďte sečteny dvě přímky střední, jen ve dvojmoci soumě-
+řitelné, AB. BC, jež objímají útvar změrný (X. xxvI1.); pravím, že celá
+AC jest nezměrná.
+
+Neboť ježto AB je s BC dle délky nesouměřitelná, tedy též AB* 4
+BC? je s 2 AB>< BC nesouměřitelné; a součetně AB+ BC +2 ABx
+
+AC, t. j. AC? jest s 4B>x BC nesouměřitelné
+
+A B c (X. xvr). Avšak 48x BC je změrné, neboť dle
+mmm podmínky AB, BC objímají útvar změrný; pročež
+
+AC? jest nezměrné; nezměrná tedy jest AC;
+i nazývejme ji dvoustřednicí první; což právě bylo dokázati.
+
+XXXVIII.
+
+Když se sečtou dvě přímky střední, jen ve dvoj
+moci souměřitelné, jež objímají útvar střední, celá
+jest nezměrná; i nazývejme ji dvoustřednicí druhou.
+
+Nuže buďte sečteny dvě přímky střední, jen ve dvojmoci soumě-
+řitelné, 4B, SC, jež objímají útvar střední (X. xxvI11.); pravím, že AC
+
+jest nezměrná.
+B Nuže mějme změrnou DE a při-
+Ať stavme k DEútvar DFrovný čtverci 4C2,
+p H © šířkou činící DG. A ježto AC? = AB*4
+BC*4+2 AB x BC, tož přistavme k DE
+útvar EH stejný s AB*+ BC?; zbýva-
+jící tedy HF=?24AB> BC. A ježto
+AB, BC jsou střední, jest tedy střední
+E £ též AB*4 BC". Střední však je dle
+podmínky též 2 AB x BC. Také AB*+4+
+BC*= EH a 2A8x BC—= FH; tedy EH i HF jsou střední. A jsou
+
+18) X. xx), pozn. 9. jest nezměrnou dvoučástnou CD.
+
+=== PAGE 96R ===
+IRA
+
+přistaveny ke změrné DH; pročež DH i HG jsou změrné a s DE
+dle délky nesouměřitelné (X. xxm.). Ježto tedy AB je s BC dle délky
+nesouměřitelná a AB:BC— AB?: AB BC, tedy AB" je s ABx BC
+nesouměřitelné. Avšak s AB? jest 4B*+ BC? souměřitelné (X. xv.) a
+s AB>< BC jest souměřitelné 2 4B x BO. Pročež AB*?4+ BC? je s2ABx
+BC nesouměřitelné. Avšak AB? 4+ BC*—= EH a 2 AB x BC— HF. Proto
+EH je s HF nesouměřitelné; a tak i DH je s HG dle délky nesou-
+měřitelná. Tedy DH, HG jsou změrné, jen dle dvojmoci souměřitelné.
+Pročež DG jest nezměrná (X. xxxvI.). DJE však je změrná; pravo-
+úhelník pak objímaný nezměrnou a změrnou jest nezměrný. Tedy
+útvar D/' jest nezměrný, a přímka ve dvojmoci mu rovná jest ne-
+změrná. Avšak PF= AC?*; tedy AC jest nezměrná; i nazývejme ji
+dvoustřednicí druhou. Což právě bylo dokázati.
+
+XXXIX.
+
+Když se sečtou dvě přímky ve dvojmoci nesoumě-
+řitelné a součet jejich čtverců je změrný, pravoúhelník
+však střední, celá přímka jest nezměrná; i nazývejme
+ji (nezměrnou) větší.
+
+Nuže buďte sečteny dvě přímky ve dvojmoci nesouměřitelné AB,
+BC, řečeným podmínkám vyhovující (X. Xxx1i1.); pravím, že AC jest
+nezměrná.
+
+Neboť ježto AB >< BC je střední, též 2 AB'X BC střední jest. Avšak
+AB* + BC? je změrné, tedy 2 AB X BC je s AB
+BC* nesouměřitelné; a tak též ABP+ BC
+2 AB BC, což jest právě AC? jest s AB*+ 4 "k 2
+BC" nesouměřitelné (X. xv1.). Pročež AC? jest
+nezměrné ; tedy též AC jest nezměrná; i nazývejme ji větší. Což právě
+bylo dokázati.
+
+XL.
+
+Když se sečtou dvě přímky ve dvojmoci nesou-
+měřitelné a součet čtverců jejich je střední,
+pravoúhelník pak změrný, celá přímka jest ne- A
+změrná, i nazývejme ji základnicí útvaru změrného a
+siředniho.
+
+Nuže buďte sečteny dvě přímky ve dvojmoci nesoumě-
+řitelné AB, BC, řečeným podmínkám vyhovující (X. xxxIv.);
+pravím, že AC jest nezměrná. z
+
+Neboť ježto součet AB*4+- BC? je střední a 2 AB x BC
+změrné, tedy AB*+ BC? je s 2 4B'X BC nesouměřitelné;
+pročež také AC" je s 2 AB >< /'C nesouměřitelné. Avšak 2 4B X a
+BC je změrné; pročež AC? jest nezměrné. AC je tedy ne-
+změrná; i nazývejme ji základnicí útvaru změrného a středního.'9)
+
+19) Eukl.: Syjměv zal jéscov čvvapévy, t. j. přímka, která jest základem čtverce stej-
+ného se součtem útvaru změrného a středního.
+
+=== PAGE 97L ===
+186
+
+XLI.
+
+Když se sečtou dvě přímky ve dvojmoci nesoumě-
+řitelné a součet čtverců jejich je střední i pravo-
+úhelník střední a také se součtem čtverců jejich ne-
+souměřitelný, celá přímka jest nezměrná, i nazývejme
+ji základnicí dvou útvarů středních.
+
+Nuže buďte sečteny dvě přímky ve dvojmoci nesouměřitelné AB,
+BC, řečeným podmínkám vyhovující (X. xxxv.); pravím, že AC jest
+nezměrná.
+K H Mějme změrnou DE a k DF přistavme DF
+stejné s A4B*4+- BC" a GH stejné s 2A4B'x BC;
+tedy celek DH= AC?. A ježto AB*+ BC? je
+G F střední a stejné s DPF, tedy též DF je střední.
+Také jest přistaveno ke změrné DÉ; pročež DG
+je změrná a s DE dle délky nesouměřitelná (X.
+Xx11.). Z téže příčiny ovšem i GK je změrná a
+s GF, t. j. DE dle délky nesouměřitelná. A ježto
+D po AB*4+ BC* s 2 A4B'x BC jest nesouměřitelné, je
+B DF s GH nesouměřitelné; pročež i DG je s GK
+AH-—————40  nesouměřitelná. A jsou změrné; tedy DG, GK
+jsou změrné, jen ve dvojmoci souměřitelné; pročež
+DK jest nezměrná řečená dvoučástná. Změrná však DE; tedy DH jest
+nezměrné i čtverec mu rovný jest nezměrný. Základem pak čtverce
+stejného s HD jest AC; pročež AC jest nezměrná, i nazývejme ji zá-
+kladnicí dvou útvarů středních.**) Což právě bylo dokázati.
+
+Výtěžek.
+
+Že však řečené přímky nezměrné jen jednako se dělí v ty úsečky,
+z nichž se skládají, tvoříce jimi žádané útvary, dokážeme teprve vy-
+ložíce napřed tento výtěžek.
+Mějme přímku AB a rozdělme celou v části nestejné v CavD
+a budiž podmínkou, že 4C> DB; pravím, že (AC + CB) > (ADP
+DB?).
+Nuže rozpolme AB v Z A ježto 4C > DB, odejměme společnou
+DC; zbývající tedy AD > CB. Avšak AE= EB; pročež DE< EC;
+tedy body C, D nejsou stejně vzdáleny
+Nam ; „ ©»bodu rozpolovacího. A ježto ACX CB++
+A DE C B Aky EB* (II. v.), avšak zajisté též AD X
+DB+4+ DEh= EB, tedy ACX CB+ E0"=
+ADX DB+- DE?, z čehož DE*< EC*; pročež zbývající A0CX CB <
+AD'X DB, takže též 2 AC'X CB < 2 AD x< DB. Tedy též zbývající 31)
+(40 CB) > (4D* + DB*); což právě bylo dokázati.
+
+20) Eukl.: čóo pésn čvvxpévy, jejíž čtverec jest roven součtu dvou útvarů středních.
+21) To patrno z rovnice AC CB 4- 2 AC'X CB = AD* 4+ DB) 2 AD X DB.
+
+=== PAGE 97R ===
+XLII.
+
+Nezměrná přímka dvoučástná dělí se ve své části
+jen vjediném bodě.
+
+Dvoučástnicí budiž AB, rozdělena jsouc ve své části v C; tedy
+AC, CB jsou změrné, jen ve dvojmoci souměřitelné (X. xxxvr.). Pravím,
+:že AB nedělí se v jiném bodě na dvě přímky změrné, jen ve dvoj-
+moci souměřitelné.
+
+Nuže, možno-li, buď rozdělena též v D, takže by též AD, DB
+byly změrné, jen ve dvojmoci souměřitelné.
+
+Patrno arci, že ACnení s DB totožná. Nuže, možno-li, budiž TA
+(totožná). Bude zajisté též AD =— CB. I bude se míti AC: CB =
+BD:DA, a bude AB rozdělením v D na stejno rozdělena jako
+v C, což právě proti podmínce. Pročež AC není s DB totožná.
+Proto zajisté také body C, D nejsou stejně vzdáleny bodu roz- D
+polovacího. Jaký tedy jest rozdíl mezi AC* + CB* a AD
+DB*, takový je též mezi 2A4D> DB a 2 ACx CB proto, že +C
+též AC?+- CB4+ 2 ACX CB= AB = AD ++ DB L2ADX
+DB.*) Avšak rozdíl mezi A4C*--CB* a AD? 4- DB" je změrný,
+neboť to i ono je změrné ; pročež i 2 ADX DB a 2AC'X CB
+mají rozdíl změrný, ač jsou střední ; což právě nemožno, neboť 19
+rozdíl útvaru středního a středního není změrný (X. xxvI.).
+
+Pročež přímka nezměrná dvoučástná nedělí se v bodech rozlič-
+ných; tedy pouze v jediném; což právě bylo dokázati.
+
+XLIII
+
+Dvoustřednice první dělí se jen vjediném bodě.
+
+Dvoustřednicí první budiž AB, rozdělena jsouc v bodě C, tak
+aby úsečky AC, CB byly střední, jen ve dvojmoci souměřitelné, a ob-
+jímaly útvar změrný; pravím, že se AB ne-
+dělí v bodě jiném. Ma
+
+Nuže, možno-li, budiž rozdělena také 4 DO Wa
+v D, takže by též AD, DB byly střední, jen
+ve dvojmoci souměřitetné, a objímaly útvar změrný. Ježto tedy, jaký
+jest rozdíl mezi 2 AD'X DB a 2AC>x CB, takový jest mezi 4C*+
+CB? a AD*4- DB* a rozdíl mezi 2 AD'X DB a 2 AC'X CB je změrný
+(neboť to i ono je změrné); tedy A4C*4- CB? a AD*-b DB* mají též
+rozdíl změrný, ač jsou střední; což právě nemožné. (X. xxvr.).
+
+Pročež dvoustřednice první nedělí se ve své části v bodech roz-
+ličných; tedy pouze v jediném ; což právě bylo dokázati.
+
+XLIV.
+
+Dvoustřednice druhá dělí sejen vjediném bodě.
+Dvoustřednicí druhou budiž AB, rozdělena jsouc v C, tak aby
+AC, CB byly střední, jen ve dvojmoci souměřitelné, a objímaly útvar
+
+2) Všeobecně: a4+c=eb4bd; z toho a—b=d—c nebo bma—c—md.
+
+=== PAGE 98L ===
+188
+
+střední (X. XxxvnI.); patrno zajisté, že C není bod rozpolovací, ježto
+nejsou dle délky souměřitelné. Pravím, že AB se nedělí v bodě jiném.
+Nuže, možno-li, budiž rozdělena také v D, tak aby AC nebyla s DB
+totožná, nýbrž dle podmínky AC větší (patrno zajisté, jak jsme svrchu
+(X. xLI. výt.) dokázali, že též AD*4+ DB*< AC* 4+ CB") a aby AD,
+DB byly střední, jen ve dvojmoci souměřitelné, a objímaly útvar střední.
+A mějme za změrnou EF a přistavme k ZPF rovnoběžník pravoúhlý
+EK rovný čtverci 45% a oddělme BG rovné součtu 40*4 CB?; zbytek
+tedy HK= 2 AC x CB. Dále již oddělme
+
+EL, rovné součtu 4D?* 4+ DB? (o němž
+A DC B M
+
+jsme dokázali, že jest menší než AC* +
+Z MH AM CB*); tedy též zbývající MK=2ADXx
+
+DB. A ježto 40* + CB* je střední, tedy
+
+také EG je střední. A přistaveno jest
+
+ke změrné EF; pročež EH je změrná
+PM LZ G K
+
+a s EF dle délky nesouměřitelná (X.
+: xxmu.). Z téže příčiny ovšem i HN je
+změrná a s EF dle délky nesouměřitelná. A ježio 4C, CB jsou střední,
+jen ve dvojmoci souměřitelné, tedy AC je s CB dle délky nesouměři-
+telná. Avšak 4AC:CB= AC*:AC'X CB; pročež AC? je s 4C'X CB ne-
+souměřitelné. Avšak 4C* je souměřitelné s 4C* 4- CB*, neboť 40, CB
+jsou ve dvojmoci souměřitelné. S A4C'X CZ však jest souměřitelné
+2 AC 'X CB; pročež také AC* 4+ CB? jest nesouměřitelné s 2 4AC'X CB.
+Avšak AC +CB= BG a 2ACX CB—= HK; tedy ECG je s HK ne-
+souměřitelné. A tak též EWH jest dle délky nesouměřitelná s MN. A jsou
+změrné; pročež E£H, HN jsou změrné, jen ve dvojmoci souměřitelné.
+Když pak sečteme dvě přímky změrné, jen ve dvojmoci souměřitelné,
+celá jest nezměrná, řečená dvoučástná (X. xxxvr.); tedy EN je dvou-
+částná, rozdělená v H. Týmž způsobem zajisté dokážeme, že též EM,
+MN jsou změrné, jen ve dvojmoci souměřitelné; i bude EN dvou-
+částnicí v rozličných bodech, totiž H a M, rozdělenou, [což nemožno
+(X. xLni.)), a není EH s MN totožná, ježto (AC* 4+- CB) > (4D*- DB;
+pročež také AC* 4- CB), t. j. £G, o mnoho větší než 2 AD'x DB, t. j.
+MK; a tak též EH >> MN. Tedy EH není s MN totožná; což právě
+bylo dokázati.
+
+XLV.
+A Nezměrná větší dělí se jen v jediném bodě.
+Nezměrnou větší budiž AB, rozdělena jsouc v C, tak
+aby byly AC, CB ve dvojmoci nesouměřitelné a součet 4C* +-
+p CB? aby byl změrný, AC'X CB však nezměrné; pravím, že se
+
+AB nedělí v bodě jiném.
+
+c Nuže, možno-li, budiž rozdělena také v D), takže by též
+AD, DBP byly ve dvojmoci nesouměřitelné a součet A4D* 4+ DB?
+byl změrný, pravoúhelník však jejich střední. A ježto rozdíl,
+
+gp jaký jest mezi A4C34+- CB) a AD*-+ DB?, takový jest i mezi
+2A4D>xDB a 2ACXCB, avšak rozdíl mezi AC? +- CB? a
+
+AD*4- DB* je změrný (neboť to i ono je změrné); tedy též 2A4Dx
+DB a 2 AC'X CB mají rozdíl změrný, ač jsou střední; což právě ne-
+
+=== PAGE 98R ===
+180
+
+možno (X. xxv1). Pročež nezměrná větší nedělí se v rozličných bodech;
+tedy se dělí v bodě jediném; což právě bylo dokázati.
+
+XLVI.
+
+Základnice útvaru změrného a středního dělí se
+jen v jediném bodě.
+
+Základnicí útvaru změrného a středního budiž AB, jsouc TÁ
+rozdělena v C, tak aby AC, CB byly ve dvojmoci nesouměřitelné
+a součet 4C*4 CB? aby byl střední, 2 AC'X CB však změrné
+(X. xL.); pravím, že se AC nedělí v bodě jiném. jD
+
+Nuže, možno-li, budiž rozdělena také v D; takže by též ke
+AD, DB byly ve dvojmoci nesouměřitelné a součet AD*4 D5?
+byl střední, 2 4AD'X DB však změrné. Ježto tedy rozdíl, jaký
+jest mezi 2 4AC>x CB a 2 AD 'X DB, takovy jest i mezi AD 4
+DB% a AC* + CB*, avšak 2 AC CB a 2 AD'wx DB mají rozdíl
+změrný; tedy též 4D*4+ DB? a 4C* +4 CB? mají rozdíl změrný,
+ač jsou střední; což právě jest nemožné (X. xxv1.). Pročež -B
+základnice útvaru změrného a středního nedělí se v rozlič-
+ných bodech. Tedy se dělí v bodě jediném ; což právě bylo dokázati.
+
+XLVII
+
+Základnice dvou útvarů středních dělíse jen vje-
+diném bodě.
+
+Základnicí dvou útvarů středních budiž 4B, jsouc rozdělena v C,
+tak aby AC, CZ byly ve dvojmoci nesouměřitelné a součet AC* -4
+CB? aby byl střední a AC'X CB střední a také se součtem AC? CB?
+nesouměřitelné (X. xL1.); pravím, že se 4B, vyhovujíc řečeným pod-
+mínkám, nedělí v bodě jiném.
+
+Nuže, možno-li, budiž rozdělena v JD, takže by opět patrně AC
+nebyla stejná s DB, nýbrž aby dle podmínky AC byla větší, a mějme
+za změrnou EF a přistavme k E/ útvar
+EG, rovný součtu 4C*4+-CB?, a HK stejné 74 £ NH N
+s 2AC'X CB; tedy celek EK=— AB*". Dále
+již přistavme k E/' útvar EL stejný s AD* +
+DB*; tedy zbývající 2ADX DB= MK. p
+A ježto součet 40% 4- CB? dle podmínky je
+střední, tedy rovněž EG je střední. Také +0
+jest přistaveno ke změrné EF; pročež HE
+je změrná a s EF dle délky nesouměřitelná. B
+Z téže příčiny ovšem i HN je změrná a F LG K
+s ZPF dle délky nesouměřitelná. A ježto
+součet 4C*4- CB? je s 24CXCB nesouměřťitelný, tedy též GE je
+s GN nesouměřitelné; a tak též EH jest nesouměřitelná s HN. A jsou
+změrné; pročež EH, HN jsou změrné, jen ve dvojmoci souměřitelné;
+tedy EN jest nezměrná dvoučástná, jsouc rozdělena v H (X. xxxv.).
+Podobně ovšem dokážeme, že je také rozdělena v M. I není EH s MN
+stejná; nezměrná tedy dvoučástná jest rozdělena v rozličných bodech;
+
+=== PAGE 99L ===
+190
+
+což právě jest nemožné (X. xL1.). Pročež základnice dvou útvarů
+středních nedělí se v rozličných bodech; tedy se dělí jen v jediném.
+
+Výměry druhé.
+
+1. Dána-li přímka změrná a nezměrná dvoučástná, rozdělená ve
+své části, kteréž ve dvojmoci mají za rozdíl čtverec přímky s větší
+částí souměřitelné dle délky, když s danou změrnou jest dle délky
+souměřitelná část větší, [celá] nazývej se dvoučástnicí první.
+
+2. Když pak menší část jest dle délky souměřitelná s danou
+změrnou, nazývej se dvoučástnicí druhou.
+
+" 8. Když pak žádná z těch částí není dle délky souměřitelná
+s danou změrnou, nazývej se dvoučástnicí třetí.
+
+4. Když zase naopak mají ve dvojmoci za rozdíl čtverec přímky
+s větší částí nesouměřitelné dle délky, jest-li s danou změrnou dle délky
+souměřitelná část větší, nazývej se dvoučástnicí čtvrtou
+
+5. Pakli menší část,?%) pátou.
+
+6. Pakli žádná,?9) šestou.
+
+XLVIII.
+
+Najdi dvoučástnici první.
+
+Mějme dvě čísla AC, CB, aby se měl součet jejich 4B k BC
+jako čtvercové číslo k číslu čtvercovému, k CA však aby se neměl
+jako čtvercové číslo k číslu čtvercovému, a mějme nějakou přímku
+změrnou 2D a s JD budiž dle délky souměřitelná EF. Tedy jest rovněž
+EF změrná. A učiňme BA: AC—= EF*: FG* (X. v1. důsl.). Avšak AB:
+AC jako číslo k číslu; tedy též EF*: FG? jako číslo k číslu; pročež
+EF* je s FG* souměřitelné. I jest EW/' změrná, změrná tedy je také
+
+FG. A ježto BA nemá se k AC jako
+čtvercové číslo k číslu čtvercovému, ani
+D i H tedy EF* nemá se k FG? jako čtvercové
+číslo k číslu čtvercovému; pročež ZF je
+s FG dle délky nesouměřitelná. Tedy EF,
+
+E j FG jsou změrné, jen ve dvojmoci soumě-
+F © Ťitelné; pročež EG jest nezměrná dvou-
+částná (X. xxxvI.).
+A c B Pravím, že také první.
+Hmmm Neboť ježto BA:AC= EF*:FGC* a
+
+BA > AC, tedy též EF*> FG?. Budiž tedy
+EF*—=— FG*4 H*. A ježto BA: AC = EF*:
+FG, zvratně tedy AB:BO= EF? H*. Avšak AB: BC jako čtvercové
+číslo k číslu čtvercovému ; pročež i EHF*: HA jako čtvercové číslo k číslu
+čtvercovému. Tedy EF je s H dle délky souměřitelná; proto jest EF
+ve dvojmoci větší než FG o čtverec přímky s EF souměřitelné. I jsou
+EF, FG změrné, a ZF je s D dle délky souměřitelná.
+Pročež EG je dvoučástnice první (vým. druhých č. 1.); což právě
+bylo dokázati.
+
+1%) Rozuměj; jest — není — dle délky souměřitelná s danou změrnou.
+
+=== PAGE 99R ===
+191
+
+XLIX.
+
+Najdi dvoučástnici druhou.
+
+Mějme dvě čísla AC, CB, aby se měl součet jejich AB k BC
+jako čtvercové číslo k číslu čtvercovému, k AC však aby se neměl
+jako čtvercové číslo k číslu čtvercovému, a mějme změrnou D as D
+"budiž dle délky souměřitelná EF'; tedy jest EF změrná. Učiňme již
+také C4: AB—= EF*:FG*". Tedy též FG je změrná. A ježto se nemá
+CA k AB jako číslo čtvercové k číslu čtvercovému, nemá se ani E?
+k FWG" jako čtvercové číslo k číslu čtverco-
+vému. Tedy EF, FG jsou změrné, jen ve dvoj- A
+
+moci souměřitelné ; pročež EG jest nezměrná F
+dvoučástná.
+Má se již dokázati, že též druhá. D H
+Nebotježto obráceně BA:AC= GF*:FE%. „ F
+
+avšak BA> AC, tedy též GF*>> FE?. Budiž
+GF*= EF* 4 H*; zvratně tedy AB: BC = FG*:
+H?. Avšak AB: BC jako čtvercové číslo k číslu
+čtvercovému, tedy též FG*: H* jako čtvercové
+číslo k číslu čtvercovému. Jest tedy FG s H B
+dle délky souměřitelná; pročež jest FG ve
+dvojmoci větší než FE o čtverec přímky s FG a
+souměřitelné. I jsou FG, FE změrné, jen ve
+dvojmoci souměřitelné, a menší část ZF je s danou přímkou změrnou
+D dle délky souměřitelná.
+
+Pročež EG je dvoučástnice druhá; což právě bylo dokázati (vým.
+druhých č. 2.).
+
+L.
+
+Najdi dvoučástnici třetí.
+Mějme dvě čísla 4C, CB, aby se měl součet jejich AB k BC
+jako čtvercové číslo k číslu čtercovému,
+k AC však aby se neměl jako čtvercové
+
+číslo k číslu čtvercovému. Mějme pak £ VA B p 1
+i jiné číslo nečtvercové D a to neměj se
+
+ani k AB ani k AC jako čtvercové číslo
+
+k číslu čtvercovému, a mějme nějakou p K
+
+přímku změrnou E a učiňme D:AB=
+BR. FPGA (X. ví. důsl.); tedy E? je s FG?
+souměřitelné. ] jest W změrná; změrná
+jest tedy též FG. A ježto senemá D: AB P vd va
+jako čtvercové číslo k číslu čtvercovému,
+
+ani E* nemá se k FG* jako čtvercové
+
+číslo k číslu čtvercovému ; pročež D jest dle délky s FG nesouměři-
+telná. Učiňme již dále BA: AC = FG*: GH*; tedy FG? je s GH? sou-
+měřitelné. Avšak FG je změrná; změrná je tedy též GH. A ježto se
+nemá BA k AC jako čtvercové číslo k číslu čtvercovému, ani FG* se
+nemá k HG"* jako čtvercové číslo k číslu čtvercovému; pročež FG je
+
+=== PAGE 100L ===
+182
+
+s GH dle délky nesouměřitelná. Tedy FG, GH jsou změrné, jen ve
+dvojmoci souměřitelné ; proto FH jest nezměrná dvoučástná (X. xxxv1.).
+
+Pravím ovšem, že také třetí. :
+
+Neboť ježto D:4B= E: FG? a BA: AC = FG*:GH", tedy stejno-
+řadně D: AC= EF?: GH?. Avšak D nemá se k AC jako čtvercové číslo
+k číslu čtvercovému, pročež ani E? nemá se ku GH* jako čtvercové
+číslo k číslu čtvercovému; tedy E' je s GH dle délky nesouměřitelná. |
+A ježto BA: 4C—= FG" GH*, jest tedy FG*>> GH*. Budiž tedy FG?*—
+GH*+ K*; zvratně tedy 4B: BC—= FG*: K*. Avšak AB se má k BC
+jako čtvercové číslo k číslu čtvercovému; pročež i FG? má se ke K?
+jako čtvercové číslo k číslu čtvercovému; tedy FG je s K dle délky
+souměřitelná. A tak FG jest ve dvojmoci větší než GH o čtverec
+přímky s Fa souměřitelné I jsou FG, GH přímky změrné, jen ve
+dvojmoci souměřitelné, a žádná z nich není s £ dle délky souměřitelná.
+
+Tedy FH jest dvoučástnice třetí (vým. druhých č. 3.) ; což právě
+bylo dokázati.
+
+LI.
+
+Najdi dvoučástnici čtvrtou.
+Mějme dvě čísla AC, CB, tak aby se nemělo A4B.k BC, ani ovšem
+k 4C jako čtvercové číslo k číslu čtvercovému. A mějme změrnou
+přímku D a s D budiž dle délky souměřitelná EF; změrná je tedy
+též EF. A učiňme BA:AC= EF*:FG*; tedy EF" jest souměřitelné
+s FG*; pročež i FG je změrná. A ježto se nemá BA k AC jako čtver-
+cové číslo k číslu čtvercovému, ani EF* se
+A E nemá k FG" jako čtvercové číslo k číslu čtver-
+covému; tedy jest £/' s FG dle délky nesou-
+měřitelná. Pročež EF a FG jsou přímky změrné,
+
+D jen ve dvojmoci souměřitelné; a tak ZG je
+4+W  dvoučástná (X. xxxvr.).
+C Pravím ovšem, že také čtvrtá.
+
+Neboť ježto BA: 4C= EF*:FG?* [a BA >
+
+Al), tedy EF*>> FG? Budiž tedy EF* — FG?
+
+a H*. Proto zvratně 4B:BC = EF?: H*. Avšak
+
+B lg AB nemá se k BC jako čtvercové číslo k číslu
+
+čtvercovému; tedy ani EF? nemá se k H* jako
+
+čtvercové číslo k číslu čtvercovému. Pročež
+
+EF je s H dle délky nesouměřitelná; tedy FE?*> FG? o čtverec přímky
+
+s EF nesouměřitelné. Il jsou EZ, FG přímky změrné, jen ve dvojmoci
+souměřitelné, a EF je s D dle délky souměřitelná.
+
+Tedy jest £G dvoučástnice čtvrtá (vým. druhých č. 4.); což
+
+právě bylo dokázati.
+
+LI.
+
+Najdi dvoučástnici pátou.
+
+Mějme dvě čísla 4C, CB, tak aby se AB nemělo k žádnému
+z nich jako čtvercové číslo k číslu čtvercovému a mějme nějakou
+přímku změrnou 2), i budiž EF s D souměřitelná; jest tedy EF
+změrná. A učiňme CA4:A4B= E, FG? CA však nemá se k AB jako
+
+=== PAGE 100R ===
+198
+
+čtvercové číslo k číslu čtvercovému; tedy ani  ,„ pa ň2
+£F* nemá se k FG? jako čtvercové číslo k číslu
+čtvercovému. Pročež EF, FG jsou přímky
+změrné, jen ve dvojmoci souměřitelné; tedy
+EG jest dvoučástná.
+
+Pravím ovšem, že také pátá.
+
+Neboť ježto CA:4B= EF?*: FG? obrá- P
+ceně BA:AC== FG: EF?*; pročež GF? >> FP?*.
+Budiž tedy GF*— EF*4 H?. Pročež zvratně B H
+AB: BC= GF*: H?. AB však nemá se k BC
+jako čtvercové číslo k číslu čtvercovému; ani :
+tedy FG* nemá se k H*? jako čtvercové číslo
+k číslu čtvercovému. Pročež FG je s H dle
+délky nesouměřitelná; a tak FG?*> FE? o čtverec přímky s FG nesou-
+měřitelné. I jsou GF, FE přímky změrné, jen ve dvojmoci souměři-
+telné, a část menší £ZF je s danou změrnou D dle délky souměřitelná.
+
+Tedy jest EG dvoučástnice pátá (vým. druhých č. 5.); což právě
+bylo dokázati.
+
+G
+
+Lu.
+
+Najdi dvoučástnici šestou.
+
+Mějme dvě čísla AC, CB, tak aby se AB nemělo k žádnému
+z nich jako čtvercové číslo k číslu čtvercovému; budiž pak i jiné
+číslo nečtvercové D a neměj se ani k B4 ani k AC jako čtver-
+cové číslo k číslu čtvercovému, a mějme ně-
+jakou změrnou přímku Z a učiňme D:A4B= A p
+E*:FG?; tedy E* je s FG? souměřitelné. I jest
+E změrná; pročež také FG je změrná. A ježto E
+se nemá D k AB jako čtvercové číslo k číslu
+čtvercovému, tedy ani E* nemá se k FG? jako
+čtvercové číslo k číslu čtvercovému; pročež
+jest Z s FG dle délky nesouměřitelná. Učiňme
+již opět BA:4C= FG*:GH* ; tedy FG? je s GIT
+souměřitelné. Pročež jest HG*? změrné; HG jest T K
+tedy změrná. A ježto se nemá BA k AC jako D
+čtvercové číslo k číslu čtvercovému, ani FG? H
+nemá se ku GH* jako čtvercové číslo k číslu 1
+čtvercovému; jest tedy FG s GA dle délky ne-
+souměřitelná. Pročež FG, GH jsou přímky změrné, jen ve dvojmoci
+souměřitelné; tedy FH je dvoučástná
+
+Třeba již dokázati, že také šestá.
+
+Neboť ježto D: AB= E*: FG? a též BA:AC= FG*:GH", tedy
+stejnořadně DAC = E?: GH*". Avšak D nemá se k AC jako čtvercové
+číslo k číslu čtvercovému; nemá se tedy ani E?* ku GH jako čtvercové
+číslo k číslu čtvercovému; pročež E je s GH dle délky nesouměři-
+telná. Bylo pak dokázáno, že je též s FG nesouměřitelná. Tedy jest
+i FG i GH s £ dle délky nesouměřitelná. A ježto BA:AC= FG?:
+GH?, tedy FG*>GH*. Budiž tedy FA?— GF*4+ K*; pročež zvratně
+
+13
+
+ď
+
+=== PAGE 101L ===
+194
+
+AB:BC= FG*:K?. Avšak AB nemá se k BC jako čtvercové číslo
+k číslu čtvercovému; a tak ani FG* nemá se ke K* jako čtvercové
+číslo k číslu čtvercovému. Tedy jest FG s K dle délky nesouměři-
+telná; pročež FG*>> G7? o čtverec přímky s FG nesouměřitelné. I jsou
+FG, GH přímky změrné, jen ve dvojmoci souměřitelné a žádná z nich
+není dle délky souměřitelná s danou změrnou ZE.
+
+Tedy jest FA dvoučástnice šestá (vým. druhých č. 6.) ; což právě
+bylo dokázati.
+
+Výtěžek.
+
+Buďtež AB, BC dvěma čtverci a DB čiň s BEF přímku, tedy též
+FB činí s BG přímku. I doplňme rovnoběžník AC; pravím že AC je
+čtverec a že AB, BC mají za střední úměrnou DG ataké že AC, CB
+mají za střední úměrnou DC.
+Neboť ježto DB= BF, BE—= BG, celá tedy DE= FG. Avšak
+DE= Al= KC, FG= AK= HC; pročež také 44, KC, AK, HOC jsou
+navzájem stejné. Tedy rovnoběžník AC je
+K G c Stejnostranný; jest pak i pravoúhlý; tedy
+AC je čtverec. A ježto FB: BG — DB: BE,
+avšak FB:BG = A8 : DG a DB: BE=
+DG:BC, tedy AB:DG = DG : LC; pročež
+D 7 jp DG je střední úměrnou mezi AB, BO.
+
+Pravím již, že také DC střední úměrnou
+mezi AC, CB.
+
+Neboť ježto AD: DK = KG: GC (neboť
+
+jsou střídavě stejné) a součetně AK: KD=
+A PF H  KC:CG, avšak AK:KD= AC:CD a KC:
+CG= DC:CB, tedy též AC:DC=—= DC.: BC;
+
+pročež DC je střední úměrnou mezi AC, CB; což se mělo dokázati.
+
+LIvV.
+
+Když útvar objímají přímka změrná a dvoučást-
+nice první, strana čtverce s útvarem stejného jest ne-
+změrná řečená dvoučástná.
+
+A GE F OD Nuže útvar AC objímejte změrná AB
+a dvoučástnice první AD; pravím, že strana
+čtverce s útvarem AC stejného jest ne-
+změrná řečená dvoučástná.
+
+B HK L OC Neboť ježto 4D jest dvoučástná první,
+R O0 rozdělena budiž ve své části v E, a větší
+
+částí buď AE. Zjevno zajisté, že AE, ED
+
+M pa o jsou změrné, jen ve dvojmoci souměřitelné
+
+a že AE*> ED?* o čtverec přímky s AZ
+souměřitelné a že jest 4/“ souměřitelná dle
+Mi ME | délky s danou změrnou AB (vým. druhých
+Y 9 č. 1.). Tož rozpolme ED v bodě F. A ježto
+
+=== PAGE 101R ===
+108
+
+AE*> ED* o čtverec přímky s AE souměřitelné, když. tedy přista«
+víme k větší 4£ čtverec rovný čtvrtině čtverce části menší, t. čtverol
+EF*, tak aby se nedostávalo doplňku čtvercového, rozděluje ji (4)
+v části souměřitelné (X. xvrn). Přistavme tedy k AE útvar s ja
+stejný, t. 4G'X GE; jest tedy AG s EG dle délky souměřitelná,
+I veďmež od G, E, F s AB, CD rovnoběžky GH, EK, FL a sestavme
+čtverec SN stejný s rovnoběžníkem AH a s GK stejný NO, i buďtež
+MN, NO v přímce; v přímce tedy jsou též RN, NP; a budiž do-
+plněn rovnoběžník S89; jest tedy SE čtverec. A ježto AG xXx GE= EM
+tedy AG: EF= FE:EG; pročež také AH:EL= EL: KC; jest tedy
+EL střední úměrnou veličin AH, GK. Avšak AH = SN a GK= NO;
+pročež EZ je střední úměrnou veličin SN, NO. Je však týchž veličin
+SN, NO střední úměrnou též MR; tedy EL=— MR, atak též EL= PO
+(I. xLi11.). Také však AH+ GK= SN+ NO; pročež celek AC= 80,
+t. j. MO?; tedy AC= MO*.
+
+Pravím, že MO jest nezměrná dvoučástná.
+
+Neboť ježto AG je s GE souměřitelná, též 4E jest souměřitelná -
+s AG i s GE. Dáno však, že AF je též s 4B souměřitelná; tedy též
+AG, GE jsou s AB souměřitelné. I jest 4B změrná, pročež změrné
+jsou též 4G, GE; změrné jsou tedy útvary AH, GK (X. x1x.) a jest
+AH s GK souměřitelné. Avšak AH —= SN a GK= NO; pročež i SN,
+NO, t. j. MN", NO?, jsou útvary změrné a souměřitelné. A ježto AE
+jest dle délky s ED nesouměřitelná, avšak 4E s AG jest nesouměři-
+telná, DE pak souměřitelná s EF, tedy též AG nesouměřitelná
+s EF (IX. xur); a tak i útvar 4 je s EL nesouměřítelný. Avšak
+AH = SN a EL = MR; pročež i útvar SN jest nesouměřitelný s MR.
+Avšak SN:MR= PN:NR; tedy PN je s NR nesouměřitelná. Avšak
+PN= MN a NR= NO; tedy MN je s NO nesouměřitelná. 1 jest
+čtverec MN* s NO* souměřitelný a oba změrné; MN, NO jsou změrné,
+jen ve dvojmoci souměřitelné.
+
+Pročež MO je dvoučástnice (X. xXxvr.) a čtverec její stejný je
+s AC; což právě bylo dokázati.
+
+LV.
+
+Když útvar objímají přímka změrná 'a dvoučást-
+nice druhá, strana čtverce s útvarem stejného jest ne-
+změrná řečená dvoustřednice první.
+
+Nuže objímejtež útvar ABCD změrná AB a dvoučástnice druhá AD;
+pravím, že strana čtverce rovného útvaru AC je dvoustředuice první.
+
+Neboť ježto 42 je dvoučástnice druhá, rozdělena buď ve své
+části v £, tak aby větší částí bylo AE; tedy AZ, ED jsou změrné,
+jen ve dvojmoci souměřitelné a AE%*> ED? o čtverec přímky s AF
+souměřitelné a menší část ED je s AB souměřitelná dle délky (vým.
+druhých č. 2.). Rozpolme KD v F a přistavme k AE útvar 4G X GE
+stejný s £F?, tak aby se mu nedostávalo doplňku čtvercového; tedy
+AG je s GE dle délky souměřitelná (X. xv). I veďme z G, E, F
+přímky GH, EK, FL rovnoběžně s AB, CD a sestavme čtverec SVN
+stejný s rovnoběžníkem AH a čtverec N© stejný s GK a budiž MN
+
+13*
+
+=== PAGE 102L ===
+196
+
+s NO v přímce; jest tedy též RN s NP v přímce. A doplňme čtverce
+SG: patrno zajisté z toho, co svrchu dokázáno (X. Lin. výt.), že
+MR je střední úměrná veličin SN, NO a
+A G E F p stejná s EL a že MO*—= AC.
+Má'se tedy dokázati, že MO je dvou-
+střednice první.
+
+Ježto AZ je dle délky s ED nesou-
+Z © měřitelná; ED však s AB souměřitelná,
+R o tedy AE je s AB nesouměřitelná. A ježto
+
+o
+
+AG je souměřitelná s EG, také AF jest
+souměřitelná s 4G i s GE. Avšak AE je
+E dle délky s AB nesouměřitelná; tedy též
+AG, GF jsou s 4B nesouměřitelné. Pročež
+b BA, AG, GE jsou změrné, jen ve dvojmoci
+S P souměřitelné; a tak AH, GK jsou útvary
+střední (X. xxI.). A tak i SN, NO jsou
+střední. Také tedy MN, NO jsou střední. A ježto AG je s GE dle
+délky souměřitelňá, souměřitelný je též útvar AH s GK, t.j. SN
+s NE, t. j. MN* s NO? (X: x1.). A ježto AE je s ED dle délky ne-
+souměřitelná, avšak AE jest souměřitelná s 4G, ED pak souměřitelná
+s BEF, tedy AG je s EF nesouměřitelná; a tak je též nesouměřitelný
+útvar AH s EL, t. j. SN s MR, t. j. PN s NB, t. j. MN s NO jest
+délky nesouměřitelná. Bylo pak dokázáno, že MN, NO jsou také
+střední a ve dvojmoci souměřitelné ; jsou tedy MMN, NO střední, jen
+ve dvojmoci souměřitelné. Pravím již, že též objímají útvar změrný.
+Neboť ježto dáno jest, že DE jest souměřitelná s AB i s ZF, tedy
+jest ZF souměřitelná s EK. A obě jsou změrné; změrný jest tedy
+útvar EL, t. ji MR; MR však= MN'X NO. Když pak se sečtou dvě
+přímky střední, jen ve dvojmoci souměřitelné, objímajíce útvar změrný,
+celá jest nezměrná i nazývá se dvoustřednicí první (X. xxxvI1.).
+Tědy“MO je dvoustřednice první; což právě bylo dokázati.
+
+LVI.
+
+Když útvar objímají přímka změrná a dvoučást-
+nice třetí, strana čtverce s útvarem stejného jest ne-
+změrná řečená dvoustřednice
+
+A GE F Dp druhá.
+Nuže objímejtež útvar ABCD přímka
+změrná AB a dvoučástnice třetí AD roz-
+dělena jsouc ve své části v E, z nichž
+
+B H K L 0 větší jest 4E; pravím, že strana čtverce
+R Oo s útvarem AC stejného jest nezměrná
+
+řečená dvoustřednice druhá.
+M a o Nuže upravme totéž jako svrchu.
+
+A ježto AD je dvoučástná třetí, tedy AZ,
+ED jsou přímky změrné, jen ve dvoj-
+ka moci souměřitelné, a 4A£%> ED? o čtverec
+s P přímky s AE souměřitelné a žádná z pří-
+
+=== PAGE 102R ===
+mek AZ, £D není s AB dle délky souměřitelná. Podobně ovšem,
+jako svrchu dokázáno, dokážeme, že MO*—= AC a že MN, NO jsou
+střední jen ve dvojmoci souměřitelné; a tak MO jest dvoustřednice.
+
+Má se ovšem dokázati, že též druhá.
+
+Ježto DE je dle délky nesouměřitelná s AB, t.j. s EK; souměři-
+telná však je DF s EF, tedy EF je s EK dle délky nesouměřitelná.
+I jsou změrné; tedy FE, EK jsou změrné, jen ve dvojmoci souměři-
+telné. Pročež EL, t. j. MR, jest útvar střední (X. xx1.); a objímají jej
+MN, NO; tedy MN'X NO jest útvar střední.
+
+: Tedy MO je dvoustřednice druhá (X. xxxvIII.); což právě bylo
+dokázati.
+
+LVII.
+
+Když útvar objímají přímka změrná a dvoučást-
+nice čtvrtá, strana čtverce s útvarem stejného jest ne-
+změrná řečená větší.
+
+Nuže objímejtež útvar 4C přímka změrná AB a dvoučástnice
+čtvrtá AD, rozdělena jsouc ve své části v E, z nichž větší budiž AZ;
+pravím, že strana čtverce s útvarem AC stejného jest nezměrná ře-
+čená větší.
+
+Neboť ježto 42 je dvoučástnice čtvrtá, tedy AE, ZD jsou změrné,
+jen ve dvojmoci souměřitelné, a A4E?*> £ED* o čtverec přímky s AK
+nesouměřitelné, a dle délky jest 4F s AB souměřitelná (vým druhých
+čís. 4.).
+
+Rozpolme DE v F a k AE přistavme rovnoběžník AG X GE
+stejný s EF*; tedy AG je s GE dle délky nesouměřitelná (X. xv.).
+Veďme s AB rovnoběžky GH, EK, FL a
+ostatně totéž upravme jako dříve; zjevno A GE F
+zajisté, že strana čtverce s útvarem AC
+stejného jest MO. Má se ovšem dokázati,
+
+LOC
+o
+
+že MO jest nezměrná řečená větší. Ježto
+AG s EC dle délky jest nesouměřitelná, B H Kyp
+nesouměřitelné je AH s GK, t.j. SN s NO;
+
+pročež MN, NG jsou ve dvojmoci nesou-
+měřitelné. A ježto AE jest dle délky s AB M o
+
+souměřitelná, AK je změrné, i jest AK = N
+MNG NO!; tedy také součet MN NO?
+
+je změrný. A ježto DF je s AB, t.j. s EK, da
+
+dle délky nesouměřitelná, avšak DZ jest S P
+
+souměřiítelná s EF, EF tedy je s EK dle
+
+délky nesouměřitelná. Pročež EK, EF jsou změrné jen ve dvojmoci
+souměřitelné ; tedy ZZ/ t. j. MR, jest střední (X. xx1). A objímají je
+MN, NO; tedy MN'X NO je střední. Také jest MN*4- NO? změrné a
+MN, NO jsou ve dvojmoci nesouměřitelné. Když pak se sečtou dvě
+přímky ve dvojmoci nesouměřitelné, činící součet svých čtverců změr-
+ným, pravoúhelník pak středním, celá jest nezměrná a slove větší
+(X. xxxIx.).
+
+=== PAGE 103L ===
+198
+
+Tedy MO jest nezměrná řečená větší, a čtverec její roven jest
+útvaru 4C; což právě bylo dokázati.
+
+LVIII.
+
+Když útvar objímají přímka změrná a dvoučást-
+nice pátá, strana čtverce s útvarem stejného jest ne-
+změrná řečená základnice útvaru změrného a střed-
+ního.
+
+Nuže objímejtež útvar 4C přímka změrná AB a dvoučástnice pátá
+AD, rozdělena jsouc ve své části v Z, tak aby větší částí bylo AE;
+pravím, že strana čtverce s útvarem AC stejného jest nezměrná ře-
+čená základnice útvaru změrného a středního.
+
+Nuže upravme totéž jako v důkazech předešlých ; zjevno zajisté,
+že stranou čtverce s útvarem AC stejného jest MO. Třeba ovšem do-
+kázati, že MO jest základnice útvaru změrného a středního. Neboť
+
+ježto 4G je s GE nesouměřitelná
+A G £ FD (X. xvmn), nesouměřitelné jest tedy
+též AH s HE, t.j. MN*s NO?; pročež
+MN, NO jsou ve dvojmoci nesoumě-
+řitelné.
+K Le A ježto 4D je dvoučástnice pátá
+pis (4) Ě ©UÓa úsečka její menší jest ED, tedy ED
+je s AB die délky souměřitelná (vým.
+druhých č. 5). Avšak 4 je s ED ne-
+M N souměřitelná; proto též AB je s AE
+dle délky nesouměřitelná; tedy Ak«X,
+t. j. MN*4 NO?, je střední. A ježto
+e DR je s AB, t.j. s EK, dle délky
+S P souměřitelná, avšak DZ jest souměři-
+telná s EF, tedy též EF je souměři-
+telná s EK. I jest EK změrná; proto též EZ, t.j. MR, t. j. MNxNO
+je změrné (X. x1x.); pročež MN, NO jsou ve dvojmoci nesouměři-
+telné a součet čtverců svých činí středním, pravoúhelník pak změrným.
+
+Tedy MO jest základnice útvaru změrného a středního (X. xL.)
+
+a čtverec její roven jest útvaru AC; což právě bylo dokázati.
+
+LIX.
+
+Když útvar objímají přímka změrná a dvoučást-
+nice šestá, strana čtverce s útvarem stejného jest ne-
+změrná řečená základnice dvou útvarů středních.
+
+Nuže objímejtež útvar 4BCD přímka změrná AB a dvoučást-
+nice šestá AD rozdělena jsouc ve své části v E, tak aby části větší
+bylo AE; pravím, že strana čtverce s AC stejného jest základnice
+dvou útvarů středních.
+
+Upravme totéž jako v důkazech předešlých. Patrno zajisté, že strana
+čtverce s AC stejného jest MO a že MN je s NO ve dvojmoci ne-
+
+=== PAGE 103R ===
+1909
+
+souměřitelná. A ježto EW4 jes AZ dle délkyne- 4 GE PF p
+souměřitelná, tedy EA, 4B jsou změrné, jen
+ve dvojmoci souměřitelné ; pročež AK, t. j.
+MN* 4 NO", je střední (X. xx1.). Dále, ježto
+ED je s AB dle délky nesouměřitelná, ne- 7; HK L C
+souměřitelná tedy je též šE s EK; pročež R 0
+FE, EK jsou změrné, jen ve dvojmoci sou-
+měřitelné; tedy EL, t. j. MR, t. j. MN>x NO, M o
+je střední. A ježto AE je s EF nesouměři-
+telná, též AK je s EL nesouměřitelné. Avšak
+AK= MN* 4- NO* a EL — MN X NO, tedy m
+MN*4+ NO? je s MN% NO nesouměřitelné. P
+A to i ono je střední, a MN, MNO jsou ve
+dvojmoci nesouměřitelné.
+
+Tedy MO je základnice dvou útvarů středních (X. xL1.), a MO% —
+AC; což právě bylo dokázati.*4)
+
+Lx.
+
+Čtverec přímky dvoučástné přistavený“) ke
+změrné šířkou činí dvoučástnici první.
+
+Dvoučástnicí budiž AB, rozdělena jsouc ve své části v C, tak,
+aby větší částí bylo AC, a dána buď změrná DE a k DE přistavme
+útvar DEFG stejný s 4B?, šířkou činící DG; pravím, že DE je dvou-
+částnice první.
+
+Nuže budiž k DZ přistaven útvar DH stejný s AC? a KL stejný
+s BC?, zbývající tedy 2 4AC'X CB= MF. Rozpolme MG v N a veďme
+s ML, GF rovnoběžku NO. Tedy MO— NF= AC'X CB. A ježto AB
+jest dvoučástná, rozdělena jsouc ve své části v C, tedy AC, CB jsou
+změrné, jen ve dvojmoci souměřitelné
+(X. xxxvr.); proto čtverce AC, CB z
+jsou změrné a navzájem souměři-
+telné;?6) pročež i součet AC*4 CB*
+je změrný, aje stejný s DL; DL tedy
+je změrné. A jest přistaveno ke změrné n
+
+KM N G
+
+DE; pročež DM je změrná a s DE E HL [7] P
+dle délky souměřitelná (X. xx.). Dále,
+
+ježto 4C, CB jsou změrné, jen ve dvoj- A c B
+
+moci souměřitelné, tedy 2A4CX CB, mm-
+
+t.j. MF, je střední (X. xx1.). I jest
+přistaveno ke změrné MZ; tedy též MG je změrná a s ML, t.j. s DE
+nesouměřitelná. Jest pak též MD změrná a s DE dle délky souměři-
+telná; pročež DM je s MG dle délky nesouměřitelná. A jsou změrné;
+
+24) Následuje výtěžek, že (a*-h-b*?) > 2 ab, když ab, nejspíše podvržený (srv.
+X, XLIV. ke konci).
+
+2%) Ve způsobě obdélníku.
+
+2%) Mějme a:b==a:b; znásobíce jeden poměr veličinou 4, druhý veličinou $ na-
+budeme úměry a*:ab== ab: bě.
+
+=== PAGE 104L ===
+200
+
+proto DM, MG jsou změrné, jen ve dvojmoci souměřitelné; tedy DG
+je dvoučástnice (X. xxxvr.).
+
+Má se ovšem dokázati, že také první.
+
+Ježto AC? 'CB* mají za střední úměrnou ACX CB*6), tedy
+rovněž DH, KL mají za střední úměrnou MO. Pročež DH: MO —
+MO: KL, t. j. DK:MN= MN: MK; tedy DK X KM= MN*. A ježto
+AC? je s CB? souměřitelné, také DH jest souměřitelné s KZ; a tak
+i DK jest souměřitelná s KM. A ježto (4C* + CB) > 2 AC X CB
+(pozn. 24.), tedy též DL > MF; a taki DM> MG. Také DK X 7M—=
+MN = (1 MG', a DK je s KM souměřitelná. Když pak jsou dvě přímky
+nestejné a přistaví se k delší části útvar rovný čtvrtině čtverce části
+kratší, tak aby se mu nedostávalo doplňku čtvercového, a dělí ji
+(delší) v úsečky souměřitelné, rozdíl čtverců jejich (těch přímek) je
+čtverec přímky s delší souměřitelné (X. xv). Tedy DM%> MČ?.
+o čtverec přímky s DM souměřitelné. l jsou DM, MG změrné, a DM
+jsouc částí delší jest dle délky souměřitelná s danou změrnou DZ.
+
+Tedy DG je dvoučástnice první (vým. druhých č. 1.); což právě
+bylo dokázati,
+
+LXI.
+
+Čtverec dvoustřednice první přistavený%) ke
+změrné šířkou činí dvoučástnici druhou.
+Dvoustřednicí první budiž AB rozdělena jsouc ve své úsečky
+střední v C, z nichž delší AC, a dána buď změrná DE ak DE při-
+Stavme rovnoběžník stejný s 4B*, šířkou
+pD K M NG Činící DG; pravím, že je DG dvou-
+částnice druhá.
+Nuže upravme totéž jako před
+
+p tím. A ježto 48 je dvoustřednice první,
+
+F HI o P jsouc rozdělena v C, tedy AC, CB
+jsou střední, jen ve dvojmoci sou-
+
+my měřitelné, objímajíce útvar změrný
+
+A C B (X. xxxvIr); pročež také AC? CB?
+
+jsou střední (X. xx1.); tedy DL je
+
+střední. A jest přistaveno ke změrné DE; tedy MD je změrná a
+S DP dle délky nesouměřitelná (X. xx1r.). Dále, ježto 2 AC X CB je
+změrné, změrné jest i MP. A přistaveno jest ke změrné ML; pročež
+také MG je změrná a dle délky souměřitelná s ML, t j. DE; tedy
+DM je s MG dle délky nesouměřitelná. A jsou změrné; tedy DM,
+MG jsou změrné, jen ve dvojmoci souměřitelné; pročež DG je dvou-
+částnice.
+
+Třeba ovšem dokázati, že též druhá.
+
+Neboť (40? 4+ CB% > 2 AC x CB, tedy též DL > MF, a tak
+i DM'> MG. A ježto AC? je s CB* souměřitelné, také DH jest sou-
+měřitelné s KL; a taki ZK jest souměřitelná s KM. 1 jest DK'X KM =
+MN*; tedy rozdíl čtverců DW? MG? je čtverec přímky s DM soumě-
+řitelné. Také jest MG s DE dle délky souměřitelná.
+
+Tedy DG je dvoučástnice druhá (vým. druhých č. 2.)
+
+=== PAGE 104R ===
+201
+
+LX.
+
+Ctverec dvoustřednice druhé přistavený*“) ke
+změrné šířkou činí dvoučástnici třetí.
+Dvoustřednicí druhou budiž AB, jsouc rozdělena ve své střed-
+
+nice v (C), tak aby delší úsečkou bylo AC, změrnou pak jakousi buď
+
+DE, a k DH přistavme rovnoběžník DF
+
+stejný s 4B?, který šířkou činí DG; pra- p KM N G
+
+vím, že DG je dvoučástnice třetí.
+Upravme totéž jako v důkazech
+
+předešlých. A ježto 48 je dvoustřednice r
+
+druhá, jsouc rozdělena v C, tedy AC.CB z HL o
+
+jsou střední, jen ve dvojmoci souměřitelné,
+
+objímajíce útvar střední (X. xxxvm1.); a A c B
+tak i součet 4C*4 CB? je střední, a jest EEE
+
+roven útvaru DL, pročež i DL je střední.
+
+A přistaven je ke změrné DE; změrná tedy jest i MZ? a dle délky
+s DZ souměřitelná. Z téže příčiny zajisté i MG je změrná a s ML,
+t. j. DE, nesouměřitelná; tedy DM i MG jsou změrné a s DE dle
+délky nesouměřitelné. A ježto AC je dle délky nesouměřitelná s CB
+a A40:CB = AC*: AC:x CB, také jest AC? s 4C'X CB nesouměřitelné.
+A tak i součet 4C* + CB* je nesouměřitelný s 2 4C'X CB, t. j. DL
+s MF; a tak i DM jest nesouměřitelná s MG. A jsou změrné. Proto
+DG je dvoučástnice (X. xxxvr.).
+
+Má se dokázati, že také třetí. .
+
+Podobně ovšem jako dříve při tom uvážíme, že MD>> MG a že
+DX je souměřitelná s KM. A DK>w KM=— MN*; tedy rozdíl čtverců
+DM? a MG? je čtverec přímky s DM souměřitelné (X. xvm.). A žádná
+z přímek DM, MG není s DE dle délky souměřitelná.
+
+Tedy DG je dvoučástnice třetí (vým. druhých č. 3.); což právě
+bylo dokázati.
+
+LxXni.
+
+Čtverec nezměrné větší přistavený“% ke změrné
+šířkou činí dvoučástnici čtvrtou.
+
+Nezměrnou větší budiž AB, jsouc rozdělena v C, tak, aby byla
+AC > CB, změrnou pak DF, a k DF přistavme DF stejné s AP?,
+šířkou činící DC; pravím, že DG jest dvoučástnice čtvrtá.
+
+Upravme totéž jako v předešlých důkazech. A ježto AB jest ne-
+změrná větší, jsouc rozdělena v C; jsou 4C, CB ve dvojmoci nesou-
+měřitelné, součet čtverců činíce změrným, pravoúhelník pak středním
+(X. xxxIx.). Ježto tedy součet 40*4- CB? je změrný, tedy změrné jest
+i DL; pročež i DM je změrná a s DE dle délky souměřitelná. Dále,
+ježto 2 AC'X CB, t. j. MF, je střední a přistaveno ke změrné ML,
+změrná tedy jest i MG a s DE dle délky nesouměřitelná (X. xxI1.);
+pročež i DM je s MG dle délky nesouměřitelná. Tedy DM, MG jsou
+změrné, jen ve dvojmoci souměřitelné; pročež DG je dvoučástnice.
+
+Má se dokázati, že také čtvrtá
+
+=== PAGE 105L ===
+to
+o
+to
+
+D M N 6 Podobně zajisté jako dříve doká-
+žeme, že DM> NGaDĎDKxKM== MN.
+Ježto tedy AC* je s CB* nesouměřitelné,
+s proto nesouměřitelné jest i DH s KL;
+F HL 0 F atak i DK je s KM nesouměřitelná.
+Když pak jsou dvě přímky nestejné a
+k větší se přistaví rovnoběžník rovný
+ACB čtvrtině čtverce přímky menší, tak aby
+se mu nedostávalo doplňku čtvercového,
+a dělí ji v části nesouměřitelné, rozdíl
+čtverců jejich bude čtverec přímky s delší nesouměřitelné dle délky
+(X xvm.); tedy DW*> MG? o čtverec přímky s DM nesouměřitelné.
+Také jsou DM, MG změrné, jen ve dvojmoci souměřitelné, a DM
+
+jest souměřitelná s danou změrnou DE.
+Tedy DG je dvoučástnice čtvrtá (vým. druhých č. 4.); což právě
+
+bylo dokázati.
+
+LXIV.
+
+Čtverec základnice útvaru změrného a středního
+přistavený*“) ke změrné šířkou činí dvoučástnici
+pátou.
+
+Základnicí útvaru změrného a středního budiž AB, jsouc rozdě-
+lena v úsečky v C, tak aby delší byla AC, a dána buď změrná DE,
+a k DE přistavme útvar DF stejný s 4B?, šířkou činící DG ; pravím,
+že DG je dvoučástnice pátá.
+
+Upravme totéž iako před tím. Ježto tedy AB jest základnice
+útvaru změrného a středního, jsouc rozdělena v C, tedy AC, CB jsou
+
+ve dvojmoci nesouměřitelné a součet čtverců
+D KM AN © jejich je střední, pravoúhelník pak změrný
+(X. xe). Ježto tedy AC* 4 CB? je střední,
+střední tedy jest DL; a tak DM je změrná
+a dle délky nesouměřitelná s DE (X. xxm.).
+Dále, ježto změrné jest 2 AC x CB, t. j. MF,
+změrná tedy jest MG a s DE souměřitelná.
+Pročež DM je s MG nesouměřitelná; tedy
+A c B DM, MG jsou změrné, jen ve dvojmoci sou-
+měřitelné; a tak DG je dvoučástnice.
+
+Pravím ovšem, že i pátá.
+
+Podobně totiž dokážeme, že DKX KM= MN* a že DK je s KM
+dle délky nesouměřitelná; tedy DWM*>> MG? o čtverec přímky s DM
+nesouměřitelné (X. xvmm.). I jsou DM, MGC jen ve dvojmoci soumě-
+řitelné, a kratší MG s DE dle délky souměřitelná.
+
+Tedy DG je dvoučástnice pátá (vým. druhých č. 5.); což právě
+bylo dokázati,
+
+LXv.
+
+Čtverec základnice dvou útvarů středních přista-
+vený*%) ke změrné šířkou činí dvoučástnici šestou.
+
+=== PAGE 105R ===
+08
+
+Základnicí dvou útvarů středních budiž AB, jsouc rozdělena v C,
+změrnou pak budiž DE, a k DE přístavme útvar DF stejný s AB"
+šířkou činící DG; pravím, že DG je dvoučástnice šestá.
+
+Nuže upravme totéž jako dříve. A ježto AB jest základnice dvou
+útvarů středních, jsouc rozdělena v C, tedy AC, CB jsou ve dvoj-
+moci nesouměřitelné a součet čtverců
+jejich je střední a také součet čtverců 7 KM N G6
+jejich s pravoúhelníkem nesouměřitelný
+(X. xL1.), a tak dle důkazů předešlých
+DL i MF jsou střední. A jsou přistaveny |=
+
+ke změrné DE; změrná tedy jest DM H L O0 P
+i MG a s DE dle délky nesouměřitelná.
+
+A ježto součet AC* + CB je s 2 AC X CB A c B
+nesouměřitelný, tedy DL je s MF ne- -4-.-.ami--
+
+souměřitelné. Pročež i DM jest nesou-
+měřitelná s WG; tedy DM, MG jsou změrné, jen ve dvojmoci soumě-
+řitelné ; proto DG je dvoučástnice.
+
+Pravím ovšem, že také šestá.
+
+Podobně zajisté opět dokážeme, že DK'X KM= MN* a že DK
+je s KM dle délky nesouměřitelná; a z téže příčiny ovšem DM*> MG?
+o čtverec přímky s DM dle délky nesouměřitelné (X. xvIm.). A žádná
+z úseček DM, MG není dle délky souměřitelná s danou změrnou DZ.
+
+Tedy DC je dvoučástnice šestá (vým. druhých č. 6); což právě
+bylo dokázati.
+
+LXVI.
+
+Přímka s dvoučástnicí dle délky souměřitelná
+isamaje dvoučástnice a v pořadí táž.
+
+Dvoučástnicí budiž 4B a s AB dle délky souměřitelnou budiž
+CD; pravím CD je dvoučástnice a v pořadí táž jako AB.
+
+Nuže, ježto 4B je dvoučástnice, rozdělena buď ve své části v F
+a větší částí budiž AF; AF, EB jsou tedy změrné, jen ve dvojmoci
+souměřitelné (X. xxxvr.). Učiňmež, aby se měla AB: 0D =
+AE:CF (VI. xm); tedy také zbývající EB : FD= AB : (D. AB
+však je s CD dle délky souměřitelná;
+
+souměřitelná tedy je též AF s CF a EB A E B
+
+s FD. 1 jsou AE, EB změrné; změrné mmm
+
+jsou tedy též CF, FD. A ježto AE:CF =
+
+EB:FD, střídavě tedy AE:EB= CF: FD. [od PF D
+
+Avšak AZ, ZB jsou jen ve dvojmoci M
+souměřitelné ; pročež i CF, FD jsou jen
+ve dvojmoci souměřitelné. A jsou změrné; tedy CD je dvoučástnice.
+
+Pravím ovšem, že je v pořadí táž jako AB.
+
+Neboť rozdíl čtverců AF? a EB* je buďto čtverec přímky s AE
+souměřitelné nebo nesouměřitelné. Jestli tedy rozdíl čtverců AE*, EB*
+čtverec přímky s AF souměřitelné, také CPF* bude větší než FD?
+o čtverec přímky s CF souměřitelné (X. x1v.). A jestli 4E souměři-
+telná s danou změrnou, také C/' bude s ní souměřitelná (X. xn.), a
+
+=== PAGE 106L ===
+204
+
+z té příčiny jsou AB i CD dvoučástnice první, t. j. v pořadí tytéž.
+Pakli EB jest souměřitelná s danou změrnou, také FD je s ní sou-
+měřitelná, a z té příčiny opět bude (CZ) v pořadí táž jako 48; neboť
+obě budou dvoučástnice druhé. Pakli žádná z -úseček AE, EB není
+souměřitelná s danou změrnou, žádná z úseček C/, FD nebude s ní
+souměřitelná (X. m1.), a obě jsou (dvoučástnice) třetí. Pakli AE? > EB?
+o čtverec přímky s AZ nesouměřitelné, také (CF?*> FD? o čtverec
+přímky s CF nesouměřitelné (X. xrv.). A jestli 4 souměřitelná s danou
+změrnou, také CF je s ní souměřitelná (X. xrr.), a obě jsou čtvrté.
+Pakli EZ, též FD, a obě jsou páté. Pakli žádná z úseček AZ, EB,
+také žádná z úseček APB, EB, také žádná z úseček CF, FD není sou-
+měřitelná s danou změrnou, i budou obě šesté (vým. druhé).
+
+A tak přímka s dvoučástnicí dle délky souměřitelná je dvou-
+částnice a v pořadí táž; což právě bylo dokázati.
+
+LXVII.
+
+Přímka s dvoustřednicí dle délky souměřitelná
+isamaje dvoustřednice a v pořadí táž.
+Dvoustřednicí budiž AB a s AB dle délky souměřitelnou buď
+CD; pravím, že CD je dvoustřednice a v pořadí táž jako AB.
+Nuže, ježto 48 je dvoustřednice, rozdělena buď ve své střednice
+v W; AE, EB jsou tedy střední, jen ve dvojmoci souměřitelné.
+l učiňme, aby se měla 4B:CD= AF: CF; tedy také zbývající EB: FD =
+AB:CD. AB však dle délky souměřitelná
+
+A E B s CD, souměřitelná tedy jak AE tak EB
+vu is CFis FD. Avšak AH, EB jsou střední ;
+
+střední tedy též CF, FD. A ježto AE: EP
+
+= CF: FD a jen. ve dvojmoci souměři-
+c V2i D telné jsou AE, EB, také CF, FD jsou
+
+jen ve dvojmoci souměřitelné. Bylo pak
+dokázáno, že také střední; tedy CD je dvoustřednice.
+
+Pravím ovšem, že je také v pořadí táž jako AB.
+
+Neboť ježto AE: BB —= CF : FD, tedy též A? : AE X Eč =
+CF*:CF>x FD; střídavě AB? :CP = AB>xEB:CF>x FD. Avšak AB,
+CF* jsou souměřitelné; tedy souměřitelné jsou též součiny 4E x EB,
+CF'X FD(X. x1.). Jestli tedy 4E'X EB změrné, také CF'X FD je změrné
+(a z té příčiny jest přímka dvoustředníce první); pakli střední, střední;
+a obě přímky jsou (dvoustřednice) druhé (X. xxxvII. xxxVIII.).
+
+A proto CD bude v pořadí táž jako AB; což právě bylo do-
+kázati.
+
+LXvIli.
+
+Přímka s nezměrnou větší souměřitelná i sama
+jest nezměrná větší.
+
+Nezměrnou větší budiž AB, a s AB souměřitelnou buď CD;
+pravím, že CD jest nezměrná větší.
+
+=== PAGE 106R ===
+206
+
+Budiž AB rozdělena v E; AE, EB jsou tedy ve dvojmoci ne-
+souměřitelné a součet čtverců jejich je změrný, pravoúhelník pak
+střední (X. xxxIx.); a učiňme totéž jako dříve. A ježto
+AB:CD = AE: CF, rovněž AB:CD = EB:FD, tedy též
+dp:Cr= BB:RD. Avšak AB je s CD souměřitelná; 4 Né
+souměřitelná je tedy též AE i EB s CF i FD. A ježto
+AE:CF= EB:FD, také střídavě AE: EB = CF: FD;
+pročež i součetně AB: BE — 0D:DF; tedy rovněž
+AB?: BE*— CD*: DF*. Podobně zajisté dokážeme, že též F
+AB?: AE*= CD*:CF*. Tedy také ABP: (4E* 4+ EB) =
+CD% (CF* 4 FD. Pročež i střídavě AB: CD*=(AEF'4+ E
+EBY:(CF*4- FD?). Avšak AB* je s CD* souměřitelné; D
+tedy souměřitelné jest i ABR4 BB" s CF*4 FDP. I jest
+AES- EB? spolu změrné, i CF*4- FD? je tedy spolu
+změrné. Podobně pak i 24EX HEB je souměřitelné B
+s 2CFX FD. A 2 AE 'X EB je střední ; střední tedy též
+2 CFX FD. Proto CF, FD jsou ve dvojmoci nesouměřitelné (X. x111 )
+a součet čtverců jejich je spolu změrný a pravoúhelník střední; pročež
+celá CD jest nezměrná řečená větší.
+
+Tedy přímka s nezměrnou větší souměřitelná jest nezměrná větší;
+což právě bylo dokázati.
+
+LXIX.
+
+Přímka se základnicí útvaru změrného a střed-
+
+ního souměřitelná jest i (sama) základnice útvaru
+změrného a středního.
+
+Základnicí útvaru změrného a středního budiž AB, a s 4B sou-
+měřitelnou buď CD; má se dokázati, že i CD jest zá-
+kladnice útvaru změrného a středního. A c
+Rozdělena budiž AB ve své úsečky V E; tedy AE,
+EB jsou ve dvojmoci nesouměřitelné a součet čtverců
+jejich je středním pravoúhelník však změrný (X. xL.);
+a upravme totéž jako dříve. Podobně zajisté dokážeme, P
+že také CF, FD jsou ve dvojmoci nesouměřitelné a že
+AE*4+ EB? je s CF* 4 FD? souměřitelné, součin: pak E D
+AE>x EB s CFX FD; a tak i součet CF* 4+ FD? je
+střední, CF XFD však změrné.
+Tedy CD jest základnice útvaru změrného a střed-
+ního; což právě bylo dokázati.
+
+LXX.
+
+Přímka se základnicí dvou útvarů středních sou-
+měřitelná jest základnice dvou útvarů středních. ©
+
+Základcicí dvou útvarů středních budiž AB, a s AB souměři-
+telná buď CD; má se dokázati, že také CD jest základnice dvou
+útvarů středních.
+
+=== PAGE 107L ===
+206
+
+TA Nuže, ježto AB jest základnice dvou útvarů střed-
+ních, rozdělena buď ve své úsečky v E; AE, EB jsou
+tedy ve dvojmoci nesouměřitelné a součet čtverců jejich
+střední a pravoúhelník střední a rovněž součet 4E* 4+ EB?
+
+Cs AFEX EB* nesouměřitelný (X. xL1.); i upravme totéž
+jako dříve. Podobně zajisté dokážeme, že také CF, FD
+jsou ve dvojmoci nesouměřitelné a že souměřitelné jest
+
+IE AE EB? s CPA FD: a AEXEB s CFX FD;
+
+pročež i součet CF* 4 FD? je střední i CF X FD střední
+
+a mimo to CF*+ FD? s CF'X FD nesouměřitelné.
+
+Tedy CD jest základnice dvou útvarů středních ;
+což právě bylo dokázati.
+
+Když se přidruží?“) útvar změrný ke střednímu,
+vznikají čtyři přímky nezměrné: buď dvoučástnice
+nebo dvoustřednice první nebo nezměrná větší nebo
+základnice útvaru změrného a středního.
+
+Změrným útvarem budiž AB, středním pak CD; pravím, že
+přímka ve dvojmoci s útvarem AD stejná jest buďto dvoučástnice
+nebo dvoustřednice první nebo nezměrná větší nebo základnice útvaru
+změrného a středního.
+
+Neboť 4AB> CD neb 4B< CD. Budiž dřive AB>CD; a dána
+buď změrná EF a k EF přistavme EG Stejné s 4B, šířkou činící EH;
+a přistavme k EF (t. j. k HC) útvar HI stejný s DC, šířkou činicí
+HE. A ježto 4B je změrné a stejné s WG, změrné tedy také EG.
+A jest přistaveno k ZF, šířkou činíc
+£H; EH tedy je změrná a s EF dle
+délky souměřitelná (X. xx.). Dále ježto
+CD je střední a stejné s H7, střední
+tedy jest i HI. A jest přistaveno ke
+změrné EF, šířkou činíc HK; HK je
+tedy změrná a dle délky inesouměři-
+telná s EF (X. xx11). A ježto CD je
+střední, AB však změrné, tedy AB
+F G J je s CD nesouměřitelné; a tak i EG
+
+jest nesouměřitelné s HT. Avšak
+
+BD EG: HI= EH: HK; pročež EH je
+
+s HK dle délky nesouměřitelná. A obě
+
+jsou změrné; tedy EZH, HK jsou změrné, jen ve dvojmoci souměři-
+telné; jest tedy ZK dvoučástnice, jsouc rozdělena v H. A ježto
+AB>> CD, avšak 4B— EG a CD= HI, tedy též EG > HI; pročež
+i UH> HK. Buďto tedy EH*>> HK? o čtverec přímky s EH dle délky
+souměřitelné nebo nesouměřiítelné. — Budiž dříve větší o čtverec sou-
+
+A C oj H «
+
+27) Ve způsobě obdélníkův, aby jednu stranu měly společnou.
+
+=== PAGE 107R ===
+měřitelné; a delší ME jest souměřitelná s danou změrnou EF; tedy
+ZK je dvoučástnice první (vým. druhých č. 1.). EF. pak je změrná;
+když pak útvar objímají přímka změrná a dvoučástnice první, přímka
+ve dvojmoci s útvarem stejná je dvoučástnice (X. LIv.). Přímka tedy
+ve dvojmoci s ET stejná je dvoučástnice; a tak i přímka stejná ve
+dvojmoci s AD dvoučástnice jest. — Nuže buď již EH*>> HK*
+o čtverec přímky s EH nesouměřitelné; a delší EA jest dle délky
+souměřitelná s danou změrnou EF; pročež EK je dvoučástnice čtvrtá
+(vým. druhých č. 4.). EF pak je změrná; když pak útvar objímají
+změrná a dvoučástnice čtvrtá, přímka ve
+
+dvojmoci s útvarem stejná jest nezměrná A C
+
+řečená větší (X. Lvmn.). Tedy přímka ve
+dvojmoci stejná s útvarem EI jest nezměrná
+větší ; a tak i přímka ve dvojmoci stejná
+s AD jest nezměrná větší.
+
+Nuže buď již AB < CD, tedy též Ma] D
+EG < HI a taki EH< HK. Avšak HK?>
+EH* buď o čtverec přímky s HK souměři- z
+telné nebo nesouměřitelné. Dříve buď větší z G
+o čtverec přímky souměřitelné dle délky;
+a kratší £ZH je dle délky souměřitelná s da- :
+nou změrnou EF; tedy EK je dvoučást- x JJ
+nice druhá (vým druhých č. 2.). EF pak
+je změrná; když pak útvar objímají přímka změrná a dvoučástnice
+druhá, přímka ve dvojmoci s útvarem stejná je dvoustřednice první
+(X. Lv.). Pročež přímka ve dvojmoci stejná s EI je dvoustřednice
+první; a tak i přímka ve dvojmoci stejná s AD je dvoustřednice
+první. — Nuže již buď HK?*>> HE* o čtverec přímky s HK nesoumě-
+řitelné. A kratší EH jest souměřitelná s danou změrnou EF; EK je
+tedy dvoučástnice pátá (vým. druhých č. 5.). EF pak je změrná; když
+pak útvar objímají přímka změrná a dvoučástnice pátá, přímka ve
+dvojmoci s útvarem stejná jest základnice útvaru změrného a střed-
+ního (X. Lv1ii.); a tak i přímka ve dvojmoci stejná s útvarem AD
+jest základnice útvaru změrného a středního.
+
+Když se tedy přidruží útvar změrný ke střednímu, vznikají čtyři
+přímky nezměrné: buďto dvoučástnice nebo dvoustřednice první nebo
+nezměrná větší nebo základnice útvaru změrného a středního; což
+právě bylo dokázati.
+
+LXXII.
+
+Když se ksobě přidruží?") dva útvary střední, ve-
+spolek nesouměřitelné, ze dvou zbývajících přímek*8)
+stanou se nezměrné: buďto dvoustřednice druhánebo
+základnice dvou útvarů středních.
+
+Buďte k sobě přidruženy dva útvary střední AB, CD, vespolek
+
+8) Kromě strany společné a jejích rovnoběžek, s ní stejných.
+
+=== PAGE 108L ===
+208
+
+nesouměřitelné; pravím, že přímka ve dvojmoci s AD stejná jest
+buďto dvoustřednice druhá nebo základnice dvou utvarů středních.
+Neboť buďo AB>CD nebo 4B< CD. Budiž dříve třebas
+AB>> CD; a dána buď změrná EF, a k-EF přistavmež útvar ZG
+s AB stejný, šířkou činící EH, a s CD stejný HI, šířkou činící HK.
+A ježto 4B i CD jsou střední, střední
+
+A [0 jsou tedy též EKG i HI. A jsou při-
+staveny ke změrné FE, šířkami činíce
+EH, HK; pročež EHi HK jsou změrné
+a s ZF dle délky nesouměřitelné
+(X. xxm1.). A ježto AB je s CD ne-
+
+a D souměřitelné a A4B= EG, CD—= Hl,
+tedy nesouměřitelné je též EG s HI.
+E P Avšak FG:BI—= EH: HK; pročež EH
+
+je s HKdle délky nesouměřitelná. Tedy
+ZH, HK jsou změrné, jen ve dvoj-
+H G moci souměřitelné; pročež EK je
+K“ J dvoučástnice. Avšak EH* — HĚ?
+o čtverec přímky s EH souměřitelné
+nebo nesouměřitelné. Budiž dříve větší o čtverec přímky dle délky
+souměřitelné. A není ani EH ani HK dle délky souměřitelná s danou
+změrnou EP; tedy EK je dvoučástnice třetí (vým. druhých č. 3.). EF
+pak je změrná; když pak útvar objímají přímka změrná a dvoučást-
+nice třetí, přímka ve dvojmoci s útvarem stejná je dvoustřednice druhá
+(X. zvr.). Tedy přímka ve dvojmoci stejná s El1,t.j. s AD, je dvoustřednice
+druhá. — Nuže buď jíž EH*> HK* o čtverec přímky s EH nesou-
+měřitelné I jsou EH i Hk dle délky nesouměřitelné s ZF; tedy ZK
+je dvoučástnice šestá (vým. druhých č. 6.). Když pak útvar objímají
+přímka změrná a dvoučástnice šestá, přímka ve dvojmoci s útvarem
+stejná jest základnice dvou útvarů středních (X. LIX.). A tak i přímka
+ve dvojmoci stejná s AD jest základnice dvou útvarů středních.
+(Podobně zajisté dokážeme, i když AB< CD, že přímka ve dvoj-
+moci s AD stejná buď je dvoustřednice druhá nebo základnice dvou
+útvarů středních)
+Když se tedy k sobě přidruží dva útvary střední, vespolek ne-
+souměřitelné, ze dvou zbývajících přímek stanou se nezměrné: buďto
+dvoustřednice druhá nebo základnice dvou útvarů středních.
+
+Přímka dvoučástná a nezměrné od ní odvozené ani se střednicí
+ani navzájem nejsou totožné. Neboť čtverec přímky střední přistavený
+ke změrné šířkou činí přímku změrnou a nesouměřitelnou dle délky
+s tou, k níž jest přistaven (X. xx11.). Čtverec pak dvoučástnice při-
+stavený ke změrné, šířkou činí dvoučástnici první (X. Lx.). A čtverec
+dvoustřednice první přistavený ke změrné šířkou činí dvoučástnici
+druhou (X. LxI.). Čtverec pak dvoustřednice druhé přistavený ke
+změrné šířkou činí dvoučástnici třetí (X. Lx11). A čtverec nezměrné
+větší přistavený ke změrné šířkou činí dvoučástnici čtvrtou (X. Lxmr).
+Ctverec pak základnice útvaru změrného a středního přistavený ke
+změrné šířkou činí dvoučástnici pátou (X. LxrIv.). A čtverec základnice
+
+=== PAGE 108R ===
+09
+
+dvou útvarů středních přistavený ke změrné šířkou činí dvoučástnici
+šestou (X. Lxv.). Řečené pak šířky liší se jak od přímky prvotní tak
+
+navzájem ; od prvotní, poněvadž je to změrná, navzájem pak, ježto .
+
+v pořadí nejsou tytéž; a tak i samy přímky nezměrné navzájem se liší.
+
+LXXIII.
+
+Když se oddělí od přímky změrné změrná, jen ve
+dvojmoci s celou souměřitelná, zbývající část jestne-
+změrřná; i nazývej se úsečnicí.
+
+Nuže budiž od změrné AB oddělená změrná BC jen ve dvoj-
+moci s celou souměřitelná; pravím, že zbývající AC jest nezměrná
+řečená úsečnice.
+
+Neboť ježto AB je s BC dle délky nesouměřitelná a AB: BC=
+AB*: AB 'X BC, tedy nesouměřitelné jest
+AB* s AB'X BC. Avšak s AB% souměři-
+telné jsou čtverce AB? BC3 (X. xv.) a
+s AB'X BC souměřitelné jest 2 AB'x BC.
+A jelikož 45? + BOC—= 2AB'X BC+ CA?
+(II. vir.), tedy též se zbývajícím AC? nesouměřitelné jest AB*+ BC.
+Avšak A4B*4 BC? je změrné; tedy AC jest nezměrná; nazývej se
+úsečnicí. Což právě bylo dokázati.
+
+La
+A C B
+
+LXXIV.
+
+Když se od přímky sřední oddělí střední, jen ve
+dvojmoci s celou souměřitelná, objímající s ce-
+lou útvar změrný, zbývající část jest nezměrná;
+
+i nazývej se střednicovou úsečnicí první. [B
+
+Nuže budiž od přímky střední 48 oddělena střední BC,
+jen ve dvojmoci s AB souměřitelná, s 4B však činící útvar
+změrný AB'X BC; pravím, že zbývající AC jest nezměrná;
+i nazývej se střednicovou úsečnicí první.
+
+Neboť, ježto 4B, BC jsou střední, střední jsou i čtverce
+AB*?“, BC*. Změrné však 2A4B'X BC; tedy AB? BC? je
+s 24B'X BC nesouměřitelné; pročež i se zbývajícími 4C* jest +
+2 AB 'X BC nesoumeřitelné, ježto, když i s jednou částí celek
+jest nesouměřitelný, i prvotní veličiny budou nesouměřitelné
+(X. xv1.). Avšak 2 4B'X BC je změrné, proto AC* jest ne-
+změrné. Tedy AC jest nezměrná; i nazývej se střednicovou
+úsečňicí první.
+
+LXXV.
+
+Když se od přímky střední oddělí střední, jen ve
+d vojmoci s celou souměřitelná, objímající s celou
+útvar střední, zbývající část jest nezměrná; i nazývej
+s e střednicovou úsečnicí druhou.
+14
+
+=== PAGE 109L ===
+210
+
+Nuže budiž od přímky střední AB oddělena střední BC, jen ve
+dvojmoci s celou A8 souměřitelná, objímající však s celou AB útvar
+střední AB 'X BC (X. xxvimn.); pravím, že zbývající AC jest nezměrná;
+i nazývej se střednicovou úsečnicí druhou.
+
+Nuže dána buď změrná DI, a k 2! přistavmež útvar DH stejný
+s AB?*4+ BC!, šířkou činící DG, a přistavme k DI útvar DH stejný
+s 2 ABX BC, šířkou činící DF; zbývající tedy FE AC? (II. vrr.).
+A ježto čtverce AB* i BC? jsou střední a souměřitelné, tedy střední
+jest i DE, a přistaveno jest ke změrné DI, šířkou činíc DG; změrná
+tedy jest i DG a s DI dle délky nesouměřitelná. Dále, ježto 4B X BC
+je střední. tedy též 2 A48'X BC je střední.
+A c B A je stejné s DH; pročež i DH je střední.
+mmm A jest přistaveno ke změrné DI, šířkou
+činíc DF; tedy DF je změrná a s DI dle
+D F G délky nesouměřitelná (X. xxmm). A ježto
+AB, 'BC jsou jen ve dvojmoci souměřitelné,
+tedy AB je s BC dle délky nesouměřitelná;
+pročež nesouměřitelný jest i čtverec AB?
+s-A4B'X BC. Avšak s 4B*% souměřitelné jest
+J H g AB*+4 BC" (X. xv.), a s 4B'X BC soumě-
+řitelné jest 2 AB 'X BC; tedy 2 AB'X BC je
+s AB*4 BC? nesouměřitelné. Avšak 4B*+ BC*— DE a 2AB'X BC =
+DH. Tedy DE je s DH nesouměřitelné. A DE:DH= GD: DF, pročež
+GD je s DF nesouměřitelné. A obě jsou změrné; tedy GD, DF jsou
+změrné jen ve dvojmoci souměřitelné; proto FG jest úsečnice
+(X. LxxmI.). DI však je změrná; útvar pak objímaný přímkou změrnou
+a nezměrnou jest nezměrný (X. xx.)) a přímka s ním ve dvojmoci
+stejná nezměrná jest. A 4C*— FE; tedy AC jest nezměrná. I nazývej
+se střednicovou úsečnicí druhou; což právě bylo dokázati.
+
+LXXVI.
+
+Když se oddělí od přímky přímka, ve dvojmoci
+s celou nesouměřitelná, as celou činí zároveň součet
+čtverců změrný, pravoúhelník pak střední, zbývající
+část nezměrná jest; i nazývejse nezměrnou menší.
+
+Nuže budiž od přímky AB oddělena BC ve dvojmoci s celou
+nesouměřitelná, vyhovujíc daným podmínkám (X. xxxIm.); pravím,
+že zbývající AC jest nezměrná řečená
+R MR , |“ menší.
+
+A c B Neboť, ježto 4B*4 BC? je změrné
+a 2AB'X BC střední, tedy AB* + BC?
+je s 2 AB 'X BC nesouměřitelné, a zvratně se zbývajícím AC? nesou-
+měřitelné jest ABR + BOR (X. xvri.). Avšak AB 4 BC je změrné;
+pročež AC? jest nezměrné. Tedy AC jest nezměrná;. i nazývej se ne-
+
+změrnou menší; což právě bylo dokázati.
+
+=== PAGE 109R ===
+2
+
+LXXVII.
+
+Když se oddělí od přímky přímka, ve dvojmoci
+s celou nesouměřitelná, as celou činí součet čtverců
+střední a dvojnásobný pravoúhelník změrný,
+zbývající část nezměrná jest; i nazývej se základ- p
+dnicí útvaru se změrným celku střednímu rovného.
+
+Nuže budiž od přímky AB oddělena přímka BC, ve dvoj-
+moci s AB nesouměřitelná, vyhovujíc daným podmínkám
+(X. xxxrv.); pravím, že zbývající 4C je svrchu řečená ne-
+změrná.
+
+Neboť, ježto 4B*-4 BC? je střední a 2 AB'X BC změrné,
+tedy 482-4 BC* je s 248 BC nesouměřitelné; tedy též
+
+zbývající AC* jest nesouměřitelné s 245X BC (X. xvr.). je
+A 2 AB X BC je změrné; tedy AC* jest nezměrné. Pročež AC
+jest nezměrná; i nazývej se základnicí útvaru se změrným
+celku střednímu rovného. . B
+
+LXXVIII.
+
+Kdyžse oddělí od přímky přímka, vedvojmocisce-
+lou nesouměřitelná, a s celou činí jak součet čtverců
+střední tak i dvojnásobný pravoúhelník střední a
+také součet čtverců s dvojnásobným pravoúhelníkem
+nesouměřitelný, zbývající část nezměrná jest; i na-
+zývej se základnicí útvaru se středním celku střednímu rovného.
+
+Nuže budiž od přímky AB oddělena přímka BC, jsouc ve dvoj-
+moci s 48 nesouměřitelná, vyhovujíc daným podmínkám (X. xxxv);
+pravím, že zbývající AC jest nezměrná řečená základnice útvaru se
+středním celku střednímu rovného.
+
+Nuže buď dána změrná DI, a k DT přistavmež útvar DZ stejný
+s A4B*-+ BC, šířkou činící DG, a oddělmež útvar DH stejný s 2 AB X BC
+(šířkou činící DF). Tedy zbytek FE=
+AC*?; a tak AC je stranou čtverce stej-
+ného s FE. A ježto AB*4+ BC? je |D P| G
+střední a stejné s DE, tedy DZ je
+střední. A přistaveno jest ke změrné
+DI, šířkou činíc DG; pročež DG je
+změrná a s DI dle délky nesouměři-
+telná. Dále, ježto 2 4B 'X BC je střední
+a stejné s DH; tedy DH je střední. 4 © "B
+A jest přistaveno ke změrné D1, šířkou |
+činíc DF; pročež také D/ je změrná ij
+as DI dle délky nesouměřitelná. A poněvadž A5% 4+ BC? je s 2 ABX BC
+nesouměřitelné, tedy též DE je s DH nesouměřitelné. A DE:DHR =
+DG: DF; pročež JG jest nesouměřitelná s DF. A obě jsou změrné;
+tedy DG, DF jsou změrné jen ve dvojmoci souměřitelné. Pročež FG
+iest úsečníce (X. Lxxmit); FA pak změrná. Útvar však objímaný
+přímkou změrnou a úsečnicí jest nezměrný (srv. X. xxvr.), a přímka
+
+14*
+
+| Eg
+
+=== PAGE 110L ===
+212
+
+vg dvojmoci s ním stejná jest nezměřná. I jest FF — AC?; tedy AC
+jest nezměrná; i nazývej se základnicí útvaru se středním celku střed-
+nímu rovného; což právě bylo dokázati.
+
+LXXIX.
+
+K úsečnici pouze jediná přísluší přímka změrná,
+s celoujén ve dvojmoci souměřitéělná.
+Úsečnicí budiž AB a k ní příslušej BC; tedy 40, CB jsou
+změrné, jen ve dvojmoci souměřitelné ; pravím, že k 4B jiná
+4 nepřísluší změrná, s celou jen ve dvojmoci souměřitelná. >
+Nuže, možno-li, příslušej BD; též 4D, BD tedy jsou jen
+ve dvojmoci souměřitelné (X. LXxIm1.). A ježto (4D* 4 DB)
+j8 -= 2A4DX DB= (4C*+CB9) — 240x CB (neboť rozdíl tu
+i onde jest A4B*% [II. v1.]); tedy střídavě (4D + DB9 — (4C*+
+CB) =2 ADX DB- 2 AC x CB. Avšak (4D* + DB)-(4C*4-
+CB*) je změrné, neboť to i ono je změrné. Pročež i 24D>x DB —
+2AC>CB je změrné; což právě jest nemožné; neboť to i ono
++0 je střední (X. xx1.), rozdíl pak útvarů středních není změrný
+(X. xxvI.). Tedy k AB jiná nepřísluší přímka změrná, s celou
+jen ve dvojmoci souměřitelná.
+Tedy k úsečnici pouze jediná přísluší: přímka změrná,
+s celou jen ve dvojmoci souměřitelná; což právě bylo dokázati.
+
+S
+
+LXxx.
+
+K střednicové úsečnici první pouze jediná pří-
+sluší přímka střední, s celou jen ve dvojmoci soumě-
+řitelná a objímající s celou útvar změrný.“
+
+Nuže buď střednicovou úsečnicí první 42 a k AB příslušej BC;
+tedy AC, CB jsou střední, jen ve dvojmoci souměřitelné a objímají
+
+útvar změrný AC'X CB (X. LxxIv.); pravím, že k AB jiná ne-
+AJ přísluší přímka střední, s celou jen ve dvojmoci souměřitelná
+a objímající s celou útvar změrný.
+
+Nuže, možno-li, příslušej také DB; tedy: 4D, DB jsou
+Bi střední, jen ve dvojmoci souměřitelné, a objímají útvar změrný
+AD DB. A ježto (4D* 4+ DB?)— 2 ADx DB—= (4C*+ CB)
+— 2 A4C'XCB (neboť tu i onde je týž rozdíl 48? [II. var.]);
+tedy střídavě: (4D* 4+ DB? — (404 CB) — 2 ADX DB—
+2A4C'X CB. Avšak 24DX DB—2ACxX CB je změrné, neboť
+to i ono je změťtné Pročež také (AD + DB) — (4C* + CB)
+ci je změrné; což právě jest nemožné; neboť obojí je střední
+(X. zxxIv.); Rozdíl pak útvarů středních není změrný (X. xxvI.).
+
+DL Tedy k střednicové úsečnici první pouze jediná přísluší
+přímka střední, s celou jen ve dvojtnocí souměřitelná a objí-
+mající s celóu útvar změrný; což právě bylo dokázati.
+
+=== PAGE 110R ===
+2019
+
+LXXXI.
+
+K střednicové úsečnici druhé pouze jediná pří-
+sluší přímka střední, s celou jen ve dvojmoci soumě-
+řitelná a objímající s celou útvar střední.
+
+Střednicovou úsečnicí druhou budiž AB a k AB příslušej BC;
+tedy AC, BC jsou střední, jen ve dvojmoci souměřitelné, a objímají
+útvar střední AC>< CB (X. Lxxv.); pravím, že k AB jiná nebude pří-
+slušeti přímka střední, s celou jen ve dvojmoci souměřitelná a objí-
+mající s celou útvar střední.
+
+Nuže, možno-li, příslušej 5D; tedy též AD, DB jsou střední,
+jen ve dvojmoci souměřitelné, a objímají útvar střední AD'X DB.
+I buď dána změrná EF, a k EFpřistavmež útvar EG stejný s AC* 4- CB?,
+šířkou činící EM; oddělmež útvar HG stejný s 2.4C>< CB, šířkou či-
+nící HM; tedy zbývající EL == AB*; a tak AB je
+stranou čtverce stejného s EL. Opět již přistavme „| p cp
+k EF útvar EI stejný s AD?* 4 DB*, šířkou činící -4m
+z aá jest pak rovněž EL = AB?; zbývající tedy HI— F £
+
+2 ADX DB (II. vn). A ježto AC, CB jsou střední, Z H
+střední tedy také jest AC 4 CB A AC +4- CB*= KG;
+pročež i EG je střední. A přistaveno jest ke změrné
+EF, šířkou činíc EM; tedy EM je střední a s E/' dle
+délky nesoumětitelná. Dále, ježto AC >< CB je střední,
+též 2 AC >< CB je střední (X. xxm1. důsl.). A je stejné
+s HG; tedy též HG je střední. A jest přistaveno ke G W
+změrné EF, šířkou činíc HM; pročež i 7M je změrná
+a s EF dle délky nesouměřitelná. A ježto. AC, CB 7 v
+jsou jen ve dvojmocí souměřitelné, tedy AC je s CB
+dle délky nesouměřitelná. Avšak AC:CB== AC*: A0 >< CB; pročež
+AC? je s AC'X CB nesouměřitelné. Avšak s AC? jest souměřitelné
+AC* 4+ CB? a s AC >< CB souměřitelné jest 2 4C X CB; tedy 4C* 4+ BC?
+je s 2 4C'X CB nesouměřitelné. I jest AC? 4+ CB*= EG a 2ACX CB=
+GH; pročež EG je s GH nesouměřitelné. A EG: HG — EM : HM;
+tedy EM je s HM dle délky nesouměřitelná. A obě jsou změrné;
+proto EM, MH jsou změrné, jen ve dvojmoci souměřitelné. Tedy EH
+jest úsečnice (X. Lxxm.), a přísluší k ní HM. Podobně zajisté doká-
+žeme, že též HN k ní přísluší; tedy k úsečnici jiná a jiná přísluší
+přímka, s celou jen ve dvojmoci souměřitelná; což právě jest ne-
+nemožné (X LxxIXx.).
+
+Tedy k střednicové úsečnici druhé pouze jediná přísluší přímka
+střední, s celou jen ve dvojmoci souměřitelná a objímající s celou
+útvar střední; což právě bylo dokázati.
+
+LXXXII.
+
+K nezměrné menší pouze jediná přísluší přímka
+ve dvojmoci s celou nesouměřitelná, činící s celou
+součet čtverců změrný a dvojnásobný pravoúhelník
+střední.
+
+=== PAGE 111L ===
+214
+
+Nezměrnou menší budiž AB, a k AB příslušej BC; tedy AC,
+
+CB jsou ve dvojmoci nesouměřitelné a činí součet čtverců změrný a
+
+dvojnásobný pravoúhelník střední (X. Lxxvr.);
+
+A B C Dp pravím, že k AB jiná přímka nebude pří-
+
+|mmmmmhmmmmm—m———m slušeti týmž podmínkám vyhovující.
+
+Nuže, možno-li příslušej BD; tedy též
+
+AD, BD jsou ve dvojmocíi nesouměřitelné, vyhovujíce svrchu řečeným
+
+podmínkám. A ježto (4D PB) — (402 + CB) = 2ADX DB—
+
+2ACxXxCB a (AD*+ DB) — (4C* CB?) je změrné (neboť to i ono
+
+je změrné), také tedy 2 4D x DB—2 AC 'X CB je změrné, což právě
+jest nemožné (X. XxvI.), neboť obojí je střední.
+
+Tedy k nezměrné menší pouze jediná přísluší přímka ve dvoj-
+moci 's celou nesouměřitelná a činící s celou součet čtverců zároveň
+změrný, dvojnásobný pak pravoúhelník střední; což právě bylo do-
+kázati.
+
+LX XXIII.
+
+K základnici útvaru se změrným celku střednímu
+rovného pouze jediná přísluší přímka ve dvojmoci
+s celou nesouměřitelná, činící s celou součet čtverců
+střední a dvojnásobný pravoúhelník změrný.
+
+Základnicí útvaru se-změrným celku střednímu rovného budiž
+AB a k AB příslušej BC; tedy AC, CB jsou ve dvojmoci nesoumě-
+řitelné, daným podmínkám vyhovujíce (X. zxxviL); pravím, že k AB
+nebude jiná přímka příslušetí týmž pod-
+
+A B C p mínkám vyhovující.
+mmmmmmmmmm———MH Nuže, možno-li;, příslušej BD; tedy
+též přímky AD, DB jsou ve dvojmoci ne-
+souměřitelné, daným podmínkám vyhovujíce. Ježto tedy stejně jako
+před tím (X. rxxxn) AD? L DB9) (40 + CB) = 2 ADx DB —
+2 AC>x CB, avšak 24D wĎŘDB— 2 AC CB je změrné (neboť to i ono
+je změrné); tedy též (4D* + DB) — (4C: 7 CB) je změrné; což
+právě jest nemožné, neboť to i ono je střední (X. xxvr.). Tedy k AB
+nebude jiná příslušeti přímka ve dvojmoci s celou nesouměřitelná a
+vyhovující s celou svrchu řečeným podmínkám; tedy bude příslušeti
+
+pouze jediná; což právě bylo dokázati.
+
+LXXXIV.
+
+K základnici útvaru se středním celku sřednímu
+rovného pouze jediná přísluší přímka ve dvojmoci
+s celou nesouměřitelná, činící s celou součet čtverců
+střední a dvojnásobný pravoúhelník střední a také
+se součtem čtverců nesouměřitelný.
+
+Základnicí útvaru se středním celku střednímu rovného budiž
+AB, a k ní příslušej BC; tedy AB, CB jsou ve dvojmoci nesouměři-
+
+=== PAGE 111R ===
+216
+
+telné, vyhovujíce svrchu řečeným podmínkám. Pravím, že k AB ne-
+bude jiná přímka příslušeti oněm podmínkám vyhovující.
+
+Nuže, možno-li, příslušej BD, takže by též AD, DB byly ve
+dvojmoci nesouměřitelné a činily zároveň AD?*4- DB* středním a
+2 AD'X DB středním a rovněž 4D% 4 DB? nesouměřitelným s 2 ADX
+DB; a dána buď změrná EF, a k EF přistavmež EG stejné s 4C* + CB?,
+šířkou činící EM, a přistavme k EF útvar HG stejný s 2 4C'X CB,
+šířkou činící' HM; tedy zbývající A4B*— EL (II. v11.); tedy AB je
+strana čtverce stejného s EL. Dále
+přistayme k EF útvar EI stejný A B cpD
+s AD?* 4 DB", šířkou činící EN. Jest mmm] ————4
+pak rovněž 4B*= EL. Tedy zbývající
+2AD'X DB—=— Hl (II. vmm.). A ježto
+AC* 4 CB? je střední a stejné s EG, mm meal
+tedy též EG je střední. A jest přista-
+veno ke změrné EF, šířkou činíc EM;
+pročež EM je změrná a dle délky
+s EF nesouměřitelná (X. xx11.). Dále,
+ježto 2 4C'X CB je střední a stejné po LZ G J
+s HG, tedy též HG je střední. A jest
+přistaveno ke změrné ZF, šířkou činíc HM; pročež HM je změrná a
+dle délky s EF nesouměřitelná. A ježto AC? + CB? je s 2ACxCB
+nesouměřitelné, nesouměřitelné jesti EG s GH; tedy též EM je s UH
+dle délky nesouměřitelná. A obě jsou změrné; tedy EM, MH jsou
+změrné, jen ve dvyojmoci souměřitelné. Pročež E£EH jest úsečnice
+(X. Lxxmmu.), a k ní přísluší HM. Podobně zajisté dokážeme, že opět
+ZH jest úsečnice a že k ní přísluší HN. Tedy k úsečnici jiná a jiná
+přísluší přímka změrná, jen ve dvojmoci s celou souměřitelná; což
+dokázáno nemožným (X. LxxIx.). Nebude tedy k AZ příslušeti
+přímka jiná.
+
+"Tedy k AB pouze jediná přísluší přímka ve dvojmoci s celou
+nesouměřitelná, činící s celou součet čtverců zároveň střední a dvoj-
+násobný pravoúhelník střední a také součet čtverců jejich s dvojná-
+sobným pravoúhelníkem nesouměřitelný; což právě bylo dokázáti.
+
+Výměry třetí.
+
+1. Dána-li přímka změrná a úsečnice, když celá ve dvojmoci
+jest větší než příslušná o čtverec přímky s celou souměřitelné dle
+délky a celá jest souměřitelná dle délky s danou změrnou, nazývej
+úsečnicí první.
+
+:2. Když pak příslušná jest souměřitelná dle délky s danou
+změrnou a celá ve dvojmoci jest větší než příslušná o čtverec přímky
+s celou souměřitelné, nazývej se úsečnicí druhou.
+
+83. Když pak žádná“) není dle délky souměřitelná s danou
+
+29) T, j. ani přímka celá ani ta, která k úsečnici přísluší.
+
+=== PAGE 112L ===
+216
+
+změrnou, celá však jest ve dvojmoci větší než příslušná o čtverec
+přímky s celou souměřitelné, nazývej se úsečnicí třetí.
+
+4. Když naopak celá ve dvojmoci jest větší než příslušná o čtverec
+přímky s celou nesouměřitelné (dle délky), celá-li je dle délky sou-
+měřitelná s danou změrnou, nazývej se úsečnicí čtvrtou.
+
+S. Pak-li příslušná%), pátou.
+
+6. Pak-li žádná, šestou.
+
+LXXXxv.
+Najdi úsečnici první.
+Mějme přímku změrnou A, a buď s A dle délky souměřitelnou
+BG; změrná tedy jest i BG. A mějme dvě čísla čtvercová DH, EF,
+
+rozdíl však jejich FD nebuď čtvercový;
+BC G tedy nemá se ani ED k DF jako čtver-
+
+A cové číslo k číslu čtvercovému. I učiňme
+BD:DF= BG? :GC? (X. vr. důsl); tedy
+in | BG* je s GC* souměřitelné. 8G* však
+
+£ F Dje změrné; změrné tedy též GC*; pročež
+
+-i GC je změrná. A jelikož nemá se ED
+k DF jako čtvercové číslo k číslu čtvercovému, ani tedy BG* nemá se
+ku GC* jako čtvercové číslo k číslu čtvercovému; pročež BG je s GC
+dlé délky nesouměřitelná. A obě jsou změrné; BG, GC jsou tedy
+změrné, jen ve dvojmoci souměřitelné; pročež BC jest úsečnice
+(X. LXXxIII.).
+
+Pravím ovšem, že také první.
+
+Nuže budiž BG*—- G(C*= H*. A ježto ED: FD = BG?*:GC*; tedy
+také zvratně DE: EF=— GB?: H*. Avšak DE má se k EF jako čtver-
+cové číslo k číslu čtvercovému, neboť to i ono je čtverec; tedy též
+GB? má se k H* jako čtvercové číslo k číslu čtvercovému ; pročež
+BC je s H dle délky souměřitelná. A BG- GC'*— H?*; tedy BG jest
+ve dvojmoci větší než GC o čtverec přímky souměřitelné dle délky
+s BG. I jest celá BG souměřitelná s danou změrnou A; pročež BC
+jest úsečnice první (vým. tř. č. 1.).
+
+Tedy nalezena jest úsečnice první BC; což právě bylo nalézti.
+
+LXXXVI.
+
+Najdi úsečnici druhou.
+
+Mějme změrnou přímku A, a budiž s A dle délky souměřitelnou
+GC. Tedy GC je změrná. A mějme dvě čísla čtvercová DZ, EF,
+rozdíl však jejich DF nebuď čtvercový. I učiňmež FD:DE=CG?: G B?
+(X. vr. důsl.). Tedy CG* je s GB* souměřitelné. CG* však je změrné,
+změrné tedy jest i GB*; pročež BG je změrná. A ježto GC? nemá se
+ku GB? jako čtvercové číslo k číslu čtvercovému, CG je s GB dle
+
+3) T. je dle délky souměřitelná s danou změrnou.
+
+=== PAGE 112R ===
+M7
+
+délky nesouměřitelná. A obě jsou změrné; A
+tedy CG, GB jsou změrné, jen ve dvoj- tež
+moci souměřitelné'; pročež BC jest úseč-
+nice (X. LXXxIIL.). Bo a
+Pravím ovšem, že také druhá.
+Budiž BG- GC*— H?*. Ježto tedy H
+
+BG*:GC*= ED:DF,tedyzvratně BG: HH? H————mm
+DE:EF. I jest jak DE tak EF čtverec;
+pročež BG* má se k H* jako čtvercové E F Dp
+číslo k číslu čtvercovému ; tedy BG je že H bj
+dle délky souměřitelná. A BG- (GC =
+a tak BG jest ve dvojmoci větší než GC o čtverec přímky s BG sou-
+měřitelné dle délky. A přímka příslušná CG je s danou změrnou A
+souměřitelná ; pročež BC -jest úsečnice druhá (vým. tř. č. 2.).
+
+Tedy nalezena jest úsečnice druhá BC; což právě bylo dokázati.
+
+LXXXVII.
+
+Najdi úsečnici třetí.
+
+Mějme přímku změrnou A a mějme tři čísla W, BC, CD,. aby se
+neměla k sobě jako čtvercové číslo k číslu čtvercovému, avšak CZ
+měj se k BD jako čtvercové číslo k číslu čtvercovému, a učiňme
+B:BCO= A*:FG* a BC:CD = FG?:GH". Ježto tedy E:BC= A?: FG?,
+tedy A* je s FG? souměřitelné. A* však je změrné; proto změrné
+také FG*; FG je tedy změrná. A ježto
+se nemá E k ZC jako čtvercové číslo A
+k číslu čtvercovému, ani tedy A?* nemá mmm
+se k FG? jako čtvercové číslo k číslu
+čtvercovému; pročež A je s FG dledélky F HT G
+nesouměřitelná. Dále, ježto BC:CD =
+FG: GH?, tedy FG? je s G H* soumě-
+řitelné. FG? však je změrné; změrné tedy m- K
+též GH*; proto GH je změrná. A ježto
+BC nemá se k CD jako čtvercové číslo -az
+k číslu čtvercovému, ani tedy FG? nemá
+se ku GH* jako čtvercové číslo k číslu B D c
+čtvercovému; pročež FG je s GH ne-
+souměřitelná dle délky. A obě jsou
+změrné; tedy FG, GH jsou změrné, jen ve dvojmoci souměřitelné;
+pročež FH jest úsečnice.
+
+Pravím ovšem, že také třetí.
+
+Nebot, ježto E: BC= A*: FG* a BC:0D= FG*: HG*?, tedy stejno-
+řadně E:CD= A*: HG?. Avšak E nemá se k CD jako čtvercové číslo
+k číslu čtvercovému, ani tedy A* nemá se k HG* jako čtvercové číslo
+k číslu čtvercovému; pročež A je s GH dle délky nesouměřitelná.
+Tedy ani FG ani GH není s danou změrnou A dle délky souměři-
+telná. I budiž FG*—-GH*— K*. Ježto tedy BC:CD= FG"*: GF% tož
+zvratně BC: CD = FG*: K*. BC pak má se k BD jako čtvercové číslo
+k číslu čtvercovému; tedy také FG? má se ke K? jako čtvercové číslo
+
+=== PAGE 113L ===
+218
+
+k číslu čtvercovému. Pročež FG je s K dle délky souměřitelná, i jest
+FG ve dvojmoci větší než GH o čtverec přímky s FG souměřitelné.
+A není ani FG ani GH. s danou změrnou A dle délky souměřitelná;
+pročež FH jest úsečnice třetí (vým. tř. č. 3.)
+
+Tedy nalezena jest úsečnice třetí FH; což právě bylo dokázati.
+
+LXXXVIII.
+
+Najdi úsečnici čtvrtou.
+
+Mějme přímku změrnou A a s A dle délky souměřitelnou BG;
+tedy změrná jest i BG. A mějme dvě čísla DPF, FE, tak aby se celá
+DE neměla ani k DF ani k EF jako čtvercové číslo k číslu čtverco-
+
+vému I učiňme DE:EF = BG" GC?
+
+; tedy BG* je s GC? souměřitelné.
+
+Z T a H | Avšak BG? je změrné ; pročež i GC?
+je změrné; tedy GC je změrná.
+
+A ježto DE nemá se k ZF jako
+
+čtvercové číslo k číslu čtvercovému,
+
+9 3 g V tedy ani BG? nemá se ku GC? jako
+čtvercové číslo k číslu čtvercovému;
+
+pročež BG je: s GCdle délky nesouměřitelná. A obě jsou změrné; proto BG,
+GC jsou změrné, jen ve dvojmoci souměřitelné; tedy BC jest úsečnice.
+
+Pravím ovšem, že také čtvrtá.
+
+Budiž tedy BGE?—- GC*= H*. A tak, ježto DE: EF—= BG*: GC*?,
+také zvratně tedy ED:DF—= GB*:H*. ED však se nemá k DF jako
+čtvercové číslo k číslu čtvercovému; pročež ani GB* nemá se k H*
+jako čtvercové číslo k číslu čtvercovému; tedy BG je s / dle délky
+nesouměřitelná. I jest BG*Z GC*— A?*; proto BG jest ve dvojmoci
+větší než GC o čtverec přímky s BG nesouměřitelné. A celá BG je
+dle délky s danou změrnou A souměřitelná; pročež BC jest úsečnice
+čtvrtá (vým. tř. č. 4.).
+
+Tedy nalezena jest úsečnice čtvrtá; což právě bylo dokázati.
+
+LXXXIX.
+porjřo pp Najdi úsečnicí pátou.
+Mějme přímku změrnou A, a buď s A dle
+délky souměřitelná CG; tedy CG je změrná.
+je A mějme dvě čísla DF, FE, tak aby še opět
+nemělo DE ani k DF ani k FE jako číslo čtver-
+A cové k číslu čtvercovému; a učiňme FE:ED =
+
+P |H CG?:GB?. Tedy změrné jest i GB?; pročež i BG
+je změrná. A ježto DE:EF= BGC?: GO, DE však
+nemá se k EF jako čtvercové číslo k číslu čtver-
+covému, tedy ani BG* nemá se ku G0" jako
+
+1 ta čtvercové číslo k číslu čtvercovému; pročež BU
+
+E je s BC dle délky nesouměřitelná. A obě jsou
+
+změrné; tedy BG, GC jsou změrné, jen ve dvoj-
+
+moci souměřitelné ; pročež BC jest úsečnice.
+
+=== PAGE 113R ===
+>
+..
+o
+
+Pravím ovšem, že také pátá.
+
+Nuže budiž BG?—GC*— H*. Ježto tedy BG?:GC*= DE: EP,
+proto zvratně ED:DF= BG*:H*. ED však nemá se k DF jako čtver-
+cové číslo k číslu čtvercovému, tedy ani BG? nemá se k H* jako
+čtvercové číslo k číslu čtvercovému ; pročež BG je s H dle délky ne-
+souměřitelná. A BG*—- GC*=— H*?; tedy GB jest ve dvojmoci větší než
+GC o čtverec přímky s GB dle délky nesouměřitelné. A příslušná CG
+je dle délky souměřitelná s danou změrnou A; pročež BC jest úseč-
+nice pátá (vým. tř. č. 5.).
+
+Tedy nalezena jest úsečnice pátá BC; což právě bylo dokázati
+
+XC.
+
+Najdi úsečnici šestou.
+
+Mějme přímku změrnou A a tři čísla E, BC, CD, která se ne-
+mají k sobě jako čtvercové číslo k číslu čtvercovému; mimo to pak
+také neměj se CB k BD jako čtvercové číslo k číslu čtvercovému, a
+učiňmež EB: BO= A: FG* a BC:CD= FG):GH"*.
+
+Ježto tedy E: BC = A*: FG?, tu jest A% s KG? souměřitelné.
+Avšak A* je změrné; změrné tedy také FG?; proto změrná jest i FG.
+A ježto E nemá se k BC jako čtvercové číslo k číslu čtvercovému,
+tedy nemá se ani 4% k FG? jako čtvercové číslo k číslu čtvercovému;
+pročež A je s FG dle délky nesouměřitelná. Dále, ježto BC:CD =
+FG*:GH?, tedy FG" je s GH* souměřitelné.
+FG* však je změrné; pročež i GH?* je
+změrné; změrná tedy jest i GII. A ježto
+BC nemá se k CD jako čtvercové číslo
+k číslu čtvercovému, tedy nemá sean  FG* z H G
+ku GH* jako čtvercové číslo k číslu čtver-
+covému; pročež FG je s GH dle délky ne-
+souměřitelná. A obě jsou změrné; proto
+FG, GH jsou změrné, jen ve dvojmoci sou-
+měřitelné. Tedy FH jest úsečnice. Era
+
+Pravím ovšem, že také šestá.
+
+Neboť, ježto E: BC—= A?*: FG*a BC:CD
+= FG*:GH*, stejnořadně tedy E:CD= B DOC
+A*:GH". Avšak Z£ nemá se k CD jako
+čtvercové číslo k čísiu čtvercovému ; pročež nemá se ani A% ku GH?
+jako čtvercové číslo k číslu čtvercovému; tedy A je s GH dle délky
+nesouměřitelná; pročež ani FG ani GM není dle délky se změrnou
+A souměřitelná. Budiž tedy FG?—-GH*=— K*. Ježto tedy BC:CD=
+FG*:GH*?*, proto zvratně CB:BD = FG?*:K?*. Avšak CB nemá se
+k BD jako čtvercové číslo k číslu čtvercovému, tedy ani FG? nemá se
+ku K? jako čtvercové číslo k číslu čtvercovému; pročež FG je s K
+dle délky nesouměřitelná. A FG*—-GH*— K*"; protož FG jest ve dvoj-
+moci větší než GH o čtverec přímky s FG nesouměřitelné dle délky.
+Také ani FG ani GH není s danou změrnou A dle délky souměři-
+
+telná. Pročež F'H jest úsečnice šestá (vým. tř. č. 6.).
+
+=== PAGE 114L ===
+320
+
+Tedy nalezena jest úsečnice šestá FH; což právě bylo do-
+kázati.
+
+XCI.
+
+Když útvar objímají přímka změrná a úsečnice
+první, přímka ve dvojmoci s útvarem stejná jest
+úsečnice.
+
+Nuže objímejtež útvar 48 přímka změrná AC a úsečnice první
+AD; pravím, že přímka ve dvojmoci s AB stejná jest úsečnice.
+
+Nuže, ježto 4D jest úsečnice první, příslušej k ní DG; tedy AG,
+GD jsou změrné, jen ve dvojmoci souměřitelné (X. LXXIII.). | A celá
+AG jest souměřitelná s danou změrnou A0, a AG jest ve dvojmoci
+větší než GD o čtverec přímky s AG souměřitelné dle délky (vým.
+tř. č. 1.); když se tedy k AG přistaví útvar rovný čtvrtině čtverce
+
+DG?*, aby se mu nedostávalo: doplňku
+A D E FG čtvercového, dělí ji v části souměřitelné
+(X. xvnm.). Rozpolme DG v E ak AG
+přistavmež útvar stejný s EG% aby se
+mu nedostávalo doplňku čtvercového, a
+
+C (buď to 477x FG; tedy AF je s FG sou-
+
+L 3 „T X měřitelná. A z bodův E, F, G veďme
+TY s AC rovnoběžné EH, FI, GK.
+
+U A o A ježto AF je s FG dle délky sou-
+
+s < měřitelná, tedy též AG jest is Ai s FG
+
+[X dle délky souměřitelná. Avšak AG jest
+
+souměřitelná s AC; pročež také AFi FG
+
+R TH jsou dle délky souměřitelné s AC. 1 jest
+
+AC změrná; tedy AFi FG jsou změrné;
+a tak i útvary AI, FK jsou změrné. A ježto DE je dle délky soumě-
+řitelná s EG, tedy také DG jest souměřitelná dle délky s DE is EG.
+Avšak DG je změrná a s AC dle délky nesouměřitelná (X. xmr);
+proto též DE, EG jsou změrné a s AC dle délky nesouměřitelné; tedy
+útvary DH, EK jsou střední (X. XXI.).
+
+Tož dejme tomu, že AZ rovno čtverci LM, a oddělme čtverec
+NO, stejný s FK, mající A ZPM společný; tedy ZM, NO jsou na
+téže úhlopříčce (VI. xxvr.). Budiž úhlopříčkou jejich PR a obrazec
+buď vyznačen.*“) Ježto tedy pravoúhelník AFX FG = EG% proto
+AF:EG = EG:FG. Avšak AŤ: EG = AI:EK a EG: FG = EK:FK; tedy
+AI, KF mají za střední úměrnou ZK, Mají však i LM, NO za střední
+úměrnou MN, jak bylo dříve (X. L. výt.) dokázáno, i jest 47=
+LM a KF= NO; pročež i MN= EK. Avšak FK= DH a MN= LO;
+pročež DK rovno soudélníku UVX spolu s NO. Jest pak též AK=
+LM- NO; tedy zbývající AB=—= ST. ST však jest LN*; pročež LN*—
+AB; LM je tedy ve dvojmoci stejná s AB.
+
+Pravím ovšem, že ZN jest úsečnice.
+
+Neboť, ježto 417, FK jsou útvary změrné a stejné s ZM, NO,
+
+*) V dol. obr. mylně RFM m. správného označení RTM.
+
+=== PAGE 114R ===
+21
+
+tedý ZM, t. ji ŽP a NO, t. j. PN% jsou útvary změrné; pročež
+i LP, PN jsou změrné. Dále, ježto DH je střední a stejné s ZO, též
+LO je střední. Ježto tedy LO je střední, NO pak změřné, tedy LO je
+s NO nesouměřitelné. A LO: NO = LP: PN; pročež LP je s PN dle
+délky nesouměřitelná. A obě jsou změrné; tedy LP, PN jsou změrné,
+jen ve dvojmoci souměřitelné; pročež ZN jest úsečnice (X. LXXxIII.).
+A jest ve dvojmoci rovna útvaru 48; a tak přímka ve dvojmoci rovná
+útvaru AB jest úsečnice.
+Když tedy útvar objímají přímka změrná atd.
+
+XCII.
+
+Když útvar objímají přímka změrná a úsečnice
+druhá, přímka ve dvojmoci s útvarem stejná je střed-
+nicová úsečnice první.
+
+Nuže objímejtež útvar 48 přímka změrná AC a úsečnice druhá
+AD; pravím, že přímka ve dvojmoči:s útvarem AB stejná je střed-
+nicová úsečnice první.
+
+: Nuže k AD příslušej DG; tedy AD, GD jsou změrné, jen ve
+dvojmoci souměřitelné (X. Lxxm1.); a příslušná DG jest souměřitelná
+s danou změrnou AC, celá pak 4G jest ve dvojmoci větší něž pří-
+slušná GD o čtverec přímky s 4G souměřitelné dle délky. Ježto tedy
+rozdíl mezi AG* a GD* je čtverec
+přímky s 4G souměřitelné, proto když
+se k AG přistaví útvar rovný čtvrtině
+čtverce GD?, tak aby sé mu nedostá-
+valo doplňku čtvercového, rozděluje
+ji v části souměřitelné. Rozpolme tedy
+DG v E a k AG přistavměž útvar: € z B yH„JT K
+
+V
+
+A D E PG
+
+rovný čtverci £G?, aby se mu nedo-
+
+stávalo doplňku čtvercového, a budiž , xXx VA o
+to AF'X FG; tedy AF je s FG dle délky S u
+souměřitelná. Pročež AG je dle délky U
+
+souměřitelná s AF i s FG (X. xv.).
+Avšak AG je změrná a s AC dle
+délky nesouměřitelná; proto též APF, R TM
+FG jsou změrné a s AC dle délky ne-
+souměřitelné; tedy 41, FK jsou útvary střední (X. xx.). Dále, ježto
+DE jest souměřitelná s EG, tedy také DG jest souměřitelná s DE
+i s EKG. Avšak DG jest souměřitelná dle délky s AC; pročež DH,
+EK jsou útvary změrné.
+
+Zřiďme tedy čtverec LM= AI a oddělmež NO= FK, které má
+s LM týž ALPM; tedy čtverce LM, NO jsou na téže úhlopříčce.
+Budiž úhlopříčkou jejich PR a obrazec buď vyznačen. Ježto tedy AI,
+FK jsou útvary střední a stejné s LP? PN? též LP* PN* jsou
+střední; proto jsou též LP, PN střední, jen ve dvojmoci souměřitelné.
+A ježto AF'X FG = EG*, tedy AF:EG= EG:FG; avšak AP: EG =
+AI: EK; a EG:FG=: EK:FK. Pročež AI, FK mají ža střední úměrnou
+EK. Avšak i ZM, NO mají za střední úměrnou MN; i jest AT= ILM
+
+=== PAGE 115L ===
+222
+
+a FK== NO; tedy též MN= EK. Avšak EK = DHa MN= LO; pročež
+celé DK rovná se soudélníku UVVX spolu s NO. Ježto tedy celé AK =
+LM+ NO, z čehož DK— UVX -++ NO, proto zbývající AB= TS. TS
+pak jest LN?*; tedy ZN* je stejné s útvarem AB; pročež ZN rovná
+se ve dvojmoci útvaru AB. :
+
+Pravím, že ZN je střednicová úsečnice první.
+
+Neboť, ježto EK je změrné a: stejné s LO, tedy LO, t. j. LP'X PN,
+je změrné. Dokázáno pak, že NO je střední; pročež LO je s. NO ne-
+souměřitelné. A LO:NŇNO= LP: PN; tedy LP, PN jsou dle délky ne-
+souměřitelné (X. x1.). A tak ZZ, PN jsou střední, jen ve dvojmoci
+souměřitelné, a objímají útvar změrný; pročež ZN je střednicová
+úsečnice první (X. LXxIv.); a jest LN*— AB.
+
+Tedy přímka ve dvojmoci stejná s útvarem AB je střednicová
+úsečnice první; což právě bylo dokázati.
+
+XCIII.
+
+Když útvar objímají přímka změrná a úsečnice.
+třetí, přímka ve dvojmoci s útvarem stejná je střed-
+nicová úsečnice druhá.
+
+Nuže objímejtež útvar 4B přímka změrná AC a úsečnice třetí
+AD; pravím, že přímka ve dvojmoci s útvarem AB stejná je středni-
+cová úsečnice druhá.
+
+Nuže k AD příslušej DG; tedy 4G, GD jsou změrné, jen ve
+dvojmoci souměřitelné, a žádná z přímek AG, GD není dle délky
+souměřitelná s danou změrnou A0, celá však 4G jest ve dvojmoci
+větší než příslušná DG o čtverec přímky s 4G souměřitelné. Ježto tedy
+
+AG*> GD* o čtverec přímky s AG
+A D Z PF © souměřitelné, proto když se k AG při-
+staví útvar rovný čtvrtině čtverce DG?,
+tak aby se mu nedostávalo doplňku
+čtvercového, bude ji děliti v části sou-
+
+[0] zoB a Hp T K měřitelné. Rozpolme tedy DG v E a
+
+k AG přistavmež útvar rovný čtverci
+
+ZG?, tak aby se mu nedostávalo do-
+
+o plňku čtvercového, a budiž to AFX
+FG. A veďme z bodův £, F, G přímky
+
+s AC rovnoběžné EH, FI, GK; jsou
+
+T tedy AF, FG souměřitelné; pročež
+É M také AT je s FK souměřitelné. A ježto
+AF, FG jsou dle délky souměřitelné,
+
+tedy též AG je dle délky souměřitelná s AF i s FG (X; xv.). AG však
+je změrná a s AC dle délky nesouměřitelná, a tak rovněž AF, FG
+(X. xm). Tedy AI i FK jsou střední (X. xx.). Dále ježto DE je
+s EG dle délky souměřitelná, tedy rovněž DG je dle délky souměři-
+telná s DE i s EG. GD však je změrná a s AC dle délky nesouměři-
+telná; pročež i DE, EG jsou změrné a dle délky s AC nesouměři-
+telné; tedy DH, EK jsou útvary střední. A ježto 4G, GD jsou jen
+
+=== PAGE 115R ===
+2289
+*
+
+ve dvojmoci souměřitelné, tedy 4G je s GD nesouměřitelná dle délky.
+Avšak AG je dle délky souměřitelná s AF a DG s £G; procež AF
+je s ZG dle délky nesouměřitelná. Též AF:EG= AI: EK; tedy AI
+je s EK nesouměřitelné.
+
+Zřiďdme tedy čtverec LM—= AI a oddělmež NO= FK o témž
+úhlu ako ZM; pročež LM, NO jsou na téže úhlopříčce. Úhlopříčkou
+jejich jbudiž PF a útvar buď vyznačen. Ježto tedy AFX FG = BG"
+tedy AF: EG == EG : FG. Avšak AF: BG — AI *. EK a' EG:FG=
+EK: FK; proto též Al: EK= EK:FK; tedy Al, FK mají za střední
+úměrnou ZK. Také však ZM, NO mají za střední úměrnou MN
+(X. Lin. výt.); i jest AI= LM a FK= NO; pročež i EK= MN. Avšak
+MN= LO a EK = DH; tedy DK= ÚV + NO. Jest pak také AK =
+LM- NO; tedy také zbývající AB= ST, t. j. LN*; pročež LN jest
+ve dvojmoci stejná s útvarem AB.
+
+Pravím, že ZN je střednicová úsečnice druhá.
+
+Neboť, ježto bylo dokázáno, že AI, FK jsou střední a stejná
+s LP? PN% tedy střední jsou též LP*, PN*; pročež ZP, PN jsou
+střední. A ježto AI je s FK souměřitelné, tedy též LP* jest soumě-
+řitelné s PN*. Dále, ježto bylo dokázáno, že AI je s EK nesouměři-
+telné, tedy rovněž ZM jest nesouměřitelné s MM, t. j. LP*s LPX PN;
+a tím též ZP je dle délky nesouměřitelná s PN; tedy LP, PN jsou
+střední, jen ve dvojmoci souměřitelné. :
+
+Pravím ovšem, že' objímají též útvar střední.
+
+Neboť, ježto bylo dokázáno, že jest EK střední a stejné s LP'X PN,
+tedy rovněž LP'X PN je střední; a tak ZP, PN jsou střední jen ve
+dvojmoci souměřitelné a objímají útvar střední. Pročež ZN je střed-
+nicová úsečnice druhá (X. LXXV.), a LN*— AB.
+
+Tedy přímka ve dvojmoci stejná s útvarem AB je střednicová
+úsečnice druhá; což právě bylo dokázati.
+
+XCIV.
+
+Když útvar objímají přímka změrná a úsečnice
+čtvrtá, přímka ve dvojmoci s útvarem stejná jest ne-
+změrna mensi.
+
+Nuže objímejtež útvar 4B přímka 4 D E FG
+změrná AC a úsečnice čtvrtá AD; |
+
+J
+
+pravím, že přímka ve dvojmoci s útva-
+rem AB stejná jest nezměrná menší. :
+Nuže k AD příslušej DG; tedy
+AG, GD jsou změrné, jen ve dvoj- c LB y T p
+moci souměřitelné, a 4G jest dle délky paní
+souměřitelná s danou změrnou AC, py m.ci Mo
+celá pak AG jest ve dvojmoci větší wa
+než příslušná DG o čtverec přímky v
+s 4G nesouměřitelné dle délky. Ježto
+tedy 4G*>> GD* o čtverec přímky zm -m
+s 4G dle délky nesouměřitelné, proto
+když se k AG přistaví útvar rovný čtvrtině čtverce DG?, tak, aby se
+
+K
+
+=== PAGE 116L ===
+224
+
+mu nedostávalo doplňku čtvercového, bude ji děliti v části nesouměři-
+telné (X. xvIH.). Rozpolme tedy DG v Eak 4G přistavmež útvar stejný
+s EG% aby se mu nedostávalo: doplňku čtvercového, a budiž to
+AF>< FG; tož jest AF s FG dle délky nesouměřitelná. Veďme tedy
+z bodův E, F, © přímky s AC, BD rovnoběžné EH, FI, GK. Ježto
+tedy AG je změrná a s AC dle délky souměřitelná, proto celé AK je
+změrné. Dále, ježto DG je s AC nesouměřitelná dle délky a obě jsou
+změrné, DK tedy je střední. Dále, ježto AF je s FG dle délky nesou-
+měřitelná, proto též AI jest souměřitelné s FK. Zřidďdme tedy čtverec
+LM= AI a oddělmež NO= FK o témž AXLPM. Tedy čtverce ZM,
+NO jsou na téže úhlopříčce. Budiž úhlopříčkou jejich PR a obrazec
+buď vyznačen. Ježto tedy AF X FG = EG*, proto AF:EG= EFG :FG;
+avšak AF:BPG= AL: EK a BG:FG= EK:FK; tedy AI, FK můájí za
+střední úměrnou EK. Rovněž pak mají LM, NO za střední úměrnou
+MN, také jest AI= LM a FK= NO; tedy též EK— MN. Avšak
+EK— DH a MN= LO; proto celé DK== UVX 4 NO. Ježto tedy celé
+AK= LM- NO, z čehož DK = UVX + NO, proto zbývající AB=
+ST, t. j. LN*; tedy LN jest ve dvojmoci stejná s útvarem AB.
+
+Pravím, že ZN jest nezměrná řečená menší.
+
+Neboť, ježto 4K je změrné a rovno čivercům LP*+ PNY, tedy
+LP* -p PN* je změrné. Dále, ježto DK je střední a DK=2LPXx PN,
+tedy 21P'X PN je střední. A jelikož bylo dokázáno, že AT je s FK
+nesouměřitelné, proto také čtverec ZP* jest nesouměřitelný s PN?
+Tedy ZP, PN jsou ve dvojmoci nesouměřitelné, činíce součet čtverců
+změrný, dvojnásobný pak pravoúhelník střední. Pročež ZN jest ne-
+změrná řečená menší (X. LXxvi1.), a LN*= AZ.
+
+Tedy přímka ve dvojmoci stejná s AB jest nezměrná menší;
+což právě bylo dokázati.
+
+xXcv.
+
+Když útvar objímají přímka změrná a úsečnice
+pátá, přímka ve dvojmoci s útvarem stejná jest zá-
+kladniceútvarusezměrným celkustřednímurovného.
+
+Nuže cbjímejtež útvar 4B přímka změrná AC a úsečnice pátá
+
+AD; pravím, že přímka ve dvojmoci
+A D £ PF (s útvarem AB stejná jest základnice
+útvaru se změrným celku střednímu
+rovného.
+
+Nuže k AD příslušej DG; tedy
+C 73 VTpoTK AG, GD jsou změrné, jen ve dvoj-
+
+Ž —— moci souměřitelné, a příslušná GZ je
+
+„K dle délky souměřitelná s danou změr-
+sh- kdo nou AC, celá pak AG jest ve dvoj-
+P pa moci větší než příslušná DG o čtverec
+
+Y přímky s AG nesouměřitelné. Když
+T se tedy k 4G přistaví útvar rovný
+
+RTM čtvrtině čtverce DG?, tak aby se mu
+
+nedostávalo doplňku čtvercového, bude
+ji děliti v části nesouměřitelné. Nuže rozpolme DG v bodě E a při-
+
+=== PAGE 116R ===
+205
+
+stavme k AGC útvar stejný s E(ř*, aby se mu nedostávalo doplňku
+čtvercového, a budiž to AF'X Ga; tedy jest AF s FG dle délky ne-
+souměřitelná. A ježto 4G s CA je dle délky nesouměřitelná a obě
+jsou změrné, proto AK je střední. Dále, ježto DG je změrná a s AC
+dle délky souměřitelná, DK je změrné. Zřiďme tedy čtverec LM= AI
+a oddělmež NO= FK o témž X LPM; proto jsou ZM, NO na téže
+úhlopříčce. Budiž úhlopříčkou jejich PR a obrazec buď vyznačen.
+Podobně zajisté dokážeme, že LZN*— AB.
+
+Pravím, že ZN jest základnice útvaru se změrným celku střed-
+nímu rovného.
+
+Neboť, ježto bylo dokázáno, že jest AK střední a rovno součtu
+LP*4 PN? tedy LP*+4+ PN? je střední. Dále ježto DK je změrné a
+stejné s 2 LP'X PN, i to je změrné. A ježto AI je s FK nesouměři-
+telné, proto nesouměřitelné jest i LP* s PM; tedy LZ, PN jsou ve
+dvojmoci nesouměřitelné a činí součet čtverců střední, dvojnásobný
+pak pravoúhelník změrný. Pročež zbývající ZN jest nezměrná řečená
+základnice útvaru se změrným celku střednímu rovného (X. LXxVII.);
+a LN'= AB.
+
+Tedy přímka ve dvojmoci s útvarem AB stejná jest základnice
+útvaru se změrným celku střednímu rovného; což právě bylo do-
+kázati.
+
+XCVvI.
+
+Když útvar objímají přímka změrná a úsečnice
+šestá, přímka ve dvojmoci s útvarem stejná jest zá-
+kladnice útvaru se středním celku střednímu rovného.
+
+Nuže objímejtež útvar 48 přímka změrná AC a úsečnice šestá
+AD ; pravím, že přímka ve dvojmoci s útvarem AB stejná jest zá-
+kladnice útvaru se středním celku
+střednímu rovného.
+
+Nuže k AD příslušej GD; tedy
+AG, GD jsou změrné, jen ve dvoj-
+moci souměřitelné, a žádná z nich
+není dle délky souměřitelná s danou
+změrnou AC, celá pak AG jest ve
+dvojmoci větší než příslušná DE
+o čtverec přímky s AG dle délky ne-
+souměřitelné. Ježto tedy A4AG?*>= GD" /
+o čtverec přímky s AG dle délky ne- v
+souměřitelné, proto když se k AG při-
+staví útvar rovný čtvrtině čtverce DG?, p 7 ly
+tak aby se mu nedostávalo doplňku R :
+čtvercového, bude ji děliti v části ne-
+souměřitelné (X. xvmii1.). Rozpolme tedy DG v E a k AG přistavmež
+útvar stejný s EG?, aby se mu nedostávalo doplňku čtvercového, a
+budiž to AF>xFG; tedy AF je s FG dle délky nesouměřitelná.
+A AF:FG = AI:FK; pročež AI je s FK nesouměřitelné. A ježto 46,
+AC jsou změrné, jen ve dvojmoci souměřitelné, 4K je střední (X. xxr.).
+Dále ježto 4C, DG jsou změrné a dle délky nesouměřitelné, také DK
+
+15
+
+=== PAGE 117L ===
+226
+
+je střední. Ježto tedy AG, GD jsou jen ve dvojmoci souměřitelné, jest
+proto 4G s GD dle délky nesouměřitelná. A AG:GD= AK:KD;
+pročež AK je s KD nesouměřítelné. Zřiďme tedy čtverec LM= AI a
+oddělmež NO—= FK o témž úhlu; tedy LM, NO jsou na téže úhlo-
+příčce. Úhlopříčkou jejich budiž PR a budiž obrazec vyznačen., Po-
+dobně zajisté jako svrchu dokážeme, že LN*—= AB.
+
+Pravím, že ZN jest základnice útvaru se středním celku střed-
+nímu rovného. :
+
+Neboť, ježto bylo dokázáno, že AX je střední a stejné s LP*--
+PN*, tedy LP*4- PN* je střední. Ježto dále bylo dokázáno, že DK
+je střední a stejné s 2LP'X PN, také 2 LPX PN je střední. A ježto
+shledáno bylo 4K s DK nesouměřitelným, také součet LP*4 PN*
+jest nesouměřitelný s 21,P>< PN. A ježto AZ je s FK nesouměřitelné,
+tedy nesouměřitelné též LP* s PN*; pročež LP, PN jsou ve dvoj-
+moci nesouměřitelné, činíce součet čtverců střední a dvojnásobný
+pravoúheiník střední a mimo to součet čtverců s dvojnásobným pravo-
+úhelníkem nesouměřitelný. Pročež LN jest nezměrná řečená základ-
+nice útvaru se středním celku střednímu rovného (X. LXXVIII.); a
+LN*—= AB.
+
+Tedy přímka ve dvojmoci s útvarem stejná jest základnice útvaru
+se středním celku střednímu rovného; což právě bylo dokázati.
+
+LCVII.
+
+Čtverec úsečnice přistavený ku přímce změrné
+šířkou činí úsečnici první. :
+
+Úsečnicí budiž 4B. změrnou pak CD, a k CD buď přistaveno
+CE stejné s AB*, takže šířkou činí CF; pravím, že CF jest úsečnice
+první.
+
+Nuže k 48 příslušej BG; tedy 4G, GB jsou změrné, jen ve
+dvojmoci souměřitelné (X. zxxit.). | přistavme k CD útvar CH stejný
+s AG? a KL stejný s BG*. Tedy celé CL = AG? 4 GB?, z čehož CE=
+AB*; pročež zbývající FL — 2 4G > GB. Rozpolmež FM v bodě N a
+z N veďme NO rovnoběžně s CD; tedy FO= LN= AG XGB.
+
+A ježto 4G* 4 GB? je změrné a AG? +
+
+A B G GB*— DM, proto DM je změrné; a jest
+-© 4 přistaveno ke změrné CD, šířkou činíc
+
+CM; tedy CM je změrná a s CD dle
+
+3 délky souměřitelná (X. xx.). Dále, ježto
+
+c F X KM 2 AG X GB je střední (X. xx1)a 24G X
+GB= FL, tedy FL je střední; a jest
+přistaveno ke změrné CD, šířkou čiňíc
+Ci FM; pročež FM je změrná a s CD dle
+D E O HA Z délky nesouměřitelná (X. xx11.). A ježto
+M AG* 4 GB* je změrné a 24G x GB
+střední, tedy 4G*4+ GB? je s 24G>xGB nesouměřitelné. A A4G?*+
+GB*=CL, 2A4GX GB=FL; proto DM je s FL nesouměřitelné.
+Avšak DM: FI. = CM: FM; pročež CM je s FM dle délky nesoumě-
+
+=== PAGE 117R ===
+řitelná. A obě jsou změrné; tedy CM, MF jsou změrné, jen ve dvoj-
+moci souměřitelné; pročež CZ“ jest úsečnice (X. LXxIII.).
+
+Pravím ovšem, že také první.
+
+Neboť, ježto 4G?, GB* mají za střední úměrnou A4G>wxŘGB
+(X. xxr. výt) a 4G?=—= CH, BG*= KL, AG'X GB= NL, tedy mají
+též CH, KL za střední úměrnou NL Pročež CH: NL= NL: KL. Avšak
+CH:NL=CK:MN a NL:KL=NM: KM; tedy CK>x KU =NM=
+AFM? A ježto 4G? je s GHB? souměřitelné, také CH je s KI: soumě-
+řitelné. Rovněž CH: KL = CK: KM; pročež CK je s KM souměřitelná.
+Ježto tedy CM, MF jsou dvě přímky nestejné a k CM je přistaven
+útvar CK>< KM, rovný čtvrtině čtverce FM? takže se mu nedostává
+doplňku čtvercového, a C« jest souměřitelná s KM, tedy CM*>> MF*
+Oo čtverec přímky s CM dle délky souměřitelné (X. xv). A CM je
+dle délky souměřitelná s danou změrnou (Z); pročež CF jest úseč-
+nice první (vým. tř. č. 1.).
+
+Tedy čtverec úsečnice přistavený ku přímce změrné šířkou činí
+úsečnici první; což právě bylo dokázati.
+
+XCVIII.
+
+Čtverec střednicové úsečnice první přistavený
+ku přímce změrné šířkou činí úsečnici druhou.
+
+Střednicovou úsečnicí první budiž 4B, přímkou pak změrnou
+CD a k CD přistaven buď útvar CE, stejný s AB? takže šířkou činí
+CF; pravím, že CF jest úsečnice druhá.
+
+Nuže k AB příslušej BG; tedy AG, GB jsou střední, jen ve
+dvojmoci souměřitelné a objímají útvar změrný (X. LXXIV.). A k CD
+přistavmež útvar CH, stejný s 4G?, takže šířkou činí CK, a KL stejný
+s GB", šířkou činící KM; celé tedy LC— AG* 4+ GB"*; pročež i CL
+je střední. A jest přistaveno ke změrné CD, šířkou činíc CM; tedy
+CM je změrná a s CD dle délky ne-
+souměřitelná (X. xxm1.). A ježto CL =
+
+AG*+ GB?, z čehož AB*—= CE; proto 4 Boa
+zbývající 2 AG X GB = FL. Avšak
+2A4GXGB je změrné; tedy FL je gp F N KM
+
+změrné. A přistaveno jest ke změrné
+FE, šířkou činíc FM; proto též FM
+je změrná a s CD dle délky soumě-
+řitelná (X. xx). Ježto tedy 4G* + G B?, ž
+t.j. CL, je střední, avšak 2AG X GB, P a o HÓbL
+. j. FL, změrné, proto CL je s FL
+
+nesouměřitelné. A CL: FL= CM:FM; tedy CM je s FM dle délky ne-
+souměřitelná. A obě jsou změrné; pročež CM, MF jsou změrné, jen
+we dvojmoci souměřitelné; tedy CF jest úsečnice (X. LXXIII ).
+
+Pravím ovšem, že také druhá.
+
+Nuže rozpolme FM v N a z N veďdme NO rovnoběžně s CD;
+tedy FO= NDL= AG X GB. A ježto čtverce 4G?, G5" mají za střední
+úměrnou AG X GB a AG? = CH, AG X GB = NL, BG*— KL, proto
+též CH, KL mají za střední úměrnou NL; tedy CH:NL= NL: KL.
+
+1o*
+
+=== PAGE 118L ===
+228
+
+Avšak CH:NL= CK:NM a NL:KL= NM: MK; pročež CK:NM=
+NM:KM; tedy CKX KM=—= NM*, t. j. čtvrtině čtverce FM*. Ježto
+tedy CM, MF jsou dvě přímky nestejné a k delší CM přistaven útvar
+CKX KM, rovný čtvrtině čtverce MF*, takže se mu nedostává do-
+plňku čtvercového, a dělí ji v části souměřitelné“!), tedy CM?*>> MF*
+o čtverec přímky s CM dle délky souměřitelné (X. xvrr). A příslušná
+F'M je dle délky souměřitelná s danou změrnou CD; pročež CF jest
+úsečnice druhá (vým. tř. č. 2.).
+
+Tedy čtverec střednicové úsečnice první přistavený ku přímce
+změrné šířkou činí úsečnici druhou; což právě bylo dokázati.
+
+IC.
+
+Čtverec střednicové úsečnice druhé přistavený
+ku přímce změrné šířkou činí úsečnicí třetí.
+
+Střednicovou úsečnicí druhou budiž 48, přímkou pak změrnou
+CD a k CD přistaven buď útvar CE stejný s AB?, takže šířkou činí
+CF; pravím, že CF jest úsečnice třetí.
+
+Nuže k AB příslušej BG; tedy 4G, GB jsou střední, jen ve
+dvojmoci souměřitelné a objímají útvar střední (X. Lxxv.): A k CD
+přistavmež útvar CH stejný s AG*, takže šířkou činí CK, a ke KH
+přistavmež útvar KZ stejný s BG?, takže šířkou činí KM; celé tedy
+CL = AG*+ GB? (a 4G*4+ GB* je střední); pročež i CZ je střední.
+
+A přístaveno jest ke změrné CD, šířkou
+
+A BG činíc CM; tedy CM je změrná a s CD
+
+i. dle délky nesouměřitelná (X. xx11.). A ježto
+
+celé CL = AG? + GB" z čehož CE = AB?,
+
+a F XK M proto zbývající ZF—2A46XGB. Roz-
+| polme tedy FMyv bodě N a s CD veďme
+
+rovnoběžku NO; tož FO = NL = AG X
+
+3 | GB. Avšak 4G'X GB je střední; střední
+D E o HH Z tedy jest i FZ. A jest přistaveno ke
+změrné HF, šířkou činíc FM; pročež
+i FM je změrná a dle délky s CD nesouměřitelná. A ježto 4G, GB
+jsou jen ve dvojmoci souměřitelné, tedy dle délky jest 4G s GB ne-
+souměřitelná; pročež také 4C? je s AGW GB nesouměřitelné (X. xx.
+výt). Avšak s 46G* souměřitelné jest 4G*+4+ GB" 4G'XxGB pak
+s 24Gx GB; tedy AG*4+ GB% je s 24GX GB nesouměřitelné.
+Avšak 4AG*4+ GB*'= CL a 2AG XGB= FL; pročež CZ je s FL ne-
+souměřitelné. A CZ: FL = CM:FM; tedy CM je s FM dle délky ne-
+souměřitelná. A obě jsou změrné; pročež CM, MHF jsou změrné, jen
+ve dvojmoci souměřitelné; tedy CP jest úsečnice (X. LXxIII.).
+Pravím ovšem, že také třetí.
+Neboť, ježto 4G*? jest souměřitelné s GB?, souměřitelné tedy též
+CH s KL; atak i CK s KM. A ježto 4G?, GB* mají za střední
+úměrnou 4Gx GB a AG*—= CH, GB*'= Kl, AG>x GB= NL, tedy
+také CH, KZ mají za střední úměrnou NZ; pročež CH:NL = NL: KL.
+
+3) Neboť AG? je s BG? souměřitelné a AG*:GB*= CH.KL= CK:KM.
+
+=== PAGE 118R ===
+220
+
+Avšak CH:NL=CK:NM a NE:KL—= NM. KM; tedy CK: MN=
+MN: KM; pročež CKX KM= MN), t.j. 4 FM. Ježto tedy CM, MF
+jsou dvě přímky nestejné a k CM jest přístaven: útvar rovný čtvrtině
+čtverce FM? takže se mu nedostává doplňku čtvercového a dělí ji
+v části souměřitelné, tedy CM*>> MF* o čtverec přímky s CM soumě-
+řitelné. A žádná z přímek CM, MF není dle délky souměřitelná s danou
+změrnou CD; pročež CF jest úsečnice třetí (vým. tř. č. 3).
+
+Tedy čtverec střednicové úsečnice druhé přistavený ku přímce
+změrné šířkou činí úsečnici třetí; což právě bylo dokázati.
+
+C.
+
+Čtverec přímky nezměrné menší přistavený ku
+přímce změrné šířkou činí úsečnici čtvrtou.
+
+Nezměrnou menší budiž AB, změrnou pak CD.a ke změrné CD
+přistavmež útvar CE stejný s Ao?, šířkou činící C/; pravím, že CF
+jest úsečnice čivrtá.
+
+Nuže k AB příslušej BG; tedy AG, GB jsou ve dvojmoci ne-
+souměřitelné a činí součet 4G*4+ GB* změrný a 24G x GB střední
+(X. LxxvI.). I přistavme k CD CI stejné s 4G?. šířkou činící CK, a
+KZ stejné s GB*, šířkou činící KM; pročež celé (7 = AG? 4+ GB?.
+A AG*-— GB" je změrné; změrné tedy také CZ. A přistaveno jest ke
+změrné CD. šířkou činíc CM; pročež
+
+i CM je změrná a dle délky s CD sou- A BG
+měřitelná (X. xx). A ježto celé CZ = -— m
+
+AG? GB? z čehož CF= AB?"; proto
+
+zbývající FL—=— 2A4G'X GB. Rozpolme C F  N KM
+
+tedy Fa/ v bodě W a z V veďme s CD
+nebo s MZ rovnoběžnou VO; tedy F0 =
+NL= AGX GB. A ježto 2 4GX GB je |,
+střední a stejné s FZ, tedy také FL je  7/ F 0 L
+střední. A přistaveno jest k FZ, šířkou
+
+činíc FM; pročež FM je změrná a s CD dle délky nesouměřitelná
+(X. xx). A ježto 4G*-- GB" je změrné a 24G»>w (GB střední, tedy
+AG?*4+ GB" je s 2 4G X GB nesouměřitelné. Avšak AG*4+ GB*— CL
+a 2AGX GB= FL; pročež CZ je s FL nesouměřitelné. A CL: FL=
+CM: FM; tedy (CM je s MF nesouměřitelná dle délky. A obě jsou
+změrné; pročež CM, MF jsou změrné, jen ve dvojmoci souměřitelné ;
+tedy CF jest úsečnice (X. LXXxIII.).
+
+Pravím ovšem, že také čtvrtá.
+
+Neboť, ježto 4G, (GB jsou ve dvojmoci nesouměřitelné, tedy
+též AG* je s G5? nesouměřitelné. A 4G*— CH, GB*—= KL; pročež
+nesouměřitelné jest CH s KL. Avšak CH:KL= CK: KM; tedy CX je
+s KM dle délky nesouměřitelná. A ježto 4G?, G5% mají za střední
+úměrnou AG x GB a AG"*=—= CH, GB'= KL, AG'X GB= NL, tedy
+CH, KL mají za střední úměrnou NL; pročež CH: NL = NL: KL. Avšak
+CH:NL=CK:NM a NL:KL= NM:KM; tedy CK:MN= MN:KM.
+Pročež CK X KM= MN*— + FM?". Ježto tedy CM, MF jsou dvě přímky
+nestejné a k CM jest přistaven útvar CK'X K*M stejný se 4+ MF*, takže
+
+=== PAGE 119L ===
+280
+
+se mu nedostává doplňku čtvercového, a dělí ji v části nesouměřitelné,
+proto CM? > MF* o čtverec přímky s CM nesouměřitelné (X. xvi1r.).
+Acelá CM je dle délky souměřitelná se změrnou CD; pročež CF jest
+úsečnice čtvrtá (vým. tř. č. 4.).
+
+Tedy čtverec přímky nezměrné menší atd.
+
+CI
+
+Ctverec základnice útvaru, se změrným celku
+střednímu rovného, přistavený ku přímce změrné
+šířkou činí úsečnici pátou.
+
+Základnicí útvaru se změrným celku střednímu rovného budiž
+AB, změrnou pak CD a k CD přistaven buď útvar CEF stejný s AB"
+šířkou činící CF; pravím, že CF jest úsečnice pátá.
+
+Nuže k AZ příslušej /G; tedy přímky 4G, GB jsou ve dvoj-
+moci nesouměřitelné a součet čtverců jejich je střední, dvojnásobný
+pak pravoúhelník změrný (X. LXXVII.). A k CD přistavmež útvar CH
+stejný s 4G* a KL stejný s GB?; celé tedy CL = 4AG* 4 GB?. A součet
+AG*+ GB" jest zároveň střední, pročež i CZ je střední. I jest přista-
+veno ke změrné CZ), šířkou činíc CM;
+tedy CM je změrná a s CD nesouměři-
+telná (X. xx11.). A ježto celé (L=AGY
+GB*", z čehož CE=— AB*, proto zbývající
+FL=?2 AG 'X GB. Rozpolme tedy FM
+5 M v M a veďme z W s CD nebo MZ rovno-
+D o] O H L běžnou NO; pročež FO=NL= AG X
+
+GB. A ježto 24GXGB je změrné a
+
+emu, stejné s FL, tedy FL je změrné. A při-
+staveno jest ke změrné EF, šířkou činíc
+FM; pročež FM! je změrná a s CD dle
+délky souměřitelná (X. xx.). A ježto CZ je střední, FL pak změrné;
+tedy CL je s FL nesouměřitelné. Avšak CL: FL — CM: 7M; pročež CM
+je s MF nesouměřitelná. A obě jsou změrné ; CM, MF jsou tedy změrné,
+jen ve dvojmoci souměřitelné; pročež CF jest úsečnice. (X LxXIII.).
+
+Pravím ovšem, že také pátá.
+
+Podobně zajisté dokážeme, že CK X KM= NMW=+ FM" A ježto
+AG* je s GB* nesouměřitelné a 4G*— C4, GB?— KL, tedy CH je
+s KL nesouměřitelné. A CH:KL— CK:K11; pročež CK je s KM dle
+délky nesouměřitelná. Ježto tedy CM, MF jsou dvě přímky nestejné
+a k CM přistaven jest útvar stejný se + FM? takže se mu nedostává
+doplňku čtvercového, a rozděluje ji v části nesouměřitelné, tedy
+CM*>> MF* o čtverec přímky s CM nesouměřitelné (X. xvim.). A pří-
+slušná FM je s danou změrnou CD souměřitelná; tedy CF jest úseč-
+nice pátá (vým. tř. č. 5.); což právě bylo dokázati.
+
+C F N KM
+
+CI.
+Čtverec základnice útvaru se středním celku
+střednímu rovného přistavený ke změrné šířkou činí
+úsečnici šestou.
+
+=== PAGE 119R ===
+281
+
+Základnicí útvaru se středním celku střednímu rovného budiž
+AB, přímkou pak změrnou CD ak CD přistaven buď útvar CZ stejný
+s AB*, takže šířkou činí CF; pravím, že CPF jest úsečnice šestá.
+
+Nuže k AB příslušej BG; tedy A4G, GB jsouve dvojmoci nesou-
+měřitelné a součet čtverců jejích je střední a 2 4G'X GB střední a
+AG*4 GB? s 2 4G>< GB nesouměřitelné (X. LxxvIn.). Nuže přistavme
+k CD útvar CH stejný s 46?, šířkou či-
+nící CK, a KL stejný s GB*; celé tedy „p 7 r p
+CL — A4G* 4+ (© B*?*; střední tedy také CL. c A X KM
+A přistaveno jest ke změrné CD, šířkou
+činíc CM; pročež CM je změrná a s CD
+dle délky nesouměřitelná (X. xx11.). Ježto
+
+6
+
+tedy CL = AG*+4+ GB" z čehož CE= P K. Oo HL
+AB*, proto zbývající FL—=—2AGxGB.
+A 24GXW GB je střední ; pročež i FL je ke +
+
+střední. A přistaveno jest ke změrné FZ,
+šířkou činíc FW; tedy FM je změrná a
+s OD dle délky nesouměřitelná (X. xx11.). A ježto 4G?*+ GB? jest
+nesouměřitelné s 24G X GB a AG*- GB*= CI, 2 AG x GB= FL;
+proto CZ je s FL nesouměřitelné. A CL: FL= CM:FM; tedy CM je
+s MF dle dé:ky nesouměřitelná. A obě jsou změrné. Pročež CM, MF
+jsou změrné, jen ve dvojmoci souměřitelné; tedy CPF jest úsečnice
+(X. LXXIII.).
+
+Pravím ovšem, že také šestá.
+
+Nuže, ježto FL = 24G'X GB, rozpolmež FM v N a z N veďme
+NO rovnoběžně s CD; tedy FO = NL = AG x GB. A ježto 4G, GB
+jsou ve dvojmoci nesouměřitelné, tedy AG? je s GB* nesouměřitelné.
+Avšak A4AG?—=— CH a GB*= KL; pročež CH je s KL nesouměřitelné.
+A CH:KL=CK:KM; tedy CK je s KM nesouměřitelná. A ježto
+AG", GB* mají za střední úměrnou 4AG'X GB a AG?*= CH, GB*= KL,
+AGX GB= NL; tedy rovněž CH, KL mají za střední úměrnou NZ.
+Pročež CH:NL= NL:KL. A proto právě CM*>> MF? o čtverec
+přímky s CM nesouměřitelné (X. xvmni.). | A žádná z nich není sou-
+měřitelná s danou změrnou CD; tedy CD jest úsečnice šestá (vým.
+tř. č. 6.); což právě bylo dokázati. *
+
+Cl.
+
+Přímka s úsečnicí "dle délky souměřitelná jest
+úsečnice a v pořadí táž..
+
+Usečnicí budiž AB a s AB buď dle délky souměřitelnou CD;
+pravím, že i CD jest úsečnice a v pořadí táž jako AB.
+
+Nuže, ježto AB jest úsečnice, příslušej k ní BE; AE, ZB jsou
+tedy změrné, jen ve dvojmoci souměřitelné (X. Lxxm.). A učiňmež
+AB:CD = BF:DF; a jako člen ke členu, tak součet k součtu; tedy
+též celá AE:CF= AB:CD. Avšak AB je s CD dle délky souměři-
+telná, pročež také AZ jest souměřitelná s CF a BE s DF. I jsou AZ,
+EB změrné, jen ve dvojmoci souměřitelné; tedy také CZ; FD jsou
+změrné, jen ve dvojmoci souměřitelné; (pročež CD jest úsečnice.
+
+=== PAGE 120L ===
+232
+
+Pravím ovšem, že také v pořadí táž jako Až).
+Ježto tedy AE:CF= BE: DF, proto střídavě AE:EB=CFW:FD.
+Buďto zajisté 4E*>> ZB" o čtverec přímky s A/ souměřitelné nebo
+nesouměřitelné. Jestliže tedy AE% >> EB?
+A B B o čtverec přímky souměřitelné, také bude
+EEE CF*>> FD? o čtverec přímky s CF soumě-
+řitelné (X. xrv.). A jestli AE souměřitelná
+; dle délky s danou změrnou, také CP), pakli
+C D p BE, také DF, pakli žádná z přímek AE,
+EB, také ani CF ani FD. Pakli A4k2>> ED?
+o čtverec přímky s 4E nesouměřitelné, také bude CF*> FD? o čtverec
+nesouměřitelné. A jestli 4E souměřitelná die délky s danou změrnou,
+také CPF, pakli BE, také DF, pakli žádná z přímek AF, EB, tož ani
+CF ani FD.
+Tedy CD jest úsečnice a v pořadí táž jako AB; což právě bylo
+dokázati.
+
+CIV.
+
+Přímka se střednicovou úsečnicí souměřitelná je
+střednicová úsečnice a v pořadí táž.
+Střednicovou úsečnicí budiž AB a s AB dle délky
+A „C souměřitelnou buď CD; pravím, že i CD je střednicová
+úsečnice a v pořadí táž jako AB.
+Nuže, ježto 45 je střednicová úsečnice, příslušej
+k ní EB; tedy AZ, EB jsou střední, jen ve dvojmoci
+souměřitelné (X. LXxIv. n.). I učiňmež AB:CD— BE: rD;
+B souměřitelná tedy je též AE s CF a BE s DF. Avšak
+AE, EB jsou střední, jen ve dvojmoci souměřitelné;
+p pročež ir CF, FD jsou střední, jen ve dvojmoci souměři-
+E telné; tedy CD je střednicová úsečnice.
+Pravím ovšem, že také v pořadí je táž jako AB
+Ježto AE: EB = CF: FD (avšak AE: EB= AE?:
+AEX EB a CF:FD=CF*:CFX FD, tedy též AF?
+P AEX EB=:CF*:CFx FD (a střídavě AE: ČF — AE x<
+BB:CFX FD). AE" však jest souměřitelné s CF?; proto
+též A4E> EB jest souměřitelné s CF > FD. Jestli tedy AEX EB
+změrné, změrné bude též CF'X FD, pakli AE'X EB střední, střední
+též CF'X FD.
+Tedy CD je střednicová úsečnice a v pořadí táž jako AB; což
+právě bylo dokázati.
+
+CV.
+
+Přímkas nezměrnou menší souměřitelná jest ne-
+změrná menší. :
+
+Nuže buď nezměrnou menší AB a s AB souměřitelnou CD;
+pravím, že i CD jest nezměrná menší.
+
+=== PAGE 120R ===
+Nuže upravme totéž ; a ježto AE, 2/8) jsou ve dvoj-
+moci nesouměřitelné, tedy ve dvojmoci nesouměřitelné
+jsou i CF, FD. Ježto tedy AZ: EB= CF: FD, proto též
+AE% EB*—= CF*: FD*. Tedy součetně (AFF EB? : EB) =
+(CF*4 FD: FD* (i střídavě); BE? však je s Di? sou-
+měřitelné ; pročež i 4£* +4- EB* jest souměřitelné s C4
+FD% Avšak AE*4 EB" je změrné, změrné je tedy též
+CF*4 FD? Dále, ježto AB: AEX El = CF:CFX FD
+a AE" je s CF* souměřitelné. tedy též AE>< EB jest
+souměřitelné s CFxFD. AE>xEB však je střední
+(X. LXxVI.), střední tedy také CF'X /£D; proto CF, FD
+jsou ve dvojmoci nesouměřitelné a součet čtverců jejich
+je změrný, pravoúhelník pak střední.
+
+B
+
+1D
+
+P
+
+Tedy CD jest nezměrná menší (X. LXXVr.); což právě bylo do-
+
+kázati.
+CVI.
+
+Přímka se základnicí útvaru, se změrným celku
+střednímu rovného, souměřitelná jest základnice
+útvaru se změrným celku střednímu rovného.
+
+Základnicíi útvaru se změrným celku střednímu
+rovného budiž AB a s 48 souměřitelnou CD; pravím,
+že i CD jest základnice útvaru se změrným celku
+střednímu rovného.
+
+Nuže k AB příslušej BE; tedy AF, EB jsou ve
+dvojmoci nesouměřitelné a součet čtverců jejich AF* 4+
+EB* je střední, pravoúhelník pak změrný (X. Řxxv1r.).
+A upravme totéž. Podobně zajisté jako dříve (X. cv.)
+dokážeme, že CF:FD= AE:FB a že souměřťitelné
+jest AE? + EB? s CP 4+ FD* a AEX EB s CF'X FD,
+a tak i CF, FD jsou ve dvojmoci nesouměřitelné a
+CF*-4- FD* je střední, CF% FD však změrné.
+
+Tedy CD jest základnice útvaru se změrným
+celku střednímu rovného; což právě bylo dokázati.
+
+CVII.
+
+Přímka se základnicí útvaru. se střed-
+ním celku střednímu rovného, souměři-
+telná i sama jest základníice útvaru se střed-
+ním celku střednímu rovného.
+
+Základnicí útvaru se středním celku střednímu rov-
+ného budiž AB as AB budiž souměřitelnou CD; pravím,
+že i CD jest základnice útvaru se středním celku střed-
+nímu rovného.
+
+Nuže k AB příslušej BE a budiž upraveno totéž;
+tedy AE, EB jsou ve dvojmoci nesouměřitelné a součet
+čtverců jejich je střední i pravoúhelník střední a také
+součet čtverců jejich s tím pravoúhelníkem nesouměři-
+
+A
+
+E
+
+Cr
+
+=== PAGE 121L ===
+284
+
+telný (X. Lxxvmii.). A jak bylo dokázáno (X. crv.), jsou AE, EB sou-
+měřitelné s CPF, FD a AE*+R EB? s CFA- FD a ABX EB s CFX
+PD; pročež i CF, FD jsou ve dvojmoci nesouměřiteluné a součet
+čtverců jejich střední i pravoúhelník střední a také součet čtverců
+jejich s tím pravoúhelníkem nesouměřitelný.
+
+Tedy CD jest základnice útvaru se síředním celku střednímu
+rovného ; což právě bylo dokázati.
+
+CVIII.
+
+Oddělíme-li od útvaru změrného střední, přímkave
+dvojmoci útvaru zbývajícímu rovná jest jednaze dvou
+nezměrných, buď úsečnice nezměrná menší.
+
+Nuže oddělmež od útvaru změrného BC střední BD ; pravím, že
+přímka ve dvojmoci rovná útvaru zbývajícímu ZC jest jedna ze dvou
+
+nezměrných, buď úsečnice buď nezměrná
+
+menší.
+PB Nuže mějme přímku změrnou FG
+a k FG přistavme pravoúhlý rovnoběž-
+ník GH stejný s BC a oddělme GK
+stejné s DB; pročež zbývající EFC== LH.
+Ježto tedy BC je změrné, BD však střední
+a BC=GH, BD—GXK, tedy GII je
+C r) změrné a GK střední. A přistavena jsou
+Z G ke změrné FG; pročež FH je změrná
+a s FG dle délky souměřitelná (X. xx.),
+FK pak změrná a s FG dle délky ne-
+souměřitelná (X. xx11.); tedy FH je s FK
+dle délky nesouměřitelná (X. xm111.). Proto
+FH, FK jsou změrné, jen ve dvojmoci
+souměřitelné; tedy AH jest úsečnice a k ní přísluší AF (X. Lxxmm).
+Buďto zajisté HF*> K? o čtverec přímky souměřitelné nebo nikoliv.
+
+Budiž větší dříve o čtverec souměřitelné. I jest celá HF s danou
+změrnou /'G dle délky souměřitelná; tedy AH jest úsečniíce první
+(vým. tř. č. 1.) Přímka však ve dvojmoci stejná s útvarem, jejž objí-
+mají přímka změrná a úsečnice první, jest úsečnice (X. xcr.). Tedy
+přímka ve dvojmoci stejná s ZH, t. j. s EC, jest úsečnice.
+
+Pakli HF%*>> FK* o čtverec přímky s HF nesouměřitelné a celá
+FH je s danou změrnou FG dle délky souměřitelná, KH jest úseč-
+nice čtvrtá (vým. tř. č. 4.). Přímka pak ve dvojinoci stejná s útvarem,
+jejž objímají přímka změrná a úsečnice čtvrtá, jest nezměrná menší
+(X. xcrv.); což právě bylo dokázati.
+
+H K P
+
+CIX.
+
+Oddělíme-li od útvaru středníhozměrný, jinévzni-
+kají dvě přímky nezměrné, buďto střednicová úseč-
+nice první nebo základnice útvaru se změrným celku
+střednímu rovného.
+
+=== PAGE 121R ===
+Nuže oddělmež od útvaru středního BC změrný 28/) ; pravím, že
+přímka ve dvojmoci stejná se zbytkem £C jest jedna ze dvou ne-
+změrných, buďto střednicová úsečnice první nebo základníce útvaru
+se změrným celku střednímu rovného.
+
+Nuže mějme přímku změrnou FG a přistavmež útvary podobně.
+Stejně zajisté jest FH změrná a dle délky s FG nesouměřitelná a KP
+změrná a dle délky s FG souměři-
+telná; tedy FH, FK jsou změrné, jen
+ve dvojmoci souměřitelné (X. xm1.);
+pročež K/A jest úsečnice (X. LXXIII.)
+a k ní přísluší FK. Buďto zajisté
+HF*>> FK* o čtverec přímky s HF
+souměřitelné nebo nesouměřitelné.
+
+Jestli tedy HF*> FK* o čtverec
+souměřitelné a příslušná FK je dle
+délky s danou změrnou PG? souměři-
+telná, K jest úsečnice druhá (vým.
+tř. č. 2). Avšak FG změrná; tedy
+přímka ve dvojmoci stejná s Zl, t.j. | A D
+s ZC, je střednicová úsečnice první
+(X. xem1.).
+
+Pakli HF?*>> FK? o čtverec ne-
+souměřitelné a příslušná FK je dle délky s danou změrnou ZG? sou-
+měřitelná, KH jest úsečnice pátá (vým. tř. č. 5.); pročež přímka ve
+dvojmoci stejná s EC jest základnice útvaru se změrným celku střed-
+nímu rovného (X xov.); což právě bylo dokázati.
+
+B £ F K II
+
+G L
+
+CX.
+
+Oddělíme-li od útvaru středního střední, s celkem
+nesouměřitelný, vznikají dvě ostatní přímky ne-
+změrné, buďto střednicová úsečnice druhá nebo zá-
+kladnice útvaru se středním celku střednímu rov-
+ného.
+
+Nuže oddělmež jako v dosavadních vyobrazeních od útvaru
+středního BC střední BD, s celkem nesouměřitelný; pravím, že přímka
+ve dvojmoci s EC stejná jest jedna ze dvou nezměrných, buďto střed-
+nicová úsečnice druhá nebo základnice
+útvaru se středním celku střednímu rov- F KH
+ného.
+
+Neboť ježto BC, BD jsou střední
+(a BC s BD jest nesouměřitelné), stejně
+budou FH, FK změrné a s FG dle délky
+nesouměřitelné (X. xxm1.). A ježto BC je
+s BD, t j. GH s (K, nesouměřitelné, '
+také AF je s FK nesouměřitelná; tedy
+FA, FK jsou změrné, jen ve dvojmoci 4 DCG poř
+souměřitelné ; pročež KH jest úsečnice :
+
+(X. rx.) (a k ní přísluší FK. Buďto zajisté FH*> FK? o čtverec
+přímky s FH souměřitelné nebo nesouměřitelné).
+
+=== PAGE 122L ===
+A jestli ovšem FH*>> FK? o čtverec přímky s FA souměřitelné
+a žádná z přímek FH, FK není dle délky souměřitelná s danou
+změrnou FG, KH jest úsečnice třetí (vým. tř. č. 8). KZ však je
+změrná, a pravoúhelník, jejž objímají přímka změrná a úsečnice třetí,
+jest nezměrný a přímka ve dvojmoci jemu rovná nezměrná jest,
+i slove střednicová úsečnice druhá (X. xcnr.); a tak i přímka ve dvoj-
+moci s LH, t. j. s EC, stejná je střednicová úsečnice druhá.
+
+Pakli FH*>> FK* o čtverec nesouměřitelné a žádná z přímek
+HF, FK není s FG dle délky souměřitelná, KH jest úsečnice šestá
+(vým. tř. č. 6.). Přímka pak ve dvojmoci stejná s útvarem, jejž objí-
+mají přímka změrná a úsečnice šestá, jest základnice útvaru se střed-
+ním celku střednímu rovného (X. xcvr.). Tedy přímka ve dvojmoci
+stejná s LH, t. j. s EC, jest základnice útvaru se středním celku střed-
+nímu rovného; což právě bylo dokázati.
+
+CXI.
+
+Úsečnice není stejnás dvoučástnicí.
+Usečnicí budiž 4B; pravím, že AB není stejná s dvoučástnicí.
+Nuže, možno-li, budiž; i dána buď změrná DC ak CD přístavme
+pravoúhelník CE stejný s AB?, šířkou činící DE Ježto tedy AB jest
+úsečnice, DE jest úsečnice první (X. xcvri.). K ní příslušej HF; tedy
+DF, FF jsou změrné, jen ve dvojmoci souměřitelné, a DF*> FE?
+o čtverec přímky s DF souměřitelné a DF
+
+A——————————p je dle délky souměřitelná s danou změrnou
+DC (vým. tř. č. 1.). Dále, ježto AB je dvou-
+D G EB T částnice, DE je tedy dvoučástnice první
+
+(X. Lx.). Rozdělena buď ve své části v G
+a větší částí buď DG; proto DG, GE jsou
+změrné, jen ve dvojmoci souměřitelné, a
+DG*> GE? o čtverec přímky s DG sou-
+měřitelné a větší část DG je dle délky sou-
+měřitelná s danou změrnou DC (vým. dr.
+č. 1.). Tedy také DF je d'e délky souměři-
+telná s DG; pročež i zbývající GF jest sou-
+měřitelná dle dělky s DF. (Ježto tedy DP
+jest souměřitelná s GF a DF je změrná,
+proto jest i G/' změrná. Ježto tedy DF je dle délky souměřitelná
+s GF) a DF je dle délky nesouměřitelná s EF; nesouměřitelná tedy
+dle délky s EF jest i WG. Pročež GF, FE jsou změrné, jen ve dvoj-
+moci souměřitelné; tedy EG jest úsečnice. Avšak i změrná; což právě
+jest nemožné.
+Tedy úsečnice není stejná s dvoučástnicí; což bylo dokázati.
+
+c
+
+Úsečnice a přímky nezměrné od ní odvozené nejsou ani se střed-
+nicí ani vespolek stejné. Neboť čtverec střednice, přistaven jsa ke
+změrné, šířkou činí přímku změrnou a s tou, k níž jest přistaven,
+dle délky nesouměřitelnou (X. xxi.); čtverec pak úsečnice, přistaven
+jsa ke změrné, šířkou činí úsečnici první (X. xovmm.); a čtverec střed-
+
+=== PAGE 122R ===
+m7
+
+nicové úsečnice, přistaven jsa ke změrné, šířkou činí úsečnici druhou
+(X. xecvmnu.); a čtverec střednicové úsečniíce druhé, přistaven jsa ke
+změrné, šířkou činí úsečnici třetí (X. xcIx.); čtverec pak nezměrné
+menší, přistaven jsa ke změrné, šířkou činí úsečnici čtvrtou (X, c.);
+čtverec pak základnice útvaru se změrným celku střednímu rovného,
+přistaven jsa ke změrné, šířkou činí úsečnici pátou (X. c1.); a čtverec
+základnice útvaru se středním celku střednímu rovného, přistaven jsa
+ke změrné, šířkou činí úsečnici šestou (X. cm.). Ježto tedy řečené
+šířky jak od první tak i navzájem se liší, od první, jelikož to přímka
+změrná, navzájem pak, ježto nejsou v. pořadí tytéž, patrno, že i samy
+přímky nezměrné navzájem se liší. A ježto bylo dokázáno, že úseč-
+nice není stejná s dvoučástnicí, a přímky od úsečnice odvozené, při-
+staveny jsouce ke změrné. šířkami činí úsečnice, každá dle svého po-
+řadí, přímky pak od dvoučástnice odvozené činí dvoučástnice i samy
+dle svého pořadí; jedny tedy jsou odvozeninami úsečnice a druhé od-
+vozeninami dvoučástnice, takže všech nezměrných přímek je v pořadí
+třináct :
+
+střednice,
+
+dvoučástnice,
+
+dvoustřednice první,
+
+dvoustřednice druhá,
+
+nezměrná větší, M
+
+základnice útvaru změrného a středního,
+
+základnice dvou útvarů středních,
+
+úsečnice,
+
+střednicová úsečnice první,
+
+10. střednicová úsečnice druhá,
+
+11. nezměrná menší,
+
+12. základnice útvaru se změrným celku střednímu rovného,
+13. základnice útvaru se středním celku střednímu rovného.*)
+
+PABrNXNÁMNnNo
+
+Kniha jedenáctá.
+Výměry.
+
+9 1. Těleso jest, co má délku a šířku a výšku.
+
+A2. Hranicí pak tělesa plocha.
+
+3. Přímka jest na rovině kolmo, když se všemi přímkami, s ní se
+stýkajícími a jsoucími v rovině, tvoří úhly pravé.
+
+4. Rovina jest na rovině kolmo, když přímky v jedné z rovin, ve-
+
+dené kolmo na společnou průsečnici rovin, jsou na druhé rovině »
+
+kolmo.
+
+Sklonem přímky k rovině jest, když se od vyvýšeného konce
+
+přímky spustí na rovinu kolmice a od paty její k patě přímky
+
+na rovině se vede spojnice, úhel sevřený spojnicí a přímkou vztý-
+
+čenou.
+
+o
+
+*) Dále jsou ve vyd. Heibg. ještě poučky CXII,—CXV,, nepochybně dodavek cizí.

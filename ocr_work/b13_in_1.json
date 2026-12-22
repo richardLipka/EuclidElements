@@ -1,0 +1,96 @@
+{
+  "1": {
+    "number": 1,
+    "id": "XIII.1",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα γραμμὴ ἄκρον καὶ μέσον λόγον τμηθῇ, τὸ μεῖζον τμῆμα προσλαβὸν τὴν ἡμίσειαν τῆς ὅλης πενταπλάσιον δύναται τοῦ ἀπὸ τῆς ἡμισείας τετραγώνου.",
+      "εὐθεῖα γὰρ γραμμὴ ἡ ΑΒ ἄκρον καὶ μέσον λόγον τετμήσθω κατὰ τὸ Γ σημεῖον, καὶ ἔστω μεῖζον τμῆμα τὸ ΑΓ, καὶ ἐκβεβλήσθω ἐπʼ εὐθείας τῇ ΓΑ εὐθεῖα ἡ ΑΔ, καὶ κείσθω τῆς ΑΒ ἡμίσεια ἡ ΑΔ· λέγω, ὅτι πενταπλάσιόν ἐστι τὸ ἀπὸ τῆς ΓΔ τοῦ ἀπὸ τῆς ΔΑ.",
+      "ἀναγεγράφθωσαν γὰρ ἀπὸ τῶν ΑΒ, ΔΓ τετράγωνα τὰ ΑΕ, ΔΖ, καὶ καταγεγράφθω ἐν τῷ ΔΖ τὸ σχῆμα, καὶ διήχθω ἡ ΖΓ ἐπὶ τὸ Η. καὶ ἐπεὶ ἡ ΑΒ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Γ, τὸ ἄρα ὑπὸ τῶν ΑΒΓ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΓ. καί ἐστι τὸ μὲν ὑπὸ τῶν ΑΒΓ τὸ ΓΕ, τὸ δὲ ἀπὸ τῆς ΑΓ τὸ ΖΘ· ἴσον ἄρα τὸ ΓΕ τῷ ΖΘ. καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΒΑ τῆς ΑΔ, ἴση δὲ ἡ μὲν ΒΑ τῇ ΚΑ, ἡ δὲ ΑΔ τῇ ΑΘ, διπλῆ ἄρα καὶ ἡ ΚΑ τῆς ΑΘ. ὡς δὲ ἡ ΚΑ πρὸς τὴν ΑΘ, οὕτως τὸ ΓΚ πρὸς τὸ ΓΘ· διπλάσιον ἄρα τὸ ΓΚ τοῦ ΓΘ. εἰσὶ δὲ καὶ τὰ ΛΘ, ΘΓ διπλάσια τοῦ ΓΘ. ἴσον ἄρα τὸ ΚΓ τοῖς ΛΘ, ΘΓ. ἐδείχθη δὲ καὶ τὸ ΓΕ τῷ ΘΖ ἴσον· ὅλον ἄρα τὸ ΑΕ τετράγωνον ἴσον ἐστὶ τῷ ΜΝΞ γνώμονι. καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΒΑ τῆς ΑΔ, τετραπλάσιόν ἐστι τὸ ἀπὸ τῆς ΒΑ τοῦ ἀπὸ τῆς ΑΔ, τουτέστι τὸ ΑΕ τοῦ ΔΘ. ἴσον δὲ τὸ ΑΕ τῷ ΜΝΞ γνώμονι· καὶ ὁ ΜΝΞ ἄρα γνώμων τετραπλάσιός ἐστι τοῦ ΑΟ· ὅλον ἄρα τὸ ΔΖ πενταπλάσιόν ἐστι τοῦ ΑΟ. καί ἐστι τὸ μὲν ΔΖ τὸ ἀπὸ τῆς ΔΓ, τὸ δὲ ΑΟ τὸ ἀπὸ τῆς ΔΑ· τὸ ἄρα ἀπὸ τῆς ΓΔ πενταπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΔΑ.",
+      "ἐὰν ἄρα εὐθεῖα ἄκρον καὶ μέσον λόγον τμηθῇ, τὸ μεῖζον τμῆμα προσλαβὸν τὴν ἡμίσειαν τῆς ὅλης πενταπλάσιον δύναται τοῦ ἀπὸ τῆς ἡμισείας τετραγώνου· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a straight line be cut in extreme and mean ratio, the square on the greater segment added to the half of the whole is five times the square on the half.",
+      "For let the straight line AB be cut in extreme and mean ratio at the point C, and let AC be the greater segment; let the straight line AD be produced in a straight line with CA, and let AD be made half of AB; I say that the square on CD is five times the square on AD.",
+      "For let the squares AE, DF be described on AB, DC, and let the figure in DF be drawn; let FC be carried through to G.",
+      "Now, since AB has been cut in extreme and mean ratio at C, therefore the rectangle AB, BC is equal to the square on AC. [VI. Def. 3, VI. 17]",
+      "And CE is the rectangle AB, BC, and FH the square on AC; therefore CE is equal to FH.",
+      "And, since BA is double of AD, while BA is equal to KA, and AD to AH, therefore KA is also double of AH.",
+      "But, as KA is to AH, so is CK to CH; [VI. 1] therefore CK is double of CH.",
+      "But LH, HC are also double of CH.",
+      "Therefore KC is equal to LH, HC.",
+      "But CE was also proved equal to HF; therefore the whole square AE is equal to the gnomon MNO.",
+      "And, since BA is double of AD, the square on BA is quadruple of the square on AD, that is, AE is quadruple of DH.",
+      "But AE is equal to the gnomon MNO; therefore the gnomon MNO is also quadruple of AP; therefore the whole DF is five times AP.",
+      "And DF is the square on DC, and AP the square on DA; therefore the square on CD is five times the square on DA.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se rozdělí přímka poměrem krajníma středním, čtverec z větší úsečky, zvětšené o polovici celé, rovná se pateronásobnému čtverci z polovice.\n\nNuže buď přímka AB rozdělena poměrem krajním a středním v bodě C a větší úsečkou buď AC a buď AC prodloužena v přímém\n\nL směru o AD a buď ap=sk; pravím, že čtverec z CD = 5 DA?.\n\nMN Nuže sestrojme z AB, DC čtverce AZ, M V DF a DF vylinkujme a prodlužme FC do G.\n\nP- A ježto AB je v C rozdělena poměrem kraj6 ním a středním, jest AB'X BC = AC?\". 1 jest\n\n(4 ABX BC = CB a AC* = FH ; tedy CE — FH.\n\nD A JE Aa ježto BA=2 AD a BA= KA a AD=\n\nAH, tedy též KA—?2 AH. Avšak KA: AH = CK: OCH, tedy Ck = 2CH. Jest pak i LH+ HC=2HC (I. xenr.). Pročež KC=LH+ x G jp HC. Dokázáno pak bylo, že také CE=— HF;\n\ntedy celý čtverec AK=— MNO. A ježto BA =\n\n2 AD, jest BA*=4AD% t.j. AE=4DH. Avšak A4E=— MNO; tedy též soudélník WNO=4DH. Tedy celý DF= 5 DH (n. AP). 1 jest DF— DC*, AP pak = DA?*. Tedy CD* = 5 DA*.\n\nKdyž se tedy rozdělí přímka — —"
+  },
+  "2": {
+    "number": 2,
+    "id": "XIII.2",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα γραμμὴ τμήματος ἑαυτῆς πενταπλάσιον δύνηται, τῆς διπλασίας τοῦ εἰρημένου τμήματος ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμα τὸ λοιπὸν μέρος ἐστὶ τῆς ἐξ ἀρχῆς εὐθείας.",
+      "εὐθεῖα γὰρ γραμμὴ ἡ ΑΒ τμήματος ἑαυτῆς τοῦ ΑΓ πενταπλάσιον δυνάσθω, τῆς δὲ ΑΓ διπλῆ ἔστω ἡ ΓΔ· λέγω, ὅτι τῆς ΓΔ ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΓΒ.",
+      "Ἀναγεγράφθω γὰρ ἀφʼ ἑκατέρας τῶν ΑΒ, ΓΔ τετράγωνα τὰ ΑΖ, ΓΗ, καὶ καταγεγράφθω ἐν τῷ ΑΖ τὸ σχῆμα, καὶ διήχθω ἡ ΒΕ. καὶ ἐπεὶ πενταπλάσιόν ἐστι τὸ ἀπὸ τῆς ΒΑ τοῦ ἀπὸ τῆς ΑΓ, πενταπλάσιόν ἐστι τὸ ΑΖ τοῦ ΑΘ. τετραπλάσιος ἄρα ὁ ΜΝΞ γνώμων τοῦ ΑΘ. καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΔΓ τῆς ΓΑ, τετραπλάσιον ἄρα ἐστὶ τὸ ἀπὸ ΔΓ τοῦ ἀπὸ ΓΑ, τουτέστι τὸ ΓΗ τοῦ ΑΘ. ἐδείχθη δὲ καὶ ὁ ΜΝΞ γνώμων τετραπλάσιος τοῦ ΑΘ· ἴσος ἄρα ὁ ΜΝΞ γνώμων τῷ ΓΗ. καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΔΓ τῆς ΓΑ, ἴση δὲ ἡ μὲν ΔΓ τῇ ΓΚ, ἡ δὲ ΑΓ τῇ ΓΘ διπλῆ ἄρα καὶ ἡ ΚΓ τῆς ΓΘ , διπλάσιον ἄρα καὶ τὸ ΚΒ τοῦ ΒΘ. εἰσὶ δὲ καὶ τὰ ΛΘ, ΘΒ τοῦ ΘΒ διπλάσια· ἴσον ἄρα τὸ ΚΒ τοῖς ΛΘ, ΘΒ. ἐδείχθη δὲ καὶ ὅλος ὁ ΜΝΞ γνώμων ὅλῳ τῷ ΓΗ ἴσος· καὶ λοιπὸν ἄρα τὸ ΘΖ τῷ ΒΗ ἐστιν ἴσον. καί ἐστι τὸ μὲν ΒΗ τὸ ὑπὸ τῶν ΓΔΒ· ἴση γὰρ ἡ ΓΔ τῇ ΔΗ· τὸ δὲ ΘΖ τὸ ἀπὸ τῆς ΓΒ· τὸ ἄρα ὑπὸ τῶν ΓΔΒ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΓΒ. ἔστιν ἄρα ὡς ἡ ΔΓ πρὸς τὴν ΓΒ, οὕτως ἡ ΓΒ πρὸς τὴν ΒΔ. μείζων δὲ ἡ ΔΓ τῆς ΓΒ· μείζων ἄρα καὶ ἡ ΓΒ τῆς ΒΔ. τῆς ΓΔ ἄρα εὐθείας ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΓΒ.",
+      "ἐὰν ἄρα εὐθεῖα γραμμὴ τμήματος ἑαυτῆς πενταπλάσιον δύνηται, τῆς διπλασίας τοῦ εἰρημένου τμήματος ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμα τὸ λοιπὸν μέρος ἐστὶ τῆς ἐξ ἀρχῆς εὐθείας· ὅπερ ἔδει δεῖξαι.",
+      "λῆμμα",
+      "ὅτι δὲ ἡ διπλῆ τῆς ΑΓ μείζων ἐστὶ τῆς ΒΓ, οὕτως δεικτέον.",
+      "εἰ γὰρ μή, ἔστω, εἰ δυνατόν, ἡ ΒΓ διπλῆ τῆς ΓΑ. τετραπλάσιον ἄρα τὸ ἀπὸ τῆς ΒΓ τοῦ ἀπὸ τῆς ΓΑ· πενταπλάσια ἄρα τὰ ἀπὸ τῶν ΒΓ, ΓΑ τοῦ ἀπὸ τῆς ΓΑ. ὑπόκειται δὲ καὶ τὸ ἀπὸ τῆς ΒΑ πενταπλάσιον τοῦ ἀπὸ τῆς ΓΑ· τὸ ἄρα ἀπὸ τῆς ΒΑ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΒΓ, ΓΑ· ὅπερ ἀδύνατον. οὐκ ἄρα ἡ ΓΒ διπλασία ἐστὶ τῆς ΑΓ. ὁμοίως δὴ δείξομεν, ὅτι οὐδὲ ἡ ἐλάττων τῆς ΓΒ διπλασίων ἐστὶ τῆς ΓΑ· πολλῷ γὰρ μεῖζον τὸ ἄτοπον.",
+      "ἡ ἄρα τῆς ΑΓ διπλῆ μείζων ἐστὶ τῆς ΓΒ· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If the square on a straight line be five times the square on a segment of it, then, when the double of the said segment is cut in extreme and mean ratio, the greater segment is the remaining part of the original straight line.",
+      "For let the square on the straight line AB be five times the square on the segment AC of it, and let CD be double of AC; I say that, when CD is cut in extreme and mean ratio, the greater segment is CB.",
+      "Let the squares AF, CG be described on AB, CD respectively, let the figure in AF be drawn, and let BE be drawn through.",
+      "Now, since the square on BA is five times the square on AC, AF is five times AH.",
+      "Therefore the gnomon MNO is quadruple of AH.",
+      "And, since DC is double of CA, therefore the square on DC is quadruple of the square on CA, that is, CG is quadruple of AH.",
+      "But the gnomon MNO was also proved quadruple of AH; therefore the gnomon MNO is equal to CG.",
+      "And, since DC is double of CA, while DC is equal to CK, and AC to CH, therefore KB is also double of BH. [VI. 1]",
+      "But LH, HB are also double of HB; therefore KB is equal to LH, HB.",
+      "But the whole gnomon MNO was also proved equal to the whole CG; therefore the remainder HF is equal to BG.",
+      "And BG is the rectangle CD, DB, for CD is equal to DG; and HF is the square on CB; therefore the rectangle CD, DB is equal to the square on CB.",
+      "Therefore, as DC is to CB, so is CB to BD.",
+      "But DC is greater than CB; therefore CB is also greater than BD.",
+      "Therefore, when the straight line CD is cut in extreme and mean ratio, CB is the greater segment.",
+      "Therefore etc. Q. E. D.",
+      "Lemma. That the double of AC is greater than BC is to be proved thus.",
+      "If not, let BC be, if possible, double of CA.",
+      "Therefore the square on BC is quadruple of the square on CA; therefore the squares on BC, CA are five times the square on CA.",
+      "But, by hypothesis, the square on BA is also five times the square on CA; therefore the square on BA is equal to the squares on BC, CA: which is impossible. [II. 4]",
+      "Therefore CB is not double of AC.",
+      "Similarly we can prove that neither is a straight line less than CB double of CA; for the absurdity is much greater.",
+      "Therefore the double of AC is greater than CB. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když je čtverec přímky pateronásobkem čtverce\n\nz úsečky její, rozdělí-li se řečená úsečka zdvojnásobenajsouc poměrem krajním astředním, větší úsečka (nová) je zbývající částí přímky počáteční.\n\nNuže buď A4B* = 5A0* a CD=?2 AC;\n\nL., F pravím, že větší úsečkou přímky CD, když No se rozděluje poměrem krajním a středním,\n\n„TX jest BO. M a ) Nuže narýsujeme z AB i z CD čtvepa rec AF, CG a vylinkujeme AF a veďdme\n\no B p BE. A ježto B4*= 5 AC?, jest AF= 5 AH.\n\nA T Tedy soudélník MNO — 4 AH. A ježto DC —\n\ni 2CA, tedy DC*=4C4', t. j. CG=4 AH.\n\nDokázáno pak bylo, že též soudélník MNO=\n\n4 AH, tedy soudélník WMNO=— CG. A ježto\n\nDC=2CA a DC—CK, AC= CH, tedy též\n\nF jg KB = 2 BH (Vl) Avšak též LH 4+ HB =\n\nK 2 BH (l. xL11t.), tedy KB = LH +4- HB. Bylo\n\npak dokázáno, že též celý soudélník MNO\n\nje roven celému CG, tedy též zbývající HF— BG. I jest BG=(CDx\n\nDB, neboť CD = DG; a HF = CB?; tedy CDX DB = 0CB*\". Pročež\n\nDC:CB=CB:DB. Avšak DB> CB; tedy také CB>> BD (V. xrv.).\n\nTedy větší úsečkou přímky CD, když se dělí poměrem krajním a středním, jest BC.\n\nVýtěžek.\")\n\nJe pak 2.40 BC, takto třeba dokázati.\n\nNuže, není-li tomu tak, budiž, možno-li, BC— 2 AC. Tedy BC — „ 4C4?. Podmínkou však jest, že BA*= 5CA?; tedy BA*— BC* + CA*?, což právě nemóžno (II. 1v.). Tedy není CB = 240C. Podobně ovšem dokážeme, že ani menší než CB není dvakrát větší než CA; neboť to je mnohem nemožnější.\n\nTedy 2 4C >> BC; což právě bylo dokázati."
+  },
+  "3": {
+    "number": 3,
+    "id": "XIII.3",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα γραμμὴ ἄκρον καὶ μέσον λόγον τμηθῇ, τὸ ἔλασσον τμῆμα προσλαβὸν τὴν ἡμίσειαν τοῦ μείζονος τμήματος πενταπλάσιον δύναται τοῦ ἀπὸ τῆς ἡμισείας τοῦ μείζονος τμήματος τετραγώνου.",
+      "εὐθεῖα γάρ τις ἡ ΑΒ ἄκρον καὶ μέσον λόγον τετμήσθω κατὰ τὸ Γ σημεῖον, καὶ ἔστω μεῖζον τμῆμα τὸ ΑΓ, καὶ τετμήσθω ἡ ΑΓ δίχα κατὰ τὸ Δ· λέγω, ὅτι πενταπλάσιόν ἐστι τὸ ἀπὸ τῆς ΒΔ τοῦ ἀπὸ τῆς ΔΓ.",
+      "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΕ, καὶ καταγεγράφθω διπλοῦν τὸ σχῆμα. ἐπεὶ διπλῆ ἐστιν ἡ ΑΓ τῆς ΔΓ, τετραπλάσιον ἄρα τὸ ἀπὸ τῆς ΑΓ τοῦ ἀπὸ τῆς ΔΓ, τουτέστι τὸ ΡΣ τοῦ ΖΗ. καὶ ἐπεὶ τὸ ὑπὸ τῶν ΑΒΓ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΓ, καί ἐστι τὸ ὑπὸ τῶν ΑΒΓ τὸ ΓΕ, τὸ ἄρα ΓΕ ἴσον ἐστὶ τῷ ΡΣ. τετραπλάσιον δὲ τὸ ΡΣ τοῦ ΖΗ· τετραπλάσιον ἄρα καὶ τὸ ΓΕ τοῦ ΖΗ. πάλιν ἐπεὶ ἴση ἐστὶν ἡ ΑΔ τῇ ΔΓ, ἴση ἐστὶ καὶ ἡ ΘΚ τῇ ΚΖ. ὥστε καὶ τὸ ΗΖ τετράγωνον ἴσον ἐστὶ τῷ ΘΛ τετραγώνῳ. ἴση ἄρα ἡ ΗΚ τῇ ΚΛ, τουτέστιν ἡ ΜΝ τῇ ΝΕ· ὥστε καὶ τὸ ΜΖ τῷ ΖΕ ἐστιν ἴσον. ἀλλὰ τὸ ΜΖ τῷ ΓΗ ἐστιν ἴσον· καὶ τὸ ΓΗ ἄρα τῷ ΖΕ ἐστιν ἴσον. κοινὸν προσκείσθω τὸ ΓΝ· ὁ ἄρα ΞΟΠ γνώμων ἴσος ἐστὶ τῷ ΓΕ. ἀλλὰ τὸ ΓΕ τετραπλάσιον ἐδείχθη τοῦ ΗΖ· καὶ ὁ ΞΟΠ ἄρα γνώμων τετραπλάσιός ἐστι τοῦ ΖΗ τετραγώνου. ὁ ΞΟΠ ἄρα γνώμων καὶ τὸ ΖΗ τετράγωνον πενταπλάσιός ἐστι τοῦ ΖΗ. ἀλλὰ ὁ ΞΟΠ γνώμων καὶ τὸ ΖΗ τετράγωνόν ἐστι τὸ ΔΝ. καί ἐστι τὸ μὲν ΔΝ τὸ ἀπὸ τῆς ΔΒ, τὸ δὲ ΗΖ τὸ ἀπὸ τῆς ΔΓ. τὸ ἄρα ἀπὸ τῆς ΔΒ πενταπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΔΓ· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a straight line be cut in extreme and mean ratio, the square on the lesser segment added to the half of the greater segment is five times the square on the half of the greater segment.",
+      "For let any straight line AB be cut in extreme and mean ratio at the point C, let AC be the greater segment, and let AC be bisected at D; I say that the square on BD is five times the square on DC.",
+      "For let the square AE be described on AB, and let the figure be drawn double.",
+      "Since AC is double of DC, therefore the square on AC is quadruple of the square on DC, that is, RS is quadruple of FG.",
+      "And, since the rectangle AB, BC is equal to the square on AC, and CE is the rectangle AB, BC, therefore CE is equal to RS.",
+      "But RS is quadruple of FG; therefore CE is also quadruple of FG.",
+      "Again, since AD is equal to DC, HK is also equal to KF.",
+      "Hence the square GF is also equal to the square HL.",
+      "Therefore GK is equal to KL, that is, MN to NE; hence MF is also equal to FE.",
+      "But MF is equal to CG; therefore CG is also equal to FE.",
+      "Let CN be added to each; therefore the gnomon OPQ is equal to CE.",
+      "But CE was proved quadruple of GF; therefore the gnomon OPQ is also quadruple of the square FG.",
+      "Therefore the gnomon OPQ and the square FG are five times FG.",
+      "But the gnomon OPQ and the square FG are the square DN.",
+      "And DN is the square on DB, and GF the square on DC.",
+      "Therefore the square on DB is five times the square on DC. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když serozdělí přímka poměrem krajním a středním, čtverec menší úsečky zvětšené o polovici úsečky větší rovná se pateronásobnému čtverci z polovice úsečky větší.\n\nNuže rozdělme nějakou přímku AB v bodě C poměrem krajním a středním a větší úsečkou buď ACa buď AC v Drozpůlena; pravím že BD*= 5 DC\".\n\nNuže narýsujme z AB čtverec AF a dvojitě vylinkujeme. Ježto 4C= 2 DC, tedy 4 pc AC* = 4DC!, t.j. RS=4FG. A ježto ABX BO=AC* a ABX BC= CE. tedy CE= RS. 1 Avšak RS—4FG, tedy též CE= = 4 FG. Ježto coĎ XP dále A4D— DC, též HK=— KF. Pročež také 7? 3M GF= HL. Tedy GK= KL, t. j. MN= NE, op pročež také MF= FE. Avšak MF=CG, tedy 77) — též CG=— FE. Společným přičtěme CN; tedy jí soudélník OPAE— CE. Avšak dokázáno, že faj CE=4 GF; tedy též soudélník OPJ = 4FG 1 Pročež OP) 4+ FG= 5 FG. Avšak OPO + FG = DN. I jest DN = DB? a FG = DC?; tedy DB*— 5 DC*; což právě bylo dokázati."
+  }
+}

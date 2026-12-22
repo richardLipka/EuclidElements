@@ -1,0 +1,1041 @@
+[
+  {
+    "number": 10,
+    "title_cs": "Každý kužel je třetinou válce, který má tutéž základnu jako on a stejnou výšku.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Objem kužele V = ⅓ πr²h (XII.10)",
+        "text": "Slavná Eudoxova věta rozšiřující výsledek pro jehlany a hranoly (XII.7 Důsl.) na křivočará tělesa pomocí metody vyčerpání (X.1) a vepsaných čtverců, osmiúhelníků a obecných 2ⁿ-úhelníků."
+      },
+      {
+        "step": 5,
+        "source": "Proč vepsaný hranol přesahuje polovinu válce (Servítova pozn. 13–14)",
+        "text": "Čtverec ABCD vepsaný do kruhu je přesně polovinou čtverce kruhu opsaného (XII.2). Protože rovnoběžnostěnné hranoly o stejné výšce jsou v poměru základen (XI.32) a válec je obsažen ve vnějším hranolu, je vnitřní hranol větší než polovina válce."
+      },
+      {
+        "step": 11,
+        "source": "Textová poznámka k úsekům válce (Servítova pozn. 15)",
+        "text": "V řeckém textu stojí zkráceně „nechť jsou to AE, EB, …“, čímž Eukleidés míní válcové (resp. v druhé větvi kuželové) úseky nad kruhovými úsečemi vytínanými tětivami AE, EB, BF, FC, CG, GD, DH, HA."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "πᾶς κῶνος κυλίνδρου τρίτον μέρος ἐστὶ τοῦ τὴν αὐτὴν βάσιν ἔχοντος αὐτῷ καὶ ὕψος ἴσον.",
+        "en": "Any cone is a third part of the cylinder which has the same base with it and equal height.",
+        "cs": "Každý kužel je třetina válce, majícího touž základnu a stejnou výšku.",
+        "cs_mod": "Každý kužel je třetinou válce, který má tutéž základnu a stejnou výšku.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.10)",
+        "grc_lat": "pas kōnos kylindrou triton meros esti tou tēn autēn basin echontos autōi kai hypsos ison.",
+        "claim": "Každý kužel je třetinou válce, který má tutéž základnu a stejnou výšku.",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἐχέτω γὰρ κῶνος κυλίνδρῳ βάσιν τε τὴν αὐτὴν τὸν ΑΒΓΔ κύκλον καὶ ὕψος ἴσον·",
+        "en": "For let a cone have the same base, namely the circle ABCD, with a cylinder and equal height;",
+        "cs": "Nuže měj kužel touž základnu jako válec, totiž kruh ABCD, a stejnou výšku;",
+        "cs_mod": "Nechť má kužel tutéž základnu jako válec, totiž kruh ABCD, a stejnou výšku;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "echetō gar kōnos kylindrōi basin te tēn autēn ton ABGD kyklon kai hypsos ison;",
+        "claim": "Nechť má kužel tutéž základnu jako válec, totiž kruh ABCD, a stejnou výšku;",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "λέγω, ὅτι ὁ κῶνος τοῦ κυλίνδρου τρίτον ἐστὶ μέρος, τουτέστιν ὅτι ὁ κύλινδρος τοῦ κώνου τριπλασίων ἐστίν.",
+        "en": "I say that the cone is a third part of the cylinder, that is, that the cylinder is triple of the cone.",
+        "cs": "pravím, že kužel je třetina válce, t. j. že válec je trojnásobek kužele.",
+        "cs_mod": "tvrdím, že kužel je třetinou válce, tedy že válec je trojnásobkem kužele.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti ho kōnos tou kylindrou triton esti meros, toutestin hoti ho kylindros tou kōnou triplasiōn estin.",
+        "claim": "tvrdím, že kužel je třetinou válce, tedy že válec je trojnásobkem kužele.",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion"
+        ],
+        "grc": "εἰ γὰρ μή ἐστιν ὁ κύλινδρος τοῦ κώνου τριπλασίων, ἔσται ὁ κύλινδρος τοῦ κώνου ἤτοι μείζων ἢ τριπλασίων ἢ ἐλάσσων ἢ τριπλασίων.",
+        "en": "For if the cylinder is not triple of the cone, the cylinder will be either greater than triple or less than triple of the cone.",
+        "cs": "Neboť není-li válec trojnásobek kužele, bude válec buď větší než trojnásobek kužele buď menší než trojnásobek.",
+        "cs_mod": "Neboť není-li válec trojnásobkem kužele, bude válec buď větší než trojnásobek kužele, nebo menší než jeho trojnásobek.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "ei gar mē estin ho kylindros tou kōnou triplasiōn, estai ho kylindros tou kōnou ētoi meizōn ē triplasiōn ē elassōn ē triplasiōn.",
+        "claim": "Neboť není-li válec trojnásobkem kužele, bude válec buď větší než trojnásobek kužele, nebo menší než…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "squareOn",
+          "circleExhaust"
+        ],
+        "grc": "ἔστω πρότερον μείζων ἢ τριπλασίων, καὶ ἐγγεγράφθω εἰς τὸν ΑΒΓΔ κύκλον τετράγωνον τὸ ΑΒΓΔ· τὸ δὴ ΑΒΓΔ τετράγωνον μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ ΑΒΓΔ κύκλου. καὶ ἀνεστάτω ἀπὸ τοῦ ΑΒΓΔ τετραγώνου πρίσμα ἰσουψὲς τῷ κυλίνδρῳ.",
+        "en": "First let it be greater than triple, and let the square ABCD be inscribed in the circle ABCD; [IV. 6] then the square ABCD is greater than the half of the circle ABCD. From the square ABCD let there be set up a prism of equal height with the cylinder.",
+        "cs": "Budiž dříve větší než trojnásobek, a vpišme do kruhu ABCD čtverec ABCD; čtverec ABCD zajisté větší jest než polovina kruhu ABCD. I postavme na čtverci ABCD hranol stejné výšky jako válec.",
+        "cs_mod": "Nechť je nejprve větší než trojnásobek. Vepišme do kruhu ABCD čtverec ABCD (IV.6); čtverec ABCD je větší než polovina kruhu ABCD. Nad čtvercem ABCD sestrojme hranol o stejné výšce, jakou má válec.",
+        "step": 4,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "estō proteron meizōn ē triplasiōn, kai engegraphthō eis ton ABGD kyklon tetragōnon to ABGD; to dē ABGD tetragōnon meizon estin ē to hēmisy tou ABGD kyklou. kai anestatō apo tou ABGD tetragōnou prisma isoupses tōi kylindrōi.",
+        "claim": "Nechť je nejprve větší než trojnásobek. Vepišme do kruhu ABCD čtverec ABCD (IV.6); čtverec ABCD je…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "prismVol"
+        ],
+        "grc": "τὸ δὴ ἀνιστάμενον πρίσμα μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ κυλίνδρου, ἐπειδήπερ κἂν περὶ τὸν ΑΒΓΔ κύκλον τετράγωνον περιγράψωμεν, τὸ ἐγγεγραμμένον εἰς τὸν ΑΒΓΔ κύκλον τετράγωνον ἥμισύ ἐστι τοῦ περιγεγραμμένου· καί ἐστι τὰ ἀπʼ αὐτῶν ἀνιστάμενα στερεὰ παραλληλεπίπεδα πρίσματα ἰσοϋψῆ· τὰ δὲ ὑπὸ τὸ αὐτὸ ὕψος ὄντα στερεὰ παραλληλεπίπεδα πρὸς ἄλληλά ἐστιν ὡς αἱ βάσεις·",
+        "en": "Then the prism so set up is greater than the half of the cylinder, inasmuch as, if we also circumscribe a square about the circle ABCD [IV. 7], the square inscribed in the circle ABCD is half of that circumscribed about it, and the solids set up from them are parallelepipedal prisms of equal height, while parallelepipedal solids which are of the same height are to one another as their bases; [XI. 32]",
+        "cs": "Postavený tedy hranol jest větší než polovina válce, poněvadž právě, když kolem kruhu ABCD opíšeme čtverec, čtverec do kruhu ABCD vepsaný jest polovinou opsaného; a na nich postavená tělesa jsou rovnoběžnostěnné hranoly stejné výšky; rovnoběžnostěny pak o stejné výšce mají se k sobě jako základny (XI. XXXII.);",
+        "cs_mod": "Takto sestrojený hranol je větší než polovina válce: opíšeme-li totiž kruhu ABCD čtverec (IV.7), je vepsaný čtverec ABCD polovinou opsaného čtverce, tělesa nad nimi vztyčená jsou rovnoběžnostěnné hranoly téže výšky a rovnoběžnostěny téže výšky jsou v poměru svých základen (XI.32);",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "to dē anistamenon prisma meizon estin ē to hēmisy tou kylindrou, epeidēper kan peri ton ABGD kyklon tetragōnon perigrapsōmen, to engegrammenon eis ton ABGD kyklon tetragōnon hēmisy esti tou perigegrammenou; kai esti ta ap' autōn anistamena sterea parallēlepipeda prismata isoupsē; ta de hypo to auto hypsos onta sterea parallēlepipeda pros allēla estin hōs hai baseis;",
+        "claim": "Takto sestrojený hranol je větší než polovina válce: opíšeme-li totiž kruhu ABCD čtverec (IV.7), je…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "prismVol",
+          "coneCylinder"
+        ],
+        "grc": "καὶ τὸ ἐπὶ τοῦ ΑΒΓΔ ἄρα τετραγώνου ἀνασταθὲν πρίσμα ἥμισύ ἐστι τοῦ ἀνασταθέντος πρίσματος ἀπὸ τοῦ περὶ τὸν ΑΒΓΔ κύκλον περιγραφέντος τετραγώνου· καί ἐστιν ὁ κύλινδρος ἐλάττων τοῦ πρίσματος τοῦ ἀνασταθέντος ἀπὸ τοῦ περὶ τὸν ΑΒΓΔ κύκλον περιγραφέντος τετραγώνου· τὸ ἄρα πρίσμα τὸ ἀνασταθὲν ἀπὸ τοῦ ΑΒΓΔ τετραγώνου ἰσοϋψὲς τῷ κυλίνδρῳ μεῖζόν ἐστι τοῦ ἡμίσεως τοῦ κυλίνδρου.",
+        "en": "therefore also the prism set up on the square ABCD is half of the prism set up from the square circumscribed about the circle ABCD; [cf. XI. 28, or XII. 6 and 7, Por.] and the cylinder is less than the prism set up from the square circumscribed about the circle ABCD; therefore the prism set up from the square ABCD and of equal height with the cylinder is greater than the half of the cylinder.",
+        "cs": "pročež i hranol postavený na čtverci ABCD jest polovinou hranolu na čtverci kol kruhu ABCD opsaném; a válec jest menší než hranol postavený na čtverci kol kruhu ABCD opsaném; tedy hranol postavený na čtverci ABCD, stejně vysoký jako válec, jest větší než polovina válce.",
+        "cs_mod": "proto je také hranol nad čtvercem ABCD polovinou hranolu nad čtvercem opsaným kruhu ABCD; a protože válec je menší než hranol nad opsaným čtvercem, je hranol nad čtvercem ABCD o stejné výšce s válcem větší než polovina válce.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "kai to epi tou ABGD ara tetragōnou anastathen prisma hēmisy esti tou anastathentos prismatos apo tou peri ton ABGD kyklon perigraphentos tetragōnou; kai estin ho kylindros elattōn tou prismatos tou anastathentos apo tou peri ton ABGD kyklon perigraphentos tetragōnou; to ara prisma to anastathen apo tou ABGD tetragōnou isoupses tōi kylindrōi meizon esti tou hēmiseōs tou kylindrou.",
+        "claim": "proto je také hranol nad čtvercem ABCD polovinou hranolu nad čtvercem opsaným kruhu ABCD; a protože…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "bisectArc",
+          "ruler"
+        ],
+        "grc": "τετμήσθωσαν αἱ ΑΒ, ΒΓ, ΓΔ, ΔΑ περιφέρειαι δίχα κατὰ τὰ Ε, Ζ, Η, Θ σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΑΕ, ΕΒ, ΒΖ, ΖΓ, ΓΗ, ΗΔ, ΔΘ, ΘΑ· καὶ ἕκαστον ἄρα τῶν ΑΕΒ, ΒΖΓ, ΓΗΔ, ΔΘΑ τριγώνων μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ καθʼ ἑαυτὸ τμήματος τοῦ ΑΒΓΔ κύκλου, ὡς ἔμπροσθεν ἐδείκνυμεν.",
+        "en": "Let the circumferences AB, BC, CD, DA be bisected at the points E, F, G, H, and let AE, EB, BF, FC, CG, GD, DH, HA be joined; then each of the triangles AEB, BFC, CGD, DHA is greater than the half of that segment of the circle ABCD which is about it, as we proved before. [XII. 2]",
+        "cs": "Rozpolmež oblouky AB, BC, CD, DA v bodech E, F, G, H a veďme spojnice AE, EB, BF, FC, CG, GD, DH, HA; tedy též každý z trojúhelníkův AEB, BFC, CGD, DHA jest větší než polovina příslušné úseče kruhu ABCD, jak jsme svrchu (XII. II.) dokazovali.",
+        "cs_mod": "Rozpůlme oblouky AB, BC, CD, DA v bodech E, F, G, H a spojme úsečky AE, EB, BF, FC, CG, GD, DH, HA; pak je každý z trojúhelníků AEB, BFC, CGD, DHA větší než polovina příslušné kruhové úseče kruhu ABCD, jak jsme dokázali dříve (XII.2).",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XII.10#construction@7",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "tetmēsthōsan hai AB, BG, GD, DA periphereiai dicha kata ta E, Z, Ē, TH sēmeia, kai epezeuchthōsan hai AE, EB, BZ, ZG, GĒ, ĒD, DTH, THA; kai hekaston ara tōn AEB, BZG, GĒD, DTHA trigōnōn meizon estin ē to hēmisy tou kath' heauto tmēmatos tou ABGD kyklou, hōs emprosthen edeiknymen.",
+        "claim": "Rozpůlme oblouky AB, BC, CD, DA v bodech E, F, G, H a spojme úsečky AE, EB, BF, FC, CG, GD, DH, HA;…",
+        "focus": [
+          "tri:ABCD",
+          "tri:AEB",
+          "tri:BFC",
+          "tri:CGD",
+          "tri:DHA",
+          "seg:AB"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "prismVol",
+          "parallel"
+        ],
+        "grc": "ἀνεστάτω ἐφʼ ἑκάστου τῶν ΑΕΒ, ΒΖΓ, ΓΗΔ, ΔΘΑ τριγώνων πρίσματα ἰσουψῆ τῷ κυλίνδρῳ· καὶ ἕκαστον ἄρα τῶν ἀνασταθέντων πρισμάτων μεῖζόν ἐστιν ἢ τὸ ἥμισυ μέρος τοῦ καθʼ ἑαυτὸ τμήματος τοῦ κυλίνδρου, ἐπειδήπερ ἐὰν διὰ τῶν Ε, Ζ, Η, θ σημείων παραλλήλους ταῖς ΑΒ, ΒΓ, ΓΔ, ΔΑ ἀγάγωμεν, καὶ συμπληρώσωμεν τὰ ἐπὶ τῶν ΑΒ, ΒΓ, ΓΔ, ΔΑ παραλληλόγραμμα, καὶ ἀπʼ αὐτῶν ἀναστήσωμεν στερεὰ παραλληλεπίπεδα ἰσοϋψῆ τῷ κυλίνδρῳ,",
+        "en": "On each of the triangles AEB, BFC, CGD, DHA let prisms be set up of equal height with the cylinder; then each of the prisms so set up is greater than the half part of that segment of the cylinder which is about it, inasmuch as, if we draw through the points E, F, G, H parallels to AB, BC, CD, DA, complete the parallelograms on AB, BC, CD, DA, and set up from them parallelepipedal solids of equal height with the cylinder,",
+        "cs": "Postavme na △AEB, BFC, CGD, DHA hranoly stejné výšky jako válec; tedy též každý z postavených hranolů jest větší než polovina příslušného úseku válcového, ježto právě, když body E, F, G, H vedeme rovnoběžky k AB, BC, CD, DA a doplníme na AB, BC, CD, DA rovnoběžníky a na nich postavíme rovnoběžnostěny stejné s válcem výšky,",
+        "cs_mod": "Nad každým z trojúhelníků AEB, BFC, CGD, DHA sestrojme hranol o stejné výšce, jakou má válec; každý z těchto hranolů je pak větší než polovina příslušného válcového úseku, neboť vedeme-li body E, F, G, H rovnoběžky s AB, BC, CD, DA, doplníme-li rovnoběžníky nad AB, BC, CD, DA a vztyčíme-li nad nimi rovnoběžnostěny o stejné výšce s válcem,",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.10#construction@7",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "anestatō eph' hekastou tōn AEB, BZG, GĒD, DTHA trigōnōn prismata isoupsē tōi kylindrōi; kai hekaston ara tōn anastathentōn prismatōn meizon estin ē to hēmisy meros tou kath' heauto tmēmatos tou kylindrou, epeidēper ean dia tōn E, Z, Ē, th sēmeiōn parallēlous tais AB, BG, GD, DA agagōmen, kai symplērōsōmen ta epi tōn AB, BG, GD, DA parallēlogramma, kai ap' autōn anastēsōmen sterea parallēlepipeda isoupsē tōi kylindrōi,",
+        "claim": "Nad každým z trojúhelníků AEB, BFC, CGD, DHA sestrojme hranol o stejné výšce, jakou má válec; každý z…",
+        "focus": [
+          "tri:AEB",
+          "tri:BFC",
+          "tri:CGD",
+          "tri:DHA",
+          "seg:AB",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "prismVol"
+        ],
+        "grc": "ἑκάστου τῶν ἀνασταθέντων ἡμίση ἐστὶ τὰ πρίσματα τὰ ἐπὶ τῶν ΑΕΒ, ΒΖΓ, ΓΗΔ, ΔΘΑ τριγώνων· καί ἐστι τὰ τοῦ κυλίνδρου τμήματα ἐλάττονα τῶν ἀνασταθέντων στερεῶν παραλληλεπιπέδων· ὥστε καὶ τὰ ἐπὶ τῶν ΑΕΒ, ΒΖΓ, ΓΗΔ, ΔΘΑ τριγώνων πρίσματα μείζονά ἐστιν ἢ τὸ ἥμισυ τῶν καθʼ ἑαυτὰ τοῦ κυλίνδρου τμημάτων.",
+        "en": "the prisms on the triangles AEB, BFC, CGD, DHA are halves of the several solids set up; and the segments of the cylinder are less than the parallelepipedal solids set up; hence also the prisms on the triangles AEB, BFC, CGD, DHA are greater than the half of the segments of the cylinder about them.",
+        "cs": "polovinou každého z nich jsou hranoly na △AEB, BFC, CGD, DHA; a úseky válcové jsou menší než postavené rovnoběžnostěny; a tak i hranoly na AEB, BFC, CGD, DHA jsou větší než poloviny příslušných úseků válcových.",
+        "cs_mod": "jsou hranoly nad trojúhelníky AEB, BFC, CGD, DHA polovinami těchto rovnoběžnostěnů; a protože válcové úseky jsou menší než vztyčené rovnoběžnostěny, jsou i hranoly nad trojúhelníky AEB, BFC, CGD, DHA větší než poloviny příslušných válcových úseků.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "hekastou tōn anastathentōn hēmisē esti ta prismata ta epi tōn AEB, BZG, GĒD, DTHA trigōnōn; kai esti ta tou kylindrou tmēmata elattona tōn anastathentōn stereōn parallēlepipedōn; hōste kai ta epi tōn AEB, BZG, GĒD, DTHA trigōnōn prismata meizona estin ē to hēmisy tōn kath' heauta tou kylindrou tmēmatōn.",
+        "claim": "jsou hranoly nad trojúhelníky AEB, BFC, CGD, DHA polovinami těchto rovnoběžnostěnů; a protože válcové…",
+        "focus": [
+          "tri:AEB",
+          "tri:BFC",
+          "tri:CGD",
+          "tri:DHA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion",
+          "bisectArc"
+        ],
+        "grc": "τέμνοντες δὴ τὰς ὑπολειπομένας περιφερείας δίχα καὶ ἐπιζευγνύντες εὐθείας καὶ ἀνιστάντες ἐφʼ ἑκάστου τῶν τριγώνων πρίσματα ἰσοϋψῆ τῷ κυλίνδρῳ καὶ τοῦτο ἀεὶ ποιοῦντες καταλείψομέν τινα ἀποτμήματα τοῦ κυλίνδρου, ἃ ἔσται ἐλάττονα τῆς ὑπεροχῆς, ᾗ ὑπερέχει ὁ κύλινδρος τοῦ τριπλασίου τοῦ κώνου.",
+        "en": "Thus, bisecting the circumferences that are left, joining straight lines, setting up on each of the triangles prisms of equal height with the cylinder, and doing this continually, we shall leave some segments of the cylinder which will be less than the excess by which the cylinder exceeds the triple of the cone. [X. 1]",
+        "cs": "Rozpolujíce tedy zbývající oblouky a vodíce spojnice a na každém z trojúhelníků stavějíce hranoly stejně vysoké, jako jest válec, a to stále činíce, ostavíme nějaké úseky válcové, jež budou menší než rozdíl válce a trojnásobného kužele.",
+        "cs_mod": "Budeme-li tedy půlit zbývající oblouky, spojovat jejich tětivy a nad každým trojúhelníkem sestrojovat hranoly o stejné výšce s válcem a pokračovat tak neustále, zůstanou podle věty o vyčerpání (X.1) jisté úseky válce, jejichž součet bude menší než přebytek, o nějž válec převyšuje trojnásobek kužele.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "temnontes dē tas hypoleipomenas periphereias dicha kai epizeugnyntes eutheias kai anistantes eph' hekastou tōn trigōnōn prismata isoupsē tōi kylindrōi kai touto aei poiountes kataleipsomen tina apotmēmata tou kylindrou, ha estai elattona tēs hyperochēs, hēi hyperechei ho kylindros tou triplasiou tou kōnou.",
+        "claim": "Budeme-li tedy půlit zbývající oblouky, spojovat jejich tětivy a nad každým trojúhelníkem sestrojovat…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "prismVol",
+          "exhaustion"
+        ],
+        "grc": "λελείφθω, καὶ ἔστω τὰ ΑΕ, ΕΒ, ΒΖ, ΖΓ, ΓΗ, ΗΔ, ΔΘ, ΘΑ· λοιπὸν ἄρα τὸ πρίσμα, οὗ βάσις μὲν τὸ ΑΕΒΖ ΓΗΔΘ πολύγωνον, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, μεῖζόν ἐστιν ἢ τριπλάσιον τοῦ κώνου.",
+        "en": "Let such segments be left, and let them be AE, EB, BF, FC, CG, GD, DH, HA; therefore the remainder, the prism of which the polygon AEBFCGDH is the base and the height is the same as that of the cylinder, is greater than triple of the cone.",
+        "cs": "Ostavmež, a buďte to ty, které jsou na AE, EB, BF, FC, CG, GD, DH, HA; zbývající tedy hranol, jehož základnou mnohoúhelník AEBFCGDH a výška táž jako válce, jest větší než trojnásobný kužel.",
+        "cs_mod": "Nechť takové úseky zůstanou, a to nad AE, EB, BF, FC, CG, GD, DH, HA; zbývající hranol se základnou AEBFCGDH a výškou rovnou výšce válce je pak větší než trojnásobek kužele.",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "leleiphthō, kai estō ta AE, EB, BZ, ZG, GĒ, ĒD, DTH, THA; loipon ara to prisma, hou basis men to AEBZ GĒDTh polygōnon, hypsos de to auto tōi kylindrōi, meizon estin ē triplasion tou kōnou.",
+        "claim": "Nechť takové úseky zůstanou, a to nad AE, EB, BF, FC, CG, GD, DH, HA; zbývající hranol se základnou…",
+        "focus": [
+          "seg:AE",
+          "seg:BF",
+          "seg:CG",
+          "seg:DH",
+          "seg:EB",
+          "seg:FC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "grc": "ἀλλὰ τὸ πρίσμα, οὗ βάσις μέν ἐστι τὸ ΑΕΒΖΓΗΔΘ πολύγωνον, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, τριπλάσιόν ἐστι τῆς πυραμίδος, ἧς βάσις μέν ἐστι τὸ ΑΕΒΖΓΗΔΘ πολύγωνον, κορυφὴ δὲ ἡ αὐτὴ τῷ κώνῳ· καὶ ἡ πυραμὶς ἄρα, ἧς βάσις μὲν ἐστι τὸ ΑΕΒΖΓΗΔΘ πολύγωνον, κορυφὴ δὲ ἡ αὐτὴ τῷ κώνῳ, μείζων ἐστὶ τοῦ κώνου τοῦ βάσιν ἔχοντος τὸν ΑΒ ΓΔ κύκλον.",
+        "en": "But the prism of which the polygon AEBFCGDH is the base and the height the same as that of the cylinder is triple of the pyramid of which the polygon AEBFCGDH is the base and the vertex is the same as that of the cone; [XII. 7, Por.] therefore also the pyramid of which the polygon AEBFCGDH is the base and the vertex is the same as that of the cone is greater than the cone which has the circle ABCD as base.",
+        "cs": "Avšak hranol, jehož základnou mnohoúhelník AEBFCGDH a výška táž jako válce, je třikrát větší než jehlan, jehož základnou mnohoúhelník AEBFCGDH a temeno totéž jako kužele (XII. VII. důsl.); pročež i jehlan, jehož základnou mnohoúhelník AEBFCGDH a temeno totéž jako kužele, jest větší než kužel, jemuž základnou kruh ABCD.",
+        "cs_mod": "Avšak hranol o základně AEBFCGDH a výšce rovné výšce válce je trojnásobkem jehlanu o základně AEBFCGDH se stejným vrcholem, jaký má kužel (XII.7 Důsl.); proto je i jehlan o základně AEBFCGDH a vrcholu totožném s vrcholem kužele větší než kužel se základnou v kruhu ABCD.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "alla to prisma, hou basis men esti to AEBZGĒDTh polygōnon, hypsos de to auto tōi kylindrōi, triplasion esti tēs pyramidos, hēs basis men esti to AEBZGĒDTh polygōnon, koryphē de hē autē tōi kōnōi; kai hē pyramis ara, hēs basis men esti to AEBZGĒDTh polygōnon, koryphē de hē autē tōi kōnōi, meizōn esti tou kōnou tou basin echontos ton AB GD kyklon.",
+        "claim": "Avšak hranol o základně AEBFCGDH a výšce rovné výšce válce je trojnásobkem jehlanu o základně…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἀλλὰ καὶ ἐλάττων· ἐμπεριέχεται γὰρ ὑπʼ αὐτοῦ· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα ἐστὶν ὁ κύλινδρος τοῦ κώνου μείζων ἢ τριπλάσιος.",
+        "en": "But it is also less, for it is enclosed by it: which is impossible. Therefore the cylinder is not greater than triple of the cone.",
+        "cs": "Avšak i menší, neboť je v něm obsažen; což právě jest nemožné. Tedy válec není větší než trojnásobek kužele.",
+        "cs_mod": "Zároveň je však menší, neboť je v kuželu obsažen — což je nemožné. Válec tedy není větší než trojnásobek kužele.",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "alla kai elattōn; emperiechetai gar hyp' autou; hoper estin adynaton. ouk ara estin ho kylindros tou kōnou meizōn ē triplasios.",
+        "claim": "Zároveň je však menší, neboť je v kuželu obsažen — což je nemožné. Válec tedy není větší než…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder",
+          "exhaustion"
+        ],
+        "grc": "λέγω δή, ὅτι οὐδὲ ἐλάττων ἐστὶν ἢ τριπλάσιος ὁ κύλινδρος τοῦ κώνου. εἰ γὰρ δυνατόν, ἔστω ἐλάττων ἢ τριπλάσιος ὁ κύλινδρος τοῦ κώνου· ἀνάπαλιν ἄρα ὁ κῶνος τοῦ κυλίνδρου μείζων ἐστὶν ἢ τρίτον μέρος.",
+        "en": "I say next that neither is the cylinder less than triple of the cone, For, if possible, let the cylinder be less than triple of the cone, therefore, inversely, the cone is greater than a third part of the cylinder.",
+        "cs": "Pravím již, že válec není ani menší než trojnásobek kužele. Nuže, možno-li, buď válec menší než trojnásobek kužele. Obráceně tedy kužel jest větší než třetina válce.",
+        "cs_mod": "Dále tvrdím, že válec není ani menší než trojnásobek kužele. Nechť je totiž, je-li to možné, válec menší než trojnásobek kužele; obráceně je pak kužel větší než třetina válce.",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@9",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "legō dē, hoti oude elattōn estin ē triplasios ho kylindros tou kōnou. ei gar dynaton, estō elattōn ē triplasios ho kylindros tou kōnou; anapalin ara ho kōnos tou kylindrou meizōn estin ē triton meros.",
+        "claim": "Dále tvrdím, že válec není ani menší než trojnásobek kužele. Nechť je totiž, je-li to možné, válec…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "squareOn",
+          "pyramidVol"
+        ],
+        "grc": "ἐγγεγράφθω δὴ εἰς τὸν ΑΒΓΔ κύκλον τετράγωνον τὸ ΑΒΓΔ· τὸ ΑΒΓΔ ἄρα τετράγωνον μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ ΑΒΓΔ κύκλου. καὶ ἀνεστάτω ἀπὸ τοῦ ΑΒΓΔ τετραγώνου πυραμὶς τὴν αὐτὴν κορυφὴν ἔχουσα τῷ κώνῳ·",
+        "en": "Let the square ABCD be inscribed in the circle ABCD; therefore the square ABCD is greater than the half of the circle ABCD. Now let there be set up from the square ABCD a pyramid having the same vertex with the cone;",
+        "cs": "Vpišme tedy do kruhu ABCD čtverec ABCD; čtverec ABCD je tedy větší než polovina kruhu ABCD. A na čtverci ABCD postavme jehlan mající totéž temeno jako kužel;",
+        "cs_mod": "Vepišme do kruhu ABCD čtverec ABCD; čtverec ABCD je pak větší než polovina kruhu ABCD. Nad čtvercem ABCD sestrojme jehlan se stejným vrcholem, jaký má kužel;",
+        "step": 15,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "engegraphthō dē eis ton ABGD kyklon tetragōnon to ABGD; to ABGD ara tetragōnon meizon estin ē to hēmisy tou ABGD kyklou. kai anestatō apo tou ABGD tetragōnou pyramis tēn autēn koryphēn echousa tōi kōnōi;",
+        "claim": "Vepišme do kruhu ABCD čtverec ABCD; čtverec ABCD je pak větší než polovina kruhu ABCD. Nad čtvercem…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "prismVol"
+        ],
+        "grc": "ἡ ἄρα ἀνασταθεῖσα πυραμὶς μείζων ἐστὶν ἢ τὸ ἥμισυ μέρος τοῦ κώνου, ἐπειδήπερ, ὡς ἔμπροσθεν ἐδείκνυμεν, ὅτι ἐὰν περὶ τὸν κύκλον τετράγωνον περιγράψωμεν, ἔσται τὸ ΑΒΓΔ τετράγωνον ἥμισυ τοῦ περὶ τὸν κύκλον περιγεγραμμένου τετραγώνου· καὶ ἐὰν ἀπὸ τῶν τετραγώνων στερεὰ παραλληλεπίπεδα ἀναστήσωμεν ἰσοϋψῆ τῷ κώνῳ, ἃ καὶ καλεῖται πρίσματα, ἔσται τὸ ἀνασταθὲν ἀπὸ τοῦ ΑΒΓΔ τετραγώνου ἥμισυ τοῦ ἀνασταθέντος ἀπὸ τοῦ περὶ τὸν κύκλον περιγραφέντος τετραγώνου· πρὸς ἄλληλα γάρ εἰσιν ὡς αἱ βάσεις.",
+        "en": "therefore the pyramid so set up is greater than the half part of the cone, seeing that, as we proved before, if we circumscribe a square about the circle, the square ABCD will be half of the square circumscribed about the circle, and if we set up from the squares parallelepipedal solids of equal height with the cone, which are also called prisms, the solid set up from the square ABCD will be half of that set up from the square circumscribed about the circle; for they are to one another as their bases. [XI. 32]",
+        "cs": "tož postavený jehlan jest větší než polovina kužele, jelikož právě, jak jsme svrchu dokazovali, když se kol kruhu opíše čtverec, bude čtverec ABCD polovinou čtverce kol kruhu opsaného; a když se na těch čtvercích postaví rovnoběžnostěny stejné výšky jako kužel, jež se zovou též hranoly, bude postavený na čtverci ABCD polovinou postaveného na čtverci opsaném kolem kruhu, neboť se mají k sobě jako základny (XI. XXXII.).",
+        "cs_mod": "sestrojený jehlan je pak větší než polovina kužele: opíšeme-li totiž kruhu čtverec, je vepsaný čtverec ABCD polovinou čtverce opsaného, a vztyčíme-li nad oběma čtverci rovnoběžnostěny o stejné výšce s kuželem (nazývané též hranoly), bude těleso nad čtvercem ABCD polovinou tělesa nad opsaným čtvercem, neboť jsou v poměru svých základen (XI.32).",
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "hē ara anastatheisa pyramis meizōn estin ē to hēmisy meros tou kōnou, epeidēper, hōs emprosthen edeiknymen, hoti ean peri ton kyklon tetragōnon perigrapsōmen, estai to ABGD tetragōnon hēmisy tou peri ton kyklon perigegrammenou tetragōnou; kai ean apo tōn tetragōnōn sterea parallēlepipeda anastēsōmen isoupsē tōi kōnōi, ha kai kaleitai prismata, estai to anastathen apo tou ABGD tetragōnou hēmisy tou anastathentos apo tou peri ton kyklon perigraphentos tetragōnou; pros allēla gar eisin hōs hai baseis.",
+        "claim": "sestrojený jehlan je pak větší než polovina kužele: opíšeme-li totiž kruhu čtverec, je vepsaný…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pyramidVol",
+          "coneCylinder"
+        ],
+        "grc": "ὥστε καὶ τὰ τρίτα· καὶ πυραμὶς ἄρα, ἧς βάσις τὸ ΑΒΓΔ τετράγωνον, ἥμισύ ἐστι τῆς πυραμίδος τῆς ἀνασταθείσης ἀπὸ τοῦ περὶ τὸν κύκλον περιγραφέντος τετραγώνου. καί ἐστι μείζων ἡ πυραμὶς ἡ ἀνασταθεῖσα ἀπὸ τοῦ περὶ τὸν κύκλον τετραγώνου τοῦ κώνου· ἐμπεριέχει γὰρ αὐτόν. ἡ ἄρα πυραμὶς, ἧς βάσις τὸ ΑΒΓΔ τετράγωνον, κορυφὴ δὲ ἡ αὐτὴ τῷ κώνῳ, μείζων ἐστὶν ἢ τὸ ἥμισυ τοῦ κώνου.",
+        "en": "Hence also the thirds of them are in that ratio; therefore also the pyramid of which the square ABCD is the base is half of the pyramid set up from the square circumscribed about the circle. And the pyramid set up from the square about the circle is greater than the cone, for it encloses it. Therefore the pyramid of which the square ABCD is the base and the vertex is the same with that of the cone is greater than the half of the cone.",
+        "cs": "Pročež tak tomu i s třetinami, tedy též jehlan, jemuž základnou čtverec ABCD, jest polovina jehlanu postaveného na čtverci kol kruhu opsaném. I jest jehlan postavený na čtverci kol kruhu opsaném větší než kužel, neboť ten jest v onom obsažen. Pročež jehlan, jemuž základnou čtverec ABCD a temeno totéž jako kuželi, jest větší než polovina kužele.",
+        "cs_mod": "Ve stejném poměru jsou tudíž i jejich třetiny, takže jehlan o základně ABCD je polovinou jehlanu nad opsaným čtvercem. Jehlan nad opsaným čtvercem je však větší než kužel, protože jej obklopuje; proto je jehlan o základně ABCD a vrcholu totožném s vrcholem kužele větší než polovina kužele.",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "hōste kai ta trita; kai pyramis ara, hēs basis to ABGD tetragōnon, hēmisy esti tēs pyramidos tēs anastatheisēs apo tou peri ton kyklon perigraphentos tetragōnou. kai esti meizōn hē pyramis hē anastatheisa apo tou peri ton kyklon tetragōnou tou kōnou; emperiechei gar auton. hē ara pyramis, hēs basis to ABGD tetragōnon, koryphē de hē autē tōi kōnōi, meizōn estin ē to hēmisy tou kōnou.",
+        "claim": "Ve stejném poměru jsou tudíž i jejich třetiny, takže jehlan o základně ABCD je polovinou jehlanu nad…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "bisectArc",
+          "pyramidVol"
+        ],
+        "grc": "τετμήσθωσαν αἱ ΑΒ, ΒΓ, ΓΔ, ΔΑ περιφέρειαι δίχα κατὰ τὰ Ε, Ζ, Η, Θ σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΑΕ, ΕΒ, ΒΖ, ΖΓ, ΓΗ, ΗΔ, ΔΘ, ΘΑ· καὶ ἕκαστον ἄρα τῶν ΑΕΒ, ΒΖΓ, ΓΗΔ, ΔΘΑ τριγώνων μεῖζόν ἐστιν ἢ τὸ ἥμισυ μέρος τοῦ καθʼ ἑαυτὸ τμήματος τοῦ ΑΒΓΔ κύκλου. καὶ ἀνεστάτωσαν ἐφʼ ἑκάστου τῶν ΑΕΒ, ΒΖΓ, ΓΗΔ, ΔΘΑ τριγώνων πυραμίδες τὴν αὐτὴν κορυφὴν ἔχουσαι τῷ κώνῳ· καὶ ἑκάστη ἄρα τῶν ἀνασταθεισῶν πυραμίδων κατὰ τὸν αὐτὸν τρόπον μείζων ἐστὶν ἢ τὸ ἥμισυ μέρος τοῦ καθʼ ἑαυτὴν τμήματος τοῦ κώνου.",
+        "en": "Let the circumferences AB, BC, CD, DA be bisected at the points E, F, G, H, and let AE, EB, BF, FC, CG, GD, DH, HA be joined; therefore also each of the triangles AEB, BFC, CGD, DHA is greater than the half part of that segment of the circle ABCD which is about it. Now, on each of the triangles AEB, BFC, CGD, DHA let pyramids be set up which have the same vertex as the cone; therefore also each of the pyramids so set up is, in the same manner, greater than the half part of that segment of the cone which is about it.",
+        "cs": "Rozpolmež oblouky AB, BC, CD, DA v bodech E, F, G, H a veďme spojnice AE, EB, BF, FC, CG, GD, DH, HA; tedy též každý z trojúhelníkův AEB, BFC, CGD, DHA jest větší než polovina příslušné úseče kruhu ABCD. A postavme na △AEB, BFC, CGD, DHA jehlany mající totéž temeno jako kužel; tedy též každý z postavených jehlanů z téhož důvodu větší jest než polovina příslušného úseku kuželového.",
+        "cs_mod": "Rozpůlme oblouky AB, BC, CD, DA v bodech E, F, G, H a spojme AE, EB, BF, FC, CG, GD, DH, HA; každý z trojúhelníků AEB, BFC, CGD, DHA je pak větší než polovina příslušné úseče kruhu ABCD. Nad každým z trojúhelníků AEB, BFC, CGD, DHA sestrojme jehlan se stejným vrcholem, jaký má kužel; stejným způsobem je pak i každý z těchto jehlanů větší než polovina příslušného úseku kužele.",
+        "step": 18,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "tetmēsthōsan hai AB, BG, GD, DA periphereiai dicha kata ta E, Z, Ē, TH sēmeia, kai epezeuchthōsan hai AE, EB, BZ, ZG, GĒ, ĒD, DTH, THA; kai hekaston ara tōn AEB, BZG, GĒD, DTHA trigōnōn meizon estin ē to hēmisy meros tou kath' heauto tmēmatos tou ABGD kyklou. kai anestatōsan eph' hekastou tōn AEB, BZG, GĒD, DTHA trigōnōn pyramides tēn autēn koryphēn echousai tōi kōnōi; kai hekastē ara tōn anastatheisōn pyramidōn kata ton auton tropon meizōn estin ē to hēmisy meros tou kath' heautēn tmēmatos tou kōnou.",
+        "claim": "Rozpůlme oblouky AB, BC, CD, DA v bodech E, F, G, H a spojme AE, EB, BF, FC, CG, GD, DH, HA; každý z…",
+        "focus": [
+          "tri:ABCD",
+          "tri:AEB",
+          "tri:BFC",
+          "tri:CGD",
+          "tri:DHA",
+          "seg:AB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion",
+          "pyramidVol"
+        ],
+        "grc": "τέμνοντες δὴ τὰς ὑπολειπομένας περιφερείας δίχα καὶ ἐπιζευγνύντες εὐθείας καὶ ἀνιστάντες ἐφʼ ἑκάστου τῶν τριγώνων πυραμίδα τὴν αὐτὴν κορυφὴν ἔχουσαν τῷ κώνῳ καὶ τοῦτο ἀεὶ ποιοῦντες καταλείψομέν τινα ἀποτμήματα τοῦ κώνου, ἃ ἔσται ἐλάττονα τῆς ὑπεροχῆς, ᾗ ὑπερέχει ὁ κῶνος τοῦ τρίτου μέρους τοῦ κυλίνδρου. λελείφθω, καὶ ἔστω τὰ ἐπὶ τῶν ΑΕ, ΕΒ, ΒΖ, ΖΓ, ΓΗ, ΗΔ, ΔΘ, ΘΑ· λοιπὴ ἄρα ἡ πυραμίς, ἧς βάσις μέν ἐστι τὸ ΑΕΒΖΓΗΔΘ πολύγωνον, κορυφὴ δὲ ἡ αὐτὴ τῷ κώνῳ, μείζων ἐστὶν ἢ τρίτον μέρος τοῦ κυλίνδρου.",
+        "en": "Thus, by bisecting the circumferences that are left, joining straight lines, setting up on each of the triangles a pyramid which has the same vertex as the cone, and doing this continually, we shall leave some segments of the cone which will be less than the excess by which the cone exceeds the third part of the cylinder. [X. 1] Let such be left, and let them be the segments on AE, EB, BF, FC, CG, GD, DH, HA; therefore the remainder, the pyramid of which the polygon AEBFCGDH is the base and the vertex the same with that of the cone, is greater than a third part of the cylinder.",
+        "cs": "Rozpolujíce tedy zbývající oblouky a vodíce spojnice a stavějíce na všech trojúhelnících jehlany, mající totéž temeno jako kužel, a to stále činíce ostavíme nějaké úseky kuželové, jež budou menší než rozdíl kužele a třetiny válce. Ostavmež, a buďte to ty, které jsou na AE, EB, BF, FC, CG, GD, DH, HA; tedy zbývající jehlan, jemuž základnou mnohoúhelník AEBFCGDH a temeno totéž jako kuželi, jest větší než třetina válce.",
+        "cs_mod": "Opakovaným půlením zbývajících oblouků, spojováním tětiv a sestrojováním jehlanů se stejným vrcholem zůstanou podle X.1 jisté úseky kužele menší než přebytek, o nějž kužel převyšuje třetinu válce. Nechť jsou to úseky nad AE, EB, BF, FC, CG, GD, DH, HA; zbývající jehlan o základně AEBFCGDH a vrcholu totožném s vrcholem kužele je pak větší než třetina válce.",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@19",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "temnontes dē tas hypoleipomenas periphereias dicha kai epizeugnyntes eutheias kai anistantes eph' hekastou tōn trigōnōn pyramida tēn autēn koryphēn echousan tōi kōnōi kai touto aei poiountes kataleipsomen tina apotmēmata tou kōnou, ha estai elattona tēs hyperochēs, hēi hyperechei ho kōnos tou tritou merous tou kylindrou. leleiphthō, kai estō ta epi tōn AE, EB, BZ, ZG, GĒ, ĒD, DTH, THA; loipē ara hē pyramis, hēs basis men esti to AEBZGĒDTh polygōnon, koryphē de hē autē tōi kōnōi, meizōn estin ē triton meros tou kylindrou.",
+        "claim": "Opakovaným půlením zbývajících oblouků, spojováním tětiv a sestrojováním jehlanů se stejným vrcholem…",
+        "focus": [
+          "seg:AE",
+          "seg:BF",
+          "seg:CG",
+          "seg:DH",
+          "seg:EB",
+          "seg:FC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "grc": "ἀλλʼ ἡ πυραμίς, ἧς βάσις μέν ἐστι τὸ ΑΕΒΖΓ ΗΔΘ πολύγωνον, κορυφὴ δὲ ἡ αὐτὴ τῷ κώνῳ, τρίτον ἐστὶ μέρος τοῦ πρίσματος, οὗ βάσις μέν ἐστι τὸ ΑΕΒΖΓ ΗΔΘ πολύγωνον, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ· τὸ ἄρα πρίσμα, οὗ βάσις μέν ἐστι τὸ ΑΕΒΖΓΗΔΘ πολύγωνον, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, μεῖζόν ἐστι τοῦ κυλίνδρου, οὗ βάσις ἐστὶν ὁ ΑΒΓΔ κύκλος.",
+        "en": "But the pyramid of which the polygon AEBFCGDH is the base and the vertex the same with that of the cone is a third part of the prism of which the polygon AEBFCGDH is the base and the height is the same with that of the cylinder; therefore the prism of which the polygon AEBFCGDH is the base and the height is the same with that of the cylinder is greater than the cylinder of which the circle ABCD is the base.",
+        "cs": "Avšak jehlan, jemuž základnou mnohoúhelník AEBFCGDH a temeno totéž jako kuželi, je třetina hranolu, jenž má za základnu mnohoúhelník AEBFCGDH a touž výšku jako válec; pročež hranol, jemuž základnou mnohoúhelník AEBFCGDH a táž výška jako válci, jest větší než válec, jenž má za základnu kruh ABCD.",
+        "cs_mod": "Avšak jehlan o základně AEBFCGDH a vrcholu totožném s vrcholem kužele je třetinou hranolu o základně AEBFCGDH a výšce rovné výšce válce; proto je tento hranol o základně AEBFCGDH větší než válec o základně v kruhu ABCD.",
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@19",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "all' hē pyramis, hēs basis men esti to AEBZG ĒDTH polygōnon, koryphē de hē autē tōi kōnōi, triton esti meros tou prismatos, hou basis men esti to AEBZG ĒDTH polygōnon, hypsos de to auto tōi kylindrōi; to ara prisma, hou basis men esti to AEBZGĒDTh polygōnon, hypsos de to auto tōi kylindrōi, meizon esti tou kylindrou, hou basis estin ho ABGD kyklos.",
+        "claim": "Avšak jehlan o základně AEBFCGDH a vrcholu totožném s vrcholem kužele je třetinou hranolu o základně…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἀλλὰ καὶ ἔλαττον· ἐμπεριέχεται γὰρ ὑπʼ αὐτοῦ· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα ὁ κύλινδρος τοῦ κώνου ἐλάττων ἐστὶν ἢ τριπλάσιος. ἐδείχθη δέ, ὅτι οὐδὲ μείζων ἢ τριπλάσιος· τριπλάσιος ἄρα ὁ κύλινδρος τοῦ κώνου· ὥστε ὁ κῶνος τρίτον ἐστὶ μέρος τοῦ κυλίνδρου.",
+        "en": "But it is also less, for it is enclosed by it: which is impossible. Therefore the cylinder is not less than triple of the cone. But it was proved that neither is it greater than triple; therefore the cylinder is triple of the cone; hence the cone is a third part of the cylinder.",
+        "cs": "Avšak i menší, neboť je v něm obsažen; což právě jest nemožné. Pročež válec není menší než trojnásobek kužele; dokázáno však bylo, že ani větší než trojnásobek; tedy válec je trojnásobek kužele; a tak jest kužel třetina válce.",
+        "cs_mod": "Zároveň je však menší, neboť je ve válci obsažen — což je nemožné. Válec tedy není menší než trojnásobek kužele; bylo však dokázáno, že není ani větší než jeho trojnásobek; válec je tudíž trojnásobkem kužele, a kužel je tak třetinou válce.",
+        "step": 21,
+        "geom_step": 2,
+        "orig_group": "XII.10#proof@19",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "alla kai elatton; emperiechetai gar hyp' autou; hoper estin adynaton. ouk ara ho kylindros tou kōnou elattōn estin ē triplasios. edeichthē de, hoti oude meizōn ē triplasios; triplasios ara ho kylindros tou kōnou; hōste ho kōnos triton esti meros tou kylindrou.",
+        "claim": "Zároveň je však menší, neboť je ve válci obsažen — což je nemožné. Válec tedy není menší než…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "πᾶς ἄρα κῶνος κυλίνδρου τρίτον μέρος ἐστὶ τοῦ τὴν αὐτὴν βάσιν ἔχοντος αὐτῷ καὶ ὕψος ἴσον· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Tedy každý kužel je třetina válce, — —",
+        "cs_mod": "Každý kužel je tedy třetinou válce o téže základně a stejné výšce; což bylo třeba dokázat.",
+        "step": 22,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.10)",
+        "grc_lat": "pas ara kōnos kylindrou triton meros esti tou tēn autēn basin echontos autōi kai hypsos ison; hoper edei deixai.",
+        "claim": "Každý kužel je tedy třetinou válce o téže základně a stejné výšce; což bylo třeba dokázat.",
+        "focus": [
+          "seg:E"
+        ]
+      }
+    ],
+    "id": "XII.10",
+    "book": 12,
+    "roman": "X",
+    "title_en": "Any cone is a third part of the cylinder which has the same base with it and equal height.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AE",
+        "seg:BC",
+        "seg:BF",
+        "seg:CD",
+        "seg:CG",
+        "seg:DA",
+        "seg:DH",
+        "seg:E",
+        "seg:EB",
+        "seg:F",
+        "seg:FC",
+        "seg:G",
+        "seg:GD",
+        "seg:H",
+        "seg:HA"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABCD",
+        "tri:AEB",
+        "tri:BFC",
+        "tri:CGD",
+        "tri:DHA"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "IV.6",
+        "IV.7",
+        "XI.32",
+        "XI.28",
+        "XII.6",
+        "XII.2",
+        "X.1",
+        "XII.7"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr nemůže být ani k menší, ani k větší veličině."
+    ]
+  },
+  {
+    "number": 11,
+    "title_cs": "Kužely a válce téže výšky se mají k sobě navzájem jako své základny.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Úměrnost kuželů a válců o stejné výšce základnám (XII.11)",
+        "text": "Tato věta je křivočarým protějškem věty XII.5–6 pro jehlany a XI.32 pro rovnoběžnostěny: kužely ke kuželům a válce k válcům téže výšky jsou v poměru obsahů svých kruhových základen."
+      },
+      {
+        "step": 3,
+        "source": "Značení pomocných těles v řečtině, u Heatha a u Servíta",
+        "text": "Řecká písmena Ξ a Ψ pro menší těleso a přebytek přepisuje Heath jako O a X, zatímco Servít jako O a Y (a vrchol osmiboké základny Χ přepisuje Heath jako W, Servít jako X)."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "οἱ ὑπὸ τὸ αὐτὸ ὕψος ὄντες κῶνοι καὶ κύλινδροι πρὸς ἀλλήλους εἰσὶν ὡς αἱ βάσεις.",
+        "en": "Cones and cylinders which are of the same height are to one another as their bases.",
+        "cs": "Kužele a válce téže výšky mají se k sobě jako základny.",
+        "cs_mod": "Kužely a válce o stejné výšce jsou k sobě navzájem v poměru svých základen.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.11)",
+        "grc_lat": "hoi hypo to auto hypsos ontes kōnoi kai kylindroi pros allēlous eisin hōs hai baseis.",
+        "claim": "Kužely a válce o stejné výšce jsou k sobě navzájem v poměru svých základen.",
+        "focus": [
+          "seg:AC",
+          "seg:AL",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἔστωσαν ὑπὸ τὸ αὐτὸ ὕψος κῶνοι καὶ κύλινδροι, ὧν βάσεις μὲν εἰσιν οἱ ΑΒΓΔ, ΕΖΗΘ κύκλοι, ἄξονες δὲ οἱ ΚΛ, ΜΝ, διάμετροι δὲ τῶν βάσεων αἱ ΑΓ, ΕΗ· λέγω, ὅτι ἐστὶν ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΛ κῶνος πρὸς τὸν ΕΝ κῶνον.",
+        "en": "Let there be cones and cylinders of the same height, let the circles ABCD, EFGH be their bases, KL, MN their axes and AC, EG the diameters of their bases; I say that, as the circle ABCD is to the circle EFGH, so is the cone AL to the cone EN.",
+        "cs": "Touž výšku mějte kužele a válce, jimž jsou základnami kruhy ABCD, EFGH a osami KL, MN, a průměry základen AC, EG; pravím, že kužel AL : EN = ABCD : EFGH.",
+        "cs_mod": "Nechť jsou dány kužely a válce téže výšky se základnami v kruzích ABCD a EFGH, osami KL a MN a průměry základen AC a EG; tvrdím, že kruh ABCD se má ke kruhu EFGH jako kužel AL ke kuželu EN.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan hypo to auto hypsos kōnoi kai kylindroi, hōn baseis men eisin hoi ABGD, EZĒTh kykloi, axones de hoi KL, MN, diametroi de tōn baseōn hai AG, EĒ; legō, hoti estin hōs ho ABGD kyklos pros ton EZĒTh kyklon, houtōs ho AL kōnos pros ton EN kōnon.",
+        "claim": "Nechť jsou dány kužely a válce téže výšky se základnami v kruzích ABCD a EFGH, osami KL a MN a…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AC",
+          "seg:AL",
+          "seg:EG",
+          "seg:EN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion"
+        ],
+        "grc": "εἰ γὰρ μή, ἔσται ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΛ κῶνος ἤτοι πρὸς ἔλασσόν τι τοῦ ΕΝ κώνου στερεὸν ἢ πρὸς μεῖζον. ἔστω πρότερον πρὸς ἔλασσον τὸ Ξ, καὶ ᾧ ἔλασσόν ἐστι τὸ Ξ στερεὸν τοῦ ΕΝ κώνου, ἐκείνῳ ἴσον ἔστω τὸ Ψ στερεόν· ὁ ΕΝ κῶνος ἄρα ἴσος ἐστὶ τοῖς Ξ, Ψ στερεοῖς.",
+        "en": "For, if not, then, as the circle ABCD is to the circle EFGH, so will the cone AL be either to some solid less than the cone EN or to a greater. First, let it be in that ratio to a less solid O, and let the solid X be equal to that by which the solid O is less than the cone EN; therefore the cone EN is equal to the solids O, X.",
+        "cs": "Neboť, není-li tomu tak, bude se míti kruh ABCD k EFGH jako kužel AL buď k nějakému tělesu menšímu než EN nebo k většímu. Měj se dříve jako k menšímu O, a budiž EN − O = Y; pročež EN = O + Y.",
+        "cs_mod": "Není-li tomu tak, bude se kruh ABCD mít ke kruhu EFGH jako kužel AL buď k nějakému tělesu menšímu než kužel EN, anebo k většímu. Nechť se tak má nejprve k menšímu tělesu O a nechť těleso X se rovná rozdílu, o nějž je O menší než kužel EN; pak se kužel EN rovná součtu těles O a X.",
+        "step": 2,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "ei gar mē, estai hōs ho ABGD kyklos pros ton EZĒTh kyklon, houtōs ho AL kōnos ētoi pros elasson ti tou EN kōnou stereon ē pros meizon. estō proteron pros elasson to X, kai hōi elasson esti to X stereon tou EN kōnou, ekeinōi ison estō to PS stereon; ho EN kōnos ara isos esti tois X, PS stereois.",
+        "claim": "Není-li tomu tak, bude se kruh ABCD mít ke kruhu EFGH jako kužel AL buď k nějakému tělesu menšímu než…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AL",
+          "seg:EN",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "squareOn",
+          "pyramidVol"
+        ],
+        "grc": "ἐγγεγράφθω εἰς τὸν ΕΖΗΘ κύκλον τετράγωνον τὸ ΕΖΗΘ· τὸ ἄρα τετράγωνον μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ κύκλου. ἀνεστάτω ἀπὸ τοῦ ΕΖ ΗΘ τετραγώνου πυραμὶς ἰσοϋψὴς τῷ κώνῳ· ἡ ἄρα ἀνασταθεῖσα πυραμὶς μείζων ἐστὶν ἢ τὸ ἥμισυ τοῦ κώνου, ἐπειδήπερ ἐὰν περιγράψωμεν περὶ τὸν κύκλον τετράγωνον, καὶ ἀπʼ αὐτοῦ ἀναστήσωμεν πυραμίδα ἰσοϋψῆ τῷ κώνῳ, ἡ ἐγγραφεῖσα πυραμὶς ἥμισύ ἐστι τῆς περιγραφείσης· πρὸς ἀλλήλας γάρ εἰσιν ὡς αἱ βάσεις· ἐλάττων δὲ ὁ κῶνος τῆς περιγραφείσης πυραμίδος.",
+        "en": "Let the square EFGH be inscribed in the circle EFGH; therefore the square is greater than the half of the circle. Let there be set up from the square EFGH a pyramid of equal height with the cone; therefore the pyramid so set up is greater than the half of the cone, inasmuch as, if we circumscribe a square about the circle, and set up from it a pyramid of equal height with the cone, the inscribed pyramid is half of the circumscribed pyramid, for they are to one another as their bases, [XII. 6] while the cone is less than the circumscribed pyramid.",
+        "cs": "Vpišme do kruhu EFGH čtverec EFGH; tedy čtverec jest větší než polovina kruhu. Postavme na čtverci EFGH jehlan stejné s kuželem výšky; tedy postavený jehlan jest větší než polovina kužele, ježto právě, když kolem kruhu opíšeme čtverec a na něm postavíme jehlan stejné s kuželem výšky, vepsaný jehlan jest polovinou opsaného, neboť se mají k sobě jako základny (XII. VI.); a kužel jest menší než opsaný jehlan.",
+        "cs_mod": "Vepišme do kruhu EFGH čtverec EFGH, jenž je větší než polovina kruhu, a vztyčme nad ním jehlan o stejné výšce s kuželem. Sestrojený jehlan je větší než polovina kužele, neboť opíšeme-li kruhu čtverec a vztyčíme-li nad ním jehlan téže výšky, je vepsaný jehlan polovinou opsaného (mají se k sobě jako základny dle XII.6), přičemž kužel je menší než opsaný jehlan.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XII.11#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "engegraphthō eis ton EZĒTh kyklon tetragōnon to EZĒTh; to ara tetragōnon meizon estin ē to hēmisy tou kyklou. anestatō apo tou EZ ĒTH tetragōnou pyramis isoupsēs tōi kōnōi; hē ara anastatheisa pyramis meizōn estin ē to hēmisy tou kōnou, epeidēper ean perigrapsōmen peri ton kyklon tetragōnon, kai ap' autou anastēsōmen pyramida isoupsē tōi kōnōi, hē engrapheisa pyramis hēmisy esti tēs perigrapheisēs; pros allēlas gar eisin hōs hai baseis; elattōn de ho kōnos tēs perigrapheisēs pyramidos.",
+        "claim": "Vepišme do kruhu EFGH čtverec EFGH, jenž je větší než polovina kruhu, a vztyčme nad ním jehlan o…",
+        "focus": [
+          "tri:EFGH"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "bisectArc",
+          "pyramidVol"
+        ],
+        "grc": "τετμήσθωσαν αἱ ΕΖ, ΖΗ, ΗΘ, ΘΕ περιφέρειαι δίχα κατὰ τὰ Ο, Π, Ρ, Σ σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΘΟ, ΟΕ, ΕΠ, ΠΖ, ΖΡ, ΡΗ, ΗΣ, ΣΘ. ἕκαστον ἄρα τῶν ΘΟΕ, ΕΠΖ, ΖΡΗ, ΗΣΘ τριγώνων μεῖζόν ἐστιν ἢ τὸ ἥμισυ τοῦ καθʼ ἑαυτὸ τμήματος τοῦ κύκλου. ἀνεστάτω ἐφʼ ἑκάστου τῶν ΘΟΕ, ΕΠΖ, ΖΡΗ, ΗΣΘ τριγώνων πυραμὶς ἰσοϋψὴς τῷ κώνῳ· καὶ ἑκάστη ἄρα τῶν ἀνασταθεισῶν πυραμίδων μείζων ἐστὶν ἢ τὸ ἥμισυ τοῦ καθʼ ἑαυτὴν τμήματος τοῦ κώνου.",
+        "en": "Let the circumferences EF, FG, GH, HE be bisected at the points P, Q, R, S, and let HP, PE, EQ, QF, FR, RG, GS, SH be joined. Therefore each of the triangles HPE, EQF, FRG, GSH is greater than the half of that segment of the circle which is about it. On each of the triangles HPE, EQF, FRG, GSH let there be set up a pyramid of equal height with the cone; therefore, also, each of the pyramids so set up is greater than the half of that segment of the cone which is about it.",
+        "cs": "Rozpolmež oblouky EF, FG, GH, HE v bodech P, Q, R, S a veďme spojnice HP, PE, EQ, QF, FR, RG, GS, SH. Každý tedy z trojúhelníkův HPE, EQF, FRG, GSH jest větší než polovina příslušné úseče kruhové. Postavme na △HPE, EQF, FRG, GSH jehlany stejné výšky, jako má kužel; každý tedy z postavených jehlanů jest větší než polovina příslušného úseku kuželového.",
+        "cs_mod": "Rozpůlme oblouky EF, FG, GH, HE v bodech P, Q, R, S a spojme úsečky HP, PE, EQ, QF, FR, RG, GS, SH; každý z trojúhelníků HPE, EQF, FRG, GSH je pak větší než polovina příslušné kruhové úseče. Nad každým z trojúhelníků HPE, EQF, FRG, GSH vztyčme jehlan o stejné výšce s kuželem; každý z těchto jehlanů je pak větší než polovina příslušného úseku kužele.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.11#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "tetmēsthōsan hai EZ, ZĒ, ĒTH, THE periphereiai dicha kata ta O, P, R, S sēmeia, kai epezeuchthōsan hai THO, OE, EP, PZ, ZR, RĒ, ĒS, STH. hekaston ara tōn THOE, EPZ, ZRĒ, ĒSTH trigōnōn meizon estin ē to hēmisy tou kath' heauto tmēmatos tou kyklou. anestatō eph' hekastou tōn THOE, EPZ, ZRĒ, ĒSTH trigōnōn pyramis isoupsēs tōi kōnōi; kai hekastē ara tōn anastatheisōn pyramidōn meizōn estin ē to hēmisy tou kath' heautēn tmēmatos tou kōnou.",
+        "claim": "Rozpůlme oblouky EF, FG, GH, HE v bodech P, Q, R, S a spojme úsečky HP, PE, EQ, QF, FR, RG, GS, SH;…",
+        "focus": [
+          "tri:EQF",
+          "tri:FRG",
+          "tri:HPE",
+          "seg:EF",
+          "seg:FG",
+          "seg:GH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "exhaustion",
+          "pyramidVol"
+        ],
+        "grc": "τέμνοντες δὴ τὰς ὑπολειπομένας περιφερείας δίχα καὶ ἐπιζευγνύντες εὐθείας καὶ ἀνιστάντες ἐπὶ ἑκάστου τῶν τριγώνων πυραμίδας ἰσοϋψεῖς τῷ κώνῳ καὶ ἀεὶ τοῦτο ποιοῦντες καταλείψομέν τινα ἀποτμήματα τοῦ κώνου, ἃ ἔσται ἐλάσσονα τοῦ Ψ στερεοῦ. λελείφθω, καὶ ἔστω τὰ ἐπὶ τῶν ΘΟΕ, ΕΠΖ, ΖΡΗ, ΗΣΘ· λοιπὴ ἄρα ἡ πυραμίς, ἧς βάσις τὸ ΘΟΕΠΖΡΗΣ πολύγωνον, ὕψος δὲ τὸ αὐτὸ τῷ κώνῳ, μείζων ἐστὶ τοῦ Ξ στερεοῦ.",
+        "en": "Thus, bisecting the circumferences which are left, joining straight lines, setting up on each of the triangles pyramids of equal height with the cone, and doing this continually, we shall leave some segments of the cone which will be less than the solid X. [X. 1] Let such be left, and let them be the segments on HP, PE, EQ, QF, FR, RG, GS, SH; therefore the remainder, the pyramid of which the polygon HPEQFRGS is the base and the height the same with that of the cone, is greater than the solid O.",
+        "cs": "Rozpolujíce zbývající oblouky a vodíce spojnice a stavějíce na všech trojúhelnících jehlany téže výšky, jako má kužel, a to stále činíce ostavíme zajisté nějaké úseky kuželové, jež budou menší než těleso Y. Ostavmež, a buďte to ty, které jsou na HPE, EQF, FRG, GSH; pročež zbývající jehlan, jemuž základnou mnohoúhelník HPEQFRGS a výška táž jako kuželi, větší jest než těleso O.",
+        "cs_mod": "Opakovaným půlením zbývajících oblouků, spojováním tětiv a vztyčováním jehlanů téže výšky zůstanou podle X.1 jisté úseky kužele menší než těleso X. Nechť zůstanou úseky nad HP, PE, EQ, QF, FR, RG, GS, SH; zbývající jehlan o základně HPEQFRGS a výšce rovné výšce kužele je pak větší než těleso O.",
+        "step": 5,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "temnontes dē tas hypoleipomenas periphereias dicha kai epizeugnyntes eutheias kai anistantes epi hekastou tōn trigōnōn pyramidas isoupseis tōi kōnōi kai aei touto poiountes kataleipsomen tina apotmēmata tou kōnou, ha estai elassona tou PS stereou. leleiphthō, kai estō ta epi tōn THOE, EPZ, ZRĒ, ĒSTH; loipē ara hē pyramis, hēs basis to ThOEPZRĒS polygōnon, hypsos de to auto tōi kōnōi, meizōn esti tou X stereou.",
+        "claim": "Opakovaným půlením zbývajících oblouků, spojováním tětiv a vztyčováním jehlanů téže výšky zůstanou…",
+        "focus": [
+          "seg:HP",
+          "seg:O",
+          "seg:PE"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "simPoly",
+          "pyramidVol"
+        ],
+        "grc": "ἐγγεγράφθω καὶ εἰς τὸν ΑΒΓΔ κύκλον τῷ ΘΟΕΠΖΡΗΣ πολυγώνῳ ὅμοιόν τε καὶ ὁμοίως κείμενον πολύγωνον τὸ ΔΤΑΥΒ ΦΓΧ, καὶ ἀνεστάτω ἐπʼ αὐτοῦ πυραμὶς ἰσοϋψὴς τῷ ΑΛ κώνῳ.",
+        "en": "Let there also be inscribed in the circle ABCD the polygon DTAUBVCW similar and similarly situated to the polygon HPEQFRGS, and on it let a pyramid be set up of equal height with the cone AL.",
+        "cs": "Vpišme též do kruhu ABCD mnohoúhelník DTAUBVCX mnohoúhelníku HPEQFRGS podobný a podobně položený a postavme na něm jehlan stejné výšky, jako má kužel AL.",
+        "cs_mod": "Vepišme také do kruhu ABCD mnohoúhelník DTAUBVCW podobný a podobně položený k mnohoúhelníku HPEQFRGS a vztyčme nad ním jehlan o stejné výšce s kuželem AL.",
+        "step": 6,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "engegraphthō kai eis ton ABGD kyklon tōi ThOEPZRĒS polygōnōi homoion te kai homoiōs keimenon polygōnon to DTAuB PHGCH, kai anestatō ep' autou pyramis isoupsēs tōi AL kōnōi.",
+        "claim": "Vepišme také do kruhu ABCD mnohoúhelník DTAUBVCW podobný a podobně položený k mnohoúhelníku HPEQFRGS…",
+        "focus": [
+          "tri:ABCD",
+          "seg:AL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "circleExhaust",
+          "ratioTrans"
+        ],
+        "grc": "ἐπεὶ οὖν ἐστιν ὡς τὸ ἀπὸ τῆς ΑΓ πρὸς τὸ ἀπὸ τῆς ΕΗ, οὕτως τὸ ΔΤΑΥΒΦΓΧ πολύγωνον πρὸς τὸ ΘΟΕ ΠΖΡΗΣ πολύγωνον, ὡς δὲ τὸ ἀπὸ τῆς ΑΓ πρὸς τὸ ἀπὸ τῆς ΕΗ, οὕτως ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, καὶ ὡς ἄρα ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως τὸ ΔΤΑΥΒΦΓΧ πολύγωνον πρὸς τὸ ΘΟΕΠΖΡΗΣ πολύγωνον.",
+        "en": "Since then, as the square on AC is to the square on EG, so is the polygon DTAUBVCW to the polygon HPEQFRGS, [XII. 1] while, as the square on AC is to the square on EG, so is the circle ABCD to the circle EFGH, [XII. 2] therefore also, as the circle ABCD is to the circle EFGH, so is the polygon DTAUBVCW to the polygon HPEQFRGS.",
+        "cs": "Ježto tedy AC² : EG² = DTAUBVCX : HPEQFRGS (XII. I.) a AC² : EG² = kruh ABCD : EFGH (XII. II.), tedy též kruh ABCD : EFGH = DTAUBVCX : HPEQFRGS.",
+        "cs_mod": "Protože pak čtverec nad AC se má ke čtverci nad EG jako mnohoúhelník DTAUBVCW k mnohoúhelníku HPEQFRGS (XII.1) a zároveň jako kruh ABCD ke kruhu EFGH (XII.2), má se i kruh ABCD ke kruhu EFGH jako mnohoúhelník DTAUBVCW k mnohoúhelníku HPEQFRGS.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XII.11#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "op_label": "Důkaz (a · 1/5)",
+        "grc_lat": "epei oun estin hōs to apo tēs AG pros to apo tēs EĒ, houtōs to DTAuBPhNCh polygōnon pros to THOE PZRĒS polygōnon, hōs de to apo tēs AG pros to apo tēs EĒ, houtōs ho ABGD kyklos pros ton EZĒTh kyklon, kai hōs ara ho ABGD kyklos pros ton EZĒTh kyklon, houtōs to DTAuBPhNCh polygōnon pros to ThOEPZRĒS polygōnon.",
+        "claim": "Protože pak čtverec nad AC se má ke čtverci nad EG jako mnohoúhelník DTAUBVCW k mnohoúhelníku…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AC",
+          "seg:EG"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pyramidVol",
+          "alternando"
+        ],
+        "grc": "ὡς δὲ ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΛ κῶνος πρὸς τὸ Ξ στερεόν, ὡς δὲ τὸ ΔΤΑΥΒΦΓΧ πολύγωνον πρὸς τὸ ΘΟΕΠΖ ΡΗΣ πολύγωνον, οὕτως ἡ πυραμίς, ἧς βάσις μὲν τὸ ΔΤΑΥΒΦΓΧ πολύγωνον, κορυφὴ δὲ τὸ Λ σημεῖον, πρὸς τὴν πυραμίδα, ἧς βάσις μὲν τὸ ΘΟΕΠΖΡΗΣ πολύγωνον, κορυφὴ δὲ τὸ Ν σημεῖον. καὶ ὡς ἄρα ὁ ΑΛ κῶνος πρὸς τὸ Ξ στερεόν, οὕτως ἡ πυραμίς, ἧς βάσις μὲν τὸ ΔΤΑΥΒΦΓΧ πολύγωνον, κορυφὴ δὲ τὸ Λ σημεῖον, πρὸς τὴν πυραμίδα, ἧς βάσις μὲν τὸ ΘΟΕΠΖΡΗΣ πολύγωνον, κορυφὴ δὲ τὸ Ν σημεῖον· ἐναλλὰξ ἄρα ἐστὶν ὡς ὁ ΑΛ κῶνος πρὸς τὴν ἐν αὐτῷ πυραμίδα, οὕτως τὸ Ξ στερεὸν πρὸς τὴν ἐν τῷ ΕΝ κώνῳ πυραμίδα.",
+        "en": "But, as the circle ABCD is to the circle EFGH, so is the cone AL to the solid O, and, as the polygon DTAUBVCW is to the polygon HPEQFRGS, so is the pyramid of which the polygon DTAUBVCW is the base and the point L the vertex to the pyramid of which the polygon HPEQFRGS is the base and the point N the vertex. [XII. 6] Therefore also, as the cone AL is to the solid O, so is the pyramid of which the polygon DTAUBVCW is the base and the point L the vertex to the pyramid of which the polygon HPEQFRGS is the base and the point N the vertex; [V. 11] therefore, alternately, as the cone AL is to the pyramid in it, so is the solid O to the pyramid in the cone EN. [V. 16]",
+        "cs": "Avšak kruh ABCD : EFGH = AL : O, a DTAUBVCX k HPEQFRGS jako jehlan, jehož základnou mnohoúhelník DTAUBVCX a temenem bod L, k jehlanu, jehož základnou HPEQFRGS a temenem bod N. Pročež i AL má se k O jako jehlan, jehož základnou DTAUBVCX a temenem L, k jehlanu, jehož základnou HPEQFRGS a temenem N; tedy střídavě kužel AL k jehlanu v něm obsaženému jako těleso O k jehlanu v kuželi EN.",
+        "cs_mod": "Avšak kruh ABCD se má ke kruhu EFGH jako kužel AL k tělesu O, a mnohoúhelník DTAUBVCW k mnohoúhelníku HPEQFRGS jako jehlan o základně DTAUBVCW a vrcholu L k jehlanu o základně HPEQFRGS a vrcholu N (XII.6). Tedy i kužel AL se má k tělesu O jako první jehlan k druhému (V.11), a po vystřídání členů (V.16) se kužel AL má k jehlanu v něm vepsanému jako těleso O k jehlanu v kuželu EN.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.11#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "op_label": "Důkaz (b · 2/5)",
+        "grc_lat": "hōs de ho ABGD kyklos pros ton EZĒTh kyklon, houtōs ho AL kōnos pros to X stereon, hōs de to DTAuBPhNCh polygōnon pros to ThOEPZ RĒS polygōnon, houtōs hē pyramis, hēs basis men to DTAuBPhNCh polygōnon, koryphē de to L sēmeion, pros tēn pyramida, hēs basis men to ThOEPZRĒS polygōnon, koryphē de to N sēmeion. kai hōs ara ho AL kōnos pros to X stereon, houtōs hē pyramis, hēs basis men to DTAuBPhNCh polygōnon, koryphē de to L sēmeion, pros tēn pyramida, hēs basis men to ThOEPZRĒS polygōnon, koryphē de to N sēmeion; enallax ara estin hōs ho AL kōnos pros tēn en autōi pyramida, houtōs to X stereon pros tēn en tōi EN kōnōi pyramida.",
+        "claim": "Avšak kruh ABCD se má ke kruhu EFGH jako kužel AL k tělesu O, a mnohoúhelník DTAUBVCW k mnohoúhelníku…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AL",
+          "seg:EN",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder",
+          "exhaustion"
+        ],
+        "grc": "μείζων δὲ ὁ ΑΛ κῶνος τῆς ἐν αὐτῷ πυραμίδος· μεῖζον ἄρα καὶ τὸ Ξ στερεὸν τῆς ἐν τῷ ΕΝ κώνῳ πυραμίδος. ἀλλὰ καὶ ἔλασσον· ὅπερ ἄτοπον. οὐκ ἄρα ἐστὶν ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΛ κῶνος πρὸς ἔλασσόν τι τοῦ ΕΝ κώνου στερεόν. ὁμοίως δὴ δείξομεν, ὅτι οὐδέ ἐστιν ὡς ὁ ΕΖΗΘ κύκλος πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως ὁ ΕΝ κῶνος πρὸς ἔλασσόν τι τοῦ ΑΛ κώνου στερεόν.",
+        "en": "But the cone AL is greater than the pyramid in it; therefore the solid O is also greater than the pyramid in the cone EN. But it is also less: which is absurd. Therefore the cone AL is not to any solid less than the cone EN as the circle ABCD is to the circle EFGH. Similarly we can prove that neither is the cone EN to any solid less than the cone AL as the circle EFGH is to the circle ABCD.",
+        "cs": "Kužel AL však jest větší než jehlan v něm obsažený; pročež i těleso O jest větší než jehlan v kuželi EN. Avšak i menší; což právě jest nemožné. Tedy kruh ABCD nemá se ke kruhu EFGH jako kužel AL k nějakému tělesu menšímu než jest kužel EN. Podobně zajisté dokážeme, že ani se nemá kruh EFGH ke kruhu ABCD jako kužel EN k nějakému tělesu menšímu než jest AL.",
+        "cs_mod": "Kužel AL je však větší než jehlan v něm vepsaný, a proto by i těleso O muselo být větší než jehlan v kuželu EN — je však zároveň menší, což je spor. Kužel AL se tedy nemá k žádnému tělesu menšímu než kužel EN jako kruh ABCD ke kruhu EFGH. Obdobně dokážeme, že ani kužel EN se nemá k žádnému tělesu menšímu než kužel AL jako kruh EFGH ke kruhu ABCD.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.11#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "op_label": "Důkaz (c · 3/5)",
+        "grc_lat": "meizōn de ho AL kōnos tēs en autōi pyramidos; meizon ara kai to X stereon tēs en tōi EN kōnōi pyramidos. alla kai elasson; hoper atopon. ouk ara estin hōs ho ABGD kyklos pros ton EZĒTh kyklon, houtōs ho AL kōnos pros elasson ti tou EN kōnou stereon. homoiōs dē deixomen, hoti oude estin hōs ho EZĒTh kyklos pros ton ABGD kyklon, houtōs ho EN kōnos pros elasson ti tou AL kōnou stereon.",
+        "claim": "Kužel AL je však větší než jehlan v něm vepsaný, a proto by i těleso O muselo být větší než jehlan v…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AL",
+          "seg:EN",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "exhaustion"
+        ],
+        "grc": "λέγω δή, ὅτι οὐδέ ἐστιν ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΛ κῶνος πρὸς μεῖζόν τι τοῦ ΕΝ κώνου στερεόν. εἰ γὰρ δυνατόν, ἔστω πρὸς μεῖζον τὸ Ξ· ἀνάπαλιν ἄρα ἐστὶν ὡς ὁ ΕΖΗΘ κύκλος πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως τὸ Ξ στερεὸν πρὸς τὸν ΑΛ κῶνον. ἀλλʼ ὡς τὸ Ξ στερεὸν πρὸς τὸν ΑΛ κῶνον, οὕτως ὁ ΕΝ κῶνος πρὸς ἔλασσόν τι τοῦ ΑΛ κώνου στερεόν· καὶ ὡς ἄρα ὁ ΕΖΗΘ κύκλος πρὸς τὸν ΑΒΓΔ κύκλον, οὕτως ὁ ΕΝ κῶνος πρὸς ἔλασσόν τι τοῦ ΑΛ κώνου στερεόν· ὅπερ ἀδύνατον ἐδείχθη.",
+        "en": "I say next that neither is the cone AL to any solid greater than the cone EN as the circle ABCD is to the circle EFGH. For, if possible, let it be in that ratio to a greater solid O; therefore, inversely, as the circle EFGH is to the circle ABCD, so is the solid O to the cone AL. But, as the solid O is to the cone AL, so is the cone EN to some solid less than the cone AL; therefore also, as the circle EFGH is to the circle ABCD, so is the cone EN to some solid less than the cone AL: which was proved impossible.",
+        "cs": "Pravím již, že ani se nemá kruh ABCD k EFGH jako kužel AL k většímu nějakému tělesu než jest EN. Nuže, možno-li, měj se jako k většímu O; obráceně tedy kruh EFGH : ABCD = O : AL. Avšak O má se k AL jako EN k nějakému tělesu menšímu než jest AL; pročež také kruh EFGH k ABCD jako EN k nějakému tělesu menšímu než jest AL; což právě bylo svrchu dokázáno nemožným.",
+        "cs_mod": "Dále tvrdím, že kužel AL se v poměru kruhu ABCD ke kruhu EFGH nemá ani k žádnému tělesu většímu než kužel EN. Kdyby se totiž tak měl k většímu tělesu O, pak by se obráceně kruh EFGH měl ke kruhu ABCD jako těleso O ke kuželu AL; avšak jako O ke kuželu AL, tak se má kužel EN k jistému tělesu menšímu než kužel AL — což se již ukázalo jako nemožné.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XII.11#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "op_label": "Důkaz (d · 4/5)",
+        "grc_lat": "legō dē, hoti oude estin hōs ho ABGD kyklos pros ton EZĒTh kyklon, houtōs ho AL kōnos pros meizon ti tou EN kōnou stereon. ei gar dynaton, estō pros meizon to X; anapalin ara estin hōs ho EZĒTh kyklos pros ton ABGD kyklon, houtōs to X stereon pros ton AL kōnon. all' hōs to X stereon pros ton AL kōnon, houtōs ho EN kōnos pros elasson ti tou AL kōnou stereon; kai hōs ara ho EZĒTh kyklos pros ton ABGD kyklon, houtōs ho EN kōnos pros elasson ti tou AL kōnou stereon; hoper adynaton edeichthē.",
+        "claim": "Dále tvrdím, že kužel AL se v poměru kruhu ABCD ke kruhu EFGH nemá ani k žádnému tělesu většímu než…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AL",
+          "seg:EN",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder",
+          "ratioTrans"
+        ],
+        "grc": "οὐκ ἄρα ἐστὶν ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΛ κῶνος πρὸς μεῖζόν τι τοῦ ΕΝ κώνου στερεόν. ἐδείχθη δέ, ὅτι οὐδὲ πρὸς ἔλασσον· ἔστιν ἄρα ὡς ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως ὁ ΑΛ κῶνος πρὸς τὸν ΕΝ κῶνον. ἀλλʼ ὡς ὁ κῶνος πρὸς τὸν κῶνον, ὁ κύλινδρος πρὸς τὸν κύλινδρον· τριπλασίων γὰρ ἑκάτερος ἑκατέρου. καὶ ὡς ἄρα ὁ ΑΒΓΔ κύκλος πρὸς τὸν ΕΖΗΘ κύκλον, οὕτως οἱ ἐπʼ αὐτῶν ἰσοϋψεῖς τοῖς κώνοις κύλινδροι.",
+        "en": "Therefore the cone AL is not to any solid greater than the cone EN as the circle ABCD is to the circle EFGH. But it was proved that neither is it in this ratio to a less solid; therefore, as the circle ABCD is to the circle EFGH, so is the cone AL to the cone EN. But, as the cone is to the cone, so is the cylinder to the cylinder, for each is triple of each; [XII. 10] Therefore also, as the circle ABCD is to the circle EFGH, so are the cylinders on them which are of equal height.",
+        "cs": "Tedy nemá se kruh ABCD k EFGH jako kužel AL k většímu nějakému tělesu než jest EN. Dokázáno pak bylo, že ani jako k menšímu; pročež kruh ABCD : EFGH = kužel AL : EN. Avšak jako kužel ke kuželi, tak se má válec k válci; neboť tyto jsou každý třikrát větší než ony (XII. X.). Pročež jako kruh ABCD ke kruhu EFGH, tak se mají k sobě i válce stejně vysoké, postavené na nich.",
+        "cs_mod": "Kužel AL se tedy jako kruh ABCD ke kruhu EFGH nemá ani k většímu, ani k menšímu tělesu, a proto se kruh ABCD má ke kruhu EFGH jako kužel AL ke kuželu EN. Protože však každý válec je trojnásobkem příslušného kužele (XII.10), mají se ve stejném poměru jako základny ABCD a EFGH i válce o stejné výšce nad nimi sestrojené.",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XII.11#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "op_label": "Důkaz (e · 5/5)",
+        "grc_lat": "ouk ara estin hōs ho ABGD kyklos pros ton EZĒTh kyklon, houtōs ho AL kōnos pros meizon ti tou EN kōnou stereon. edeichthē de, hoti oude pros elasson; estin ara hōs ho ABGD kyklos pros ton EZĒTh kyklon, houtōs ho AL kōnos pros ton EN kōnon. all' hōs ho kōnos pros ton kōnon, ho kylindros pros ton kylindron; triplasiōn gar hekateros hekaterou. kai hōs ara ho ABGD kyklos pros ton EZĒTh kyklon, houtōs hoi ep' autōn isoupseis tois kōnois kylindroi.",
+        "claim": "Kužel AL se tedy jako kruh ABCD ke kruhu EFGH nemá ani k většímu, ani k menšímu tělesu, a proto se…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AL",
+          "seg:EN"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "οἱ ἄρα ὑπὸ τὸ αὐτὸ ὕψος ὄντες κῶνοι καὶ κύλινδροι πρὸς ἀλλήλους εἰσὶν ὡς αἱ βάσεις· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Tedy kužele a válce téže výšky — —",
+        "cs_mod": "Kužely a válce téže výšky se tedy mají k sobě navzájem jako své základny; což bylo třeba dokázat.",
+        "step": 12,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.11)",
+        "grc_lat": "hoi ara hypo to auto hypsos ontes kōnoi kai kylindroi pros allēlous eisin hōs hai baseis; hoper edei deixai.",
+        "claim": "Kužely a válce téže výšky se tedy mají k sobě navzájem jako své základny; což bylo třeba dokázat.",
+        "focus": [
+          "seg:AC",
+          "seg:AL",
+          "seg:EF"
+        ]
+      }
+    ],
+    "id": "XII.11",
+    "book": 12,
+    "roman": "XI",
+    "title_en": "Cones and cylinders which are of the same height are to one another as their bases.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S"
+      ],
+      "segments": [
+        "seg:AC",
+        "seg:AL",
+        "seg:EF",
+        "seg:EG",
+        "seg:EN",
+        "seg:FG",
+        "seg:GH",
+        "seg:HE",
+        "seg:HP",
+        "seg:KL",
+        "seg:MN",
+        "seg:O",
+        "seg:P",
+        "seg:PE",
+        "seg:R",
+        "seg:S"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABCD",
+        "tri:EFGH",
+        "tri:EQF",
+        "tri:FRG",
+        "tri:HPE"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XII.6",
+        "X.1",
+        "XII.1",
+        "XII.2",
+        "V.11",
+        "V.16",
+        "XII.10"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr nemůže být ani k menší, ani k větší veličině."
+    ]
+  }
+]

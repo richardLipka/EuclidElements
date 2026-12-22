@@ -1,0 +1,1154 @@
+[
+  {
+    "number": 5,
+    "id": "XII.5",
+    "book": 12,
+    "roman": "V",
+    "kind": "theorem",
+    "title_cs": "Jehlany o téže výšce, které mají trojúhelníkové základny, jsou k sobě navzájem v poměru svých základen.",
+    "dependencies": {
+      "explicit": [
+        "XII.3",
+        "X.1",
+        "XII.4",
+        "V.11",
+        "V.16",
+        "XII.2"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)",
+        "V.7.Por (obrácený poměr — ἀνάπαλιν)",
+        "V.14 (porovnání členů úměry: je-li první větší než druhý, je i třetí větší než čtvrtý)",
+        "Předpoklad existence čtvrté úměrné veličiny k daným objemům a obsahům"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr základen trojbokých jehlanů o téže výšce nemůže být roven poměru prvního jehlanu ani k tělesu menšímu, ani k tělesu většímu, než je druhý jehlan."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "αἱ ὑπὸ τὸ αὐτὸ ὕψος οὖσαι πυραμίδες καὶ τριγώνους ἔχουσαι βάσεις πρὸς ἀλλήλας εἰσὶν ὡς αἱ βάσεις.",
+        "en": "Pyramids which are of the same height and have triangular bases are to one another as the bases.",
+        "cs": "Jehlany stejně vysoké, mající za základny trojúhelníky, mají se k sobě jako základny.",
+        "cs_mod": "Jehlany o téže výšce, které mají trojúhelníkové základny, se k sobě mají jako jejich základny.",
+        "tools": [
+          "pyramidVol",
+          "exhaustion"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.5)",
+        "grc_lat": "hai hypo to auto hypsos ousai pyramides kai trigōnous echousai baseis pros allēlas eisin hōs hai baseis.",
+        "claim": "Jehlany o téže výšce, které mají trojúhelníkové základny, se k sobě mají jako jejich základny.",
+        "focus": [
+          "seg:G",
+          "seg:H",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "ἔστωσαν ὑπὸ τὸ αὐτὸ ὕψος πυραμίδες, ὧν βάσεις μὲν τὰ ΑΒΓ, ΔΕΖ τρίγωνα, κορυφαὶ δὲ τὰ Η, Θ σημεῖα·",
+        "en": "Let there be pyramids of the same height, of which the triangles ABC, DEF are the bases and the points G, H the vertices;",
+        "cs": "Mějme stejně vysoké jehlany, jež mají za základny trojúhelníky ABC, DEF a za temena body G, H;",
+        "cs_mod": "Nechť jsou dány jehlany o téže výšce, jejichž základnami jsou trojúhelníky ABC, DEF a vrcholy body G, H;",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan hypo to auto hypsos pyramides, hōn baseis men ta ABG, DEZ trigōna, koryphai de ta Ē, TH sēmeia;",
+        "claim": "Nechť jsou dány jehlany o téže výšce, jejichž základnami jsou trojúhelníky ABC, DEF a vrcholy body G, H;",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:G",
+          "seg:H"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "specification",
+        "grc": "λέγω, ὅτι ἐστὶν ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς τὴν ΔΕΖΘ πυραμίδα.",
+        "en": "I say that, as the base ABC is to the base DEF, so is the pyramid ABCG to the pyramid DEFH.",
+        "cs": "pravím, že ABC : DEF = ABCG : DEFH.",
+        "cs_mod": "tvrdím, že jak se má základna ABC k základně DEF, tak se má jehlan ABCG k jehlanu DEFH.",
+        "tools": [
+          "pyramidVol",
+          "ratioDef5"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti estin hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis pros tēn DEZTh pyramida.",
+        "claim": "tvrdím, že jak se má základna ABC k základně DEF, tak se má jehlan ABCG k jehlanu DEFH.",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "proof",
+        "grc": "εἰ γὰρ μή ἐστιν ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς τὴν ΔΕΖΘ πυραμίδα, ἔσται ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς ἤτοι πρὸς ἔλασσόν τι τῆς ΔΕΖΘ πυραμίδος στερεὸν ἢ πρὸς μεῖζον.",
+        "en": "For, if the pyramid ABCG is not to the pyramid DEFH as the base ABC is to the base DEF, then, as the base ABC is to the base DEF, so will the pyramid ABCG be either to some solid less than the pyramid DEFH or to a greater.",
+        "cs": "Neboť nemá-li se ABC : DEF = ABCG : DEFH, bude se míti ABC k DEF jako jehlan ABCG k tělesu menšímu než je DEFH nebo k většímu.",
+        "cs_mod": "Neboť nemá-li se jehlan ABCG k jehlanu DEFH tak jako základna ABC k základně DEF, pak se základna ABC k základně DEF bude mít jako jehlan ABCG buď k nějakému tělesu menšímu než jehlan DEFH, nebo k většímu.",
+        "tools": [
+          "fourthProp",
+          "exhaustion"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 11,
+        "op_label": "Důkaz (a · 1/11)",
+        "grc_lat": "ei gar mē estin hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis pros tēn DEZTh pyramida, estai hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis ētoi pros elasson ti tēs DEZTh pyramidos stereon ē pros meizon.",
+        "claim": "Neboť nemá-li se jehlan ABCG k jehlanu DEFH tak jako základna ABC k základně DEF, pak se základna ABC…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "proof",
+        "grc": "ἔστω πρότερον πρὸς ἔλασσον τὸ Χ, καὶ διῃρήσθω ἡ ΔΕΖΘ πυραμὶς εἴς τε δύο πυραμίδας ἴσας ἀλλήλαις καὶ ὁμοίας τῇ ὅλῃ καὶ εἰς δύο πρίσματα ἴσα· τὰ δὴ δύο πρίσματα μείζονά ἐστιν ἢ τὸ ἥμισυ τῆς ὅλης πυραμίδος.",
+        "en": "Let it, first, be in that ratio to a less solid W, and let the pyramid DEFH be divided into two pyramids equal to one another and similar to the whole and into two equal prisms; then the two prisms are greater than the half of the whole pyramid. [XII. 3]",
+        "cs": "Měj se dříve jako k menšímu X, a rozdělme jehlan DEFH ve dva jehlany stejné a celému podobné a ve dva stejné hranoly; ty dva hranoly zajisté jsou větší než polovina celého jehlanu (XII. III.).",
+        "cs_mod": "Nechť je nejprve v tomto poměru k menšímu tělesu W a rozdělme jehlan DEFH na dva navzájem rovné jehlany podobné celému jehlanu a na dva rovné hranoly; tyto dva hranoly jsou pak dohromady větší než polovina celého jehlanu [XII.3].",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 11,
+        "op_label": "Důkaz (b · 2/11)",
+        "grc_lat": "estō proteron pros elasson to CH, kai diēirēsthō hē DEZTh pyramis eis te dyo pyramidas isas allēlais kai homoias tēi holēi kai eis dyo prismata isa; ta dē dyo prismata meizona estin ē to hēmisy tēs holēs pyramidos.",
+        "claim": "Nechť je nejprve v tomto poměru k menšímu tělesu W a rozdělme jehlan DEFH na dva navzájem rovné…",
+        "focus": [
+          "tri:DEFH",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "καὶ πάλιν αἱ ἐκ τῆς διαιρέσεως γινόμεναι πυραμίδες ὁμοίως διῃρήσθωσαν, καὶ τοῦτο ἀεὶ γινέσθω, ἕως οὗ λειφθῶσί τινες πυραμίδες ἀπὸ τῆς ΔΕΖΘ πυραμίδος, αἵ εἰσιν ἐλάττονες τῆς ὑπεροχῆς, ᾗ ὑπερέχει ἡ ΔΕ ΖΘ πυραμὶς τοῦ Χ στερεοῦ.",
+        "en": "Again, let the pyramids arising from the division be similarly divided, and let this be done continually until there are left over from the pyramid DEFH some pyramids which are less than the excess by which the pyramid DEFH exceeds the solid W. [X. 1]",
+        "cs": "A jehlany vzniklé rozdělením opět podobně rozdělmež a to stále čiňmež, až zbudou z jehlanu DEFH nějaké jehlany, které jsou menší než rozdíl jehlanu DEFH a tělesa X.",
+        "cs_mod": "Jehlany vzniklé tímto rozdělením rozdělme opět podobným způsobem a pokračujme v tom tak dlouho, dokud z jehlanu DEFH nezbudou jehlany, které jsou v součtu menší než přebytek, o nějž jehlan DEFH převyšuje těleso W [X.1].",
+        "tools": [
+          "exhaustion",
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 11,
+        "op_label": "Důkaz (c · 3/11)",
+        "grc_lat": "kai palin hai ek tēs diaireseōs ginomenai pyramides homoiōs diēirēsthōsan, kai touto aei ginesthō, heōs hou leiphthōsi tines pyramides apo tēs DEZTh pyramidos, hai eisin elattones tēs hyperochēs, hēi hyperechei hē DE ZTH pyramis tou CH stereou.",
+        "claim": "Jehlany vzniklé tímto rozdělením rozdělme opět podobným způsobem a pokračujme v tom tak dlouho, dokud…",
+        "focus": [
+          "tri:DEFH",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "λελείφθωσαν καὶ ἔστωσαν λόγου ἕνεκεν αἱ ΔΠΡΣ, ΣΤΥΘ· λοιπὰ ἄρα τὰ ἐν τῇ ΔΕ ΖΘ πυραμίδι πρίσματα μείζονά ἐστι τοῦ Χ στερεοῦ.",
+        "en": "Let such be left, and let them be, for the sake of argument, DQRS, STUH; therefore the remainders, the prisms in the pyramid DEFH, are greater than the solid W.",
+        "cs": "Zbývejtež, a buďte to třebas DQRS a STUH; tedy zbývající hranoly v jehlaně DEFH jsou větší než těleso X.",
+        "cs_mod": "Nechť takové jehlany zbudou a nechť jsou to pro názornost jehlany DQRS, STUH; zbývající část, totiž součet všech hranolů uvnitř jehlanu DEFH, je tedy větší než těleso W.",
+        "tools": [
+          "exhaustion",
+          "prismVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 11,
+        "op_label": "Důkaz (d · 4/11)",
+        "grc_lat": "leleiphthōsan kai estōsan logou heneken hai DPRS, STYTh; loipa ara ta en tēi DE ZTH pyramidi prismata meizona esti tou CH stereou.",
+        "claim": "Nechť takové jehlany zbudou a nechť jsou to pro názornost jehlany DQRS, STUH; zbývající část, totiž…",
+        "focus": [
+          "tri:DEFH",
+          "tri:DQRS",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "διῃρήσθω καὶ ἡ ΑΒΓΗ πυραμὶς ὁμοίως καὶ ἰσοπληθῶς τῇ ΔΕΖΘ πυραμίδι· ἔστιν ἄρα ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὰ ἐν τῇ ΑΒΓΗ πυραμίδι πρίσματα πρὸς τὰ ἐν τῇ ΔΕΖΘ πυραμίδι πρίσματα.",
+        "en": "Let the pyramid ABCG also be divided similarly, and a similar number of times, with the pyramid DEFH; therefore, as the base ABC is to the base DEF, so are the prisms in the pyramid ABCG to the prisms in the pyramid DEFH. [XII. 4]",
+        "cs": "Rozdělmež i jehlan ABCG podobně a stejným počtem jako jehlan DEFH; tedy základna ABC má se k DEF jako hranoly v jehlaně ABCG k hranolům v jehlaně DEFH (XII. IV.).",
+        "cs_mod": "Rozdělme také jehlan ABCG podobným způsobem a v témže počtu kroků jako jehlan DEFH; pak se základna ABC má k základně DEF tak, jak se mají hranoly v jehlanu ABCG k hranolům v jehlanu DEFH [XII.4].",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 11,
+        "op_label": "Důkaz (e · 5/11)",
+        "grc_lat": "diēirēsthō kai hē ABGĒ pyramis homoiōs kai isoplēthōs tēi DEZTh pyramidi; estin ara hōs hē ABG basis pros tēn DEZ basin, houtōs ta en tēi ABGĒ pyramidi prismata pros ta en tēi DEZTh pyramidi prismata.",
+        "claim": "Rozdělme také jehlan ABCG podobným způsobem a v témže počtu kroků jako jehlan DEFH; pak se základna…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "ἀλλὰ καὶ ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς τὸ Χ στερεόν· καὶ ὡς ἄρα ἡ ΑΒΓΗ πυραμὶς πρὸς τὸ Χ στερεόν, οὕτως τὰ ἐν τῇ ΑΒΓΗ πυραμίδι πρίσματα πρὸς τὰ ἐν τῇ ΔΕΖΘ πυραμίδι πρίσματα· ἐναλλὰξ ἄρα ὡς ἡ ΑΒΓΗ πυραμὶς πρὸς τὰ ἐν αὐτῇ πρίσματα, οὕτως τὸ Χ στερεὸν πρὸς τὰ ἐν τῇ ΔΕΖΘ πυραμίδι πρίσματα.",
+        "en": "But, as the base ABC is to the base DEF, so also is the pyramid ABCG to the solid W; therefore also, as the pyramid ABCG is to the solid W, so are the prisms in the pyramid ABCG to the prisms in the pyramid DEFH; [V. 11] therefore, alternately, as the pyramid ABCG is to the prisms in it, so is the solid W to the prisms in the pyramid DEFH. [V. 16]",
+        "cs": "Avšak též ABC : DEF = ABCG : X; pročež také ABCG k X jako hranoly v jehlaně ABCG k hranolům v jehlaně DEFH; tedy střídavě jehlan ABCG ke svým hranolům jako těleso X k hranolům v jehlaně DEFH.",
+        "cs_mod": "Avšak jak se má základna ABC k základně DEF, tak se má též jehlan ABCG k tělesu W; proto se i jehlan ABCG má k tělesu W tak, jak se mají hranoly v jehlanu ABCG k hranolům v jehlanu DEFH [V.11], a po záměně středních členů se jehlan ABCG má k hranolům v něm obsaženým tak, jak se má těleso W k hranolům v jehlanu DEFH [V.16].",
+        "tools": [
+          "ratioTrans",
+          "alternando"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 11,
+        "op_label": "Důkaz (f · 6/11)",
+        "grc_lat": "alla kai hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis pros to CH stereon; kai hōs ara hē ABGĒ pyramis pros to CH stereon, houtōs ta en tēi ABGĒ pyramidi prismata pros ta en tēi DEZTh pyramidi prismata; enallax ara hōs hē ABGĒ pyramis pros ta en autēi prismata, houtōs to CH stereon pros ta en tēi DEZTh pyramidi prismata.",
+        "claim": "Avšak jak se má základna ABC k základně DEF, tak se má též jehlan ABCG k tělesu W; proto se i jehlan…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "μείζων δὲ ἡ ΑΒΓΗ πυραμὶς τῶν ἐν αὐτῇ πρισμάτων· μεῖζον ἄρα καὶ τὸ Χ στερεὸν τῶν ἐν τῇ ΔΕΖΘ πυραμίδι πρισμάτων. ἀλλὰ καὶ ἔλαττον· ὅπερ ἐστὶν ἀδύνατον.",
+        "en": "But the pyramid ABCG is greater than the prisms in it; therefore the solid W is also greater than the prisms in the pyramid DEFH. But it is also less: which is impossible.",
+        "cs": "Jehlan však ABCG jest větší než jeho hranoly, pročež i těleso X je větší než hranoly v jehlaně DEFH. Avšak i menší; což právě jest nemožné.",
+        "cs_mod": "Jehlan ABCG je však větší než hranoly v něm obsažené; proto je i těleso W větší než hranoly v jehlanu DEFH. Zároveň je však menší, což je nemožné.",
+        "tools": [
+          "ratioDef7",
+          "exhaustion"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 11,
+        "op_label": "Důkaz (g · 7/11)",
+        "grc_lat": "meizōn de hē ABGĒ pyramis tōn en autēi prismatōn; meizon ara kai to CH stereon tōn en tēi DEZTh pyramidi prismatōn. alla kai elatton; hoper estin adynaton.",
+        "claim": "Jehlan ABCG je však větší než hranoly v něm obsažené; proto je i těleso W větší než hranoly v jehlanu…",
+        "focus": [
+          "tri:ABCG",
+          "tri:DEFH",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "οὐκ ἄρα ἐστὶν ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς ἔλασσόν τι τῆς ΔΕΖΘ πυραμίδος στερεόν. ὁμοίως δὴ δειχθήσεται, ὅτι οὐδὲ ὡς ἡ ΔΕΖ βάσις πρὸς τὴν ΑΒΓ βάσιν, οὕτως ἡ ΔΕΖΘ πυραμὶς πρὸς ἔλαττόν τι τῆς ΑΒΓΗ πυραμίδος στερεόν.",
+        "en": "Therefore the prism ABCG is not to any solid less than the pyramid DEFH as the base ABC is to the base DEF. Similarly it can be proved that neither is the pyramid DEFH to any solid less than the pyramid ABCG as the base DEF is to the base ABC.",
+        "cs": "Tedy nemá se základna ABC k DEF jako jehlan ABCG k nějakému tělesu menšímu než je DEFH. Podobně zajisté dokážeme, že ani se nemá základna DEF k ABC jako jehlan DEFH k nějakému tělesu menšímu než jest ABCG.",
+        "cs_mod": "Jehlan ABCG se tedy k žádnému tělesu menšímu než jehlan DEFH nemá tak jako základna ABC k základně DEF. Podobně se dokáže, že ani jehlan DEFH se k žádnému tělesu menšímu než jehlan ABCG nemá tak jako základna DEF k základně ABC.",
+        "tools": [
+          "exhaustion",
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 11,
+        "op_label": "Důkaz (h · 8/11)",
+        "grc_lat": "ouk ara estin hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis pros elasson ti tēs DEZTh pyramidos stereon. homoiōs dē deichthēsetai, hoti oude hōs hē DEZ basis pros tēn ABG basin, houtōs hē DEZTh pyramis pros elatton ti tēs ABGĒ pyramidos stereon.",
+        "claim": "Jehlan ABCG se tedy k žádnému tělesu menšímu než jehlan DEFH nemá tak jako základna ABC k základně…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "proof",
+        "grc": "λέγω δή, ὅτι οὐκ ἔστιν οὐδὲ ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς μεῖζόν τι τῆς ΔΕΖΘ πυραμίδος στερεόν. εἰ γὰρ δυνατόν, ἔστω πρὸς μεῖζον τὸ Χ· ἀνάπαλιν ἄρα ἐστὶν ὡς ἡ ΔΕΖ βάσις πρὸς τὴν ΑΒΓ βάσιν, οὕτως τὸ Χ στερεὸν πρὸς τὴν ΑΒΓΗ πυραμίδα.",
+        "en": "I say next that neither is the pyramid ABCG to any solid greater than the pyramid DEFH as the base ABC is to the base DEF. For, if possible, let it be in that ratio to a greater solid W; therefore, inversely, as the base DEF is to the base ABC, so is the solid W to the pyramid ABCG.",
+        "cs": "Pravím již, že nemá se ABCG ani k žádnému tělesu většímu než je DEFH jako základna ABC k DEF. Nuže, možno-li, měj se k většímu X; obráceně tedy DEF : ABC = X : ABCG.",
+        "cs_mod": "Dále tvrdím, že jehlan ABCG se nemá ani k žádnému tělesu většímu než jehlan DEFH tak jako základna ABC k základně DEF. Je-li to totiž možné, nechť je v tomto poměru k většímu tělesu W; v obráceném poměru se pak základna DEF má k základně ABC tak jako těleso W k jehlanu ABCG.",
+        "tools": [
+          "ratioDef5",
+          "fourthProp"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 11,
+        "op_label": "Důkaz (i · 9/11)",
+        "grc_lat": "legō dē, hoti ouk estin oude hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis pros meizon ti tēs DEZTh pyramidos stereon. ei gar dynaton, estō pros meizon to CH; anapalin ara estin hōs hē DEZ basis pros tēn ABG basin, houtōs to CH stereon pros tēn ABGĒ pyramida.",
+        "claim": "Dále tvrdím, že jehlan ABCG se nemá ani k žádnému tělesu většímu než jehlan DEFH tak jako základna…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 12,
+        "part": "proof",
+        "grc": "ὡς δὲ τὸ Χ στερεὸν πρὸς τὴν ΑΒΓΗ πυραμίδα, οὕτως ἡ ΔΕΖΘ πυραμὶς πρὸς ἔλασσόν τι τῆς ΑΒΓΗ πυραμίδος, ὡς ἔμπροσθεν ἐδείχθη· καὶ ὡς ἄρα ἡ ΔΕΖ βάσις πρὸς τὴν ΑΒΓ βάσιν, οὕτως ἡ ΔΕΖΘ πυραμὶς πρὸς ἔλασσόν τι τῆς ΑΒΓΗ πυραμίδος· ὅπερ ἄτοπον ἐδείχθη.",
+        "en": "But, as the solid W is to the solid ABCG, so is the pyramid DEFH to some solid less than the pyramid ABCG, as was before proved; [XII. 2, Lemma] therefore also, as the base DEF is to the base ABC, so is the pyramid DEFH to some solid less than the pyramid ABCG: [V. 11] which was proved absurd.",
+        "cs": "A jako se má X k jehlanu ABCG, tak jehlan DEFH k něčemu menšímu než jest ABCG, jak svrchu bylo dokázáno; pročež také DEF má se k ABC jako DEFH k něčemu menšímu než jest ABCG; což právě dokázáno nesmyslným.",
+        "cs_mod": "Avšak jak se má těleso W k jehlanu ABCG, tak se má menší jehlan DEFH k nějakému tělesu menšímu než jehlan ABCG, jak bylo dokázáno dříve [XII.2, lemma]; proto se také základna DEF má k základně ABC tak jako jehlan DEFH k nějakému tělesu menšímu než jehlan ABCG [V.11], což se ukázalo být sporné.",
+        "tools": [
+          "fourthProp",
+          "ratioTrans"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 11,
+        "op_label": "Důkaz (j · 10/11)",
+        "grc_lat": "hōs de to CH stereon pros tēn ABGĒ pyramida, houtōs hē DEZTh pyramis pros elasson ti tēs ABGĒ pyramidos, hōs emprosthen edeichthē; kai hōs ara hē DEZ basis pros tēn ABG basin, houtōs hē DEZTh pyramis pros elasson ti tēs ABGĒ pyramidos; hoper atopon edeichthē.",
+        "claim": "Avšak jak se má těleso W k jehlanu ABCG, tak se má menší jehlan DEFH k nějakému tělesu menšímu než…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH",
+          "seg:W"
+        ]
+      },
+      {
+        "step": 13,
+        "part": "proof",
+        "grc": "οὐκ ἄρα ἐστὶν ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς μεῖζόν τι τῆς ΔΕΖΘ πυραμίδος στερεόν. ἐδείχθη δέ, ὅτι οὐδὲ πρὸς ἔλασσον.",
+        "en": "Therefore the pyramid ABCG is not to any solid greater than the pyramid DEFH as the base ABC is to the base DEF. But it was proved that neither is it in that ratio to a less solid.",
+        "cs": "Tedy nemá se ABC k DEF jako ABCG k nějakému většímu tělesu než je DEFH. Dokázáno pak bylo, že ani jako k menšímu.",
+        "cs_mod": "Jehlan ABCG se tedy k žádnému tělesu většímu než jehlan DEFH nemá tak jako základna ABC k základně DEF. Bylo však dokázáno, že není v tomto poměru ani k menšímu tělesu.",
+        "tools": [
+          "exhaustion"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 11,
+        "substep_total": 11,
+        "op_label": "Důkaz (k · 11/11)",
+        "grc_lat": "ouk ara estin hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis pros meizon ti tēs DEZTh pyramidos stereon. edeichthē de, hoti oude pros elasson.",
+        "claim": "Jehlan ABCG se tedy k žádnému tělesu většímu než jehlan DEFH nemá tak jako základna ABC k základně…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 14,
+        "part": "conclusion",
+        "grc": "ἔστιν ἄρα ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς τὴν ΔΕΖΘ πυραμίδα· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore, as the base ABC is to the base DEF, so is the pyramid ABCG to the pyramid DEFH. Q. E. D.",
+        "cs": "Pročež ABC : DEF = ABCG : DEFH; což právě bylo dokázati.",
+        "cs_mod": "Proto se základna ABC má k základně DEF tak, jak se má jehlan ABCG k jehlanu DEFH; což bylo dokázat.",
+        "tools": [
+          "pyramidVol",
+          "exhaustion"
+        ],
+        "geom_step": 2,
+        "op_label": "Závěr (XII.5)",
+        "grc_lat": "estin ara hōs hē ABG basis pros tēn DEZ basin, houtōs hē ABGĒ pyramis pros tēn DEZTh pyramida; hoper edei deixai.",
+        "claim": "Proto se základna ABC má k základně DEF tak, jak se má jehlan ABCG k jehlanu DEFH; což bylo dokázat.",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Historický význam věty XII.5 (Eudoxos a Démokritos)",
+        "text": "Podle Archimédova svědectví (úvod k Metodě) objevil vzorec pro objem jehlanu a kužele již Démokritos z Abdér, avšak teprve Eudoxos z Knidu jej rigorózně dokázal metodou vyčerpání. Věta XII.5 je klíčovým krokem, kterým se stereometrie osvobozuje od Cavalieriho či infinitezimálních intuicí: opakovaným půlením hran podle XII.3 a XII.4 ubývá z objemu jehlanu v každém kroku více než polovina, takže podle X.1 lze zbytkové jehlany stlačit pod libovolně malý rozdíl DEFH − W."
+      },
+      {
+        "step": 4,
+        "source": "Značení pomocného tělesa (Χ / X / W) a zbytkových jehlanů",
+        "text": "Pomocné čtvrté úměrné těleso označuje řecký text písmenem Χ; František Servít (1907) je přepisuje jako X, kdežto T. L. Heath v anglickém překladu volí písmeno W (a v modernizované české vrstvě držíme W pro jednotnou vazbu s anglickým textem). Zbytkové jehlany ΔΠΡΣ, ΣΤΥΘ (DQRS, STUH) uvádí Eukleidés obratem λόγου ἕνεκεν („pro názornost“, u Servíta „třebas“), neboť při k krocích dělení vznikne 2^k drobných jehlanů, ale logika důkazu závisí jen na jejich celkovém součtu."
+      },
+      {
+        "step": 10,
+        "source": "Tisková chyba v Heathově překladu",
+        "text": "V anglickém textu kroku 10 stojí u Heatha „Therefore the prism ABCG is not to any solid less…“, ačkoli řecký originál má správně ἡ ΑΒΓΗ πυραμὶς („jehlan ABCG“, stejně jako Servít). Anglický text ponecháváme beze změny kvůli stoprocentní shodě s pramenem."
+      }
+    ],
+    "title_en": "Pyramids which are of the same height and have triangular bases are to one another as the bases.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:W"
+      ],
+      "segments": [
+        "seg:G",
+        "seg:H",
+        "seg:W"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCG",
+        "tri:DEF",
+        "tri:DEFH",
+        "tri:DQRS"
+      ]
+    }
+  },
+  {
+    "number": 6,
+    "id": "XII.6",
+    "book": 12,
+    "roman": "VI",
+    "kind": "theorem",
+    "title_cs": "Jehlany o téže výšce, které mají mnohoúhelníkové základny, jsou k sobě navzájem v poměru svých základen.",
+    "dependencies": {
+      "explicit": [
+        "XII.5",
+        "V.18",
+        "V.22"
+      ],
+      "hidden_or_axiomatic": [
+        "Triangulace konvexního (resp. jednoduchého) mnohoúhelníku úhlopříčkami z jednoho vrcholu",
+        "Aditivita obsahů základen a objemů jehlanů se společným vrcholem",
+        "V.7.Por (obrácený poměr — přechod od ABCDE : ADE k ADE : ABCDE)"
+      ]
+    },
+    "negative_conditions": [
+      "Oba mnohoúhelníkové jehlany musí mít stejnou výšku a jejich základny musí být přímočaré rovinné mnohoúhelníky rozložitelné úhlopříčkami na konečný počet trojúhelníků."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "αἱ ὑπὸ τὸ αὐτὸ ὕψος οὖσαι πυραμίδες καὶ πολυγώνους ἔχουσαι βάσεις πρὸς ἀλλήλας εἰσὶν ὡς αἱ βάσεις.",
+        "en": "Pyramids which are of the same height and have polygonal bases are to one another as the bases.",
+        "cs": "Jehlany stejně vysoké, i když mají za základny mnohoúhelníky, mají se k sobě jako základny.",
+        "cs_mod": "Jehlany o téže výšce, které mají mnohoúhelníkové základny, se k sobě mají jako jejich základny.",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.6)",
+        "grc_lat": "hai hypo to auto hypsos ousai pyramides kai polygōnous echousai baseis pros allēlas eisin hōs hai baseis.",
+        "claim": "Jehlany o téže výšce, které mají mnohoúhelníkové základny, se k sobě mají jako jejich základny.",
+        "focus": [
+          "seg:AC",
+          "seg:AD",
+          "seg:FH"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "ἔστωσαν ὑπὸ τὸ αὐτὸ ὕψος πυραμίδες, ὧν αἱ βάσεις μὲν τὰ ΑΒΓΔΕ, ΖΗΘΚΛ πολύγωνα, κορυφαὶ δὲ τὰ Μ, ν σημεῖα·",
+        "en": "Let there be pyramids of the same height of which the polygons ABCDE, FGHKL are the bases and the points M, N the vertices;",
+        "cs": "Mějme stejně vysoké jehlany, jež mají za základny mnohoúhelníky ABCDE, FGHKL a za temena body M, N;",
+        "cs_mod": "Nechť jsou dány jehlany o téže výšce, jejichž základnami jsou mnohoúhelníky ABCDE, FGHKL a vrcholy body M, N;",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan hypo to auto hypsos pyramides, hōn hai baseis men ta ABGDE, ZĒThKL polygōna, koryphai de ta M, n sēmeia;",
+        "claim": "Nechť jsou dány jehlany o téže výšce, jejichž základnami jsou mnohoúhelníky ABCDE, FGHKL a vrcholy…",
+        "focus": [
+          "tri:ABCDE",
+          "tri:FGHKL",
+          "seg:M",
+          "seg:N"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "specification",
+        "grc": "λέγω, ὅτι ἐστὶν ὡς ἡ ΑΒΓΔΕ βάσις πρὸς τὴν ΖΗΘΚΛ βάσιν, οὕτως ἡ ΑΒΓΔΕΜ πυραμὶς πρὸς τὴν ΖΗΘΚΛΝ πυραμίδα.",
+        "en": "I say that, as the base ABCDE is to the base FGHKL, so is the pyramid ABCDEM to the pyramid FGHKLN.",
+        "cs": "pravím, že ABCDEM : FGHKLN = ABCDE : FGHKL.",
+        "cs_mod": "tvrdím, že jak se má základna ABCDE k základně FGHKL, tak se má jehlan ABCDEM k jehlanu FGHKLN.",
+        "tools": [
+          "pyramidVol",
+          "ratioDef5"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti estin hōs hē ABGDE basis pros tēn ZĒThKL basin, houtōs hē ABGDEM pyramis pros tēn ZĒThKLN pyramida.",
+        "claim": "tvrdím, že jak se má základna ABCDE k základně FGHKL, tak se má jehlan ABCDEM k jehlanu FGHKLN.",
+        "focus": [
+          "tri:ABCDE",
+          "tri:FGHKL"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "construction",
+        "grc": "ἐπεζεύχθωσαν γὰρ αἱ ΑΓ, ΑΔ, ΖΘ, ΖΚ.",
+        "en": "For let AC, AD, FH, FK be joined.",
+        "cs": "Nuže veďme spojnice AC, AD, FH, FK.",
+        "cs_mod": "Spojme totiž úsečky AC, AD, FH, FK.",
+        "tools": [
+          "ruler"
+        ],
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "epezeuchthōsan gar hai AG, AD, ZTH, ZK.",
+        "claim": "Spojme totiž úsečky AC, AD, FH, FK.",
+        "focus": [
+          "seg:AC",
+          "seg:AD",
+          "seg:FH",
+          "seg:FK"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "proof",
+        "grc": "ἐπεὶ οὖν δύο πυραμίδες εἰσὶν αἱ ΑΒΓΜ, ΑΓΔΜ τριγώνους ἔχουσαι βάσεις καὶ ὕψος ἴσον, πρὸς ἀλλήλας εἰσὶν ὡς αἱ βάσεις· ἔστιν ἄρα ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΑΓΔ βάσιν, οὕτως ἡ ΑΒΓΜ πυραμὶς πρὸς τὴν ΑΓΔΜ πυραμίδα.",
+        "en": "Since then ABCM, ACDM are two pyramids which have triangular bases and equal height, they are to one another as the bases; [XII. 5] therefore, as the base ABC is to the base ACD, so is the pyramid ABCM to the pyramid ACDM.",
+        "cs": "Ježto tedy jsou dva jehlany ABCM, ACDM, jež mají za základny trojúhelníky a stejnou výšku, mají se k sobě jako základny (XII. V.); pročež ABC : ACD = ABCM : ACDM.",
+        "cs_mod": "Protože tedy ABCM, ACDM jsou dva jehlany, které mají trojúhelníkové základny a stejnou výšku, mají se k sobě jako své základny [XII.5]; jak se tedy má základna ABC k základně ACD, tak se má jehlan ABCM k jehlanu ACDM.",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 7,
+        "op_label": "Důkaz (a · 1/7)",
+        "grc_lat": "epei oun dyo pyramides eisin hai ABGM, AGDM trigōnous echousai baseis kai hypsos ison, pros allēlas eisin hōs hai baseis; estin ara hōs hē ABG basis pros tēn AGD basin, houtōs hē ABGM pyramis pros tēn AGDM pyramida.",
+        "claim": "Protože tedy ABCM, ACDM jsou dva jehlany, které mají trojúhelníkové základny a stejnou výšku, mají se…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCM",
+          "tri:ACDM"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "καὶ συνθέντι ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΑΓΔ βάσιν, οὕτως ἡ ΑΒΓΔΜ πυραμὶς πρὸς τὴν ΑΓΔΜ πυραμίδα.",
+        "en": "And, componendo, as the base ABCD is to the base ACD, so is the pyramid ABCDM to the pyramid ACDM. [V. 18]",
+        "cs": "A součetně ABCD : ACD = ABCDM : ACDM.",
+        "cs_mod": "A složením poměrů: jak se má čtyřúhelníková základna ABCD k základně ACD, tak se má jehlan ABCDM k jehlanu ACDM [V.18].",
+        "tools": [
+          "componendo"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 7,
+        "op_label": "Důkaz (b · 2/7)",
+        "grc_lat": "kai synthenti hōs hē ABGD basis pros tēn AGD basin, houtōs hē ABGDM pyramis pros tēn AGDM pyramida.",
+        "claim": "A složením poměrů: jak se má čtyřúhelníková základna ABCD k základně ACD, tak se má jehlan ABCDM k…",
+        "focus": [
+          "tri:ACDM"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "ἀλλὰ καὶ ὡς ἡ ΑΓΔ βάσις πρὸς τὴν ΑΔΕ βάσιν, οὕτως ἡ ΑΓΔΜ πυραμὶς πρὸς τὴν ΑΔΕΜ πυραμίδα. διʼ ἴσου ἄρα ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΑΔΕ βάσιν, οὕτως ἡ ΑΒΓΔΜ πυραμὶς πρὸς τὴν ΑΔΕΜ πυραμίδα.",
+        "en": "But also, as the base ACD is to the base ADE, so is the pyramid ACDM to the pyramid ADEM. [XII. 5] Therefore, ex aequali, as the base ABCD is to the base ADE, so is the pyramid ABCDM to the pyramid ADEM. [V. 22]",
+        "cs": "Avšak též ACD : ADE = ACDM : ADEM. Tedy stejnořadně ABCD : ADE = ABCDM : ADEM.",
+        "cs_mod": "Avšak také jak se má základna ACD k základně ADE, tak se má jehlan ACDM k jehlanu ADEM [XII.5]. Stejnořadně (ex aequali) se tedy základna ABCD má k základně ADE tak, jak se má jehlan ABCDM k jehlanu ADEM [V.22].",
+        "tools": [
+          "pyramidVol",
+          "exAequali"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 7,
+        "op_label": "Důkaz (c · 3/7)",
+        "grc_lat": "alla kai hōs hē AGD basis pros tēn ADE basin, houtōs hē AGDM pyramis pros tēn ADEM pyramida. di' isou ara hōs hē ABGD basis pros tēn ADE basin, houtōs hē ABGDM pyramis pros tēn ADEM pyramida.",
+        "claim": "Avšak také jak se má základna ACD k základně ADE, tak se má jehlan ACDM k jehlanu ADEM [XII.5].…",
+        "focus": [
+          "tri:ACDM"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "καὶ συνθέντι πάλιν, ὡς ἡ ΑΒΓΔΕ βάσις πρὸς τὴν ΑΔΕ βάσιν, οὕτως ἡ ΑΒΓΔΕΜ πυραμὶς πρὸς τὴν ΑΔΕΜ πυραμίδα. ὁμοίως δὴ δειχθήσεται, ὅτι καὶ ὡς ἡ ΖΗΘΚΛ βάσις πρὸς τὴν ΖΗΘ βάσιν, οὕτως καὶ ἡ ΖΗΘΚΛΝ πυραμὶς πρὸς τὴν ΖΗΘΝ πυραμίδα.",
+        "en": "And again componendo, as the base ABCDE is to the base ADE, so is the pyramid ABCDEM to the pyramid ADEM. [V. 18] Similarly also it can be proved that, as the base FGHKL is to the base FGH, so is the pyramid FGHKLN to the pyramid FGHN.",
+        "cs": "A opět součetně ABCDE : ADE = ABCDEM : ADEM. Podobně ovšem dokážeme, že též FGHKL : FGH = FGHKLN : FGHN.",
+        "cs_mod": "A opět složením poměrů: jak se má celá základna ABCDE k základně ADE, tak se má jehlan ABCDEM k jehlanu ADEM [V.18]. Podobně se dokáže i pro druhý jehlan, že jak se má základna FGHKL k základně FGH, tak se má jehlan FGHKLN k jehlanu FGHN.",
+        "tools": [
+          "componendo",
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 7,
+        "op_label": "Důkaz (d · 4/7)",
+        "grc_lat": "kai synthenti palin, hōs hē ABGDE basis pros tēn ADE basin, houtōs hē ABGDEM pyramis pros tēn ADEM pyramida. homoiōs dē deichthēsetai, hoti kai hōs hē ZĒThKL basis pros tēn ZĒTH basin, houtōs kai hē ZĒThKLN pyramis pros tēn ZĒThN pyramida.",
+        "claim": "A opět složením poměrů: jak se má celá základna ABCDE k základně ADE, tak se má jehlan ABCDEM k…",
+        "focus": [
+          "tri:ABCDE",
+          "tri:FGHKL"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ δύο πυραμίδες εἰσὶν αἱ ΑΔ ΕΜ, ΖΗΘΝ τριγώνους ἔχουσαι βάσεις καὶ ὕψος ἴσον, ἔστιν ἄρα ὡς ἡ ΑΔΕ βάσις πρὸς τὴν ΖΗΘ βάσιν, οὕτως ἡ ΑΔΕΜ πυραμὶς πρὸς τὴν ΖΗΘΝ πυραμίδα.",
+        "en": "And, since ADEM, FGHN are two pyramids which have triangular bases and equal height, therefore, as the base ADE is to the base FGH, so is the pyramid ADEM to the pyramid FGHN. [XII. 5]",
+        "cs": "A ježto jsou dva jehlany ADEM, FGHN, které mají za základny trojúhelníky a stejnou výšku, tedy ADE : FGH = ADEM : FGHN.",
+        "cs_mod": "A protože ADEM, FGHN jsou dva jehlany, které mají trojúhelníkové základny a stejnou výšku, má se základna ADE k základně FGH tak, jak se má jehlan ADEM k jehlanu FGHN [XII.5].",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 7,
+        "op_label": "Důkaz (e · 5/7)",
+        "grc_lat": "kai epei dyo pyramides eisin hai AD EM, ZĒThN trigōnous echousai baseis kai hypsos ison, estin ara hōs hē ADE basis pros tēn ZĒTH basin, houtōs hē ADEM pyramis pros tēn ZĒThN pyramida.",
+        "claim": "A protože ADEM, FGHN jsou dva jehlany, které mají trojúhelníkové základny a stejnou výšku, má se…",
+        "focus": [
+          "seg:AC",
+          "seg:AD",
+          "seg:FH"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "ἀλλʼ ὡς ἡ ΑΔΕ βάσις πρὸς τὴν ΑΒΓΔΕ βάσιν, οὕτως ἦν ἡ ΑΔ ΕΜ πυραμὶς πρὸς τὴν ΑΒΓΔΕΜ πυραμίδα. καὶ διʼ ἴσου ἄρα ὡς ἡ ΑΒΓΔΕ βάσις πρὸς τὴν ΖΗΘ βάσιν, οὕτως ἡ ΑΒΓΔΕΜ πυραμὶς πρὸς τὴν ΖΗΘΝ πυραμίδα.",
+        "en": "But, as the base ADE is to the base ABCDE, so was the pyramid ADEM to the pyramid ABCDEM. Therefore also, ex aequali, as the base ABCDE is to the base FGH, so is the pyramid ABCDEM to the pyramid FGHN. [V. 22]",
+        "cs": "Avšak ADE : ABCDE = ADEM : ABCDEM. Pročež stejnořadně ABCDE : FGH = ABCDEM : FGHN.",
+        "cs_mod": "Avšak jak se má základna ADE k základně ABCDE, tak se měl jehlan ADEM k jehlanu ABCDEM. Stejnořadně se tedy i základna ABCDE má k základně FGH tak, jak se má jehlan ABCDEM k jehlanu FGHN [V.22].",
+        "tools": [
+          "ratioDef5",
+          "exAequali"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 7,
+        "op_label": "Důkaz (f · 6/7)",
+        "grc_lat": "all' hōs hē ADE basis pros tēn ABGDE basin, houtōs ēn hē AD EM pyramis pros tēn ABGDEM pyramida. kai di' isou ara hōs hē ABGDE basis pros tēn ZĒTH basin, houtōs hē ABGDEM pyramis pros tēn ZĒThN pyramida.",
+        "claim": "Avšak jak se má základna ADE k základně ABCDE, tak se měl jehlan ADEM k jehlanu ABCDEM. Stejnořadně…",
+        "focus": [
+          "tri:ABCDE"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "ἀλλὰ μὴν καὶ ὡς ἡ ΖΗΘ βάσις πρὸς τὴν ΖΗΘΚΛ βάσιν, οὕτως ἦν καὶ ἡ ΖΗΘΝ πυραμὶς πρὸς τὴν ΖΗΘΚΛΝ πυραμίδα.",
+        "en": "But further, as the base FGH is to the base FGHKL, so also was the pyramid FGHN to the pyramid FGHKLN.",
+        "cs": "Avšak zajisté i FGH : FGHKL = FGHN : FGHKLN.",
+        "cs_mod": "A dále, jak se má základna FGH k základně FGHKL, tak se měl i jehlan FGHN k jehlanu FGHKLN.",
+        "tools": [
+          "ratioDef5"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 7,
+        "op_label": "Důkaz (g · 7/7)",
+        "grc_lat": "alla mēn kai hōs hē ZĒTH basis pros tēn ZĒThKL basin, houtōs ēn kai hē ZĒThN pyramis pros tēn ZĒThKLN pyramida.",
+        "claim": "A dále, jak se má základna FGH k základně FGHKL, tak se měl i jehlan FGHN k jehlanu FGHKLN.",
+        "focus": [
+          "tri:FGHKL"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "conclusion",
+        "grc": "καὶ διʼ ἴσου ἄρα ὡς ἡ ΑΒΓΔΕ βάσις πρὸς τὴν ΖΗΘΚΛ βάσιν, οὕτως ἡ ΑΒΓΔΕΜ πυραμὶς πρὸς τὴν ΖΗΘΚΛΝ πυραμίδα· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore also, ex aequali, as the base ABCDE is to the base FGHKL, so is the pyramid ABCDEM to the pyramid FGHKLN. [V. 22] Q. E. D.",
+        "cs": "Tedy stejnořadně ABCDE : FGHKL = ABCDEM : FGHKLN; což právě bylo dokázati.",
+        "cs_mod": "Stejnořadně se tedy také základna ABCDE má k základně FGHKL tak, jak se má jehlan ABCDEM k jehlanu FGHKLN [V.22]; což bylo dokázat.",
+        "tools": [
+          "exAequali",
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "op_label": "Závěr (XII.6)",
+        "grc_lat": "kai di' isou ara hōs hē ABGDE basis pros tēn ZĒThKL basin, houtōs hē ABGDEM pyramis pros tēn ZĒThKLN pyramida; hoper edei deixai.",
+        "claim": "Stejnořadně se tedy také základna ABCDE má k základně FGHKL tak, jak se má jehlan ABCDEM k jehlanu…",
+        "focus": [
+          "tri:ABCDE",
+          "tri:FGHKL"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 3,
+        "source": "Konečná indukce přes triangulaci základny",
+        "text": "Eukleidés reprezentuje obecné mnohoúhelníky pětiúhelníky ABCDE a FGHKL, přičemž úhlopříčkami z vrcholů A a F je rozloží na po třech trojúhelnících. Postupným skládáním poměrů (συνθέντι, V.18, u Servíta „součetně“) a řetězením poměrů διʼ ἴσου (ex aequali, V.22, u Servíta „stejnořadně“) lze týž postup rozšířit na mnohoúhelníky o libovolném počtu stran — přitom vůbec nezáleží na tom, zda mají obě základny stejný počet vrcholů."
+      },
+      {
+        "step": 9,
+        "source": "Řetězení poměrů ex aequali (V.22)",
+        "text": "V kroku 7 bylo odvozeno ABCDE : ADE = ABCDEM : ADEM, z čehož obrácením poměru plyne ADE : ABCDE = ADEM : ABCDEM, tedy po obrácení zpět ABCDE : ADE = ABCDEM : ADEM spolu s ADE : FGH = ADEM : FGHN (krok 8). Věta V.22 (διʼ ἴσου) pro trojice veličin (ABCDE, ADE, FGH) a (ABCDEM, ADEM, FGHN) dává přímo ABCDE : FGH = ABCDEM : FGHN, a analogicky v závěru s FGH : FGHKL = FGHN : FGHKLN dává výslednou úměru."
+      }
+    ],
+    "title_en": "Pyramids which are of the same height and have polygonal bases are to one another as the bases.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N"
+      ],
+      "segments": [
+        "seg:AC",
+        "seg:AD",
+        "seg:FH",
+        "seg:FK",
+        "seg:M",
+        "seg:N"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCDE",
+        "tri:ABCM",
+        "tri:ACDM",
+        "tri:FGHKL"
+      ]
+    }
+  },
+  {
+    "number": 7,
+    "id": "XII.7",
+    "book": 12,
+    "roman": "VII",
+    "kind": "theorem",
+    "title_cs": "Každý hranol s trojúhelníkovou základnou se rozkládá na tři objemově stejné jehlany s trojúhelníkovými základnami (Důsledek: každý jehlan je třetinou hranolu o téže základně a stejné výšce).",
+    "dependencies": {
+      "explicit": [
+        "I.34",
+        "XII.5"
+      ],
+      "hidden_or_axiomatic": [
+        "XI.Def.12 (definice jehlanu — těleso vymezené týmiž rovinami je týž jehlan bez ohledu na volbu základny a vrcholu)",
+        "XI.Def.13 (definice hranolu — boční stěny trojbokého hranolu jsou rovnoběžníky)",
+        "C.N.1 (veličiny rovné téže veličině jsou si navzájem rovny)",
+        "V.12 (součet úměrných částí pro zobecnění v Důsledku na mnohoúhelníkový hranol)"
+      ]
+    },
+    "negative_conditions": [
+      "Tři rovinné řezy vedené úhlopříčkami bočních stěn trojbokého hranolu se nesmějí křížit uvnitř hranolu: úhlopříčky BD, EC, CD vycházejí souhlasně tak, že dělí hranol ABCDEF na tři disjunktní čtyřstěny ABDC, EBCD a ECFD."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "πᾶν πρίσμα τρίγωνον ἔχον βάσιν διαιρεῖται εἰς τρεῖς πυραμίδας ἴσας ἀλλήλαις τριγώνους βάσεις ἐχούσας.",
+        "en": "Any prism which has a triangular base is divided into three pyramids equal to one another which have triangular bases.",
+        "cs": "Každý hranol, jenž má za základnu trojúhelník, dělí se ve tři stejné jehlany, jež mají za základny trojúhelníky.",
+        "cs_mod": "Každý hranol, který má trojúhelníkovou základnu, lze rozdělit na tři sobě rovné jehlany s trojúhelníkovými základnami.",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.7)",
+        "grc_lat": "pan prisma trigōnon echon basin diaireitai eis treis pyramidas isas allēlais trigōnous baseis echousas.",
+        "claim": "Každý hranol, který má trojúhelníkovou základnu, lze rozdělit na tři sobě rovné jehlany s…",
+        "focus": [
+          "seg:BD",
+          "seg:C",
+          "seg:CD"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "ἔστω πρίσμα, οὗ βάσις μὲν τὸ ΑΒΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΔΕΖ·",
+        "en": "Let there be a prism in which the triangle ABC is the base and DEF its opposite;",
+        "cs": "Mějme hranol, jehož základnou je trojúhelník ABC a protilehlým DEF;",
+        "cs_mod": "Nechť je dán hranol, jehož základnou je trojúhelník ABC a protější podstavou trojúhelník DEF;",
+        "tools": [
+          "prismVol"
+        ],
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō prisma, hou basis men to ABG trigōnon, apenantion de to DEZ;",
+        "claim": "Nechť je dán hranol, jehož základnou je trojúhelník ABC a protější podstavou trojúhelník DEF;",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "specification",
+        "grc": "λέγω, ὅτι τὸ ΑΒΓΔΕΖ πρίσμα διαιρεῖται εἰς τρεῖς πυραμίδας ἴσας ἀλλήλαις τριγώνους ἐχούσας βάσεις.",
+        "en": "I say that the prism ABCDEF is divided into three pyramids equal to one another, which have triangular bases.",
+        "cs": "pravím, že hranol ABCDEF dělí se ve tři stejné jehlany, jež mají za základny trojúhelníky.",
+        "cs_mod": "tvrdím, že hranol ABCDEF se dělí na tři sobě rovné jehlany s trojúhelníkovými základnami.",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti to ABGDEZ prisma diaireitai eis treis pyramidas isas allēlais trigōnous echousas baseis.",
+        "claim": "tvrdím, že hranol ABCDEF se dělí na tři sobě rovné jehlany s trojúhelníkovými základnami.",
+        "focus": [
+          "seg:BD",
+          "seg:C",
+          "seg:CD"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "construction",
+        "grc": "ἐπεζεύχθωσαν γὰρ αἱ ΒΔ, ΕΓ, ΓΔ.",
+        "en": "For let BD, EC, CD be joined.",
+        "cs": "Veďme spojnice BD, EC, CD.",
+        "cs_mod": "Spojme totiž úhlopříčky bočních stěn BD, EC a CD.",
+        "tools": [
+          "ruler"
+        ],
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "epezeuchthōsan gar hai BD, EG, GD.",
+        "claim": "Spojme totiž úhlopříčky bočních stěn BD, EC a CD.",
+        "focus": [
+          "seg:BD",
+          "seg:CD",
+          "seg:EC"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "proof",
+        "grc": "ἐπεὶ παραλληλόγραμμόν ἐστι τὸ ΑΒΕΔ, διάμετρος δὲ αὐτοῦ ἐστιν ἡ ΒΔ, ἴσον ἄρα ἐστὶ τὸ ΑΒΔ τρίγωνον τῷ ΕΒΔ τριγώνῳ· καὶ ἡ πυραμὶς ἄρα, ἧς βάσις μὲν τὸ ΑΒΔ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον, ἴση ἐστὶ πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΔΕΒ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον.",
+        "en": "Since ABED is a parallelogram, and BD is its diameter, therefore the triangle ABD is equal to the triangle EBD; [I. 34] therefore also the pyramid of which the triangle ABD is the base and the point C the vertex is equal to the pyramid of which the triangle DEB is the base and the point C the vertex. [XII. 5]",
+        "cs": "Ježto ABED jest rovnoběžník a úhlopříčkou jeho BD, tedy trojúhelník ABD = EBD; pročež i jehlan, jehož základnou je trojúhelník ABD a temenem bod C, rovná se jehlanu, jehož základnou je trojúhelník DEB a temenem bod C.",
+        "cs_mod": "Protože ABED je rovnoběžník a BD je jeho úhlopříčka, rovná se trojúhelník ABD trojúhelníku EBD [I.34]; proto se také jehlan, jehož základnou je trojúhelník ABD a vrcholem bod C, rovná jehlanu, jehož základnou je trojúhelník DEB a vrcholem bod C [XII.5].",
+        "tools": [
+          "parallelAngles",
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 7,
+        "op_label": "Důkaz (a · 1/7)",
+        "grc_lat": "epei parallēlogrammon esti to ABED, diametros de autou estin hē BD, ison ara esti to ABD trigōnon tōi EBD trigōnōi; kai hē pyramis ara, hēs basis men to ABD trigōnon, koryphē de to G sēmeion, isē esti pyramidi, hēs basis men esti to DEB trigōnon, koryphē de to G sēmeion.",
+        "claim": "Protože ABED je rovnoběžník a BD je jeho úhlopříčka, rovná se trojúhelník ABD trojúhelníku EBD…",
+        "focus": [
+          "tri:ABD",
+          "tri:ABED",
+          "tri:EBD",
+          "seg:BD",
+          "seg:C"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "ἀλλὰ ἡ πυραμίς, ἧς βάσις μέν ἐστι τὸ ΔΕΒ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον, ἡ αὐτή ἐστι πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΕΒΓ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον· ὑπὸ γὰρ τῶν αὐτῶν ἐπιπέδων περιέχεται. καὶ πυραμὶς ἄρα, ἧς βάσις μέν ἐστι τὸ ΑΒΔ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον, ἴση ἐστὶ πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΕΒΓ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον.",
+        "en": "But the pyramid of which the triangle DEB is the base and the point C the vertex is the same with the pyramid of which the triangle EBC is the base and the point D the vertex; for they are contained by the same planes. Therefore the pyramid of which the triangle ABD is the base and the point C the vertex is also equal to the pyramid of which the triangle EBC is the base and the point D the vertex.",
+        "cs": "Avšak jehlan, jehož základnou je trojúhelník DEB a temenem bod C, je týž jako jehlan, jehož základnou je trojúhelník EBC a temenem D, neboť jest omezen týmiž rovinami. Tedy též jehlan, jehož základnou trojúhelník ABD a temenem bod C, rovná se jehlanu, jehož základnou trojúhelník EBC a temenem bod D.",
+        "cs_mod": "Avšak jehlan se základnou DEB a vrcholem C je totožný s jehlanem se základnou EBC a vrcholem D, neboť jsou vymezeny týmiž rovinami. Proto se i jehlan, jehož základnou je trojúhelník ABD a vrcholem bod C, rovná jehlanu, jehož základnou je trojúhelník EBC a vrcholem bod D.",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 7,
+        "op_label": "Důkaz (b · 2/7)",
+        "grc_lat": "alla hē pyramis, hēs basis men esti to DEB trigōnon, koryphē de to G sēmeion, hē autē esti pyramidi, hēs basis men esti to EBG trigōnon, koryphē de to D sēmeion; hypo gar tōn autōn epipedōn periechetai. kai pyramis ara, hēs basis men esti to ABD trigōnon, koryphē de to G sēmeion, isē esti pyramidi, hēs basis men esti to EBG trigōnon, koryphē de to D sēmeion.",
+        "claim": "Avšak jehlan se základnou DEB a vrcholem C je totožný s jehlanem se základnou EBC a vrcholem D, neboť…",
+        "focus": [
+          "tri:ABD",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "πάλιν, ἐπεὶ παραλληλόγραμμόν ἐστι τὸ ΖΓΒΕ, διάμετρος δέ ἐστιν αὐτοῦ ἡ ΓΕ, ἴσον ἐστὶ τὸ ΓΕΖ τρίγωνον τῷ ΓΒΕ τριγώνῳ. καὶ πυραμὶς ἄρα, ἧς βάσις μέν ἐστι τὸ ΒΓΕ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, ἴση ἐστὶ πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΕΓΖ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον.",
+        "en": "Again, since FCBE is a parallelogram, and CE is its diameter, the triangle CEF is equal to the triangle CBE. [I. 34] Therefore also the pyramid of which the triangle BCE is the base and the point D the vertex is equal to the pyramid of which the triangle ECF is the base and the point D the vertex. [XII. 5]",
+        "cs": "Dále, ježto FCBE jest rovnoběžník a úhlopříčkou jeho CE, trojúhelník CEF = CBE. Proto též jehlan, jehož základnou trojúhelník BCE a temenem D, rovná se jehlanu, jehož základnou trojúhelník ECF a temenem D.",
+        "cs_mod": "Dále, protože FCBE je rovnoběžník a CE je jeho úhlopříčka, rovná se trojúhelník CEF trojúhelníku CBE [I.34]. Proto se také jehlan, jehož základnou je trojúhelník BCE a vrcholem bod D, rovná jehlanu, jehož základnou je trojúhelník ECF a vrcholem bod D [XII.5].",
+        "tools": [
+          "parallelAngles",
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 7,
+        "op_label": "Důkaz (c · 3/7)",
+        "grc_lat": "palin, epei parallēlogrammon esti to ZGBE, diametros de estin autou hē GE, ison esti to GEZ trigōnon tōi GBE trigōnōi. kai pyramis ara, hēs basis men esti to BGE trigōnon, koryphē de to D sēmeion, isē esti pyramidi, hēs basis men esti to EGZ trigōnon, koryphē de to D sēmeion.",
+        "claim": "Dále, protože FCBE je rovnoběžník a CE je jeho úhlopříčka, rovná se trojúhelník CEF trojúhelníku CBE…",
+        "focus": [
+          "seg:D",
+          "seg:EC"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "ἡ δὲ πυραμίς, ἧς βάσις μέν ἐστι τὸ ΒΓΕ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, ἴση ἐδείχθη πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΑΒΔ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον· καὶ πυραμὶς ἄρα, ἧς βάσις μέν ἐστι τὸ ΓΕΖ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, ἴση ἐστὶ πυραμίδι, ἧς βάσις μὲν ἐστι τὸ ΑΒΔ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον·",
+        "en": "But the pyramid of which the triangle BCE is the base and the point D the vertex was proved equal to the pyramid of which the triangle ABD is the base and the point C the vertex; therefore also the pyramid of which the triangle CEF is the base and the point D the vertex is equal to the pyramid of which the triangle ABD is the base and the point C the vertex;",
+        "cs": "Jehlan pak, jehož základnou trojúhelník BCE a temenem D, rovná se, jak dokázáno, jehlanu, jehož základnou trojúhelník ABD a temenem C; tedy též jehlan, jehož základnou trojúhelník CEF a temenem D, roven jehlanu, jehož základnou trojúhelník ABD a temenem C;",
+        "cs_mod": "Bylo však dokázáno, že jehlan se základnou BCE a vrcholem D se rovná jehlanu se základnou ABD a vrcholem C; proto se také jehlan, jehož základnou je trojúhelník CEF a vrcholem bod D, rovná jehlanu, jehož základnou je trojúhelník ABD a vrcholem bod C;",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 7,
+        "op_label": "Důkaz (d · 4/7)",
+        "grc_lat": "hē de pyramis, hēs basis men esti to BGE trigōnon, koryphē de to D sēmeion, isē edeichthē pyramidi, hēs basis men esti to ABD trigōnon, koryphē de to G sēmeion; kai pyramis ara, hēs basis men esti to GEZ trigōnon, koryphē de to D sēmeion, isē esti pyramidi, hēs basis men esti to ABD trigōnon, koryphē de to G sēmeion;",
+        "claim": "Bylo však dokázáno, že jehlan se základnou BCE a vrcholem D se rovná jehlanu se základnou ABD a…",
+        "focus": [
+          "tri:ABD",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "διῄρηται ἄρα τὸ ΑΒΓΔΕΖ πρίσμα εἰς τρεῖς πυραμίδας ἴσας ἀλλήλαις τριγώνους ἐχούσας βάσεις.",
+        "en": "therefore the prism ABCDEF has been divided into three pyramids equal to one another which have triangular bases.",
+        "cs": "dělí se tedy hranol ABCDEF ve tři stejné jehlany, jež mají za základny trojúhelníky.",
+        "cs_mod": "hranol ABCDEF je tedy rozdělen na tři navzájem rovné jehlany s trojúhelníkovými základnami.",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 7,
+        "op_label": "Důkaz (e · 5/7)",
+        "grc_lat": "diēirētai ara to ABGDEZ prisma eis treis pyramidas isas allēlais trigōnous echousas baseis.",
+        "claim": "hranol ABCDEF je tedy rozdělen na tři navzájem rovné jehlany s trojúhelníkovými základnami.",
+        "focus": [
+          "seg:BD",
+          "seg:C",
+          "seg:CD"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ πυραμίς, ἧς βάσις μέν ἐστι τὸ ΑΒΔ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον, ἡ αὐτή ἐστι πυραμίδι, ἧς βάσις τὸ ΓΑΒ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον· ὑπὸ γὰρ τῶν αὐτῶν ἐπιπέδων περιέχονται·",
+        "en": "And, since the pyramid of which the triangle ABD is the base and the point C the vertex is the same with the pyramid of which the triangle CAB is the base and the point D the vertex, for they are contained by the same planes,",
+        "cs": "A ježto jehlan, jehož základnou trojúhelník ABD a temenem bod C, je týž jako jehlan, jehož základnou trojúhelník CAB a temenem D, neboť je omezují tytéž roviny,",
+        "cs_mod": "A protože jehlan, jehož základnou je trojúhelník ABD a vrcholem bod C, je totožný s jehlanem, jehož základnou je trojúhelník CAB a vrcholem bod D, neboť jsou vymezeny týmiž rovinami,",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 7,
+        "op_label": "Důkaz (f · 6/7)",
+        "grc_lat": "kai epei pyramis, hēs basis men esti to ABD trigōnon, koryphē de to G sēmeion, hē autē esti pyramidi, hēs basis to GAB trigōnon, koryphē de to D sēmeion; hypo gar tōn autōn epipedōn periechontai;",
+        "claim": "A protože jehlan, jehož základnou je trojúhelník ABD a vrcholem bod C, je totožný s jehlanem, jehož…",
+        "focus": [
+          "tri:ABD",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "ἡ δὲ πυραμίς, ἧς βάσις τὸ ΑΒΔ τρίγωνον, κορυφὴ δὲ τὸ Γ σημεῖον, τρίτον ἐδείχθη τοῦ πρίσματος, οὗ βάσις τὸ ΑΒΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΔΕΖ, καὶ ἡ πυραμὶς ἄρα, ἧς βάσις τὸ ΑΒΓ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, τρίτον ἐστὶ τοῦ πρίσματος τοῦ ἔχοντος βάσιν τὴν αὐτὴν τὸ ΑΒΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΔΕΖ.",
+        "en": "while the pyramid of which the triangle ABD is the base and the point C the vertex was proved to be a third of the prism in which the triangle ABC is the base and DEF its opposite, therefore also the pyramid of which the triangle ABC is the base and the point D the vertex is a third of the prism which has the same base, the triangle ABC, and DEF as its opposite.",
+        "cs": "a jehlan, jehož základnou trojúhelník ABD a temenem bod C, jest, jak dokázáno, třetinou hranolu, jehož základnou trojúhelník ABC a protilehlým DEF; tedy jehlan, jehož základnou trojúhelník ABC a temenem bod D, je třetina hranolu, jenž má touž základnu, totiž ABC, a protilehlý trojúhelník DEF.",
+        "cs_mod": "přičemž o jehlanu se základnou ABD a vrcholem C bylo dokázáno, že je třetinou hranolu se základnou ABC a protější podstavou DEF, je tedy i jehlan, jehož základnou je trojúhelník ABC a vrcholem bod D, třetinou hranolu, který má tutéž základnu ABC a protější podstavu DEF.",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "geom_step": 2,
+        "orig_group": "XII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 7,
+        "op_label": "Důkaz (g · 7/7)",
+        "grc_lat": "hē de pyramis, hēs basis to ABD trigōnon, koryphē de to G sēmeion, triton edeichthē tou prismatos, hou basis to ABG trigōnon, apenantion de to DEZ, kai hē pyramis ara, hēs basis to ABG trigōnon, koryphē de to D sēmeion, triton esti tou prismatos tou echontos basin tēn autēn to ABG trigōnon, apenantion de to DEZ.",
+        "claim": "přičemž o jehlanu se základnou ABD a vrcholem C bylo dokázáno, že je třetinou hranolu se základnou…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABD",
+          "tri:DEF",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "conclusion",
+        "grc": "Πόρισμα ἐκ δὴ τούτου φανερόν, ὅτι πᾶσα πυραμὶς τρίτον μέρος ἐστὶ τοῦ πρίσματος τοῦ τὴν αὐτὴν βάσιν ἔχοντος αὐτῇ καὶ ὕψος ἴσον ἐπειδήπερ κἂν ἕτερόν τι σχῆμα εὐθύγραμμον ἔχῃ ἡ βάσις τοῦ πρίσματος, τοιοῦτο καὶ τὸ ἀπεναντίον, καὶ διαιρεῖται εἰς πρίσματα τρίγωνα ἔχοντα τὰς βάσεις καὶ τὰ ἀπεναντίον, καὶ ὡς ἡ ὅλη βάσις πρὸς ἕκαστον· ὅπερ ἔδει δεῖξαι.",
+        "en": "Porism. From this it is manifest that any pyramid is a third part of the prism which has the same base with it and equal height. Q. E. D.",
+        "cs": "Důsledek. Z toho zajisté patrno, že každý jehlan je třetina hranolu o téže základně a téže výšce; což právě bylo dokázati.",
+        "cs_mod": "Důsledek. Z toho je zřejmé, že každý jehlan je třetinou hranolu, který má s ním tutéž základnu a stejnou výšku (neboť i když má základna hranolu jiný přímočarý tvar, má týž tvar i protější podstava, takže se hranol rozkládá na trojboké hranoly a celá základna se má ke každé dílčí základně stejně jako celek k příslušné části); což bylo dokázat.",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "geom_step": 2,
+        "op_label": "Závěr (XII.7)",
+        "grc_lat": "Porisma ek dē toutou phaneron, hoti pasa pyramis triton meros esti tou prismatos tou tēn autēn basin echontos autēi kai hypsos ison epeidēper kan heteron ti schēma euthygrammon echēi hē basis tou prismatos, toiouto kai to apenantion, kai diaireitai eis prismata trigōna echonta tas baseis kai ta apenantion, kai hōs hē holē basis pros hekaston; hoper edei deixai.",
+        "claim": "Důsledek. Z toho je zřejmé, že každý jehlan je třetinou hranolu, který má s ním tutéž základnu a…",
+        "focus": [
+          "seg:D"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 3,
+        "source": "Netriviálnost rozkladu trojbokého hranolu na tři čtyřstěny",
+        "text": "Na rozdíl od rovinného rovnoběžníku, který úhlopříčka dělí na dva shodné trojúhelníky, nelze obecný trojboký hranol rozložit na tři shodné čtyřstěny — v obecném případě nejsou žádné dva ze tří čtyřstěnů ABDC, EBCD, ECFD shodné (a některé mohou být navzájem zrcadlově orientované). Proto nelze rovnost jejich objemů dokázat prostým přiložením a Eukleidés k ní nezbytně potřeboval větu XII.5 založenou na metodě vyčerpání (v moderní matematice jde o důsledek Dehnova invariantu, podle něhož čtyřstěn nelze obecně rozřezat na konečně mnoho částí a složit v hranol)."
+      },
+      {
+        "step": 5,
+        "source": "Přeznačení základny a vrcholu téhož čtyřstěnu",
+        "text": "Klíčovým obratem důkazu je střídání rolí základny a vrcholu téhož čtyřstěnu (tzv. dvojí pohled na čtyřstěn): čtyřstěn DEBC lze nejprve chápat jako jehlan se základnou DEB v boční stěně ABED a vrcholem C (stejná výška jako ABDC), a vzápětí jako týž čtyřstěn se základnou EBC v druhé boční stěně FCBE a vrcholem D (stejná výška jako ECFD). V Servítově tisku z roku 1907 se v druhé větě kroku 5 vloudila sazební chyba „základnou ABD a temenem bod D“ namísto „bod C“, kterou zde opravujeme podle řeckého originálu."
+      },
+      {
+        "step": 11,
+        "source": "Rukopisná glosa v Důsledku (Πόρισμα)",
+        "text": "Závěrečné zdůvodnění v řeckém textu Důsledku (ἐπειδήπερ κἂν ἕτερόν τι σχῆμα εὐθύγραμμον… — „neboť i když má základna hranolu jiný přímočarý tvar…“) uzavřel J. L. Heiberg do hranatých závorek jako pozdně antickou vysvětlující interpolaci, protože věta je eliptická. T. L. Heath tuto interpolaci z anglického textu vynechal a František Servít ji přesunul do poznámky pod čarou; v naší modernizované české vrstvě ji uvádíme v závorce, aby korespondovala s plným řeckým zněním."
+      }
+    ],
+    "title_en": "Any prism which has a triangular base is divided into three pyramids equal to one another which have triangular bases.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F"
+      ],
+      "segments": [
+        "seg:BD",
+        "seg:C",
+        "seg:CD",
+        "seg:D",
+        "seg:EC"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABD",
+        "tri:ABED",
+        "tri:DEF",
+        "tri:EBD"
+      ]
+    }
+  }
+]

@@ -1,0 +1,325 @@
+{
+  "file": "data/book3_aligned.json",
+  "propositions_checked": 37,
+  "errors": [],
+  "warnings": [
+    "[III.1#step2(construction)] cs_mod je podezřele krátké oproti cs (153/476 znaků, poměr 0.32).",
+    "[III.1#step2(construction)] (cs) Neznámé geometrické označení 'GBP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.1#step3(proof)] (cs) Neznámé geometrické označení 'PF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.4] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.4#step1(setting_out)] cs_mod je podezřele krátké oproti cs (84/259 znaků, poměr 0.32).",
+    "[III.7] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.8] 4písmenný útvar 'AEFC' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.8] 4písmenný útvar 'HLKG' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.8#step2(proof)] cs_mod je podezřele krátké oproti cs (201/571 znaků, poměr 0.35).",
+    "[III.8#step3(proof)] cs_mod je podezřele krátké oproti cs (260/604 znaků, poměr 0.43).",
+    "[III.8#step3(proof)] (cs) Neznámé geometrické označení 'PMD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'N']).",
+    "[III.8#step3(proof)] (cs) Neznámé geometrické označení 'UK' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'N']).",
+    "[III.8#step3(proof)] (cs) Neznámé geometrické označení 'MP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'N']).",
+    "[III.8#step4(proof)] cs_mod je podezřele krátké oproti cs (210/497 znaků, poměr 0.42).",
+    "[III.8#step5(conclusion)] cs_mod je podezřele dlouhé oproti cs (152/44 znaků, poměr 3.45).",
+    "[III.9#step2(construction)] cs_mod je podezřele krátké oproti cs (107/270 znaků, poměr 0.40).",
+    "[III.10] GRC↔CS_MOD nesoulad písmen: řečtina+EN používají body ['K', 'L', 'M'], které chybí v cs_mod.",
+    "[III.10#step2(construction)] (cs) Neznámé geometrické označení 'NP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'P', 'Q']).",
+    "[III.10#step3(proof)] (cs) Neznámé geometrické označení 'NP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'P', 'Q']).",
+    "[III.12] 4písmenný útvar 'FCDG' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.13] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.13] 4písmenný útvar 'ABDC' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.13] 4písmenný útvar 'BGHD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.13] 4písmenný útvar 'EBFD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.14] 4písmenný útvar 'ABDC' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.14#step4(proof)] (cs) Neznámé geometrické označení 'ABR' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.14#step5(conclusion)] (cs) Neznámé geometrické označení 'AP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.14#step5(conclusion)] (cs) Neznámé geometrické označení 'RG' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.15] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.15#step2(construction)] (cs) Neznámé geometrické označení 'BO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'N', 'Q']).",
+    "[III.17#step3(proof)] (cs) Neznámé geometrické označení 'AH' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G']).",
+    "[III.18#step1(setting_out)] (cs) Neznámé geometrické označení 'JF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.19#step0(enunciation)] cs_mod je podezřele krátké oproti cs (108/658 znaků, poměr 0.16).",
+    "[III.19#step2(proof)] cs_mod je podezřele krátké oproti cs (240/658 znaků, poměr 0.36).",
+    "[III.20#step2(construction)] (cs) Neznámé geometrické označení 'IA' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.21] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.21] 4písmenný útvar 'BAED' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.21#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.21#step2(proof)] (cs) Neznámé geometrické označení 'MI' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.22#step3(proof)] (cs) Neznámé geometrické označení 'ADP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'Q']).",
+    "[III.22#step3(proof)] (cs) Neznámé geometrické označení 'JA' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'Q']).",
+    "[III.23#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.24#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.24#step1(setting_out)] (cs) Neznámé geometrické označení 'CHD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.24#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.24#step2(proof)] (cs) Neznámé geometrické označení 'AHEB' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[III.25#step2(construction)] cs_mod je podezřele krátké oproti cs (140/405 znaků, poměr 0.35).",
+    "[III.25#step2(construction)] (cs) Neznámé geometrické označení 'PJ' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.26#step1(setting_out)] cs_mod je podezřele dlouhé oproti cs (129/55 znaků, poměr 2.35).",
+    "[III.26#step3(proof)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.27#step1(setting_out)] cs_mod je podezřele krátké oproti cs (122/424 znaků, poměr 0.29).",
+    "[III.27#step1(setting_out)] (cs) Neznámé geometrické označení 'BSK' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[III.27#step1(setting_out)] (cs) Neznámé geometrické označení 'BGO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[III.27#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (32/378 znaků, poměr 0.08) — zkontrolujte uříznutí OCR/Gemma!",
+    "[III.27#step3(proof)] Servítův cs důkaz je podezřele krátký oproti EN (14/344 znaků, poměr 0.04) — zkontrolujte uříznutí OCR/Gemma!",
+    "[III.28#step2(proof)] (cs) Neznámé geometrické označení 'IE' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'Q']).",
+    "[III.29#step3(conclusion)] cs_mod je podezřele krátké oproti cs (63/177 znaků, poměr 0.36).",
+    "[III.29#step3(conclusion)] (cs) Neznámé geometrické označení 'KCO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L']).",
+    "[III.30#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.30#step1(setting_out)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.31] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.31#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.31#step1(setting_out)] cs_mod je podezřele krátké oproti cs (84/219 znaků, poměr 0.38).",
+    "[III.31#step2(proof)] (cs) Neznámé geometrické označení 'DN' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.32#step1(setting_out)] cs_mod je podezřele krátké oproti cs (81/307 znaků, poměr 0.26).",
+    "[III.32#step2(construction)] (cs) Neznámé geometrické označení 'HF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.32#step4(proof)] (cs) Neznámé geometrické označení 'DBRF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.33#step0(enunciation)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.33#step2(construction)] cs_mod je podezřele krátké oproti cs (212/737 znaků, poměr 0.29).",
+    "[III.33#step2(construction)] (cs) Neznámé geometrické označení 'AEP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[III.33#step2(construction)] (cs) Neznámé geometrické označení 'APE' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[III.33#step2(construction)] (cs) Neznámé geometrické označení 'PF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[III.33#step5(conclusion)] V cs_mod použito 'kruh' místo 'kružnice'.",
+    "[III.35] 4písmenný útvar 'ABCD' v EN chybí v entities.polygons (může zhoršit zvýraznění čtverců/rovnoběžníků).",
+    "[III.35#step1(setting_out)] cs_mod je podezřele krátké oproti cs (59/166 znaků, poměr 0.36).",
+    "[III.35#step2(construction)] (cs) Neznámé geometrické označení 'FO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']).",
+    "[III.35#step3(proof)] Servítův cs důkaz je podezřele krátký oproti EN (258/583 znaků, poměr 0.44) — zkontrolujte uříznutí OCR/Gemma!",
+    "[III.35#step3(proof)] (cs) Neznámé geometrické označení 'ECO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']).",
+    "[III.35#step4(proof)] (cs) Neznámé geometrické označení 'GFP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']).",
+    "[III.35#step4(proof)] (cs) Neznámé geometrické označení 'CO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']).",
+    "[III.35#step4(proof)] (cs) Neznámé geometrické označení 'FPGO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']).",
+    "[III.35#step4(proof)] (cs) Neznámé geometrické označení 'GP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']).",
+    "[III.36#step1(setting_out)] cs_mod je podezřele krátké oproti cs (65/160 znaků, poměr 0.41).",
+    "[III.36#step1(setting_out)] (cs) Neznámé geometrické označení 'DP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.36#step2(construction)] (cs) Neznámé geometrické označení 'FO' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.36#step3(proof)] (cs) Neznámé geometrické označení 'EP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.36#step4(proof)] Servítův cs důkaz je podezřele krátký oproti EN (350/814 znaků, poměr 0.43) — zkontrolujte uříznutí OCR/Gemma!",
+    "[III.36#step4(proof)] (cs) Neznámé geometrické označení 'DP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.37#step1(setting_out)] (cs) Neznámé geometrické označení 'DP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.37#step2(construction)] (cs) Neznámé geometrické označení 'FP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[III.37#step3(proof)] (cs) Neznámé geometrické označení 'DP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q'])."
+  ],
+  "stats": {
+    "III.1": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "III.2": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "III.3": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "III.4": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.5": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "III.6": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "III.7": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.8": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 9
+    },
+    "III.9": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.10": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "III.11": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "III.12": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.13": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 4
+    },
+    "III.14": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 4
+    },
+    "III.15": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.16": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "III.17": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.18": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.19": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.20": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.21": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 4
+    },
+    "III.22": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.23": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.24": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 4
+    },
+    "III.25": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.26": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.27": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 5
+    },
+    "III.28": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "III.29": {
+      "segments": 4,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.30": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "III.31": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 4
+    },
+    "III.32": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "III.33": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 6
+    },
+    "III.34": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "III.35": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 9
+    },
+    "III.36": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 6
+    },
+    "III.37": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    }
+  },
+  "total_segments": 184,
+  "total_footnotes": 74,
+  "total_foundations": 11
+}

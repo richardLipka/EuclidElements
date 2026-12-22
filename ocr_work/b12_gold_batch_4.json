@@ -1,0 +1,936 @@
+[
+  {
+    "number": 8,
+    "id": "XII.8",
+    "book": 12,
+    "roman": "VIII",
+    "kind": "theorem",
+    "title_cs": "Podobné jehlany s trojúhelníkovými základnami jsou v trojnásobném (krychlovém) poměru svých odpovídajících si hran.",
+    "dependencies": {
+      "explicit": [
+        "Def.XI.9",
+        "Def.VI.1",
+        "I.34",
+        "XI.24",
+        "XI.33",
+        "XI.28",
+        "XII.7",
+        "V.15",
+        "VI.20",
+        "V.12"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.V.10 (trojnásobný poměr veličin)",
+        "Def.XI.9 (podobná mnohostěnná tělesa)",
+        "XII.5 → XII.7 (poměr objemu jehlanu a hranolu, opřený o Eudoxovu metodu vyčerpání)"
+      ]
+    },
+    "negative_conditions": [
+      "Podle Def.XI.9 vyžaduje podobnost jehlanů po řadě podobnost všech odpovídajících si stěn (tedy jak rovnost stěnových úhlů, tak úměrnost hran kolem nich).",
+      "V důsledku pro mnohoúhelníkové základny musí být základny rozloženy z odpovídajících si vrcholů na stejný počet po řadě podobných trojúhelníků podle VI.20."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "αἱ ὅμοιαι πυραμίδες καὶ τριγώνους ἔχουσαι βάσεις ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ὁμολόγων πλευρῶν.",
+        "en": "Similar pyramids which have triangular bases are in the triplicate ratio of their corresponding sides.",
+        "cs": "Jehlany podobné, mající za základny trojúhelníky, mají se k sobě jako krychle stejnolehlých hran.",
+        "cs_mod": "Podobné jehlany s trojúhelníkovými základnami jsou v trojnásobném (krychlovém) poměru svých odpovídajících si hran.",
+        "tools": [
+          "pyramidVol",
+          "parallelepiped"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.8)",
+        "grc_lat": "hai homoiai pyramides kai trigōnous echousai baseis en triplasioni logōi eisi tōn homologōn pleurōn.",
+        "claim": "Podobné jehlany s trojúhelníkovými základnami jsou v trojnásobném (krychlovém) poměru svých…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BG"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "ἔστωσαν ὅμοιαι καὶ ὁμοίως κείμεναι πυραμίδες, ὧν βάσεις μέν εἰσι τὰ ΑΒΓ, ΔΕΖ τρίγωνα, κορυφαὶ δὲ τὰ Η, θ σημεῖα·",
+        "en": "Let there be similar and similarly situated pyramids of which the triangles ABC, DEF, are the bases and the points G, H the vertices;",
+        "cs": "Mějme podobné a podobně položené jehlany, jejichž základnami jsou △ABC, DEF a temeny body G, H;",
+        "cs_mod": "Nechť jsou dány podobné a podobně umístěné jehlany, jejichž základnami jsou trojúhelníky ABC a DEF a vrcholy body G a H;",
+        "tools": [
+          "simPoly",
+          "pyramidVol"
+        ],
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan homoiai kai homoiōs keimenai pyramides, hōn baseis men eisi ta ABG, DEZ trigōna, koryphai de ta Ē, th sēmeia;",
+        "claim": "Nechť jsou dány podobné a podobně umístěné jehlany, jejichž základnami jsou trojúhelníky ABC a DEF a…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:G",
+          "seg:H"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "specification",
+        "grc": "λέγω, ὅτι ἡ ΑΒΓΗ πυραμὶς πρὸς τὴν ΔΕΖΘ πυραμίδα τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ.",
+        "en": "I say that the pyramid ABCG has to the pyramid DEFH the ratio triplicate of that which BC has to EF.",
+        "cs": "pravím, že ABCG : DEFH = BC³ : EF³.",
+        "cs_mod": "tvrdím, že jehlan ABCG má k jehlanu DEFH trojnásobný (krychlový) poměr toho poměru, který má hrana BC k hraně EF.",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti hē ABGĒ pyramis pros tēn DEZTh pyramida triplasiona logon echei ēper hē BG pros tēn EZ.",
+        "claim": "tvrdím, že jehlan ABCG má k jehlanu DEFH trojnásobný (krychlový) poměr toho poměru, který má hrana BC…",
+        "focus": [
+          "tri:ABCG",
+          "tri:DEFH",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "construction",
+        "grc": "συμπεπληρώσθω γὰρ τὰ ΒΗΜΛ, ΕΘΠΟ στερεὰ παραλληλεπίπεδα.",
+        "en": "For let the parallelepipedal solids BGML, EHQP be completed.",
+        "cs": "Nuže doplňme rovnoběžnostěny BGML, EHQP.",
+        "cs_mod": "Doplňme totiž oba jehlany na rovnoběžnostěny BGML a EHQP.",
+        "tools": [
+          "parallelepiped",
+          "planeParallel"
+        ],
+        "op_label": "Konstrukce: 3D doplnění jehlanů na rovnoběžnostěny BGML a EHQP",
+        "geom_step": 2,
+        "grc_lat": "sympeplērōsthō gar ta BĒML, EThPO sterea parallēlepipeda.",
+        "claim": "Doplňme totiž oba jehlany na rovnoběžnostěny BGML a EHQP.",
+        "focus": [
+          "tri:BGML"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ ὁμοία ἐστὶν ἡ ΑΒΓΗ πυραμὶς τῇ ΔΕΖΘ πυραμίδι, ἴση ἄρα ἐστὶν ἡ μὲν ὑπὸ ΑΒΓ γωνία τῇ ὑπὸ ΔΕΖ γωνίᾳ, ἡ δὲ ὑπὸ ΗΒΓ τῇ ὑπὸ ΘΕΖ, ἡ δὲ ὑπὸ ΑΒΗ τῇ ὑπὸ ΔΕΘ, καί ἐστιν ὡς ἡ ΑΒ πρὸς τὴν ΔΕ, οὕτως ἡ ΒΓ πρὸς τὴν ΕΖ, καὶ ἡ ΒΗ πρὸς τὴν ΕΘ.",
+        "en": "Now, since the pyramid ABCG is similar to the pyramid DEFH, therefore the angle ABC is equal to the angle DEF, the angle GBC to the angle HEF, and the angle ABG to the angle DEH; and, as AB is to DE, so is BC to EF, and BG to EH.",
+        "cs": "A ježto jehlan ABCG ~ DEFH, tedy ∠ABC = ∠DEF, ∠GBC = ∠HEF a ∠ABG = ∠DEH a AB : DE = BC : EF = BG : EH.",
+        "cs_mod": "A protože je jehlan ABCG podobný jehlanu DEFH (Def.XI.9), rovná se úhel ABC úhlu DEF, úhel GBC úhlu HEF a úhel ABG úhlu DEH; a jak se má hrana AB k DE, tak se má BC k EF a BG k EH.",
+        "tools": [
+          "simPoly",
+          "solidAngle"
+        ],
+        "op_label": "Důkaz (1/7): Rovnost stěnových úhlů a úměrnost hran u vrcholů B a E",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 7,
+        "grc_lat": "kai epei homoia estin hē ABGĒ pyramis tēi DEZTh pyramidi, isē ara estin hē men hypo ABG gōnia tēi hypo DEZ gōniai, hē de hypo ĒBG tēi hypo THEZ, hē de hypo ABĒ tēi hypo DETH, kai estin hōs hē AB pros tēn DE, houtōs hē BG pros tēn EZ, kai hē BĒ pros tēn ETH.",
+        "claim": "A protože je jehlan ABCG podobný jehlanu DEFH (Def.XI.9), rovná se úhel ABC úhlu DEF, úhel GBC úhlu…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH",
+          "seg:AB",
+          "seg:BC"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "καὶ ἐπεί ἐστιν ὡς ἡ ΑΒ πρὸς τὴν ΔΕ, οὕτως ἡ ΒΓ πρὸς τὴν ΕΖ, καὶ περὶ ἴσας γωνίας αἱ πλευραὶ ἀνάλογόν εἰσιν, ὅμοιον ἄρα ἐστὶ τὸ ΒΜ παραλληλόγραμμον τῷ ΕΠ παραλληλογράμμῳ.",
+        "en": "And since, as AB is to DE, so is BC to EF, and the sides are proportional about equal angles, therefore the parallelogram BM is similar to the parallelogram EQ.",
+        "cs": "A ježto AB : DE = BC : EF a strany při stejných úhlech jsou úměrné, tedy rovnoběžník BM ~ EQ.",
+        "cs_mod": "A jelikož platí AB : DE = BC : EF a strany svírající rovné úhly jsou úměrné, je i doplněný rovnoběžník BM podobný rovnoběžníku EQ (Def.VI.1, I.34).",
+        "tools": [
+          "parallelAngles",
+          "simPoly"
+        ],
+        "op_label": "Důkaz (2/7): Podobnost základních rovnoběžníků BM a EQ",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 7,
+        "grc_lat": "kai epei estin hōs hē AB pros tēn DE, houtōs hē BG pros tēn EZ, kai peri isas gōnias hai pleurai analogon eisin, homoion ara esti to BM parallēlogrammon tōi EP parallēlogrammōi.",
+        "claim": "A jelikož platí AB : DE = BC : EF a strany svírající rovné úhly jsou úměrné, je i doplněný…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BM",
+          "seg:DE",
+          "seg:EF",
+          "seg:EQ"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ τὸ μὲν ΒΝ τῷ ΕΡ ὅμοιόν ἐστι, τὸ δὲ ΒΚ τῷ ΕΞ· τὰ τρία ἄρα τὰ ΜΒ, ΒΚ, ΒΝ τρισὶ τοῖς ΕΠ, ΕΞ, ΕΡ ὅμοιά ἐστιν.",
+        "en": "For the same reason BN is also similar to ER, and BK to EO; therefore the three parallelograms MB, BK, BN are similar to the three EQ, EO, ER.",
+        "cs": "Z téže příčiny ovšem i BN ~ ER a BK ~ EO. A tak tři MB, BK, BN jsou střídavě podobny třem EQ, EO, ER.",
+        "cs_mod": "Ze stejného důvodu je také boční rovnoběžník BN podobný rovnoběžníku ER a rovnoběžník BK podobný rovnoběžníku EO; tři rovnoběžníky MB, BK, BN jsou tedy po řadě podobné třem rovnoběžníkům EQ, EO, ER.",
+        "tools": [
+          "simPoly"
+        ],
+        "op_label": "Důkaz (3/7): Podobnost zbylých dvou dvojic stěnových rovnoběžníků",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 7,
+        "grc_lat": "dia ta auta dē kai to men BN tōi ER homoion esti, to de BK tōi EX; ta tria ara ta MB, BK, BN trisi tois EP, EX, ER homoia estin.",
+        "claim": "Ze stejného důvodu je také boční rovnoběžník BN podobný rovnoběžníku ER a rovnoběžník BK podobný…",
+        "focus": [
+          "seg:BK",
+          "seg:BM",
+          "seg:BN",
+          "seg:EO",
+          "seg:EQ",
+          "seg:ER"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "ἀλλὰ τὰ μὲν τρία τὰ ΜΒ, ΒΚ, ΒΝ τρισὶ τοῖς ἀπεναντίον ἴσα τε καὶ ὅμοιά ἐστιν, τὰ δὲ τρία τὰ ΕΠ, ΕΞ, ΕΡ τρισὶ τοῖς ἀπεναντίον ἴσα τε καὶ ὅμοιά ἐστιν.",
+        "en": "But the three parallelograms MB, BK, BN are equal and similar to their three opposites, and the three EQ, EO, ER are equal and similar to their three opposites. [XI. 24]",
+        "cs": "Avšak tři MB, BK, BN shodují se s protějšími a také tři EQ, EO, ER jsou s protějšími shodné.",
+        "cs_mod": "Avšak tři rovnoběžníky MB, BK, BN jsou rovné i podobné (tedy shodné) třem protějším stěnám a rovněž tři rovnoběžníky EQ, EO, ER jsou rovné i podobné třem svým protějším stěnám (XI.24).",
+        "tools": [
+          "parallelepiped",
+          "planeParallel"
+        ],
+        "op_label": "Důkaz (4/7): Shodnost s protilehlými stěnami rovnoběžnostěnů (XI.24)",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 7,
+        "grc_lat": "alla ta men tria ta MB, BK, BN trisi tois apenantion isa te kai homoia estin, ta de tria ta EP, EX, ER trisi tois apenantion isa te kai homoia estin.",
+        "claim": "Avšak tři rovnoběžníky MB, BK, BN jsou rovné i podobné (tedy shodné) třem protějším stěnám a rovněž…",
+        "focus": [
+          "seg:BK",
+          "seg:BM",
+          "seg:BN",
+          "seg:EO",
+          "seg:EQ",
+          "seg:ER"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "τὰ ΒΗΜΛ, ΕΘΠΟ ἄρα στερεὰ ὑπὸ ὁμοίων ἐπιπέδων ἴσων τὸ πλῆθος περιέχεται. ὅμοιον ἄρα ἐστὶ τὸ ΒΗΜΛ στερεὸν τῷ ΕΘΠΟ στερεῷ.",
+        "en": "Therefore the solids BGML, EHQP are contained by similar planes equal in multitude. Therefore the solid BGML is similar to the solid EHQP.",
+        "cs": "Pročež tělesa BGML, EHQP jsou omezena podobnými rovinami stejného počtu. Tedy těleso BGML ~ EHQP.",
+        "cs_mod": "Tělesa BGML a EHQP jsou tedy ohraničena podobnými rovinnými stěnami stejného počtu; proto je rovnoběžnostěn BGML podobný rovnoběžnostěnu EHQP (Def.XI.9).",
+        "tools": [
+          "parallelepiped",
+          "simPoly"
+        ],
+        "op_label": "Důkaz (5/7): Podobnost celých rovnoběžnostěnů BGML a EHQP (Def.XI.9)",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 7,
+        "grc_lat": "ta BĒML, EThPO ara sterea hypo homoiōn epipedōn isōn to plēthos periechetai. homoion ara esti to BĒML stereon tōi EThPO stereōi.",
+        "claim": "Tělesa BGML a EHQP jsou tedy ohraničena podobnými rovinnými stěnami stejného počtu; proto je…",
+        "focus": [
+          "tri:BGML"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "τὰ δὲ ὅμοια στερεὰ παραλληλεπίπεδα ἐν τριπλασίονι λόγῳ ἐστὶ τῶν ὁμολόγων πλευρῶν. τὸ ΒΗΜΛ ἄρα στερεὸν πρὸς τὸ ΕΘΠΟ στερεὸν τριπλασίονα λόγον ἔχει ἤπερ ἡ ὁμόλογος πλευρὰ ἡ ΒΓ πρὸς τὴν ὁμόλογον πλευρὰν τὴν ΕΖ.",
+        "en": "But similar parallelepipedal solids are in the triplicate ratio of their corresponding sides. [XI. 33] Therefore the solid BGML has to the solid EHQP the ratio triplicate of that which the corresponding side BC has to the corresponding side EF.",
+        "cs": "Podobné pak rovnoběžnostěny mají se k sobě jako krychle stejnolehlých hran (XI. XXXIII.). Pročež BGML : EHQP = BC³ : EF³.",
+        "cs_mod": "Podobné rovnoběžnostěny jsou však v trojnásobném (krychlovém) poměru svých odpovídajících si hran (XI.33); těleso BGML má tedy k tělesu EHQP trojnásobný poměr toho poměru, který má odpovídající hrana BC k odpovídající hraně EF.",
+        "tools": [
+          "parallelepiped"
+        ],
+        "op_label": "Důkaz (6/7): Trojnásobný poměr podobných rovnoběžnostěnů (XI.33)",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 7,
+        "grc_lat": "ta de homoia sterea parallēlepipeda en triplasioni logōi esti tōn homologōn pleurōn. to BĒML ara stereon pros to EThPO stereon triplasiona logon echei ēper hē homologos pleura hē BG pros tēn homologon pleuran tēn EZ.",
+        "claim": "Podobné rovnoběžnostěny jsou však v trojnásobném (krychlovém) poměru svých odpovídajících si hran…",
+        "focus": [
+          "tri:BGML",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "ὡς δὲ τὸ ΒΗΜΛ στερεὸν πρὸς τὸ ΕΘΠΟ στερεόν, οὕτως ἡ ΑΒΓΗ πυραμὶς πρὸς τὴν ΔΕΖΘ πυραμίδα, ἐπειδήπερ ἡ πυραμὶς ἕκτον μέρος ἐστὶ τοῦ στερεοῦ διὰ τὸ καὶ τὸ πρίσμα ἥμισυ ὂν τοῦ στερεοῦ παραλληλεπιπέδου τριπλάσιον εἶναι τῆς πυραμίδος.",
+        "en": "But, as the solid BGML is to the solid EHQP, so is the pyramid ABCG to the pyramid DEFH, inasmuch as the pyramid is a sixth part of the solid, because the prism which is half of the parallelepipedal solid [XI. 28] is also triple of the pyramid. [XII. 7]",
+        "cs": "Avšak BGML : EHQP = ABCG : DEFH, ježto jehlan jest šestina tělesa (rovnoběžnostěnu), protože hranol jsa polovinou rovnoběžnostěnu je třikrát větší než jehlan (XII. VII.).",
+        "cs_mod": "Avšak jak se má rovnoběžnostěn BGML k rovnoběžnostěnu EHQP, tak se má jehlan ABCG k jehlanu DEFH (V.15), poněvadž jehlan je šestinou rovnoběžnostěnu — trojboký hranol, jenž je polovinou rovnoběžnostěnu (XI.28), je totiž trojnásobkem jehlanu (XII.7).",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "op_label": "Důkaz (7/7): Jehlan jako šestina rovnoběžnostěnu (XI.28, XII.7)",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 7,
+        "grc_lat": "hōs de to BĒML stereon pros to EThPO stereon, houtōs hē ABGĒ pyramis pros tēn DEZTh pyramida, epeidēper hē pyramis hekton meros esti tou stereou dia to kai to prisma hēmisy on tou stereou parallēlepipedou triplasion einai tēs pyramidos.",
+        "claim": "Avšak jak se má rovnoběžnostěn BGML k rovnoběžnostěnu EHQP, tak se má jehlan ABCG k jehlanu DEFH…",
+        "focus": [
+          "tri:ABCG",
+          "tri:BGML",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "conclusion",
+        "grc": "καὶ ἡ ΑΒΓΗ ἄρα πυραμὶς πρὸς τὴν ΔΕΖΘ πυραμίδα τριπλασίονα λόγον ἔχει ἤπερ ἡ ΒΓ πρὸς τὴν ΕΖ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the pyramid ABCG also has to the pyramid DEFH the ratio triplicate of that which BC has to EF. Q. E. D.",
+        "cs": "Tedy též ABCG : DEFH = BC³ : EF³; což právě bylo dokázati.",
+        "cs_mod": "Také jehlan ABCG má tedy k jehlanu DEFH trojnásobný (krychlový) poměr toho poměru, který má hrana BC k hraně EF; což bylo dokázat.",
+        "tools": [
+          "ratioTrans",
+          "pyramidVol"
+        ],
+        "op_label": "Závěr hlavní věty (XII.8)",
+        "geom_step": 2,
+        "grc_lat": "kai hē ABGĒ ara pyramis pros tēn DEZTh pyramida triplasiona logon echei ēper hē BG pros tēn EZ; hoper edei deixai.",
+        "claim": "Také jehlan ABCG má tedy k jehlanu DEFH trojnásobný (krychlový) poměr toho poměru, který má hrana BC…",
+        "focus": [
+          "tri:ABCG",
+          "tri:DEFH",
+          "seg:BC",
+          "seg:EF"
+        ]
+      },
+      {
+        "step": 12,
+        "part": "proof",
+        "grc": "Πόρισμα ἐκ δὴ τούτου φανερόν, ὅτι καὶ αἱ πολυγώνους ἔχουσαι βάσεις ὅμοιαι πυραμίδες πρὸς ἀλλήλας ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ὁμολόγων πλευρῶν.",
+        "en": "Porism. From this it is manifest that similar pyramids which have polygonal bases are also to one another in the triplicate ratio of their corresponding sides.",
+        "cs": "Důsledek. Z toho zajisté patrno, že podobné jehlany, i když mají za základny mnohoúhelníky, mají se k sobě jako krychle stejnolehlých hran.",
+        "cs_mod": "Důsledek. Z toho je zřejmé, že také podobné jehlany s mnohoúhelníkovými základnami jsou navzájem v trojnásobném (krychlovém) poměru svých odpovídajících si hran.",
+        "tools": [
+          "simPoly",
+          "pyramidVol"
+        ],
+        "op_label": "Důsledek (1/3): Tvrzení pro podobné jehlany s mnohoúhelníkovými základnami",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "grc_lat": "Porisma ek dē toutou phaneron, hoti kai hai polygōnous echousai baseis homoiai pyramides pros allēlas en triplasioni logōi eisi tōn homologōn pleurōn.",
+        "claim": "Důsledek. Z toho je zřejmé, že také podobné jehlany s mnohoúhelníkovými základnami jsou navzájem v…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BG"
+        ]
+      },
+      {
+        "step": 13,
+        "part": "proof",
+        "grc": "διαιρεθεισῶν γὰρ αὐτῶν εἰς τὰς ἐν αὐταῖς πυραμίδας τριγώνους βάσεις ἐχούσας τῷ καὶ τὰ ὅμοια πολύγωνα τῶν βάσεων εἰς ὅμοια τρίγωνα διαιρεῖσθαι καὶ ἴσα τῷ πλήθει καὶ ὁμόλογα τοῖς ὅλοις",
+        "en": "For, if they are divided into the pyramids contained in them which have triangular bases, by virtue of the fact that the similar polygons forming their bases are also divided into similar triangles equal in multitude and corresponding to the wholes [VI. 20],",
+        "cs": "Neboť když se rozdělí v jehlany v nich obsažené, mající za základny trojúhelníky, tím, že se dělí podobné mnohoúhelníky základní v trojúhelníky podobné a počtem stejné i s celky stejnolehlé (VI. XX.),",
+        "cs_mod": "Rozdělíme-li je totiž na dílčí v nich obsažené jehlany s trojúhelníkovými základnami tak, že podobné mnohoúhelníkové základny rozdělíme na podobné trojúhelníky stejného počtu a úměrné celkům (VI.20),",
+        "tools": [
+          "simPoly",
+          "pyramidVol"
+        ],
+        "op_label": "Důsledek (2/3): Rozklad mnohoúhelníkových jehlanů na podobné trojboké jehlany (VI.20)",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "grc_lat": "diairetheisōn gar autōn eis tas en autais pyramidas trigōnous baseis echousas tōi kai ta homoia polygōna tōn baseōn eis homoia trigōna diaireisthai kai isa tōi plēthei kai homologa tois holois",
+        "claim": "Rozdělíme-li je totiž na dílčí v nich obsažené jehlany s trojúhelníkovými základnami tak, že podobné…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BG"
+        ]
+      },
+      {
+        "step": 14,
+        "part": "proof",
+        "grc": "ἔσται ὡς ἡ ἐν τῇ ἑτέρᾳ μία πυραμὶς τρίγωνον ἔχουσα βάσιν πρὸς τὴν ἐν τῇ ἑτέρᾳ μίαν πυραμίδα τρίγωνον ἔχουσαν βάσιν, οὕτως καὶ ἅπασαι αἱ ἐν τῇ ἑτέρᾳ πυραμίδι πυραμίδες τριγώνους ἔχουσαι βάσεις πρὸς τὰς ἐν τῇ ἑτέρᾳ πυραμίδι πυραμίδας τριγώνους βάσεις ἐχούσας, τουτέστιν αὐτὴ ἡ πολύγωνον βάσιν ἔχουσα πυραμὶς πρὸς τὴν πολύγωνον βάσιν ἔχουσαν πυραμίδα.",
+        "en": "then, as the one pyramid which has a triangular base in the one complete pyramid is to the one pyramid which has a triangular base in the other complete pyramid, so also will all the pyramids which have triangular bases contained in the one pyramid be to all the pyramids which have triangular bases contained in the other pyramid [V. 12], that is, the pyramid itself which has a polygonal base to the pyramid which has a polygonal base.",
+        "cs": "jako se má v jednom jeden jehlan, mající za základnu trojúhelník, k jednomu v druhém, majícímu za základnu trojúhelník, tak se bude míti též součet jehlanů v jednom, majících za základny trojúhelníky, k součtu jehlanů v druhém, jež mají za základny trojúhelníky, t. j. sám jehlan, jemuž základnou mnohoúhelník, k jehlanu, jemuž základnou mnohoúhelník.",
+        "cs_mod": "pak jak se má jeden dílčí jehlan s trojúhelníkovou základnou v prvním úplném jehlanu k odpovídajícímu dílčímu jehlanu s trojúhelníkovou základnou ve druhém úplném jehlanu, tak se budou mít i všechny dílčí trojboké jehlany v prvním jehlanu ke všem dílčím trojbokým jehlanům ve druhém jehlanu (V.12), neboli sám první jehlan s mnohoúhelníkovou základnou k druhému jehlanu s mnohoúhelníkovou základnou.",
+        "tools": [
+          "componendo",
+          "pyramidVol"
+        ],
+        "op_label": "Důsledek (3/3): Sečtení stejných poměrů dílčích trojbokých jehlanů (V.12)",
+        "geom_step": 2,
+        "orig_group": "XII.8#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "grc_lat": "estai hōs hē en tēi heterai mia pyramis trigōnon echousa basin pros tēn en tēi heterai mian pyramida trigōnon echousan basin, houtōs kai hapasai hai en tēi heterai pyramidi pyramides trigōnous echousai baseis pros tas en tēi heterai pyramidi pyramidas trigōnous baseis echousas, toutestin autē hē polygōnon basin echousa pyramis pros tēn polygōnon basin echousan pyramida.",
+        "claim": "pak jak se má jeden dílčí jehlan s trojúhelníkovou základnou v prvním úplném jehlanu k odpovídajícímu…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BG"
+        ]
+      },
+      {
+        "step": 15,
+        "part": "conclusion",
+        "grc": "ἡ δὲ τρίγωνον βάσιν ἔχουσα πυραμὶς πρὸς τὴν τρίγωνον βάσιν ἔχουσαν ἐν τριπλασίονι λόγῳ ἐστὶ τῶν ὁμολόγων πλευρῶν· καὶ ἡ πολύγωνον ἄρα βάσιν ἔχουσα πρὸς τὴν ὁμοίαν βάσιν ἔχουσαν τριπλασίονα λόγον ἔχει ἤπερ ἡ πλευρὰ πρὸς τὴν πλευράν.",
+        "en": "But the pyramid which has a triangular base is to the pyramid which has a triangular base in the triplicate ratio of the corresponding sides; therefore also the pyramid which has a polygonal base has to the pyramid which has a similar base the ratio triplicate of that which the side has to the side.",
+        "cs": "Jehlan však, jenž má za základnu trojúhelník, má se k jehlanu, jenž má za základnu trojúhelník, poměrem krychlí stejnolehlých hran (XII. VIII.); pročež i ten, jemuž základnou mnohoúhelník, má se k tomu, jenž má základnu podobnou, právě jako krychle hrany ke krychli hrany.",
+        "cs_mod": "Jehlan s trojúhelníkovou základnou je však k jehlanu s trojúhelníkovou základnou v trojnásobném poměru odpovídajících si hran; proto i jehlan s mnohoúhelníkovou základnou má k jehlanu s podobnou základnou trojnásobný (krychlový) poměr toho poměru, jejž má odpovídající hrana k odpovídající hraně.",
+        "tools": [
+          "ratioTrans",
+          "pyramidVol"
+        ],
+        "op_label": "Závěr důsledku (XII.8)",
+        "geom_step": 2,
+        "grc_lat": "hē de trigōnon basin echousa pyramis pros tēn trigōnon basin echousan en triplasioni logōi esti tōn homologōn pleurōn; kai hē polygōnon ara basin echousa pros tēn homoian basin echousan triplasiona logon echei ēper hē pleura pros tēn pleuran.",
+        "claim": "Jehlan s trojúhelníkovou základnou je však k jehlanu s trojúhelníkovou základnou v trojnásobném…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BG"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 3,
+        "source": "Doplnění čtyřstěnu na šestinásobný rovnoběžnostěn (BGML a EHQP)",
+        "text": "Ze tří hran BA, BC, BG vycházejících z téhož vrcholu B sestrojí Eukleidés tři rovnoběžníkové stěny BM (v rovině základny ABC), BN (v rovině GBC) a BK (v rovině ABG) a protějšími rovnoběžnými rovinami uzavře rovnoběžnostěn BGML (analogicky EHQP nad DEFH). Podle XI.28 dělí rovina AGC rovnoběžnostěn na dva objemově stejné trojboké hranoly a podle XII.7 je jehlan ABCG třetinou takového hranolu, takže V(ABCG) = ⅙ V(BGML)."
+      },
+      {
+        "step": 9,
+        "source": "Trojnásobný poměr (ἐν τριπλασίονι λόγῳ) bez opakování metody vyčerpání",
+        "text": "Trojnásobným poměrem (Def.V.10) rozumí Eukleidés poměr složený ze tří stejných poměrů hran, tedy v moderním zápisu (BC / EF)³, což František Servít (1907) zapisuje algebraicky jako BC³ : EF³. Protože metoda vyčerpání byla již odpracována ve větě XII.5 (a přenesena do XII.7), obejde se důkaz XII.8 zcela bez nekonečného dělení: stačí spojit větu XI.33 pro podobné rovnoběžnostěny s konstantním poměrem 1 : 6 mezi jehlanem a opsaným rovnoběžnostěnem."
+      },
+      {
+        "step": 12,
+        "source": "Důsledek (Πόρισμα) pro obecné mnohoúhelníkové jehlany",
+        "text": "Rozložíme-li podobné n-úhelníkové základny úhlopříčkami z odpovídajících si vrcholů na n − 2 dvojic po řadě podobných trojúhelníků (VI.20), rozpadnou se oba jehlany rovinnými řezy vedenými hlavním vrcholem na n − 2 dvojic podobných trojbokých jehlanů. Každá dvojice má stejný krychlový poměr odpovídajících si hran, a podle věty V.12 má týž poměr i součet všech předních členů k součtu všech zadních členů."
+      }
+    ],
+    "title_en": "Similar pyramids which have triangular bases are in the triplicate ratio of their corresponding sides.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:BC",
+        "seg:BG",
+        "seg:BK",
+        "seg:BM",
+        "seg:BN",
+        "seg:DE",
+        "seg:EF",
+        "seg:EH",
+        "seg:EO",
+        "seg:EQ",
+        "seg:ER",
+        "seg:G",
+        "seg:H"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCG",
+        "tri:BGML",
+        "tri:DEF",
+        "tri:DEFH"
+      ]
+    }
+  },
+  {
+    "number": 9,
+    "id": "XII.9",
+    "book": 12,
+    "roman": "IX",
+    "kind": "theorem",
+    "title_cs": "U objemově stejných jehlanů s trojúhelníkovými základnami jsou základny nepřímo úměrné výškám; a jehlany, jejichž základny jsou nepřímo úměrné výškám, mají stejný objem.",
+    "dependencies": {
+      "explicit": [
+        "XI.28",
+        "XII.7",
+        "XI.34",
+        "I.34",
+        "V.15",
+        "V.11"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.12–13 (jehlan a hranol, společná kolmá výška z vrcholu na rovinu základny)",
+        "V.7 a V.9 (rovné veličiny mají k téže veličině týž poměr a naopak)"
+      ]
+    },
+    "negative_conditions": [
+      "Nepřímá úměrnost (ἀντιπεπόνθασιν) vyžaduje obrácené pořadí členů ve druhém poměru: S(ABC) : S(DEF) = v(DEFH) : v(ABCG).",
+      "Výškou jehlanu i doplněného rovnoběžnostěnu se rozumí kolmá vzdálenost hlavního vrcholu G (resp. H) od roviny základny ABC (resp. DEF), nikoli délka šikmé boční hrany BG (resp. EH)."
+    ],
+    "segments": [
+      {
+        "step": 0,
+        "part": "enunciation",
+        "grc": "τῶν ἴσων πυραμίδων καὶ τριγώνους βάσεις ἐχουσῶν ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν· καὶ ὧν πυραμίδων τριγώνους βάσεις ἐχουσῶν ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, ἴσαι εἰσὶν ἐκεῖναι.",
+        "en": "In equal pyramids which have triangular bases the bases are reciprocally proportional to the heights; and those pyramids in which the bases are reciprocally proportional to the heights are equal.",
+        "cs": "Ve stejných jehlanech základny tvaru trojúhelníkového mají se k sobě obráceným poměrem výšek; a ve kterých jehlanech základny tvaru trojúhelníkového mají se k sobě obráceným poměrem výšek, ty jsou stejné.",
+        "cs_mod": "U objemově stejných jehlanů s trojúhelníkovými základnami jsou základny nepřímo úměrné výškám; a naopak jehlany s trojúhelníkovými základnami, jejichž základny jsou nepřímo úměrné výškám, mají stejný objem.",
+        "tools": [
+          "pyramidVol",
+          "parallelepiped"
+        ],
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.9)",
+        "grc_lat": "tōn isōn pyramidōn kai trigōnous baseis echousōn antipeponthasin hai baseis tois hypsesin; kai hōn pyramidōn trigōnous baseis echousōn antipeponthasin hai baseis tois hypsesin, isai eisin ekeinai.",
+        "claim": "U objemově stejných jehlanů s trojúhelníkovými základnami jsou základny nepřímo úměrné výškám; a…",
+        "focus": [
+          "seg:BM",
+          "seg:EQ",
+          "seg:G"
+        ]
+      },
+      {
+        "step": 1,
+        "part": "setting_out",
+        "grc": "ἔστωσαν γὰρ ἴσαι πυραμίδες τριγώνους βάσεις ἔχουσαι τὰς ΑΒΓ, ΔΕΖ, κορυφὰς δὲ τὰ Η, Θ σημεῖα·",
+        "en": "For let there be equal pyramids which have the triangular bases ABC, DEF and vertices the points G, H;",
+        "cs": "Nuže mějme stejné jehlany, jimž základnami jsou △ABC, DEF a temeny body G, H;",
+        "cs_mod": "Nechť jsou totiž dány objemově stejné jehlany s trojúhelníkovými základnami ABC a DEF a vrcholy v bodech G a H;",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan gar isai pyramides trigōnous baseis echousai tas ABG, DEZ, koryphas de ta Ē, TH sēmeia;",
+        "claim": "Nechť jsou totiž dány objemově stejné jehlany s trojúhelníkovými základnami ABC a DEF a vrcholy v…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:G",
+          "seg:H"
+        ]
+      },
+      {
+        "step": 2,
+        "part": "specification",
+        "grc": "λέγω, ὅτι τῶν ΑΒΓΗ, ΔΕΖΘ πυραμίδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, καί ἐστιν ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὸ τῆς ΔΕΖΘ πυραμίδος ὕψος πρὸς τὸ τῆς ΑΒΓΗ πυραμίδος ὕψος.",
+        "en": "I say that in the pyramids ABCG, DEFH the bases are reciprocally proportional to the heights, that is, as the base ABC is to the base DEF, so is the height of the pyramid DEFH to the height of the pyramid ABCG.",
+        "cs": "pravím, že základny jehlanův ABCG, DEFH mají se k sobě obráceným poměrem výšek, a jako se má základna ABC k DEF, tak výška jehlanu DEFH k výšce jehlanu ABCG.",
+        "cs_mod": "tvrdím, že v jehlanech ABCG a DEFH jsou základny nepřímo úměrné výškám, to jest že jak se má základna ABC k základně DEF, tak se má výška jehlanu DEFH k výšce jehlanu ABCG.",
+        "tools": [
+          "pyramidVol",
+          "perpDrop"
+        ],
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti tōn ABGĒ, DEZTh pyramidōn antipeponthasin hai baseis tois hypsesin, kai estin hōs hē ABG basis pros tēn DEZ basin, houtōs to tēs DEZTh pyramidos hypsos pros to tēs ABGĒ pyramidos hypsos.",
+        "claim": "tvrdím, že v jehlanech ABCG a DEFH jsou základny nepřímo úměrné výškám, to jest že jak se má základna…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 3,
+        "part": "construction",
+        "grc": "συμπεπληρώσθω γὰρ τὰ ΒΗΜΛ, ΕΘΠΟ στερεὰ παραλληλεπίπεδα.",
+        "en": "For let the parallelepipedal solids BGML, EHQP be completed.",
+        "cs": "Nuže doplňme rovnoběžnostěny BGML, EHQP.",
+        "cs_mod": "Doplňme totiž oba jehlany na rovnoběžnostěny BGML a EHQP.",
+        "tools": [
+          "parallelepiped",
+          "planeParallel"
+        ],
+        "op_label": "Konstrukce: 3D doplnění jehlanů na rovnoběžnostěny BGML a EHQP",
+        "geom_step": 2,
+        "grc_lat": "sympeplērōsthō gar ta BĒML, EThPO sterea parallēlepipeda.",
+        "claim": "Doplňme totiž oba jehlany na rovnoběžnostěny BGML a EHQP.",
+        "focus": [
+          "tri:BGML"
+        ]
+      },
+      {
+        "step": 4,
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒΓΗ πυραμὶς τῇ ΔΕΖΘ πυραμίδι, καί ἐστι τῆς μὲν ΑΒΓΗ πυραμίδος ἑξαπλάσιον τὸ ΒΗ ΜΛ στερεόν, τῆς δὲ ΔΕΖΘ πυραμίδος ἑξαπλάσιον τὸ ΕΘΠΟ στερεόν, ἴσον ἄρα ἐστὶ τὸ ΒΗΜΛ στερεὸν τῷ ΕΘΠΟ στερεῷ.",
+        "en": "Now, since the pyramid ABCG is equal to the pyramid DEFH, and the solid BGML is six times the pyramid ABCG, and the solid EHQP six times the pyramid DEFH, therefore the solid BGML is equal to the solid EHQP.",
+        "cs": "A ježto jehlan ABCG = DEFH a těleso BGML = 6 ABCG a těleso EHQP = 6 DEFH (XII. VIII.); tedy těleso BGML = EHQP.",
+        "cs_mod": "Protože se jehlan ABCG objemově rovná jehlanu DEFH a přitom těleso BGML je šestinásobkem jehlanu ABCG a těleso EHQP šestinásobkem jehlanu DEFH (XI.28, XII.7), rovná se také rovnoběžnostěn BGML rovnoběžnostěnu EHQP.",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "op_label": "Přímý směr (1/5): Rovnost šestinásobných rovnoběžnostěnů BGML a EHQP",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 10,
+        "grc_lat": "kai epei isē estin hē ABGĒ pyramis tēi DEZTh pyramidi, kai esti tēs men ABGĒ pyramidos hexaplasion to BĒ ML stereon, tēs de DEZTh pyramidos hexaplasion to EThPO stereon, ison ara esti to BĒML stereon tōi EThPO stereōi.",
+        "claim": "Protože se jehlan ABCG objemově rovná jehlanu DEFH a přitom těleso BGML je šestinásobkem jehlanu ABCG…",
+        "focus": [
+          "tri:ABCG",
+          "tri:BGML",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 5,
+        "part": "proof",
+        "grc": "τῶν δὲ ἴσων στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν· ἔστιν ἄρα ὡς ἡ ΒΜ βάσις πρὸς τὴν ΕΠ βάσιν, οὕτως τὸ τοῦ ΕΘΠΟ στερεοῦ ὕψος πρὸς τὸ τοῦ ΒΗΜΛ στερεοῦ ὕψος.",
+        "en": "But in equal parallelepipedal solids the bases are reciprocally proportional to the heights; [XI. 34] therefore, as the base BM is to the base EQ, so is the height of the solid EHQP to the height of the solid BGML.",
+        "cs": "Ve stejných pak rovnoběžnostěnech základny mají se k sobě obráceným poměrem výšek (XI. XXXIV.); proto má se základna BM k EQ jako výška tělesa EHQP k výšce tělesa BGML.",
+        "cs_mod": "U objemově stejných rovnoběžnostěnů jsou však základny nepřímo úměrné výškám (XI.34); jak se tedy má základna BM k základně EQ, tak se má výška tělesa EHQP k výšce tělesa BGML.",
+        "tools": [
+          "parallelepiped"
+        ],
+        "op_label": "Přímý směr (2/5): Nepřímá úměra základen a výšek rovnoběžnostěnů (XI.34)",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 10,
+        "grc_lat": "tōn de isōn stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin; estin ara hōs hē BM basis pros tēn EP basin, houtōs to tou EThPO stereou hypsos pros to tou BĒML stereou hypsos.",
+        "claim": "U objemově stejných rovnoběžnostěnů jsou však základny nepřímo úměrné výškám (XI.34); jak se tedy má…",
+        "focus": [
+          "tri:BGML",
+          "seg:BM",
+          "seg:EQ"
+        ]
+      },
+      {
+        "step": 6,
+        "part": "proof",
+        "grc": "ἀλλʼ ὡς ἡ ΒΜ βάσις πρὸς τὴν ΕΠ, οὕτως τὸ ΑΒΓ τρίγωνον πρὸς τὸ ΔΕΖ τρίγωνον.",
+        "en": "But, as the base BM is to EQ, so is the triangle ABC to the triangle DEF. [I. 34]",
+        "cs": "Avšak BM : EQ = △ABC : DEF.",
+        "cs_mod": "Avšak jak se má rovnoběžníková základna BM k EQ, tak se má její polovina, trojúhelník ABC, k trojúhelníku DEF (I.34, V.15).",
+        "tools": [
+          "parallelAngles",
+          "equimultiple"
+        ],
+        "op_label": "Přímý směr (3/5): Poměr rovnoběžníků BM, EQ je roven poměru trojúhelníků ABC, DEF (I.34)",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 10,
+        "grc_lat": "all' hōs hē BM basis pros tēn EP, houtōs to ABG trigōnon pros to DEZ trigōnon.",
+        "claim": "Avšak jak se má rovnoběžníková základna BM k EQ, tak se má její polovina, trojúhelník ABC, k…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:BM",
+          "seg:EQ"
+        ]
+      },
+      {
+        "step": 7,
+        "part": "proof",
+        "grc": "καὶ ὡς ἄρα τὸ ΑΒΓ τρίγωνον πρὸς τὸ ΔΕΖ τρίγωνον, οὕτως τὸ τοῦ ΕΘΠΟ στερεοῦ ὕψος πρὸς τὸ τοῦ ΒΗΜΛ στερεοῦ ὕψος.",
+        "en": "Therefore also, as the triangle ABC is to the triangle DEF, so is the height of the solid EHQP to the height of the solid BGML. [V. 11]",
+        "cs": "Pročež má se i △ABC k DEF jako výška tělesa EHQP k výšce tělesa BGML.",
+        "cs_mod": "Proto se také trojúhelník ABC má k trojúhelníku DEF tak, jako výška tělesa EHQP k výšce tělesa BGML (V.11).",
+        "tools": [
+          "ratioTrans"
+        ],
+        "op_label": "Přímý směr (4/5): Přenos úměry na trojúhelníkové základny (V.11)",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 10,
+        "grc_lat": "kai hōs ara to ABG trigōnon pros to DEZ trigōnon, houtōs to tou EThPO stereou hypsos pros to tou BĒML stereou hypsos.",
+        "claim": "Proto se také trojúhelník ABC má k trojúhelníku DEF tak, jako výška tělesa EHQP k výšce tělesa BGML…",
+        "focus": [
+          "tri:ABC",
+          "tri:BGML",
+          "tri:DEF"
+        ]
+      },
+      {
+        "step": 8,
+        "part": "proof",
+        "grc": "ἀλλὰ τὸ μὲν τοῦ ΕΘΠΟ στερεοῦ ὕψος τὸ αὐτό ἐστι τῷ τῆς ΔΕΖΘ πυραμίδος ὕψει, τὸ δὲ τοῦ ΒΗΜΛ στερεοῦ ὕψος τὸ αὐτό ἐστι τῷ τῆς ΑΒΓΗ πυραμίδος ὕψει· ἔστιν ἄρα ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὸ τῆς ΔΕΖΘ πυραμίδος ὕψος πρὸς τὸ τῆς ΑΒΓΗ πυραμίδος ὕψος. τῶν ΑΒΓΗ, ΔΕΖΘ ἄρα πυραμίδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν.",
+        "en": "But the height of the solid EHQP is the same with the height of the pyramid DEFH, and the height of the solid BGML is the same with the height of the pyramid ABCG, therefore, as the base ABC is to the base DEF, so is the height of the pyramid DEFH to the height of the pyramid ABCG. Therefore in the pyramids ABCG, DEFH the bases are reciprocally proportional to the heights.",
+        "cs": "Avšak výška tělesa EHQP je táž jako výška jehlanu DEFH, a výška tělesa BGML je táž jako výška jehlanu ABCG; má se tedy základna ABC k DEF jako výška jehlanu DEFH k výšce jehlanu ABCG. Pročež základny jehlanů ABCG, DEFH mají se k sobě obráceným poměrem výšek.",
+        "cs_mod": "Výška tělesa EHQP je však totožná s výškou jehlanu DEFH a výška tělesa BGML je totožná s výškou jehlanu ABCG; jak se tedy má základna ABC k základně DEF, tak se má výška jehlanu DEFH k výšce jehlanu ABCG. V jehlanech ABCG a DEFH jsou tudíž základny nepřímo úměrné výškám.",
+        "tools": [
+          "perpDrop",
+          "pyramidVol"
+        ],
+        "op_label": "Přímý směr (5/5): Totožnost výšek těles a jehlanů — důkaz přímého směru",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 10,
+        "grc_lat": "alla to men tou EThPO stereou hypsos to auto esti tōi tēs DEZTh pyramidos hypsei, to de tou BĒML stereou hypsos to auto esti tōi tēs ABGĒ pyramidos hypsei; estin ara hōs hē ABG basis pros tēn DEZ basin, houtōs to tēs DEZTh pyramidos hypsos pros to tēs ABGĒ pyramidos hypsos. tōn ABGĒ, DEZTh ara pyramidōn antipeponthasin hai baseis tois hypsesin.",
+        "claim": "Výška tělesa EHQP je však totožná s výškou jehlanu DEFH a výška tělesa BGML je totožná s výškou…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:BGML",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 9,
+        "part": "proof",
+        "grc": "ἀλλὰ δὴ τῶν ΑΒΓΗ, ΔΕΖΘ πυραμίδων ἀντιπεπονθέτωσαν αἱ βάσεις τοῖς ὕψεσιν, καὶ ἔστω ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὸ τῆς ΔΕΖΘ πυραμίδος ὕψος πρὸς τὸ τῆς ΑΒΓΗ πυραμίδος ὕψος· λέγω, ὅτι ἴση ἐστὶν ἡ ΑΒΓΗ πυραμὶς τῇ ΔΕΖΘ πυραμίδι.",
+        "en": "Next, in the pyramids ABCG, DEFH let the bases be reciprocally proportional to the heights; that is, as the base ABC is to the base DEF, so let the height of the pyramid DEFH be to the height of the pyramid ABCG; I say that the pyramid ABCG is equal to the pyramid DEFH.",
+        "cs": "Avšak mějte se již základny jehlanův ABCG, DEFH k sobě obráceným poměrem výšek, a jako základna ABC k DEF, tak měj se výška jehlanu DEFH k výšce jehlanu ABCG; pravím, že jehlan ABCG = DEFH.",
+        "cs_mod": "Nechť jsou nyní naopak v jehlanech ABCG a DEFH základny nepřímo úměrné výškám, to jest jak se má základna ABC k základně DEF, tak nechť se má výška jehlanu DEFH k výšce jehlanu ABCG; tvrdím, že jehlan ABCG se objemově rovná jehlanu DEFH.",
+        "tools": [
+          "pyramidVol",
+          "ratioDef5"
+        ],
+        "op_label": "Opačný směr — předpoklad a tvrzení: Nepřímá úměra implikuje rovnost objemů",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 10,
+        "grc_lat": "alla dē tōn ABGĒ, DEZTh pyramidōn antipeponthetōsan hai baseis tois hypsesin, kai estō hōs hē ABG basis pros tēn DEZ basin, houtōs to tēs DEZTh pyramidos hypsos pros to tēs ABGĒ pyramidos hypsos; legō, hoti isē estin hē ABGĒ pyramis tēi DEZTh pyramidi.",
+        "claim": "Nechť jsou nyní naopak v jehlanech ABCG a DEFH základny nepřímo úměrné výškám, to jest jak se má…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 10,
+        "part": "proof",
+        "grc": "τῶν γὰρ αὐτῶν κατασκευασθέντων, ἐπεί ἐστιν ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὸ τῆς ΔΕΖΘ πυραμίδος ὕψος πρὸς τὸ τῆς ΑΒΓΗ πυραμίδος ὕψος, ἀλλʼ ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὸ ΒΜ παραλληλόγραμμον πρὸς τὸ ΕΠ παραλληλόγραμμον, καὶ ὡς ἄρα τὸ ΒΜ παραλληλόγραμμον πρὸς τὸ ΕΠ παραλληλόγραμμον, οὕτως τὸ τῆς ΔΕΖΘ πυραμίδος ὕψος πρὸς τὸ τῆς ΑΒΓΗ πυραμίδος ὕψος.",
+        "en": "For, with the same construction, since, as the base ABC is to the base DEF, so is the height of the pyramid DEFH to the height of the pyramid ABCG, while, as the base ABC is to the base DEF, so is the parallelogram BM to the parallelogram EQ, therefore also, as the parallelogram BM is to the parallelogram EQ, so is the height of the pyramid DEFH to the height of the pyramid ABCG. [V. 11]",
+        "cs": "Neboť, vykonáme-li touž úpravu, ježto základna ABC má se k DEF jako výška jehlanu DEFH k výšce jehlanu ABCG, avšak ABC : DEF = BM : EQ, tedy též BM k EQ jako výška jehlanu DEFH k výšce jehlanu ABCG.",
+        "cs_mod": "Provedeme-li totiž tutéž konstrukci: jelikož se základna ABC má k základně DEF jako výška jehlanu DEFH k výšce jehlanu ABCG, a přitom se základna ABC má k základně DEF jako rovnoběžník BM k rovnoběžníku EQ (I.34, V.15), má se také rovnoběžník BM k rovnoběžníku EQ tak jako výška jehlanu DEFH k výšce jehlanu ABCG (V.11).",
+        "tools": [
+          "equimultiple",
+          "ratioTrans"
+        ],
+        "op_label": "Opačný směr (1/4): Přechod od trojúhelníků ABC, DEF k rovnoběžníkům BM, EQ (V.11)",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 10,
+        "grc_lat": "tōn gar autōn kataskeuasthentōn, epei estin hōs hē ABG basis pros tēn DEZ basin, houtōs to tēs DEZTh pyramidos hypsos pros to tēs ABGĒ pyramidos hypsos, all' hōs hē ABG basis pros tēn DEZ basin, houtōs to BM parallēlogrammon pros to EP parallēlogrammon, kai hōs ara to BM parallēlogrammon pros to EP parallēlogrammon, houtōs to tēs DEZTh pyramidos hypsos pros to tēs ABGĒ pyramidos hypsos.",
+        "claim": "Provedeme-li totiž tutéž konstrukci: jelikož se základna ABC má k základně DEF jako výška jehlanu…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH",
+          "seg:BM",
+          "seg:EQ"
+        ]
+      },
+      {
+        "step": 11,
+        "part": "proof",
+        "grc": "ἀλλὰ τὸ μὲν τῆς ΔΕΖΘ πυραμίδος ὕψος τὸ αὐτό ἐστι τῷ τοῦ ΕΘΠΟ παραλληλεπιπέδου ὕψει, τὸ δὲ τῆς ΑΒΓΗ πυραμίδος ὕψος τὸ αὐτό ἐστι τῷ τοῦ ΒΗΜΛ παραλληλεπιπέδου ὕψει· ἔστιν ἄρα ὡς ἡ ΒΜ βάσις πρὸς τὴν ΕΠ βάσιν, οὕτως τὸ τοῦ ΕΘΠΟ παραλληλεπιπέδου ὕψος πρὸς τὸ τοῦ ΒΗΜΛ παραλληλεπιπέδου ὕψος.",
+        "en": "But the height of the pyramid DEFH is the same with the height of the parallelepiped EHQP, and the height of the pyramid ABCG is the same with the height of the parallelepiped BGML; therefore, as the base BM is to the base EQ, so is the height of the parallelepiped EHQP to the height of the parallelepiped BGML.",
+        "cs": "Avšak výška jehlanu DEFH je táž jako výška rovnoběžnostěnu EHQP a výška jehlanu ABCG je táž jako výška rovnoběžnostěnu BGML; má se tedy BM k EQ jako výška rovnoběžnostěnu EHQP k výšce rovnoběžnostěnu BGML.",
+        "cs_mod": "Výška jehlanu DEFH je však totožná s výškou rovnoběžnostěnu EHQP a výška jehlanu ABCG je totožná s výškou rovnoběžnostěnu BGML; základna BM se tedy má k základně EQ jako výška rovnoběžnostěnu EHQP k výšce rovnoběžnostěnu BGML.",
+        "tools": [
+          "perpDrop",
+          "parallelepiped"
+        ],
+        "op_label": "Opačný směr (2/4): Nepřímá úměra základen a výšek doplněných rovnoběžnostěnů",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 10,
+        "grc_lat": "alla to men tēs DEZTh pyramidos hypsos to auto esti tōi tou EThPO parallēlepipedou hypsei, to de tēs ABGĒ pyramidos hypsos to auto esti tōi tou BĒML parallēlepipedou hypsei; estin ara hōs hē BM basis pros tēn EP basin, houtōs to tou EThPO parallēlepipedou hypsos pros to tou BĒML parallēlepipedou hypsos.",
+        "claim": "Výška jehlanu DEFH je však totožná s výškou rovnoběžnostěnu EHQP a výška jehlanu ABCG je totožná s…",
+        "focus": [
+          "tri:ABCG",
+          "tri:BGML",
+          "tri:DEFH",
+          "seg:BM",
+          "seg:EQ"
+        ]
+      },
+      {
+        "step": 12,
+        "part": "proof",
+        "grc": "ὧν δὲ στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, ἴσα ἐστὶν ἐκεῖνα· ἴσον ἄρα ἐστὶ τὸ ΒΗΜΛ στερεὸν παραλληλεπίπεδον τῷ ΕΘ ΠΟ στερεῷ παραλληλεπιπέδῳ.",
+        "en": "But those parallelepipedal solids in which the bases are reciprocally proportional to the heights are equal; [XI. 34] therefore the parallelepipedal solid BGML is equal to the parallelepipedal solid EHQP.",
+        "cs": "Ve kterých pak rovnoběžnostěnech základny mají se k sobě obráceným poměrem výšek, ty jsou si rovny; pročež rovnoběžnostěn BGML = EHQP.",
+        "cs_mod": "Rovnoběžnostěny, jejichž základny jsou nepřímo úměrné výškám, mají však stejný objem (XI.34); rovnoběžnostěn BGML se tedy rovná rovnoběžnostěnu EHQP.",
+        "tools": [
+          "parallelepiped"
+        ],
+        "op_label": "Opačný směr (3/4): Rovnost objemů rovnoběžnostěnů BGML a EHQP (XI.34)",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 10,
+        "grc_lat": "hōn de stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin, isa estin ekeina; ison ara esti to BĒML stereon parallēlepipedon tōi ETH PO stereōi parallēlepipedōi.",
+        "claim": "Rovnoběžnostěny, jejichž základny jsou nepřímo úměrné výškám, mají však stejný objem (XI.34);…",
+        "focus": [
+          "tri:BGML"
+        ]
+      },
+      {
+        "step": 13,
+        "part": "proof",
+        "grc": "καί ἐστι τοῦ μὲν ΒΗΜΛ ἕκτον μέρος ἡ ΑΒΓΗ πυραμίς, τοῦ δὲ ΕΘΠΟ παραλληλεπιπέδου ἕκτον μέρος ἡ ΔΕΖΘ πυραμίς· ἴση ἄρα ἡ ΑΒΓΗ πυραμὶς τῇ ΔΕΖΘ πυραμίδι.",
+        "en": "And the pyramid ABCG is a sixth part of BGML, and the pyramid DEFH a sixth part of the parallelepiped EHQP; therefore the pyramid ABCG is equal to the pyramid DEFH.",
+        "cs": "I jest ABCG = ⅙ BGML a DEFH = ⅙ EHQP; tedy jehlan ABCG = DEFH.",
+        "cs_mod": "Přitom jehlan ABCG je šestinou rovnoběžnostěnu BGML a jehlan DEFH šestinou rovnoběžnostěnu EHQP (XI.28, XII.7); jehlan ABCG má tedy stejný objem jako jehlan DEFH.",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "op_label": "Opačný směr (4/4): Rovnost šestin rovnoběžnostěnů — rovnost jehlanů ABCG a DEFH",
+        "geom_step": 2,
+        "orig_group": "XII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 10,
+        "grc_lat": "kai esti tou men BĒML hekton meros hē ABGĒ pyramis, tou de EThPO parallēlepipedou hekton meros hē DEZTh pyramis; isē ara hē ABGĒ pyramis tēi DEZTh pyramidi.",
+        "claim": "Přitom jehlan ABCG je šestinou rovnoběžnostěnu BGML a jehlan DEFH šestinou rovnoběžnostěnu EHQP…",
+        "focus": [
+          "tri:ABCG",
+          "tri:BGML",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "step": 14,
+        "part": "conclusion",
+        "grc": "τῶν ἄρα ἴσων πυραμίδων καὶ τριγώνους βάσεις ἐχουσῶν ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν· καὶ ὧν πυραμίδων τριγώνους βάσεις ἐχουσῶν ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, ἴσαι εἰσὶν ἐκεῖναι· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc Q. E. D.",
+        "cs": "Ve stejných tedy jehlanech základny tvaru trojúhelníkového mají se k sobě obráceným poměrem výšek; a ve kterých jehlanech základny tvaru trojúhelníkového mají se k sobě obráceným poměrem výšek, ty jsou stejné; což právě bylo dokázati.",
+        "cs_mod": "U objemově stejných jehlanů s trojúhelníkovými základnami jsou tedy základny nepřímo úměrné výškám; a naopak jehlany s trojúhelníkovými základnami, jejichž základny jsou nepřímo úměrné výškám, mají stejný objem; což bylo dokázat.",
+        "tools": [
+          "pyramidVol"
+        ],
+        "geom_step": 2,
+        "op_label": "Závěr (XII.9)",
+        "grc_lat": "tōn ara isōn pyramidōn kai trigōnous baseis echousōn antipeponthasin hai baseis tois hypsesin; kai hōn pyramidōn trigōnous baseis echousōn antipeponthasin hai baseis tois hypsesin, isai eisin ekeinai; hoper edei deixai.",
+        "claim": "U objemově stejných jehlanů s trojúhelníkovými základnami jsou tedy základny nepřímo úměrné výškám; a…",
+        "focus": [
+          "seg:BM",
+          "seg:EQ",
+          "seg:G"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Nepřímá úměrnost (ἀντιπεπόνθασιν) jako geometrický ekvivalent vzorce V = ⅓ S·v",
+        "text": "Řecký termín ἀντιπεπόνθασιν („jsou si navzájem obráceně úměrné“, u Servíta „mají se k sobě obráceným poměrem“) znamená S(ABC) : S(DEF) = v(DEFH) : v(ABCG). Protože klasická řecká geometrie nenásobí nehomogenní veličiny (obsah plochy × délka úsečky), vyjadřuje rovnost objemů V₁ = ⅓ S₁v₁ = ⅓ S₂v₂ právě pomocí obrácené úměry homogenních poměrů S₁ : S₂ = v₂ : v₁."
+      },
+      {
+        "step": 4,
+        "source": "Obousměrná redukce na větu XI.34 pomocí šestinásobného rovnoběžnostěnu",
+        "text": "Doplněním každého čtyřstěnu na rovnoběžnostěn (stejně jako ve větě XII.8) převádí Eukleidés oba směry ekvivalence na již dokázanou větu XI.34 pro rovnoběžnostěny. Klíčové jsou tři invarianty konstrukce: objem rovnoběžnostěnu je přesným šestinásobkem jehlanu (XI.28, XII.7), obsah rovnoběžníkové základny je dvojnásobkem trojúhelníkové základny (I.34, V.15) a kolmá výška spuštěná z vrcholu G (resp. H) na rovinu základny je pro jehlan i rovnoběžnostěn totožná."
+      },
+      {
+        "step": 13,
+        "source": "Rozšíření na obecné jehlany a kužely (XII.15)",
+        "text": "Spojením s větou XII.6 (jehlany o téže výšce s libovolnými mnohoúhelníkovými základnami jsou v poměru svých základen) se věta XII.9 bezprostředně přenáší i na jehlany s libovolnou mnohoúhelníkovou základnou a tvoří polyedrální předobraz věty XII.15 o nepřímé úměrnosti základen a výšek objemově stejných kuželů a válců."
+      }
+    ],
+    "title_en": "In equal pyramids which have triangular bases the bases are reciprocally proportional to the heights; and those pyramids in which the bases are reciprocally proportional to the heights are equal.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:L",
+        "pt:M",
+        "pt:P",
+        "pt:Q"
+      ],
+      "segments": [
+        "seg:BM",
+        "seg:EQ",
+        "seg:G",
+        "seg:H"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCG",
+        "tri:BGML",
+        "tri:DEF",
+        "tri:DEFH"
+      ]
+    }
+  }
+]

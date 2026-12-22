@@ -1,0 +1,884 @@
+[
+  {
+    "id": "XIII.17",
+    "book": 13,
+    "number": 17,
+    "roman": "XVII",
+    "kind": "construction",
+    "title_cs": "Sestrojit pravidelný dvanáctistěn, opsat mu kouli jako předchozím tělesům a dokázat, že hrana dvanáctistěnu je iracionální úsečka zvaná apotomé (úsečnice).",
+    "title_en": "To construct a dodecahedron and comprehend it in a sphere, like the aforesaid figures, and to prove that the side of the dodecahedron is the irrational straight line called apotome.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:V",
+        "pt:W",
+        "pt:X",
+        "pt:Z"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:BC",
+        "seg:BV",
+        "seg:BW",
+        "seg:CD",
+        "seg:CV",
+        "seg:DA",
+        "seg:EB",
+        "seg:EF",
+        "seg:FC",
+        "seg:G",
+        "seg:GK",
+        "seg:H",
+        "seg:HL",
+        "seg:HQ",
+        "seg:HW",
+        "seg:K",
+        "seg:L",
+        "seg:M",
+        "seg:N",
+        "seg:NO",
+        "seg:NP",
+        "seg:O",
+        "seg:PO",
+        "seg:PS",
+        "seg:PX",
+        "seg:RP",
+        "seg:RS",
+        "seg:RU",
+        "seg:SV",
+        "seg:TQ",
+        "seg:TW",
+        "seg:UB",
+        "seg:UZ",
+        "seg:VU",
+        "seg:WC",
+        "seg:XH",
+        "seg:XZ"
+      ],
+      "circles": [
+        "circle:O,R|Koule"
+      ],
+      "angles": [
+        "ang:VSB",
+        "ang:BUV",
+        "ang:BWC",
+        "ang:UVC"
+      ],
+      "polygons": [
+        "tri:ABCD",
+        "tri:BUVCW",
+        "tri:CBEF",
+        "tri:HTW",
+        "tri:UBWCV",
+        "tri:XHW",
+        "tri:XPH"
+      ]
+    },
+    "negative_conditions": [
+      "Podle XI.21 musí součet stěnových úhlů v každém vrcholu pravidelného mnohostěnu být přísně menší než 360° (u dvanáctistěnu se v každém z 20 vrcholů stýkají tři vnitřní úhly pravidelného pětiúhelníku: 3 · 108° = 324° < 360°).",
+      "Rovinnost pěti vrcholů U, B, W, C, V nelze v prostoru předpokládat automaticky z rovnosti délek stran — vyžaduje explicitní důkaz kolinearity spojnice XHW (pomocí VI.32 a XI.1)."
+    ],
+    "dependencies": {
+      "explicit": [
+        "XIII.15",
+        "VI.30",
+        "XI.12",
+        "XIII.4",
+        "I.47",
+        "XI.6",
+        "VI.32",
+        "XI.1",
+        "XIII.5",
+        "I.8",
+        "XIII.7",
+        "XI.38",
+        "V.15",
+        "Def.X.3",
+        "XIII.6"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.VI.3 (zlatý řez — dělení v krajním a středním poměru)",
+        "XI.21 (součet stěnových úhlů tělesového úhlu < 360°)",
+        "Def.XI.28 (definice pravidelného dvanáctistěnu)"
+      ]
+    },
+    "footnotes": [
+      {
+        "step": 3,
+        "source": "Theaitétova konstrukce „střech“ nad stěnami krychle · XIII.17",
+        "text": "Eukleidés (patrně podle Theaitéta) staví dvanáctistěn přiložením šesti shodných „valbových střech“ na šest stěn krychle o hraně a (XIII.15). Hřeben UV každé střechy má délku a/φ, je rovnoběžný s hranou krychle BC a leží ve výšce RU = SV = a/(2φ) nad střední příčkou NO stěny, zatímco vrchol W sousední střechy vystupuje kolmo nad stěnu ABCD o TW = a/(2φ). Hrana krychle BC = a se tak stává úhlopříčkou pětiúhelníkové stěny UBWCV o straně a/φ (v pravidelném pětiúhelníku platí úhlopříčka : strana = φ). Poznámka ke značení: pro řecká písmena Χ, Ψ, Ω užívá Heath i moderní český překlad (cs_mod) písmen W, X, Z, kdežto Servít (1907, cs) vynechává W a značí tytéž body X, Y, Z."
+      },
+      {
+        "step": 13,
+        "source": "Textová kritika (Heiberg, Servít pozn. 14–15) a důkaz rovinnosti",
+        "text": "V řeckých rukopisech se na třech místech (rozpis věty XIII.5 pomocí úměry (NP + PR) : PN = NP : PR, ověření zlatého řezu dvojnásobku NO : RS = RS : (NR + SO) podle V.15 a připomenutí znění věty XIII.6) vyskytují podrobnější vsuvky, které Heiberg i Heath uzavírají do hranatých závorek jako raná scholia a na něž upozorňuje i Servít v pozn. 15 („Následující úměra zbytečná a nepochybně cizí“). Geometrickým jádrem celé věty je důkaz rovinnosti v krocích 9–12: pomocí VI.32 na trojúhelnících XPH a HTW Eukleidés dokazuje, že lomená čára X–H–W je přímá, takže lichoběžník RBCS-střechy UBV C i trojúhelník BWC sousední střechy leží v jediné společné rovině."
+      },
+      {
+        "step": 27,
+        "source": "Poloměr opsané koule, iracionální apotomé a Důsledek",
+        "text": "Má-li daná koule racionální průměr d = 2R, pak vepsaná krychle má podle XIII.15 hranu a₆ = d/√3, jež je racionální ve čtverci (a₆² = d²/3 je souměřitelné s d², Def.X.3). Dvanáctistěn má 20 vrcholů — 8 vrcholů krychle a 12 vrcholů „hřebenů“ — přičemž všechny leží ve vzdálenosti UZ = √(3·(a₆/2)²) = R od středu koule Z. Podle Důsledku je hrana dvanáctistěnu větší částí hrany krychle rozdělené ve zlatém řezu: a₁₂ = a₆/φ = ((√5 − 1)/2)·(d/√3) = ((√15 − √3)/6)·d ≈ 0,3568·d, což je podle XIII.6 (a X.73) iracionální úsečka typu apotomé (rozdíl dvou racionálních úseček souměřitelných pouze ve čtverci)."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "op_label": "Znění věty (XIII.17)",
+        "tools": [
+          "platonicSolid",
+          "apotome"
+        ],
+        "grc": "δωδεκάεδρον συστήσασθαι καὶ σφαίρᾳ περιλαβεῖν, ᾗ καὶ τὰ προειρημένα σχήματα, καὶ δεῖξαι, ὅτι ἡ τοῦ δωδεκαέδρου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἀποτομή.",
+        "en": "To construct a dodecahedron and comprehend it in a sphere, like the aforesaid figures, and to prove that the side of the dodecahedron is the irrational straight line called apotome.",
+        "cs": "Sestav dvanáctistěn a opiš kulí, jako již svrchu jmenované obrazce, a dokaž, že strana (hrana) dvanáctistěnu jest nezměrná, řečená úsečnice.",
+        "cs_mod": "Sestrojit pravidelný dvanáctistěn, opsat mu kouli stejně jako výše uvedeným tělesům a dokázat, že hrana dvanáctistěnu je iracionální úsečka zvaná apotomé (úsečnice).",
+        "step": 0,
+        "geom_step": 0,
+        "grc_lat": "dōdekaedron systēsasthai kai sphairai perilabein, hēi kai ta proeirēmena schēmata, kai deixai, hoti hē tou dōdekaedrou pleura alogos estin hē kaloumenē apotomē.",
+        "claim": "Sestrojit pravidelný dvanáctistěn, opsat mu kouli stejně jako výše uvedeným tělesům a dokázat, že…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BV"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "op_label": "Zadání (a · 1/3): Dvě kolmé stěny krychle a půlení jejich hran",
+        "tools": [
+          "bisectSeg",
+          "ruler"
+        ],
+        "grc": "Ἐκκείσθωσαν τοῦ προειρημένου κύβου δύο ἐπίπεδα πρὸς ὀρθὰς ἀλλήλοις τὰ ΑΒΓΔ, ΓΒΕΖ, καὶ τετμήσθω ἑκάστη τῶν ΑΒ, ΒΓ, ΓΔ, ΔΑ, ΕΖ, ΕΒ, ΖΓ πλευρῶν δίχα κατὰ τὰ Η, Θ, Κ, Λ, Μ, Ν, Ξ, καὶ ἐπεζεύχθωσαν αἱ ΗΚ, ΘΛ, ΜΘ, ΝΞ,",
+        "en": "Let ABCD, CBEF, two planes of the aforesaid cube at right angles to one another, be set out, let the sides AB, BC, CD, DA, EF, EB, FC be bisected at G, H, K, L, M, N, O respectively, let GK, HL, MH, NO be joined,",
+        "cs": "Mějme z krychle svrchu řečené (XIII. XV.) dvě roviny ABCD, CBEF, jež jsou na sobě kolmo, a přímky AB, BC, CD, DA, EF, EB, FC rozpolme v bodech G, H, K, L, M, N, O a veďme spojnice GK, HL, MH, NO,",
+        "cs_mod": "Vezměme dvě navzájem kolmé stěny ABCD, CBEF výše uvedené krychle (XIII.15), rozpulme jejich hrany AB, BC, CD, DA, EF, EB, FC po řadě v bodech G, H, K, L, M, N, O a narýsujme spojnice GK, HL, MH, NO;",
+        "step": 1,
+        "geom_step": 1,
+        "orig_group": "XIII.17#setting_out@1",
+        "orig_section": "setting_out",
+        "orig_label": "Zadání",
+        "substep_index": 1,
+        "substep_total": 3,
+        "grc_lat": "Ekkeisthōsan tou proeirēmenou kybou dyo epipeda pros orthas allēlois ta ABGD, GBEZ, kai tetmēsthō hekastē tōn AB, BG, GD, DA, EZ, EB, ZG pleurōn dicha kata ta Ē, TH, K, L, M, N, X, kai epezeuchthōsan hai ĒK, THL, MTH, NX,",
+        "claim": "Vezměme dvě navzájem kolmé stěny ABCD, CBEF výše uvedené krychle (XIII.15), rozpulme jejich hrany AB,…",
+        "focus": [
+          "tri:ABCD",
+          "tri:CBEF",
+          "seg:AB",
+          "seg:BC",
+          "seg:CD",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "op_label": "Zadání (b · 2/3): Zlatý řez polovičních příček NP, PO, HQ",
+        "tools": [
+          "goldenCut"
+        ],
+        "grc": "καὶ τετμήσθω ἑκάστη τῶν ΝΟ, ΟΞ, ΘΠ ἄκρον καὶ μέσον λόγον κατὰ τὰ Ρ, Σ, Τ σημεῖα, καὶ ἔστω αὐτῶν μείζονα τμήματα τὰ ΡΟ, ΟΣ, ΤΠ,",
+        "en": "let the straight lines NP, PO, HQ be cut in extreme and mean ratio at the points R, S, T respectively, and let RP, PS, TQ be their greater segments;",
+        "cs": "a každou z přímek NP, PO, HQ rozdělme v bodech R, S, T poměrem krajním a středním, a většími úsečkami jejich buďtež RP, PS, TQ,",
+        "cs_mod": "každou z úseček NP, PO, HQ rozdělme v bodech R, S, T v krajním a středním poměru (ve zlatém řezu), přičemž jejich většími částmi nechť jsou RP, PS, TQ;",
+        "step": 2,
+        "geom_step": 1,
+        "orig_group": "XIII.17#setting_out@1",
+        "orig_section": "setting_out",
+        "orig_label": "Zadání",
+        "substep_index": 2,
+        "substep_total": 3,
+        "grc_lat": "kai tetmēsthō hekastē tōn NO, OX, THP akron kai meson logon kata ta R, S, T sēmeia, kai estō autōn meizona tmēmata ta RO, OS, TP,",
+        "claim": "každou z úseček NP, PO, HQ rozdělme v bodech R, S, T v krajním a středním poměru (ve zlatém řezu),…",
+        "focus": [
+          "seg:HQ",
+          "seg:NP",
+          "seg:PO",
+          "seg:PS",
+          "seg:RP",
+          "seg:TQ"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "op_label": "Zadání (c · 3/3): Vztyčení vnějších kolmic RU, SV, TW a pětiúhelník UBWCV",
+        "tools": [
+          "planePerp",
+          "transferSeg"
+        ],
+        "grc": "καὶ ἀνεστάτωσαν ἀπὸ τῶν Ρ, Σ, Τ σημείων τοῖς τοῦ κύβου ἐπιπέδοις πρὸς ὀρθὰς ἐπὶ τὰ ἐκτὸς μέρη τοῦ κύβου αἱ ΡΥ, ΣΦ, ΤΧ, καὶ κείσθωσαν ἴσαι ταῖς ΡΟ, ΟΣ, ΤΠ, καὶ ἐπεζεύχθωσαν αἱ ΥΒ, ΒΧ, ΧΓ, ΓΦ, ΦΥ.",
+        "en": "from the points R, S, T let RU, SV, TW be set up at right angles to the planes of the cube towards the outside of the cube, let them be made equal to RP, PS, TQ, and let UB, BW, WC, CV, VU be joined.",
+        "cs": "a postavme v bodech R, S, T na rovinách krychlových na vnější strany té krychle kolmice RU, SV, TX, a ty buďte stejné s RP, PS, TQ, a veďme spojnice UB, BX, XC, CV, VU.",
+        "cs_mod": "z bodů R, S, T vztyčme kolmo k rovinám stěn krychle směrem vně krychle úsečky RU, SV, TW rovné úsečkám RP, PS, TQ a spojme vrcholy UB, BW, WC, CV, VU.",
+        "step": 3,
+        "geom_step": 1,
+        "orig_group": "XIII.17#setting_out@1",
+        "orig_section": "setting_out",
+        "orig_label": "Zadání",
+        "substep_index": 3,
+        "substep_total": 3,
+        "grc_lat": "kai anestatōsan apo tōn R, S, T sēmeiōn tois tou kybou epipedois pros orthas epi ta ektos merē tou kybou hai RY, SPH, TCH, kai keisthōsan isai tais RO, OS, TP, kai epezeuchthōsan hai YB, BCH, CHG, GPH, PHY.",
+        "claim": "z bodů R, S, T vztyčme kolmo k rovinám stěn krychle směrem vně krychle úsečky RU, SV, TW rovné…",
+        "focus": [
+          "seg:BW",
+          "seg:CV",
+          "seg:PS",
+          "seg:RP",
+          "seg:RU",
+          "seg:SV"
+        ]
+      },
+      {
+        "part": "specification",
+        "op_label": "Vymezení tvrzení: Rovnostrannost, rovinnost a rovnoúhlost pětiúhelníku UBWCV",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "λέγω, ὅτι τὸ ΥΒΧΓΦ πεντάγωνον ἰσόπλευρόν τε καὶ ἐν ἑνὶ ἐπιπέδῳ καὶ ἔτι ἰσογώνιόν ἐστιν.",
+        "en": "I say that the pentagon UBWCV is equilateral, and in one plane, and is further equiangular.",
+        "cs": "Pravím, že UBXCV jest pětiúhelník stejnostranný i v jediné rovině a spolu stejnoúhlý.",
+        "cs_mod": "Tvrdím, že pětiúhelník UBWCV je rovnostranný, leží v jedné rovině a je rovněž rovnoúhlý.",
+        "step": 4,
+        "geom_step": 1,
+        "grc_lat": "legō, hoti to YBChGPh pentagōnon isopleuron te kai en heni epipedōi kai eti isogōnion estin.",
+        "claim": "Tvrdím, že pětiúhelník UBWCV je rovnostranný, leží v jedné rovině a je rovněž rovnoúhlý.",
+        "focus": [
+          "tri:UBWCV"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Konstrukce: Pomocné spojnice RB, SB, VB",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "ἐπεζεύχθωσαν γὰρ αἱ ΡΒ, ΣΒ, ΦΒ.",
+        "en": "For let RB, SB, VB be joined.",
+        "cs": "Nuže veďme spojnice RB, SB, VB.",
+        "cs_mod": "Narýsujme totiž pomocné spojnice RB, SB, VB.",
+        "step": 5,
+        "geom_step": 2,
+        "grc_lat": "epezeuchthōsan gar hai RB, SB, PHB.",
+        "claim": "Narýsujme totiž pomocné spojnice RB, SB, VB.",
+        "focus": [
+          "seg:BV"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnostrannosti (1/3): Identita zlatého řezu na NP (XIII.4)",
+        "tools": [
+          "goldenIdent"
+        ],
+        "grc": "καὶ ἐπεὶ εὐθεῖα ἡ ΝΟ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Ρ, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ΡΟ, τὰ ἄρα ἀπὸ τῶν ΟΝ, ΝΡ τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΡΟ. ἴση δὲ ἡ μὲν ΟΝ τῇ ΝΒ, ἡ δὲ ΟΡ τῇ ΡΥ· τὰ ἄρα ἀπὸ τῶν ΒΝ, ΝΡ τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΡΥ.",
+        "en": "Then, since the straight line NP has been cut in extreme and mean ratio at R, and RP is the greater segment, therefore the squares on PN, NR are triple of the square on RP. [XIII. 4] But PN is equal to NB, and PR to RU; therefore the squares on BN, NR are triple of the square on RU.",
+        "cs": "A ježto přímka NP rozdělena v R poměrem krajním a středním a větší úsečkou jest RP, jest PN² + NR² = 3 RP² (XIII. IV.). A PN = NB, PR = RU, pročež BN² + NR² = 3 RU².",
+        "cs_mod": "Protože úsečka NP je v bodě R rozdělena v krajním a středním poměru a RP je její větší částí, rovná se součet čtverců nad PN a NR trojnásobku čtverce nad RP (podle XIII.4). Avšak PN = NB a PR = RU, takže součet čtverců nad BN a NR je trojnásobkem čtverce nad RU.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 22,
+        "grc_lat": "kai epei eutheia hē NO akron kai meson logon tetmētai kata to R, kai to meizon tmēma estin hē RO, ta ara apo tōn ON, NR triplasia esti tou apo tēs RO. isē de hē men ON tēi NB, hē de OR tēi RY; ta ara apo tōn BN, NR triplasia esti tou apo tēs RY.",
+        "claim": "Protože úsečka NP je v bodě R rozdělena v krajním a středním poměru a RP je její větší částí, rovná…",
+        "focus": [
+          "seg:NP",
+          "seg:RP",
+          "seg:RU"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnostrannosti (2/3): Pythagorova věta v △BNR a △BRU ⇒ BU = 2 RU",
+        "tools": [
+          "pythagoras",
+          "planePerp"
+        ],
+        "grc": "τοῖς δὲ ἀπὸ τῶν ΒΝ, ΝΡ τὸ ἀπὸ τῆς ΒΡ ἐστιν ἴσον· τὸ ἄρα ἀπὸ τῆς ΒΡ τριπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΡΥ· ὥστε τὰ ἀπὸ τῶν ΒΡ, ΡΥ τετραπλάσιά ἐστι τοῦ ἀπὸ τῆς ΡΥ. τοῖς δὲ ἀπὸ τῶν ΒΡ, ΡΥ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΒΥ· τὸ ἄρα ἀπὸ τῆς ΒΥ τετραπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΥΡ· διπλῆ ἄρα ἐστὶν ἡ ΒΥ τῆς ΡΥ.",
+        "en": "But the square on BR is equal to the squares on BN, NR; [I. 47] therefore the square on BR is triple of the square on RU; hence the squares on BR, RU are quadruple of the square on RU. But the square on BU is equal to the squares on BR, RU; therefore the square on BU is quadruple of the square on RU; therefore BU is double of RU.",
+        "cs": "Avšak BN² + NR² = BR²; tedy BR² = 3 RU². A tak BR² + RU² = 4 RU². Je však BR² + RU² = BU²; pročež BU² = 4 UR²; tedy BU = 2 RU.",
+        "cs_mod": "Podle Pythagorovy věty (I.47) se však čtverec nad BR rovná součtu čtverců nad BN a NR; čtverec nad BR je tedy trojnásobkem čtverce nad RU, a proto součet čtverců nad BR a RU je čtyřnásobkem čtverce nad RU. Součtu čtverců nad BR a RU je však roven čtverec nad BU; čtverec nad BU je tudíž čtyřnásobkem čtverce nad RU, odkud BU = 2 RU.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 22,
+        "grc_lat": "tois de apo tōn BN, NR to apo tēs BR estin ison; to ara apo tēs BR triplasion esti tou apo tēs RY; hōste ta apo tōn BR, RY tetraplasia esti tou apo tēs RY. tois de apo tōn BR, RY ison esti to apo tēs BY; to ara apo tēs BY tetraplasion esti tou apo tēs YR; diplē ara estin hē BY tēs RY.",
+        "claim": "Podle Pythagorovy věty (I.47) se však čtverec nad BR rovná součtu čtverců nad BN a NR; čtverec nad BR…",
+        "focus": [
+          "seg:RU",
+          "seg:UB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnostrannosti (3/3): Rovnost BU = UV a všech pěti stran BUVCW",
+        "tools": [
+          "planeParallel",
+          "pentagon"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ ΦΥ τῆς ΥΡ διπλῆ, ἐπειδήπερ καὶ ἡ ΣΡ τῆς ΟΡ, τουτέστι τῆς ΡΥ, ἐστι διπλῆ· ἴση ἄρα ἡ ΒΥ τῇ ΥΦ. ὁμοίως δὴ δειχθήσεται, ὅτι καὶ ἑκάστη τῶν ΒΧ, ΧΓ, ΓΦ ἑκατέρᾳ τῶν ΒΥ, ΥΦ ἐστιν ἴση. ἰσόπλευρον ἄρα ἐστὶ τὸ ΒΥΦΓΧ πεντάγωνον.",
+        "en": "But VU is also double of UR, inasmuch as SR is also double of PR, that is, of RU; therefore BU is equal to UV. Similarly it can be proved that each of the straight lines BW, WC, CV is also equal to each of the straight lines BU, UV. Therefore the pentagon BUVCW is equilateral.",
+        "cs": "Avšak též VU = 2 UR, poněvadž právě též SR = 2 PR (t. j. 2 RU); tedy BU = UV. Podobně zajisté dokážeme, že také BX, XC, CV jsou jednotlivě s BU i VU stejné. Tedy pětiúhelník BUVCX je stejnostranný.",
+        "cs_mod": "Zároveň je ale také VU dvojnásobkem UR, jelikož i SR je dvojnásobkem PR, tedy RU; platí proto BU = UV. Zcela analogicky lze dokázat, že i každá z úseček BW, WC, CV je rovna každé z úseček BU, UV. Pětiúhelník BUVCW je tedy rovnostranný.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 22,
+        "grc_lat": "esti de kai hē PHY tēs YR diplē, epeidēper kai hē SR tēs OR, toutesti tēs RY, esti diplē; isē ara hē BY tēi YPH. homoiōs dē deichthēsetai, hoti kai hekastē tōn BCH, CHG, GPH hekaterai tōn BY, YPH estin isē. isopleuron ara esti to BYPhNCh pentagōnon.",
+        "claim": "Zároveň je ale také VU dvojnásobkem UR, jelikož i SR je dvojnásobkem PR, tedy RU; platí proto BU =…",
+        "focus": [
+          "tri:BUVCW",
+          "seg:BW",
+          "seg:CV",
+          "seg:RP",
+          "seg:RS",
+          "seg:RU"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovinnosti (1/4): Pomocná rovnoběžka PX a spojnice XH, HW",
+        "tools": [
+          "parallel",
+          "ruler"
+        ],
+        "grc": "λέγω δή, ὅτι καὶ ἐν ἑνί ἐστιν ἐπιπέδῳ. ἤχθω γὰρ ἀπὸ τοῦ Ο ἑκατέρᾳ τῶν ΡΥ, ΣΦ παράλληλος ἐπὶ τὰ ἐκτὸς τοῦ κύβου μέρη ἡ ΟΨ, καὶ ἐπεζεύχθωσαν αἱ ΨΘ, ΘΧ· λέγω, ὅτι ἡ ΨΘΧ εὐθεῖά ἐστιν.",
+        "en": "I say next that it is also in one plane. For let PX be drawn from P parallel to each of the straight lines RU, SV and towards the outside of the cube, and let XH, HW be joined; I say that XHW is a straight line.",
+        "cs": "Pravím ovšem, že je též v jediné rovině. Nuže veďme z P na vnější stranu krychle s RU i s SV rovnoběžku PY a spojnice YH, HX; pravím, že YHX je přímka.",
+        "cs_mod": "Dále tvrdím, že tento pětiúhelník leží v jedné rovině. Veďme totiž ze středu stěny P směrem vně krychle úsečku PX rovnoběžnou s každou z úseček RU, SV a narýsujme spojnice XH, HW; tvrdím, že XHW tvoří jedinou přímku.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 22,
+        "grc_lat": "legō dē, hoti kai en heni estin epipedōi. ēchthō gar apo tou O hekaterai tōn RY, SPH parallēlos epi ta ektos tou kybou merē hē OPS, kai epezeuchthōsan hai PSTH, THCH; legō, hoti hē PSTHCH eutheia estin.",
+        "claim": "Dále tvrdím, že tento pětiúhelník leží v jedné rovině. Veďme totiž ze středu stěny P směrem vně…",
+        "focus": [
+          "tri:XHW",
+          "seg:HW",
+          "seg:PX",
+          "seg:RU",
+          "seg:SV",
+          "seg:XH"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovinnosti (2/4): Úměrnost HP : PX = WT : TH ze zlatého řezu HQ",
+        "tools": [
+          "goldenCut",
+          "ratioDef5"
+        ],
+        "grc": "ἐπεὶ γὰρ ἡ ΘΠ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Τ, καὶ τὸ μεῖζον αὐτῆς τμῆμά ἐστιν ἡ ΠΤ, ἔστιν ἄρα ὡς ἡ ΘΠ πρὸς τὴν ΠΤ, οὕτως ἡ ΠΤ πρὸς τὴν ΤΘ. ἴση δὲ ἡ μὲν ΘΠ τῇ ΘΟ, ἡ δὲ ΠΤ ἑκατέρᾳ τῶν ΤΧ, ΟΨ· ἔστιν ἄρα ὡς ἡ ΘΟ πρὸς τὴν ΟΨ, οὕτως ἡ ΧΤ πρὸς τὴν ΤΘ.",
+        "en": "For, since HQ has been cut in extreme and mean ratio at T, and QT is its greater segment, therefore, as HQ is to QT, so is QT to TH. But HQ is equal to HP, and QT to each of the straight lines TW, PX; therefore, as HP is to PX, so is WT to TH.",
+        "cs": "Neboť, ježto HQ jest rozdělena v T poměrem krajním a středním a větší její úsečkou jest QT, tedy HQ : QT = QT : TH. Avšak HQ = HP a QT = TX = PY; pročež HP : PY = XT : TH.",
+        "cs_mod": "Protože totiž úsečka HQ je v bodě T rozdělena v krajním a středním poměru a QT je její větší částí, platí úměra HQ : QT = QT : TH. Avšak HQ = HP a QT se rovná jak TW, tak PX; platí tedy HP : PX = WT : TH.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 22,
+        "grc_lat": "epei gar hē THP akron kai meson logon tetmētai kata to T, kai to meizon autēs tmēma estin hē PT, estin ara hōs hē THP pros tēn PT, houtōs hē PT pros tēn TTH. isē de hē men THP tēi THO, hē de PT hekaterai tōn TCH, OPS; estin ara hōs hē THO pros tēn OPS, houtōs hē CHT pros tēn TTH.",
+        "claim": "Protože totiž úsečka HQ je v bodě T rozdělena v krajním a středním poměru a QT je její větší částí,…",
+        "focus": [
+          "seg:HQ",
+          "seg:PX",
+          "seg:TQ",
+          "seg:TW"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovinnosti (3/4): Rovnoběžnost kolmic HP ∥ TW a TH ∥ PX (XI.6)",
+        "tools": [
+          "planePerp",
+          "planeParallel"
+        ],
+        "grc": "καί ἐστι παράλληλος ἡ μὲν ΘΟ τῇ ΤΧ· ἑκατέρα γὰρ αὐτῶν τῷ ΒΔ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν· ἡ δὲ ΤΘ τῇ ΟΨ· ἑκατέρα γὰρ αὐτῶν τῷ ΒΖ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+        "en": "And HP is parallel to TW, for each of them is at right angles to the plane BD; [XI. 6] and TH is parallel to PX, for each of them is at right angles to the plane BF. [id.]",
+        "cs": "A HP ∥ TX, neboť obě jsou na rovině BD kolmo; a TH ∥ PY, neboť obě jsou kolmo na rovině BF.",
+        "cs_mod": "Přitom je HP rovnoběžná s TW, neboť obě jsou kolmé k rovině stěny BD (podle XI.6); a TH je rovnoběžná s PX, neboť obě jsou kolmé k rovině stěny BF (podle XI.6).",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 22,
+        "grc_lat": "kai esti parallēlos hē men THO tēi TCH; hekatera gar autōn tōi BD epipedōi pros orthas estin; hē de TTH tēi OPS; hekatera gar autōn tōi BZ epipedōi pros orthas estin.",
+        "claim": "Přitom je HP rovnoběžná s TW, neboť obě jsou kolmé k rovině stěny BD (podle XI.6); a TH je rovnoběžná…",
+        "focus": [
+          "seg:PX",
+          "seg:TW"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovinnosti (4/4): Kolinearita XHW (VI.32) a rovinnost UBWCV (XI.1)",
+        "tools": [
+          "simSAS",
+          "planeParallel"
+        ],
+        "grc": "ἐὰν δὲ δύο τρίγωνα συντεθῇ κατὰ μίαν γωνίαν, ὡς τὰ ΨΟΘ, ΘΤΧ, τὰς δύο πλευρὰς ταῖς δυσὶν ἀνάλογον ἔχοντα, ὥστε τὰς ὁμολόγους αὐτῶν πλευρὰς καὶ παραλλήλους εἶναι, αἱ λοιπαὶ εὐθεῖαι ἐπʼ εὐθείας ἔσονται· ἐπʼ εὐθείας ἄρα ἐστὶν ἡ ΨΘ τῇ ΘΧ. πᾶσα δὲ εὐθεῖα ἐν ἑνί ἐστιν ἐπιπέδῳ· ἐν ἑνὶ ἄρα ἐπιπέδῳ ἐστὶ τὸ ΥΒΧΓΦ πεντάγωνον.",
+        "en": "But if two triangles, as XPH, HTW, which have two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining straight lines will be in a straight line; [VI. 32] therefore XH is in a straight line with HW. But every straight line is in one plane; [XI. 1] therefore the pentagon UBWCV is in one plane.",
+        "cs": "Když pak se dva trojúhelníky sestaví při jednom úhlu tak, jako YPH, HTX, a mají po dvou stranách úměrných, takže stejnolehlé strany jejich jsou také rovnoběžné, zbývající strany budou činiti přímku (VI. XXXII.); tedy YH činí s HX přímku. Každá však přímka jest v jediné rovině; tedy pětiúhelník UBXCV jest v jediné rovině.",
+        "cs_mod": "Sestaví-li se však dva trojúhelníky jako XPH a HTW u jednoho vrcholu tak, že mají dvě strany úměrné dvěma stranám a jejich odpovídající si strany jsou rovnoběžné, leží zbývající strany v téže přímce (podle VI.32); úsečka XH tedy leží v přímce s HW. Každá přímka však leží v jedné rovině (XI.1); pětiúhelník UBWCV proto leží celý v jedné rovině.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 22,
+        "grc_lat": "ean de dyo trigōna syntethēi kata mian gōnian, hōs ta PSOTH, THTCH, tas dyo pleuras tais dysin analogon echonta, hōste tas homologous autōn pleuras kai parallēlous einai, hai loipai eutheiai ep' eutheias esontai; ep' eutheias ara estin hē PSTH tēi THCH. pasa de eutheia en heni estin epipedōi; en heni ara epipedōi esti to YBChGPh pentagōnon.",
+        "claim": "Sestaví-li se však dva trojúhelníky jako XPH a HTW u jednoho vrcholu tak, že mají dvě strany úměrné…",
+        "focus": [
+          "tri:HTW",
+          "tri:UBWCV",
+          "tri:XPH",
+          "seg:HW",
+          "seg:XH"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnoúhlosti (1/5): Prodloužení zlatého řezu na NS (XIII.5 a XIII.4)",
+        "tools": [
+          "goldenCut",
+          "goldenIdent"
+        ],
+        "grc": "λέγω δή, ὅτι καὶ ἰσογώνιόν ἐστιν. ἐπεὶ γὰρ εὐθεῖα γραμμὴ ἡ ΝΟ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Ρ, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ΟΡ ἔστιν ἄρα ὡς συναμφότερος ἡ ΝΟ, ΟΡ πρὸς τὴν ΟΝ, οὕτως ἡ ΝΟ πρὸς τὴν ΟΡ , ἴση δὲ ἡ ΟΡ τῇ ΟΣ ἔστιν ἄρα ὡς ἡ ΣΝ πρὸς τὴν ΝΟ, οὕτως ἡ ΝΟ πρὸς τὴν ΟΣ , ἡ ΝΣ ἄρα ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Ο, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ΝΟ· τὰ ἄρα ἀπὸ τῶν ΝΣ, ΣΟ τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΝΟ.",
+        "en": "I say next that it is also equiangular. For, since the straight line NP has been cut in extreme and mean ratio at R, and PR is the greater segment, while PR is equal to PS, therefore NS has also been cut in extreme and mean ratio at P, and NP is the greater segment; [XIII. 5] therefore the squares on NS, SP are triple of the square on NP. [XIII. 4]",
+        "cs": "Pravím ovšem, že je také stejnoúhlý. Poněvadž totiž přímka NP jest rozdělena v R poměrem krajním a středním a větší úsečkou jest PR a PR = PS, tedy NS jest rozdělena v P poměrem krajním a středním a větší úsečkou jest NP (XIII. V.). Pročež NS² + SP² = 3 NP² (XIII. IV.).",
+        "cs_mod": "Dále tvrdím, že je tento pětiúhelník také rovnoúhlý. Protože je totiž úsečka NP v bodě R rozdělena v krajním a středním poměru, větší částí je PR a platí PR = PS, je také úsečka NS v bodě P rozdělena v krajním a středním poměru s větší částí NP (podle XIII.5); součet čtverců nad NS a SP je proto trojnásobkem čtverce nad NP (podle XIII.4).",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 22,
+        "grc_lat": "legō dē, hoti kai isogōnion estin. epei gar eutheia grammē hē NO akron kai meson logon tetmētai kata to R, kai to meizon tmēma estin hē OR estin ara hōs synamphoteros hē NO, OR pros tēn ON, houtōs hē NO pros tēn OR , isē de hē OR tēi OS estin ara hōs hē SN pros tēn NO, houtōs hē NO pros tēn OS , hē NS ara akron kai meson logon tetmētai kata to O, kai to meizon tmēma estin hē NO; ta ara apo tōn NS, SO triplasia esti tou apo tēs NO.",
+        "claim": "Dále tvrdím, že je tento pětiúhelník také rovnoúhlý. Protože je totiž úsečka NP v bodě R rozdělena v…",
+        "focus": [
+          "seg:NP",
+          "seg:PS",
+          "seg:RP"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnoúhlosti (2/5): Prostorová Pythagorova věta ⇒ úhlopříčka BV = BC",
+        "tools": [
+          "pythagoras",
+          "planePerp"
+        ],
+        "grc": "ἴση δὲ ἡ μὲν ΝΟ τῇ ΝΒ, ἡ δὲ ΟΣ τῇ ΣΦ· τὰ ἄρα ἀπὸ τῶν ΝΣ, ΣΦ τετράγωνα τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΝΒ· ὥστε τὰ ἀπὸ τῶν ΦΣ, ΣΝ, ΝΒ τετραπλάσιά ἐστι τοῦ ἀπὸ τῆς ΝΒ. τοῖς δὲ ἀπὸ τῶν ΣΝ, ΝΒ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΣΒ· τὰ ἄρα ἀπὸ τῶν ΒΣ, ΣΦ, τουτέστι τὸ ἀπὸ τῆς ΒΦ 1ὀρθὴ γὰρ ἡ ὑπὸ ΦΣΒ γωνία1, τετραπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΝΒ· διπλῆ ἄρα ἐστὶν ἡ ΦΒ τῆς ΒΝ. ἔστι δὲ καὶ ἡ ΒΓ τῆς ΒΝ διπλῆ· ἴση ἄρα ἐστὶν ἡ ΒΦ τῇ ΒΓ.",
+        "en": "But NP is equal to NB, and PS to SV; therefore the squares on NS, SV are triple of the square on NB; hence the squares on VS, SN, NB are quadruple of the square on NB. But the square on SB is equal to the squares on SN, NB; therefore the squares on BS, SV, that is, the square on BV —for the angle VSB is right—is quadruple of the square on NB; therefore VB is double of BN. But BC is also double of BN; therefore BV is equal to BC.",
+        "cs": "Avšak NP = NB a PS = SV; tedy NS² + SV² = 3 NB²; a tak VS² + SN² + NB² = 4 NB². Avšak SN² + NB² = SB²; pročež BS² + SV² (t. j. BV², neboť ∠VSB = R) = 4 NB²; tedy BV = 2 NB. Také však BC = 2 BN, pročež BV = BC.",
+        "cs_mod": "Avšak NP = NB a PS = SV; součet čtverců nad NS a SV je tedy trojnásobkem čtverce nad NB, takže součet čtverců nad VS, SN a NB je čtyřnásobkem čtverce nad NB. Součtu čtverců nad SN a NB se ale rovná čtverec nad SB; proto součet čtverců nad BS a SV — neboli čtverec nad BV, neboť úhel ∠VSB je pravý — je čtyřnásobkem čtverce nad NB, odkud VB = 2 BN. Zároveň je však i hrana krychle BC dvojnásobkem BN; platí tedy BV = BC.",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 22,
+        "grc_lat": "isē de hē men NO tēi NB, hē de OS tēi SPH; ta ara apo tōn NS, SPH tetragōna triplasia esti tou apo tēs NB; hōste ta apo tōn PHS, SN, NB tetraplasia esti tou apo tēs NB. tois de apo tōn SN, NB ison esti to apo tēs SB; ta ara apo tōn BS, SPH, toutesti to apo tēs BPH 1orthē gar hē hypo PHSB gōnia1, tetraplasion esti tou apo tēs NB; diplē ara estin hē PHB tēs BN. esti de kai hē BG tēs BN diplē; isē ara estin hē BPH tēi BG.",
+        "claim": "Avšak NP = NB a PS = SV; součet čtverců nad NS a SV je tedy trojnásobkem čtverce nad NB, takže součet…",
+        "focus": [
+          "ang:VSB",
+          "seg:BC",
+          "seg:BV",
+          "seg:NP",
+          "seg:PS",
+          "seg:SV"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnoúhlosti (3/5): Shodnost SSS (I.8) ⇒ rovnost tří úhlů ∠BWC = ∠BUV = ∠UVC",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΒΥ, ΥΦ δυσὶ ταῖς ΒΧ, ΧΓ ἴσαι εἰσίν, καὶ βάσις ἡ ΒΦ βάσει τῇ ΒΓ ἴση, γωνία ἄρα ἡ ὑπὸ ΒΥΦ γωνίᾳ τῇ ὑπὸ ΒΧΓ ἐστιν ἴση. ὁμοίως δὴ δείξομεν, ὅτι καὶ ἡ ὑπὸ ΥΦΓ γωνία ἴση ἐστὶ τῇ ὑπὸ ΒΧΓ· αἱ ἄρα ὑπὸ ΒΧΓ, ΒΥΦ, ΥΦΓ τρεῖς γωνίαι ἴσαι ἀλλήλαις εἰσίν.",
+        "en": "And, since the two sides BU, UV are equal to the two sides BW, WC, and the base BV is equal to the base BC, therefore the angle BUV is equal to the angle BWC. [I. 8] Similarly we can prove that the angle UVC is also equal to the angle BWC; therefore the three angles BWC, BUV, UVC are equal to one another.",
+        "cs": "A ježto dvě přímky BU, UV jsou střídavě stejné se dvěma BX, XC i základna BV = BC, tedy ∠BUV = ∠BXC. Podobně zajisté dokážeme, že též ∠UVC = ∠BXC; pročež ∠BXC, ∠BUV, ∠UVC navzájem jsou si rovny.",
+        "cs_mod": "A protože dvě strany BU, UV jsou po řadě rovny dvěma stranám BW, WC a základna BV je rovna základně BC, je úhel ∠BUV roven úhlu ∠BWC (podle věty sss, I.8). Obdobně dokážeme, že také úhel ∠UVC je roven úhlu ∠BWC; tři vnitřní úhly ∠BWC, ∠BUV, ∠UVC jsou si tedy navzájem rovny.",
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 22,
+        "grc_lat": "kai epei dyo hai BY, YPH dysi tais BCH, CHG isai eisin, kai basis hē BPH basei tēi BG isē, gōnia ara hē hypo BYPH gōniai tēi hypo BCHG estin isē. homoiōs dē deixomen, hoti kai hē hypo YPHG gōnia isē esti tēi hypo BCHG; hai ara hypo BCHG, BYPH, YPHG treis gōniai isai allēlais eisin.",
+        "claim": "A protože dvě strany BU, UV jsou po řadě rovny dvěma stranám BW, WC a základna BV je rovna základně…",
+        "focus": [
+          "ang:BUV",
+          "ang:BWC",
+          "ang:UVC",
+          "seg:BC",
+          "seg:BV",
+          "seg:BW"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnoúhlosti (4/5): Rovnoúhlost pětiúhelníku BUVCW podle XIII.7",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "ἐὰν δὲ πενταγώνου ἰσοπλεύρου αἱ τρεῖς γωνίαι ἴσαι ἀλλήλαις ὦσιν, ἰσογώνιον ἔσται τὸ πεντάγωνον· ἰσογώνιον ἄρα ἐστὶ τὸ ΒΥΦΓΧ πεντάγωνον. ἐδείχθη δὲ καὶ ἰσόπλευρον· τὸ ἄρα ΒΥΦΓΧ πεντάγωνον ἰσόπλευρόν ἐστι καὶ ἰσογώνιον, καί ἐστιν ἐπὶ μιᾶς τοῦ κύβου πλευρᾶς τῆς ΒΓ.",
+        "en": "But if in an equilateral pentagon three angles are equal to one another, the pentagon will be equiangular, [XIII. 7] therefore the pentagon BUVCW is equiangular. And it was also proved equilateral; therefore the pentagon BUVCW is equilateral and equiangular, and it is on one side BC of the cube.",
+        "cs": "Když pak jsou v pětiúhelníku stejnostranném tři úhly navzájem stejné, ten pětiúhelník bude stejnoúhlý (XIII. VII.); tedy pětiúhelník BUVCX je stejnoúhlý. Bylo však dokázáno, že také stejnostranný; pročež pětiúhelník BUVCX je stejnostranný i stejnoúhlý, a sestrojen jest na jedné straně (hraně) krychlové BC.",
+        "cs_mod": "Jsou-li však v rovnostranném pětiúhelníku tři úhly sobě rovny, je celý pětiúhelník rovnoúhlý (podle XIII.7); pětiúhelník BUVCW je tedy rovnoúhlý. Bylo již přitom dokázáno, že je i rovnostranný; pětiúhelník BUVCW sestrojený nad jednou hranou krychle BC je tudíž pravidelný (rovnostranný i rovnoúhlý).",
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 11,
+        "substep_total": 22,
+        "grc_lat": "ean de pentagōnou isopleurou hai treis gōniai isai allēlais ōsin, isogōnion estai to pentagōnon; isogōnion ara esti to BYPhNCh pentagōnon. edeichthē de kai isopleuron; to ara BYPhNCh pentagōnon isopleuron esti kai isogōnion, kai estin epi mias tou kybou pleuras tēs BG.",
+        "claim": "Jsou-li však v rovnostranném pětiúhelníku tři úhly sobě rovny, je celý pětiúhelník rovnoúhlý (podle…",
+        "focus": [
+          "tri:BUVCW",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz rovnoúhlosti (5/5): Uzavření dvanácti pětiúhelníkových stěn dvanáctistěnu",
+        "tools": [
+          "platonicSolid",
+          "solidAngle"
+        ],
+        "grc": "ἐὰν ἄρα ἐφʼ ἑκάστης τῶν τοῦ κύβου δώδεκα πλευρῶν τὰ αὐτὰ κατασκευάσωμεν, συσταθήσεταί τι σχῆμα στερεὸν ὑπὸ δώδεκα πενταγώνων ἰσοπλεύρων τε καὶ ἰσογωνίων περιεχόμενον, ὃ καλεῖται δωδεκάεδρον.",
+        "en": "Therefore, if we make the same construction in the case of each of the twelve sides of the cube, a solid figure will have been constructed which is contained by twelve equilateral and equiangular pentagons, and which is called a dodecahedron.",
+        "cs": "Když tedy na každé z dvanácti hran krychlových upravíme totéž, sestaven bude jakýsi útvar tělesový, omezený dvanácti stejnostrannými a stejnoúhlými pětiúhelníky, jenž slove dvanáctistěn.",
+        "cs_mod": "Provedeme-li tedy tutéž konstrukci nad každou z dvanácti hran krychle, vznikne prostorové těleso ohraničené dvanácti rovnostrannými a rovnoúhlými pětiúhelníky, které se nazývá dvanáctistěn (dodekaedr).",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 12,
+        "substep_total": 22,
+        "grc_lat": "ean ara eph' hekastēs tōn tou kybou dōdeka pleurōn ta auta kataskeuasōmen, systathēsetai ti schēma stereon hypo dōdeka pentagōnōn isopleurōn te kai isogōniōn periechomenon, ho kaleitai dōdekaedron.",
+        "claim": "Provedeme-li tedy tutéž konstrukci nad každou z dvanácti hran krychle, vznikne prostorové těleso…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BV"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Opsání koulí (1/6): Prodloužení XP dovnitř krychle na tělesovou úhlopříčku (XI.38)",
+        "tools": [
+          "ruler",
+          "parallelepiped"
+        ],
+        "grc": "δεῖ δὴ αὐτὸ καὶ σφαίρᾳ περιλαβεῖν τῇ δοθείσῃ καὶ δεῖξαι, ὅτι ἡ τοῦ δωδεκαέδρου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἀποτομή. Ἐκβεβλήσθω γὰρ ἡ ΨΟ, καὶ ἔστω ἡ ΨΩ· συμβάλλει ἄρα ἡ ΟΩ τῇ τοῦ κύβου διαμέτρῳ, καὶ δίχα τέμνουσιν ἀλλήλας· τοῦτο γὰρ δέδεικται ἐν τῷ παρατελεύτῳ θεωρήματι τοῦ ἑνδεκάτου βιβλίου.",
+        "en": "It is then required to comprehend it in the given sphere, and to prove that the side of the dodecahedron is the irrational straight line called apotome. For let XP be produced, and let the produced straight line be XZ; therefore PZ meets the diameter of the cube, and they bisect one another, for this has been proved in the last theorem but one of the eleventh book. [XI. 38]",
+        "cs": "Má se tedy též opsati danou kulí a dokázati, že hrana toho dvanáctistěnu jest nezměrná, řečená úsečnice. Nuže prodlužme YP do Z; stýká se tedy PZ s průměrem (úhlopříčkovým) té krychle a ty navzájem se půlí; to bylo totiž v předposlední poučce knihy jedenácté dokázáno (XI. XXXVIII.).",
+        "cs_mod": "Zbývá tedy opsat dvanáctistěnu danou kouli a dokázat, že jeho hrana je iracionální úsečka zvaná apotomé. Prodlužme přímku XP dovnitř krychle v úsečku XZ; úsečka PZ pak protíná tělesovou úhlopříčku krychle a obě se navzájem půlí, jak bylo dokázáno v předposlední větě jedenácté knihy (XI.38).",
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 13,
+        "substep_total": 22,
+        "grc_lat": "dei dē auto kai sphairai perilabein tēi dotheisēi kai deixai, hoti hē tou dōdekaedrou pleura alogos estin hē kaloumenē apotomē. Ekbeblēsthō gar hē PSO, kai estō hē PSŌ; symballei ara hē OŌ tēi tou kybou diametrōi, kai dicha temnousin allēlas; touto gar dedeiktai en tōi parateleutōi theōrēmati tou hendekatou bibliou.",
+        "claim": "Zbývá tedy opsat dvanáctistěnu danou kouli a dokázat, že jeho hrana je iracionální úsečka zvaná…",
+        "focus": [
+          "seg:PX"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Opsání koulí (2/6): Střed koule Z, polovina hrany ZP a spojnice UZ",
+        "tools": [
+          "bisectSeg",
+          "ruler"
+        ],
+        "grc": "τεμνέτωσαν κατὰ τὸ Ω· τὸ Ω ἄρα κέντρον ἐστὶ τῆς σφαίρας τῆς περιλαμβανούσης τὸν κύβον, καὶ ἡ ΩΟ ἡμίσεια τῆς πλευρᾶς τοῦ κύβου. ἐπεζεύχθω δὴ ἡ ΥΩ.",
+        "en": "Let them cut at Z; therefore Z is the centre of the sphere which comprehends the cube, and ZP is half of the side of the cube. Let UZ be joined.",
+        "cs": "Stýkejte se v Z; pročež Z je střed koule, objímající krychli, a ZP jest polovina krychlové hrany. Veďme tedy spojnici UZ.",
+        "cs_mod": "Nechť se protínají v bodě Z; bod Z je tedy středem koule opsané krychli a ZP se rovná polovině hrany krychle. Narýsujme spojnici UZ.",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 14,
+        "substep_total": 22,
+        "grc_lat": "temnetōsan kata to Ō; to Ō ara kentron esti tēs sphairas tēs perilambanousēs ton kybon, kai hē ŌO hēmiseia tēs pleuras tou kybou. epezeuchthō dē hē YŌ.",
+        "claim": "Nechť se protínají v bodě Z; bod Z je tedy středem koule opsané krychli a ZP se rovná polovině hrany…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BV"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Opsání koulí (3/6): Identita zlatého řezu (XIII.4) ⇒ ZX² + XU² = 3 NP²",
+        "tools": [
+          "goldenIdent",
+          "transferSeg"
+        ],
+        "grc": "καὶ ἐπεὶ εὐθεῖα γραμμὴ ἡ ΝΣ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Ο, καὶ τὸ μεῖζον αὐτῆς τμῆμά ἐστιν ἡ ΝΟ, τὰ ἄρα ἀπὸ τῶν ΝΣ, ΣΟ τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΝΟ. ἴση δὲ ἡ μὲν ΝΣ τῇ ΨΩ, ἐπειδήπερ καὶ ἡ μὲν ΝΟ τῇ ΟΩ ἐστιν ἴση, ἡ δὲ ΨΟ τῇ ΟΣ. ἀλλὰ μὴν καὶ ἡ ΟΣ τῇ ΨΥ, ἐπεὶ καὶ τῇ ΡΟ· τὰ ἄρα ἀπὸ τῶν ΩΨ, ΨΥ τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΝΟ.",
+        "en": "Now, since the straight line NS has been cut in extreme and mean ratio at P, and NP is its greater segment, therefore the squares on NS, SP are triple of the square on NP. [XIII. 4] But NS is equal to XZ, inasmuch as NP is also equal to PZ, and XP to PS. But further PS is also equal to XU, since it is also equal to RP; therefore the squares on ZX, XU are triple of the square on NP.",
+        "cs": "A ježto přímka NS rozdělena jest v P poměrem krajním a středním a její větší úsečkou jest NP, tedy NS² + SP² = 3 NP². A NS = YZ, ježto právě též NP = PZ a YP = PS. Avšak zajisté i PS = YU, ježto také PS = RP; pročež ZY² + YU² = 3 NP².",
+        "cs_mod": "Protože úsečka NS je v bodě P rozdělena v krajním a středním poměru a její větší částí je NP, rovná se součet čtverců nad NS a SP trojnásobku čtverce nad NP (podle XIII.4). Přitom NS = XZ, jelikož NP = PZ a XP = PS, a dále PS = XU, neboť PS = RP; součet čtverců nad ZX a XU je tedy trojnásobkem čtverce nad NP.",
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 15,
+        "substep_total": 22,
+        "grc_lat": "kai epei eutheia grammē hē NS akron kai meson logon tetmētai kata to O, kai to meizon autēs tmēma estin hē NO, ta ara apo tōn NS, SO triplasia esti tou apo tēs NO. isē de hē men NS tēi PSŌ, epeidēper kai hē men NO tēi OŌ estin isē, hē de PSO tēi OS. alla mēn kai hē OS tēi PSY, epei kai tēi RO; ta ara apo tōn ŌPS, PSY triplasia esti tou apo tēs NO.",
+        "claim": "Protože úsečka NS je v bodě P rozdělena v krajním a středním poměru a její větší částí je NP, rovná…",
+        "focus": [
+          "seg:NP",
+          "seg:PS",
+          "seg:PX",
+          "seg:RP"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Opsání koulí (4/6): Pythagorova věta pro UZ² a porovnání s koulí krychle (XIII.15)",
+        "tools": [
+          "pythagoras",
+          "platonicSolid"
+        ],
+        "grc": "τοῖς δὲ ἀπὸ τῶν ΩΨ, ΨΥ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΥΩ· τὸ ἄρα ἀπὸ τῆς ΥΩ τριπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΝΟ. ἔστι δὲ καὶ ἡ ἐκ τοῦ κέντρου τῆς σφαίρας τῆς περιλαμβανούσης τὸν κύβον δυνάμει τριπλασίων τῆς ἡμισείας τῆς τοῦ κύβου πλευρᾶς· προδέδεικται γὰρ κύβον συστήσασθαι καὶ σφαίρᾳ περιλαβεῖν καὶ δεῖξαι, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει τριπλασίων ἐστὶ τῆς πλευρᾶς τοῦ κύβου.",
+        "en": "But the square on UZ is equal to the squares on ZX, XU; therefore the square on UZ is triple of the square on NP. But the square on the radius of the sphere which comprehends the cube is also triple of the square on the half of the side of the cube, for it has previously been shown how to construct a cube and comprehend it in a sphere, and to prove that the square on the diameter of the sphere is triple of the square on the side of the cube. [XIII. 15]",
+        "cs": "A ZY² + YU² = UZ²; tedy UZ² = 3 NP². Také však čtverec z poloměru koule, objímající krychli, je třikrát větší nežli čtverec z poloviční krychlové hrany; neboť svrchu jsme ukázali, jak sestrojiti krychli a opsati kulí a dokázati, že čtverec z průměru kulového jest třikrát větší nežli čtverec hrany krychlové (XIII. XV.).",
+        "cs_mod": "Součtu čtverců nad ZX a XU se však rovná čtverec nad UZ; čtverec nad UZ je tudíž trojnásobkem čtverce nad NP. Také čtverec nad poloměrem koule opsané krychli je však trojnásobkem čtverce nad polovinou hrany krychle, neboť již dříve bylo ukázáno, jak sestrojit krychli, opsat jí kouli a dokázat, že čtverec nad průměrem koule je trojnásobkem čtverce nad hranou krychle (XIII.15).",
+        "step": 21,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 16,
+        "substep_total": 22,
+        "grc_lat": "tois de apo tōn ŌPS, PSY ison esti to apo tēs YŌ; to ara apo tēs YŌ triplasion esti tou apo tēs NO. esti de kai hē ek tou kentrou tēs sphairas tēs perilambanousēs ton kybon dynamei triplasiōn tēs hēmiseias tēs tou kybou pleuras; prodedeiktai gar kybon systēsasthai kai sphairai perilabein kai deixai, hoti hē tēs sphairas diametros dynamei triplasiōn esti tēs pleuras tou kybou.",
+        "claim": "Součtu čtverců nad ZX a XU se však rovná čtverec nad UZ; čtverec nad UZ je tudíž trojnásobkem čtverce…",
+        "focus": [
+          "seg:NP"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Opsání koulí (5/6): Poměr polovin k celkům ⇒ vzdálenost UZ je rovna poloměru koule",
+        "tools": [
+          "equimultiple",
+          "bisectSeg"
+        ],
+        "grc": "εἰ δὲ ὅλη τῆς ὅλης, καὶ ἡ ἡμίσεια τῆς ἡμισείας· καί ἐστιν ἡ ΝΟ ἡμίσεια τῆς τοῦ κύβου πλευρᾶς· ἡ ἄρα ΥΩ ἴση ἐστὶ τῇ ἐκ τοῦ κέντρου τῆς σφαίρας τῆς περιλαμβανούσης τὸν κύβον.",
+        "en": "But, if whole is so related to whole, so is half to half also; and NP is half of the side of the cube; therefore UZ is equal to the radius of the sphere which comprehends the cube.",
+        "cs": "A jak tomu se čtverci z celků, tak se čtverci z polovin. I jest NP polovina krychlové hrany; tedy UZ je stejná s poloměrem koule, objímající krychli.",
+        "cs_mod": "Platí-li tento vztah pro čtverce celků, platí stejně i pro čtverce jejich polovin; a protože NP je polovinou hrany krychle, rovná se UZ poloměru koule opsané krychli.",
+        "step": 22,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 17,
+        "substep_total": 22,
+        "grc_lat": "ei de holē tēs holēs, kai hē hēmiseia tēs hēmiseias; kai estin hē NO hēmiseia tēs tou kybou pleuras; hē ara YŌ isē esti tēi ek tou kentrou tēs sphairas tēs perilambanousēs ton kybon.",
+        "claim": "Platí-li tento vztah pro čtverce celků, platí stejně i pro čtverce jejich polovin; a protože NP je…",
+        "focus": [
+          "seg:NP"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Opsání koulí (6/6): Všech 20 vrcholů dvanáctistěnu leží na dané kulové ploše",
+        "tools": [
+          "compass",
+          "platonicSolid"
+        ],
+        "grc": "καί ἐστι τὸ Ω κέντρον τῆς σφαίρας τῆς περιλαμβανούσης τὸν κύβον· τὸ Υ ἄρα σημεῖον πρὸς τῇ ἐπιφανείᾳ ἐστὶ τῆς σφαίρας. ὁμοίως δὴ δείξομεν, ὅτι καὶ ἑκάστη τῶν λοιπῶν γωνιῶν τοῦ δωδεκαέδρου πρὸς τῇ ἐπιφανείᾳ ἐστὶ τῆς σφαίρας· περιείληπται ἄρα τὸ δωδεκάεδρον τῇ δοθείσῃ σφαίρᾳ.",
+        "en": "And Z is the centre of the sphere which comprehends the cube; therefore the point U is on the surface of the sphere. Similarly we can prove that each of the remaining angles of the dodecahedron is also on the surface of the sphere; therefore the dodecahedron has been comprehended in the given sphere.",
+        "cs": "A Z je střed koule, která objímá krychli; pročež bod U jest na obvodě kulovém. Podobně zajisté dokážeme, že též ostatní úhly (tělesové, t. j. rohy) dvanáctistěnu jsou na obvodě kulovém; tedy dvanáctistěn jest opsán danou kulí.",
+        "cs_mod": "Bod Z je přitom středem koule opsané krychli, a proto vrchol U leží na kulové ploše. Obdobně dokážeme, že i každý ze zbývajících vrcholů dvanáctistěnu leží na téže kulové ploše; dvanáctistěn je tedy vepsán do dané koule.",
+        "step": 23,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 18,
+        "substep_total": 22,
+        "grc_lat": "kai esti to Ō kentron tēs sphairas tēs perilambanousēs ton kybon; to Y ara sēmeion pros tēi epiphaneiai esti tēs sphairas. homoiōs dē deixomen, hoti kai hekastē tōn loipōn gōniōn tou dōdekaedrou pros tēi epiphaneiai esti tēs sphairas; perieilēptai ara to dōdekaedron tēi dotheisēi sphairai.",
+        "claim": "Bod Z je přitom středem koule opsané krychli, a proto vrchol U leží na kulové ploše. Obdobně…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BV"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Iracionalita hrany (1/4): Zlatý řez celé hrany krychle NO z polovin NP, PO",
+        "tools": [
+          "goldenCut"
+        ],
+        "grc": "λέγω δή, ὅτι ἡ τοῦ δωδεκαέδρου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἀποτομή. ἐπεὶ γὰρ τῆς ΝΟ ἄκρον καὶ μέσον λόγον τετμημένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΡΟ, τῆς δὲ ΟΞ ἄκρον καὶ μέσον λόγον τετμημένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΟΣ, ὅλης ἄρα τῆς ΝΞ ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΡΣ.",
+        "en": "I say next that the side of the dodecahedron is the irrational straight line called apotome. For since, when NP has been cut in extreme and mean ratio, RP is the greater segment, and, when PO has been cut in extreme and mean ratio, PS is the greater segment, therefore, when the whole NO is cut in extreme and mean ratio, RS is the greater segment.",
+        "cs": "Pravím již, že hrana dvanáctistěnu jest nezměrná, řečená úsečnice. Neboť, ježto NP jest rozdělena poměrem krajním a středním a větší úsečkou jest RP a ježto PO jest rozdělena poměrem krajním a středním a větší úsečkou jest PS, když se tedy rozdělí celá NO poměrem krajním a středním, větší úsečkou jest RS.",
+        "cs_mod": "Nakonec tvrdím, že hrana dvanáctistěnu je iracionální úsečka zvaná apotomé (úsečnice). Protože je totiž při rozdělení NP v krajním a středním poměru větší částí RP a při rozdělení PO v krajním a středním poměru větší částí PS, je při rozdělení celé úsečky NO v krajním a středním poměru větší částí RS.",
+        "step": 24,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 19,
+        "substep_total": 22,
+        "grc_lat": "legō dē, hoti hē tou dōdekaedrou pleura alogos estin hē kaloumenē apotomē. epei gar tēs NO akron kai meson logon tetmēmenēs to meizon tmēma estin hē RO, tēs de OX akron kai meson logon tetmēmenēs to meizon tmēma estin hē OS, holēs ara tēs NX akron kai meson logon temnomenēs to meizon tmēma estin hē RS.",
+        "claim": "Nakonec tvrdím, že hrana dvanáctistěnu je iracionální úsečka zvaná apotomé (úsečnice). Protože je…",
+        "focus": [
+          "seg:NO",
+          "seg:NP",
+          "seg:PO",
+          "seg:PS",
+          "seg:RP",
+          "seg:RS"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Iracionalita hrany (2/4): Ověření úměry dvojnásobků podle V.15",
+        "tools": [
+          "equimultiple",
+          "goldenCut"
+        ],
+        "grc": "οἷον ἐπεί ἐστιν ὡς ἡ ΝΟ πρὸς τὴν ΟΡ, ἡ ΟΡ πρὸς τὴν ΡΝ, καὶ τὰ διπλάσια· τὰ γὰρ μέρη τοῖς ἰσάκις πολλαπλασίοις τὸν αὐτὸν ἔχει λόγον· ὡς ἄρα ἡ ΝΞ πρὸς τὴν ΡΣ, οὕτως ἡ ΡΣ πρὸς συναμφότερον τὴν ΝΡ, ΣΞ. μείζων δὲ ἡ ΝΞ τῆς ΡΣ· μείζων ἄρα καὶ ἡ ΡΣ συναμφοτέρου τῆς ΝΡ, ΣΞ· ἡ ΝΞ ἄρα ἄκρον καὶ μέσον λόγον τέτμηται, καὶ τὸ μεῖζον αὐτῆς τμῆμά ἐστιν ἡ ΡΣ.",
+        "en": "[Thus, since, as NP is to PR, so is PR to RN, the same is true of the doubles also, for parts have the same ratio as their equimultiples; [V. 15] therefore as NO is to RS, so is RS to the sum of NR, SO. But NO is greater than RS; therefore RS is also greater than the sum of NR, SO; therefore NO has been cut in extreme and mean ratio, and RS is its greater segment.]",
+        "cs": "A tak, ježto NP : PR = PR : RN, tak i dvojnásobky, neboť díly mají se k sobě stejným poměrem jako násobky; tedy NO : RS = RS : (NR + SO). Avšak NO > RS; pročež také RS > (NR + SO); tedy NO rozdělena jest poměrem krajním a středním a větší její úsečkou jest RS.",
+        "cs_mod": "Neboť jelikož platí NP : PR = PR : RN, platí totéž i pro dvojnásobky, protože části mají týž poměr jako jejich stejnonásobky (podle V.15); platí tedy NO : RS = RS : (NR + SO). A protože NO > RS, je také RS > NR + SO; úsečka NO je tudíž rozdělena v krajním a středním poměru a její větší částí je RS.",
+        "step": 25,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 20,
+        "substep_total": 22,
+        "grc_lat": "hoion epei estin hōs hē NO pros tēn OR, hē OR pros tēn RN, kai ta diplasia; ta gar merē tois isakis pollaplasiois ton auton echei logon; hōs ara hē NX pros tēn RS, houtōs hē RS pros synamphoteron tēn NR, SX. meizōn de hē NX tēs RS; meizōn ara kai hē RS synamphoterou tēs NR, SX; hē NX ara akron kai meson logon tetmētai, kai to meizon autēs tmēma estin hē RS.",
+        "claim": "Neboť jelikož platí NP : PR = PR : RN, platí totéž i pro dvojnásobky, protože části mají týž poměr…",
+        "focus": [
+          "seg:NO",
+          "seg:NP",
+          "seg:RP",
+          "seg:RS"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Iracionalita hrany (3/4): Rovnost RS = UV a racionalita (ve čtverci) hrany krychle NO",
+        "tools": [
+          "transferSeg",
+          "commensurable"
+        ],
+        "grc": "ἴση δὲ ἡ ΡΣ τῇ ΥΦ· τῆς ἄρα ΝΞ ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΥΦ. καὶ ἐπεὶ ῥητή ἐστιν ἡ τῆς σφαίρας διάμετρος καί ἐστι δυνάμει τριπλασίων τῆς τοῦ κύβου πλευρᾶς, ῥητὴ ἄρα ἐστὶν ἡ ΝΞ πλευρὰ οὖσα τοῦ κύβου.",
+        "en": "But RS is equal to UV; therefore, when NO is cut in extreme and mean ratio, UV is the greater segment. And, since the diameter of the sphere is rational, and the square on it is triple of the square on the side of the cube, therefore NO, being a side of the cube, is rational.",
+        "cs": "Avšak RS = UV; když se tedy NO rozdělí poměrem krajním a středním, větší úsečkou jest UV. A ježto průměr té koule je změrný a čtverec jeho je třikrát větší nežli čtverec hrany krychlové, tedy NO, jsouc rovna hraně krychlové, je změrná.",
+        "cs_mod": "Úsečka RS je však rovna hraně dvanáctistěnu UV; rozdělí-li se tedy NO v krajním a středním poměru, je její větší částí UV. A protože průměr dané koule je racionální a čtverec nad ním je trojnásobkem čtverce nad hranou krychle, je i úsečka NO jakožto hrana krychle racionální (ve čtverci, Def.X.3).",
+        "step": 26,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 21,
+        "substep_total": 22,
+        "grc_lat": "isē de hē RS tēi YPH; tēs ara NX akron kai meson logon temnomenēs to meizon tmēma estin hē YPH. kai epei rhētē estin hē tēs sphairas diametros kai esti dynamei triplasiōn tēs tou kybou pleuras, rhētē ara estin hē NX pleura ousa tou kybou.",
+        "claim": "Úsečka RS je však rovna hraně dvanáctistěnu UV; rozdělí-li se tedy NO v krajním a středním poměru, je…",
+        "focus": [
+          "seg:NO",
+          "seg:RS",
+          "seg:VU"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Iracionalita hrany (4/4): Hrana dvanáctistěnu UV je iracionální apotomé (XIII.6)",
+        "tools": [
+          "goldenCut",
+          "apotome"
+        ],
+        "grc": "ἐὰν δὲ ῥητὴ γραμμὴ ἄκρον καὶ μέσον λόγον τμηθῇ, ἑκάτερον τῶν τμημάτων ἄλογός ἐστιν ἀποτομή. ἡ ΥΦ ἄρα πλευρὰ οὖσα τοῦ δωδεκαέδρου ἄλογός ἐστιν ἀποτομή.",
+        "en": "[But if a rational line be cut in extreme and mean ratio, each of the segments is an irrational apotome.] Therefore UV, being a side of the dodecahedron, is an irrational apotome. [XIII. 6]",
+        "cs": "Když pak se přímka změrná rozdělí poměrem krajním a středním, ta i ona úsečka jest nezměrná úsečnice (XIII. VI., X. LXXIII.). Pročež UV, jsouc hranou dvanáctistěnu, jest nezměrná úsečnice.",
+        "cs_mod": "Rozdělí-li se však racionální úsečka v krajním a středním poměru, je každá z obou jejích částí iracionální úsečkou zvanou apotomé (podle XIII.6). Hrana dvanáctistěnu UV je tedy iracionální apotomé (úsečnice).",
+        "step": 27,
+        "geom_step": 2,
+        "orig_group": "XIII.17#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 22,
+        "substep_total": 22,
+        "grc_lat": "ean de rhētē grammē akron kai meson logon tmēthēi, hekateron tōn tmēmatōn alogos estin apotomē. hē YPH ara pleura ousa tou dōdekaedrou alogos estin apotomē.",
+        "claim": "Rozdělí-li se však racionální úsečka v krajním a středním poměru, je každá z obou jejích částí…",
+        "focus": [
+          "seg:VU"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "op_label": "Závěr a Důsledek (XIII.17): Větší část zlatého řezu hrany krychle je hranou dvanáctistěnu",
+        "tools": [
+          "goldenCut",
+          "platonicSolid"
+        ],
+        "grc": "Πόρισμα ἐκ δὴ τούτου φανερόν, ὅτι τῆς τοῦ κύβου πλευρᾶς ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ τοῦ δωδεκαέδρου πλευρά. ὅπερ ἔδει δεῖξαι.",
+        "en": "Porism. From this it is manifest that, when the side of the cube is cut in extreme and mean ratio, the greater segment is the side of the dodecahedron. Q. E. D.",
+        "cs": "Důsledek. Z toho zajisté patrno, že když se hrana krychlová rozdělí poměrem krajním a středním, větší úsečka jest hranou dvanáctistěnu; což právě bylo dokázati.",
+        "cs_mod": "Důsledek. Z toho je zřejmé, že rozdělí-li se hrana krychle v krajním a středním poměru, je její větší část hranou dvanáctistěnu; což bylo dokázat.",
+        "step": 28,
+        "geom_step": 2,
+        "grc_lat": "Porisma ek dē toutou phaneron, hoti tēs tou kybou pleuras akron kai meson logon temnomenēs to meizon tmēma estin hē tou dōdekaedrou pleura. hoper edei deixai.",
+        "claim": "Důsledek. Z toho je zřejmé, že rozdělí-li se hrana krychle v krajním a středním poměru, je její větší…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BV"
+        ]
+      }
+    ]
+  }
+]

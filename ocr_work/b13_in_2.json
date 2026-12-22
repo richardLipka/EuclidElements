@@ -1,0 +1,74 @@
+{
+  "4": {
+    "number": 4,
+    "id": "XIII.4",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα γραμμὴ ἄκρον καὶ μέσον λόγον τμηθῇ, τὸ ἀπὸ τῆς ὅλης καὶ τοῦ ἐλάσσονος τμήματος, τὰ συναμφότερα τετράγωνα, τριπλάσιά ἐστι τοῦ ἀπὸ τοῦ μείζονος τμήματος τετραγώνου.",
+      "ἔστω εὐθεῖα ἡ ΑΒ, καὶ τετμήσθω ἄκρον καὶ μέσον λόγον κατὰ τὸ Γ, καὶ ἔστω μεῖζον τμῆμα τὸ ΑΓ· λέγω, ὅτι τὰ ἀπὸ τῶν ΑΒ, ΒΓ τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΓΑ.",
+      "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΔΕΒ, καὶ καταγεγράφθω τὸ σχῆμα. ἐπεὶ οὖν ἡ ΑΒ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Γ, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ΑΓ, τὸ ἄρα ὑπὸ τῶν ΑΒΓ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΓ. καί ἐστι τὸ μὲν ὑπὸ τῶν ΑΒΓ τὸ ΑΚ, τὸ δὲ ἀπὸ τῆς ΑΓ τὸ ΘΗ· ἴσον ἄρα ἐστὶ τὸ ΑΚ τῷ ΘΗ. καὶ ἐπεὶ ἴσον ἐστὶ τὸ ΑΖ τῷ ΖΕ, κοινὸν προσκείσθω τὸ ΓΚ· ὅλον ἄρα τὸ ΑΚ ὅλῳ τῷ ΓΕ ἐστιν ἴσον· τὰ ἄρα ΑΚ, ΓΕ τοῦ ΑΚ ἐστι διπλάσια. ἀλλὰ τὰ ΑΚ, ΓΕ ὁ ΛΜΝ γνώμων ἐστὶ καὶ τὸ ΓΚ τετράγωνον· ὁ ἄρα ΛΜΝ γνώμων καὶ τὸ ΓΚ τετράγωνον διπλάσιά ἐστι τοῦ ΑΚ. ἀλλὰ μὴν καὶ τὸ ΑΚ τῷ ΘΗ ἐδείχθη ἴσον· ὁ ἄρα ΛΜΝ γνώμων καὶ τὸ ΓΚ τετράγωνον διπλάσιά ἐστι τοῦ ΘΗ· ὥστε ὁ ΛΜΝ γνώμων καὶ τὰ ΓΚ, ΘΗ τετράγωνα τριπλάσιά ἐστι τοῦ ΘΗ τετραγώνου. καί ἐστιν ὁ μὲν ΛΜΝ γνώμων καὶ τὰ ΓΚ, ΘΗ τετράγωνα ὅλον τὸ ΑΕ καὶ τὸ ΓΚ, ἅπερ ἐστὶ τὰ ἀπὸ τῶν ΑΒ, ΒΓ τετράγωνα, τὸ δὲ ΗΘ τὸ ἀπὸ τῆς ΑΓ τετράγωνον. τὰ ἄρα ἀπὸ τῶν ΑΒ, ΒΓ τετράγωνα τριπλάσιά ἐστι τοῦ ἀπὸ τῆς ΑΓ τετραγώνου· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a straight line be cut in extreme and mean ratio, the square on the whole and the square on the lesser segment together are triple of the square on the greater segment.",
+      "Let AB be a straight line, let it be cut in extreme and mean ratio at C, and let AC be the greater segment; I say that the squares on AB, BC are triple of the square on CA.",
+      "For let the square ADEB be described on AB, and let the figure be drawn.",
+      "Since then AB has been cut in extreme and mean ratio at C, and AC is the greater segment, therefore the rectangle AB, BC is equal to the square on AC. [VI. Def. 3, VI. 17]",
+      "And AK is the rectangle AB, BC, and HG the square on AC; therefore AK is equal to HG.",
+      "And, since AF is equal to FE, let CK be added to each; therefore the whole AK is equal to the whole CE; therefore AK, CE are double of AK.",
+      "But AK, CE are the gnomon LMN and the square CK; therefore the gnomon LMN and the square CK are double of AK.",
+      "But, further, AK was also proved equal to HG; therefore the gnomon LMN and the squares CK, HG are triple of the square HG.",
+      "And the gnomon LMN and the squares CK, HG are the whole square AE and CK, which are the squares on AB, BC, while HG is the square on AC.",
+      "Therefore the squares on AB, BC are triple of the square on AC. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se přímka rozdělí poměrem krajním a středním, součet čtverců z celé a z úsečky menší je třikrát větší nežli čtverec úsečky větší.\n\nMějme přímku AB a rozdělme ji poměrem krajním a středním v C a větší úsečkou buď AC; pravím, že 4B*4- BC*— 3 CA?\n\nNuže narýsujme z AB čtverec ADEB a útvar vylinkujme.\n\n1) Pochybného původu.\n\nJežto tedy AB jest rozdělena v C poměrem krajním a středním a větší úsečkou jest AC, tedy AB>x BC = AC?. l jest AB 'X BC = AK, AC*— HG, tedy AK= HG. A ježto 4F— FE (I. xLImr.), společným přičtěme CK; tedy celý AK rovná se celému CE; tedy AK + CE= 2AK. Avšak AK4CE=LMN+CK, tedy LMN+4- CK = 2 AK. Avšak bylo zajisté dokázáno, že též AK=— HG, tedy LMN+ CK+ HG= 3HG.1jest soudélník\n\nDp a E LMNYCK4HG= AE CK, což právě jsou čtverce z AB a BC, GH pak čtverec z AC. Tedy AB*4 BC*— 3 AC*?; což právě bylo dokázati."
+  },
+  "5": {
+    "number": 5,
+    "id": "XIII.5",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα γραμμὴ ἄκρον καὶ μέσον λόγον τμηθῇ, καὶ προστεθῇ αὐτῇ ἴση τῷ μείζονι τμήματι, ἡ ὅλη εὐθεῖα ἄκρον καὶ μέσον λόγον τέτμηται, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ἐξ ἀρχῆς εὐθεῖα.",
+      "εὐθεῖα γὰρ γραμμὴ ἡ ΑΒ ἄκρον καὶ μέσον λόγον τετμήσθω κατὰ τὸ Γ σημεῖον, καὶ ἔστω μεῖζον τμῆμα ἡ ΑΓ, καὶ τῇ ΑΓ ἴση κείσθω ἡ ΑΔ. λέγω, ὅτι ἡ ΔΒ εὐθεῖα ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Α, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ἐξ ἀρχῆς εὐθεῖα ἡ ΑΒ.",
+      "Ἀναγεγράφθω γὰρ ἀπὸ τῆς ΑΒ τετράγωνον τὸ ΑΕ, καὶ καταγεγράφθω τὸ σχῆμα. ἐπεὶ ἡ ΑΒ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Γ, τὸ ἄρα ὑπὸ ΑΒΓ ἴσον ἐστὶ τῷ ἀπὸ ΑΓ. καί ἐστι τὸ μὲν ὑπὸ ΑΒΓ τὸ ΓΕ, τὸ δὲ ἀπὸ τῆς ΑΓ τὸ ΓΘ· ἴσον ἄρα τὸ ΓΕ τῷ ΘΓ. ἀλλὰ τῷ μὲν ΓΕ ἴσον ἐστὶ τὸ ΘΕ, τῷ δὲ ΘΓ ἴσον τὸ ΔΘ· καὶ τὸ ΔΘ ἄρα ἴσον ἐστὶ τῷ ΘΕ κοινὸν προσκείσθω τὸ ΘΒ . ὅλον ἄρα τὸ ΔΚ ὅλῳ τῷ ΑΕ ἐστιν ἴσον. καί ἐστι τὸ μὲν ΔΚ τὸ ὑπὸ τῶν ΒΔ, ΔΑ· ἴση γὰρ ἡ ΑΔ τῇ ΔΛ· τὸ δὲ ΑΕ τὸ ἀπὸ τῆς ΑΒ· τὸ ἄρα ὑπὸ τῶν ΒΔΑ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΒ. ἔστιν ἄρα ὡς ἡ ΔΒ πρὸς τὴν ΒΑ, οὕτως ἡ ΒΑ πρὸς τὴν ΑΔ. μείζων δὲ ἡ ΔΒ τῆς ΒΑ· μείζων ἄρα καὶ ἡ ΒΑ τῆς ΑΔ.",
+      "ἡ ἄρα ΔΒ ἄκρον καὶ μέσον λόγον τέμηται κατὰ τὸ Α, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ΑΒ· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a straight line be cut in extreme and mean ratio, and there be added to it a straight line equal to the greater segment, the whole straight line has been cut in extreme and mean ratio, and the original straight line is the greater segment.",
+      "For let the straight line AB be cut in extreme and mean ratio at the point C, let AC be the greater segment, and let AD be equal to AC.",
+      "I say that the straight line DB has been cut in extreme and mean ratio at A, and the original straight line AB is the greater segment.",
+      "For let the square AE be described on AB, and let the figure be drawn.",
+      "Since AB has been cut in extreme and mean ratio at C, therefore the rectangle AB, BC is equal to the square on AC. [VI. Def. 3, VI. 17]",
+      "And CE is the rectangle AB, BC, and CH the square on AC; therefore CE is equal to HC.",
+      "But HE is equal to CE, and DH is equal to HC; therefore DH is also equal to HE.",
+      "Therefore the whole DK is equal to the whole AE.",
+      "And DK is the rectangle BD, DA, for AD is equal to DL; and AE is the square on AB; therefore the rectangle BD, DA is equal to the square on AB.",
+      "Therefore, as DB is to BA, so is BA to AD. [VI. 17]",
+      "And DB is greater than BA; therefore BA is also greater than AD. [V. 14]",
+      "Therefore DB has been cut in extreme and mean ratio at A, and AB is the greater segment. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se přímka rozdělí poměrem krajním a středním a připojí se k ní rovná úsečce větší, celá přímka rozdělena jest poměrem krajním a středním, a větší úsečkou jest přímka počáteční.\n\nNuže buď přímka AB rozdělena poD A c B měrem krajním a středním v bodě C a\n\nvětší úsečkou buď AC a buď 4D = — AC;\n\npravím, že přímka DB jest v A rozdělena poměrem krajním a středním a větší K úsečkou že je přímka počáteční AB.\n\nNuže narýsujme z AB čtverec AF a útvar vylinkujme. A ježto A4B je v C m rozdělena poměrem krajním a středním,\n\ntedy jest AB X BC= AC?. I jest ABX BC = CE, AC* = CH; tedy Ck= CH. Avšak CE= HE a CH = DH, tedy též DH = EH. Pročež celé DK= AE. 1 jest DK= BD >x DA, neboť AD — DL; AE pak= AB*?; tedy 5D'X DA— AB\". Pročež DB: BA= = BA: AD. Avšak DB > BA, tedy též BA>> AD.\n\nTedy DB jest v A rozdělena poměrem krajním a středním a větší úsečkou jest 48; což právě bylo dokázati?)."
+  },
+  "6": {
+    "number": 6,
+    "id": "XIII.6",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα ῥητὴ ἄκρον καὶ μέσον λόγον τμηθῇ, ἑκάτερον τῶν τμημάτων ἄλογός ἐστιν ἡ καλουμένη ἀποτομή.",
+      "ἔστω εὐθεῖα ῥητὴ ἡ ΑΒ καὶ τετμήσθω ἄκρον καὶ μέσον λόγον κατὰ τὸ Γ, καὶ ἔστω μεῖζον τμῆμα ἡ ΑΓ· λέγω, ὅτι ἑκατέρα τῶν ΑΓ, ΓΒ ἄλογός ἐστιν ἡ καλουμένη ἀποτομή.",
+      "Ἐκβεβλήσθω γὰρ ἡ ΒΑ, καὶ κείσθω τῆς ΒΑ ἡμίσεια ἡ ΑΔ. ἐπεὶ οὖν εὐθεῖα ἡ ΑΒ τέτμηται ἄκρον καὶ μέσον λόγον κατὰ τὸ Γ, καὶ τῷ μείζονι τμήματι τῷ ΑΓ πρόσκειται ἡ ΑΔ ἡμίσεια οὖσα τῆς ΑΒ, τὸ ἄρα ἀπὸ ΓΔ τοῦ ἀπὸ ΔΑ πενταπλάσιόν ἐστιν. τὸ ἄρα ἀπὸ ΓΔ πρὸς τὸ ἀπὸ ΔΑ λόγον ἔχει, ὃν ἀριθμὸς πρὸς ἀριθμόν· σύμμετρον ἄρα τὸ ἀπὸ ΓΔ τῷ ἀπὸ ΔΑ. ῥητὸν δὲ τὸ ἀπὸ ΔΑ· ῥητὴ γὰρ ἐστιν ἡ ΔΑ ἡμίσεια οὖσα τῆς ΑΒ ῥητῆς οὔσης· ῥητὸν ἄρα καὶ τὸ ἀπὸ ΓΔ· ῥητὴ ἄρα ἐστὶ καὶ ἡ ΓΔ. καὶ ἐπεὶ τὸ ἀπὸ ΓΔ πρὸς τὸ ἀπὸ ΔΑ λόγον οὐκ ἔχει, ὃν τετράγωνος ἀριθμὸς πρὸς τετράγωνον ἀριθμόν, ἀσύμμετρος ἄρα μήκει ἡ ΓΔ τῇ ΔΑ· αἱ ΓΔ, ΔΑ ἄρα ῥηταί εἰσι δυνάμει μόνον σύμμετροι· ἀποτομὴ ἄρα ἐστὶν ἡ ΑΓ. πάλιν, ἐπεὶ ἡ ΑΒ ἄκρον καὶ μέσον λόγον τέτμηται, καὶ τὸ μεῖζον τμῆμά ἐστιν ἡ ΑΓ, τὸ ἄρα ὑπὸ ΑΒ, ΒΓ τῷ ἀπὸ ΑΓ ἴσον ἐστίν. τὸ ἄρα ἀπὸ τῆς ΑΓ ἀποτομῆς παρὰ τὴν ΑΒ ῥητὴν παραβληθὲν πλάτος ποιεῖ τὴν ΒΓ. τὸ δὲ ἀπὸ ἀποτομῆς παρὰ ῥητὴν παραβαλλόμενον πλάτος ποιεῖ ἀποτομὴν πρώτην· ἀποτομὴ ἄρα πρώτη ἐστὶν ἡ ΓΒ. ἐδείχθη δὲ καὶ ἡ ΓΑ ἀποτομή.",
+      "ἐὰν ἄρα εὐθεῖα ῥητὴ ἄκρον καὶ μέσον λόγον τμηθῇ, ἑκάτερον τῶν τμημάτων ἄλογός ἐστιν ἡ καλουμένη ἀποτομή· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a rational straight line be cut in extreme and mean ratio, each of the segments is the irrational straight line called apotome.",
+      "Let AB be a rational straight line, let it be cut in extreme and mean ratio at C, and let AC be the greater segment; I say that each of the straight lines AC, CB is the irrational straight line called apotome.",
+      "For let BA be produced, and let AD be made half of BA.",
+      "Since then the straight line AB has been cut in extreme and mean ratio, and to the greater segment AC is added AD which is half of AB, therefore the square on CD is five times the square on DA. [XIII. 1]",
+      "Therefore the square on CD has to the square on DA the ratio which a number has to a number; therefore the square on CD is commensurable with the square on DA. [X. 6]",
+      "But the square on DA is rational, for DA is rational, being half of AB which is rational; therefore the square on CD is also rational; [X. Def. 4] therefore CD is also rational.",
+      "And, since the square on CD has not to the square on DA the ratio which a square number has to a square number, therefore CD is incommensurable in length with DA; [X. 9] therefore CD, DA are rational straight lines commensurable in square only; therefore AC is an apotome. [X. 73]",
+      "Again, since AB has been cut in extreme and mean ratio, and AC is the greater segment, therefore the rectangle AB, BC is equal to the square on AC. [VI. Def. 3, VI. 17]",
+      "Therefore the square on the apotome AC, if applied to the rational straight line AB, produces BC as breadth.",
+      "But the square on an apotome, if applied to a rational straight line, produces as breadth a first apotome; [X. 97] therefore CB is a first apotome.",
+      "And CA was also proved to be an apotome.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se přímka změrná rozdělí poměrem krajním a středním, každá z úseček je nezměrná, nazývaná úsečnicí.\n\nPřímkou změrnou buď AB a buď rozdělena v C poměrem krajním a středním, a větší úsečkou buď AC; pravím, že AC i CB jest nezměrná, nazývaná úsečnicí.\n\nM M BA M v Nuže prodlužme B4 a buď AD=——. Ježto tedy přímka AB\n\n?) Buď a= bc, a též a:b=b:c; b:a = (a—b):b, z toho (bD»-ba):ama:b.\n\nrozdělena je v C poměrem krajním a středním a k úsečce větší AC\n\nz tedy CD*— 5 DA? (XIII. 1.). Tedy CD? má se k DA? jako číslo k číslu ; jest tedy CD? s DA* souměřitelné. DA% však je změrné, neboť D4 je změrná, jsouc polovicí změrné přímky AB, tedy též CD? je změrné; pročež i CD je změrná (X. vI. a vým. 83. 4.). A ježto CD? nemá se k D4? jako číslo čtvereční k číslu čtverečnímu, tedy p A C B (CD je s DA dle délky nesouměřitelná nO 7 (X. 1x.); pročež CD, DA jsou změrné, jen dle dvojmoci souměřitelné. Tedy AC jest úsečnice (X. Lxx111.). Dále, ježto 48 je rozdělena poměrem krajním a středním a větší úsečkou jest AC, tedy AB'X BC = A4C?*. Tedy čtverec úsečnice AC přistavený ke změrné AB šířkou činí BC. Čtverec úsečnice však, ke změrné přistavený, šířkou činí úsečnici první (X. xcým.). Tedy CB jest úsečnice první. Bylo pak dokázáno, že též CA jest úsečnice. Když se tedy přímka změrná rozdělí — — —"
+  }
+}

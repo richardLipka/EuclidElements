@@ -1,0 +1,1025 @@
+[
+  {
+    "number": 13,
+    "title_cs": "Protne-li se válec rovinou rovnoběžnou s jeho protějšími podstavami, má se dílčí válec k dílčímu válci jako příslušná část osy k části osy.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Přímá aplikace Eudoxovy definice rovnosti poměrů (Def.V.5 v XII.13)",
+        "text": "Věta XII.13 je ukázkou přímého použití Eudoxovy definice úměrnosti (Def.V.5) v 3D geometrii: prodloužením osy EF na obě strany na libovolné stejné násobky KL = m·EK a KM = n·KF vzniknou dílčí válce stejných podstav i výšek (XII.11)."
+      },
+      {
+        "step": 2,
+        "source": "Značení vrcholů v XII.13",
+        "text": "Řecké body Ξ, Π, Φ, Χ přepisuje Heath jako O, Q, V, W (válec PW se základnami PQ, VW), zatímco Servít užívá O, Q, V, X (válec PX se základnami PQ, VX)."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "coneCylinder",
+          "planeParallel"
+        ],
+        "grc": "ἐὰν κύλινδρος ἐπιπέδῳ τμηθῇ παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις, ἔσται ὡς ὁ κύλινδρος πρὸς τὸν κύλινδρον, οὕτως ὁ ἄξων πρὸς τὸν ἄξονα.",
+        "en": "If a cylinder be cut by a plane which is parallel to its opposite planes, then, as the cylinder is to the cylinder, so will the axis be to the axis.",
+        "cs": "Když se protne válec rovinou, s rovinami protějšími rovnoběžnou, bude se míti válec k válci jako osa k ose.",
+        "cs_mod": "Protne-li se válec rovinou rovnoběžnou s jeho protějšími podstavami, bude se dílčí válec mít k dílčímu válci jako osa k ose.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.13)",
+        "grc_lat": "ean kylindros epipedōi tmēthēi parallēlōi onti tois apenantion epipedois, estai hōs ho kylindros pros ton kylindron, houtōs ho axōn pros ton axona.",
+        "claim": "Protne-li se válec rovinou rovnoběžnou s jeho protějšími podstavami, bude se dílčí válec mít k…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BG"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "planeParallel",
+          "coneCylinder"
+        ],
+        "grc": "κύλινδρος γὰρ ὁ ΑΔ ἐπιπέδῳ τῷ ΗΘ τετμήσθω παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις τοῖς ΑΒ, ΓΔ, καὶ συμβαλλέτω τῷ ἄξονι τὸ ΗΘ ἐπίπεδον κατὰ τὸ Κ σημεῖον· λέγω, ὅτι ἐστὶν ὡς ὁ ΒΗ κύλινδρος πρὸς τὸν ΗΔ κύλινδρον, οὕτως ὁ ΕΚ ἄξων πρὸς τὸν ΚΖ ἄξονα.",
+        "en": "For let the cylinder AD be cut by the plane GH which is parallel to the opposite planes AB, CD, and let the plane GH meet the axis at the point K; I say that, as the cylinder BG is to the cylinder GD, so is the axis EK to the axis KF.",
+        "cs": "Nuže protněme válec AD rovinou GH, s protějšími rovinami AB, CD rovnoběžnou, a rovina GH sbíhej se v bodě K s osou; pravím, že válec BG : GD = osa EK : KF.",
+        "cs_mod": "Nechť je válec AD protnut rovinou GH rovnoběžnou s protějšími rovinami AB, CD a nechť rovina GH protíná osu v bodě K; tvrdím, že válec BG se má k válci GD jako osa EK k ose KF.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "kylindros gar ho AD epipedōi tōi ĒTH tetmēsthō parallēlōi onti tois apenantion epipedois tois AB, GD, kai symballetō tōi axoni to ĒTH epipedon kata to K sēmeion; legō, hoti estin hōs ho BĒ kylindros pros ton ĒD kylindron, houtōs ho EK axōn pros ton KZ axona.",
+        "claim": "Nechť je válec AD protnut rovinou GH rovnoběžnou s protějšími rovinami AB, CD a nechť rovina GH…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BG",
+          "seg:CD",
+          "seg:EK",
+          "seg:GD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "equimultiple"
+        ],
+        "grc": "Ἐκβεβλήσθω γὰρ ὁ ΕΖ ἄξων ἐφʼ ἑκάτερα τὰ μέρη ἐπὶ τὰ Λ, Μ σημεῖα, καὶ ἐκκείσθωσαν τῷ ΕΚ ἄξονι ἴσοι ὁσοιδηποτοῦν οἱ ΕΝ, ΝΛ, τῷ δὲ ΖΚ ἴσοι ὁσοιδηποτοῦν οἱ ΖΞ, ΞΜ, καὶ νοείσθω ὁ ἐπὶ τοῦ ΛΜ ἄξονος κύλινδρος ὁ ΟΧ, οὗ βάσεις οἱ ΟΠ, ΦΧ κύκλοι.",
+        "en": "For let the axis EF be produced in both directions to the points L, M, and let there be set out any number whatever of axes EN, NL equal to the axis EK, and any number whatever FO, OM equal to FK; and let the cylinder PW on the axis LM be conceived of which the circles PQ, VW are the bases.",
+        "cs": "Nuže prodlužmež osu EF na obě strany do bodův L, M, a budiž EK = EN = NL (jakýkoli počet) a FK = FO = OM (jakýkoli počet), a mysleme si na ose LM válec PX, jehož základnami jsou kruhy PQ, VX.",
+        "cs_mod": "Prodlužme osu EF na obě strany do bodů L a M, nanesme libovolný počet úseků EN, NL rovných ose EK a libovolný počet úseků FO, OM rovných ose FK, a nad osou LM si představme válec PW se základnami v kruzích PQ a VW.",
+        "step": 2,
+        "geom_step": 2,
+        "orig_group": "XII.13#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "Ekbeblēsthō gar ho EZ axōn eph' hekatera ta merē epi ta L, M sēmeia, kai ekkeisthōsan tōi EK axoni isoi hosoidēpotoun hoi EN, NL, tōi de ZK isoi hosoidēpotoun hoi ZX, XM, kai noeisthō ho epi tou LM axonos kylindros ho OCH, hou baseis hoi OP, PHCH kykloi.",
+        "claim": "Prodlužme osu EF na obě strany do bodů L a M, nanesme libovolný počet úseků EN, NL rovných ose EK a…",
+        "focus": [
+          "seg:EF",
+          "seg:EK",
+          "seg:EN",
+          "seg:FO",
+          "seg:KF",
+          "seg:L"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planeParallel"
+        ],
+        "grc": "καὶ ἐκβεβλήσθω διὰ τῶν Ν, Ξ σημείων ἐπίπεδα παράλληλα τοῖς ΑΒ, ΓΔ καὶ ταῖς βάσεσι τοῦ ΟΧ κυλίνδρου καὶ ποιείτωσαν τοὺς ΡΣ, ΤΥ κύκλους περὶ τὰ Ν, Ξ κέντρα.",
+        "en": "Let planes be carried through the points N, O parallel to AB, CD and to the bases of the cylinder PW, and let them produce the circles RS, TU about the centres N, O.",
+        "cs": "A proložme body N, O roviny rovnoběžné s AB, CD i se základnami válce PX, a vznikejte tím kruhy RS, TU kolem středů N, O.",
+        "cs_mod": "Body N a O proložme roviny rovnoběžné s rovinami AB, CD i se základnami válce PW, čímž vzniknou kruhy RS a TU se středy N a O.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XII.13#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "kai ekbeblēsthō dia tōn N, X sēmeiōn epipeda parallēla tois AB, GD kai tais basesi tou OCH kylindrou kai poieitōsan tous RS, TY kyklous peri ta N, X kentra.",
+        "claim": "Body N a O proložme roviny rovnoběžné s rovinami AB, CD i se základnami válce PW, čímž vzniknou kruhy…",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "καὶ ἐπεὶ οἱ ΛΝ, ΝΕ, ΕΚ ἄξονες ἴσοι εἰσὶν ἀλλήλοις, οἱ ἄρα ΠΡ, ΡΒ, ΒΗ κύλινδροι πρὸς ἀλλήλους εἰσὶν ὡς αἱ βάσεις. ἴσαι δέ εἰσιν αἱ βάσεις· ἴσοι ἄρα καὶ οἱ ΠΡ, ΡΒ, ΒΗ κύλινδροι ἀλλήλοις.",
+        "en": "Then, since the axes LN, NE, EK are equal to one another, therefore the cylinders QR, RB, BG are to one another as their bases. [XII. 11] But the bases are equal; therefore the cylinders QR, RB, BG are also equal to one another.",
+        "cs": "A ježto osy LN, NE, EK jsou stejné, tedy válce QR, RB, BG mají se k sobě jako základny (XII. XI.). Základny však jsou stejné; pročež i válce QR, RB, BG jsou si rovny.",
+        "cs_mod": "Protože osy LN, NE, EK jsou sobě rovny, mají se válce QR, RB, BG k sobě navzájem jako své základny (XII.11). Jejich základny jsou však shodné, a proto jsou si rovny i válce QR, RB, BG.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.13#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei hoi LN, NE, EK axones isoi eisin allēlois, hoi ara PR, RB, BĒ kylindroi pros allēlous eisin hōs hai baseis. isai de eisin hai baseis; isoi ara kai hoi PR, RB, BĒ kylindroi allēlois.",
+        "claim": "Protože osy LN, NE, EK jsou sobě rovny, mají se válce QR, RB, BG k sobě navzájem jako své základny…",
+        "focus": [
+          "seg:BG",
+          "seg:EK",
+          "seg:EN",
+          "seg:NL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equimultiple"
+        ],
+        "grc": "ἐπεὶ οὖν οἱ ΛΝ, ΝΕ, ΕΚ ἄξονες ἴσοι εἰσὶν ἀλλήλοις, εἰσὶ δὲ καὶ οἱ ΠΡ, ΡΒ, ΒΗ κύλινδροι ἴσοι ἀλλήλοις, καί ἐστιν ἴσον τὸ πλῆθος τῷ πλήθει, ὁσαπλασίων ἄρα ὁ ΚΛ ἄξων τοῦ ΕΚ ἄξονος, τοσαυταπλασίων ἔσται καὶ ὁ ΠΗ κύλινδρος τοῦ ΗΒ κυλίνδρου. διὰ τὰ αὐτὰ δὴ καὶ ὁσαπλασίων ἐστὶν ὁ ΜΚ ἄξων τοῦ ΚΖ ἄξονος, τοσαυταπλασίων ἐστὶ καὶ ὁ ΧΗ κύλινδρος τοῦ ΗΔ κυλίνδρου.",
+        "en": "Since then the axes LN, NE, EK are equal to one another, and the cylinders QR, RB, BG are also equal to one another, and the multitude of the former is equal to the multitude of the latter, therefore, whatever multiple the axis KL is of the axis EK, the same multiple also will the cylinder QG be of the cylinder GB. For the same reason, whatever multiple the axis MK is of the axis KF, the same multiple also is the cylinder WG of the cylinder GD.",
+        "cs": "Ježto tedy osy LN, NE, EK jsou stejné a též válce QR, RB, BG jsou si rovny a počet roven počtu, tedy kolikrát větší jest osa KL než EK, tolikrát i válec QG bude větší než GB. Z téže příčiny ovšem i kolikrát větší jest osa MK než KF, tolikrát větší jest i válec XG než GD.",
+        "cs_mod": "Protože osy LN, NE, EK jsou sobě rovny, válce QR, RB, BG jsou si rovněž rovny a jejich počet je týž, je válec QG takovým násobkem válce GB, jakým násobkem osy EK je osa KL. Ze stejného důvodu je i válec WG takovým násobkem válce GD, jakým násobkem osy KF je osa MK.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.13#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "epei oun hoi LN, NE, EK axones isoi eisin allēlois, eisi de kai hoi PR, RB, BĒ kylindroi isoi allēlois, kai estin ison to plēthos tōi plēthei, hosaplasiōn ara ho KL axōn tou EK axonos, tosautaplasiōn estai kai ho PĒ kylindros tou ĒB kylindrou. dia ta auta dē kai hosaplasiōn estin ho MK axōn tou KZ axonos, tosautaplasiōn esti kai ho CHĒ kylindros tou ĒD kylindrou.",
+        "claim": "Protože osy LN, NE, EK jsou sobě rovny, válce QR, RB, BG jsou si rovněž rovny a jejich počet je týž,…",
+        "focus": [
+          "seg:BG",
+          "seg:EK",
+          "seg:EN",
+          "seg:GD",
+          "seg:KF",
+          "seg:NL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder",
+          "equimultiple"
+        ],
+        "grc": "καὶ εἰ μὲν ἴσος ἐστὶν ὁ ΚΛ ἄξων τῷ ΚΜ ἄξονι, ἴσος ἔσται καὶ ὁ ΠΗ κύλινδρος τῷ ΗΧ κυλίνδρῳ, εἰ δὲ μείζων ὁ ἄξων τοῦ ἄξονος, μείζων καὶ ὁ κύλινδρος τοῦ κυλίνδρου, καὶ εἰ ἐλάσσων, ἐλάσσων.",
+        "en": "And, if the axis KL is equal to the axis KM, the cylinder QG will also be equal to the cylinder GW, if the axis is greater than the axis, the cylinder will also be greater than the cylinder, and if less, less.",
+        "cs": "A jestli KL = KM, bude též QG = GX, pakli osa osy větší, větší též válec válce, pakli menší, menší.",
+        "cs_mod": "A rovná-li se osa KL ose KM, rovná se i válec QG válci GW; je-li osa větší než osa, je i válec větší než válec, a je-li menší, je menší.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.13#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "kai ei men isos estin ho KL axōn tōi KM axoni, isos estai kai ho PĒ kylindros tōi ĒCH kylindrōi, ei de meizōn ho axōn tou axonos, meizōn kai ho kylindros tou kylindrou, kai ei elassōn, elassōn.",
+        "claim": "A rovná-li se osa KL ose KM, rovná se i válec QG válci GW; je-li osa větší než osa, je i válec větší…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BG"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "ratioDef5",
+          "coneCylinder"
+        ],
+        "grc": "τεσσάρων δὴ μεγεθῶν ὄντων, ἀξόνων μὲν τῶν ΕΚ, ΚΖ, κυλίνδρων δὲ τῶν ΒΗ, ΗΔ, εἴληπται ἰσάκις πολλαπλάσια, τοῦ μὲν ΕΚ ἄξονος καὶ τοῦ ΒΗ κυλίνδρου ὅ τε ΛΚ ἄξων καὶ ὁ ΠΗ κύλινδρος, τοῦ δὲ ΚΖ ἄξονος καὶ τοῦ ΗΔ κυλίνδρου ὅ τε ΚΜ ἄξων καὶ ὁ ΗΧ κύλινδρος, καὶ δέδεικται, ὅτι εἰ ὑπερέχει ὁ ΚΛ ἄξων τοῦ ΚΜ ἄξονος, ὑπερέχει καὶ ὁ ΠΗ κύλινδρος τοῦ ΗΧ κυλίνδρου, καὶ εἰ ἴσος, ἴσος, καὶ εἰ ἐλάσσων, ἐλάσσων. ἔστιν ἄρα ὡς ὁ ΕΚ ἄξων πρὸς τὸν ΚΖ ἄξονα, οὕτως ὁ ΒΗ κύλινδρος πρὸς τὸν ΗΔ κύλινδρον· ὅπερ ἔδει δεῖξαι.",
+        "en": "Thus, there being four magnitudes, the axes EK, KF and the cylinders BG, GD, there have been taken equimultiples of the axis EK and of the cylinder BG, namely the axis LK and the cylinder QG, and equimultiples of the axis KF and of the cylinder GD, namely the axis KM and the cylinder GW; and it has been proved that, if the axis KL is in excess of the axis KM, the cylinder QG is also in excess of the cylinder GW, if equal, equal, and if less, less. Therefore, as the axis EK is to the axis KF, so is the cylinder BG to the cylinder GD. [V. Def. 5] Q. E. D.",
+        "cs": "Když jsou tedy čtyři veličiny, osy EK, KF a válce BG, GD, osa LK a válec QG jsou vzaty za stejné násobky osy EK a válce BG, osa pak KM a válec GX za stejné násobky osy KF a válce GD, a dokázáno jest, když osa KL > KM, že též válec QG > GX, a když osy stejné, stejné i válce, a když menší, menší. Tedy válec BG : GD = osa EK : KF; což právě bylo dokázati.",
+        "cs_mod": "Máme-li tedy čtyři veličiny — osy EK, KF a válce BG, GD — byly vzaty stejné násobky osy EK a válce BG (totiž osa LK a válec QG) a stejné násobky osy KF a válce GD (totiž osa KM a válec GW) a ukázalo se, že převyšuje-li osa KL osu KM, převyšuje i válec QG válec GW, při rovnosti jsou si rovny a je-li menší, je menší. Podle Def.V.5 se tedy osa EK má k ose KF jako válec BG k válci GD; což bylo třeba dokázat.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.13)",
+        "grc_lat": "tessarōn dē megethōn ontōn, axonōn men tōn EK, KZ, kylindrōn de tōn BĒ, ĒD, eilēptai isakis pollaplasia, tou men EK axonos kai tou BĒ kylindrou ho te LK axōn kai ho PĒ kylindros, tou de KZ axonos kai tou ĒD kylindrou ho te KM axōn kai ho ĒCH kylindros, kai dedeiktai, hoti ei hyperechei ho KL axōn tou KM axonos, hyperechei kai ho PĒ kylindros tou ĒCH kylindrou, kai ei isos, isos, kai ei elassōn, elassōn. estin ara hōs ho EK axōn pros ton KZ axona, houtōs ho BĒ kylindros pros ton ĒD kylindron; hoper edei deixai.",
+        "claim": "Máme-li tedy čtyři veličiny — osy EK, KF a válce BG, GD — byly vzaty stejné násobky osy EK a válce BG…",
+        "focus": [
+          "seg:BG",
+          "seg:EK",
+          "seg:GD",
+          "seg:KF"
+        ]
+      }
+    ],
+    "id": "XII.13",
+    "book": 12,
+    "roman": "XIII",
+    "title_en": "If a cylinder be cut by a plane which is parallel to its opposite planes, then, as the cylinder is to the cylinder, so will the axis be to the axis.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:V",
+        "pt:W"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AD",
+        "seg:BG",
+        "seg:CD",
+        "seg:EF",
+        "seg:EK",
+        "seg:EN",
+        "seg:FO",
+        "seg:GD",
+        "seg:GH",
+        "seg:K",
+        "seg:KF",
+        "seg:L",
+        "seg:M",
+        "seg:NL",
+        "seg:OM"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": []
+    },
+    "dependencies": {
+      "explicit": [
+        "XII.11",
+        "Def.V.5"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr nemůže být ani k menší, ani k větší veličině."
+    ]
+  },
+  {
+    "number": 14,
+    "title_cs": "Kužely a válce o stejných základnách se mají k sobě navzájem jako své výšky.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Spojení vět XII.10, XII.11 a XII.13 (XII.14)",
+        "text": "Eukleidés prodlouží osu druhého válce o výšku prvního, čímž převede porovnání dvou válců o shodných základnách na XII.11 (stejné výšky) a XII.13 (řez téhož válce rovnoběžnou rovinou), a pomocí XII.10 výsledek okamžitě přenese i na kužely."
+      },
+      {
+        "step": 2,
+        "source": "Očištění Servítova textu v XII.14",
+        "text": "V Servítově tisku byla ze znění XII.14 vyčleněna zalomená poznámka z paty strany „20) Rozuměj, že stejným poměrem“ a opraven OCR překlep „na kruzích ABP“ -> „na kruzích AB, CD“."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "οἱ ἐπὶ ἴσων βάσεων ὄντες κῶνοι καὶ κύλινδροι πρὸς ἀλλήλους εἰσὶν ὡς τὰ ὕψη.",
+        "en": "Cones and cylinders which are on equal bases are to one another as their heights.",
+        "cs": "Kužele a válce na stejných základnách mají se k sobě jako výšky.",
+        "cs_mod": "Kužely a válce o stejných základnách jsou k sobě navzájem v poměru svých výšek.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.14)",
+        "grc_lat": "hoi epi isōn baseōn ontes kōnoi kai kylindroi pros allēlous eisin hōs ta hypsē.",
+        "claim": "Kužely a válce o stejných základnách jsou k sobě navzájem v poměru svých výšek.",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:CM"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἔστωσαν γὰρ ἐπὶ ἴσων βάσεων τῶν ΑΒ, ΓΔ κύκλων κύλινδροι οἱ ΕΒ, ΖΔ· λέγω, ὅτι ἐστὶν ὡς ὁ ΕΒ κύλινδρος πρὸς τὸν ΖΔ κύλινδρον, οὕτως ὁ ΗΘ ἄξων πρὸς τὸν ΚΛ ἄξονα.",
+        "en": "For let EB, FD be cylinders on equal bases, the circles AB, CD; I say that, as the cylinder EB is to the cylinder FD, so is the axis GH to the axis KL.",
+        "cs": "Nuže buďte válce (kolmé) EB, FD na stejných základnách, totiž na kruzích AB, CD; pravím, že EB : FD = GH : KL.",
+        "cs_mod": "Nechť jsou válce EB a FD postaveny na stejných základnách, kruzích AB a CD; tvrdím, že válec EB se má k válci FD jako osa GH k ose KL.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan gar epi isōn baseōn tōn AB, GD kyklōn kylindroi hoi EB, ZD; legō, hoti estin hōs ho EB kylindros pros ton ZD kylindron, houtōs ho ĒTH axōn pros ton KL axona.",
+        "claim": "Nechť jsou válce EB a FD postaveny na stejných základnách, kruzích AB a CD; tvrdím, že válec EB se má…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:EB",
+          "seg:FD",
+          "seg:GH",
+          "seg:KL"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "transferSeg"
+        ],
+        "grc": "Ἐκβεβλήσθω γὰρ ὁ ΚΛ ἄξων ἐπὶ τὸ Ν σημεῖον, καὶ κείσθω τῷ ΗΘ ἄξονι ἴσος ὁ ΛΝ, καὶ περὶ ἄξονα τὸν ΛΝ κύλινδρος νενοήσθω ὁ ΓΜ.",
+        "en": "For let the axis KL be produced to the point N, let LN be made equal to the axis GH, and let the cylinder CM be conceived about LN as axis.",
+        "cs": "Nuže prodlužmež osu KL do bodu N a budiž LN = GH, a kolem osy LN mysleme si válec CM.",
+        "cs_mod": "Prodlužme osu KL do bodu N, učiňme LN rovnou ose GH a kolem osy LN si představme válec CM.",
+        "step": 2,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "Ekbeblēsthō gar ho KL axōn epi to N sēmeion, kai keisthō tōi ĒTH axoni isos ho LN, kai peri axona ton LN kylindros nenoēsthō ho GM.",
+        "claim": "Prodlužme osu KL do bodu N, učiňme LN rovnou ose GH a kolem osy LN si představme válec CM.",
+        "focus": [
+          "seg:CM",
+          "seg:GH",
+          "seg:KL",
+          "seg:LN",
+          "seg:N"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἐπεὶ οὖν οἱ ΕΒ, ΓΜ κύλινδροι ὑπὸ τὸ αὐτὸ ὕψος εἰσίν, πρὸς ἀλλήλους εἰσὶν ὡς αἱ βάσεις. ἴσαι δέ εἰσιν αἱ βάσεις ἀλλήλαις· ἴσοι ἄρα εἰσὶ καὶ οἱ ΕΒ, ΓΜ κύλινδροι.",
+        "en": "Since then the cylinders EB, CM are of the same height, they are to one another as their bases. [XII. 11] But the bases are equal to one another; therefore the cylinders EB, CM are also equal.",
+        "cs": "Ježto tedy válce EB, CM mají touž výšku, mají se k sobě jako základny (XII. XI.). Základny však jsou stejné; pročež stejné jsou i válce EB, CM.",
+        "cs_mod": "Protože válce EB a CM mají stejnou výšku, mají se k sobě jako své základny (XII.11). Základny jsou si však rovny, a proto jsou si rovny i válce EB a CM.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XII.14#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "epei oun hoi EB, GM kylindroi hypo to auto hypsos eisin, pros allēlous eisin hōs hai baseis. isai de eisin hai baseis allēlais; isoi ara eisi kai hoi EB, GM kylindroi.",
+        "claim": "Protože válce EB a CM mají stejnou výšku, mají se k sobě jako své základny (XII.11). Základny jsou si…",
+        "focus": [
+          "seg:CM",
+          "seg:EB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planeParallel",
+          "ratioTrans"
+        ],
+        "grc": "καὶ ἐπεὶ κύλινδρος ὁ ΖΜ ἐπιπέδῳ τέτμηται τῷ ΓΔ παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις, ἔστιν ἄρα ὡς ὁ ΓΜ κύλινδρος πρὸς τὸν ΖΔ κύλινδρον, οὕτως ὁ ΛΝ ἄξων πρὸς τὸν ΚΛ ἄξονα. ἴσος δέ ἐστιν ὁ μὲν ΓΜ κύλινδρος τῷ ΕΒ κυλίνδρῳ, ὁ δὲ ΛΝ ἄξων τῷ ΗΘ ἄξονι· ἔστιν ἄρα ὡς ὁ ΕΒ κύλινδρος πρὸς τὸν ΖΔ κύλινδρον, οὕτως ὁ ΗΘ ἄξων πρὸς τὸν ΚΛ ἄξονα.",
+        "en": "And, since the cylinder FM has been cut by the plane CD which is parallel to its opposite planes, therefore, as the cylinder CM is to the cylinder FD, so is the axis LN to the axis KL. [XII. 13] But the cylinder CM is equal to the cylinder EB, and the axis LN to the axis GH; therefore, as the cylinder EB is to the cylinder FD, so is the axis GH to the axis KL.",
+        "cs": "A ježto válec FM proťat jest rovinou CD, s rovinami protějšími rovnoběžnou, válec CM : FD = osa LN : KL (XII. XIII.). Avšak válec CM = EB a osa LN = GH; tedy válec EB : FD = osa GH : KL.",
+        "cs_mod": "A protože válec FM je protnut rovinou CD rovnoběžnou s protějšími podstavami, má se válec CM k válci FD jako osa LN k ose KL (XII.13). Válec CM je však roven válci EB a osa LN ose GH; proto se válec EB má k válci FD jako osa GH k ose KL.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.14#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "kai epei kylindros ho ZM epipedōi tetmētai tōi GD parallēlōi onti tois apenantion epipedois, estin ara hōs ho GM kylindros pros ton ZD kylindron, houtōs ho LN axōn pros ton KL axona. isos de estin ho men GM kylindros tōi EB kylindrōi, ho de LN axōn tōi ĒTH axoni; estin ara hōs ho EB kylindros pros ton ZD kylindron, houtōs ho ĒTH axōn pros ton KL axona.",
+        "claim": "A protože válec FM je protnut rovinou CD rovnoběžnou s protějšími podstavami, má se válec CM k válci…",
+        "focus": [
+          "seg:CD",
+          "seg:CM",
+          "seg:EB",
+          "seg:FD",
+          "seg:FM",
+          "seg:GH"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "coneCylinder",
+          "ratioTrans"
+        ],
+        "grc": "ὡς δὲ ὁ ΕΒ κύλινδρος πρὸς τὸν ΖΔ κύλινδρον, οὕτως ὁ ΑΒΗ κῶνος πρὸς τὸν ΓΔΚ κῶνον. καὶ ὡς ἄρα ὁ ΗΘ ἄξων πρὸς τὸν ΚΛ ἄξονα, οὕτως ὁ ΑΒΗ κῶνος πρὸς τὸν ΓΔΚ κῶνον καὶ ὁ ΕΒ κύλινδρος πρὸς τὸν ΖΔ κύλινδρον· ὅπερ ἔδει δεῖξαι.",
+        "en": "But, as the cylinder EB is to the cylinder FD, so is the cone ABG to the cone CDK. [XII. 10] Therefore also, as the axis GH is to the axis KL, so is the cone ABG to the cone CDK and the cylinder EB to the cylinder FD. Q. E. D.",
+        "cs": "Jako však se má válec EB k FD, tak kužel ABG k CDK (XII. X.). Pročež ABG : CDK = GH : KL = EB : FD; což právě bylo dokázati.",
+        "cs_mod": "Avšak jak se má válec EB k válci FD, tak se má i kužel ABG ke kuželu CDK (XII.10). Proto se osa GH má k ose KL stejně jako kužel ABG ke kuželu CDK i jako válec EB k válci FD; což bylo třeba dokázat.",
+        "step": 5,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.14)",
+        "grc_lat": "hōs de ho EB kylindros pros ton ZD kylindron, houtōs ho ABĒ kōnos pros ton GDK kōnon. kai hōs ara ho ĒTH axōn pros ton KL axona, houtōs ho ABĒ kōnos pros ton GDK kōnon kai ho EB kylindros pros ton ZD kylindron; hoper edei deixai.",
+        "claim": "Avšak jak se má válec EB k válci FD, tak se má i kužel ABG ke kuželu CDK (XII.10). Proto se osa GH má…",
+        "focus": [
+          "tri:ABG",
+          "tri:CDK",
+          "seg:EB",
+          "seg:FD",
+          "seg:GH",
+          "seg:KL"
+        ]
+      }
+    ],
+    "id": "XII.14",
+    "book": 12,
+    "roman": "XIV",
+    "title_en": "Cones and cylinders which are on equal bases are to one another as their heights.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:CD",
+        "seg:CM",
+        "seg:EB",
+        "seg:FD",
+        "seg:FM",
+        "seg:GH",
+        "seg:KL",
+        "seg:LN",
+        "seg:N"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABG",
+        "tri:CDK"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XII.11",
+        "XII.13",
+        "XII.10"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr nemůže být ani k menší, ani k větší veličině."
+    ]
+  },
+  {
+    "number": 15,
+    "title_cs": "U objemově stejných kuželů a válců jsou základny nepřímo úměrné výškám; a kužely či válce, jejichž základny jsou nepřímo úměrné výškám, jsou si objemově rovny.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Nepřímá úměrnost základen a výšek u kuželů a válců (XII.15)",
+        "text": "Křivočarý analog vět XI.34 (rovnoběžnostěny) a XII.9 (jehlany): V₁ = V₂ ⇔ S₁ : S₂ = h₂ : h₁, což odpovídá vzorcům V_válec = S·h a V_kužel = ⅓ S·h."
+      },
+      {
+        "step": 4,
+        "source": "Značení válců AO, EP a pomocného bodu Q",
+        "text": "Řecké body Ξ, Ο, Π přepisuje Heath i Servít shodně jako O, P, Q (válce AO a EP, odříznutá výška QN = KL a pomocný válec ES)."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "τῶν ἴσων κώνων καὶ κυλίνδρων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν· καὶ ὧν κώνων καὶ κυλίνδρων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, ἴσοι εἰσὶν ἐκεῖνοι.",
+        "en": "In equal cones and cylinders the bases are reciprocally proportional to the heights; and those cones and cylinders in which the bases are reciprocally proportional to the heights are equal.",
+        "cs": "Ve stejných kuželích a válcích základny mají se k sobě obráceným poměrem výšek; a ve kterých kuželích a válcích mají se k sobě základny obráceným poměrem výšek, ty jsou stejné.",
+        "cs_mod": "V objemově stejných kuželích a válcích jsou základny nepřímo úměrné výškám; a ty kužely a válce, v nichž jsou základny nepřímo úměrné výškám, mají stejný objem.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.15)",
+        "grc_lat": "tōn isōn kōnōn kai kylindrōn antipeponthasin hai baseis tois hypsesin; kai hōn kōnōn kai kylindrōn antipeponthasin hai baseis tois hypsesin, isoi eisin ekeinoi.",
+        "claim": "V objemově stejných kuželích a válcích jsou základny nepřímo úměrné výškám; a ty kužely a válce, v…",
+        "focus": [
+          "seg:AC",
+          "seg:AO",
+          "seg:EG"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "ἔστωσαν ἴσοι κῶνοι καὶ κύλινδροι, ὧν βάσεις μὲν οἱ ΑΒΓΔ, ΕΖΗΘ κύκλοι, διάμετροι δὲ αὐτῶν αἱ ΑΓ, ΕΗ, ἄξονες δὲ οἱ ΚΛ, ΜΝ, οἵτινες καὶ ὕψη εἰσὶ τῶν κώνων ἢ κυλίνδρων, καὶ συμπεπληρώσθωσαν οἱ ΑΞ, ΕΟ κύλινδροι. λέγω, ὅτι τῶν ΑΞ, ΕΟ κυλίνδρων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, καί ἐστιν ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΚΛ ὕψος.",
+        "en": "Let there be equal cones and cylinders of which the circles ABCD, EFGH are the bases; let AC, EG be the diameters of the bases, and KL, MN the axes, which are also the heights of the cones or cylinders; let the cylinders AO, EP be completed. I say that in the cylinders AO, EP the bases are reciprocally proportional to the heights, that is, as the base ABCD is to the base EFGH, so is the height MN to the height KL.",
+        "cs": "Mějme stejné (obsahem) kužele a válce, jejichž základnami jsou kruhy ABCD, EFGH, průměry pak jejich AC, EG a osami KL, MN, jež jsou také výškami kuželů nebo válců, a doplňme válce AO, EP; pravím, že ve válcích AO, EP základny mají se k sobě obráceným poměrem výšek, a to ABCD : EFGH = MN : KL.",
+        "cs_mod": "Nechť jsou dány objemově stejné kužely a válce se základnami v kruzích ABCD a EFGH, průměry základen AC a EG a osami KL a MN, které jsou zároveň jejich výškami; doplňme válce AO a EP. Tvrdím, že ve válcích AO a EP jsou základny nepřímo úměrné výškám, totiž že základna ABCD se má k základně EFGH jako výška MN k výšce KL.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan isoi kōnoi kai kylindroi, hōn baseis men hoi ABGD, EZĒTh kykloi, diametroi de autōn hai AG, EĒ, axones de hoi KL, MN, hoitines kai hypsē eisi tōn kōnōn ē kylindrōn, kai sympeplērōsthōsan hoi AX, EO kylindroi. legō, hoti tōn AX, EO kylindrōn antipeponthasin hai baseis tois hypsesin, kai estin hōs hē ABGD basis pros tēn EZĒTh basin, houtōs to MN hypsos pros to KL hypsos.",
+        "claim": "Nechť jsou dány objemově stejné kužely a válce se základnami v kruzích ABCD a EFGH, průměry základen…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AC",
+          "seg:AO",
+          "seg:EG",
+          "seg:EP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder"
+        ],
+        "grc": "τὸ γὰρ ΛΚ ὕψος τῷ ΜΝ ὕψει ἤτοι ἴσον ἐστὶν ἢ οὔ. ἔστω πρότερον ἴσον. ἔστι δὲ καὶ ὁ ΑΞ κύλινδρος τῷ ΕΟ κυλίνδρῳ ἴσος. οἱ δὲ ὑπὸ τὸ αὐτὸ ὕψος ὄντες κῶνοι καὶ κύλινδροι πρὸς ἀλλήλους εἰσὶν ὡς αἱ βάσεις· ἴση ἄρα καὶ ἡ ΑΒΓΔ βάσις τῇ ΕΖΗΘ βάσει. ὥστε καὶ ἀντιπέπονθεν, ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΚΛ ὕψος.",
+        "en": "For the height LK is either equal to the height MN or not equal. First, let it be equal. Now the cylinder AO is also equal to the cylinder EP. But cones and cylinders which are of the same height are to one another as their bases; [XII. 11] therefore the base ABCD is also equal to the base EFGH. Hence also, reciprocally, as the base ABCD is to the base EFGH, so is the height MN to the height KL.",
+        "cs": "Výška LK je zajisté s výškou MN buď stejná nebo nikoli. Budiž dříve stejná. Je však i válec AO = EP. A kužele i válce stejné výšky mají se k sobě jako základny; tedy též základna ABCD = EFGH. A tak jsou k sobě také v poměru obráceném, ABCD : EFGH = MN : KL.",
+        "cs_mod": "Výška LK je totiž výšce MN buď rovna, nebo ne. Nechť je jí nejprve rovna. Válec AO má stejný objem jako válec EP, a protože kužely a válce téže výšky jsou v poměru svých základen (XII.11), rovná se i základna ABCD základně EFGH. Tedy i nepřímo platí ABCD : EFGH = MN : KL.",
+        "step": 2,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "to gar LK hypsos tōi MN hypsei ētoi ison estin ē ou. estō proteron ison. esti de kai ho AX kylindros tōi EO kylindrōi isos. hoi de hypo to auto hypsos ontes kōnoi kai kylindroi pros allēlous eisin hōs hai baseis; isē ara kai hē ABGD basis tēi EZĒTh basei. hōste kai antipeponthen, hōs hē ABGD basis pros tēn EZĒTh basin, houtōs to MN hypsos pros to KL hypsos.",
+        "claim": "Výška LK je totiž výšce MN buď rovna, nebo ne. Nechť je jí nejprve rovna. Válec AO má stejný objem…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AO",
+          "seg:EP",
+          "seg:KL",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "transferSeg",
+          "planeParallel"
+        ],
+        "grc": "ἀλλὰ δὴ μὴ ἔστω τὸ ΛΚ ὕψος τῷ ΜΝ ἴσον, ἀλλʼ ἔστω μεῖζον τὸ ΜΝ, καὶ ἀφῃρήσθω ἀπὸ τοῦ ΜΝ ὕψους τῷ ΚΛ ἴσον τὸ ΠΝ, καὶ διὰ τοῦ Π σημείου τετμήσθω ὁ ΕΟ κύλινδρος ἐπιπέδῳ τῷ ΤΥΣ παραλλήλῳ τοῖς τῶν ΕΖΗΘ, ΡΟ κύκλων ἐπιπέδοις, καὶ ἀπὸ βάσεως μὲν τοῦ ΕΖΗΘ κύκλου, ὕψους δὲ τοῦ ΝΠ κύλινδρος νενοήσθω ὁ ΕΣ.",
+        "en": "Next, let the height LK not be equal to MN, but let MN be greater; from the height MN let QN be cut off equal to KL, through the point Q let the cylinder EP be cut by the plane TUS parallel to the planes of the circles EFGH, RP, and let the cylinder ES be conceived erected from the circle EFGH as base and with height NQ.",
+        "cs": "Avšak již nebuď výška LK stejná s MN, nýbrž větší buď MN, a od výšky MN odřízněme QN stejnou s KL a v bodě Q protněme válec EP rovinou TUS rovnoběžnou s rovinami kruhovými EFGH, RP, a na základně EFGH do výšky NQ mysleme si válec ES.",
+        "cs_mod": "Nechť nyní výška LK není rovna výšce MN a nechť je MN větší. Od výšky MN odřízněme úsek QN roven KL, bodem Q proložme rovinu TUS rovnoběžnou s rovinami kruhů EFGH a RP, která protne válec EP, a nad základnou EFGH o výšce NQ si představme válec ES.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "alla dē mē estō to LK hypsos tōi MN ison, all' estō meizon to MN, kai aphēirēsthō apo tou MN hypsous tōi KL ison to PN, kai dia tou P sēmeiou tetmēsthō ho EO kylindros epipedōi tōi TYS parallēlōi tois tōn EZĒTh, RO kyklōn epipedois, kai apo baseōs men tou EZĒTh kyklou, hypsous de tou NP kylindros nenoēsthō ho ES.",
+        "claim": "Nechť nyní výška LK není rovna výšce MN a nechť je MN větší. Od výšky MN odřízněme úsek QN roven KL,…",
+        "focus": [
+          "tri:EFGH",
+          "tri:TUS",
+          "seg:EP",
+          "seg:ES",
+          "seg:KL",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder",
+          "ratioTrans"
+        ],
+        "grc": "καὶ ἐπεὶ ἴσος ἐστὶν ὁ ΑΞ κύλινδρος τῷ ΕΟ κυλίνδρῳ, ἔστιν ἄρα ὡς ὁ ΑΞ κύλινδρος πρὸς τὸν ΕΣ κύλινδρον, οὕτως ὁ ΕΟ κύλινδρος πρὸς τὸν ΕΣ κύλινδρον. ἀλλʼ ὡς μὲν ὁ ΑΞ κύλινδρος πρὸς τὸν ΕΣ κύλινδρον, οὕτως ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ· ὑπὸ γὰρ τὸ αὐτὸ ὕψος εἰσὶν οἱ ΑΞ, ΕΣ κύλινδροι· ὡς δὲ ὁ ΕΟ κύλινδρος πρὸς τὸν ΕΣ, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΠΝ ὕψος· ὁ γὰρ ΕΟ κύλινδρος ἐπιπέδῳ τέτμηται παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις.",
+        "en": "Now, since the cylinder AO is equal to the cylinder EP, therefore, as the cylinder AO is to the cylinder ES, so is the cylinder EP to the cylinder ES. [V. 7] But, as the cylinder AO is to the cylinder ES, so is the base ABCD to the base EFGH, for the cylinders AO, ES are of the same height; [XII. 11] and, as the cylinder EP is to the cylinder ES, so is the height MN to the height QN, for the cylinder EP has been cut by a plane which is parallel to its opposite planes. [XII. 13]",
+        "cs": "A ježto válec AO = EP, tedy AO : ES = EP : ES. Avšak AO : ES = ABCD : EFGH, neboť válce AO, ES mají touž výšku (XII. XI.). A EP : ES = MN : QN, neboť válec EP jest proťat rovinou rovnoběžnou s rovinami protějšími (XII. XIII.).",
+        "cs_mod": "Protože válec AO se rovná válci EP, platí AO : ES = EP : ES (V.7). Avšak AO : ES = ABCD : EFGH, neboť válce AO a ES mají stejnou výšku (XII.11), a zároveň EP : ES = MN : QN, neboť válec EP je protnut rovinou rovnoběžnou s protějšími podstavami (XII.13).",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.15#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei isos estin ho AX kylindros tōi EO kylindrōi, estin ara hōs ho AX kylindros pros ton ES kylindron, houtōs ho EO kylindros pros ton ES kylindron. all' hōs men ho AX kylindros pros ton ES kylindron, houtōs hē ABGD basis pros tēn EZĒTh; hypo gar to auto hypsos eisin hoi AX, ES kylindroi; hōs de ho EO kylindros pros ton ES, houtōs to MN hypsos pros to PN hypsos; ho gar EO kylindros epipedōi tetmētai parallēlōi onti tois apenantion epipedois.",
+        "claim": "Protože válec AO se rovná válci EP, platí AO : ES = EP : ES (V.7). Avšak AO : ES = ABCD : EFGH, neboť…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AO",
+          "seg:EP",
+          "seg:ES",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans"
+        ],
+        "grc": "ἔστιν ἄρα καὶ ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΠΝ ὕψος. ἴσον δὲ τὸ ΠΝ ὕψος τῷ ΚΛ ὕψει· ἔστιν ἄρα ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΚΛ ὕψος. τῶν ἄρα ΑΞ, ΕΟ κυλίνδρων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν.",
+        "en": "Therefore also, as the base ABCD is to the base EFGH, so is the height MN to the height QN. [V. 11] But the height QN is equal to the height KL; therefore, as the base ABCD is to the base EFGH, so is the height MN to the height KL. Therefore in the cylinders AO, EP the bases are reciprocally proportional to the heights.",
+        "cs": "Pročež ABCD : EFGH = MN : QN. Avšak QN = KL; tedy ABCD : EFGH = MN : KL. Tedy ve válcích AO, EP základny mají se k sobě obráceným poměrem výšek.",
+        "cs_mod": "Proto se také základna ABCD má k základně EFGH jako výška MN k výšce QN (V.11); jelikož však QN = KL, platí ABCD : EFGH = MN : KL. Ve válcích AO a EP jsou tedy základny nepřímo úměrné výškám.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.15#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "estin ara kai hōs hē ABGD basis pros tēn EZĒTh basin, houtōs to MN hypsos pros to PN hypsos. ison de to PN hypsos tōi KL hypsei; estin ara hōs hē ABGD basis pros tēn EZĒTh basin, houtōs to MN hypsos pros to KL hypsos. tōn ara AX, EO kylindrōn antipeponthasin hai baseis tois hypsesin.",
+        "claim": "Proto se také základna ABCD má k základně EFGH jako výška MN k výšce QN (V.11); jelikož však QN = KL,…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AO",
+          "seg:EP",
+          "seg:KL",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "coneCylinder",
+          "ratioTrans"
+        ],
+        "grc": "ἀλλὰ δὴ τῶν ΑΞ, ΕΟ κυλίνδρων ἀντιπεπονθέτωσαν αἱ βάσεις τοῖς ὕψεσιν, καὶ ἔστω ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΚΛ ὕψος· λέγω, ὅτι ἴσος ἐστὶν ὁ ΑΞ κύλινδρος τῷ ΕΟ κυλίνδρῳ. τῶν γὰρ αὐτῶν κατασκευασθέντων ἐπεί ἐστιν ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΚΛ ὕψος, ἴσον δὲ τὸ ΚΛ ὕψος τῷ ΠΝ ὕψει, ἔστιν ἄρα ὡς ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως τὸ ΜΝ ὕψος πρὸς τὸ ΠΝ ὕψος.",
+        "en": "Next, in the cylinders AO, EP let the bases be reciprocally proportional to the heights, that is, as the base ABCD is to the base EFGH, so let the height MN be to the height KL; I say that the cylinder AO is equal to the cylinder EP. For, with the same construction, since, as the base ABCD is to the base EFGH, so is the height MN to the height KL, while the height KL is equal to the height QN, therefore, as the base ABCD is to the base EFGH, so is the height MN to the height QN",
+        "cs": "Avšak mějte se již základny válců k sobě obráceným poměrem výšek, takže ABCD : EFGH = MN : KL; pravím, že válec AO = EP. Neboť, vykonáme-li touž úpravu, ježto ABCD : EFGH = MN : KL a KL = QN, tedy ABCD : EFGH = MN : NQ.",
+        "cs_mod": "Naopak nechť jsou ve válcích AO a EP základny nepřímo úměrné výškám, tedy ABCD : EFGH = MN : KL; tvrdím, že válec AO se rovná válci EP. Při téže konstrukci totiž z ABCD : EFGH = MN : KL a z rovnosti KL = QN plyne ABCD : EFGH = MN : QN.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.15#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "alla dē tōn AX, EO kylindrōn antipeponthetōsan hai baseis tois hypsesin, kai estō hōs hē ABGD basis pros tēn EZĒTh basin, houtōs to MN hypsos pros to KL hypsos; legō, hoti isos estin ho AX kylindros tōi EO kylindrōi. tōn gar autōn kataskeuasthentōn epei estin hōs hē ABGD basis pros tēn EZĒTh basin, houtōs to MN hypsos pros to KL hypsos, ison de to KL hypsos tōi PN hypsei, estin ara hōs hē ABGD basis pros tēn EZĒTh basin, houtōs to MN hypsos pros to PN hypsos.",
+        "claim": "Naopak nechť jsou ve válcích AO a EP základny nepřímo úměrné výškám, tedy ABCD : EFGH = MN : KL;…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AO",
+          "seg:EP",
+          "seg:KL",
+          "seg:MN"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "coneCylinder",
+          "ratioTrans"
+        ],
+        "grc": "ἀλλʼ ὡς μὲν ἡ ΑΒΓΔ βάσις πρὸς τὴν ΕΖΗΘ βάσιν, οὕτως ὁ ΑΞ κύλινδρος πρὸς τὸν ΕΣ κύλινδρον· ὑπὸ γὰρ τὸ αὐτὸ ὕψος εἰσίν· ὡς δὲ τὸ ΜΝ ὕψος πρὸς τὸ ΠΝ ὕψος, οὕτως ὁ ΕΟ κύλινδρος πρὸς τὸν ΕΣ κύλινδρον· ἔστιν ἄρα ὡς ὁ ΑΞ κύλινδρος πρὸς τὸν ΕΣ κύλινδρον, οὕτως ὁ ΕΟ κύλινδρος πρὸς τὸν ΕΣ. ἴσος ἄρα ὁ ΑΞ κύλινδρος τῷ ΕΟ κυλίνδρῳ. ὡσαύτως δὲ καὶ ἐπὶ τῶν κώνων· ὅπερ ἔδει δεῖξαι.",
+        "en": "But, as the base ABCD is to the base EFGH, so is the cylinder AO to the cylinder ES, for they are of the same height; [XII. 11] and, as the height MN is to QN, so is the cylinder EP to the cylinder ES; [XII. 13] therefore, as the cylinder AO is to the cylinder ES, so is the cylinder EP to the cylinder ES. [V. 11] Therefore the cylinder AO is equal to the cylinder EP. [V. 9] And the same is true for the cones also. Q. E. D.",
+        "cs": "Avšak ABCD : EFGH = válec AO : ES, neboť mají touž výšku; a výška MN : QN = válec EP : ES; pročež AO : ES = EP : ES. Tedy AO = EP (V. IX.). A právě tak tomu i s kuželi; což právě bylo dokázati.",
+        "cs_mod": "Avšak ABCD : EFGH = AO : ES (stejná výška, XII.11) a MN : QN = EP : ES (XII.13), odkud AO : ES = EP : ES (V.11), a tedy válec AO se rovná válci EP (V.9). Totéž platí i pro kužely; což bylo třeba dokázat.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.15)",
+        "grc_lat": "all' hōs men hē ABGD basis pros tēn EZĒTh basin, houtōs ho AX kylindros pros ton ES kylindron; hypo gar to auto hypsos eisin; hōs de to MN hypsos pros to PN hypsos, houtōs ho EO kylindros pros ton ES kylindron; estin ara hōs ho AX kylindros pros ton ES kylindron, houtōs ho EO kylindros pros ton ES. isos ara ho AX kylindros tōi EO kylindrōi. hōsautōs de kai epi tōn kōnōn; hoper edei deixai.",
+        "claim": "Avšak ABCD : EFGH = AO : ES (stejná výška, XII.11) a MN : QN = EP : ES (XII.13), odkud AO : ES = EP :…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:AO",
+          "seg:EP",
+          "seg:ES",
+          "seg:MN"
+        ]
+      }
+    ],
+    "id": "XII.15",
+    "book": 12,
+    "roman": "XV",
+    "title_en": "In equal cones and cylinders the bases are reciprocally proportional to the heights; and those cones and cylinders in which the bases are reciprocally proportional to the heights are equal.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U"
+      ],
+      "segments": [
+        "seg:AC",
+        "seg:AO",
+        "seg:EG",
+        "seg:EP",
+        "seg:ES",
+        "seg:KL",
+        "seg:MN",
+        "seg:QN",
+        "seg:RP"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABCD",
+        "tri:EFGH",
+        "tri:TUS"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XII.11",
+        "V.7",
+        "XII.13",
+        "V.11",
+        "V.9"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Eudoxův dvojí spor (metoda vyčerpání, X.1): poměr nemůže být ani k menší, ani k větší veličině."
+    ]
+  },
+  {
+    "number": 16,
+    "title_cs": "Jsou-li dány dva soustředné kruhy, vepsat do většího kruhu rovnostranný mnohoúhelník o sudém počtu stran tak, aby se nedotýkal menšího kruhu.",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Přípravná rovinná úloha pro mnohostěn mezi dvěma koulemi (XII.16)",
+        "text": "Úloha XII.16 připravuje klíčový krok pro XII.17 (vepsání mnohostěnu mezi dvě soustředné koule): opakovaným půlením čtvrtkruhu podle X.1 získáme tětivu LD kratší než tečnový oblouk AD, takže tětiva leží celá vně vnitřního kruhu."
+      },
+      {
+        "step": 1,
+        "source": "Očištění Servítova textu od poznámek z paty strany",
+        "text": "V Servítově tisku (str. 280) zasahovaly poznámky k XII.15 („Střed kruhu EFGH označ N…“, „Písmě T u Heiberga v obrazci vynecháno…“) přímo doprostřed znění XII.16; zde jsou ze znění věty čistě vyčleněny."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "circleExhaust",
+          "fitChord"
+        ],
+        "grc": "δύο κύκλων περὶ τὸ αὐτὸ κέντρον ὄντων εἰς τὸν μείζονα κύκλον πολύγωνον ἰσόπλευρόν τε καὶ ἀρτιόπλευρον ἐγγράψαι μὴ ψαῦον τοῦ ἐλάσσονος κύκλου.",
+        "en": "Given two circles about the same centre, to inscribe in the greater circle an equilateral polygon with an even number of sides which does not touch the lesser circle.",
+        "cs": "Dány-li dva kruhy kolem téhož středu (soustředné), vpiš do kruhu většího mnohoúhelník stejnostranný i sudostranný, aby se nedotýkal kruhu menšího.",
+        "cs_mod": "Jsou-li dány dva soustředné kruhy, vepišme do většího kruhu rovnostranný mnohoúhelník se sudým počtem stran tak, aby se nedotýkal menšího kruhu.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.16)",
+        "grc_lat": "dyo kyklōn peri to auto kentron ontōn eis ton meizona kyklon polygōnon isopleuron te kai artiopleuron engrapsai mē psauon tou elassonos kyklou.",
+        "claim": "Jsou-li dány dva soustředné kruhy, vepišme do většího kruhu rovnostranný mnohoúhelník se sudým počtem…",
+        "focus": [
+          "seg:AC",
+          "seg:AD",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "compass"
+        ],
+        "grc": "ἔστωσαν οἱ δοθέντες δύο κύκλοι οἱ ΑΒΓΔ, ΕΖΗΘ περὶ τὸ αὐτὸ κέντρον τὸ Κ· δεῖ δὴ εἰς τὸν μείζονα κύκλον τὸν ΑΒΓΔ πολύγωνον ἰσόπλευρόν τε καὶ ἀρτιόπλευρον ἐγγράψαι μὴ ψαῦον τοῦ ΕΖΗΘ κύκλου.",
+        "en": "Let ABCD, EFGH be the two given circles about the same centre K; thus it is required to inscribe in the greater circle ABCD an equilateral polygon with an even number of sides which does not touch the circle EFGH.",
+        "cs": "Danými dvěma kruhy kolem téhož středu K buďtež ABCD, EFGH; má se tedy do většího kruhu ABCD vepsati mnohoúhelník stejnostranný i sudostranný, aby se nedotýkal kruhu EFGH.",
+        "cs_mod": "Nechť jsou dány dva kruhy ABCD a EFGH se společným středem K; do většího kruhu ABCD máme vepsat rovnostranný mnohoúhelník o sudém počtu stran, který se nedotýká kruhu EFGH.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan hoi dothentes dyo kykloi hoi ABGD, EZĒTh peri to auto kentron to K; dei dē eis ton meizona kyklon ton ABGD polygōnon isopleuron te kai artiopleuron engrapsai mē psauon tou EZĒTh kyklou.",
+        "claim": "Nechť jsou dány dva kruhy ABCD a EFGH se společným středem K; do většího kruhu ABCD máme vepsat…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:K"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "tangentAt"
+        ],
+        "grc": "ἤχθω γὰρ διὰ τοῦ Κ κέντρου εὐθεῖα ἡ ΒΚΔ, καὶ ἀπὸ τοῦ Η σημείου τῇ ΒΔ εὐθείᾳ πρὸς ὀρθὰς ἤχθω ἡ ΗΑ καὶ διήχθω ἐπὶ τὸ Γ· ἡ ΑΓ ἄρα ἐφάπτεται τοῦ ΕΖΗΘ κύκλου.",
+        "en": "For let the straight line BKD be drawn through the centre K, and from the point G let GA be drawn at right angles to the straight line BD and carried through to C; therefore AC touches the circle EFGH. [III. 16, Por.]",
+        "cs": "Nuže veďme středem K přímku BKD a v bodě G vztyčme na BD kolmici GA a prodlužme ji do C; tedy AC dotýká se kruhu EFGH (III. XVI. důsl.).",
+        "cs_mod": "Veďme středem K přímku BKD a z bodu G vztyčme k úsečce BD kolmici GA a prodlužme ji do C; úsečka AC se tedy dotýká kruhu EFGH (III.16 Důsl.).",
+        "step": 2,
+        "geom_step": 2,
+        "orig_group": "XII.16#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Konstrukce (a · 1/3)",
+        "grc_lat": "ēchthō gar dia tou K kentrou eutheia hē BKD, kai apo tou Ē sēmeiou tēi BD eutheiai pros orthas ēchthō hē ĒA kai diēchthō epi to G; hē AG ara ephaptetai tou EZĒTh kyklou.",
+        "claim": "Veďme středem K přímku BKD a z bodu G vztyčme k úsečce BD kolmici GA a prodlužme ji do C; úsečka AC…",
+        "focus": [
+          "tri:BKD",
+          "tri:EFGH",
+          "seg:AC",
+          "seg:BD",
+          "seg:C",
+          "seg:G"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "bisectArc",
+          "exhaustion"
+        ],
+        "grc": "τέμνοντες δὴ τὴν ΒΑΔ περιφέρειαν δίχα καὶ τὴν ἡμίσειαν αὐτῆς δίχα καὶ τοῦτο ἀεὶ ποιοῦντες καταλείψομεν περιφέρειαν ἐλάσσονα τῆς ΑΔ.",
+        "en": "Then, bisecting the circumference BAD, bisecting the half of it, and doing this continually, we shall leave a circumference less than AD. [X. 1]",
+        "cs": "Rozpolujíce tedy oblouk BAD i polovinu jeho a to stále činíce ostavíme oblouk menší než AD.",
+        "cs_mod": "Budeme-li pak půlit oblouk BAD, poté jeho polovinu a pokračovat tak neustále, zůstane podle X.1 oblouk menší než oblouk AD.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XII.16#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Konstrukce (b · 2/3)",
+        "grc_lat": "temnontes dē tēn BAD periphereian dicha kai tēn hēmiseian autēs dicha kai touto aei poiountes kataleipsomen periphereian elassona tēs AD.",
+        "claim": "Budeme-li pak půlit oblouk BAD, poté jeho polovinu a pokračovat tak neustále, zůstane podle X.1…",
+        "focus": [
+          "tri:BAD",
+          "seg:AD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "perpDrop",
+          "congrSAS"
+        ],
+        "grc": "λελείφθω, καὶ ἔστω ἡ ΛΔ, καὶ ἀπὸ τοῦ Λ ἐπὶ τὴν ΒΔ κάθετος ἤχθω ἡ ΛΜ καὶ διήχθω ἐπὶ τὸ Ν, καὶ ἐπεζεύχθωσαν αἱ ΛΔ, ΔΝ· ἴση ἄρα ἐστὶν ἡ ΛΔ τῇ ΔΝ.",
+        "en": "Let such be left, and let it be LD; from L let LM be drawn perpendicular to BD and carried through to N, and let LD, DN be joined; therefore LD is equal to DN. [III. 3, I. 4]",
+        "cs": "Ostavmež, a budiž to LD, a z L spusťme na BD kolmici LM a prodlužme ji do N a veďme spojnice LD, DN; tu jest LD = DN (III. III., I. IV.).",
+        "cs_mod": "Nechť takový oblouk zůstane a je jím LD; z bodu L spusťme na BD kolmici LM, prodlužme ji do N a spojme úsečky LD a DN; pak platí LD = DN (III.3, I.4).",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.16#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Konstrukce (c · 3/3)",
+        "grc_lat": "leleiphthō, kai estō hē LD, kai apo tou L epi tēn BD kathetos ēchthō hē LM kai diēchthō epi to N, kai epezeuchthōsan hai LD, DN; isē ara estin hē LD tēi DN.",
+        "claim": "Nechť takový oblouk zůstane a je jím LD; z bodu L spusťme na BD kolmici LM, prodlužme ji do N a…",
+        "focus": [
+          "seg:BD",
+          "seg:DN",
+          "seg:L",
+          "seg:LD",
+          "seg:LM",
+          "seg:N"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallel",
+          "tangentAt"
+        ],
+        "grc": "καὶ ἐπεὶ παράλληλός ἐστιν ἡ ΛΝ τῇ ΑΓ, ἡ δὲ ΑΓ ἐφάπτεται τοῦ ΕΖΗΘ κύκλου, ἡ ΛΝ ἄρα οὐκ ἐφάπτεται τοῦ ΕΖΗΘ κύκλου· πολλῷ ἄρα αἱ ΛΔ, ΔΝ οὐκ ἐφάπτονται τοῦ ΕΖΗΘ κύκλου.",
+        "en": "Now, since LN is parallel to AC, and AC touches the circle EFGH, therefore LN does not touch the circle EFGH; therefore LD, DN are far from touching the circle EFGH.",
+        "cs": "A ježto LN ∥ AC, AC pak dotýká se kruhu EFGH, tedy LN kruhu EFGH se nedotýká; pročež mnohem více LD, DN kruhu EFGH se nedotýkají.",
+        "cs_mod": "Protože pak LN je rovnoběžná s AC a přitom se AC dotýká kruhu EFGH, úsečka LN se kruhu EFGH nedotýká; tím spíše se kruhu EFGH nedotýkají tětivy LD a DN.",
+        "step": 5,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "kai epei parallēlos estin hē LN tēi AG, hē de AG ephaptetai tou EZĒTh kyklou, hē LN ara ouk ephaptetai tou EZĒTh kyklou; pollōi ara hai LD, DN ouk ephaptontai tou EZĒTh kyklou.",
+        "claim": "Protože pak LN je rovnoběžná s AC a přitom se AC dotýká kruhu EFGH, úsečka LN se kruhu EFGH nedotýká;…",
+        "focus": [
+          "tri:EFGH",
+          "seg:AC",
+          "seg:DN",
+          "seg:LD",
+          "seg:LN"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "fitChord"
+        ],
+        "grc": "ἐὰν δὴ τῇ ΛΔ εὐθείᾳ ἴσας κατὰ τὸ συνεχὲς ἐναρμόσωμεν εἰς τὸν ΑΒΓΔ κύκλον, ἐγγραφήσεται εἰς τὸν ΑΒΓΔ κύκλον πολύγωνον ἰσόπλευρόν τε καὶ ἀρτιόπλευρον μὴ ψαῦον τοῦ ἐλάσσονος κύκλου τοῦ ΕΖΗΘ· ὅπερ ἔδει ποιῆσαι.",
+        "en": "If then we fit into the circle ABCD straight lines equal to the straight line LD and placed continuously, there will be inscribed in the circle ABCD an equilateral polygon with an even number of sides which does not touch the lesser circle EFGH. Q. E. F.",
+        "cs": "Když tedy zapustíme do kruhu ABCD spojitou řadou přímky stejné s LD, vepsán bude do kruhu ABCD mnohoúhelník stejnostranný i sudostranný, tak aby se nedotýkal menšího kruhu EFGH; což právě bylo vykonati.",
+        "cs_mod": "Naneseme-li tedy do kruhu ABCD souvisle za sebou tětivy shodné s úsečkou LD, bude do kruhu ABCD vepsán rovnostranný mnohoúhelník o sudém počtu stran, který se nedotýká menšího kruhu EFGH; což bylo třeba sestrojit.",
+        "step": 6,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.16)",
+        "grc_lat": "ean dē tēi LD eutheiai isas kata to syneches enarmosōmen eis ton ABGD kyklon, engraphēsetai eis ton ABGD kyklon polygōnon isopleuron te kai artiopleuron mē psauon tou elassonos kyklou tou EZĒTh; hoper edei poiēsai.",
+        "claim": "Naneseme-li tedy do kruhu ABCD souvisle za sebou tětivy shodné s úsečkou LD, bude do kruhu ABCD…",
+        "focus": [
+          "tri:ABCD",
+          "tri:EFGH",
+          "seg:LD"
+        ]
+      }
+    ],
+    "id": "XII.16",
+    "book": 12,
+    "roman": "XVI",
+    "title_en": "Given two circles about the same centre, to inscribe in the greater circle an equilateral polygon with an even number of sides which does not touch the lesser circle.",
+    "kind": "construction",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N"
+      ],
+      "segments": [
+        "seg:AC",
+        "seg:AD",
+        "seg:BD",
+        "seg:C",
+        "seg:DN",
+        "seg:G",
+        "seg:GA",
+        "seg:K",
+        "seg:L",
+        "seg:LD",
+        "seg:LM",
+        "seg:LN",
+        "seg:N"
+      ],
+      "circles": [
+        "circle:s1|S1",
+        "circle:s2|S2"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ABCD",
+        "tri:BAD",
+        "tri:BKD",
+        "tri:EFGH"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "III.16",
+        "X.1",
+        "III.3",
+        "I.4"
+      ],
+      "hidden_or_axiomatic": [
+        "X.1 (Eudoxův princip vyčerpání)",
+        "Def.V.5 (rovnost poměrů)"
+      ]
+    },
+    "negative_conditions": [
+      "Vepsaný souměrný mnohostěn / mnohoúhelník se nesmí dotýkat vnitřní soustředné koule / kružnice."
+    ]
+  }
+]

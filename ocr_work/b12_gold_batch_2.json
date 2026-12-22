@@ -1,0 +1,1166 @@
+[
+  {
+    "number": 3,
+    "id": "XII.3",
+    "book": 12,
+    "roman": "III",
+    "kind": "theorem",
+    "title_cs": "Každý jehlan s trojúhelníkovou podstavou se dělí na dva shodné jehlany podobné navzájem i celému jehlanu a na dva stejné hranoly, které dohromady tvoří více než polovinu celého jehlanu.",
+    "dependencies": {
+      "explicit": [
+        "VI.2",
+        "I.34",
+        "I.4",
+        "XI.10",
+        "Def.XI.10",
+        "I.29",
+        "Def.VI.1",
+        "XI.39"
+      ],
+      "hidden_or_axiomatic": [
+        "I.41 (rovnoběžník má dvojnásobný obsah než trojúhelník o téže základně mezi týmiž rovnoběžkami)",
+        "VI.6 (podobnost trojúhelníků podle věty sus)",
+        "X.1 (Eudoxův princip vyčerpání — odečtení více než poloviny veličiny)"
+      ]
+    },
+    "negative_conditions": [
+      "Základna jehlanu musí být trojúhelníková a dělící body musejí být přesnými středy všech šesti hran, aby dva vzniklé hranoly měly stejný objem a v součtu převýšily zbývající dva menší jehlany (tedy tvořily více než polovinu celého jehlanu pro aplikaci X.1)."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "grc": "πᾶσα πυραμὶς τρίγωνον ἔχουσα βάσιν διαιρεῖται εἰς δύο πυραμίδας ἴσας τε καὶ ὁμοίας ἀλλήλαις καὶ ὁμοίας τῇ ὅλῃ τριγώνους ἐχούσας βάσεις καὶ εἰς δύο πρίσματα ἴσα· καὶ τὰ δύο πρίσματα μείζονά ἐστιν ἢ τὸ ἥμισυ τῆς ὅλης πυραμίδος.",
+        "en": "Any pyramid which has a triangular base is divided into two pyramids equal and similar to one another, similar to the whole and having triangular bases, and into two equal prisms; and the two prisms are greater than the half of the whole pyramid.",
+        "cs": "Každý jehlan, mající za základnu trojúhelník, dělí se ve dva jehlany stejné a navzájem i celému podobné, jež mají za základny trojúhelníky, a ve dva stejné hranoly; a ty dva hranoly jsou větší než polovina celého jehlanu.",
+        "cs_mod": "Každý jehlan s trojúhelníkovou podstavou lze rozdělit na dva shodné a podobné jehlany s trojúhelníkovými podstavami, podobné celému jehlanu, a na dva objemově stejné hranoly; přitom tyto dva hranoly dohromady tvoří více než polovinu celého jehlanu.",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.3)",
+        "grc_lat": "pasa pyramis trigōnon echousa basin diaireitai eis dyo pyramidas isas te kai homoias allēlais kai homoias tēi holēi trigōnous echousas baseis kai eis dyo prismata isa; kai ta dyo prismata meizona estin ē to hēmisy tēs holēs pyramidos.",
+        "claim": "Každý jehlan s trojúhelníkovou podstavou lze rozdělit na dva shodné a podobné jehlany s…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "grc": "ἔστω πυραμίς, ἧς βάσις μέν ἐστι τὸ ΑΒΓ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον·",
+        "en": "Let there be a pyramid of which the triangle ABC is the base and the point D the vertex;",
+        "cs": "Mějme jehlan, jehož základnou jest △ ABC, temenem pak bod D;",
+        "cs_mod": "Nechť je dán jehlan, jehož podstavou je trojúhelník ABC a vrcholem bod D;",
+        "tools": [
+          "pyramidVol"
+        ],
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō pyramis, hēs basis men esti to ABG trigōnon, koryphē de to D sēmeion;",
+        "claim": "Nechť je dán jehlan, jehož podstavou je trojúhelník ABC a vrcholem bod D;",
+        "focus": [
+          "tri:ABC",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "specification",
+        "grc": "λέγω, ὅτι ἡ ΑΒΓΔ πυραμὶς διαιρεῖται εἰς δύο πυραμίδας ἴσας ἀλλήλαις τριγώνους βάσεις ἐχούσας καὶ ὁμοίας τῇ ὅλῃ καὶ εἰς δύο πρίσματα ἴσα· καὶ τὰ δύο πρίσματα μείζονά ἐστιν ἢ τὸ ἥμισυ τῆς ὅλης πυραμίδος.",
+        "en": "I say that the pyramid ABCD is divided into two pyramids equal to one another, having triangular bases and similar to the whole pyramid, and into two equal prisms; and the two prisms are greater than the half of the whole pyramid.",
+        "cs": "pravím, že jehlan ABCD dělí se ve dva jehlany navzájem stejné, mající za základny trojúhelníky, a celému podobné a ve dva stejné hranoly; a ty dva hranoly jsou větší než polovina celého jehlanu.",
+        "cs_mod": "tvrdím, že jehlan ABCD se dělí na dva navzájem shodné jehlany s trojúhelníkovými podstavami, podobné celému jehlanu, a na dva objemově stejné hranoly, přičemž tyto dva hranoly dohromady jsou větší než polovina celého jehlanu.",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti hē ABGD pyramis diaireitai eis dyo pyramidas isas allēlais trigōnous baseis echousas kai homoias tēi holēi kai eis dyo prismata isa; kai ta dyo prismata meizona estin ē to hēmisy tēs holēs pyramidos.",
+        "claim": "tvrdím, že jehlan ABCD se dělí na dva navzájem shodné jehlany s trojúhelníkovými podstavami, podobné…",
+        "focus": [
+          "tri:ABCD"
+        ]
+      },
+      {
+        "part": "construction",
+        "grc": "τετμήσθωσαν γὰρ αἱ ΑΒ, ΒΓ, ΓΑ, ΑΔ, ΔΒ, ΔΓ δίχα κατὰ τὰ Ε, Ζ, Η, Θ, Κ, Λ σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΘΕ, ΕΗ, ΗΘ, ΘΚ, ΚΛ, ΛΘ, ΚΖ, ΖΗ.",
+        "en": "For let AB, BC, CA, AD, DB, DC be bisected at the points E, F, G, H, K, L, and let HE, EG, GH, HK, KL, LH, KF, FG be joined.",
+        "cs": "Nuže rozpolme AB, BC, CA, AD, DB, DC v bodech E, F, G, H, K, L a veďme spojnice HE, EG, GH, HK, KL, LH, KF, FG.",
+        "cs_mod": "Rozpůlme totiž hrany AB, BC, CA, AD, DB, DC po řadě v bodech E, F, G, H, K, L a sestrojme spojnice HE, EG, GH, HK, KL, LH, KF, FG.",
+        "tools": [
+          "bisectSeg",
+          "ruler"
+        ],
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "tetmēsthōsan gar hai AB, BG, GA, AD, DB, DG dicha kata ta E, Z, Ē, TH, K, L sēmeia, kai epezeuchthōsan hai THE, EĒ, ĒTH, THK, KL, LTH, KZ, ZĒ.",
+        "claim": "Rozpůlme totiž hrany AB, BC, CA, AD, DB, DC po řadě v bodech E, F, G, H, K, L a sestrojme spojnice…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BC",
+          "seg:CA",
+          "seg:DB",
+          "seg:DC"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἐπεὶ ἴση ἐστὶν ἡ μὲν ΑΕ τῇ ΕΒ, ἡ δὲ ΑΘ τῇ ΔΘ, παράλληλος ἄρα ἐστὶν ἡ ΕΘ τῇ ΔΒ. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΘΚ τῇ ΑΒ παράλληλός ἐστιν.",
+        "en": "Since AE is equal to EB, and AH to DH, therefore EH is parallel to DB. [VI. 2] For the same reason HK is also parallel to AB.",
+        "cs": "Ježto AE = EB, AH = DH, tedy EH ∥ DB (VI. II.). Z téže příčiny ovšem i HK ∥ AB.",
+        "cs_mod": "Protože platí AE = EB a AH = DH, je střední příčka EH rovnoběžná s hranou DB (podle VI.2). Z téhož důvodu je také HK rovnoběžná s AB.",
+        "tools": [
+          "thalesParallel",
+          "parallel"
+        ],
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 18,
+        "op_label": "Důkaz (a · 1/18)",
+        "grc_lat": "epei isē estin hē men AE tēi EB, hē de ATH tēi DTH, parallēlos ara estin hē ETH tēi DB. dia ta auta dē kai hē THK tēi AB parallēlos estin.",
+        "claim": "Protože platí AE = EB a AH = DH, je střední příčka EH rovnoběžná s hranou DB (podle VI.2). Z téhož…",
+        "focus": [
+          "seg:AB",
+          "seg:DB",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "παραλληλόγραμμον ἄρα ἐστὶ τὸ ΘΕ ΒΚ· ἴση ἄρα ἐστὶν ἡ ΘΚ τῇ ΕΒ. ἀλλὰ ἡ ΕΒ τῇ ΕΑ ἐστιν ἴση· καὶ ἡ ΑΕ ἄρα τῇ ΘΚ ἐστιν ἴση.",
+        "en": "Therefore HEBK is a parallelogram; therefore HK is equal to EB. [I. 34] But EB is equal to EA; therefore AE is also equal to HK.",
+        "cs": "Pročež HEBK jest rovnoběžník; tedy HK = EB. Avšak EB = EA; pročež také AE = HK.",
+        "cs_mod": "Čtyřúhelník HEBK je tedy rovnoběžník, a proto se jeho protější strany rovnají: HK = EB (podle I.34). Protože však EB = EA, platí také AE = HK.",
+        "tools": [
+          "parallel",
+          "transferSeg"
+        ],
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 18,
+        "op_label": "Důkaz (b · 2/18)",
+        "grc_lat": "parallēlogrammon ara esti to THE BK; isē ara estin hē THK tēi EB. alla hē EB tēi EA estin isē; kai hē AE ara tēi THK estin isē.",
+        "claim": "Čtyřúhelník HEBK je tedy rovnoběžník, a proto se jeho protější strany rovnají: HK = EB (podle I.34).…",
+        "focus": [
+          "tri:HEBK"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἔστι δὲ καὶ ἡ ΑΘ τῇ ΘΔ ἴση· δύο δὴ αἱ ΕΑ, ΑΘ δυσὶ ταῖς ΚΘ, ΘΔ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ· καὶ γωνία ἡ ὑπὸ ΕΑΘ γωνίᾳ τῇ ὑπὸ ΚΘΔ ἴση· βάσις ἄρα ἡ ΕΘ βάσει τῇ ΚΔ ἐστιν ἴση. ἴσον ἄρα καὶ ὅμοιόν ἐστι τὸ ΑΕΘ τρίγωνον τῷ ΘΚΔ τριγώνῳ. διὰ τὰ αὐτὰ δὴ καὶ τὸ ΑΘΗ τρίγωνον τῷ ΘΛΔ τριγώνῳ ἴσον τέ ἐστι καὶ ὅμοιον.",
+        "en": "But AH is also equal to HD; therefore the two sides EA, AH are equal to the two sides KH, HD respectively, and the angle EAH is equal to the angle KHD; therefore the base EH is equal to the base KD. [I. 4] Therefore the triangle AEH is equal and similar to the triangle HKD. For the same reason the triangle AHG is also equal and similar to the triangle HLD.",
+        "cs": "Jest pak také AH = HD; obě tedy EA, AH jsou oběma KH, HD střídavě rovny; i ∠ EAH = ∠ KHD; pročež EH = KD. Proto též △ AEH ≅ HKD. Z téže příčiny ovšem i △ AHG ≅ HLD.",
+        "cs_mod": "Přitom platí i AH = HD; dvě strany EA, AH se tedy po řadě rovnají dvěma stranám KH, HD a sevřený souhlasný úhel ∠ EAH se rovná úhlu ∠ KHD, takže podle I.4 se základna EH rovná základně KD. Trojúhelník AEH je proto shodný a podobný s trojúhelníkem HKD; z téhož důvodu je i trojúhelník AHG shodný a podobný s trojúhelníkem HLD.",
+        "tools": [
+          "parallelAngles",
+          "congrSAS"
+        ],
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 18,
+        "op_label": "Důkaz (c · 3/18)",
+        "grc_lat": "esti de kai hē ATH tēi THD isē; dyo dē hai EA, ATH dysi tais KTH, THD isai eisin hekatera hekaterai; kai gōnia hē hypo EATH gōniai tēi hypo KTHD isē; basis ara hē ETH basei tēi KD estin isē. ison ara kai homoion esti to AETH trigōnon tōi THKD trigōnōi. dia ta auta dē kai to ATHĒ trigōnon tōi THLD trigōnōi ison te esti kai homoion.",
+        "claim": "Přitom platí i AH = HD; dvě strany EA, AH se tedy po řadě rovnají dvěma stranám KH, HD a sevřený…",
+        "focus": [
+          "tri:EAH",
+          "tri:KHD",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ δύο εὐθεῖαι ἁπτόμεναι ἀλλήλων αἱ ΕΘ, ΘΗ παρὰ δύο εὐθείας ἁπτομένας ἀλλήλων τὰς ΚΔ, ΔΛ εἰσιν οὐκ ἐν τῷ αὐτῷ ἐπιπέδῳ οὖσαι, ἴσας γωνίας περιέξουσιν. ἴση ἄρα ἐστὶν ἡ ὑπὸ ΕΘΗ γωνία τῇ ὑπὸ ΚΔΛ γωνίᾳ.",
+        "en": "Now, since two straight lines EH, HG meeting one another are parallel to two straight lines KD, DL meeting one another, and are not in the same plane, they will contain equal angles. [XI. 10] Therefore the angle EHG is equal to the angle KDL.",
+        "cs": "A ježto dvě přímky navzájem se stýkající EH, HG jsou rovnoběžné se dvěma přímkami navzájem se stýkajícími KD, DL v netéže rovině, budou svírati stejné úhly (XI. X.). Pročež ∠ EHG = ∠ KDL.",
+        "cs_mod": "A protože dvě protínající se přímky EH, HG jsou rovnoběžné se dvěma protínajícími se přímkami KD, DL v jiné rovině, svírají stejné úhly (podle XI.10); platí tedy ∠ EHG = ∠ KDL.",
+        "tools": [
+          "planeParallel",
+          "parallelAngles"
+        ],
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 18,
+        "op_label": "Důkaz (d · 4/18)",
+        "grc_lat": "kai epei dyo eutheiai haptomenai allēlōn hai ETH, THĒ para dyo eutheias haptomenas allēlōn tas KD, DL eisin ouk en tōi autōi epipedōi ousai, isas gōnias periexousin. isē ara estin hē hypo ETHĒ gōnia tēi hypo KDL gōniai.",
+        "claim": "A protože dvě protínající se přímky EH, HG jsou rovnoběžné se dvěma protínajícími se přímkami KD, DL…",
+        "focus": [
+          "seg:GH",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ δύο εὐθεῖαι αἱ ΕΘ, ΘΗ δυσὶ ταῖς ΚΔ, ΔΛ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ, καὶ γωνία ἡ ὑπὸ ΕΘΗ γωνίᾳ τῇ ὑπὸ ΚΔΛ ἐστιν ἴση, βάσις ἄρα ἡ ΕΗ βάσει τῇ ΚΛ ἐστιν ἴση· ἴσον ἄρα καὶ ὅμοιόν ἐστι τὸ ΕΘΗ τρίγωνον τῷ ΚΔΛ τριγώνῳ. διὰ τὰ αὐτὰ δὴ καὶ τὸ ΑΕΗ τρίγωνον τῷ ΘΚΛ τριγώνῳ ἴσον τε καὶ ὅμοιόν ἐστιν.",
+        "en": "And, since the two straight lines EH, HG are equal to the two KD, DL respectively, and the angle EHG is equal to the angle KDL, therefore the base EG is equal to the base KL; [I. 4] therefore the triangle EHG is equal and similar to the triangle KDL. For the same reason the triangle AEG is also equal and similar to the triangle HKL.",
+        "cs": "A ježto dvě přímky (strany) EH, HG jsou se dvěma KD, DL střídavě stejné a ∠ EHG = ∠ KDL, tedy základna EG = KL; pročež △ EHG ≅ KDL. Z téže příčiny ovšem i △ AEG ≅ HKL.",
+        "cs_mod": "A jelikož se dvě strany EH, HG po řadě rovnají dvěma stranám KD, DL a sevřený úhel ∠ EHG se rovná úhlu ∠ KDL, rovná se podle I.4 i základna EG základně KL; trojúhelník EHG je tedy shodný a podobný s trojúhelníkem KDL. Z téhož důvodu je také trojúhelník AEG shodný a podobný s trojúhelníkem HKL.",
+        "tools": [
+          "congrSAS",
+          "congrSSS"
+        ],
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 18,
+        "op_label": "Důkaz (e · 5/18)",
+        "grc_lat": "kai epei dyo eutheiai hai ETH, THĒ dysi tais KD, DL isai eisin hekatera hekaterai, kai gōnia hē hypo ETHĒ gōniai tēi hypo KDL estin isē, basis ara hē EĒ basei tēi KL estin isē; ison ara kai homoion esti to ETHĒ trigōnon tōi KDL trigōnōi. dia ta auta dē kai to AEĒ trigōnon tōi THKL trigōnōi ison te kai homoion estin.",
+        "claim": "A jelikož se dvě strany EH, HG po řadě rovnají dvěma stranám KD, DL a sevřený úhel ∠ EHG se rovná…",
+        "focus": [
+          "seg:EG",
+          "seg:GH",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἡ ἄρα πυραμίς, ἧς βάσις μέν ἐστι τὸ ΑΕΗ τρίγωνον, κορυφὴ δὲ τὸ Θ σημεῖον, ἴση καὶ ὁμοία ἐστὶ πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΘΚΛ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον.",
+        "en": "Therefore the pyramid of which the triangle AEG is the base and the point H the vertex is equal and similar to the pyramid of which the triangle HKL is the base and the point D the vertex. [XI. Def. 10]",
+        "cs": "Tedy jehlan, jehož základnou je △ AEG a temenem bod H, jest roven i podoben jehlanu, jehož základnou jest △ HKL a temenem bod D (XI. vým. 10.).",
+        "cs_mod": "Jehlan s podstavou AEG a vrcholem H je tudíž shodný a podobný s jehlanem o podstavě HKL a vrcholu D (podle XI.Def.10, neboť jsou omezeny shodnými a podobnými stěnami).",
+        "tools": [
+          "pyramidVol",
+          "simPoly"
+        ],
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 18,
+        "op_label": "Důkaz (f · 6/18)",
+        "grc_lat": "hē ara pyramis, hēs basis men esti to AEĒ trigōnon, koryphē de to TH sēmeion, isē kai homoia esti pyramidi, hēs basis men esti to THKL trigōnon, koryphē de to D sēmeion.",
+        "claim": "Jehlan s podstavou AEG a vrcholem H je tudíž shodný a podobný s jehlanem o podstavě HKL a vrcholu D…",
+        "focus": [
+          "seg:D",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ τριγώνου τοῦ ΑΔΒ παρὰ μίαν τῶν πλευρῶν τὴν ΑΒ ἦκται ἡ ΘΚ, ἰσογώνιόν ἐστι τὸ ΑΔΒ τρίγωνον τῷ ΔΘΚ τριγώνῳ, καὶ τὰς πλευρὰς ἀνάλογον ἔχουσιν· ὅμοιον ἄρα ἐστὶ τὸ ΑΔΒ τρίγωνον τῷ ΔΘΚ τριγώνῳ. διὰ τὰ αὐτὰ δὴ καὶ τὸ μὲν ΔΒΓ τρίγωνον τῷ ΔΚΛ τριγώνῳ ὅμοιόν ἐστιν, τὸ δὲ ΑΔΓ τῷ ΔΛΘ.",
+        "en": "And, since HK has been drawn parallel to AB, one of the sides of the triangle ADB, the triangle ADB is equiangular to the triangle DHK, [I. 29] and they have their sides proportional; therefore the triangle ADB is similar to the triangle DHK. [VI. Def. 1] For the same reason the triangle DBC is also similar to the triangle DKL, and the triangle ADC to the triangle DLH.",
+        "cs": "A ježto v △ ADB jest vedena k jedné straně AB rovnoběžka HK, △ ADB je s △ DHK stejnoúhlý a mají strany úměrné; pročež △ ADB ∼ DHK. Z téže příčiny zajisté i △ DBC ∼ DKL a △ ADC ∼ DLH.",
+        "cs_mod": "A protože v trojúhelníku ADB byla rovnoběžně se stranou AB vedena příčka HK, má trojúhelník ADB stejné úhly jako trojúhelník DHK (podle I.29) a jejich strany jsou úměrné; trojúhelník ADB je proto podobný trojúhelníku DHK (podle VI.Def.1). Z téhož důvodu je i trojúhelník DBC podobný trojúhelníku DKL a trojúhelník ADC trojúhelníku DLH.",
+        "tools": [
+          "parallelAngles",
+          "simAA"
+        ],
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 18,
+        "op_label": "Důkaz (g · 7/18)",
+        "grc_lat": "kai epei trigōnou tou ADB para mian tōn pleurōn tēn AB ēktai hē THK, isogōnion esti to ADB trigōnon tōi DTHK trigōnōi, kai tas pleuras analogon echousin; homoion ara esti to ADB trigōnon tōi DTHK trigōnōi. dia ta auta dē kai to men DBG trigōnon tōi DKL trigōnōi homoion estin, to de ADG tōi DLTH.",
+        "claim": "A protože v trojúhelníku ADB byla rovnoběžně se stranou AB vedena příčka HK, má trojúhelník ADB…",
+        "focus": [
+          "seg:AB"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ δύο εὐθεῖαι ἁπτόμεναι ἀλλήλων αἱ ΒΑ, ΑΓ παρὰ δύο εὐθείας ἁπτομένας ἀλλήλων τὰς ΚΘ, ΘΛ εἰσιν οὐκ ἐν τῷ αὐτῷ ἐπιπέδῳ, ἴσας γωνίας περιέξουσιν. ἴση ἄρα ἐστὶν ἡ ὑπὸ ΒΑΓ γωνία τῇ ὑπὸ ΚΘΛ. καί ἐστιν ὡς ἡ ΒΑ πρὸς τὴν ΑΓ, οὕτως ἡ ΚΘ πρὸς τὴν ΘΛ· ὅμοιον ἄρα ἐστὶ τὸ ΑΒΓ τρίγωνον τῷ ΘΚΛ τριγώνῳ.",
+        "en": "Now, since the two straight lines BA, AC meeting one another are parallel to the two straight lines KH, HL meeting one another, not in the same plane, they will contain equal angles. [XI. 10] Therefore the angle BAC is equal to the angle KHL. And, as BA is to AC, so is KH to HL; therefore the triangle ABC is similar to the triangle HKL.",
+        "cs": "A ježto dvě přímky navzájem se stýkající BA, AC jsou rovnoběžné se dvěma přímkami navzájem se stýkajícími KH, HL v netéže rovině, svírati budou stejné úhly. Tedy ∠ BAC = ∠ KHL. A BA : AC = KH : HL; pročež △ ABC ∼ HKL.",
+        "cs_mod": "Protože dvě protínající se přímky BA, AC jsou rovnoběžné se dvěma protínajícími se přímkami KH, HL v jiné rovině, svírají podle XI.10 stejné úhly, takže ∠ BAC = ∠ KHL. A jelikož zároveň platí BA : AC = KH : HL, je trojúhelník ABC podle VI.6 podobný trojúhelníku HKL.",
+        "tools": [
+          "planeParallel",
+          "simSAS"
+        ],
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 18,
+        "op_label": "Důkaz (h · 8/18)",
+        "grc_lat": "kai epei dyo eutheiai haptomenai allēlōn hai BA, AG para dyo eutheias haptomenas allēlōn tas KTH, THL eisin ouk en tōi autōi epipedōi, isas gōnias periexousin. isē ara estin hē hypo BAG gōnia tēi hypo KTHL. kai estin hōs hē BA pros tēn AG, houtōs hē KTH pros tēn THL; homoion ara esti to ABG trigōnon tōi THKL trigōnōi.",
+        "claim": "Protože dvě protínající se přímky BA, AC jsou rovnoběžné se dvěma protínajícími se přímkami KH, HL v…",
+        "focus": [
+          "tri:ABC",
+          "seg:AB",
+          "seg:CA"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ πυραμὶς ἄρα, ἧς βάσις μέν ἐστι τὸ ΑΒΓ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, ὁμοία ἐστὶ πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΘΚΛ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον.",
+        "en": "Therefore also the pyramid of which the triangle ABC is the base and the point D the vertex is similar to the pyramid of which the triangle HKL is the base and the point D the vertex.",
+        "cs": "Tedy též jehlan, jehož základnou △ ABC a temenem bod D, podoben jest jehlanu, jehož základnou △ HKL a temenem bod D.",
+        "cs_mod": "Tudíž je i celý jehlan s podstavou ABC a vrcholem D podobný jehlanu s podstavou HKL a vrcholem D.",
+        "tools": [
+          "pyramidVol",
+          "simPoly"
+        ],
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 18,
+        "op_label": "Důkaz (i · 9/18)",
+        "grc_lat": "kai pyramis ara, hēs basis men esti to ABG trigōnon, koryphē de to D sēmeion, homoia esti pyramidi, hēs basis men esti to THKL trigōnon, koryphē de to D sēmeion.",
+        "claim": "Tudíž je i celý jehlan s podstavou ABC a vrcholem D podobný jehlanu s podstavou HKL a vrcholem D.",
+        "focus": [
+          "tri:ABC",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλὰ πυραμίς, ἧς βάσις μὲν ἐστι τὸ ΘΚΛ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, ὁμοία ἐδείχθη πυραμίδι, ἧς βάσις μέν ἐστι τὸ ΑΕΗ τρίγωνον, κορυφὴ δὲ τὸ Θ σημεῖον ὥστε καὶ πυραμίς, ἧς βάσις μὲν τὸ ΑΒΓ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, ὁμοία ἐστὶ πυραμίδι, ἧς βάσις μὲν τὸ ΑΕΗ τρίγωνον, κορυφὴ δὲ τὸ Θ σημεῖον. ἑκατέρα ἄρα τῶν ΑΕΗΘ, ΘΚΛΔ πυραμίδων ὁμοία ἐστὶ τῇ ὅλῃ τῇ ΑΒΓΔ πυραμίδι.",
+        "en": "But the pyramid of which the triangle HKL is the base and the point D the vertex was proved similar to the pyramid of which the triangle AEG is the base and the point H the vertex. Therefore each of the pyramids AEGH, HKLD is similar to the whole pyramid ABCD.",
+        "cs": "Avšak dokázáno bylo, že jehlan, jehož základnou △ HKL a temenem bod D, jest podoben jehlanu, jehož základnou △ AEG a temenem bod H [takže i jehlan, jehož základnou △ ABC a temenem D, podoben jest jehlanu, jehož základnou △ AEG a temenem H]. Pročež oba jehlany AEGH i HKLD jsou podobny celému jehlanu ABCD.",
+        "cs_mod": "Bylo však již dokázáno, že jehlan s podstavou HKL a vrcholem D je podobný jehlanu s podstavou AEG a vrcholem H; proto je každý z obou menších jehlanů AEGH i HKLD podobný celému jehlanu ABCD.",
+        "tools": [
+          "simPoly",
+          "pyramidVol"
+        ],
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 18,
+        "op_label": "Důkaz (j · 10/18)",
+        "grc_lat": "alla pyramis, hēs basis men esti to THKL trigōnon, koryphē de to D sēmeion, homoia edeichthē pyramidi, hēs basis men esti to AEĒ trigōnon, koryphē de to TH sēmeion hōste kai pyramis, hēs basis men to ABG trigōnon, koryphē de to D sēmeion, homoia esti pyramidi, hēs basis men to AEĒ trigōnon, koryphē de to TH sēmeion. hekatera ara tōn AEĒTh, ThKLD pyramidōn homoia esti tēi holēi tēi ABGD pyramidi.",
+        "claim": "Bylo však již dokázáno, že jehlan s podstavou HKL a vrcholem D je podobný jehlanu s podstavou AEG a…",
+        "focus": [
+          "tri:ABCD",
+          "seg:D",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "¯Καὶ ἐπεὶ ἴση ἐστὶν ἡ ΒΖ τῇ ΖΓ, διπλάσιόν ἐστι τὸ ΕΒΖΗ παραλληλόγραμμον τοῦ ΗΖΓ τριγώνου.",
+        "en": "Next, since BF is equal to FC, the parallelogram EBFG is double of the triangle GFC.",
+        "cs": "A ježto BF = FC, rovnoběžník EBFG = 2 △ GFC.",
+        "cs_mod": "Dále, protože platí BF = FC, má rovnoběžník EBFG dvojnásobný obsah než trojúhelník GFC (podle I.41).",
+        "tools": [
+          "complements",
+          "parallel"
+        ],
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 11,
+        "substep_total": 18,
+        "op_label": "Důkaz (k · 11/18)",
+        "grc_lat": "¯Kai epei isē estin hē BZ tēi ZG, diplasion esti to EBZĒ parallēlogrammon tou ĒZG trigōnou.",
+        "claim": "Dále, protože platí BF = FC, má rovnoběžník EBFG dvojnásobný obsah než trojúhelník GFC (podle I.41).",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐπεί, ἐὰν ᾖ δύο πρίσματα ἰσοϋψῆ, καὶ τὸ μὲν ἔχῃ βάσιν παραλληλόγραμμον, τὸ δὲ τρίγωνον, διπλάσιον δὲ ᾖ τὸ παραλληλόγραμμον τοῦ τριγώνου, ἴσα ἐστὶ τὰ πρίσματα, ἴσον ἄρα ἐστὶ τὸ πρίσμα τὸ περιεχόμενον ὑπὸ δύο μὲν τριγώνων τῶν ΒΚΖ, ΕΘΗ, τριῶν δὲ παραλληλογράμμων τῶν ΕΒΖΗ, ΕΒΚΘ, ΘΚΖΗ τῷ πρίσματι τῷ περιεχομένῳ ὑπὸ δύο μὲν τριγώνων τῶν ΗΖΓ, ΘΚΛ, τριῶν δὲ παραλληλογράμμων τῶν ΚΖΓΛ, ΛΓΗΘ, ΘΚΖΗ.",
+        "en": "And since, if there be two prisms of equal height, and one have a parallelogram as base, and the other a triangle, and if the parallelogram be double of the triangle, the prisms are equal, [XI. 39] therefore the prism contained by the two triangles BKF, EHG, and the three parallelograms EBFG, EBKH, HKFG is equal to the prism contained by the two triangles GFC, HKL and the three parallelograms KFCL, LCGH, HKFG.",
+        "cs": "A poněvadž, když jsou dva hranoly stejné výšky a jeden má za základnu rovnoběžník, druhý pak trojúhelník, a rovnoběžník je dvakrát větší než trojúhelník, ty hranoly jsou stejné (XI. XXXIX. a pozn.); tedy hranol omezený dvěma trojúhelníky BKF, EHG a třemi rovnoběžníky EBFG, EBKH, HKFG rovná se hranolu omezenému dvěma trojúhelníky GFC, HKL a třemi rovnoběžníky KFCL, LCGH, HKFG.",
+        "cs_mod": "A jelikož dva hranoly o stejné výšce, z nichž jeden má za podstavu rovnoběžník a druhý trojúhelník, přičemž obsah rovnoběžníku je dvojnásobkem obsahu trojúhelníku, mají stejný objem (podle XI.39), rovná se hranol omezený dvěma trojúhelníky BKF, EHG a třemi rovnoběžníky EBFG, EBKH, HKFG hranolu omezenému dvěma trojúhelníky GFC, HKL a třemi rovnoběžníky KFCL, LCGH, HKFG.",
+        "tools": [
+          "prismVol",
+          "parallelepiped"
+        ],
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 12,
+        "substep_total": 18,
+        "op_label": "Důkaz (l · 12/18)",
+        "grc_lat": "kai epei, ean ēi dyo prismata isoupsē, kai to men echēi basin parallēlogrammon, to de trigōnon, diplasion de ēi to parallēlogrammon tou trigōnou, isa esti ta prismata, ison ara esti to prisma to periechomenon hypo dyo men trigōnōn tōn BKZ, ETHĒ, triōn de parallēlogrammōn tōn EBZĒ, EBKTh, ThKZĒ tōi prismati tōi periechomenōi hypo dyo men trigōnōn tōn ĒZG, THKL, triōn de parallēlogrammōn tōn KZGL, LGĒTh, ThKZĒ.",
+        "claim": "A jelikož dva hranoly o stejné výšce, z nichž jeden má za podstavu rovnoběžník a druhý trojúhelník,…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ φανερόν, ὅτι ἑκάτερον τῶν πρισμάτων, οὗ τε βάσις τὸ ΕΒΖΗ παραλληλόγραμμον, ἀπεναντίον δὲ ἡ ΘΚ εὐθεῖα, καὶ οὗ βάσις τὸ ΗΖΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΘΚΛ τρίγωνον, μεῖζόν ἐστιν ἑκατέρας τῶν πυραμίδων, ὧν βάσεις μὲν τὰ ΑΕΗ, ΘΚΛ τρίγωνα, κορυφαὶ δὲ τὰ Θ, Δ σημεῖα,",
+        "en": "And it is manifest that each of the prisms, namely that in which the parallelogram EBFG is the base and the straight line HK is its opposite, and that in which the triangle GFC is the base and the triangle HKL its opposite, is greater than each of the pyramids of which the triangles AEG, HKL are the bases and the points H, D the vertices,",
+        "cs": "I jest patrno, že i hranol, jehož základnou rovnoběžník EBFG a jí protilehlou přímka HK, i ten, jehož základnou △ GFC a protilehlým △ HKL, jest větší než každý z jehlanů, jejichžto základnami jsou △△ AEG, HKL a temeny body H, D,",
+        "cs_mod": "Je přitom zřejmé, že každý z obou hranolů — jak ten, jehož podstavou je rovnoběžník EBFG a protější hranou úsečka HK, tak ten, jehož podstavou je trojúhelník GFC a protější stěnou trojúhelník HKL — je větší než každý z obou jehlanů o podstavách AEG, HKL a vrcholech H, D,",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 13,
+        "substep_total": 18,
+        "op_label": "Důkaz (m · 13/18)",
+        "grc_lat": "kai phaneron, hoti hekateron tōn prismatōn, hou te basis to EBZĒ parallēlogrammon, apenantion de hē THK eutheia, kai hou basis to ĒZG trigōnon, apenantion de to THKL trigōnon, meizon estin hekateras tōn pyramidōn, hōn baseis men ta AEĒ, THKL trigōna, koryphai de ta TH, D sēmeia,",
+        "claim": "Je přitom zřejmé, že každý z obou hranolů — jak ten, jehož podstavou je rovnoběžník EBFG a protější…",
+        "focus": [
+          "seg:D",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἐπειδήπερ καὶ ἐὰν ἐπιζεύξωμεν τὰς ΕΖ, ΕΚ εὐθείας, τὸ μὲν πρίσμα, οὗ βάσις τὸ ΕΒΖΗ παραλληλόγραμμον, ἀπεναντίον δὲ ἡ ΘΚ εὐθεῖα, μεῖζόν ἐστι τῆς πυραμίδος, ἧς βάσις τὸ ΕΒΖ τρίγωνον, κορυφὴ δὲ τὸ Κ σημεῖον.",
+        "en": "inasmuch as, if we join the straight lines EF, EK, the prism in which the parallelogram EBFG is the base and the straight line HK its opposite is greater than the pyramid of which the triangle EBF is the base and the point K the vertex.",
+        "cs": "ježto právě, když vedeme spojnice EF, EK, hranol, jehož základnou rovnoběžník EBFG a protilehlou HK, větší jest než jehlan, jehož základnou △ EBF a temenem bod K.",
+        "cs_mod": "neboť sestrojíme-li spojnice EF a EK, je hranol s podstavou EBFG a protější hranou HK zjevně větší než v něm obsažený jehlan s podstavou EBF a vrcholem K.",
+        "tools": [
+          "ruler",
+          "pyramidVol"
+        ],
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 14,
+        "substep_total": 18,
+        "op_label": "Důkaz (n · 14/18)",
+        "grc_lat": "epeidēper kai ean epizeuxōmen tas EZ, EK eutheias, to men prisma, hou basis to EBZĒ parallēlogrammon, apenantion de hē THK eutheia, meizon esti tēs pyramidos, hēs basis to EBZ trigōnon, koryphē de to K sēmeion.",
+        "claim": "neboť sestrojíme-li spojnice EF a EK, je hranol s podstavou EBFG a protější hranou HK zjevně větší…",
+        "focus": [
+          "seg:K"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλʼ ἡ πυραμίς, ἧς βάσις τὸ ΕΒΖ τρίγωνον, κορυφὴ δὲ τὸ Κ σημεῖον, ἴση ἐστὶ πυραμίδι, ἧς βάσις τὸ ΑΕΗ τρίγωνον, κορυφὴ δὲ τὸ Θ σημεῖον· ὑπὸ γὰρ ἴσων καὶ ὁμοίων ἐπιπέδων περιέχονται.",
+        "en": "But the pyramid of which the triangle EBF is the base and the point K the vertex is equal to the pyramid of which the triangle AEG is the base and the point H the vertex; for they are contained by equal and similar planes.",
+        "cs": "Avšak jehlan, jehož základnou △ EBF a temenem bod K, rovná se jehlanu, jehož základnou △ AEG a temenem bod H; neboť je omezují shodné roviny.",
+        "cs_mod": "Avšak jehlan s podstavou EBF a vrcholem K se rovná jehlanu s podstavou AEG a vrcholem H, neboť oba jehlany jsou omezeny shodnými a podobnými rovinnými stěnami.",
+        "tools": [
+          "pyramidVol",
+          "simPoly"
+        ],
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 15,
+        "substep_total": 18,
+        "op_label": "Důkaz (o · 15/18)",
+        "grc_lat": "all' hē pyramis, hēs basis to EBZ trigōnon, koryphē de to K sēmeion, isē esti pyramidi, hēs basis to AEĒ trigōnon, koryphē de to TH sēmeion; hypo gar isōn kai homoiōn epipedōn periechontai.",
+        "claim": "Avšak jehlan s podstavou EBF a vrcholem K se rovná jehlanu s podstavou AEG a vrcholem H, neboť oba…",
+        "focus": [
+          "seg:H",
+          "seg:K"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ὥστε καὶ τὸ πρίσμα, οὗ βάσις μὲν τὸ ΕΒΖΗ παραλληλόγραμμον, ἀπεναντίον δὲ ἡ ΘΚ εὐθεῖα, μεῖζόν ἐστι πυραμίδος, ἧς βάσις μὲν τὸ ΑΕΗ τρίγωνον, κορυφὴ δὲ τὸ Θ σημεῖον.",
+        "en": "Hence also the prism in which the parallelogram EBFG is the base and the straight line HK its opposite is greater than the pyramid of which the triangle AEG is the base and the point H the vertex.",
+        "cs": "A tak i hranol, jehož základnou rovnoběžník EBFG a protilehlou přímka HK, větší jest než jehlan, jehož základnou △ AEG a temenem bod H.",
+        "cs_mod": "Proto je i hranol s rovnoběžníkovou podstavou EBFG a protější hranou HK větší než jehlan s podstavou AEG a vrcholem H.",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 16,
+        "substep_total": 18,
+        "op_label": "Důkaz (p · 16/18)",
+        "grc_lat": "hōste kai to prisma, hou basis men to EBZĒ parallēlogrammon, apenantion de hē THK eutheia, meizon esti pyramidos, hēs basis men to AEĒ trigōnon, koryphē de to TH sēmeion.",
+        "claim": "Proto je i hranol s rovnoběžníkovou podstavou EBFG a protější hranou HK větší než jehlan s podstavou…",
+        "focus": [
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἴσον δὲ τὸ μὲν πρίσμα, οὗ βάσις τὸ ΕΒΖΗ παραλληλόγραμμον, ἀπεναντίον δὲ ἡ ΘΚ εὐθεῖα, τῷ πρίσματι, οὗ βάσις μὲν τὸ ΗΖΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΘΚΛ τρίγωνον· ἡ δὲ πυραμίς, ἧς βάσις τὸ ΑΕΗ τρίγωνον, κορυφὴ δὲ τὸ Θ σημεῖον, ἴση ἐστὶ πυραμίδι, ἧς βάσις τὸ ΘΚΛ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον.",
+        "en": "But the prism in which the parallelogram EBFG is the base and the straight line HK its opposite is equal to the prism in which the triangle GFC is the base and the triangle HKL its opposite, and the pyramid of which the triangle AEG is the base and the point H the vertex is equal to the pyramid of which the triangle HKL is the base and the point D the vertex.",
+        "cs": "Avšak hranol, jehož základnou rovnoběžník EBFG a protilehlou přímka HK, rovná se hranolu, jehož základnou △ GFC a protilehlým △ HKL; jehlan pak, jehož základnou △ AEG a temenem bod H, rovná se jehlanu, jehož základnou △ HKL a temenem bod D.",
+        "cs_mod": "Hranol s podstavou EBFG a protější hranou HK se však rovná hranolu s podstavou GFC a protější stěnou HKL, zatímco jehlan s podstavou AEG a vrcholem H se rovná jehlanu s podstavou HKL a vrcholem D.",
+        "tools": [
+          "prismVol",
+          "pyramidVol"
+        ],
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 17,
+        "substep_total": 18,
+        "op_label": "Důkaz (q · 17/18)",
+        "grc_lat": "ison de to men prisma, hou basis to EBZĒ parallēlogrammon, apenantion de hē THK eutheia, tōi prismati, hou basis men to ĒZG trigōnon, apenantion de to THKL trigōnon; hē de pyramis, hēs basis to AEĒ trigōnon, koryphē de to TH sēmeion, isē esti pyramidi, hēs basis to THKL trigōnon, koryphē de to D sēmeion.",
+        "claim": "Hranol s podstavou EBFG a protější hranou HK se však rovná hranolu s podstavou GFC a protější stěnou…",
+        "focus": [
+          "seg:D",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "τὰ ἄρα εἰρημένα δύο πρίσματα μείζονά ἐστι τῶν εἰρημένων δύο πυραμίδων, ὧν βάσεις μὲν τὰ ΑΕΗ, ΘΚΛ τρίγωνα, κορυφαὶ δὲ τὰ Θ, Δ σημεῖα.",
+        "en": "Therefore the said two prisms are greater than the said two pyramids of which the triangles AEG, HKL are the bases and the points H, D the vertices.",
+        "cs": "Pročež řečené dva hranoly jsou větší než řečené dva jehlany, jejichžto základnami △△ AEG, HKL a temeny body H, D.",
+        "cs_mod": "Zmíněné dva hranoly dohromady jsou tudíž větší než zmíněné dva zbývající jehlany o podstavách AEG, HKL a vrcholech H, D (a tvoří tedy více než polovinu celého jehlanu ABCD).",
+        "tools": [
+          "exhaustion",
+          "pyramidVol"
+        ],
+        "step": 21,
+        "geom_step": 2,
+        "orig_group": "XII.3#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 18,
+        "substep_total": 18,
+        "op_label": "Důkaz (r · 18/18)",
+        "grc_lat": "ta ara eirēmena dyo prismata meizona esti tōn eirēmenōn dyo pyramidōn, hōn baseis men ta AEĒ, THKL trigōna, koryphai de ta TH, D sēmeia.",
+        "claim": "Zmíněné dva hranoly dohromady jsou tudíž větší než zmíněné dva zbývající jehlany o podstavách AEG,…",
+        "focus": [
+          "tri:ABCD",
+          "seg:D",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "grc": "ἡ ἄρα ὅλη πυραμίς, ἧς βάσις τὸ ΑΒΓ τρίγωνον, κορυφὴ δὲ τὸ Δ σημεῖον, διῄρηται εἴς τε δύο πυραμίδας ἴσας ἀλλήλαις καὶ ὁμοίας τῇ ὅλῃ καὶ εἰς δύο πρίσματα ἴσα, καὶ τὰ δύο πρίσματα μείζονά ἐστιν ἢ τὸ ἥμισυ τῆς ὅλης πυραμίδος· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the whole pyramid, of which the triangle ABC is the base and the point D the vertex, has been divided into two pyramids equal to one another and into two equal prisms, and the two prisms are greater than the half of the whole pyramid. Q. E. D.",
+        "cs": "Tedy celý jehlan, jehož základnou △ ABC a temenem bod D, dělí se ve dva jehlany navzájem stejné a ve dva stejné hranoly, a ty dva hranoly jsou větší než polovina jehlanu celého; což právě bylo dokázati.",
+        "cs_mod": "Celý jehlan s podstavou ABC a vrcholem D byl tedy rozdělen na dva shodné jehlany podobné celému jehlanu a na dva objemově stejné hranoly, přičemž tyto dva hranoly tvoří více než polovinu celého jehlanu; což bylo dokázat.",
+        "tools": [
+          "pyramidVol",
+          "exhaustion"
+        ],
+        "step": 22,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.3)",
+        "grc_lat": "hē ara holē pyramis, hēs basis to ABG trigōnon, koryphē de to D sēmeion, diēirētai eis te dyo pyramidas isas allēlais kai homoias tēi holēi kai eis dyo prismata isa, kai ta dyo prismata meizona estin ē to hēmisy tēs holēs pyramidos; hoper edei deixai.",
+        "claim": "Celý jehlan s podstavou ABC a vrcholem D byl tedy rozdělen na dva shodné jehlany podobné celému…",
+        "focus": [
+          "tri:ABC",
+          "seg:D",
+          "seg:E"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Význam nerovnosti > 1/2 pro Eudoxovu metodu vyčerpání (X.1) a Hilbertův třetí problém",
+        "text": "Tvrzení, že oba vepsané hranoly tvoří více než polovinu celého jehlanu, je klíčem k aplikaci Eudoxova lemmatu X.1 ve větě XII.5. Protože se celý jehlan o objemu V skládá ze dvou hranolů a dvou menších jehlanů a součet hranolů převyšuje součet menších jehlanů, odečteme v každém kroku dělení více než polovinu zbývajícího objemu (přesněji: každý z menších jehlanů s polovičními hranami má objem V/8, oba dohromady V/4, zatímco každý hranol má objem 3V/8 a oba dohromady 3V/4 > V/2). Jak roku 1900 dokázal Max Dehn (řešení Hilbertova 3. problému), objem jehlanu nelze na rozdíl od rovinných mnohoúhelníků odvodit pouhým konečným rozkladem na shodné části — nekonečný limitní přechod pomocí X.1 je zde matematicky nezbytný."
+      },
+      {
+        "step": 15,
+        "source": "Dva různě orientované hranoly téhož objemu (XI.39)",
+        "text": "Rozklad ze středů šesti hran nevytváří dva shodné hranoly, nýbrž dva hranoly různého tvaru, ale stejného objemu (3V/8): hranol GFC-HKL stojí na trojúhelníkové podstavě △GFC s rovnoběžnou horní podstavou △HKL ve poloviční výšce jehlanu, kdežto hranol BKF-EHG „leží na boku“ se čtyřúhelníkovou stěnou EBFG v rovině podstavy a protější hranou HK. Rovnost jejich objemů zaručuje věta XI.39, protože rovnoběžník EBFG má dvojnásobný obsah než △GFC."
+      },
+      {
+        "step": 13,
+        "source": "Textověkritická poznámka (Heibergova a Servítova hranatá závorka)",
+        "text": "Vsuvku [takže i jehlan, jehož základnou △ ABC a temenem D, podoben jest jehlanu, jehož základnou △ AEG a temenem H] (řecky ὥστε καὶ πυραμίς...) uzavřel J. L. Heiberg (a po něm i František Servít roku 1907) do hranatých závorek jako ranou glosu, která výslovně rozepisuje tranzitivitu podobnosti jehlanů před závěrečným shrnutím; T. L. Heath tuto glosu v anglickém překladu vynechává."
+      }
+    ],
+    "title_en": "Any pyramid which has a triangular base is divided into two pyramids equal and similar to one another, similar to the whole and having triangular bases, and into two equal prisms; and the two prisms are greater than the half of the whole pyramid.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AD",
+        "seg:BC",
+        "seg:CA",
+        "seg:D",
+        "seg:DB",
+        "seg:DC",
+        "seg:E",
+        "seg:EG",
+        "seg:F",
+        "seg:G",
+        "seg:GH",
+        "seg:H",
+        "seg:HE",
+        "seg:K",
+        "seg:L"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCD",
+        "tri:EAH",
+        "tri:HEBK",
+        "tri:KHD"
+      ]
+    }
+  },
+  {
+    "number": 4,
+    "id": "XII.4",
+    "book": 12,
+    "roman": "IV",
+    "kind": "theorem",
+    "title_cs": "Jsou-li dva trojboké jehlany o stejné výšce opakovaně děleny na dva shodné jehlany podobné celému a na dva stejné hranoly, pak se podstava jednoho má k podstavě druhého jako součet všech hranolů v prvním k součtu stejného počtu hranolů ve druhém.",
+    "dependencies": {
+      "explicit": [
+        "XII.3",
+        "VI.22",
+        "V.16",
+        "XI.39",
+        "V.12",
+        "XI.17",
+        "XI.32"
+      ],
+      "hidden_or_axiomatic": [
+        "XI.28 (rovina procházející úhlopříčkami rovnoběžnostěnu jej půlí na dva stejné trojboké hranoly)",
+        "V.15 (části mají týž poměr jako jejich stejné násobky — přechod od rovnoběžnostěnů k polovičním hranolům)",
+        "X.1 (příprava nekonečného vyčerpání jehlanu součtem vrstev hranolů pro XII.5)"
+      ]
+    },
+    "negative_conditions": [
+      "Oba porovnávané trojboké jehlany musejí mít tutéž výšku a dělení podle XII.3 musí být v obou jehlanech provedeno do téhož stupně (na stejný počet hranolů), aby odpovídající vrstvy hranolů měly po řadě shodné výšky h/2, h/4, h/8, …"
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "grc": "ἐὰν ὦσι δύο πυραμίδες ὑπὸ τὸ αὐτὸ ὕψος τριγώνους ἔχουσαι βάσεις, διαιρεθῇ δὲ ἑκατέρα αὐτῶν εἴς τε δύο πυραμίδας ἴσας ἀλλήλαις καὶ ὁμοίας τῇ ὅλῃ καὶ εἰς δύο πρίσματα ἴσα, ἔσται ὡς ἡ τῆς μιᾶς πυραμίδος βάσις πρὸς τὴν τῆς ἑτέρας πυραμίδος βάσιν, οὕτως τὰ ἐν τῇ μιᾷ πυραμίδι πρίσματα πάντα πρὸς τὰ ἐν τῇ ἑτέρᾳ πυραμίδι πρίσματα πάντα ἰσοπληθῆ.",
+        "en": "If there be two pyramids of the same height which have triangular bases, and each of them be divided into two pyramids equal to one another and similar to the whole, and into two equal prisms, then, as the base of the one pyramid is to the base of the other pyramid, so will all the prisms in the one pyramid be to all the prisms, being equal in multitude, in the other pyramid.",
+        "cs": "Když jsou dva jehlany téže výšky, mající za základny trojúhelníky, a jeden i druhý se rozdělí ve dva jehlany stejné a celému podobné a ve dva stejné hranoly, základna jednoho jehlanu bude se míti k základně jehlanu druhého jako součet hranolů v jehlaně jednom k součtu hranolů stejného počtu v jehlaně druhém.",
+        "cs_mod": "Jsou-li dány dva jehlany o stejné výšce s trojúhelníkovými podstavami a rozdělí-li se každý z nich (a obdobně i zbývající menší jehlany) na dva shodné jehlany podobné celému jehlanu a na dva stejné hranoly, pak se podstava jednoho jehlanu bude mít k podstavě druhého jehlanu tak, jako se součet všech hranolů v prvním jehlanu má k součtu stejného počtu hranolů ve druhém jehlanu.",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XII.4)",
+        "grc_lat": "ean ōsi dyo pyramides hypo to auto hypsos trigōnous echousai baseis, diairethēi de hekatera autōn eis te dyo pyramidas isas allēlais kai homoias tēi holēi kai eis dyo prismata isa, estai hōs hē tēs mias pyramidos basis pros tēn tēs heteras pyramidos basin, houtōs ta en tēi miai pyramidi prismata panta pros ta en tēi heterai pyramidi prismata panta isoplēthē.",
+        "claim": "Jsou-li dány dva jehlany o stejné výšce s trojúhelníkovými podstavami a rozdělí-li se každý z nich (a…",
+        "focus": [
+          "seg:AB",
+          "seg:AL",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "grc": "ἔστωσαν δύο πυραμίδες ὑπὸ τὸ αὐτὸ ὕψος τριγώνους ἔχουσαι βάσεις τὰς ΑΒΓ, ΔΕΖ, κορυφὰς δὲ τὰ Η, Θ σημεῖα, καὶ διῃρήσθω ἑκατέρα αὐτῶν εἴς τε δύο πυραμίδας ἴσας ἀλλήλαις καὶ ὁμοίας τῇ ὅλῃ καὶ εἰς δύο πρίσματα ἴσα·",
+        "en": "Let there be two pyramids of the same height which have the triangular bases ABC, DEF, and vertices the points G, H, and let each of them be divided into two pyramids equal to one another and similar to the whole and into two equal prisms; [XII. 3]",
+        "cs": "Mějme dva jehlany téže výšky, jež mají za základny △△ ABC, DEF, za temena pak body G, H, a rozdělen buď jeden i druhý ve dva jehlany stejné a celému podobné a ve dva stejné hranoly;",
+        "cs_mod": "Nechť jsou dány dva jehlany o stejné výšce s trojúhelníkovými podstavami ABC, DEF a vrcholy v bodech G, H a nechť je každý z nich podle XII.3 rozdělen na dva shodné jehlany podobné celému jehlanu a na dva objemově stejné hranoly;",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan dyo pyramides hypo to auto hypsos trigōnous echousai baseis tas ABG, DEZ, koryphas de ta Ē, TH sēmeia, kai diēirēsthō hekatera autōn eis te dyo pyramidas isas allēlais kai homoias tēi holēi kai eis dyo prismata isa;",
+        "claim": "Nechť jsou dány dva jehlany o stejné výšce s trojúhelníkovými podstavami ABC, DEF a vrcholy v bodech…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:G",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "specification",
+        "grc": "λέγω, ὅτι ἐστὶν ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὰ ἐν τῇ ΑΒΓΗ πυραμίδι πρίσματα πάντα πρὸς τὰ ἐν τῇ ΔΕΖΘ πυραμίδι πρίσματα ἰσοπληθῆ.",
+        "en": "I say that, as the base ABC is to the base DEF, so are all the prisms in the pyramid ABCG to all the prisms, being equal in multitude, in the pyramid DEFH,",
+        "cs": "pravím, že se má základna ABC k DEF jako součet hranolů v jehlaně ABCG k součtu hranolů stejného počtu v jehlaně DEFH.",
+        "cs_mod": "tvrdím, že v jakém poměru je podstava ABC k podstavě DEF, v takovém poměru je součet všech hranolů v jehlanu ABCG k součtu stejného počtu hranolů v jehlanu DEFH.",
+        "tools": [
+          "prismVol",
+          "ratioDef5"
+        ],
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti estin hōs hē ABG basis pros tēn DEZ basin, houtōs ta en tēi ABGĒ pyramidi prismata panta pros ta en tēi DEZTh pyramidi prismata isoplēthē.",
+        "claim": "tvrdím, že v jakém poměru je podstava ABC k podstavě DEF, v takovém poměru je součet všech hranolů v…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἐπεὶ γὰρ ἴση ἐστὶν ἡ μὲν ΒΞ τῇ ΞΓ, ἡ δὲ ΑΛ τῇ ΛΓ, παράλληλος ἄρα ἐστὶν ἡ ΛΞ τῇ ΑΒ καὶ ὅμοιον τὸ ΑΒΓ τρίγωνον τῷ ΛΞΓ τριγώνῳ. διὰ τὰ αὐτὰ δὴ καὶ τὸ ΔΕΖ τρίγωνον τῷ ΡΦΖ τριγώνῳ ὅμοιόν ἐστιν.",
+        "en": "For, since BO is equal to OC, and AL to LC, therefore LO is parallel to AB, and the triangle ABC is similar to the triangle LOC. For the same reason the triangle DEF is also similar to the triangle RVF.",
+        "cs": "Neboť, ježto BO = OC, AL = LC, tedy LO ∥ AB a △ ABC ∼ LOC. Z téže příčiny ovšem i △ DEF ∼ RVF.",
+        "cs_mod": "Protože totiž platí BO = OC a AL = LC, je střední příčka LO rovnoběžná se stranou AB a trojúhelník ABC je podobný trojúhelníku LOC. Z téhož důvodu je také trojúhelník DEF podobný trojúhelníku RVF.",
+        "tools": [
+          "thalesParallel",
+          "simAA"
+        ],
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 8,
+        "op_label": "Důkaz (a · 1/8)",
+        "grc_lat": "epei gar isē estin hē men BX tēi XG, hē de AL tēi LG, parallēlos ara estin hē LX tēi AB kai homoion to ABG trigōnon tōi LXG trigōnōi. dia ta auta dē kai to DEZ trigōnon tōi RPHZ trigōnōi homoion estin.",
+        "claim": "Protože totiž platí BO = OC a AL = LC, je střední příčka LO rovnoběžná se stranou AB a trojúhelník…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LOC",
+          "seg:AB",
+          "seg:AL",
+          "seg:BO"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἐπεὶ διπλασίων ἐστὶν ἡ μὲν ΒΓ τῆς ΓΞ, ἡ δὲ ΕΖ τῆς ΖΦ, ἔστιν ἄρα ὡς ἡ ΒΓ πρὸς τὴν ΓΞ, οὕτως ἡ ΕΖ πρὸς τὴν ΖΦ.",
+        "en": "And, since BC is double of CO, and EF of FV, therefore, as BC is to CO, so is EF to FV.",
+        "cs": "A ježto BC = 2 CO a EF = 2 FV, tedy BC : CO = EF : FV.",
+        "cs_mod": "A protože celá strana BC je dvojnásobkem úsečky CO a strana EF dvojnásobkem úsečky FV, platí úměra BC : CO = EF : FV.",
+        "tools": [
+          "bisectSeg",
+          "ratioDef5"
+        ],
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 8,
+        "op_label": "Důkaz (b · 2/8)",
+        "grc_lat": "kai epei diplasiōn estin hē men BG tēs GX, hē de EZ tēs ZPH, estin ara hōs hē BG pros tēn GX, houtōs hē EZ pros tēn ZPH.",
+        "claim": "A protože celá strana BC je dvojnásobkem úsečky CO a strana EF dvojnásobkem úsečky FV, platí úměra BC…",
+        "focus": [
+          "seg:BC",
+          "seg:EF",
+          "seg:FV",
+          "seg:OC"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ἀναγέγραπται ἀπὸ μὲν τῶν ΒΓ, ΓΞ ὅμοιά τε καὶ ὁμοίως κείμενα εὐθύγραμμα τὰ ΑΒΓ, ΛΞΓ, ἀπὸ δὲ τῶν ΕΖ, ΖΦ ὅμοιά τε καὶ ὁμοίως κείμενα εὐθύγραμμα τὰ ΔΕΖ, ΡΦΖ. ἔστιν ἄρα ὡς τὸ ΑΒΓ τρίγωνον πρὸς τὸ ΛΞΓ τρίγωνον, οὕτως τὸ ΔΕΖ τρίγωνον πρὸς τὸ ΡΦΖ τρίγωνον· ἐναλλὰξ ἄρα ἐστὶν ὡς τὸ ΑΒΓ τρίγωνον πρὸς τὸ ΔΕΖ τρίγωνον, οὕτως τὸ ΛΞΓ τρίγωνον πρὸς τὸ ΡΦΖ τρίγωνον.",
+        "en": "And on BC, CO are described the similar and similarly situated rectilineal figures ABC, LOC, and on EF, FV the similar and similarly situated figures DEF, RVF; therefore, as the triangle ABC is to the triangle LOC, so is the triangle DEF to the triangle RVF; [VI. 22] therefore, alternately, as the triangle ABC is to the triangle DEF, so is the triangle LOC to the triangle RVF. [V. 16]",
+        "cs": "A sestrojeny jsou při BC, CO podobné a podobně položené útvary přímkové ABC, LOC a při EF, FV podobné a podobně položené DEF, RVF; pročež △△ ABC : LOC = DEF : RVF; střídavě tedy ABC : DEF = LOC : RVF (VI. XXII.).",
+        "cs_mod": "Nad úsečkami BC, CO jsou sestrojeny podobné a podobně umístěné přímočaré útvary ABC, LOC a nad úsečkami EF, FV podobné a podobně umístěné útvary DEF, RVF; podle VI.22 se tedy trojúhelník ABC má k trojúhelníku LOC jako trojúhelník DEF k trojúhelníku RVF, a po záměně středních členů (podle V.16) platí △ ABC : △ DEF = △ LOC : △ RVF.",
+        "tools": [
+          "simArea",
+          "alternando"
+        ],
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 8,
+        "op_label": "Důkaz (c · 3/8)",
+        "grc_lat": "kai anagegraptai apo men tōn BG, GX homoia te kai homoiōs keimena euthygramma ta ABG, LXG, apo de tōn EZ, ZPH homoia te kai homoiōs keimena euthygramma ta DEZ, RPHZ. estin ara hōs to ABG trigōnon pros to LXG trigōnon, houtōs to DEZ trigōnon pros to RPHZ trigōnon; enallax ara estin hōs to ABG trigōnon pros to DEZ trigōnon, houtōs to LXG trigōnon pros to RPHZ trigōnon.",
+        "claim": "Nad úsečkami BC, CO jsou sestrojeny podobné a podobně umístěné přímočaré útvary ABC, LOC a nad…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LOC",
+          "seg:BC",
+          "seg:EF",
+          "seg:FV"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλʼ ὡς τὸ ΛΞΓ τρίγωνον πρὸς τὸ ΡΦΖ τρίγωνον, οὕτως τὸ πρίσμα, οὗ βάσις μὲν ἐστι τὸ ΛΞΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΟΜΝ, πρὸς τὸ πρίσμα, οὗ βάσις μὲν τὸ ΡΦΖ τρίγωνον, ἀπεναντίον δὲ τὸ ΣΤΥ· καὶ ὡς ἄρα τὸ ΑΒΓ τρίγωνον πρὸς τὸ ΔΕΖ τρίγωνον, οὕτως τὸ πρίσμα, οὗ βάσις μὲν τὸ ΛΞΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΟΜΝ, πρὸς τὸ πρίσμα, οὗ βάσις μὲν τὸ ΡΦΖ τρίγωνον, ἀπεναντίον δὲ τὸ ΣΤΥ.",
+        "en": "But, as the triangle LOC is to the triangle RVF, so is the prism in which the triangle LOC is the base and PMN its opposite to the prism in which the triangle RVF is the base and STU its opposite; [Lemma following] therefore also, as the triangle ABC is to the triangle DEF, so is the prism in which the triangle LOC is the base and PMN its opposite to the prism in which the triangle RVF is the base and STU its opposite.",
+        "cs": "Avšak jako se má △ LOC k RVF, tak hranol, jehož základnou △ LOC a protilehlým PMN, k hranolu, jehož základnou △ RVF a protilehlým STU (viz násl. výt.); pročež také △ ABC má se k DEF jako hranol, jehož základnou △ LOC a protilehlým PMN, k hranolu, jehož základnou △ RVF a protilehlým STU.",
+        "cs_mod": "Avšak podle následujícího lemmatu se trojúhelník LOC má k trojúhelníku RVF tak, jako hranol s podstavou LOC a protější stěnou PMN k hranolu s podstavou RVF a protější stěnou STU; z tranzitivity rovnosti poměrů se proto i trojúhelník ABC má k trojúhelníku DEF jako hranol s podstavou LOC a protější stěnou PMN k hranolu s podstavou RVF a protější stěnou STU.",
+        "tools": [
+          "prismVol",
+          "ratioTrans"
+        ],
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 8,
+        "op_label": "Důkaz (d · 4/8)",
+        "grc_lat": "all' hōs to LXG trigōnon pros to RPHZ trigōnon, houtōs to prisma, hou basis men esti to LXG trigōnon, apenantion de to OMN, pros to prisma, hou basis men to RPHZ trigōnon, apenantion de to STY; kai hōs ara to ABG trigōnon pros to DEZ trigōnon, houtōs to prisma, hou basis men to LXG trigōnon, apenantion de to OMN, pros to prisma, hou basis men to RPHZ trigōnon, apenantion de to STY.",
+        "claim": "Avšak podle následujícího lemmatu se trojúhelník LOC má k trojúhelníku RVF tak, jako hranol s…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LOC"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ὡς δὲ τὰ εἰρημένα πρίσματα πρὸς ἄλληλα, οὕτως τὸ πρίσμα, οὗ βάσις μὲν τὸ ΚΒΞΛ παραλληλόγραμμον, ἀπεναντίον δὲ ἡ ΟΜ εὐθεῖα, πρὸς τὸ πρίσμα, οὗ βάσις μὲν τὸ ΠΕΦΡ παραλληλόγραμμον, ἀπεναντίον δὲ ἡ ΣΤ εὐθεῖα.",
+        "en": "But, as the said prisms are to one another, so is the prism in which the parallelogram KBOL is the base and the straight line PM its opposite to the prism in which the parallelogram QEVR is the base and the straight line ST its opposite. [XI. 39; cf. XII. 3]",
+        "cs": "A jako se mají k sobě řečené hranoly, tak hranol, jehož základnou rovnoběžník KBOL a protilehlou přímka PM, k hranolu, jehož základnou rovnoběžník QEVR a protilehlou přímka ST (XI. XXXIX., XII. III.).",
+        "cs_mod": "A v jakém poměru jsou k sobě zmíněné trojboké hranoly, v takovém poměru je (podle XI.39 a XII.3, neboť oba hranoly uvnitř téhož jehlanu mají stejný objem) i hranol s rovnoběžníkovou podstavou KBOL a protější hranou PM k hranolu s rovnoběžníkovou podstavou QEVR a protější hranou ST.",
+        "tools": [
+          "prismVol",
+          "ratioTrans"
+        ],
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 8,
+        "op_label": "Důkaz (e · 5/8)",
+        "grc_lat": "hōs de ta eirēmena prismata pros allēla, houtōs to prisma, hou basis men to KBXL parallēlogrammon, apenantion de hē OM eutheia, pros to prisma, hou basis men to PEPhR parallēlogrammon, apenantion de hē ST eutheia.",
+        "claim": "A v jakém poměru jsou k sobě zmíněné trojboké hranoly, v takovém poměru je (podle XI.39 a XII.3,…",
+        "focus": [
+          "seg:PM",
+          "seg:ST"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ τὰ δύο ἄρα πρίσματα, οὗ τε βάσις μὲν τὸ ΚΒΞΛ παραλληλόγραμμον, ἀπεναντίον δὲ ἡ ΟΜ, καὶ οὗ βάσις μὲν τὸ ΛΞΓ, ἀπεναντίον δὲ τὸ ΟΜΝ, πρὸς τὰ πρίσματα, οὗ τε βάσις μὲν τὸ ΠΕΦΡ, ἀπεναντίον δὲ ἡ ΣΤ εὐθεῖα, καὶ οὗ βάσις μὲν τὸ ΡΦΖ τρίγωνον, ἀπεναντίον δὲ τὸ ΣΤΥ. καὶ ὡς ἄρα ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὰ εἰρημένα δύο πρίσματα πρὸς τὰ εἰρημένα δύο πρίσματα.",
+        "en": "Therefore also the two prisms, that in which the parallelogram KBOL is the base and PM its opposite, and that in which the triangle LOC is the base and PMN its opposite, are to the prisms in which QEVR is the base and the straight line ST its opposite and in which the triangle RVF is the base and STU its opposite in the same ratio [V. 12] Therefore also, as the base ABC is to the base DEF, so are the said two prisms to the said two prisms.",
+        "cs": "Tedy také dva hranoly, ten, jehož základnou rovnoběžník KBOL a protilehlou přímka PM, a ten, jehož základnou △ LOC a protilehlým PMN, mají se tak k hranolům, z nichž jednomu základnou QEVR a protilehlou přímka ST a druhému základnou △ RVF a protilehlým STU (V. XII.). Pročež i základna ABC má se k DEF jako řečené dva hranoly k řečeným dvěma hranolům.",
+        "cs_mod": "Podle V.12 jsou tedy i součty obou dvojic hranolů — hranolu s podstavou KBOL a protější hranou PM spolu s hranolem o podstavě LOC a protější stěně PMN vůči hranolu s podstavou QEVR a protější hranou ST spolu s hranolem o podstavě RVF a protější stěně STU — v témže poměru. Podstava ABC se tudíž má k podstavě DEF jako zmíněné dva hranoly v prvním jehlanu ke zmíněným dvěma hranolům ve druhém jehlanu.",
+        "tools": [
+          "componendo",
+          "ratioTrans"
+        ],
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 8,
+        "op_label": "Důkaz (f · 6/8)",
+        "grc_lat": "kai ta dyo ara prismata, hou te basis men to KBXL parallēlogrammon, apenantion de hē OM, kai hou basis men to LXG, apenantion de to OMN, pros ta prismata, hou te basis men to PEPhR, apenantion de hē ST eutheia, kai hou basis men to RPHZ trigōnon, apenantion de to STY. kai hōs ara hē ABG basis pros tēn DEZ basin, houtōs ta eirēmena dyo prismata pros ta eirēmena dyo prismata.",
+        "claim": "Podle V.12 jsou tedy i součty obou dvojic hranolů — hranolu s podstavou KBOL a protější hranou PM…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LOC",
+          "seg:PM",
+          "seg:ST"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "καὶ ὁμοίως, ἐὰν διαιρεθῶσιν αἱ ΟΜΝΗ, ΣΤΥΘ πυραμίδες εἴς τε δύο πρίσματα καὶ δύο πυραμίδας, ἔσται ὡς ἡ ΟΜΝ βάσις πρὸς τὴν ΣΤΥ βάσιν, οὕτως τὰ ἐν τῇ ΟΜ ΝΗ πυραμίδι δύο πρίσματα πρὸς τὰ ἐν τῇ ΣΤΥΘ πυραμίδι δύο πρίσματα.",
+        "en": "And similarly, if the pyramids PMNG, STUH be divided into two prisms and two pyramids, as the base PMN is to the base STU, so will the two prisms in the pyramid PMNG be to the two prisms in the pyramid STUH.",
+        "cs": "A podobně, když se rozdělí jehlany PMNG, STUH každý ve dva hranoly a dva jehlany, bude se míti základna PMN k STU jako dva hranoly v jehlaně PMNG ke dvěma hranolům v jehlaně STUH.",
+        "cs_mod": "A podobně, rozdělí-li se horní jehlany PMNG a STUH opět každý na dva hranoly a dva jehlany, bude se mít podstava PMN k podstavě STU tak, jako dva hranoly v jehlanu PMNG ke dvěma hranolům v jehlanu STUH.",
+        "tools": [
+          "pyramidVol",
+          "prismVol"
+        ],
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 8,
+        "op_label": "Důkaz (g · 7/8)",
+        "grc_lat": "kai homoiōs, ean diairethōsin hai OMNĒ, STYTh pyramides eis te dyo prismata kai dyo pyramidas, estai hōs hē OMN basis pros tēn STY basin, houtōs ta en tēi OM NĒ pyramidi dyo prismata pros ta en tēi STYTh pyramidi dyo prismata.",
+        "claim": "A podobně, rozdělí-li se horní jehlany PMNG a STUH opět každý na dva hranoly a dva jehlany, bude se…",
+        "focus": [
+          "seg:AB",
+          "seg:AL",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "grc": "ἀλλʼ ὡς ἡ ΟΜΝ βάσις πρὸς τὴν ΣΤΥ βάσιν, οὕτως ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν· ἴσον γὰρ ἑκάτερον τῶν ΟΜΝ, ΣΤΥ τριγώνων ἑκατέρῳ τῶν ΛΞΓ, ΡΦΖ. καὶ ὡς ἄρα ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὰ τέσσαρα πρίσματα πρὸς τὰ τέσσαρα πρίσματα.",
+        "en": "But, as the base PMN is to the base STU, so is the base ABC to the base DEF; for the triangles PMN, STU are equal to the triangles LOC, RVF respectively. Therefore also, as the base ABC is to the base DEF, so are the four prisms to the four prisms.",
+        "cs": "Avšak základna PMN : STU = ABC : DEF, neboť △ PMN = LOC, STU = RVF. Tedy také jako ABC : DEF, tak ty čtyři hranoly k oněm čtyřem hranolům (V. XII.).",
+        "cs_mod": "Avšak podstava PMN se má k podstavě STU jako podstava ABC k podstavě DEF, neboť trojúhelníky PMN a STU jsou po řadě shodné s trojúhelníky LOC a RVF. Podle V.12 se tedy i podstava ABC má k podstavě DEF tak, jako součet čtyř hranolů v prvním jehlanu k součtu čtyř hranolů ve druhém jehlanu.",
+        "tools": [
+          "componendo",
+          "ratioTrans"
+        ],
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 8,
+        "op_label": "Důkaz (h · 8/8)",
+        "grc_lat": "all' hōs hē OMN basis pros tēn STY basin, houtōs hē ABG basis pros tēn DEZ basin; ison gar hekateron tōn OMN, STY trigōnōn hekaterōi tōn LXG, RPHZ. kai hōs ara hē ABG basis pros tēn DEZ basin, houtōs ta tessara prismata pros ta tessara prismata.",
+        "claim": "Avšak podstava PMN se má k podstavě STU jako podstava ABC k podstavě DEF, neboť trojúhelníky PMN a…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LOC"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "grc": "ὁμοίως δὲ κἂν τὰς ὑπολειπομένας πυραμίδας διέλωμεν εἴς τε δύο πυραμίδας καὶ εἰς δύο πρίσματα, ἔσται ὡς ἡ ΑΒΓ βάσις πρὸς τὴν ΔΕΖ βάσιν, οὕτως τὰ ἐν τῇ ΑΒ ΓΗ πυραμίδι πρίσματα πάντα πρὸς τὰ ἐν τῇ ΔΕΖΘ πυραμίδι πρίσματα πάντα ἰσοπληθῆ· ὅπερ ἔδει δεῖξαι.",
+        "en": "And similarly also, if we divide the remaining pyramids into two pyramids and into two prisms, then, as the base ABC is to the base DEF, so will all the prisms in the pyramid ABCG be to all the prisms, being equal in multitude, in the pyramid DEFH. Q. E. D.",
+        "cs": "Podobně pak, i když rozdělíme zbývající jehlany (při temenech) každý ve dva jehlany a ve dva hranoly, základna ABC bude se míti k základně DEF jako součet hranolů v jehlaně ABCG k součtu hranolů stejného počtu v jehlaně DEFH; což právě bylo dokázati.",
+        "cs_mod": "A podobně, rozdělíme-li i zbývající menší jehlany (a obdobně v jakémkoli dalším kroku dělení) vždy na dva jehlany a dva hranoly, bude se mít podstava ABC k podstavě DEF tak, jako součet všech vzniklých hranolů v jehlanu ABCG k součtu stejného počtu hranolů v jehlanu DEFH; což bylo dokázat.",
+        "tools": [
+          "prismVol",
+          "componendo"
+        ],
+        "step": 11,
+        "geom_step": 2,
+        "op_label": "Závěr (XII.4)",
+        "grc_lat": "homoiōs de kan tas hypoleipomenas pyramidas dielōmen eis te dyo pyramidas kai eis dyo prismata, estai hōs hē ABG basis pros tēn DEZ basin, houtōs ta en tēi AB GĒ pyramidi prismata panta pros ta en tēi DEZTh pyramidi prismata panta isoplēthē; hoper edei deixai.",
+        "claim": "A podobně, rozdělíme-li i zbývající menší jehlany (a obdobně v jakémkoli dalším kroku dělení) vždy na…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABCG",
+          "tri:DEF",
+          "tri:DEFH"
+        ]
+      },
+      {
+        "part": "specification",
+        "op_label": "Lemma — vymezení tvrzení",
+        "grc": "λῆμμα ὅτι δέ ἐστιν ὡς τὸ ΛΞΓ τρίγωνον πρὸς τὸ ΡΦΖ τρίγωνον, οὕτως τὸ πρίσμα, οὗ βάσις τὸ ΛΞΓ τρίγωνον, ἀπεναντίον δὲ τὸ ΟΜΝ, πρὸς τὸ πρίσμα, οὗ βάσις μὲν τὸ ΡΦΖ τρίγωνον, ἀπεναντίον δὲ τὸ ΣΤΥ, οὕτω δεικτέον.",
+        "en": "Lemma. But that, as the triangle LOC is to the triangle RVF, so is the prism in which the triangle LOC is the base and PMN its opposite to the prism in which the triangle RVF is the base and STU its opposite, we must prove as follows.",
+        "cs": "Výtěžek. Že však má se △ LOC k RVF jako hranol, jehož základnou △ LOC a protilehlým PMN, k hranolu, jehož základnou △ RVF a protilehlým STU, dlužno dokázati takto.",
+        "cs_mod": "Lemma. Že se však trojúhelník LOC má k trojúhelníku RVF tak, jako se hranol s podstavou LOC a protější stěnou PMN má k hranolu s podstavou RVF a protější stěnou STU, dokážeme takto.",
+        "tools": [
+          "prismVol",
+          "ratioDef5"
+        ],
+        "step": 12,
+        "geom_step": 1,
+        "grc_lat": "lēmma hoti de estin hōs to LXG trigōnon pros to RPHZ trigōnon, houtōs to prisma, hou basis to LXG trigōnon, apenantion de to OMN, pros to prisma, hou basis men to RPHZ trigōnon, apenantion de to STY, houtō deikteon.",
+        "claim": "Lemma. Že se však trojúhelník LOC má k trojúhelníku RVF tak, jako se hranol s podstavou LOC a…",
+        "focus": [
+          "tri:LOC"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Lemma — spuštění výšek jehlanů",
+        "grc": "ἐπὶ γὰρ τῆς αὐτῆς καταγραφῆς νενοήσθωσαν ἀπὸ τῶν Η, Θ κάθετοι ἐπὶ τὰ ΑΒΓ, ΔΕΖ ἐπίπεδα, ἴσαι δηλαδὴ τυγχάνουσαι διὰ τὸ ἰσοϋψεῖς ὑποκεῖσθαι τὰς πυραμίδας.",
+        "en": "For in the same figure let perpendiculars be conceived drawn from G, H to the planes ABC, DEF; these are of course equal because, by hypothesis, the pyramids are of equal height.",
+        "cs": "Nuže mysleme si v témž vyobrazení z bodů G, H na roviny ABC, DEF spuštěné kolmice, právě stejné, jak patrno z toho, že ty jehlance předem položeny za stejně vysoké.",
+        "cs_mod": "Představme si totiž v témže obrazci kolmice spuštěné z vrcholů G, H na roviny podstav ABC, DEF; ty jsou si ovšem rovny, protože podle předpokladu mají oba jehlany stejnou výšku.",
+        "tools": [
+          "planePerp",
+          "perpDrop"
+        ],
+        "step": 13,
+        "geom_step": 2,
+        "grc_lat": "epi gar tēs autēs katagraphēs nenoēsthōsan apo tōn Ē, TH kathetoi epi ta ABG, DEZ epipeda, isai dēladē tynchanousai dia to isoupseis hypokeisthai tas pyramidas.",
+        "claim": "Představme si totiž v témže obrazci kolmice spuštěné z vrcholů G, H na roviny podstav ABC, DEF; ty…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:G",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Lemma — důkaz (a · 1/2)",
+        "grc": "καὶ ἐπεὶ δύο εὐθεῖαι ἥ τε ΗΓ καὶ ἡ ἀπὸ τοῦ Η κάθετος ὑπὸ παραλλήλων ἐπιπέδων τῶν ΑΒΓ, ΟΜΝ τέμνονται, εἰς τοὺς αὐτοὺς λόγους τμηθήσονται. καὶ τέτμηται ἡ ΗΓ δίχα ὑπὸ τοῦ ΟΜΝ ἐπιπέδου κατὰ τὸ Ν· καὶ ἡ ἀπὸ τοῦ Η ἄρα κάθετος ἐπὶ τὸ ΑΒΓ ἐπίπεδον δίχα τμηθήσεται ὑπὸ τοῦ ΟΜΝ ἐπιπέδου. διὰ τὰ αὐτὰ δὴ καὶ ἡ ἀπὸ τοῦ Θ κάθετος ἐπὶ τὸ ΔΕΖ ἐπίπεδον δίχα τμηθήσεται ὑπὸ τοῦ ΣΤΥ ἐπιπέδου.",
+        "en": "Now, since the two straight lines GC and the perpendicular from G are cut by the parallel planes ABC, PMN, they will be cut in the same ratios. [XI. 17] And GC is bisected by the plane PMN at N; therefore the perpendicular from G to the plane ABC will also be bisected by the plane PMN. For the same reason the perpendicular from H to the plane DEF will also be bisected by the plane STU.",
+        "cs": "A ježto dvě přímky, totiž GC a z G spuštěnou kolmici, protínají rovnoběžné roviny ABC, PMN, protínati je budou v týchž poměrech (XI. XVII.). I jest GC rovinou PMN v N rozpůlena, tedy též kolmice z G spuštěná na rovinu ABC bude rovinou PMN rozpůlena. Z téže příčiny ovšem i kolmice spuštěná z H na rovinu DEF bude rozpůlena rovinou STU.",
+        "cs_mod": "Protože dvě přímky — hrana GC a kolmice spuštěná z vrcholu G — jsou protaty rovnoběžnými rovinami ABC a PMN, jsou jimi rozděleny v týchž poměrech (podle XI.17). Jelikož je hrana GC rovinou PMN v bodě N rozpůlena, je rovinou PMN rozpůlena i kolmice z bodu G na rovinu ABC. Z téhož důvodu je rovinou STU rozpůlena také kolmice spuštěná z vrcholu H na rovinu DEF.",
+        "tools": [
+          "planeParallel",
+          "bisectSeg"
+        ],
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@14",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "grc_lat": "kai epei dyo eutheiai hē te ĒG kai hē apo tou Ē kathetos hypo parallēlōn epipedōn tōn ABG, OMN temnontai, eis tous autous logous tmēthēsontai. kai tetmētai hē ĒG dicha hypo tou OMN epipedou kata to N; kai hē apo tou Ē ara kathetos epi to ABG epipedon dicha tmēthēsetai hypo tou OMN epipedou. dia ta auta dē kai hē apo tou TH kathetos epi to DEZ epipedon dicha tmēthēsetai hypo tou STY epipedou.",
+        "claim": "Protože dvě přímky — hrana GC a kolmice spuštěná z vrcholu G — jsou protaty rovnoběžnými rovinami ABC…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "seg:G",
+          "seg:GC",
+          "seg:H",
+          "seg:N"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Lemma — důkaz (b · 2/2)",
+        "grc": "καί εἰσιν ἴσαι αἱ ἀπὸ τῶν Η, Θ κάθετοι ἐπὶ τὰ ΑΒΓ, ΔΕΖ ἐπίπεδα· ἴσαι ἄρα καὶ αἱ ἀπὸ τῶν ΟΜΝ, ΣΤΥ τριγώνων ἐπὶ τὰ ΑΒΓ, ΔΕΖ κάθετοι. ἰσοϋψῆ ἄρα ἐστὶ τὰ πρίσματα, ὧν βάσεις μέν εἰσι τὰ ΛΞΓ, ΡΦΖ τρίγωνα, ἀπεναντίον δὲ τὰ ΟΜΝ, ΣΤΥ.",
+        "en": "And the perpendiculars from G, H to the planes ABC, DEF are equal; therefore the perpendiculars from the triangles PMN, STU to the planes ABC, DEF are also equal. Therefore the prisms in which the triangles LOC, RVF are bases, and PMN, STU their opposites, are of equal height.",
+        "cs": "Také kolmice z bodů G, H na roviny ABC, DEF spuštěné jsou stejné; pročež stejné jsou i kolmice spuštěné z trojúhelníků PMN, STU na roviny ABC, DEF. Tedy hranoly, jimž jsou základnami △△ LOC, RVF a protějšími PMN, STU, mají stejné výšky.",
+        "cs_mod": "A protože kolmice z vrcholů G, H na roviny ABC, DEF jsou si rovny, jsou si rovny i jejich poloviny, tedy kolmice spuštěné z rovin trojúhelníků PMN, STU na roviny ABC, DEF. Hranoly s podstavami LOC, RVF a protějšími stěnami PMN, STU mají tudíž stejnou výšku.",
+        "tools": [
+          "planePerp",
+          "prismVol"
+        ],
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XII.4#proof@14",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "grc_lat": "kai eisin isai hai apo tōn Ē, TH kathetoi epi ta ABG, DEZ epipeda; isai ara kai hai apo tōn OMN, STY trigōnōn epi ta ABG, DEZ kathetoi. isoupsē ara esti ta prismata, hōn baseis men eisi ta LXG, RPHZ trigōna, apenantion de ta OMN, STY.",
+        "claim": "A protože kolmice z vrcholů G, H na roviny ABC, DEF jsou si rovny, jsou si rovny i jejich poloviny,…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:LOC",
+          "seg:G",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "op_label": "Lemma — závěr",
+        "grc": "ὥστε καὶ τὰ στερεὰ παραλληλεπίπεδα τὰ ἀπὸ τῶν εἰρημένων πρισμάτων ἀναγραφόμενα ἰσοϋψῆ καὶ πρὸς ἄλληλα εἰσὶν ὡς αἱ βάσεις· καὶ τὰ ἡμίση ἄρα ἐστὶν ὡς ἡ ΛΞΓ βάσις πρὸς τὴν ΡΦΖ βάσιν, οὕτως τὰ εἰρημένα πρίσματα πρὸς ἄλληλα· ὅπερ ἔδει δεῖξαι.",
+        "en": "Hence also the parallelepipedal solids described from the said prisms are of equal height and are to one another as their bases; [XI. 32] therefore their halves, namely the said prisms, are to one another as the base LOC is to the base RVF. Q. E. D.",
+        "cs": "A tak i rovnoběžnostěny z řečených hranolů sestrojené jsou stejně vysoké a mají se k sobě jako základny (XI. XXXII.); tedy i polovice jejich, totiž řečené hranoly, mají se k sobě jako základna LOC k RVF; což právě bylo dokázati.",
+        "cs_mod": "Rovnoběžnostěny doplněné ze zmíněných hranolů mají proto rovněž stejnou výšku a jejich objemy jsou v poměru svých podstav (podle XI.32); jejich poloviny, totiž zmíněné trojboké hranoly (podle XI.28 a V.15), se tedy k sobě mají jako podstava LOC k podstavě RVF; což bylo dokázat.",
+        "tools": [
+          "parallelepiped",
+          "prismVol"
+        ],
+        "step": 16,
+        "geom_step": 2,
+        "grc_lat": "hōste kai ta sterea parallēlepipeda ta apo tōn eirēmenōn prismatōn anagraphomena isoupsē kai pros allēla eisin hōs hai baseis; kai ta hēmisē ara estin hōs hē LXG basis pros tēn RPHZ basin, houtōs ta eirēmena prismata pros allēla; hoper edei deixai.",
+        "claim": "Rovnoběžnostěny doplněné ze zmíněných hranolů mají proto rovněž stejnou výšku a jejich objemy jsou v…",
+        "focus": [
+          "tri:LOC"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Rekurzivní vyčerpání jehlanu vrstvami hranolů (příprava na XII.5)",
+        "text": "Při k-tém kroku opakovaného dělení obou stejně vysokých jehlanů ABCG a DEFH podle XII.3 vznikne v každém z nich celkem 2(1 + 2 + … + 2^(k−1)) = 2(2^k − 1) hranolů o celkovém objemu (1 − 4^(−k))·V a 2^k drobných zbytkových jehlanů o souhrnném objemu 4^(−k)·V. Věta XII.4 dokazuje, že pro každé konečné k je poměr součtu všech hranolů v prvním jehlanu k součtu všech hranolů ve druhém jehlanu přesně roven poměru podstav △ABC : △DEF. Protože podle XII.3 a X.1 klesne zbytkový objem 4^(−k)·V pod libovolně malou mez, vyplyne odtud ve větě XII.5 dvojím sporem úměrnost samotných jehlanů jejich podstavám."
+      },
+      {
+        "step": 8,
+        "source": "Sčítání úměr (V.12) a eliptická vazba v řeckém originálu",
+        "text": "V řeckém textu kroku 8 je vynechán přísudek „jsou v témže poměru“ (ἐν τῷ αὐτῷ λόγῳ ἐστίν), což T. L. Heath v angličtině doplňuje explicitně („in the same ratio [V. 12]“), zatímco František Servít zachovává úspornou Eukleidovu dikci s odkazem na V.12. Věta V.12 (jak se má jeden přední člen k jednomu zadnímu, tak se má součet všech předních k součtu všech zadních) pak umožňuje induktivně skládat poměry hranolů ze všech pater rozkladu."
+      },
+      {
+        "step": 12,
+        "source": "Připojené Lemma (Servítův „Výtěžek“) o poměru trojbokých hranolů",
+        "text": "Věta XI.32 dokazuje úměrnost objemů podstavám pouze pro rovnoběžnostěny stejné výšky. Připojené Lemma (které Servít překládá termínem „Výtěžek“ a v poznámce pod čarou s odkazem na Heiberga dodává „Sotva Eukleidův“) proto nejprve pomocí XI.17 ověřuje, že střední roviny PMN a STU půlí výšky obou jehlanů, takže oba trojboké hranoly mají stejnou výšku h/2, a následně je doplní na dvojnásobné rovnoběžnostěny (XI.28), z jejichž poměru podle XI.32 a V.15 plyne týž poměr i pro samotné hranoly."
+      }
+    ],
+    "title_en": "If there be two pyramids of the same height which have triangular bases, and each of them be divided into two pyramids equal to one another and similar to the whole, and into two equal prisms, then, as the base of the one pyramid is to the base of the other pyramid, so will all the prisms in the one pyramid be to all the prisms, being equal in multitude, in the other pyramid.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:V"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AL",
+        "seg:BC",
+        "seg:BO",
+        "seg:EF",
+        "seg:FV",
+        "seg:G",
+        "seg:GC",
+        "seg:H",
+        "seg:LC",
+        "seg:LO",
+        "seg:N",
+        "seg:OC",
+        "seg:PM",
+        "seg:ST"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCG",
+        "tri:DEF",
+        "tri:DEFH",
+        "tri:LOC"
+      ]
+    }
+  }
+]

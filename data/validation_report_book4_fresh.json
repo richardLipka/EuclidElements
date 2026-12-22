@@ -1,0 +1,175 @@
+{
+  "file": "data/book4_aligned.json",
+  "propositions_checked": 16,
+  "errors": [],
+  "warnings": [
+    "[IV.2#step3(proof)] Servítův cs důkaz je podezřele krátký oproti EN (194/492 znaků, poměr 0.39) — zkontrolujte uříznutí OCR/Gemma!",
+    "[IV.3#step2(construction)] (cs) Neznámé geometrické označení 'JJ' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'N', 'Q']).",
+    "[IV.4#step2(construction)] cs_mod je podezřele krátké oproti cs (139/457 znaků, poměr 0.30).",
+    "[IV.4#step2(construction)] (cs) Neznámé geometrické označení 'JD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[IV.4#step3(proof)] (cs) Neznámé geometrické označení 'DH' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'Q']).",
+    "[IV.5#step0(enunciation)] cs_mod je podezřele krátké oproti cs (79/264 znaků, poměr 0.30).",
+    "[IV.5#step0(enunciation)] (cs) Neznámé geometrické označení 'DPF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[IV.5#step1(setting_out)] (cs) Neznámé geometrické označení 'KB' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[IV.5#step2(construction)] (cs) Neznámé geometrické označení 'NON' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[IV.5#step3(proof)] (cs) Neznámé geometrické označení 'HF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[IV.5#step5(conclusion)] cs_mod je podezřele krátké oproti cs (112/318 znaků, poměr 0.35).",
+    "[IV.7#step2(construction)] (cs) Neznámé geometrické označení 'PF' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[IV.8#step2(construction)] cs_mod je podezřele krátké oproti cs (159/464 znaků, poměr 0.34).",
+    "[IV.8#step2(construction)] (cs) Neznámé geometrické označení 'PA' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[IV.8#step4(conclusion)] (cs) Neznámé geometrické označení 'IB' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'Q']).",
+    "[IV.9#step2(construction)] cs_mod je podezřele krátké oproti cs (74/262 znaků, poměr 0.28).",
+    "[IV.10#step3(proof)] Servítův cs důkaz je podezřele krátký oproti EN (243/557 znaků, poměr 0.44) — zkontrolujte uříznutí OCR/Gemma!",
+    "[IV.10#step3(proof)] (cs) Neznámé geometrické označení 'IMI' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[IV.10#step5(conclusion)] cs_mod je podezřele dlouhé oproti cs (136/48 znaků, poměr 2.83).",
+    "[IV.11] GRC↔CS_MOD nesoulad písmen: řečtina+EN používají body ['F', 'G', 'H'], které chybí v cs_mod.",
+    "[IV.11#step4(proof)] (cs) Neznámé geometrické označení 'ABAK' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'Q']).",
+    "[IV.12#step2(construction)] cs_mod je podezřele krátké oproti cs (214/593 znaků, poměr 0.36).",
+    "[IV.12#step2(construction)] (cs) Neznámé geometrické označení 'SODA' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.12#step2(construction)] (cs) Neznámé geometrické označení 'FPK' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.12#step4(proof)] (cs) Neznámé geometrické označení 'HRL' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.13#step2(construction)] cs_mod je podezřele krátké oproti cs (197/751 znaků, poměr 0.26).",
+    "[IV.13#step2(construction)] (cs) Neznámé geometrické označení 'CP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.13#step2(construction)] (cs) Neznámé geometrické označení 'FPKC' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.13#step2(construction)] (cs) Neznámé geometrické označení 'JA' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.13#step2(construction)] (cs) Neznámé geometrické označení 'BP' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.13#step3(proof)] (cs) Neznámé geometrické označení 'FT' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.13#step3(proof)] (cs) Neznámé geometrické označení 'FHR' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'Q']).",
+    "[IV.14#step2(construction)] cs_mod je podezřele krátké oproti cs (119/280 znaků, poměr 0.42).",
+    "[IV.14#step2(construction)] (cs) Neznámé geometrické označení 'ODE' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[IV.14#step2(construction)] (cs) Neznámé geometrické označení 'CDHE' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'Q']).",
+    "[IV.15#step2(construction)] cs_mod je podezřele krátké oproti cs (236/579 znaků, poměr 0.41).",
+    "[IV.15#step2(construction)] (cs) Neznámé geometrické označení 'KGD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'Q']).",
+    "[IV.15#step3(proof)] (cs) Neznámé geometrické označení 'EKGD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'Q']).",
+    "[IV.15#step4(proof)] (cs) Neznámé geometrické označení 'APE' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'Q']).",
+    "[IV.15#step4(proof)] (cs) Neznámé geometrické označení 'KD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'Q']).",
+    "[IV.15#step5(conclusion)] cs_mod je podezřele krátké oproti cs (132/371 znaků, poměr 0.36).",
+    "[IV.16#step2(construction)] cs_mod je podezřele krátké oproti cs (143/1240 znaků, poměr 0.12).",
+    "[IV.16#step3(proof)] cs_mod je podezřele krátké oproti cs (378/1376 znaků, poměr 0.27).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'CG' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'BK' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'GK' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'CBK' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'NMD' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'CGB' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'EK' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'DG' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'MN' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'HEP' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'BMD' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'GEF' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'KEF' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'DMN' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'BCG' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'DK' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'MD' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'KMD' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'HI' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'KM' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'FG' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'FK' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'CK' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q']).",
+    "[IV.16#step3(proof)] (cs) Neznámé geometrické označení 'DN' (písmena mimo abecedu věty ['1', '5', 'A', 'B', 'C', 'D', 'E', 'F', 'P', 'Q'])."
+  ],
+  "stats": {
+    "IV.1": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "IV.2": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "IV.3": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "IV.4": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "IV.5": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 6
+    },
+    "IV.6": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "IV.7": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "IV.8": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "IV.9": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "IV.10": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "IV.11": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 2
+    },
+    "IV.12": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 4
+    },
+    "IV.13": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 7
+    },
+    "IV.14": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "IV.15": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 6
+    },
+    "IV.16": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 26
+    }
+  },
+  "total_segments": 85,
+  "total_footnotes": 32,
+  "total_foundations": 7
+}

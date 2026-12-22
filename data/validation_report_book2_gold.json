@@ -1,0 +1,109 @@
+{
+  "file": "data/book2_aligned.json",
+  "propositions_checked": 14,
+  "errors": [],
+  "warnings": [
+    "[II.2#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (109/42 znaků, poměr 2.60).",
+    "[II.3#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (190/42 znaků, poměr 4.52).",
+    "[II.5#step6(conclusion)] cs_mod je podezřele dlouhé oproti cs (186/50 znaků, poměr 3.72).",
+    "[II.6] Dlouhý nerozložený důkaz (879 znaků EN v 1 kroku) — doporučeno rozložit na atomické operace (op_label, claim, focus).",
+    "[II.6#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (186/45 znaků, poměr 4.13).",
+    "[II.7] Dlouhý nerozložený důkaz (782 znaků EN v 1 kroku) — doporučeno rozložit na atomické operace (op_label, claim, focus).",
+    "[II.7#step3(conclusion)] cs_mod je podezřele dlouhé oproti cs (235/42 znaků, poměr 5.60).",
+    "[II.8] Dlouhý nerozložený důkaz (2003 znaků EN v 1 kroku) — doporučeno rozložit na atomické operace (op_label, claim, focus).",
+    "[II.8#step1(setting_out)] cs_mod je podezřele krátké oproti cs (48/161 znaků, poměr 0.30).",
+    "[II.9] Dlouhý nerozložený důkaz (2359 znaků EN v 1 kroku) — doporučeno rozložit na atomické operace (op_label, claim, focus).",
+    "[II.10] Dlouhý nerozložený důkaz (2675 znaků EN v 1 kroku) — doporučeno rozložit na atomické operace (op_label, claim, focus).",
+    "[II.11#step5(proof)] cs_mod je podezřele dlouhé oproti cs (116/48 znaků, poměr 2.42).",
+    "[II.13#step2(proof)] Servítův cs důkaz je podezřele krátký oproti EN (277/670 znaků, poměr 0.41) — zkontrolujte uříznutí OCR/Gemma!"
+  ],
+  "stats": {
+    "II.1": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 0
+    },
+    "II.2": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.3": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.4": {
+      "segments": 7,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 0
+    },
+    "II.5": {
+      "segments": 7,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.6": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "II.7": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "II.8": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 2
+    },
+    "II.9": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.10": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.11": {
+      "segments": 7,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.12": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 0
+    },
+    "II.13": {
+      "segments": 4,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 1
+    },
+    "II.14": {
+      "segments": 6,
+      "footnotes": 1,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "total_segments": 67,
+  "total_footnotes": 15,
+  "total_foundations": 2
+}

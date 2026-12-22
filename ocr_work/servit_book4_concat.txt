@@ -1,0 +1,600 @@
+Kniha čtvrtá.
+Výměry.
+
+Pravíme, že obrazec přímkový do obrazce přímkového vpisujeme,
+když každý z úhlův obrazce vpisovaného dotýká se každé strany
+obrazce, do něhož jej vpisujeme.
+
+Podobně pravíme, že obrazec kol obrazce opisujeme, když každá
+strana opisovaného dotýká se každého úhlu obrazce, kol něhož
+jej opisujeme.
+
+Pravíme, že obrazec přímkový do kruhu vpisujeme, když každý
+úhel vpisovaného dotýká se obvodu kruhu,
+
+Pravíme pak, že obrazec přímkový kol kruhu opisujeme, když
+
+: každá strana opisovaného dotýká se obvodu kruhu.
+
+Podobně pak kruh, jak pravíme, do obrazce vpisujeme, když
+obvod kruhu dotýká se každé strany obrazce, do něhož jej vpisujeme.
+
+O kruhu pak pravíme, že jej kol obrazce opisujeme, když obvod
+kruhu dotýká se každého úhlu obrazce, kol něhož jej opisujeme.
+O přímice pravíme, že ji do kruhu zapouštíme, když mezné body
+její jsou na obvodě kruhu.
+I.
+Zapusť do kruhu daného přímku danou ne větší
+průměru kruhu.
+
+Daným kruhem buď ABC, danou pak
+přímkou ne: větší: než průměr kruhu
+buď D; má se tedy do kruhu ABC
+zapustiti přímka přímce D rovná.
+
+Vedme v kruhu ABC průměr BC.
+Jest-li ovšem BC—= D, byla by úloha vykonána; zapuštěna zajisté do kruhu 4BC
+přímka 'BC stejná s D.
+
+Pakli BC>D; buď CE=D, azC
+rozpětím CF narýsujme BAF a veďme
+spojnici CA.
+
+Ježto tedy bod C je středem kruhu EAF, jsst C4 = CE. Avšak
+
+CE =D; tedy též D—C4.
+
+Tedy do kruhu daného ABC — —,
+
+II.
+Vpiš do kruhu daného trojúhelník s daným trojúhelníkem stejnoúhlý.
+
+Daným kruhem buď ABC, daným pak trojúho! níkem DEF; má
+se tedy do kruhu ABC vepsati trojúhelník :
+s daným trojúhelníkem stejnoúhlý. >
+
+Veďme ke kruhu ABC tečnou GH
+v A a.sestrojme na přímce A4H a v bodě
+na ní A AZHAC= DEF, na AG v bodě
+na ní A XGAB=—= DFE a spojnici BC.
+
+Ježto tedy kruhu ABC dotýká se nějaká přímka 4 a z. bodu dotyčného
+A do kruhu vedena přímka AC, tedy
+A HAC=: ABC střídavě v úseči kruhu
+(III. xxx11.). Avšak HAC = DEF, tedy též
+A ABC = DEF. n
+
+-Z téže příčiny ovšem též AX ACB =
+DFE; tedy také zbývající X BAC— EDF |tedy A ABC je stejnoúhlý
+s trojúhelníkem daným a jest vepsán do kruhu ABC).
+
+Tedy do kruhu daného jest vepsán — —.
+III.
+Opiš kolem daného kruhu trojúhelník s trojúhelníkem daným stejnoúhlý.
+
+Daným kruhem buď ABC, daným trojúhelníkem DEF; má se
+tedy kolem kruhu ABC opsati trojúhelník - s trojúhelníkém DEF
+stejnoúhlý.
+
+Prodlužme E£/' na obě strany do bodu G, H a za střed kruhu
+ABC vezměme Ka veďme libovolně přímku KB a sestrojme na přímce
+KB v bodě na ní K 4ZBKA=—= DEG a ,
+
+ABKC—= DFH a v bodech A, B, C m JJ
+veďme ke kruhu ABC tečné LAM, MBN,
+NCL.
+
+A ježto ZM, MN, NL kruhu ABCse .
+dotýkají v bodech A, B, C a ze středu
+K k bodům 4, B, C vedeny jsou K4,
+KB, KC, tedy úhly při bodech A, B, C
+jsou pravé. A ježto ve čtyřúhelníku AMBK
+čtyři úhly rovnají se čtyřem pravým a
+úhly KAM, KBM jsou pravé, tedy -zbývající AX AKB + AMB= 2 R. Jsou pak Z [0 N
+též JZ DEG4+ DEF=2R; tedy JZAKB+4
+AMB = DEG + DEF, z nichž A AKB = DEG; tedy zbývající Z AMB—
+DEF. Podobně ovšem se dokáže, že též AX LNB=—= DFF; tedy zbývající A ULN= EDF. YTedy A LMN je stejnoúhlý s A DEF a jest
+opsán kolem kruhu ABC.
+
+Kolem daného tedy kruhu. jest opsán — —.
+
+IV.
+Do trojúhelníku daného vpiš kruh.
+
+Daným trojúhelníkem buď ABC; má se tedy do trojúhelníku
+ABC vepsati kruh.
+
+Úhly ABC, ACB buďte rozpůleny přímkami BD, CD a ty stýkejte se v bodě JD), a vedeny buďte z D k AB, BC, CA kolmice DE,
+DF, DG. :
+
+A ježto A ABD = CBD, jest pak i AXBED= BřD= R; oba |
+tedy trojúhelníky EBD, FBD mají po dvou úhlech stejných a jednu
+
+stranu rovnou jedné straně, t. BD, která
+
+pl ležíc proti jednomu ze stejných úhlů jest
+
+jim společná; tedy též ostatní strany
+
+budou míti stejné se stranami ostathími;
+
+tedy DE== DF. Z téže příčiny ovšem též
+
+4 DG= DF. Tedy tři přímky DE, DF, DG
+
+G jsou navzájem stejné; pročež kruh rýsovaný ze středu D rozpětím F(t. DH),
+
+F nebo (G7 půjde též ostatními body a
+
+dotkne se přímek AB, BC, CA, ježto
+
+úhly při ZE, F, G jsou pravé. Neboť
+
+B F C bude-li je protínati, dopadne kolmice na
+
+konci průměru kruhu sestrojená dovnitř
+
+kruhu; což, jak dokázáno (III. xvr.), jest nemožno ; tedy kruh rýsovaný
+
+ze středu D rozpětím E neb F nebo (7 nebude protínati přímek AB,
+
+BC, CA; tedy se jich bude dotýkati a bude to kruh vepsaný do ABC.
+Vepsán buď jako FGE.
+
+Tedy do daného trojúhelníku ABC jest vepsán —- —.
+
+V.
+
+Kolem daného trojúhelníku opiš kruh.
+Daným trojúhelníkem buď ABC; má se tedy kolem daného
+A ABC opsati kruh.
+Přímky AB, AC buďte rozpůleny v bodech D, E a z bodů DD), £
+k AB, AC vedeny kolmice DPF, EF'; tož se setkají buď uvnitř trojúhelníku nebo na přímce BC nebo
+
+b A vně BC.
+A4 (KB a) Setkejte se nejprve vnitř v P,
+
+z NON a veďme spojnice FB, FC, FA. A ježto
+AD = DB, spoleénou pak kolmice DF,
+tedy třetí 4F= FB. Podobně ovšem
+dokážeme, že (CF= A/, a tak též
+FB== FC, tedy všecky tři FA, FB, FC
+jsou si rovny. Tedy kruh rýsovaný
+ze středu /' rozpětím 4 (t. FA) nebo
+B neb C půjde též ostatními body a
+opsán kruh kolem A ABC. Buď opsán
+jako ABC.
+
+A0
+
+b) Avšak již stýkejte se DF), EF na přímce BC v HF, jak naznačuie vyobr. druhé, a veďme spojnici AF. Podobně zajisté dokúžeme, že bod F je středem kruhu rýsovaného kolem A ABC.
+
+c) Avšak již stýkejte se DF, EF vně trojúhelníku ABC opět v £,
+jak naznačuje vyobr. třetí, a veďme spojnice AF, BF, EF. A ježto
+opět 4D=— DB, společnou pak kolmice DF, tedy třetí 4F=— BF. Podobně ovšem dokážeme, že též CF— AF, a tak též BF=— FC; tedy
+kruh ze středu / rozpětím FA neb FZ neb FC rýsovaný půjde též
+ostatními body i bude opsán kolem trojúhelníku ABC.
+
+VSM Tedy kolem daného trojúhelníku jest opsán kruh; což právě
+bylo vykonati.
+
+Důsledek.
+
+I jest patrno, že, když dopadá střed kruhu dovnitř trojúhelníku,
+<X BAC, jsa právě v úseči nad polokruh větší, jest menší než pravý;
+když pak dopadá střed na přímku BC, X BAC jsa právě v polokruží
+je pravý; když pak střed kruhu dopadá vně trojúhelníku, 3 BAC,
+jsa právě v úseči nad polokruh menší, jest větší než pravý.
+
+VI.
+
+Vpiš do kruhu daného čtverec
+
+Daným kruhem buď ABCD; má se tedy do kruhu daného vepsati čtverec.
+
+Veďme v kruhu ABCD dva průměry navzájem kolmé AC, BD
+a spojnice AB, BC, CD, DA. A
+
+A ježto BE= ED, neboť £ je střed,
+
+a společnou kolmice EA, tedy třetí AB —
+AD. Z téže příčiny ovšem též BC, CD
+jednotlivě stejné jsou s AB, AD; tedy
+čtyřůhelník ABCD je stejnostranný. Pra- E
+vím ovšem, že též pravoúhlý. Neboť ježto Z D
+přímka BD je průměrem kruhu ABCD,
+tedy BAD jest polokruhem, pročež
+A BAD= R. 72 též ovšem příčiny také
+každý z úhlův ABC, BCD, CDA jest
+pravý; tedy čtyřúhelník ABCD je pravo- “
+úhlý, dokázáno pak bylo, že též stejno- vá
+stranný; je to tedy čtverec. Též je vepsán do kruhu ABCD.
+
+Tedy do kruhu daného — —.
+VII.
+Opiš kolem kruhu daného čtverec.
+Daným kruhem buď ABCD; má se tedy kolem kruhu ABCD
+
+opsati čtverec.
+Veďme v kruhu 4BCD dva průměry navzájem kolmé AC, BD
+
+a v bodech A, B, C, D veďme ke kruhu ABCD tečné FG, GH,
+HK, KF. ;
+
+Ježto tedy FG se dotýká kruhu ABCD a ze středu £ k bodu
+dotyčnému A vedena spojnice EA, tedy úhly při 4 jsou pravé. Z téže
+příčiny ovšem též uhly při bodech B,
+
+6 A PF C, D jsou pravé. A ježto AZ AEB= R |
+a též A FBG= R, tedy GH || AC. Z téže |
+
+"© příčiny ovšem též AC || FK. Pročež také
+
+též GF, HK jsou s BED rovnoběžné.
+
+B
+
+| FGHK je stejnostranný. Pravím ovšem,
+a C Kw. že též pravoúhlý. Neboť ježto GBZA jest
+
+rovnoběžník a XAFB—= R, tedy též
+A dGB= R. Podobně ovšem dokážeme, že též úhly při H, K, F
+jsou pravé. Tedy FGHK je pravoúhelník. Dokázáno však bylo, že
+také stejnostranný, tedy jest to čtverec. A opsán jest kolem kruhu
+ABCD.
+
+Tedy kolem daného kruhu jest opsán čtverec; což právě bylo
+vykonati.
+
+VIII.
+
+Vpiš do čtverce daného kruh.
+
+Daným čtvercem buď ABCD; má se tedy do čtverce ABCD vepsati kruh.
+
+Buďtež 4D, AB rozpůleny v bodech E, F, a z bodu £ veďme
+EH || 4B nebo CD, z bodu F pak veďme FK|| AD nebo BC; tedy
+AK, KB, AH, HD, AG, GC, BG, GD
+
+A F PA © jsou samé rovnoběžníky a jejich. protější strany patrně. stejné. A ježto
+AD = AB a polovinou AD jest AE,
+polovinou pak AB jest AF, tedy AE=
+AF, a tak i protější; tedy FG= GE.
+G Podobně ovšem dokážeme, že GH,
+F — K GK jsou jednotlivě stejné s FG, GE;
+> tedy GE = GF =  GH= GK. Kruh
+tedy ze středu G rozpětím Zn. Fn
+H n. K rýsovaný půjde též ostatními
+body a přímek AB, BC, CD, DA bude
+„Use dotýkati, ježto úhly při E, F, H,
+B H -<U Kójsou pravé; neboť bude-li kruh AB,
+BC, CD, DA 'protínati, „přímka na
+
+konci průměru kruhu kolmo vedená dopadne dovnitř. kruhu, což
+právě, jak bylo dokázáno, nemožno (III. xvI.). Tedy kruh ze středu G
+
+
+. GH || FK. Podobně ovšem dokážeme, že |
+
+Tedy GK, GC, AK, FB, BK") jsou rov- |
+noběžníky; tedy GF=—= HK, GH= FK. |
+A ježto 4AC== BD, avšak též AC= HH = |
+FK a BD= GF= HK, tedy čtyřúhelník .
+
+rozpětím Z, F, H n. K rýsovaný nebude protínati přímek IB, AC,
+(7/2, DA. Bude se jich tedy dotýkati a bude vepsán do čtverce ABCD,
+Tedy do čtverce daného jest vepsán — —.
+
+IX.
+
+Opiš kolem daného čtverce kruh.
+
+Daným čtvercem buď ABCD; má se tedy kolem čtverce ABCD
+opsati kruh.
+
+Nuže protínejte se spojnice AC, BD,
+
+v E. A ježto DA4— A465, společnou pak
+AC, obě tedy DA, AC=—= BA, AC a
+základna DC = BC; tedy 3 DAC=— BAC;
+tedy AX DAB přímkou AC je rozpůlen.
+Podobně ovšem dokážeme, že též každý
+z úhlův ABC, BCD, CDA je rozpůlen =
+přímkami AC, DB. A ježto 3+ DAB= ABC
+a X EAB — po Ae
+tedy též A FAB—= EBA; a tak též strana
+EA = EFA. Podobně ovšem dokážeme, že "ei
+těž EA= EC = ED, EB = EC = ED.
+Tedy EA4=—= EB= EC== ED. Tedy kruh rýsován jsa ze středu ZE rozpětím A, B, C n. D půjde též ostatními body a bude opsán kolem
+čtverce ABCD. Buď opsán jako ABCD.
+
+Tedy kolem daného čtverce opsán — —.
+
+X.
+
+Sestroj rovnoramenný trojúhelník mající úhly na
+základně jednotlivě dvakrát větší úhlu třetího.
+
+Stranou buď nějaká přímka AB a buď rozdělena v bodě C tak,
+aby pravoúhelník AB>< BC— C4? (dle II. x1.); a ze středu A rozpětím
+AB buď narýsován kruh BDE a zapu- :
+štěna buď do kruhu BDE přímka BD
+rovná přímce AC; ne větší než průměr
+kruhu BDE; i veďme spojnice AD, DC
+a opišme kolem A ACD kruh ACD.
+
+A ježto 4B>x BC= AC? a AC = BD,
+tedy AB>< BC — BD. A ježto vzat jest
+nějaký bod B mimo kruh ACD az B
+na kruh ACD -dopadají dvě přímky B4,
+BD, a jedna z nich jej seče, druhá ho
+dosahuje a 4AB>x BC— BD% tedy BD je
+tečná kruhu ACD (III. xxyvIir.). A ježto
+tedy BD je tečná a z bodů dotyčného
+D vedena jest DC, tedy Z BDC = DAC
+
+střídavě v úseči kruhu (IMI. xxxi11.). Ježto tedy AX BDC— DAC, společným přičtěme AXCDA; tedy celý A BDA= CDA+ DAC. Avšak
+ACDA+4 DAC= BCD vnějšímu; tedy též X BDA— BCD. Avšak
+A BDA= CBD, ježto také strana AD = AB; a tak též A DBA— BCD.
+Tedy BDA— DBA— BCD. A ježto A DBC=—= BCD, též strana BD—= |
+DC. Avšak BD vzata za stejnou s CA; tedy též CA= CD; atak také |
+ACDA= DAC, tedy ŽJCDA+DAC=2 DAC. Uhel však BCD =
+CDA-++-DAC; tedy též AXBCD=2CAD. Uhel však BCD — BDA=
+
+DBA. Tedy X BDA=?2 DAB= DBA. |
+
+Tedy je sestrojen rovnoramenný A ABD mající — —.
+
+XI.
+
+Vpiš do kruhu daného pětiúhelník stejnostranný
+a stejnoúhlý.
+
+Daným kruhem buď ABCDE; má se tedy do kruhu ABCDE vepsati pětiúhelník stejnostranný a stejnoúhlý.
+
+Vedle buď trojúhelník rovnoramenný FGH mající úhly při G, H
+jednotlivě dvakrát větší úhlu při /,; a vpišme do kruhu ABCDE
+A ACD s A FGH stejnoúhlý, tak aby
+A F= CAD a AG, H byly stejné
+s ACD, CDA; tedy též 3 ACD, CDA
+jsou jednotlivě dvakrát větší než AX CAD.
+
+P Tož úhly ACD, CDA rozpolme přímkami CE, DB a vedďme spojnice AB, BC,
+
+DE EA.
+
+Ježto tedy X ACD, CDA jsou jednotlivě dvakrát větší než CAD a jsou přímkami CE, DZ rozpůleny, jest tedy pět
+
+úhlů DAC, ACE, ECD, CDB, BDA naGa H vzájem sobě rovných. Stejné však úhly
+
+(zde všecky obvodové) stojí na stejných
+
+obloucích (III. xxvr.); tedy oblouky AB, BC, CD, DF, EA jsou si
+
+rovny. Stejným však obloukům náleží stejné tětivy; tedy tětivy AB,
+
+BC, CD, DE, EA jsou si rovny; pročež pětiúhelník ABCDZ je stejnostranný. Pravíwu ovšem, že též stejnoúhlý. Neboť ježto obl. AB — DE,
+
+společným buď obl. BCD; tedy celý oblouk ABCD = EDCB a na
+
+oblouku ABCD stojí X AED, na obl. EDCB ABAE; tedy též
+
+ABAK = AFD. Z téže příčiny ovšem též každý z AABC, BCD,
+
+CDE rovná se kterémukoli z úhlů BAZ, AED; tedy pětiúhelník
+ABCDE je stejnoúhlý. Dokázáno pak bylo, že též stejnostranný.
+
+"Tedy do kruhu daného vepsán jest — —.
+
+a3
+
+XII.
+
+Opiš kolem kruhu daného pětiúhelník stejnostranný a stejnoúhlý.
+
+Daným kruhem buď ABCDZ; má se tedy kolem kruhu ABCDE
+opsati pětiúhelník stejnostranný a stejnoúhlý.
+
+Dejme tomu, že v pětiúhelníku vepsaném jsou body úhlů
+(vrcholy) A, B, C, D, E, tak aby oblouky AB, BC, CD, DF, EA byly
+stejné; a body A, B, C, D, E veďme tečné kruhu (GH, HK, KL,
+LM, MG a za střed kruhu ABCDEZ vezměme F a veďme spojnice
+FB, FK, FC, FL, FD.
+
+A ježto přímka KZ dotýká se kruhu ABCDZ v C a ze středu Z
+k bodu dotyčnému C vedena spojnice FC, tedy FC | KL; pročež oba
+úhly při C jsou pravé. Z téže příčiny
+ovšem též úhly při bodech B, D jsou 6“
+
+pravé. A ježto A FCK= R, tedy FPK"*= SODA :
+FC*+ CK?*. Z téže příčiny ovšem též ) Z
+FK*= FB- BK), takže FC CK) =
+
+FB+ BK), z nichž FC?=— FB?; zbýva- H M
+jící tedy CK*== BK" Tedy BK= CK.
+
+A ježto FB= FC a společná FK, tedy |
+
+5F, FK= (CF, FK a základna BK=— CK, z p.)
+tedy AXBFK= KFC a A BKF—=FKC, L S
+
+tedy AX BFC=?2 KFC a X BKC=—= 2? FKC.
+
+Z téže příčiny ovšem též A CFD=2 CFL o —Y
+
+a AZDLC=2 FLC. A ježto obl BC=
+CD, též A BFC—= CFD. I jest ABFC=2KFC a ZDFC=2LFC;
+tedy A KFC= LFC; avšak též A FCK=— FCL. Oba zajisté A FKC a
+FLC mají po dvou úhlech stejných a jednu stranu stejnou společnou
+FC; tedy též ostatní strany jejich budou rovny ostatním stranám a
+zbývající úhel úhlu zbývajícímu. Tedy KC= CL a ZFKC= FLC.
+A ježto KC== CL, tedy KL = 2 KC. Týmž způsobem zajisté se dokáže,
+že též HG — 2 BK. l jest BK = KC, tedy též HK== KL. Podobně ovšem
+dokážeme, že i každá ze stran HG, GM, ML každé ze stran GH,
+KL se rovná; tedy pětiúhelník GHKLM je stejnostranný. Pravím
+ovšem, že též stejnoúhlý. Neboť ježto A FKC— FLC a dokázáno, že
+HKL=2FKC a KLM=2FLC; tedy též A HKL=—= KLM. Podobně
+ovšem dokážeme, že každý z úhlů KH6G, HGM, GML roven každému
+z úhlů HKL, KLM; tedy GHK= HRL= KLM= LMG = MGH. Tedy
+pětiúhelník GHKLM je stejnoúhlý. Dokázáno však, že i stejnostranný,
+a opsán je kolem kruhu ABCDZ.
+
+"Tedy kolem daného kruhu opsán jest — —.
+
+XIII.
+
+Do daného pětiúhelníku stejnostranného a stejno- |
+úhlého vpiš kruh. i
+
+Daným pětiúhelníkem stejnostranným a stejnoúhlým buď ABCDE;
+má se tedy do pětiúhelníku ABCDE vepsati kruh.
+
+Nuže rozpolme AXBCD a CDF dvěma přímkami CF, DF a
+z bodu F, v němž přímky CF, DF se stýkají, veďme spojnice FB,
+FA, FE. A ježto BC— DC, společnou pak CF, tedy BC, (F= DC,
+CP i ABCF= DCF, tedy základna BF—DF a ABCF= DCF,
+i ostatní úhly budou rovny ostatním úhlům, proti nimž leží stejné
+strany; tedy AXCBF—= CDF. A ježto ACDE=2CDF a ZCDE=
+ABC AZCDF= CBF, tedy též JA CBA= 2CBF,; tedy X AB = FBC;
+pročež < ABC přímkou BP je rozpůlen. Podobně ovšem dokážeme,
+
+že též úhly BAE, AED přímkami FA, FE jsou rozpůleny, Veďme již
+z bodu Fku přímkám AB, BC, CD, DE,
+
+EA kolmice FG; FH, FK, FL, FM.
+A ježto AHCF=KCF a pravý AFHC—=
+FKC, tedy oba trojúhelníky FHC, FPKC
+mají po dvou úhlech stejných a stejnou
+jednu společnou stranu FC proti jednomu ze-stejných úhlů ležící; tedy též
+ostatní strany budou míti rovné ostatním
+stranám ; tedy kolmice. FHR=— FK. Podobně ovšem dokážeme, že též každá
+z kolmic FT, FM, FG každé z kolmic
+FH, FK se rovná; tedy FG=FH=
+FK= FL=— FM. Tedy kruh z bodu Z
+rozpětím G, H, K, L£ neb M rýsovaný půjde též ostatními body a
+bude se dotýkati přímek AB, BC, CD, DE, EA, ježto úhly při G, H,
+K, £, M jsou pravé. Neboť nebude-li se jich dotýkati, nýbrž bude je
+protínati, stane se, že kolmice vedená na konci průměru kruhu padne
+dovnitř kruhu; což dokázáno nemožným. Tedy kruh rýsovaný ze
+středu F a rozpětím ©, H, K, L neb M nebude protínati přímek AB,
+BC, CD, DE, EA; tedy se jich bude dotýkati. Buď narýsován jako
+GHKLM.
+
+"Tedy do daného pětiúhelníku stejnostranného — —.
+
+( K D
+
+XIV.
+
+Kolem daného pětiúhelníku stejnostranného a
+stejnoúhlého opiš kruh.
+
+Daným pětiúhelníkem stejnostranným a stejnoúhlým buď ABCDE;
+má se tedy kolem pětiúhelníku ABCDE opsati kruh.
+
+Rozpolme tedy úhly BCD, CDZ přímkami CZ, DFazbodu F,vněmž
+
+se přímky stýkají, kbodům 5, 4, E vedme
+spojnice FB, FA, FE. Podobně ovšem
+jako předešle (x111.) dokážeme, že též
+úhly CBA, BAE, AED rozpolují přímky
+FB, FA, FE. A ježto A BCD =CDHE a
+
+A rep= P a x cpr= ODE, tedy
+
+FCD= FDC); a tak též strana FC=— FD.
+Podobně ovšem dokážeme, že též ZP,
+ZA, FE každá je stejná s FC i FD,
+tedy FA=FB= FC= FD= FE. Tedy
+kruh rýsovaný z bodu F a rozpětím FA,
+FB, FC, FD neb FE půjde též ostatními body a bude opsán. Buď
+opsán a budiž to ABCDE.
+
+Tedy kolem daného pětiúhelníku stejnostranného — —.
+
+7
+
+XV.
+
+Do daného kruhu vpiš šestiúhelník stejnostranný
+i stejnoúhlý.
+
+Daným kruhem buď ABCDEF; má se tedy do kruhu ABCDEF
+vepsati šestiúhelník stejnostranný i stejnoúhlý.
+
+Veďme v kruhu ABCDEF průměr AD a ve- H
+změme za střed kruhu G a ze středu D rozpětím „$óo K
+DG narýsujme kruh EGCH a spojnice EG, CG A .
+prodlužme do bodů 2, F a veďme spojnice AB,
+BC, CD, DE, EF, FA; pravím, že ABCDEF je
+šestiúhelník stejnostranný i stejnoúhlý.
+
+Neboť ježto bod G je středem kruhu ABCDEF,
+GE= (AD. Dále, ježto bod D je středem kruhu
+GCH, DE= DG. Avšak dokázáno, že GE = GD,
+tedy též GE== ED; tedy A KGD je stejnostranný;
+pročež také tři úhly jeho EGD, GDE, DEG jsou
+navzájem rovny, poněvadž v trojúhelnících rovnoramenných (i. v.) úhly při základně jsou stejné?);
+
+a tři úhly v trojúhelníku rovnají se dvěma pravým ; tedy Z FGD = 3
+Podobně ovšem dokážeme, že též ADpac=*"* A ježto CG na EB
+
+postavena jsouc, činí úhly stýkavé EFGC4+-CGB = 2 R, tedy též zbý:
+vající AX CGB = z tedy úhly EKGD, DGC, CGB jsou si rovny;
+pročež také příslušné vrcholové úhly BGA, AGF, FGE jsou stejné.
+Tedy EGD = DGO0=CGB= BAA= AGF— FGE. Stejné však úhly
+(středové) stojí na stejných obloucích ; tedy oblouky AB, BC, CD, DE,
+
+? A BGD je rovnoramený, ať základnou strana kterákoli. Rovnosti úhlů v A
+stejnostranném Eukl. dotud nedokázal. Mohla by se ovšem vyvoditi z I. xv,
+
+5
+
+ZF, FA jsou stejné. Na stejných však obloucích jsou stejné tětivy; |
+tedy šestiúhelník ABCDEF je stejnostranný.
+
+Pravím ovšem, že též stejnoúhlý. Neboť ježto obl. FA — KD,
+společným přičtěmež obl. ABCD; tedy celý FABCD —= EDCBA; a na%
+obl. FABCD stojí A FED (obvodový) a na obl. EDCBA + APE, |
+tedy AAFE=— DEF. Podobně ovšem dokážeme, že též ostatní úhly +
+šestiúhelníku ABCDEF jednotlivě stejné jsou s AFE i s FED; tedy:
+šestiúhelník ABCDEF je stejnoúhlý. Dokázáno však bylo, že také
+stejnostranný; i jest vepsán do kruhu ABCDEF. ;
+
+"Tedy do daného kruhu vepsán šestiúhelník — —.
+
+. Důsledek.
+
+Z toho zajisté patrno, že strana šestiúhelníku (pravidelného) |
+rovná se poloměru kruhu.
+
+Podobně pak, jako při pětiúhelníku, když vedeme v bodech :
+kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu šestiúhelník stejnostranný i stejnoúhlý tak, jak pověděno jest při pěti- .
+úhelníku (IV. x11.). A také způsobem podobným tomu, co řečeno při
+pětiúhelníku (IV. xm. xiv.), do daného šestiúhelníku vpíšeme i kolem
+něho opíšeme kruh; což právě bylo vykonati.
+
+XVI.
+
+Do daného kruhu vpiš patnáctiúhelník stejnostranný i stejnoúhlý.
+
+Daným kruhem buď 4BCD; má se tedy do kruhu ABCD vepsati patnáctiúhelník stejnostranný i stejnoúhlý.
+
+4 Vpišme do kruhu ABCD stranu AC
+trojúhelníku stejnostranného do kruhu vpisovaného (srv. IV. 11.), stranu pak AB pětilé úhelníku stejnostranného; jakých tedy úsečí
+) má kruh A4BCP patnáct, takových obl. 45BC,
+B jsa třetinou kruhu, bude míti pět a obl. 4B,
+jsa pětinou kruhu, bude míti tři, tedy zbýE vající BC stejných dvé. Rozpolme BC v E;
+tedy obl. BF i CE jest patnáctinou kruhu
+
+č ABCD. |
+Když. tedy spojíce B, F a E, C zapuD stíme nepřetržitě přímky jim-rovné do kruhu
+ABCD. bude do něho vepsán patnáctiúhelník
+
+stejnostranný i stejnoúhlýš); což právě bylo vykonati.
+
+Podobně pak jako při pětiúhelníku, když vedeme v bodech
+kružnici rozdělujících ke kruhu tečné, opíšeme kolem kruhu patnáctiúhelník stejnostranný i stejnoúhlý. Mimo to způsobem podobným
+tomu, jak ukázáno při pětiúhelnících, též do daného patnáctiúhelníku
+vpíšeme a kolem něho opíšeme krub; což právě bylo vykonati.
+

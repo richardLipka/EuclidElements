@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "XIII.16",
+    "book": 13,
+    "number": 16,
+    "roman": "XVI",
+    "kind": "construction",
+    "title_cs": "Sestrojit pravidelný dvacetistěn (ikosaedr), opsat mu kouli stejně jako předchozím tělesům a dokázat, že hrana dvacetistěnu je iracionální úsečka zvaná menší (minor).",
+    "title_en": "To construct an icosahedron and comprehend it in a sphere, like the aforesaid figures; and to prove that the side of the icosahedron is the irrational straight line called minor.",
+    "negative_conditions": [
+      "Podle XI.21 musí být součet stěnových úhlů v každém vrcholu konvexního mnohostěnu přísně menší než 360° (u dvacetistěnu se v každém z 12 vrcholů stýká pět rovnostranných trojúhelníků: 5 · 60° = 300° < 360°)."
+    ],
+    "dependencies": {
+      "explicit": [
+        "XI.6",
+        "I.33",
+        "XIII.10",
+        "IV.15",
+        "XIII.9",
+        "VI.8",
+        "III.31",
+        "XIII.3",
+        "Def.V.9",
+        "XIII.11"
+      ],
+      "hidden_or_axiomatic": [
+        "IV.11 (vepsání pravidelného pětiúhelníku do kružnice)",
+        "X.76 (definice iracionální menší úsečky — minor)",
+        "XI.21 (součet stěnových úhlů v prostorovém úhlu < 360°)"
+      ]
+    },
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "4. Platónské těleso — architektura dvacetistěnu · XIII.16",
+        "text": "Eukleidés skládá pravidelný dvacetistěn (12 vrcholů, 30 hran, 20 rovnostranných trojúhelníků) ze dvou rovnoběžných pravidelných pětiúhelníkových prstenců LMNOP a QRSTU pootočených o 36° ve vzdálenosti rovné poloměru R základní kružnice (tvořících 10 bočních stěn pětiúhelníkového antiprismatu) a dvou polárních vrcholů Z (nahoře) a X (dole, u Servíta Y) ležících na ose kolmé k rovině kružnice ve vzdálenosti s₁₀ vně obou pětiúhelníků. Mapování písmen: řecké Φ → V, Χ → W (u Servíta X), Ψ → X (u Servíta Y), Ω → Z, Α' → A'."
+      },
+      {
+        "step": 33,
+        "source": "Kulová souměrnost 12 vrcholů a iracionalita hrany · XIII.16",
+        "text": "Pomocí XIII.9 (součet strany šestiúhelníku s₆ a desetiúhelníku s₁₀ je rozdělen ve zlatém řezu), obrácení Eukleidovy věty o výšce (VI.8) a Thaletovy věty (III.31) Eukleidés dokazuje, že všech 12 vrcholů vidí osu XZ pod pravým úhlem, a proto leží na kouli o průměru XZ. Je-li průměr koule d racionální, je poloměr základní kružnice R = d / √5 racionální ve čtverci (X.Def.3), takže hrana dvacetistěnu a₂₀ = s₅(R) = R · √((5 − √5)/2) je podle XIII.11 a X.76 iracionální menší úsečka (minor)."
+      },
+      {
+        "step": 47,
+        "source": "Porisma (Důsledek): d² = 5 R² a d = s₆ + 2 s₁₀ · XIII.16",
+        "text": "Důsledek shrnuje dva klíčové metrické vztahy mezi průměrem opsané koule d a poloměrem R kružnice opisující pětiúhelníkový prstenec: (1) d² = 5 R² — právě proto Eukleidés na začátku rozdělil průměr koule AB v bodě C v poměru AC : CB = 4 : 1, takže AB = 5 CB a tětiva DB² = AB · CB = d² / 5 = R²; (2) d = XZ = VW + VX + WZ = s₆ + 2 s₁₀ = R + 2 · R(√5 − 1)/2 = R√5."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "platonicSolid",
+          "apotome"
+        ],
+        "grc": "εἰκοσάεδρον συστήσασθαι καὶ σφαίρᾳ περιλαβεῖν, ᾗ καὶ τὰ προειρημένα σχήματα, καὶ δεῖξαι, ὅτι ἡ τοῦ εἰκοσαέδρου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἐλάττων.",
+        "en": "To construct an icosahedron and comprehend it in a sphere, like the aforesaid figures; and to prove that the side of the icosahedron is the irrational straight line called minor.",
+        "cs": "Sestroj dvacetistěn a opiš kulí, jako již svrchu jmenované obrazce, a dokaž, že strana dvacetistěnu jest nezměrná, řečená menší.",
+        "cs_mod": "Sestrojit pravidelný dvacetistěn, opsat mu kouli stejně jako předchozím tělesům a dokázat, že hrana dvacetistěnu je iracionální úsečka zvaná menší.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.16)",
+        "grc_lat": "eikosaedron systēsasthai kai sphairai perilabein, hēi kai ta proeirēmena schēmata, kai deixai, hoti hē tou eikosaedrou pleura alogos estin hē kaloumenē elattōn.",
+        "claim": "Sestrojit pravidelný dvacetistěn, opsat mu kouli stejně jako předchozím tělesům a dokázat, že hrana…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "ruler",
+          "cutPart"
+        ],
+        "grc": "Ἐκκείσθω ἡ τῆς δοθείσης σφαίρας διάμετρος ἡ ΑΒ καὶ τετμήσθω κατὰ τὸ Γ ὥστε τετραπλῆν εἶναι τὴν ΑΓ τῆς ΓΒ,",
+        "en": "Let the diameter AB of the given sphere be set out, and let it be cut at C so that AC is quadruple of CB,",
+        "cs": "Za průměr dané koule mějmež AB a rozdělme jej v C tak, aby byla AC = 4 CB,",
+        "cs_mod": "Nechť je dán průměr AB dané koule a rozdělme jej v bodě C tak, aby úsečka AC byla čtyřnásobkem úsečky CB.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "Ekkeisthō hē tēs dotheisēs sphairas diametros hē AB kai tetmēsthō kata to G hōste tetraplēn einai tēn AG tēs GB,",
+        "claim": "Nechť je dán průměr AB dané koule a rozdělme jej v bodě C tak, aby úsečka AC byla čtyřnásobkem úsečky CB.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C",
+          "seg:CB"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "compass",
+          "perpAt"
+        ],
+        "grc": "καὶ γεγράφθω ἐπὶ τῆς ΑΒ ἡμικύκλιον τὸ ΑΔΒ, καὶ ἤχθω ἀπὸ τοῦ Γ τῇ ΑΒ πρὸς ὀρθὰς γωνίας εὐθεῖα γραμμὴ ἡ ΓΔ, καὶ ἐπεζεύχθω ἡ ΔΒ,",
+        "en": "let the semicircle ADB be described on AB, let the straight line CD be drawn from C at right angles to AB, and let DB be joined;",
+        "cs": "a narýsujme na AB polokruh ADB a vztyčme na AB v C kolmici CD a veďme spojnici DB,",
+        "cs_mod": "Nad průměrem AB sestrojme půlkružnici ADB, z bodu C vztyčme kolmici CD k AB a spojme body D, B.",
+        "step": 2,
+        "geom_step": 2,
+        "orig_group": "XIII.16#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Konstrukce (a · 1/3)",
+        "grc_lat": "kai gegraphthō epi tēs AB hēmikyklion to ADB, kai ēchthō apo tou G tēi AB pros orthas gōnias eutheia grammē hē GD, kai epezeuchthō hē DB,",
+        "claim": "Nad průměrem AB sestrojme půlkružnici ADB, z bodu C vztyčme kolmici CD k AB a spojme body D, B.",
+        "focus": [
+          "tri:ADB",
+          "seg:AB",
+          "seg:C",
+          "seg:CD",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "compass",
+          "pentagon"
+        ],
+        "grc": "καὶ ἐκκείσθω κύκλος ὁ ΕΖΗΘΚ, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἔστω τῇ ΔΒ, καὶ ἐγγεγράφθω εἰς τὸν ΕΖΗΘΚ κύκλον πεντάγωνον ἰσόπλευρόν τε καὶ ἰσογώνιον τὸ ΕΖΗΘΚ,",
+        "en": "let the circle EFGHK be set out and let its radius be equal to DB, let the equilateral and equiangular pentagon EFGHK be inscribed in the circle EFGHK,",
+        "cs": "a mimo to mějme kruh EFGHK, jehož poloměrem budiž DB, a do kruhu EFGHK vpišme pětiúhelník stejnostranný a stejnoúhlý EFGHK,",
+        "cs_mod": "Dále vezměme kružnici EFGHK o poloměru rovném úsečce DB a vepišme do kružnice EFGHK rovnostranný a rovnoúhlý pětiúhelník EFGHK.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XIII.16#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Konstrukce (b · 2/3)",
+        "grc_lat": "kai ekkeisthō kyklos ho EZĒThK, hou hē ek tou kentrou isē estō tēi DB, kai engegraphthō eis ton EZĒThK kyklon pentagōnon isopleuron te kai isogōnion to EZĒThK,",
+        "claim": "Dále vezměme kružnici EFGHK o poloměru rovném úsečce DB a vepišme do kružnice EFGHK rovnostranný a…",
+        "focus": [
+          "tri:EFGHK",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "bisectArc",
+          "ruler"
+        ],
+        "grc": "καὶ τετμήσθωσαν αἱ ΕΖ, ΖΗ, ΗΘ, ΘΚ, ΚΕ περιφέρειαι δίχα κατὰ τὰ Λ, Μ, Ν, Ξ, Ο σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΛΜ, ΜΝ, ΝΞ, ΞΟ, ΟΛ, ΕΟ.",
+        "en": "let the circumferences EF, FG, GH, HK, KE be bisected at the points L, M, N, O, P, and let LM, MN, NO, OP, PL, EP be joined.",
+        "cs": "a v bodech L, M, N, O, P rozpolmež oblouky EF, FG, GH, HK, KE a veďme spojnice LM, MN, NO, OP, PL, EP.",
+        "cs_mod": "Oblouky EF, FG, GH, HK, KE rozpůlme v bodech L, M, N, O, P a spojme úsečky LM, MN, NO, OP, PL, EP.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XIII.16#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Konstrukce (c · 3/3)",
+        "grc_lat": "kai tetmēsthōsan hai EZ, ZĒ, ĒTH, THK, KE periphereiai dicha kata ta L, M, N, X, O sēmeia, kai epezeuchthōsan hai LM, MN, NX, XO, OL, EO.",
+        "claim": "Oblouky EF, FG, GH, HK, KE rozpůlme v bodech L, M, N, O, P a spojme úsečky LM, MN, NO, OP, PL, EP.",
+        "focus": [
+          "seg:EF",
+          "seg:FG",
+          "seg:GH",
+          "seg:HK",
+          "seg:KE",
+          "seg:L"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon",
+          "pentHexDec"
+        ],
+        "grc": "ἰσόπλευρον ἄρα ἐστὶ καὶ τὸ ΛΜΝΞΟ πεντάγωνον, καὶ δεκαγώνου ἡ ΕΟ εὐθεῖα.",
+        "en": "Therefore the pentagon LMNOP is also equilateral, and the straight line EP belongs to a decagon.",
+        "cs": "Tedy pětiúhelník LMNOP je stejnostranný a přímka EP náleží desetiúhelníku.",
+        "cs_mod": "Proto je pětiúhelník LMNOP rovněž rovnostranný a úsečka EP je stranou pravidelného desetiúhelníku.",
+        "step": 5,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "isopleuron ara esti kai to LMNXO pentagōnon, kai dekagōnou hē EO eutheia.",
+        "claim": "Proto je pětiúhelník LMNOP rovněž rovnostranný a úsečka EP je stranou pravidelného desetiúhelníku.",
+        "focus": [
+          "tri:LMNOP"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planePerp",
+          "ruler"
+        ],
+        "grc": "καὶ ἀνεστάτωσαν ἀπὸ τῶν Ε, Ζ, Η, Θ, Κ σημείων τῷ τοῦ κύκλου ἐπιπέδῳ πρὸς ὀρθὰς γωνίας εὐθεῖαι αἱ ΕΠ, ΖΡ, ΗΣ, ΘΤ, ΚΥ ἴσαι οὖσαι τῇ ἐκ τοῦ κέντρου τοῦ ΕΖΗΘΚ κύκλου, καὶ ἐπεζεύχθωσαν αἱ ΠΡ, ΡΣ, ΣΤ, ΤΥ, ΥΠ, ΠΛ, ΛΡ, ΡΜ, ΜΣ, ΣΝ, ΝΤ, ΤΞ, ΞΥ, ΥΟ, ΟΠ.",
+        "en": "Now from the points E, F, G, H, K let the straight lines EQ, FR, GS, HT, KU be set up at right angles to the plane of the circle, and let them be equal to the radius of the circle EFGHK, let QR, RS, ST, TU, UQ, QL, LR, RM, MS, SN, NT, TO, OU, UP, PQ be joined.",
+        "cs": "I vztyčme v bodech E, F, G, H, K na rovině kruhové kolmice EQ, FR, GS, HT, KU, stejné s poloměrem kruhu EFGHK, a veďme spojnice QR, RS, ST, TU, UQ, QL, LR, RM, MS, SN, NT, TO, OU, UP, PQ.",
+        "cs_mod": "Nyní z bodů E, F, G, H, K vztyčme kolmo k rovině kružnice úsečky EQ, FR, GS, HT, KU rovné poloměru kružnice EFGHK a spojme úsečky QR, RS, ST, TU, UQ, QL, LR, RM, MS, SN, NT, TO, OU, UP, PQ.",
+        "step": 6,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "kai anestatōsan apo tōn E, Z, Ē, TH, K sēmeiōn tōi tou kyklou epipedōi pros orthas gōnias eutheiai hai EP, ZR, ĒS, THT, KY isai ousai tēi ek tou kentrou tou EZĒThK kyklou, kai epezeuchthōsan hai PR, RS, ST, TY, YP, PL, LR, RM, MS, SN, NT, TX, XY, YO, OP.",
+        "claim": "Nyní z bodů E, F, G, H, K vztyčme kolmo k rovině kružnice úsečky EQ, FR, GS, HT, KU rovné poloměru…",
+        "focus": [
+          "tri:EFGHK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "planeParallel"
+        ],
+        "grc": "καὶ ἐπεὶ ἑκατέρα τῶν ΕΠ, ΚΥ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν, παράλληλος ἄρα ἐστὶν ἡ ΕΠ τῇ ΚΥ.",
+        "en": "Now, since each of the straight lines EQ, KU is at right angles to the same plane, therefore EQ is parallel to KU. [XI. 6]",
+        "cs": "A ježto EQ i KU jsou na téže rovině kolmo, tedy EQ || KU.",
+        "cs_mod": "Protože každá z úseček EQ, KU je kolmá k téže rovině, je EQ rovnoběžná s KU (podle XI.6).",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 9,
+        "op_label": "Důkaz (a · 1/9)",
+        "grc_lat": "kai epei hekatera tōn EP, KY tōi autōi epipedōi pros orthas estin, parallēlos ara estin hē EP tēi KY.",
+        "claim": "Protože každá z úseček EQ, KU je kolmá k téže rovině, je EQ rovnoběžná s KU (podle XI.6).",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallel"
+        ],
+        "grc": "ἔστι δὲ αὐτῇ καὶ ἴση· αἱ δὲ τὰς ἴσας τε καὶ παραλλήλους ἐπιζευγνύουσαι ἐπὶ τὰ αὐτὰ μέρη εὐθεῖαι ἴσαι τε καὶ παράλληλοί εἰσιν. ἡ ΠΥ ἄρα τῇ ΕΚ ἴση τε καὶ παράλληλός ἐστιν.",
+        "en": "But it is also equal to it; and the straight lines joining those extremities of equal and parallel straight lines which are in the same direction are equal and parallel. [I. 33] Therefore QU is equal and parallel to EK.",
+        "cs": "Jsou pak i stejné; přímky však, spojující stejné rovnoběžky na téže straně, jsou stejné a rovnoběžné (I. XXXIII.). Pročež QU je s EK stejná i rovnoběžná.",
+        "cs_mod": "Zároveň se jí ale i rovná, a úsečky spojující na téže straně koncové body rovných a rovnoběžných úseček jsou rovné a rovnoběžné (podle I.33); proto je QU rovna EK a rovnoběžná s ní.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 9,
+        "op_label": "Důkaz (b · 2/9)",
+        "grc_lat": "esti de autēi kai isē; hai de tas isas te kai parallēlous epizeugnyousai epi ta auta merē eutheiai isai te kai parallēloi eisin. hē PY ara tēi EK isē te kai parallēlos estin.",
+        "claim": "Zároveň se jí ale i rovná, a úsečky spojující na téže straně koncové body rovných a rovnoběžných…",
+        "focus": [
+          "seg:KE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "transferSeg",
+          "pentagon"
+        ],
+        "grc": "πενταγώνου δὲ ἰσοπλεύρου ἡ ΕΚ· πενταγώνου ἄρα ἰσοπλεύρου καὶ ἡ ΠΥ τοῦ εἰς τὸν ΕΖΗΘΚ κύκλον ἐγγραφομένου.",
+        "en": "But EK belongs to an equilateral pentagon; therefore QU also belongs to the equilateral pentagon inscribed in the circle EFGHK.",
+        "cs": "EK však náleží stejnostrannému pětiúhelníku; tedy rovněž QU náleží stejnostrannému pětiúhelníku, vepsanému do kruhu EFGHK.",
+        "cs_mod": "Úsečka EK je však stranou rovnostranného pětiúhelníku, a tedy i QU je stranou rovnostranného pětiúhelníku vepsaného do kružnice EFGHK.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 9,
+        "op_label": "Důkaz (c · 3/9)",
+        "grc_lat": "pentagōnou de isopleurou hē EK; pentagōnou ara isopleurou kai hē PY tou eis ton EZĒThK kyklon engraphomenou.",
+        "claim": "Úsečka EK je však stranou rovnostranného pětiúhelníku, a tedy i QU je stranou rovnostranného…",
+        "focus": [
+          "tri:EFGHK",
+          "seg:KE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἑκάστη τῶν ΠΡ, ΡΣ, ΣΤ, ΤΥ πενταγώνου ἐστὶν ἰσοπλεύρου τοῦ εἰς τὸν ΕΖΗΘΚ κύκλον ἐγγραφομένου· ἰσόπλευρον ἄρα τὸ ΠΡΣΤΥ πεντάγωνον.",
+        "en": "For the same reason each of the straight lines QR, RS, ST, TU also belongs to the equilateral pentagon inscribed in the circle EFGHK; therefore the pentagon QRSTU is equilateral.",
+        "cs": "Z téže příčiny zajisté i každá z přímek QR, RS, ST, TU náleží stejnostrannému pětiúhelníku, vepsanému v kruh EFGHK; pročež pětiúhelník QRSTU je stejnostranný.",
+        "cs_mod": "Z téhož důvodu se i každá z úseček QR, RS, ST, TU rovná straně rovnostranného pětiúhelníku vepsaného do kružnice EFGHK, a proto je pětiúhelník QRSTU rovnostranný.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 9,
+        "op_label": "Důkaz (d · 4/9)",
+        "grc_lat": "dia ta auta dē kai hekastē tōn PR, RS, ST, TY pentagōnou estin isopleurou tou eis ton EZĒThK kyklon engraphomenou; isopleuron ara to PRSTY pentagōnon.",
+        "claim": "Z téhož důvodu se i každá z úseček QR, RS, ST, TU rovná straně rovnostranného pětiúhelníku vepsaného…",
+        "focus": [
+          "tri:EFGHK",
+          "tri:QRSTU"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras",
+          "pentHexDec"
+        ],
+        "grc": "καὶ ἐπεὶ ἑξαγώνου μέν ἐστιν ἡ ΠΕ, δεκαγώνου δὲ ἡ ΕΟ, καί ἐστιν ὀρθὴ ἡ ὑπὸ ΠΕΟ, πενταγώνου ἄρα ἐστὶν ἡ ΠΟ· ἡ γὰρ τοῦ πενταγώνου πλευρὰ δύναται τήν τε τοῦ ἑξαγώνου καὶ τὴν τοῦ δεκαγώνου τῶν εἰς τὸν αὐτὸν κύκλον ἐγγραφομένων.",
+        "en": "And, since QE belongs to a hexagon, and EP to a decagon, and the angle QEP is right, therefore QP belongs to a pentagon; for the square on the side of the pentagon is equal to the square on the side of the hexagon and the square on the side of the decagon inscribed in the same circle. [XIII. 10]",
+        "cs": "A ježto QE náleží šestiúhelníku, EP pak desetiúhelníku a ∠QEP = R, tedy QP je strana pětiúhelníku; neboť čtverec strany pětiúhelníkové rovná se součtu čtverců ze stran šestiúhelníku a desetiúhelníku, vepsaných do téhož kruhu (XIII. X.).",
+        "cs_mod": "A protože QE je stranou šestiúhelníku, EP stranou desetiúhelníku a úhel ∠QEP je pravý, je QP stranou pětiúhelníku; neboť čtverec nad stranou pětiúhelníku se rovná součtu čtverců nad stranou šestiúhelníku a stranou desetiúhelníku vepsaných do téže kružnice (podle XIII.10).",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 9,
+        "op_label": "Důkaz (e · 5/9)",
+        "grc_lat": "kai epei hexagōnou men estin hē PE, dekagōnou de hē EO, kai estin orthē hē hypo PEO, pentagōnou ara estin hē PO; hē gar tou pentagōnou pleura dynatai tēn te tou hexagōnou kai tēn tou dekagōnou tōn eis ton auton kyklon engraphomenōn.",
+        "claim": "A protože QE je stranou šestiúhelníku, EP stranou desetiúhelníku a úhel ∠QEP je pravý, je QP stranou…",
+        "focus": [
+          "tri:QEP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentHexDec",
+          "equilateral"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἡ ΟΥ πενταγώνου ἐστὶ πλευρά. ἔστι δὲ καὶ ἡ ΠΥ πενταγώνου· ἰσόπλευρον ἄρα ἐστὶ τὸ ΠΟΥ τρίγωνον.",
+        "en": "For the same reason PU is also a side of a pentagon. But QU also belongs to a pentagon; therefore the triangle QPU is equilateral.",
+        "cs": "Z téže příčiny ovšem i PU je strana pětiúhelníku. Rovněž pak i QU náleží pětiúhelníku. Pročež △QPU je stejnostranný.",
+        "cs_mod": "Z téhož důvodu je i PU stranou pětiúhelníku; ale i QU je stranou pětiúhelníku, takže trojúhelník △QPU je rovnostranný.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 9,
+        "op_label": "Důkaz (f · 6/9)",
+        "grc_lat": "dia ta auta dē kai hē OY pentagōnou esti pleura. esti de kai hē PY pentagōnou; isopleuron ara esti to POY trigōnon.",
+        "claim": "Z téhož důvodu je i PU stranou pětiúhelníku; ale i QU je stranou pětiúhelníku, takže trojúhelník △QPU…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equilateral"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἕκαστον τῶν ΠΛΡ, ΡΜΣ, ΣΝΤ, ΤΞΥ ἰσόπλευρόν ἐστιν.",
+        "en": "For the same reason each of the triangles QLR, RMS, SNT, TOU is also equilateral.",
+        "cs": "Z téže příčiny ovšem i trojúhelníky QLR, RMS, SNT, TOU jsou stejnostranné.",
+        "cs_mod": "Z téhož důvodu je rovnostranný i každý z trojúhelníků QLR, RMS, SNT, TOU.",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 9,
+        "op_label": "Důkaz (g · 7/9)",
+        "grc_lat": "dia ta auta dē kai hekaston tōn PLR, RMS, SNT, TXY isopleuron estin.",
+        "claim": "Z téhož důvodu je rovnostranný i každý z trojúhelníků QLR, RMS, SNT, TOU.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon",
+          "equilateral"
+        ],
+        "grc": "καὶ ἐπεὶ πενταγώνου ἐδείχθη ἑκατέρα τῶν ΠΛ, ΠΟ, ἔστι δὲ καὶ ἡ ΛΟ πενταγώνου, ἰσόπλευρον ἄρα ἐστὶ τὸ ΠΛΟ τρίγωνον.",
+        "en": "And, since each of the straight lines QL, QP was proved to belong to a pentagon, and LP also belongs to a pentagon, therefore the triangle QLP is equilateral.",
+        "cs": "A ježto bylo dokázáno, že QL i QP náleží pětiúhelníku a též LP je strana pětiúhelníku, tedy △QLP je stejnostranný.",
+        "cs_mod": "A protože jsme dokázali, že obě úsečky QL, QP jsou stranami pětiúhelníku, a stranou pětiúhelníku je i LP, je trojúhelník △QLP rovnostranný.",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 9,
+        "op_label": "Důkaz (h · 8/9)",
+        "grc_lat": "kai epei pentagōnou edeichthē hekatera tōn PL, PO, esti de kai hē LO pentagōnou, isopleuron ara esti to PLO trigōnon.",
+        "claim": "A protože jsme dokázali, že obě úsečky QL, QP jsou stranami pětiúhelníku, a stranou pětiúhelníku je i…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equilateral"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἕκαστον τῶν ΛΡΜ, ΜΣΝ, ΝΤΞ, ΞΥΟ τριγώνων ἰσόπλευρόν ἐστιν.",
+        "en": "For the same reason each of the triangles LRM, MSN, NTO, OUP is also equilateral.",
+        "cs": "Z téže příčiny zajisté i všechny trojúhelníky LRM, MSN, NTO, OUP jsou stejnostranné.",
+        "cs_mod": "Z téhož důvodu je rovnostranný i každý z trojúhelníků LRM, MSN, NTO, OUP.",
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 9,
+        "op_label": "Důkaz (i · 9/9)",
+        "grc_lat": "dia ta auta dē kai hekaston tōn LRM, MSN, NTX, XYO trigōnōn isopleuron estin.",
+        "claim": "Z téhož důvodu je rovnostranný i každý z trojúhelníků LRM, MSN, NTO, OUP.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "findCenter",
+          "planePerp"
+        ],
+        "grc": "εἰλήφθω τὸ κέντρον τοῦ ΕΖΗ ΘΚ κύκλου τὸ Φ σημεῖον· καὶ ἀπὸ τοῦ Φ τῷ τοῦ κύκλου ἐπιπέδῳ πρὸς ὀρθὰς ἀνεστάτω ἡ ΦΩ, καὶ ἐκβεβλήσθω ἐπὶ τὰ ἕτερα μέρη ὡς ἡ ΦΨ,",
+        "en": "Let the centre of the circle EFGHK the point V, be taken; from V let VZ be set up at right angles to the plane of the circle, let it be produced in the other direction, as VX,",
+        "cs": "Vezměme za střed kruhu EFGHK bod V a v bodě V vztyčme na rovině kruhové kolmici VZ a prodlužme ji na druhou stranu o VY,",
+        "cs_mod": "Určeme střed V kružnice EFGHK, z bodu V vztyčme kolmo k rovině kružnice úsečku VZ a prodlužme ji na opačnou stranu jako VX.",
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XIII.16#construction@16",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "eilēphthō to kentron tou EZĒ THK kyklou to PH sēmeion; kai apo tou PH tōi tou kyklou epipedōi pros orthas anestatō hē PHŌ, kai ekbeblēsthō epi ta hetera merē hōs hē PHPS,",
+        "claim": "Určeme střed V kružnice EFGHK, z bodu V vztyčme kolmo k rovině kružnice úsečku VZ a prodlužme ji na…",
+        "focus": [
+          "tri:EFGHK"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "transferSeg",
+          "ruler"
+        ],
+        "grc": "καὶ ἀφῃρήσθω ἑξαγώνου μὲν ἡ ΦΧ, δεκαγώνου δὲ ἑκατέρα τῶν ΦΨ, ΧΩ, καὶ ἐπεζεύχθωσαν αἱ ΠΩ, ΠΧ, ΥΩ, ΕΦ, ΛΦ, ΛΨ, ΨΜ.",
+        "en": "let there be cut off VW, the side of a hexagon, and each of the straight lines VX, WZ, being sides of a decagon, and let QZ, QW, UZ, EV, LV, LX, XM be joined.",
+        "cs": "a odřízněme stranu šestiúhelníkovou VX a desetiúhelníkové VY, XZ i veďme spojnice QZ, QX, UZ, EV, LV, LY, YM.",
+        "cs_mod": "Odřízněme úsečku VW rovnou straně šestiúhelníku a obě úsečky VX, WZ rovné straně desetiúhelníku a spojme úsečky QZ, QW, UZ, EV, LV, LX, XM.",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XIII.16#construction@16",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "kai aphēirēsthō hexagōnou men hē PHCH, dekagōnou de hekatera tōn PHPS, CHŌ, kai epezeuchthōsan hai PŌ, PCH, YŌ, EPH, LPH, LPS, PSM.",
+        "claim": "Odřízněme úsečku VW rovnou straně šestiúhelníku a obě úsečky VX, WZ rovné straně desetiúhelníku a…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "planeParallel"
+        ],
+        "grc": "καὶ ἐπεὶ ἑκατέρα τῶν ΦΧ, ΠΕ τῷ τοῦ κύκλου ἐπιπέδῳ πρὸς ὀρθάς ἐστιν, παράλληλος ἄρα ἐστὶν ἡ ΦΧ τῇ ΠΕ.",
+        "en": "Now, since each of the straight lines VW, QE is at right angles to the plane of the circle, therefore VW is parallel to QE. [XI. 6]",
+        "cs": "A ježto VX, QE jsou na rovině kruhové kolmo, tedy VX || QE.",
+        "cs_mod": "Protože obě úsečky VW, QE jsou kolmé k rovině kružnice, je VW rovnoběžná s QE (podle XI.6).",
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 10,
+        "op_label": "Důkaz (a · 1/10)",
+        "grc_lat": "kai epei hekatera tōn PHCH, PE tōi tou kyklou epipedōi pros orthas estin, parallēlos ara estin hē PHCH tēi PE.",
+        "claim": "Protože obě úsečky VW, QE jsou kolmé k rovině kružnice, je VW rovnoběžná s QE (podle XI.6).",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallel",
+          "pentHexDec"
+        ],
+        "grc": "εἰσὶ δὲ καὶ ἴσαι· καὶ αἱ ΕΦ, ΠΧ ἄρα ἴσαι τε καὶ παράλληλοί εἰσιν. ἑξαγώνου δὲ ἡ ΕΦ· ἑξαγώνου ἄρα καὶ ἡ ΠΧ.",
+        "en": "But they are also equal; therefore EV, QW are also equal and parallel. [I. 33] But EV belongs to a hexagon; therefore QW also belongs to a hexagon.",
+        "cs": "Jsou pak i stejné; pročež i EV, QX jsou stejné a rovnoběžné. EV však náleží šestiúhelníku; tedy též QX je strana šestiúhelníku.",
+        "cs_mod": "Jsou si však i rovny, takže i úsečky EV, QW jsou rovné a rovnoběžné (podle I.33); a jelikož EV je stranou šestiúhelníku, je i QW stranou šestiúhelníku.",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 10,
+        "op_label": "Důkaz (b · 2/10)",
+        "grc_lat": "eisi de kai isai; kai hai EPH, PCH ara isai te kai parallēloi eisin. hexagōnou de hē EPH; hexagōnou ara kai hē PCH.",
+        "claim": "Jsou si však i rovny, takže i úsečky EV, QW jsou rovné a rovnoběžné (podle I.33); a jelikož EV je…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras",
+          "pentHexDec"
+        ],
+        "grc": "καὶ ἐπεὶ ἑξαγώνου μέν ἐστιν ἡ ΠΧ, δεκαγώνου δὲ ἡ ΧΩ, καὶ ὀρθή ἐστιν ἡ ὑπὸ ΠΧΩ γωνία, πενταγώνου ἄρα ἐστὶν ἡ ΠΩ.",
+        "en": "And, since QW belongs to a hexagon, and WZ to a decagon, and the angle QWZ is right, therefore QZ belongs to a pentagon. [XIII. 10]",
+        "cs": "A ježto QX náleží šestiúhelníku a XZ desetiúhelníku a ∠QXZ = R, tedy QZ je strana pětiúhelníku.",
+        "cs_mod": "A protože QW je stranou šestiúhelníku, WZ stranou desetiúhelníku a úhel ∠QWZ je pravý, je QZ stranou pětiúhelníku (podle XIII.10).",
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 10,
+        "op_label": "Důkaz (c · 3/10)",
+        "grc_lat": "kai epei hexagōnou men estin hē PCH, dekagōnou de hē CHŌ, kai orthē estin hē hypo PCHŌ gōnia, pentagōnou ara estin hē PŌ.",
+        "claim": "A protože QW je stranou šestiúhelníku, WZ stranou desetiúhelníku a úhel ∠QWZ je pravý, je QZ stranou…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallel",
+          "pentHexDec"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἡ ΥΩ πενταγώνου ἐστίν, ἐπειδήπερ, ἐὰν ἐπιζεύξωμεν τὰς ΦΚ, ΧΥ, ἴσαι καὶ ἀπεναντίον ἔσονται, καί ἐστιν ἡ ΦΚ ἐκ τοῦ κέντρου οὖσα ἑξαγώνου· ἑξαγώνου ἄρα καὶ ἡ ΧΥ.",
+        "en": "For the same reason UZ also belongs to a pentagon, inasmuch as, if we join VK, WU, they will be equal and opposite, and VK, being a radius, belongs to a hexagon; [IV. 15, Por.] therefore WU also belongs to a hexagon.",
+        "cs": "Z téže příčiny ovšem také UZ náleží pětiúhelníku, ježto právě, když vedeme spojnice VK, XU, budou stejné a protější, a VK jsouc poloměrem náleží šestiúhelníku; pročež XU je strana šestiúhelníku.",
+        "cs_mod": "Z téhož důvodu je i UZ stranou pětiúhelníku: spojíme-li totiž VK a WU, budou rovné a protilehlé, a protože poloměr VK kružnice je stranou šestiúhelníku (podle důsledku IV.15), je stranou šestiúhelníku i WU.",
+        "step": 21,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 10,
+        "op_label": "Důkaz (d · 4/10)",
+        "grc_lat": "dia ta auta dē kai hē YŌ pentagōnou estin, epeidēper, ean epizeuxōmen tas PHK, CHY, isai kai apenantion esontai, kai estin hē PHK ek tou kentrou ousa hexagōnou; hexagōnou ara kai hē CHY.",
+        "claim": "Z téhož důvodu je i UZ stranou pětiúhelníku: spojíme-li totiž VK a WU, budou rovné a protilehlé, a…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentHexDec",
+          "equilateral"
+        ],
+        "grc": "δεκαγώνου δὲ ἡ ΧΩ, καὶ ὀρθὴ ἡ ὑπὸ ΥΧΩ· πενταγώνου ἄρα ἡ ΥΩ. ἔστι δὲ καὶ ἡ ΠΥ πενταγώνου· ἰσόπλευρον ἄρα ἐστὶ τὸ ΠΥΩ τρίγωνον.",
+        "en": "But WZ belongs to a decagon, and the angle UWZ is right; therefore UZ belongs to a pentagon. [XIII. 10] But QU also belongs to a pentagon; therefore the triangle QUZ is equilateral.",
+        "cs": "XZ pak náleží desetiúhelníku a ∠UXZ = R; tedy UZ jest strana pětiúhelníku. Jest pak i QU strana pětiúhelníku; pročež △QUZ je stejnostranný.",
+        "cs_mod": "Úsečka WZ je však stranou desetiúhelníku a úhel ∠UWZ je pravý, takže UZ je stranou pětiúhelníku (podle XIII.10); a protože i QU je stranou pětiúhelníku, je trojúhelník △QUZ rovnostranný.",
+        "step": 22,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 10,
+        "op_label": "Důkaz (e · 5/10)",
+        "grc_lat": "dekagōnou de hē CHŌ, kai orthē hē hypo YCHŌ; pentagōnou ara hē YŌ. esti de kai hē PY pentagōnou; isopleuron ara esti to PYŌ trigōnon.",
+        "claim": "Úsečka WZ je však stranou desetiúhelníku a úhel ∠UWZ je pravý, takže UZ je stranou pětiúhelníku…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equilateral"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἕκαστον τῶν λοιπῶν τριγώνων, ὧν βάσεις μέν εἰσιν αἱ ΠΡ, ΡΣ, ΣΤ, ΤΥ εὐθεῖαι, κορυφὴ δὲ τὸ Ω σημεῖον, ἰσόπλευρόν ἐστιν.",
+        "en": "For the same reason each of the remaining triangles of which the straight lines QR, RS, ST, TU are the bases, and the point Z the vertex, is also equilateral.",
+        "cs": "Z téže příčiny ovšem i ostatní trojúhelníky, jejichž základnami jsou přímky QR, RS, ST, TU, vrcholem pak bod Z, jsou stejnostranné.",
+        "cs_mod": "Z téhož důvodu je rovnostranný i každý ze zbývajících trojúhelníků se základnami QR, RS, ST, TU a společným vrcholem Z.",
+        "step": 23,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 10,
+        "op_label": "Důkaz (f · 6/10)",
+        "grc_lat": "dia ta auta dē kai hekaston tōn loipōn trigōnōn, hōn baseis men eisin hai PR, RS, ST, TY eutheiai, koryphē de to Ō sēmeion, isopleuron estin.",
+        "claim": "Z téhož důvodu je rovnostranný i každý ze zbývajících trojúhelníků se základnami QR, RS, ST, TU a…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras",
+          "pentHexDec"
+        ],
+        "grc": "πάλιν, ἐπεὶ ἑξαγώνου μὲν ἡ ΦΛ, δεκαγώνου δὲ ἡ ΦΨ, καὶ ὀρθή ἐστιν ἡ ὑπὸ ΛΦΨ γωνία, πενταγώνου ἄρα ἐστὶν ἡ ΛΨ.",
+        "en": "Again, since VL belongs to a hexagon, and VX to a decagon, and the angle LVX is right, therefore LX belongs to a pentagon. [XIII. 10]",
+        "cs": "Dále, ježto VL náleží šestiúhelníku a VY desetiúhelníku a ∠LVY = R, tedy LY je strana pětiúhelníku.",
+        "cs_mod": "Podobně, protože VL je stranou šestiúhelníku, VX stranou desetiúhelníku a úhel ∠LVX je pravý, je LX stranou pětiúhelníku (podle XIII.10).",
+        "step": 24,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 10,
+        "op_label": "Důkaz (g · 7/10)",
+        "grc_lat": "palin, epei hexagōnou men hē PHL, dekagōnou de hē PHPS, kai orthē estin hē hypo LPHPS gōnia, pentagōnou ara estin hē LPS.",
+        "claim": "Podobně, protože VL je stranou šestiúhelníku, VX stranou desetiúhelníku a úhel ∠LVX je pravý, je LX…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentHexDec",
+          "equilateral"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ ἐὰν ἐπιζεύξωμεν τὴν ΜΦ οὖσαν ἑξαγώνου, συνάγεται καὶ ἡ ΜΨ πενταγώνου. ἔστι δὲ καὶ ἡ ΛΜ πενταγώνου· ἰσόπλευρον ἄρα ἐστὶ τὸ ΛΜΨ τρίγωνον.",
+        "en": "For the same reason, if we join MV, which belongs to a hexagon, MX is also inferred to belong to a pentagon. But LM also belongs to a pentagon; therefore the triangle LMX is equilateral.",
+        "cs": "Z téže příčiny ovšem, když vedeme spojnici MV, jež je stranou šestiúhelníku, shledáváme, že též MY náleží pětiúhelníku. Jest pak i LM strana pětiúhelníku; pročež △LMY je stejnostranný.",
+        "cs_mod": "Z téhož důvodu, spojíme-li MV, jež je stranou šestiúhelníku, vyplývá, že i MX je stranou pětiúhelníku; ale i LM je stranou pětiúhelníku, a tedy je trojúhelník △LMX rovnostranný.",
+        "step": 25,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 10,
+        "op_label": "Důkaz (h · 8/10)",
+        "grc_lat": "dia ta auta dē ean epizeuxōmen tēn MPH ousan hexagōnou, synagetai kai hē MPS pentagōnou. esti de kai hē LM pentagōnou; isopleuron ara esti to LMPS trigōnon.",
+        "claim": "Z téhož důvodu, spojíme-li MV, jež je stranou šestiúhelníku, vyplývá, že i MX je stranou…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equilateral"
+        ],
+        "grc": "ὁμοίως δὴ δειχθήσεται, ὅτι καὶ ἕκαστον τῶν λοιπῶν τριγώνων, ὧν βάσεις μέν εἰσιν αἱ ΜΝ, ΝΞ, ΞΟ, ΟΛ, κορυφὴ δὲ τὸ Ψ σημεῖον, ἰσόπλευρόν ἐστιν.",
+        "en": "Similarly it can be proved that each of the remaining triangles of which MN, NO, OP, PL are the bases, and the point X the vertex, is also equilateral.",
+        "cs": "Podobně zajisté se dokáže, že též ostatní trojúhelníky, jejichž základnami jsou MN, NO, OP, PL a vrcholem bod Y, jsou stejnostranné.",
+        "cs_mod": "Obdobně se dokáže, že rovnostranný je i každý ze zbývajících trojúhelníků se základnami MN, NO, OP, PL a společným vrcholem X.",
+        "step": 26,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 10,
+        "op_label": "Důkaz (i · 9/10)",
+        "grc_lat": "homoiōs dē deichthēsetai, hoti kai hekaston tōn loipōn trigōnōn, hōn baseis men eisin hai MN, NX, XO, OL, koryphē de to PS sēmeion, isopleuron estin.",
+        "claim": "Obdobně se dokáže, že rovnostranný je i každý ze zbývajících trojúhelníků se základnami MN, NO, OP,…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "platonicSolid"
+        ],
+        "grc": "συνέσταται ἄρα εἰκοσάεδρον ὑπὸ εἴκοσι τριγώνων ἰσοπλεύρων περιεχόμενον.",
+        "en": "Therefore an icosahedron has been constructed which is contained by twenty equilateral triangles.",
+        "cs": "Tedy sestrojen jest dvacetistěn, omezený dvaceti stejnostrannými trojúhelníky.",
+        "cs_mod": "Byl tedy sestrojen dvacetistěn ohraničený dvaceti rovnostrannými trojúhelníky.",
+        "step": 27,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@18",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 10,
+        "op_label": "Důkaz (j · 10/10)",
+        "grc_lat": "synestatai ara eikosaedron hypo eikosi trigōnōn isopleurōn periechomenon.",
+        "claim": "Byl tedy sestrojen dvacetistěn ohraničený dvaceti rovnostrannými trojúhelníky.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "platonicSolid",
+          "apotome"
+        ],
+        "grc": "δεῖ δὴ αὐτὸ καὶ σφαίρᾳ περιλαβεῖν τῇ δοθείσῃ καὶ δεῖξαι, ὅτι ἡ τοῦ εἰκοσαέδρου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἐλάσσων.",
+        "en": "It is next required to comprehend it in the given sphere, and to prove that the side of the icosahedron is the irrational straight line called minor.",
+        "cs": "Má se ovšem též opsati danou kulí a dokázati, že strana (hrana) dvacetistěnu jest nezměrná, řečená menší.",
+        "cs_mod": "Dále je třeba opsat mu danou kouli a dokázat, že hrana dvacetistěnu je iracionální úsečka zvaná menší.",
+        "step": 28,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "dei dē auto kai sphairai perilabein tēi dotheisēi kai deixai, hoti hē tou eikosaedrou pleura alogos estin hē kaloumenē elassōn.",
+        "claim": "Dále je třeba opsat mu danou kouli a dokázat, že hrana dvacetistěnu je iracionální úsečka zvaná menší.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentHexDec",
+          "goldenCut"
+        ],
+        "grc": "ἐπεὶ γὰρ ἑξαγώνου ἐστὶν ἡ ΦΧ, δεκαγώνου δὲ ἡ ΧΩ, ἡ ΦΩ ἄρα ἄκρον καὶ μέσον λόγον τέμηται κατὰ τὸ Χ, καὶ τὸ μεῖζον αὐτῆς τμῆμά ἐστιν ἡ ΦΧ· ἔστιν ἄρα ὡς ἡ ΩΦ πρὸς τὴν ΦΧ, οὕτως ἡ ΦΧ πρὸς τὴν ΧΩ.",
+        "en": "For, since VW belongs to a hexagon, and WZ to a decagon, therefore VZ has been cut in extreme and mean ratio at W, and VW is its greater segment; [XIII. 9] therefore, as ZV is to VW, so is VW to WZ.",
+        "cs": "Poněvadž je totiž VX strana šestiúhelníku a XZ desetiúhelníku, tedy VZ je v X rozdělena poměrem krajním a středním a větší úsečkou její jest VX (XIII. IX.); pročež ZV : VX = VX : XZ.",
+        "cs_mod": "Neboť jelikož VW je stranou šestiúhelníku a WZ stranou desetiúhelníku, je úsečka VZ v bodě W rozdělena v krajním a středním poměru a její větší částí je VW (podle XIII.9); platí tedy ZV : VW = VW : WZ.",
+        "step": 29,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@29",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "epei gar hexagōnou estin hē PHCH, dekagōnou de hē CHŌ, hē PHŌ ara akron kai meson logon temētai kata to CH, kai to meizon autēs tmēma estin hē PHCH; estin ara hōs hē ŌPH pros tēn PHCH, houtōs hē PHCH pros tēn CHŌ.",
+        "claim": "Neboť jelikož VW je stranou šestiúhelníku a WZ stranou desetiúhelníku, je úsečka VZ v bodě W…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "transferSeg",
+          "ratioTrans"
+        ],
+        "grc": "ἴση δὲ ἡ μὲν ΦΧ τῇ ΦΕ, ἡ δὲ ΧΩ τῇ ΦΨ· ἔστιν ἄρα ὡς ἡ ΩΦ πρὸς τὴν ΦΕ, οὕτως ἡ ΕΦ πρὸς τὴν ΦΨ.",
+        "en": "But VW is equal to VE, and WZ to VX; therefore, as ZV is to VE, so is EV to VX.",
+        "cs": "Avšak VX = VE a XZ = VY; tedy ZV : VE = EV : VY.",
+        "cs_mod": "Avšak VW se rovná VE a WZ se rovná VX, takže ZV : VE = EV : VX.",
+        "step": 30,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@29",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "isē de hē men PHCH tēi PHE, hē de CHŌ tēi PHPS; estin ara hōs hē ŌPH pros tēn PHE, houtōs hē EPH pros tēn PHPS.",
+        "claim": "Avšak VW se rovná VE a WZ se rovná VX, takže ZV : VE = EV : VX.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ruler",
+          "simSAS"
+        ],
+        "grc": "καί εἰσιν ὀρθαὶ αἱ ὑπὸ ΩΦΕ, ΕΦΨ γωνίαι· ἐὰν ἄρα ἐπιζεύξωμεν τὴν ΕΩ εὐθεῖαν, ὀρθὴ ἔσται ἡ ὑπὸ ΨΕΩ γωνία διὰ τὴν ὁμοιότητα τῶν ΨΕΩ, ΦΕΩ τριγώνων.",
+        "en": "And the angles ZVE, EVX are right; therefore, if we join the straight line EZ, the angle XEZ will be right because of the similarity of the triangles XEZ, VEZ.",
+        "cs": "A ∠ZVE = R = ∠EVY. Když tedy vedeme spojnici EZ, bude ∠YEZ = R pro podobnost trojúhelníkův YEZ a VEZ (VI. VIII.).",
+        "cs_mod": "Přitom úhly ∠ZVE a ∠EVX jsou pravé; spojíme-li tedy úsečku EZ, bude úhel ∠XEZ pravý díky podobnosti trojúhelníků XEZ a VEZ (podle VI.8).",
+        "step": 31,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@29",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "kai eisin orthai hai hypo ŌPHE, EPHPS gōniai; ean ara epizeuxōmen tēn EŌ eutheian, orthē estai hē hypo PSEŌ gōnia dia tēn homoiotēta tōn PSEŌ, PHEŌ trigōnōn.",
+        "claim": "Přitom úhly ∠ZVE a ∠EVX jsou pravé; spojíme-li tedy úsečku EZ, bude úhel ∠XEZ pravý díky podobnosti…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "transferSeg",
+          "ratioTrans"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ ἐπεί ἐστιν ὡς ἡ ΩΦ πρὸς τὴν ΦΧ, οὕτως ἡ ΦΧ πρὸς τὴν ΧΩ, ἴση δὲ ἡ μὲν ΩΦ τῇ ΨΧ, ἡ δὲ ΦΧ τῇ ΧΠ, ἔστιν ἄρα ὡς ἡ ΨΧ πρὸς τὴν ΧΠ, οὕτως ἡ ΠΧ πρὸς τὴν ΧΩ.",
+        "en": "For the same reason, since, as ZV is to VW, so is VW to WZ, and ZV is equal to XW, and VW to WQ, therefore, as XW is to WQ, so is QW to WZ.",
+        "cs": "Z téže příčiny zajisté, ježto ZV : VX = VX : XZ a ZV = YX, VX = XQ, tedy YX : XQ = QX : XZ.",
+        "cs_mod": "Z téhož důvodu, jelikož ZV : VW = VW : WZ a zároveň ZV se rovná XW a VW se rovná WQ, platí XW : WQ = QW : WZ.",
+        "step": 32,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@29",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "dia ta auta dē epei estin hōs hē ŌPH pros tēn PHCH, houtōs hē PHCH pros tēn CHŌ, isē de hē men ŌPH tēi PSCH, hē de PHCH tēi CHP, estin ara hōs hē PSCH pros tēn CHP, houtōs hē PCH pros tēn CHŌ.",
+        "claim": "Z téhož důvodu, jelikož ZV : VW = VW : WZ a zároveň ZV se rovná XW a VW se rovná WQ, platí XW : WQ =…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "euclidAlt",
+          "thales"
+        ],
+        "grc": "καὶ διὰ τοῦτο πάλιν ἐὰν ἐπιζεύξωμεν τὴν ΠΨ, ὀρθὴ ἔσται ἡ πρὸς τῷ Π γωνία· τὸ ἄρα ἐπὶ τῆς ΨΩ γραφόμενον ἡμικύκλιον ἥξει καὶ διὰ τοῦ Π.",
+        "en": "And for this reason again, if we join QX, the angle at Q will be right; [VI. 8] therefore the semicircle described on XZ will also pass through Q. [III. 31]",
+        "cs": "A proto, když opět vedeme spojnici QY, bude ∠ při Q = R; pročež polokruh na YZ rýsovaný půjde i bodem Q.",
+        "cs_mod": "A z téhož důvodu opět, spojíme-li QX, bude úhel při vrcholu Q pravý (podle VI.8); půlkružnice sestrojená nad průměrem XZ proto projde i bodem Q (podle III.31).",
+        "step": 33,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@29",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "kai dia touto palin ean epizeuxōmen tēn PPS, orthē estai hē pros tōi P gōnia; to ara epi tēs PSŌ graphomenon hēmikyklion hēxei kai dia tou P.",
+        "claim": "A z téhož důvodu opět, spojíme-li QX, bude úhel při vrcholu Q pravý (podle VI.8); půlkružnice…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "compass",
+          "platonicSolid"
+        ],
+        "grc": "καὶ ἐὰν μενούσης τῆς ΨΩ περιενεχθὲν τὸ ἡμικύκλιον εἰς τὸ αὐτὸ πάλιν ἀποκατασταθῇ, ὅθεν ἤρξατο φέρεσθαι, ἥξει καὶ διὰ τοῦ Π καὶ τῶν λοιπῶν σημείων τοῦ εἰκοσαέδρου, καὶ ἔσται σφαίρᾳ περιειλημμένον τὸ εἰκοσάεδρον.",
+        "en": "And if, XZ remaining fixed, the semicircle be carried round and restored to the same position from which it began to be moved, it will also pass through Q and the remaining angular points of the icosahedron, and the icosahedron will have been comprehended in a sphere.",
+        "cs": "A když polokruh, otoče se kolem pevné osy YZ, vrátí se opět do téhož postavení, odkud počal se otáčeti, protínati bude i Q i ostatní body (rohy) dvacetistěnu, a dvacetistěn opsán bude kulí.",
+        "cs_mod": "Otočí-li se pak tato půlkružnice kolem pevné osy XZ zpět do výchozí polohy, z níž se začala otáčet, projde bodem Q i všemi ostatními vrcholy dvacetistěnu, a dvacetistěnu tak bude opsána koule.",
+        "step": 34,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@29",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "kai ean menousēs tēs PSŌ perienechthen to hēmikyklion eis to auto palin apokatastathēi, hothen ērxato pheresthai, hēxei kai dia tou P kai tōn loipōn sēmeiōn tou eikosaedrou, kai estai sphairai perieilēmmenon to eikosaedron.",
+        "claim": "Otočí-li se pak tato půlkružnice kolem pevné osy XZ zpět do výchozí polohy, z níž se začala otáčet,…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "platonicSolid"
+        ],
+        "grc": "λέγω δή, ὅτι καὶ τῇ δοθείσῃ.",
+        "en": "I say next that it is also comprehended in the given sphere.",
+        "cs": "Pravím ovšem, že také danou.",
+        "cs_mod": "Tvrdím dále, že je mu opsána právě daná koule.",
+        "step": 35,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō dē, hoti kai tēi dotheisēi.",
+        "claim": "Tvrdím dále, že je mu opsána právě daná koule.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "bisectSeg"
+        ],
+        "grc": "τετμήσθω γὰρ ἡ ΦΧ δίχα κατὰ τὸ Α#.",
+        "en": "For let VW be bisected at A'.",
+        "cs": "Nuže rozpolme VX v A'.",
+        "cs_mod": "Rozpůlme totiž úsečku VW v bodě A'.",
+        "step": 36,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "tetmēsthō gar hē PHCH dicha kata to A#.",
+        "claim": "Rozpůlme totiž úsečku VW v bodě A'.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "goldenCut",
+          "goldenIdent"
+        ],
+        "grc": "καὶ ἐπεὶ εὐθεῖα γραμμὴ ἡ ΦΩ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Χ, καὶ τὸ ἔλασσον αὐτῆς τμῆμά ἐστιν ἡ ΩΧ, ἡ ἄρα ΩΧ προσλαβοῦσα τὴν ἡμίσειαν τοῦ μείζονος τμήματος τὴν ΧΑ# πενταπλάσιον δύναται τοῦ ἀπὸ τῆς ἡμισείας τοῦ μείζονος τμήματος· πενταπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΩΑ# τοῦ ἀπὸ τῆς Α#Χ.",
+        "en": "Then, since the straight line VZ has been cut in extreme and mean ratio at W, and ZW is its lesser segment, therefore the square on ZW added to the half of the greater segment, that is WA', is five times the square on the half of the greater segment; [XIII. 3] therefore the square on ZA' is five times the square on .",
+        "cs": "A ježto přímka VZ rozdělena je v X poměrem krajním a středním, a menší její úsečkou je ZX, tedy A'Z² = 5 A'X².",
+        "cs_mod": "Protože úsečka VZ je v bodě W rozdělena v krajním a středním poměru a její menší částí je ZW, rovná se čtverec nad součtem menší části ZW a poloviny větší části WA' pětinásobku čtverce nad polovinou větší části (podle XIII.3); čtverec nad ZA' je tedy pětinásobkem čtverce nad A'W.",
+        "step": 37,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@37",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "kai epei eutheia grammē hē PHŌ akron kai meson logon tetmētai kata to CH, kai to elasson autēs tmēma estin hē ŌCH, hē ara ŌCH proslabousa tēn hēmiseian tou meizonos tmēmatos tēn CHA# pentaplasion dynatai tou apo tēs hēmiseias tou meizonos tmēmatos; pentaplasion ara esti to apo tēs ŌA# tou apo tēs A#CH.",
+        "claim": "Protože úsečka VZ je v bodě W rozdělena v krajním a středním poměru a její menší částí je ZW, rovná…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equimultiple",
+          "squareOn"
+        ],
+        "grc": "καί ἐστι τῆς μὲν ΩΑ# διπλῆ ἡ ΩΨ, τῆς δὲ Α#Χ διπλῆ ἡ ΦΧ· πενταπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΩΨ τοῦ ἀπὸ τῆς ΧΦ.",
+        "en": "And ZX is double of ZA', and VW double of ; therefore the square on ZX is five times the square on WV.",
+        "cs": "Také ZY = 2 A'Z a VX = 2 A'X; pročež ZY² = 5 XV².",
+        "cs_mod": "Přitom ZX je dvojnásobkem ZA' a VW je dvojnásobkem A'W, takže čtverec nad ZX je pětinásobkem čtverce nad WV.",
+        "step": 38,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@37",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "kai esti tēs men ŌA# diplē hē ŌPS, tēs de A#CH diplē hē PHCH; pentaplasion ara esti to apo tēs ŌPS tou apo tēs CHPH.",
+        "claim": "Přitom ZX je dvojnásobkem ZA' a VW je dvojnásobkem A'W, takže čtverec nad ZX je pětinásobkem čtverce…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "componendo"
+        ],
+        "grc": "καὶ ἐπεὶ τετραπλῆ ἐστιν ἡ ΑΓ τῆς ΓΒ, πενταπλῆ ἄρα ἐστὶν ἡ ΑΒ τῆς ΒΓ.",
+        "en": "And, since AC is quadruple of CB, therefore AB is five times BC.",
+        "cs": "A ježto AC = 4 CB, tedy AB = 5 BC.",
+        "cs_mod": "A protože AC je čtyřnásobkem CB, je celá úsečka AB pětinásobkem BC.",
+        "step": 39,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@37",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "kai epei tetraplē estin hē AG tēs GB, pentaplē ara estin hē AB tēs BG.",
+        "claim": "A protože AC je čtyřnásobkem CB, je celá úsečka AB pětinásobkem BC.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:CB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "euclidAlt",
+          "meanProp"
+        ],
+        "grc": "ὡς δὲ ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ἀπὸ τῆς ΑΒ πρὸς τὸ ἀπὸ τῆς ΒΔ· πενταπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΒΔ.",
+        "en": "But, as AB is to BC, so is the square on AB to the square on BD; [VI. 8, V. Def. 9] therefore the square on AB is five times the square on BD.",
+        "cs": "Též AB : BC = AB² : BD² (VI. VIII., V. vým. 9.); pročež AB² = 5 BD².",
+        "cs_mod": "Avšak v půlkružnici platí AB : BC = AB² : BD² (podle VI.8 a V.Def.9), a proto je čtverec nad AB pětinásobkem čtverce nad BD.",
+        "step": 40,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@37",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "hōs de hē AB pros tēn BG, houtōs to apo tēs AB pros to apo tēs BD; pentaplasion ara esti to apo tēs AB tou apo tēs BD.",
+        "claim": "Avšak v půlkružnici platí AB : BC = AB² : BD² (podle VI.8 a V.Def.9), a proto je čtverec nad AB…",
+        "focus": [
+          "seg:AB",
+          "seg:CB",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "squareOn",
+          "transferSeg"
+        ],
+        "grc": "ἐδείχθη δὲ καὶ τὸ ἀπὸ τῆς ΩΨ πενταπλάσιον τοῦ ἀπὸ τῆς ΦΧ. καί ἐστιν ἴση ἡ ΔΒ τῇ ΦΧ· ἑκατέρα γὰρ αὐτῶν ἴση ἐστὶ τῇ ἐκ τοῦ κέντρου τοῦ ΕΖΗΘΚ κύκλου· ἴση ἄρα καὶ ἡ ΑΒ τῇ ΨΩ.",
+        "en": "But the square on ZX was also proved to be five times the square on VW. And DB is equal to VW, for each of them is equal to the radius of the circle EFGHK; therefore AB is also equal to XZ.",
+        "cs": "Bylo však dokázáno, že též ZY² = 5 VX². A DB = VX; neboť ta i ona rovná se poloměru kruhu EFGHK; tedy též AB = YZ.",
+        "cs_mod": "Dokázali jsme však také, že čtverec nad ZX je pětinásobkem čtverce nad VW; a protože DB se rovná VW — neboť obě jsou rovny poloměru kružnice EFGHK — rovná se i AB úsečce XZ.",
+        "step": 41,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@37",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "edeichthē de kai to apo tēs ŌPS pentaplasion tou apo tēs PHCH. kai estin isē hē DB tēi PHCH; hekatera gar autōn isē esti tēi ek tou kentrou tou EZĒThK kyklou; isē ara kai hē AB tēi PSŌ.",
+        "claim": "Dokázali jsme však také, že čtverec nad ZX je pětinásobkem čtverce nad VW; a protože DB se rovná VW —…",
+        "focus": [
+          "tri:EFGHK",
+          "seg:AB",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "transferSeg",
+          "platonicSolid"
+        ],
+        "grc": "καί ἐστιν ἡ ΑΒ ἡ τῆς δοθείσης σφαίρας διάμετρος· καὶ ἡ ΨΩ ἄρα ἴση ἐστὶ τῇ τῆς δοθείσης σφαίρας διαμέτρῳ. τῇ ἄρα δοθείσῃ σφαίρᾳ περιείληπται τὸ εἰκοσάεδρον.",
+        "en": "And AB is the diameter of the given sphere; therefore XZ is also equal to the diameter of the given sphere. Therefore the icosahedron has been comprehended in the given sphere",
+        "cs": "I jest AB průměr dané koule; pročež také YZ rovná se průměru koule dané. Tedy dvacetistěn opsán jest kulí danou.",
+        "cs_mod": "Úsečka AB je však průměrem dané koule, takže i XZ se rovná průměru dané koule; dvacetistěnu je tedy opsána daná koule.",
+        "step": 42,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@37",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "kai estin hē AB hē tēs dotheisēs sphairas diametros; kai hē PSŌ ara isē esti tēi tēs dotheisēs sphairas diametrōi. tēi ara dotheisēi sphairai perieilēptai to eikosaedron.",
+        "claim": "Úsečka AB je však průměrem dané koule, takže i XZ se rovná průměru dané koule; dvacetistěnu je tedy…",
+        "focus": [
+          "seg:AB"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "platonicSolid",
+          "apotome"
+        ],
+        "grc": "λέγω δή, ὅτι ἡ τοῦ εἰκοσαέδρου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἐλάττων.",
+        "en": "I say next that the side of the icosahedron is the irrational straight line called minor.",
+        "cs": "Pravím již, že strana dvacetistěnu jest nezměrná, řečená menší.",
+        "cs_mod": "Tvrdím dále, že hrana dvacetistěnu je iracionální úsečka zvaná menší.",
+        "step": 43,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō dē, hoti hē tou eikosaedrou pleura alogos estin hē kaloumenē elattōn.",
+        "claim": "Tvrdím dále, že hrana dvacetistěnu je iracionální úsečka zvaná menší.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "commensurable",
+          "squareOn"
+        ],
+        "grc": "ἐπεὶ γὰρ ῥητή ἐστιν ἡ τῆς σφαίρας διάμετρος, καί ἐστι δυνάμει πενταπλασίων τῆς ἐκ τοῦ κέντρου τοῦ ΕΖΗΘΚ κύκλου, ῥητὴ ἄρα ἐστὶ καὶ ἡ ἐκ τοῦ κέντρου τοῦ ΕΖΗΘΚ κύκλου· ὥστε καὶ ἡ διάμετρος αὐτοῦ ῥητή ἐστιν.",
+        "en": "For, since the diameter of the sphere is rational, and the square on it is five times the square on the radius of the circle EFGHK, therefore the radius of the circle EFGHK is also rational; hence its diameter is also rational.",
+        "cs": "Neboť, ježto průměr koule je změrný a čtverec jeho rovná se pateronásobnému čtverci z poloměru kruhu EFGHK, tedy též poloměr kruhu EFGHK je změrný, pročež změrný jest i jeho průměr.",
+        "cs_mod": "Neboť jelikož je průměr koule racionální a čtverec nad ním je pětinásobkem čtverce nad poloměrem kružnice EFGHK, je i poloměr kružnice EFGHK racionální (ve čtverci), a tedy je racionální i její průměr.",
+        "step": 44,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@44",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "epei gar rhētē estin hē tēs sphairas diametros, kai esti dynamei pentaplasiōn tēs ek tou kentrou tou EZĒThK kyklou, rhētē ara esti kai hē ek tou kentrou tou EZĒThK kyklou; hōste kai hē diametros autou rhētē estin.",
+        "claim": "Neboť jelikož je průměr koule racionální a čtverec nad ním je pětinásobkem čtverce nad poloměrem…",
+        "focus": [
+          "tri:EFGHK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon",
+          "apotome"
+        ],
+        "grc": "ἐὰν δὲ εἰς κύκλον ῥητὴν ἔχοντα τὴν διάμετρον πεντάγωνον ἰσόπλευρον ἐγγραφῇ, ἡ τοῦ πενταγώνου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἐλάττων.",
+        "en": "But, if an equilateral pentagon be inscribed in a circle which has its diameter rational, the side of the pentagon is the irrational straight line called minor. [XIII. 11]",
+        "cs": "Když pak se do kruhu, jehož průměr je změrný, vpíše stejnostranný pětiúhelník, strana pětiúhelníku jest nezměrná, řečená menší (XIII. XI.; viz X. LXXVI.).",
+        "cs_mod": "Vepíše-li se však do kružnice o racionálním průměru rovnostranný pětiúhelník, je strana tohoto pětiúhelníku iracionální úsečkou zvanou menší (podle XIII.11).",
+        "step": 45,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@44",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "ean de eis kyklon rhētēn echonta tēn diametron pentagōnon isopleuron engraphēi, hē tou pentagōnou pleura alogos estin hē kaloumenē elattōn.",
+        "claim": "Vepíše-li se však do kružnice o racionálním průměru rovnostranný pětiúhelník, je strana tohoto…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "platonicSolid",
+          "apotome"
+        ],
+        "grc": "ἡ δὲ τοῦ ΕΖΗΘΚ πενταγώνου πλευρὰ ἡ τοῦ εἰκοσαέδρου ἐστίν. ἡ ἄρα τοῦ εἰκοσαέδρου πλευρὰ ἄλογός ἐστιν ἡ καλουμένη ἐλάττων.",
+        "en": "And the side of the pentagon EFGHK is the side of the icosahedron. Therefore the side of the icosahedron is the irrational straight line called minor.",
+        "cs": "Avšak strana pětiúhelníku EFGHK je hranou dvacetistěnu. Tedy hrana dvacetistěnu jest nezměrná, řečená menší.",
+        "cs_mod": "Strana pětiúhelníku EFGHK je však hranou dvacetistěnu; hrana dvacetistěnu je tedy iracionální úsečka zvaná menší.",
+        "step": 46,
+        "geom_step": 2,
+        "orig_group": "XIII.16#proof@44",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "hē de tou EZĒThK pentagōnou pleura hē tou eikosaedrou estin. hē ara tou eikosaedrou pleura alogos estin hē kaloumenē elattōn.",
+        "claim": "Strana pětiúhelníku EFGHK je však hranou dvacetistěnu; hrana dvacetistěnu je tedy iracionální úsečka…",
+        "focus": [
+          "tri:EFGHK"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "pentHexDec",
+          "platonicSolid"
+        ],
+        "grc": "Πόρισμα ἐκ δὴ τούτου φανερόν, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει πενταπλασίων ἐστὶ τῆς ἐκ τοῦ κέντρου τοῦ κύκλου, ἀφʼ οὗ τὸ εἰκοσάεδρον ἀναγέγραπται, καὶ ὅτι ἡ τῆς σφαίρας διάμετρος σύγκειται ἔκ τε τῆς τοῦ ἑξαγώνου καὶ δύο τῶν τοῦ δεκαγώνου τῶν εἰς τὸν αὐτὸν κύκλον ἐγγραφομένων. ὅπερ ἔδει δεῖξαι.",
+        "en": "Porism. From this it is manifest that the square on the diameter of the sphere is five times the square on the radius of the circle from which the icosahedron has been described, and that the diameter of the sphere is composed of the side of the hexagon and two of the sides of the decagon inscribed in the same circle. Q. E. D.",
+        "cs": "Důsledek. Z toho zajisté patrno, že čtverec kulového průměru se rovná pateronásobnému čtverci z poloměru kruhu, v němž narýsován dvacetistěn, a že průměr té koule se skládá ze strany šestiúhelníku a dvou stran desetiúhelníku, vepsaných do téhož kruhu. Což právě bylo dokázati.",
+        "cs_mod": "Důsledek. Z toho je zřejmé, že čtverec nad průměrem koule je pětinásobkem čtverce nad poloměrem kružnice, z níž byl dvacetistěn sestrojen, a že průměr této koule se skládá ze strany šestiúhelníku a dvou stran desetiúhelníku vepsaných do téže kružnice. Což bylo dokázat.",
+        "step": 47,
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.16)",
+        "grc_lat": "Porisma ek dē toutou phaneron, hoti hē tēs sphairas diametros dynamei pentaplasiōn esti tēs ek tou kentrou tou kyklou, aph' hou to eikosaedron anagegraptai, kai hoti hē tēs sphairas diametros synkeitai ek te tēs tou hexagōnou kai dyo tōn tou dekagōnou tōn eis ton auton kyklon engraphomenōn. hoper edei deixai.",
+        "claim": "Důsledek. Z toho je zřejmé, že čtverec nad průměrem koule je pětinásobkem čtverce nad poloměrem…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      }
+    ],
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:V",
+        "pt:W",
+        "pt:X"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:C",
+        "seg:CB",
+        "seg:CD",
+        "seg:DB",
+        "seg:EF",
+        "seg:FG",
+        "seg:GH",
+        "seg:HK",
+        "seg:KE",
+        "seg:L",
+        "seg:M",
+        "seg:N",
+        "seg:O",
+        "seg:P"
+      ],
+      "circles": [
+        "circle:O,R|Koule"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ADB",
+        "tri:EFGHK",
+        "tri:LMNOP",
+        "tri:QEP",
+        "tri:QRSTU"
+      ]
+    }
+  }
+]

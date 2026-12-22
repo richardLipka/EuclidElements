@@ -1,0 +1,1494 @@
+[
+  {
+    "id": "XIII.13",
+    "book": 13,
+    "number": 13,
+    "roman": "XIII",
+    "kind": "construction",
+    "title_cs": "Sestrojit pravidelný čtyřstěn (jehlan), opsat mu danou kouli a dokázat, že čtverec průměru koule se rovná půldruhanásobku čtverce hrany čtyřstěnu (d² = 3/2 · a₄²).",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "1. Platónské těleso — pravidelný čtyřstěn (XIII.13)",
+        "text": "Eukleidés nazývá pravidelný čtyřstěn (tetraedr) termínem πυραμίς (jehlan ze čtyř rovnostranných trojúhelníků). Pro kouli o průměru d a hranu a₄ platí d² = (3/2)·a₄², tedy a₄ = d·√(2/3): výška čtyřstěnu KH = (2/3)·d dělí průměr koule KL v poměru 2 : 1."
+      },
+      {
+        "step": 14,
+        "source": "Vznik koule rotací půlkruhu · Def. XI.14",
+        "text": "Na rozdíl od rovinné geometrie, kde kružnice vzniká pohybem kružítka, definuje Eukleidés v Def. XI.14 kouli kinematicky: otočením půlkruhu kolem pevného průměru KL o plný úhel zpět do výchozí polohy."
+      },
+      {
+        "step": 19,
+        "source": "Eukleidova věta o odvěsně a připojené Lemma",
+        "text": "Připojené lemma dokazuje geometricky (pomocí čtverce EC a obdélníku FB, VI.1 a VI.8) vztah AB : BC = AD² : DC² v půlkruhu ADB, který odpovídá poměru Eukleidovy věty o odvěsně AD² = AB·AC a věty o výšce DC² = AC·CB. Heiberg i Servít považují lemma a vysvětlivky v hranatých závorkách za rané antické doplňky textu."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "platonicSolid",
+          "sphereVol"
+        ],
+        "grc": "πυραμίδα συστήσασθαι καὶ σφαίρᾳ περιλαβεῖν τῇ δοθείσῃ καὶ δεῖξαι, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει ἡμιολία ἐστὶ τῆς πλευρᾶς τῆς πυραμίδος.",
+        "en": "To construct a pyramid, to comprehend it in a given sphere, and to prove that the square on the diameter of the sphere is one and a half times the square on the side of the pyramid.",
+        "cs": "Sestroj jehlan a opiš danou kulí a dokaž, že čtverec kulového průměru jest půldruhakrát větší nežli čtverec jehlanové strany (hrany).",
+        "cs_mod": "Sestrojit pravidelný čtyřstěn (jehlan), opsat mu danou kouli a dokázat, že čtverec průměru koule se rovná půldruhanásobku čtverce hrany čtyřstěnu (d² = 3/2 · a₄²).",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.13)",
+        "grc_lat": "pyramida systēsasthai kai sphairai perilabein tēi dotheisēi kai deixai, hoti hē tēs sphairas diametros dynamei hēmiolia esti tēs pleuras tēs pyramidos.",
+        "claim": "Sestrojit pravidelný čtyřstěn (jehlan), opsat mu danou kouli a dokázat, že čtverec průměru koule se…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "ruler",
+          "cutPart"
+        ],
+        "grc": "Ἐκκείσθω ἡ τῆς δοθείσης σφαίρας διάμετρος ἡ ΑΒ, καὶ τετμήσθω κατὰ τὸ Γ σημεῖον, ὥστε διπλασίαν εἶναι τὴν ΑΓ τῆς ΓΒ·",
+        "en": "Let the diameter AB of the given sphere be set out, and let it be cut at the point C so that AC is double of CB;",
+        "cs": "Průměrem dané koule budiž AB a buď rozdělen v bodě C tak, aby bylo AC = 2 CB;",
+        "cs_mod": "Nechť je dán průměr AB dané koule a nechť je rozdělen bodem C tak, že úsečka AC je dvojnásobkem úsečky CB (AC = 2 · CB).",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "Ekkeisthō hē tēs dotheisēs sphairas diametros hē AB, kai tetmēsthō kata to G sēmeion, hōste diplasian einai tēn AG tēs GB;",
+        "claim": "Nechť je dán průměr AB dané koule a nechť je rozdělen bodem C tak, že úsečka AC je dvojnásobkem…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C",
+          "seg:CB"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "compass",
+          "perpAt"
+        ],
+        "grc": "καὶ γεγράφθω ἐπὶ τῆς ΑΒ ἡμικύκλιον τὸ ΑΔΒ, καὶ ἤχθω ἀπὸ τοῦ Γ σημείου τῇ ΑΒ πρὸς ὀρθὰς ἡ ΓΔ, καὶ ἐπεζεύχθω ἡ ΔΑ·",
+        "en": "let the semicircle ADB be described on AB, let CD be drawn from the point C at right angles to AB, and let DA be joined;",
+        "cs": "a narýsujme na AB polokruh ADB a zřiďme v bodě C na AB kolmici CD a veďme spojnici DA;",
+        "cs_mod": "Nad průměrem AB opišme půlkruh ADB, v bodě C vztyčme kolmici CD k AB a spojme body D a A.",
+        "step": 2,
+        "geom_step": 2,
+        "orig_group": "XIII.13#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Konstrukce (a · 1/3)",
+        "grc_lat": "kai gegraphthō epi tēs AB hēmikyklion to ADB, kai ēchthō apo tou G sēmeiou tēi AB pros orthas hē GD, kai epezeuchthō hē DA;",
+        "claim": "Nad průměrem AB opišme půlkruh ADB, v bodě C vztyčme kolmici CD k AB a spojme body D a A.",
+        "focus": [
+          "tri:ADB",
+          "seg:AB",
+          "seg:C",
+          "seg:CD",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "circumcircle",
+          "equilateral"
+        ],
+        "grc": "καὶ ἐκκείσθω κύκλος ὁ ΕΖΗ ἴσην ἔχων τὴν ἐκ τοῦ κέντρου τῇ ΔΓ, καὶ ἐγγεγράφθω εἰς τὸν ΕΖΗ κύκλον τρίγωνον ἰσόπλευρον τὸ ΕΖΗ· καὶ εἰλήφθω τὸ κέντρον τοῦ κύκλου τὸ Θ σημεῖον, καὶ ἐπεζεύχθωσαν αἱ ΕΘ, ΘΖ, ΘΗ·",
+        "en": "let the circle EFG which has its radius equal to DC be set out, let the equilateral triangle EFG be inscribed in the circle EFG, [IV. 2] let the centre of the circle, the point H, be taken, [III. 1] let EH, HF, HG be joined;",
+        "cs": "mějme též kruh EFG poloměru stejného s DC a vpišme do kruhu EFG stejnostranný △EFG a za střed kruhu vezměme H a veďme spojnice EH, HF, HG;",
+        "cs_mod": "Sestrojme kruh EFG o poloměru rovném úsečce DC, vepišme do něj rovnostranný trojúhelník EFG (IV.2), určeme střed kruhu H (III.1) a spojme poloměry EH, HF, HG.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XIII.13#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Konstrukce (b · 2/3)",
+        "grc_lat": "kai ekkeisthō kyklos ho EZĒ isēn echōn tēn ek tou kentrou tēi DG, kai engegraphthō eis ton EZĒ kyklon trigōnon isopleuron to EZĒ; kai eilēphthō to kentron tou kyklou to TH sēmeion, kai epezeuchthōsan hai ETH, THZ, THĒ;",
+        "claim": "Sestrojme kruh EFG o poloměru rovném úsečce DC, vepišme do něj rovnostranný trojúhelník EFG (IV.2),…",
+        "focus": [
+          "tri:EFG",
+          "seg:CD",
+          "seg:EH",
+          "seg:H",
+          "seg:HF",
+          "seg:HG"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planePerp",
+          "transferSeg"
+        ],
+        "grc": "καὶ ἀνεστάτω ἀπὸ τοῦ Θ σημείου τῷ τοῦ ΕΖΗ κύκλου ἐπιπέδῳ πρὸς ὀρθὰς ἡ ΘΚ, καὶ ἀφῃρήσθω ἀπὸ τῆς ΘΚ τῇ ΑΓ εὐθείᾳ ἴση ἡ ΘΚ, καὶ ἐπεζεύχθωσαν αἱ ΚΕ, ΚΖ, ΚΗ.",
+        "en": "from the point H let HK be set up at right angles to the plane of the circle EFG, [XI. 12] let HK equal to the straight line AC be cut off from HK, and let KE, KF, KG be joined.",
+        "cs": "i vztyčme v bodě H na rovině kruhu EFG kolmici HK a odřízněme od HK úsečku HK stejnou s AC a veďme spojnice KE, KF, KG.",
+        "cs_mod": "V bodě H vztyčme kolmici HK k rovině kruhu EFG (XI.12), vytkněme na ní úsečku HK rovnou úsečce AC a spojme vrchol K s body E, F, G.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XIII.13#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Konstrukce (c · 3/3)",
+        "grc_lat": "kai anestatō apo tou TH sēmeiou tōi tou EZĒ kyklou epipedōi pros orthas hē THK, kai aphēirēsthō apo tēs THK tēi AG eutheiai isē hē THK, kai epezeuchthōsan hai KE, KZ, KĒ.",
+        "claim": "V bodě H vztyčme kolmici HK k rovině kruhu EFG (XI.12), vytkněme na ní úsečku HK rovnou úsečce AC a…",
+        "focus": [
+          "tri:EFG",
+          "seg:AC",
+          "seg:H",
+          "seg:HK",
+          "seg:KE",
+          "seg:KF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ ΚΘ ὀρθή ἐστι πρὸς τὸ τοῦ ΕΖΗ κύκλου ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ τοῦ ΕΖΗ κύκλου ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας. ἅπτεται δὲ αὐτῆς ἑκάστη τῶν ΘΕ, ΘΖ, ΘΗ· ἡ ΘΚ ἄρα πρὸς ἑκάστην τῶν ΘΕ, ΘΖ, ΘΗ ὀρθή ἐστιν.",
+        "en": "Now, since KH is at right angles to the plane of the circle EFG, therefore it will also make right angles with all the straight lines which meet it and are in the plane of the circle EFG. [XI. Def. 3] But each of the straight lines HE, HF, HG meets it: therefore HK is at right angles to each of the straight lines HE, HF, HG.",
+        "cs": "A ježto HK jest na rovině kruhu EFG kolmo, tedy také se všemi přímkami s ní se stýkajícími a jsoucími v rovině kruhu EFG bude činiti úhly pravé. Stýkají však se s ní HE, HF, HG; pročež HK jest na HE, HF, HG kolmo.",
+        "cs_mod": "Protože přímka KH je kolmá k rovině kruhu EFG, svírá pravý úhel se všemi přímkami v rovině kruhu EFG, které procházejí bodem H (Def. XI.3). Tímto bodem procházejí úsečky HE, HF, HG, a tedy je HK kolmá ke každé z úseček HE, HF, HG.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "op_label": "Důkaz (a · 1/5)",
+        "grc_lat": "kai epei hē KTH orthē esti pros to tou EZĒ kyklou epipedon, kai pros pasas ara tas haptomenas autēs eutheias kai ousas en tōi tou EZĒ kyklou epipedōi orthas poiēsei gōnias. haptetai de autēs hekastē tōn THE, THZ, THĒ; hē THK ara pros hekastēn tōn THE, THZ, THĒ orthē estin.",
+        "claim": "Protože přímka KH je kolmá k rovině kruhu EFG, svírá pravý úhel se všemi přímkami v rovině kruhu EFG,…",
+        "focus": [
+          "tri:EFG",
+          "seg:EH",
+          "seg:H",
+          "seg:HF",
+          "seg:HG",
+          "seg:HK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ μὲν ΑΓ τῇ ΘΚ, ἡ δὲ ΓΔ τῇ ΘΕ, καὶ ὀρθὰς γωνίας περιέχουσιν, βάσις ἄρα ἡ ΔΑ βάσει τῇ ΚΕ ἐστιν ἴση. διὰ τὰ αὐτὰ δὴ καὶ ἑκατέρα τῶν ΚΖ, ΚΗ τῇ ΔΑ ἐστιν ἴση· αἱ τρεῖς ἄρα αἱ ΚΕ, ΚΖ, ΚΗ ἴσαι ἀλλήλαις εἰσίν.",
+        "en": "And, since AC is equal to HK, and CD to HE, and they contain right angles, therefore the base DA is equal to the base KE. [I. 4] For the same reason each of the straight lines KF, KG is also equal to DA; therefore the three straight lines KE, KF, KG are equal to one another.",
+        "cs": "A ježto HK = AC a HE = CD a svírají pravé úhly, tedy základna KE = DA. Z téže příčiny ovšem i KF = DA i KG = DA; tedy KE = KF = KG.",
+        "cs_mod": "Jelikož platí AC = HK, CD = HE a tyto odvěsny svírají pravé úhly, rovná se přepona DA přeponě KE (podle věty sus, I.4). Ze stejného důvodu se úsečce DA rovná i každá z úseček KF, KG, takže všechny tři boční hrany KE, KF, KG jsou si navzájem rovny.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "op_label": "Důkaz (b · 2/5)",
+        "grc_lat": "kai epei isē estin hē men AG tēi THK, hē de GD tēi THE, kai orthas gōnias periechousin, basis ara hē DA basei tēi KE estin isē. dia ta auta dē kai hekatera tōn KZ, KĒ tēi DA estin isē; hai treis ara hai KE, KZ, KĒ isai allēlais eisin.",
+        "claim": "Jelikož platí AC = HK, CD = HE a tyto odvěsny svírají pravé úhly, rovná se přepona DA přeponě KE…",
+        "focus": [
+          "seg:AC",
+          "seg:CD",
+          "seg:DA",
+          "seg:EH",
+          "seg:HK",
+          "seg:KE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "componendo",
+          "meanProp"
+        ],
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΑΓ τῆς ΓΒ, τριπλῆ ἄρα ἡ ΑΒ τῆς ΒΓ. ὡς δὲ ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ἀπὸ τῆς ΑΔ πρὸς τὸ ἀπὸ τῆς ΔΓ, ὡς ἑξῆς δειχθήσεται. τριπλάσιον ἄρα τὸ ἀπὸ τῆς ΑΔ τοῦ ἀπὸ τῆς ΔΓ.",
+        "en": "And, since AC is double of CB, therefore AB is triple of BC. But, as AB is to BC, so is the square on AD to the square on DC, as will be proved afterwards. Therefore the square on AD is triple of the square on DC.",
+        "cs": "A ježto AC = 2 CB, tedy AB = 3 BC. Avšak AB : BC = AD² : DC², jakož ihned potom bude dokázáno (výt.). Pročež AD² = 3 DC².",
+        "cs_mod": "Protože AC = 2 · CB, je celá úsečka AB trojnásobkem úsečky BC. Jak ale dokážeme níže v lemmatu, platí úměra AB : BC = AD² : DC², a tedy čtverec nad AD je trojnásobkem čtverce nad DC (AD² = 3 · DC²).",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "op_label": "Důkaz (c · 3/5)",
+        "grc_lat": "kai epei diplē estin hē AG tēs GB, triplē ara hē AB tēs BG. hōs de hē AB pros tēn BG, houtōs to apo tēs AD pros to apo tēs DG, hōs hexēs deichthēsetai. triplasion ara to apo tēs AD tou apo tēs DG.",
+        "claim": "Protože AC = 2 · CB, je celá úsečka AB trojnásobkem úsečky BC. Jak ale dokážeme níže v lemmatu, platí…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:CB",
+          "seg:CD",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentHexDec"
+        ],
+        "grc": "ἔστι δὲ καὶ τὸ ἀπὸ τῆς ΖΕ τοῦ ἀπὸ τῆς ΕΘ τριπλάσιον, καί ἐστιν ἴση ἡ ΔΓ τῇ ΕΘ· ἴση ἄρα καὶ ἡ ΔΑ τῇ ΕΖ.",
+        "en": "But the square on FE is also triple of the square on EH, [XIII. 12] and DC is equal to EH; therefore DA is also equal to EF.",
+        "cs": "Jest pak i FE² = 3 EH² (XIII. xii.) a DC = EH; tedy DA = EF.",
+        "cs_mod": "Podle XIII.12 je však i čtverec strany rovnostranného trojúhelníku FE trojnásobkem čtverce poloměru EH (FE² = 3 · EH²), a protože DC = EH, platí také DA = EF.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "op_label": "Důkaz (d · 4/5)",
+        "grc_lat": "esti de kai to apo tēs ZE tou apo tēs ETH triplasion, kai estin isē hē DG tēi ETH; isē ara kai hē DA tēi EZ.",
+        "claim": "Podle XIII.12 je však i čtverec strany rovnostranného trojúhelníku FE trojnásobkem čtverce poloměru…",
+        "focus": [
+          "seg:CD",
+          "seg:DA",
+          "seg:EH",
+          "seg:FE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equilateral",
+          "platonicSolid"
+        ],
+        "grc": "ἀλλὰ ἡ ΔΑ ἑκάστῃ τῶν ΚΕ, ΚΖ, ΚΗ ἐδείχθη ἴση· καὶ ἑκάστη ἄρα τῶν ΕΖ, ΖΗ, ΗΕ ἑκάστῃ τῶν ΚΕ, ΚΖ, ΚΗ ἐστιν ἴση· ἰσόπλευρα ἄρα ἐστὶ τὰ τέσσαρα τρίγωνα τὰ ΕΖΗ, ΚΕΖ, ΚΖΗ, ΚΕΗ. πυραμὶς ἄρα συνέσταται ἐκ τεσσάρων τριγώνων ἰσοπλεύρων, ἧς βάσις μέν ἐστι τὸ ΕΖΗ τρίγωνον, κορυφὴ δὲ τὸ Κ σημεῖον.",
+        "en": "But DA was proved equal to each of the straight lines KE, KF, KG; therefore each of the straight lines EF, FG, GE is also equal to each of the straight lines KE, KF, KG; therefore the four triangles EFG, KEF, KFG, KEG are equilateral. Therefore a pyramid has been constructed out of four equilateral triangles, the triangle EFG being its base and the point K its vertex.",
+        "cs": "Avšak bylo dokázáno, že DA = KE = KF = KG; pročež EF, FG, GE jsou stejné s KE, KF, KG. Tedy čtyři trojúhelníky EFG, KEF, KFG, KEG jsou stejnostranné. Pročež jehlan sestaven je ze čtyř stejnostranných trojúhelníkův a základnou jeho jest △EFG a temenem bod K.",
+        "cs_mod": "Bylo však již dokázáno, že DA se rovná každé z úseček KE, KF, KG; proto se i každá ze stran podstavy EF, FG, GE rovná každé z bočních hran KE, KF, KG, takže všechny čtyři trojúhelníky EFG, KEF, KFG, KEG jsou rovnostranné. Tím je ze čtyř rovnostranných trojúhelníků sestrojen pravidelný čtyřstěn (jehlan) o podstavě EFG a vrcholu K.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "op_label": "Důkaz (e · 5/5)",
+        "grc_lat": "alla hē DA hekastēi tōn KE, KZ, KĒ edeichthē isē; kai hekastē ara tōn EZ, ZĒ, ĒE hekastēi tōn KE, KZ, KĒ estin isē; isopleura ara esti ta tessara trigōna ta EZĒ, KEZ, KZĒ, KEĒ. pyramis ara synestatai ek tessarōn trigōnōn isopleurōn, hēs basis men esti to EZĒ trigōnon, koryphē de to K sēmeion.",
+        "claim": "Bylo však již dokázáno, že DA se rovná každé z úseček KE, KF, KG; proto se i každá ze stran podstavy…",
+        "focus": [
+          "tri:EFG",
+          "tri:KEF",
+          "tri:KEG",
+          "tri:KFG",
+          "seg:DA",
+          "seg:FE"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "sphereVol",
+          "platonicSolid"
+        ],
+        "grc": "δεῖ δὴ αὐτὴν καὶ σφαίρᾳ περιλαβεῖν τῇ δοθείσῃ καὶ δεῖξαι, ὅτι ἡ τῆς σφαίρας διάμετρος ἡμιολία ἐστὶ δυνάμει τῆς πλευρᾶς τῆς πυραμίδος.",
+        "en": "It is next required to comprehend it in the given sphere and to prove that the square on the diameter of the sphere is one and a half times the square on the side of the pyramid.",
+        "cs": "Má se ovšem též opsati danou kulí a dokázati, že čtverec kulového průměru jest půldruhakrát větší nežli čtverec strany jehlanové.",
+        "cs_mod": "Nyní je třeba tomuto čtyřstěnu opsat danou kouli a dokázat, že čtverec průměru koule je půldruhanásobkem čtverce hrany čtyřstěnu.",
+        "step": 10,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "dei dē autēn kai sphairai perilabein tēi dotheisēi kai deixai, hoti hē tēs sphairas diametros hēmiolia esti dynamei tēs pleuras tēs pyramidos.",
+        "claim": "Nyní je třeba tomuto čtyřstěnu opsat danou kouli a dokázat, že čtverec průměru koule je…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "transferSeg"
+        ],
+        "grc": "Ἐκβεβλήσθω γὰρ ἐπʼ εὐθείας τῇ ΚΘ εὐθεῖα ἡ ΘΛ, καὶ κείσθω τῇ ΓΒ ἴση ἡ ΘΛ.",
+        "en": "For let the straight line HL be produced in a straight line with KH, and let HL be made equal to CB.",
+        "cs": "Nuže prodlužme přímku KH přímým směrem, aby vznikla HL, a budiž HL = CB.",
+        "cs_mod": "Prodlužme úsečku KH v přímce za bod H na polopřímku HL a vytkněme na ní úsečku HL rovnou úsečce CB.",
+        "step": 11,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "Ekbeblēsthō gar ep' eutheias tēi KTH eutheia hē THL, kai keisthō tēi GB isē hē THL.",
+        "claim": "Prodlužme úsečku KH v přímce za bod H na polopřímku HL a vytkněme na ní úsečku HL rovnou úsečce CB.",
+        "focus": [
+          "seg:CB",
+          "seg:H",
+          "seg:HK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "meanProp",
+          "euclidAlt"
+        ],
+        "grc": "καὶ ἐπεί ἐστιν ὡς ἡ ΑΓ πρὸς τὴν ΓΔ, οὕτως ἡ ΓΔ πρὸς τὴν ΓΒ, ἴση δὲ ἡ μὲν ΑΓ τῇ ΚΘ, ἡ δὲ ΓΔ τῇ ΘΕ, ἡ δὲ ΓΒ τῇ ΘΛ, ἔστιν ἄρα ὡς ἡ ΚΘ πρὸς τὴν ΘΕ, οὕτως ἡ ΕΘ πρὸς τὴν ΘΛ· τὸ ἄρα ὑπὸ τῶν ΚΘ, ΘΛ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΕΘ.",
+        "en": "Now, since, as AC is to CD, so is CD to CB, [VI. 8, Por.] while AC is equal to KH, CD to HE, and CB to HL, therefore, as KH is to HE, so is EH to HL; therefore the rectangle KH, HL is equal to the square on EH. [VI. 17]",
+        "cs": "A ježto AC : CD = CD : CB a AC = KH, CD = HE a CB = HL, tedy KH : HE = EH : HL; pročež KH × HL = EH².",
+        "cs_mod": "Protože výška CD v pravoúhlém trojúhelníku splňuje úměru AC : CD = CD : CB (VI.8 důsl.) a zároveň AC = KH, CD = HE a CB = HL, platí i KH : HE = EH : HL; obdélník z úseček KH a HL se tedy rovná čtverci nad EH (VI.17).",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei estin hōs hē AG pros tēn GD, houtōs hē GD pros tēn GB, isē de hē men AG tēi KTH, hē de GD tēi THE, hē de GB tēi THL, estin ara hōs hē KTH pros tēn THE, houtōs hē ETH pros tēn THL; to ara hypo tōn KTH, THL ison esti tōi apo tēs ETH.",
+        "claim": "Protože výška CD v pravoúhlém trojúhelníku splňuje úměru AC : CD = CD : CB (VI.8 důsl.) a zároveň AC…",
+        "focus": [
+          "seg:AC",
+          "seg:CB",
+          "seg:CD",
+          "seg:EH",
+          "seg:HK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "thales",
+          "simAA"
+        ],
+        "grc": "καί ἐστιν ὀρθὴ ἑκατέρα τῶν ὑπὸ ΚΘΕ, ΕΘΛ γωνιῶν· τὸ ἄρα ἐπὶ τῆς ΚΛ γραφόμενον ἡμικύκλιον ἥξει καὶ διὰ τοῦ Ε ἐπειδήπερ ἐὰν ἐπιζεύξωμεν τὴν ΕΛ, ὀρθὴ γίνεται ἡ ὑπὸ ΛΕΚ γωνία διὰ τὸ ἰσογώνιον γίνεσθαι τὸ ΕΛΚ τρίγωνον ἑκατέρῳ τῶν ΕΛΘ, ΕΘΚ τριγώνων.",
+        "en": "And each of the angles KHE. EHL is right; therefore the semicircle described on KL will pass through E also. [cf. VI. 8, III. 31.]",
+        "cs": "A ∠KHE i EHL jsou pravé; tedy polokruh rýsovaný na KL půjde i bodem E [ježto právě spojením E s L tvoří se pravý ∠LEK tím, že vzniká △ELK s △ELH, EHK stejnoúhlý].",
+        "cs_mod": "Přitom oba úhly KHE a EHL jsou pravé; proto půlkruh opsaný nad průměrem KL projde i bodem E (neboť po spojení E s L je trojúhelník ELK podobný oběma trojúhelníkům ELH a EHK, takže úhel LEK je pravý, VI.8 a III.31).",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "kai estin orthē hekatera tōn hypo KTHE, ETHL gōniōn; to ara epi tēs KL graphomenon hēmikyklion hēxei kai dia tou E epeidēper ean epizeuxōmen tēn EL, orthē ginetai hē hypo LEK gōnia dia to isogōnion ginesthai to ELK trigōnon hekaterōi tōn ELTH, ETHK trigōnōn.",
+        "claim": "Přitom oba úhly KHE a EHL jsou pravé; proto půlkruh opsaný nad průměrem KL projde i bodem E (neboť po…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "sphereVol",
+          "thales"
+        ],
+        "grc": "ἐὰν δὴ μενούσης τῆς ΚΛ περιενεχθὲν τὸ ἡμικύκλιον εἰς τὸ αὐτὸ πάλιν ἀποκατασταθῇ, ὅθεν ἤρξατο φέρεσθαι, ἥξει καὶ διὰ τῶν Ζ, Η σημείων ἐπιζευγνυμένων τῶν ΖΛ, ΛΗ καὶ ὀρθῶν ὁμοίως γινομένων τῶν πρὸς τοῖς Ζ, Η γωνιῶν· καὶ ἔσται ἡ πυραμὶς σφαίρᾳ περιειλημμένη τῇ δοθείσῃ. ἡ γὰρ ΚΛ τῆς σφαίρας διάμετρος ἴση ἐστὶ τῇ τῆς δοθείσης σφαίρας διαμέτρῳ τῇ ΑΒ, ἐπειδήπερ τῇ μὲν ΑΓ ἴση κεῖται ἡ ΚΘ, τῇ δὲ ΓΒ ἡ ΘΛ.",
+        "en": "If then, KL remaining fixed, the semicircle be carried round and restored to the same position from which it began to be moved, it will also pass through the points F, G, since, if FL, LG be joined, the angles at F, G similarly become right angles; and the pyramid will be comprehended in the given sphere. For KL, the diameter of the sphere, is equal to the diameter AB of the given sphere, inasmuch as KH was made equal to AC, and HL to CB.",
+        "cs": "Když pak se kolem pevné osy KL polokruh otočí, až se opět vrátí do téhož postavení, odkud se počal otáčeti, bude procházeti i body F, G; a spojnicemi FL, LG podobně také vznikají při F, G úhly pravé; i bude jehlan danou kulí opsán. Neboť průměr kulový KL je stejný s průměrem AB koule dané, ježto právě za pravdu vzato, že KH = AC a CB = HL.",
+        "cs_mod": "Otočí-li se tedy půlkruh kolem pevné osy KL tak, až se vrátí do své výchozí polohy, vytvoří kouli (Def. XI.14) a projde i vrcholy F a G, neboť po sestrojení spojnic FL, LG vzniknou u vrcholů F, G rovněž pravé úhly. Čtyřstěn tak bude vepsán do dané koule, protože průměr koule KL se rovná průměru AB dané koule (neboť KH = AC a HL = CB).",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "ean dē menousēs tēs KL perienechthen to hēmikyklion eis to auto palin apokatastathēi, hothen ērxato pheresthai, hēxei kai dia tōn Z, Ē sēmeiōn epizeugnymenōn tōn ZL, LĒ kai orthōn homoiōs ginomenōn tōn pros tois Z, Ē gōniōn; kai estai hē pyramis sphairai perieilēmmenē tēi dotheisēi. hē gar KL tēs sphairas diametros isē esti tēi tēs dotheisēs sphairas diametrōi tēi AB, epeidēper tēi men AG isē keitai hē KTH, tēi de GB hē THL.",
+        "claim": "Otočí-li se tedy půlkruh kolem pevné osy KL tak, až se vrátí do své výchozí polohy, vytvoří kouli…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:CB",
+          "seg:HK"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "squareOn",
+          "platonicSolid"
+        ],
+        "grc": "λέγω δή, ὅτι ἡ τῆς σφαίρας διάμετρος ἡμιολία ἐστὶ δυνάμει τῆς πλευρᾶς τῆς πυραμίδος.",
+        "en": "I say next that the square on the diameter of the sphere is one and a half times the square on the side of the pyramid",
+        "cs": "Pravím již, že čtverec kulového průměru jest půldruhakrát větší nežli čtverec strany jehlanové.",
+        "cs_mod": "Tvrdím dále, že čtverec průměru koule se rovná půldruhanásobku čtverce hrany čtyřstěnu.",
+        "step": 15,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō dē, hoti hē tēs sphairas diametros hēmiolia esti dynamei tēs pleuras tēs pyramidos.",
+        "claim": "Tvrdím dále, že čtverec průměru koule se rovná půldruhanásobku čtverce hrany čtyřstěnu.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "componendo",
+          "simAA"
+        ],
+        "grc": "ἐπεὶ γὰρ διπλῆ ἐστιν ἡ ΑΓ τῆς ΓΒ, τριπλῆ ἄρα ἐστὶν ἡ ΑΒ τῆς ΒΓ· ἀναστρέψαντι ἡμιολία ἄρα ἐστὶν ἡ ΒΑ τῆς ΑΓ. ὡς δὲ ἡ ΒΑ πρὸς τὴν ΑΓ, οὕτως τὸ ἀπὸ τῆς ΒΑ πρὸς τὸ ἀπὸ τῆς ΑΔ ἐπειδήπερ ἐπιζευγνυμένης τῆς ΔΒ ἐστιν ὡς ἡ ΒΑ πρὸς τὴν ΑΔ, οὕτως ἡ ΔΑ πρὸς τὴν ΑΓ διὰ τὴν ὁμοιότητα τῶν ΔΑΒ, ΔΑΓ τριγώνων, καὶ εἶναι ὡς τὴν πρώτην πρὸς τὴν τρίτην, οὕτως τὸ ἀπὸ τῆς πρώτης πρὸς τὸ ἀπὸ τῆς δευτέρας.",
+        "en": "For, since AC is double of CB, therefore AB is triple of BC; and, convertendo, BA is one and a half times AC. But, as BA is to AC, so is the square on BA to the square on AD.",
+        "cs": "Neboť, ježto AC = 2 CB, tedy AB = 3 BC; pročež zvratně BA = 3/2 AC. A BA : AC = BA² : AD² [ježto právě, spojíme-li D s B, BA : AD = DA : AC pro podobnost △DAB a DAC a proto, že první veličina má se ke třetí jako čtverec z první ke čtverci z druhé (V. vým. 9.)].",
+        "cs_mod": "Protože totiž AC = 2 · CB, platí AB = 3 · BC, a obrácením poměru k doplňku dostáváme BA = (3/2) · AC. Avšak v jakém poměru je BA k AC, v takovém poměru je čtverec nad BA ke čtverci nad AD (neboť po spojení D s B jsou trojúhelníky DAB a DAC podobné, takže BA : AD = DA : AC, a tedy první veličina je ke třetí v dvojnásobném poměru jako čtverec první ke čtverci druhé, Def. V.9).",
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "epei gar diplē estin hē AG tēs GB, triplē ara estin hē AB tēs BG; anastrepsanti hēmiolia ara estin hē BA tēs AG. hōs de hē BA pros tēn AG, houtōs to apo tēs BA pros to apo tēs AD epeidēper epizeugnymenēs tēs DB estin hōs hē BA pros tēn AD, houtōs hē DA pros tēn AG dia tēn homoiotēta tōn DAB, DAG trigōnōn, kai einai hōs tēn prōtēn pros tēn tritēn, houtōs to apo tēs prōtēs pros to apo tēs deuteras.",
+        "claim": "Protože totiž AC = 2 · CB, platí AB = 3 · BC, a obrácením poměru k doplňku dostáváme BA = (3/2) · AC.…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:CB",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "squareOn"
+        ],
+        "grc": "ἡμιόλιον ἄρα καὶ τὸ ἀπὸ τῆς ΒΑ τοῦ ἀπὸ τῆς ΑΔ. καί ἐστιν ἡ μὲν ΒΑ ἡ τῆς δοθείσης σφαίρας διάμετρος, ἡ δὲ ΑΔ ἴση τῇ πλευρᾷ τῆς πυραμίδος.",
+        "en": "Therefore the square on BA is also one and a half times the square on AD. And BA is the diameter of the given sphere, and AD is equal to the side of the pyramid.",
+        "cs": "Tedy též BA² = 3/2 AD². A BA jest průměr dané koule, AD pak rovná se straně toho jehlanu.",
+        "cs_mod": "Proto je také čtverec nad BA půldruhanásobkem čtverce nad AD (BA² = 3/2 · AD²). Přitom BA je průměr dané koule a úsečka AD se rovná hraně čtyřstěnu.",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "hēmiolion ara kai to apo tēs BA tou apo tēs AD. kai estin hē men BA hē tēs dotheisēs sphairas diametros, hē de AD isē tēi pleurai tēs pyramidos.",
+        "claim": "Proto je také čtverec nad BA půldruhanásobkem čtverce nad AD (BA² = 3/2 · AD²). Přitom BA je průměr…",
+        "focus": [
+          "seg:AB",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "op_label": "Závěr věty (XIII.13)",
+        "tools": [
+          "platonicSolid",
+          "sphereVol"
+        ],
+        "grc": "ἡ ἄρα τῆς σφαίρας διάμετρος ἡμιολία ἐστὶ τῆς πλευρᾶς τῆς πυραμίδος· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the square on the diameter of the sphere is one and a half times the square on the side of the pyramid. Q. E. D.",
+        "cs": "Tedy čtverec průměru kulového jest půldruhakrát větší nežli čtverec strany jehlanové; což právě bylo dokázati.",
+        "cs_mod": "Čtverec průměru koule se tedy rovná půldruhanásobku čtverce hrany pravidelného čtyřstěnu; což bylo třeba dokázat.",
+        "step": 18,
+        "geom_step": 2,
+        "grc_lat": "hē ara tēs sphairas diametros hēmiolia esti tēs pleuras tēs pyramidos; hoper edei deixai.",
+        "claim": "Čtverec průměru koule se tedy rovná půldruhanásobku čtverce hrany pravidelného čtyřstěnu; což bylo…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "specification",
+        "op_label": "Lemma — vymezení tvrzení",
+        "tools": [
+          "meanProp",
+          "squareOn"
+        ],
+        "grc": "λῆμμα δεικτέον, ὅτι ἐστὶν ὡς ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ἀπὸ τῆς ΑΔ πρὸς τὸ ἀπὸ τῆς ΔΓ.",
+        "en": "Lemma. It is to be proved that, as AB is to BC, so is the square on AD to the square on DC.",
+        "cs": "Výtěžek. Má se dokázati, že AB : BC = AD² : DC².",
+        "cs_mod": "Lemma. Je třeba dokázat, že v jakém poměru je průměr AB k úseku BC, v takovém poměru je čtverec nad tětivou AD ke čtverci nad kolmicí DC (AB : BC = AD² : DC²).",
+        "step": 19,
+        "geom_step": 1,
+        "grc_lat": "lēmma deikteon, hoti estin hōs hē AB pros tēn BG, houtōs to apo tēs AD pros to apo tēs DG.",
+        "claim": "Lemma. Je třeba dokázat, že v jakém poměru je průměr AB k úseku BC, v takovém poměru je čtverec nad…",
+        "focus": [
+          "seg:AB",
+          "seg:CB",
+          "seg:CD",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Lemma — konstrukce",
+        "tools": [
+          "squareOn",
+          "parallel"
+        ],
+        "grc": "Ἐκκείσθω γὰρ ἡ τοῦ ἡμικυκλίου καταγραφή, καὶ ἐπεζεύχθω ἡ ΔΒ, καὶ ἀναγεγράφθω ἀπὸ τῆς ΑΓ τετράγωνον τὸ ΕΓ, καὶ συμπεπληρώσθω τὸ ΖΒ παραλληλόγραμμον.",
+        "en": "For let the figure of the semicircle be set out, let DB be joined, let the square EC be described on AC, and let the parallelogram FB be completed.",
+        "cs": "Mějme nárys polokruhu a veďme spojnici DB a sestrojme z AC čtverec EC a doplňme rovnoběžník FB.",
+        "cs_mod": "Nechť je narýsován uvedený půlkruh ADB, spojme body D a B, nad úsečkou AC sestrojme čtverec EC a doplňme obdélník (rovnoběžník) FB.",
+        "step": 20,
+        "geom_step": 2,
+        "grc_lat": "Ekkeisthō gar hē tou hēmikykliou katagraphē, kai epezeuchthō hē DB, kai anagegraphthō apo tēs AG tetragōnon to EG, kai sympeplērōsthō to ZB parallēlogrammon.",
+        "claim": "Nechť je narýsován uvedený půlkruh ADB, spojme body D a B, nad úsečkou AC sestrojme čtverec EC a…",
+        "focus": [
+          "tri:ADB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Lemma — důkaz (a · 1/3)",
+        "tools": [
+          "simAA",
+          "meanProp"
+        ],
+        "grc": "ἐπεὶ οὖν διὰ τὸ ἰσογώνιον εἶναι τὸ ΔΑΒ τρίγωνον τῷ ΔΑΓ τριγώνῳ ἐστὶν ὡς ἡ ΒΑ πρὸς τὴν ΑΔ, οὕτως ἡ ΔΑ πρὸς τὴν ΑΓ, τὸ ἄρα ὑπὸ τῶν ΒΑ, ΑΓ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΑΔ.",
+        "en": "Since then, because the triangle DAB is equiangular with the triangle DAC, as BA is to AD, so is DA to AC, [VI. 8, VI. 4] therefore the rectangle BA, AC is equal to the square on AD. [VI. 17]",
+        "cs": "Ježto tedy proto, že △DAB je stejnoúhlý s DAC, BA : AD = DA : AC, tedy BA × AC = AD².",
+        "cs_mod": "Jelikož je pravoúhlý trojúhelník DAB podobný (stejnoúhlý) s trojúhelníkem DAC, platí úměra BA : AD = DA : AC (VI.8, VI.4), a tedy obdélník ze stran BA a AC se rovná čtverci nad AD (VI.17).",
+        "step": 21,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@21",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "grc_lat": "epei oun dia to isogōnion einai to DAB trigōnon tōi DAG trigōnōi estin hōs hē BA pros tēn AD, houtōs hē DA pros tēn AG, to ara hypo tōn BA, AG ison esti tōi apo tēs AD.",
+        "claim": "Jelikož je pravoúhlý trojúhelník DAB podobný (stejnoúhlý) s trojúhelníkem DAC, platí úměra BA : AD =…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Lemma — důkaz (b · 2/3)",
+        "tools": [
+          "euclidAlg",
+          "ratioTrans"
+        ],
+        "grc": "καὶ ἐπεί ἐστιν ὡς ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ΕΒ πρὸς τὸ ΒΖ, καί ἐστι τὸ μὲν ΕΒ τὸ ὑπὸ τῶν ΒΑ, ΑΓ· ἴση γὰρ ἡ ΕΑ τῇ ΑΓ· τὸ δὲ ΒΖ τὸ ὑπὸ τῶν ΑΓ, ΓΒ, ὡς ἄρα ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ὑπὸ τῶν ΒΑ, ΑΓ πρὸς τὸ ὑπὸ τῶν ΑΓ, ΓΒ.",
+        "en": "And since, as AB is to BC, so is EB to BF, [VI. 1] and EB is the rectangle BA, AC, for EA is equal to AC, and BF is the rectangle AC, CB, therefore, as AB is to BC, so is the rectangle BA, AC to the rectangle AC, CB.",
+        "cs": "A poněvadž AB : BC = EB : BF a EB = BA × AC, neboť EA = AC, a BF = AC × CB, tedy AB : BC = BA × AC : AC × CB.",
+        "cs_mod": "A protože obdélníky o společné výšce jsou v poměru svých základen, platí AB : BC = EB : BF (VI.1); přitom EB je obdélník BA × AC (neboť EA = AC) a BF je obdélník AC × CB, takže AB : BC = (BA × AC) : (AC × CB).",
+        "step": 22,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@21",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "grc_lat": "kai epei estin hōs hē AB pros tēn BG, houtōs to EB pros to BZ, kai esti to men EB to hypo tōn BA, AG; isē gar hē EA tēi AG; to de BZ to hypo tōn AG, GB, hōs ara hē AB pros tēn BG, houtōs to hypo tōn BA, AG pros to hypo tōn AG, GB.",
+        "claim": "A protože obdélníky o společné výšce jsou v poměru svých základen, platí AB : BC = EB : BF (VI.1);…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:CB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Lemma — důkaz (c · 3/3)",
+        "tools": [
+          "thales",
+          "meanProp"
+        ],
+        "grc": "καί ἐστι τὸ μὲν ὑπὸ τῶν ΒΑ, ΑΓ ἴσον τῷ ἀπὸ τῆς ΑΔ, τὸ δὲ ὑπὸ τῶν ΑΓΒ ἴσον τῷ ἀπὸ τῆς ΔΓ· ἡ γὰρ ΔΓ κάθετος τῶν τῆς βάσεως τμημάτων τῶν ΑΓ, ΓΒ μέση ἀνάλογόν ἐστι διὰ τὸ ὀρθὴν εἶναι τὴν ὑπὸ ΑΔΒ.",
+        "en": "And the rectangle BA, AC is equal to the square on AD, and the rectangle AC, CB to the square on DC, for the perpendicular DC is a mean proportional between the segments AC, CB of the base, because the angle ADB is right. [VI. 8, Por.]",
+        "cs": "I jest BA × AC = AD² a AC × CB = DC², neboť kolmice DC je střední úměrnou úseček základny AC, CB, jelikož ∠ADB jest pravý.",
+        "cs_mod": "Obdélník BA × AC se však rovná čtverci nad AD a obdélník AC × CB se rovná čtverci nad DC, neboť výška DC je střední úměrnou mezi úseky přepony AC a CB, protože úhel ADB v půlkruhu je pravý (III.31, VI.8 důsl.).",
+        "step": 23,
+        "geom_step": 2,
+        "orig_group": "XIII.13#proof@21",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "grc_lat": "kai esti to men hypo tōn BA, AG ison tōi apo tēs AD, to de hypo tōn AGB ison tōi apo tēs DG; hē gar DG kathetos tōn tēs baseōs tmēmatōn tōn AG, GB mesē analogon esti dia to orthēn einai tēn hypo ADB.",
+        "claim": "Obdélník BA × AC se však rovná čtverci nad AD a obdélník AC × CB se rovná čtverci nad DC, neboť výška…",
+        "focus": [
+          "tri:ADB",
+          "seg:AB",
+          "seg:AC",
+          "seg:CB",
+          "seg:CD",
+          "seg:DA"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "op_label": "Lemma — závěr (XIII.13)",
+        "tools": [
+          "ratioTrans",
+          "squareOn"
+        ],
+        "grc": "ὡς ἄρα ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ἀπὸ τῆς ΑΔ πρὸς τὸ ἀπὸ τῆς ΔΓ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore, as AB is to BC, so is the square on AD to the square on DC. Q. E. D.",
+        "cs": "Pročež AB : BC = AD² : DC²; což právě bylo dokázati.",
+        "cs_mod": "Platí tedy úměra AB : BC = AD² : DC²; což bylo třeba dokázat.",
+        "step": 24,
+        "geom_step": 2,
+        "grc_lat": "hōs ara hē AB pros tēn BG, houtōs to apo tēs AD pros to apo tēs DG; hoper edei deixai.",
+        "claim": "Platí tedy úměra AB : BC = AD² : DC²; což bylo třeba dokázat.",
+        "focus": [
+          "seg:AB",
+          "seg:CB",
+          "seg:CD",
+          "seg:DA"
+        ]
+      }
+    ],
+    "title_en": "To construct a pyramid, to comprehend it in a given sphere, and to prove that the square on the diameter of the sphere is one and a half times the square on the side of the pyramid.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:C",
+        "seg:CB",
+        "seg:CD",
+        "seg:DA",
+        "seg:EH",
+        "seg:FE",
+        "seg:FG",
+        "seg:H",
+        "seg:HF",
+        "seg:HG",
+        "seg:HK",
+        "seg:KE",
+        "seg:KF",
+        "seg:KG"
+      ],
+      "circles": [
+        "circle:O,R|Koule"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ADB",
+        "tri:EFG",
+        "tri:KEF",
+        "tri:KEG",
+        "tri:KFG"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "IV.2",
+        "III.1",
+        "XI.12",
+        "Def.XI.3",
+        "I.4",
+        "XIII.12",
+        "VI.8",
+        "VI.17",
+        "III.31",
+        "VI.4",
+        "VI.1"
+      ],
+      "hidden_or_axiomatic": [
+        "XI.21 (součet stěnových úhlů < 360°)"
+      ]
+    },
+    "negative_conditions": [
+      "Podle XI.21 musí součet stěnových úhlů v každém vrcholu pravidelného mnohostěnu být přísně menší než 360°."
+    ]
+  },
+  {
+    "id": "XIII.14",
+    "book": 13,
+    "number": 14,
+    "roman": "XIV",
+    "kind": "construction",
+    "title_cs": "Sestrojit pravidelný osmistěn, opsat mu danou kouli jako v předchozí větě a dokázat, že čtverec průměru koule se rovná dvojnásobku čtverce hrany osmistěnu (d² = 2 · a₈²).",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "2. Platónské těleso — pravidelný osmistěn (XIII.14)",
+        "text": "Pravidelný osmistěn (oktaedr) vzniká jako dvojitý čtyřboký jehlan nad rovníkovým čtvercem EFGH se dvěma polárními vrcholy L, M. Jeho tělesová úhlopříčka LM splývá s průměrem opsané koule d, takže d² = 2·a₈², tj. a₈ = d/√2."
+      },
+      {
+        "step": 2,
+        "source": "Střed čtverce K a kolmost úhlopříček",
+        "text": "Eukleidés mlčky označuje písmenem K průsečík úhlopříček HF a EG čtverce EFGH a v kroku 4 využívá jeho elementární vlastnosti (KE = KF = KG = KH a ∠EKH = 90°), které plynou přímo ze shodnosti rovnoramenných pravoúhlých trojúhelníků ve čtverci."
+      },
+      {
+        "step": 8,
+        "source": "Souosé rovníkové řezy osmistěnu",
+        "text": "Všech šest vrcholů E, F, G, H, L, M osmistěnu má od středu K stejnou vzdálenost R = d/2. Každá dvojice protějších vrcholů tak určuje průměr opsané koule a zbývající čtyři vrcholy tvoří čtverec vepsaný do hlavní kružnice koule."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "platonicSolid",
+          "sphereVol"
+        ],
+        "grc": "ὀκτάεδρον συστήσασθαι καὶ σφαίρᾳ περιλαβεῖν, ᾗ καὶ τὰ πρότερα, καὶ δεῖξαι, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει διπλασία ἐστὶ τῆς πλευρᾶς τοῦ ὀκταέδρου.",
+        "en": "To construct an octahedron and comprehend it in a sphere, as in the preceding case; and to prove that the square on the diameter of the sphere is double of the square on the side of the octahedron.",
+        "cs": "Sestroj osmistěn a opiš kulí, jako již dříve, a dokaž, že čtverec kulového průměru je dvakrát větší nežli čtverec strany osmistěnové.",
+        "cs_mod": "Sestrojit pravidelný osmistěn, opsat mu danou kouli jako v předchozí větě a dokázat, že čtverec průměru koule se rovná dvojnásobku čtverce hrany osmistěnu (d² = 2 · a₈²).",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.14)",
+        "grc_lat": "oktaedron systēsasthai kai sphairai perilabein, hēi kai ta protera, kai deixai, hoti hē tēs sphairas diametros dynamei diplasia esti tēs pleuras tou oktaedrou.",
+        "claim": "Sestrojit pravidelný osmistěn, opsat mu danou kouli jako v předchozí větě a dokázat, že čtverec…",
+        "focus": [
+          "seg:AB",
+          "seg:C",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "bisectSeg",
+          "compass"
+        ],
+        "grc": "Ἐκκείσθω ἡ τῆς δοθείσης σφαίρας διάμετρος ἡ ΑΒ, καὶ τετμήσθω δίχα κατὰ τὸ Γ, καὶ γεγράφθω ἐπὶ τῆς ΑΒ ἡμικύκλιον τὸ ΑΔΒ, καὶ ἤχθω ἀπὸ τοῦ Γ τῇ ΑΒ πρὸς ὀρθὰς ἡ ΓΔ, καὶ ἐπεζεύχθω ἡ ΔΒ,",
+        "en": "Let the diameter AB of the given sphere be set out, and let it be bisected at C; let the semicircle ADB be described on AB, let CD be drawn from C at right angles to AB, let DB be joined;",
+        "cs": "Za průměr dané koule mějmež AB a rozpolme jej v C a narýsujme na AB polokruh ADB a vztyčme v C na AB kolmici CD a veďme spojnici DB;",
+        "cs_mod": "Nechť je dán průměr AB dané koule a nechť je v bodě C rozpůlen; nad průměrem AB opišme půlkruh ADB, v bodě C vztyčme kolmici CD k AB a spojme body D a B.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "Ekkeisthō hē tēs dotheisēs sphairas diametros hē AB, kai tetmēsthō dicha kata to G, kai gegraphthō epi tēs AB hēmikyklion to ADB, kai ēchthō apo tou G tēi AB pros orthas hē GD, kai epezeuchthō hē DB,",
+        "claim": "Nechť je dán průměr AB dané koule a nechť je v bodě C rozpůlen; nad průměrem AB opišme půlkruh ADB, v…",
+        "focus": [
+          "tri:ADB",
+          "seg:AB",
+          "seg:C",
+          "seg:CD",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "squareOn",
+          "ruler"
+        ],
+        "grc": "καὶ ἐκκείσθω τετράγωνον τὸ ΕΖΗΘ ἴσην ἔχον ἑκάστην τῶν πλευρῶν τῇ ΔΒ, καὶ ἐπεζεύχθωσαν αἱ ΘΖ, ΕΗ,",
+        "en": "let the square EFGH, having each of its sides equal to DB, be set out, let HF, EG be joined,",
+        "cs": "i mějme čtverec EFGH, aby každá strana jeho byla stejná s DB, a veďme spojnice HF, EG",
+        "cs_mod": "Sestrojme čtverec EFGH, jehož každá strana se rovná úsečce DB, a narýsujme jeho úhlopříčky HF a EG (protínající se ve středu K).",
+        "step": 2,
+        "geom_step": 2,
+        "orig_group": "XIII.14#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "kai ekkeisthō tetragōnon to EZĒTh isēn echon hekastēn tōn pleurōn tēi DB, kai epezeuchthōsan hai THZ, EĒ,",
+        "claim": "Sestrojme čtverec EFGH, jehož každá strana se rovná úsečce DB, a narýsujme jeho úhlopříčky HF a EG…",
+        "focus": [
+          "tri:EFGH",
+          "seg:DB",
+          "seg:EG",
+          "seg:HF",
+          "seg:K"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planePerp",
+          "transferSeg"
+        ],
+        "grc": "καὶ ἀνεστάτω ἀπὸ τοῦ Κ σημείου τῷ τοῦ ΕΖΗΘ τετραγώνου ἐπιπέδῳ πρὸς ὀρθὰς εὐθεῖα ἡ ΚΛ καὶ διήχθω ἐπὶ τὰ ἕτερα μέρη τοῦ ἐπιπέδου ὡς ἡ ΚΜ, καὶ ἀφῃρήσθω ἀφʼ ἑκατέρας τῶν ΚΛ, ΚΜ μιᾷ τῶν ΕΚ, ΖΚ, ΗΚ, ΘΚ ἴση ἑκατέρα τῶν ΚΛ, ΚΜ, καὶ ἐπεζεύχθωσαν αἱ ΛΕ, ΛΖ, ΛΗ, ΛΘ, ΜΕ, ΜΖ, ΜΗ, ΜΘ.",
+        "en": "from the point K let the straight line KL be set up at right angles to the plane of the square EFGH [XI. 12], and let it be carried through to the other side of the plane, as KM; from the straight lines KL, KM let KL, KM be respectively cut off equal to one of the straight lines EK, FK, GK, HK, and let LE, LF, LG, LH, ME, MF, MG, MH be joined.",
+        "cs": "a postavme v bodě K na rovině čtverce EFGH kolmici KL a prodlužme ji na druhou stranu roviny, aby vznikla KM, a od každé z přímek KL, KM odřízněme úsečky KL, KM rovné některé z přímek EK, FK, GK, HK a veďme spojnice LE, LF, LG, LH, ME, MF, MG, MH.",
+        "cs_mod": "V průsečíku úhlopříček K vztyčme přímku KL kolmou k rovině čtverce EFGH (XI.12) a prodlužme ji na opačnou stranu roviny jako polopřímku KM; na obou stranách vytkněme úsečky KL a KM rovné polovině úhlopříčky (tedy jedné ze shodných úseček EK, FK, GK, HK) a spojme vrcholy L a M se všemi vrcholy čtverce: LE, LF, LG, LH a ME, MF, MG, MH.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XIII.14#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "kai anestatō apo tou K sēmeiou tōi tou EZĒTh tetragōnou epipedōi pros orthas eutheia hē KL kai diēchthō epi ta hetera merē tou epipedou hōs hē KM, kai aphēirēsthō aph' hekateras tōn KL, KM miai tōn EK, ZK, ĒK, THK isē hekatera tōn KL, KM, kai epezeuchthōsan hai LE, LZ, LĒ, LTH, ME, MZ, MĒ, MTH.",
+        "claim": "V průsečíku úhlopříček K vztyčme přímku KL kolmou k rovině čtverce EFGH (XI.12) a prodlužme ji na…",
+        "focus": [
+          "tri:EFGH",
+          "seg:EK",
+          "seg:FK",
+          "seg:GK",
+          "seg:HK",
+          "seg:K"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras",
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΚΕ τῇ ΚΘ, καί ἐστιν ὀρθὴ ἡ ὑπὸ ΕΚΘ γωνία, τὸ ἄρα ἀπὸ τῆς ΘΕ διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΕΚ. πάλιν, ἐπεὶ ἴση ἐστὶν ἡ ΛΚ τῇ ΚΕ, καί ἐστιν ὀρθὴ ἡ ὑπὸ ΛΚΕ γωνία, τὸ ἄρα ἀπὸ τῆς ΕΛ διπλάσιόν ἐστι τοῦ ἀπὸ ΕΚ.",
+        "en": "Then, since KE is equal to KH, and the angle EKH is right, therefore the square on HE is double of the square on EK. [I. 47] Again, since LK is equal to KE, and the angle LKE is right, therefore the square on EL is double of the square on EK. [id.]",
+        "cs": "A ježto KE = KH a ∠EKH = R, tedy HE² = 2 EK². Dále, ježto LK = KE a ∠LKE = R, tedy EL² = 2 EK².",
+        "cs_mod": "Protože ve čtverci platí KE = KH a úhlopříčky svírají pravý úhel EKH, je podle Pythagorovy věty (I.47) čtverec nad HE dvojnásobkem čtverce nad EK. A protože také LK = KE a úhel LKE je pravý, je rovněž čtverec nad EL dvojnásobkem čtverce nad EK.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XIII.14#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei isē estin hē KE tēi KTH, kai estin orthē hē hypo EKTH gōnia, to ara apo tēs THE diplasion esti tou apo tēs EK. palin, epei isē estin hē LK tēi KE, kai estin orthē hē hypo LKE gōnia, to ara apo tēs EL diplasion esti tou apo EK.",
+        "claim": "Protože ve čtverci platí KE = KH a úhlopříčky svírají pravý úhel EKH, je podle Pythagorovy věty…",
+        "focus": [
+          "tri:EKH",
+          "tri:LKE",
+          "seg:EK",
+          "seg:HK",
+          "seg:KL",
+          "seg:LE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equilateral"
+        ],
+        "grc": "ἐδείχθη δὲ καὶ τὸ ἀπὸ τῆς ΘΕ διπλάσιον τοῦ ἀπὸ τῆς ΕΚ· τὸ ἄρα ἀπὸ τῆς ΛΕ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΕΘ· ἴση ἄρα ἐστὶν ἡ ΛΕ τῇ ΕΘ. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΛΘ τῇ ΘΕ ἐστιν ἴση· ἰσόπλευρον ἄρα ἐστὶ τὸ ΛΕΘ τρίγωνον.",
+        "en": "But the square on HE was also proved double of the square on EK; therefore the square on LE is equal to the square on EH; therefore LE is equal to EH. For the same reason LH is also equal to HE; therefore the triangle LEH is equilateral.",
+        "cs": "Bylo pak dokázáno, že též HE² = 2 EK²; pročež LE² = EH²; proto LE = EH. Z téže příčiny ovšem i LH = HE; tedy △LEH je stejnostranný.",
+        "cs_mod": "Bylo však již dokázáno, že i čtverec nad HE je dvojnásobkem čtverce nad EK; proto se čtverec nad LE rovná čtverci nad EH, a tedy LE = EH. Ze stejného důvodu platí i LH = HE, takže trojúhelník LEH je rovnostranný.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XIII.14#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "edeichthē de kai to apo tēs THE diplasion tou apo tēs EK; to ara apo tēs LE ison esti tōi apo tēs ETH; isē ara estin hē LE tēi ETH. dia ta auta dē kai hē LTH tēi THE estin isē; isopleuron ara esti to LETH trigōnon.",
+        "claim": "Bylo však již dokázáno, že i čtverec nad HE je dvojnásobkem čtverce nad EK; proto se čtverec nad LE…",
+        "focus": [
+          "tri:LEH",
+          "seg:EK",
+          "seg:LE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "platonicSolid"
+        ],
+        "grc": "ὁμοίως δὴ δείξομεν, ὅτι καὶ ἕκαστον τῶν λοιπῶν τριγώνων, ὧν βάσεις μέν εἰσιν αἱ τοῦ ΕΖΗΘ τετραγώνου πλευραί, κορυφαὶ δὲ τὰ Λ, Μ σημεῖα, ἰσόπλευρόν ἐστιν· ὀκτάεδρον ἄρα συνέσταται ὑπὸ ὀκτὼ τριγώνων ἰσοπλεύρων περιεχόμενον.",
+        "en": "Similarly we can prove that each of the remaining triangles of which the sides of the square EFGH are the bases, and the points L, M the vertices, is equilateral; therefore an octahedron has been constructed which is contained by eight equilateral triangles.",
+        "cs": "Podobně zajisté dokážeme, že též každý z ostatních trojúhelníků, jejichž základnami jsou strany čtverce EFGH a vrcholy body L, M, je stejnostranný; sestaven je tedy osmistěn, omezený osmi stejnostrannými trojúhelníky.",
+        "cs_mod": "Stejným způsobem dokážeme, že rovnostranný je i každý ze zbývajících sedmi trojúhelníků, jejichž základnami jsou strany čtverce EFGH a vrcholy body L a M. Tím je sestrojen pravidelný osmistěn omezený osmi rovnostrannými trojúhelníky.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.14#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "homoiōs dē deixomen, hoti kai hekaston tōn loipōn trigōnōn, hōn baseis men eisin hai tou EZĒTh tetragōnou pleurai, koryphai de ta L, M sēmeia, isopleuron estin; oktaedron ara synestatai hypo oktō trigōnōn isopleurōn periechomenon.",
+        "claim": "Stejným způsobem dokážeme, že rovnostranný je i každý ze zbývajících sedmi trojúhelníků, jejichž…",
+        "focus": [
+          "tri:EFGH"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "sphereVol",
+          "platonicSolid"
+        ],
+        "grc": "δεῖ δὴ αὐτὸ καὶ σφαίρᾳ περιλαβεῖν τῇ δοθείσῃ καὶ δεῖξαι, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει διπλασίων ἐστὶ τῆς τοῦ ὀκταέδρου πλευρᾶς.",
+        "en": "It is next required to comprehend it in the given sphere, and to prove that the square on the diameter of the sphere is double of the square on the side of the octahedron.",
+        "cs": "Má se ovšem také opsati danou kulí a dokázati, že čtverec kulového průměru je dvakrát větší nežli čtverec strany osmistěnové.",
+        "cs_mod": "Nyní je třeba tomuto osmistěnu opsat danou kouli a dokázat, že čtverec průměru koule je dvojnásobkem čtverce hrany osmistěnu.",
+        "step": 7,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "dei dē auto kai sphairai perilabein tēi dotheisēi kai deixai, hoti hē tēs sphairas diametros dynamei diplasiōn esti tēs tou oktaedrou pleuras.",
+        "claim": "Nyní je třeba tomuto osmistěnu opsat danou kouli a dokázat, že čtverec průměru koule je dvojnásobkem…",
+        "focus": [
+          "seg:AB",
+          "seg:C",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "compass",
+          "sphereVol"
+        ],
+        "grc": "ἐπεὶ γὰρ αἱ τρεῖς αἱ ΛΚ, ΚΜ, ΚΕ ἴσαι ἀλλήλαις εἰσίν, τὸ ἄρα ἐπὶ τῆς ΛΜ γραφόμενον ἡμικύκλιον ἥξει καὶ διὰ τοῦ Ε. καὶ διὰ τὰ αὐτά, ἐὰν μενούσης τῆς ΛΜ περιενεχθὲν τὸ ἡμικύκλιον εἰς τὸ αὐτὸ ἀποκατασταθῇ, ὅθεν ἤρξατο φέρεσθαι, ἥξει καὶ διὰ τῶν Ζ, Η, Θ σημείων, καὶ ἔσται σφαίρᾳ περιειλημμένον τὸ ὀκτάεδρον.",
+        "en": "For, since the three straight lines LK, KM, KE are equal to one another, therefore the semicircle described on LM will also pass through E. And for the same reason, if, LM remaining fixed, the semicircle be carried round and restored to the same position from which it began to be moved, it will also pass through the points F, G, H, and the octahedron will have been comprehended in a sphere.",
+        "cs": "Ježto tedy tři přímky LK, KM, KE jsou navzájem stejné, tedy polokruh rýsovaný na LM půjde též bodem E. A z téže příčiny, když se polokruh ten otočí kolem pevné osy LM, až se vrátí do téhož postavení, odkud se počal otáčeti, bude procházeti též body F, G, H, a osmistěn bude opsán kulí.",
+        "cs_mod": "Protože totiž tři úsečky LK, KM a KE jsou si navzájem rovny, projde půlkruh se středem K opsaný nad průměrem LM také vrcholem E. Ze stejného důvodu, otočí-li se tento půlkruh kolem pevné osy LM až zpět do své výchozí polohy, projde také vrcholy F, G, H a osmistěn bude vepsán do koule.",
+        "step": 8,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "epei gar hai treis hai LK, KM, KE isai allēlais eisin, to ara epi tēs LM graphomenon hēmikyklion hēxei kai dia tou E. kai dia ta auta, ean menousēs tēs LM perienechthen to hēmikyklion eis to auto apokatastathēi, hothen ērxato pheresthai, hēxei kai dia tōn Z, Ē, TH sēmeiōn, kai estai sphairai perieilēmmenon to oktaedron.",
+        "claim": "Protože totiž tři úsečky LK, KM a KE jsou si navzájem rovny, projde půlkruh se středem K opsaný nad…",
+        "focus": [
+          "seg:EK",
+          "seg:K",
+          "seg:KL",
+          "seg:KM"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "λέγω δή, ὅτι καὶ τῇ δοθείσῃ.",
+        "en": "I say next that it is also comprehended in the given sphere.",
+        "cs": "Pravím již, že také danou.",
+        "cs_mod": "Tvrdím dále, že tato opsaná koule je shodná s danou koulí.",
+        "step": 9,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō dē, hoti kai tēi dotheisēi.",
+        "claim": "Tvrdím dále, že tato opsaná koule je shodná s danou koulí.",
+        "focus": [
+          "seg:AB",
+          "seg:C",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS",
+          "pythagoras"
+        ],
+        "grc": "ἐπεὶ γὰρ ἴση ἐστὶν ἡ ΛΚ τῇ ΚΜ, κοινὴ δὲ ἡ ΚΕ, καὶ γωνίας ὀρθὰς περιέχουσιν, βάσις ἄρα ἡ ΛΕ βάσει τῇ ΕΜ ἐστιν ἴση. καὶ ἐπεὶ ὀρθή ἐστιν ἡ ὑπὸ ΛΕΜ γωνία· ἐν ἡμικυκλίῳ γάρ· τὸ ἄρα ἀπὸ τῆς ΛΜ διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΛΕ.",
+        "en": "For, since LK is equal to KM, while KE is common, and they contain right angles, therefore the base LE is equal to the base EM. [I. 4] And, since the angle LEM is right, for it is in a semicircle, [III. 31] therefore the square on LM is double of the square on LE. [I. 47]",
+        "cs": "Neboť, ježto LK = KM a společná KE a svírají pravé úhly, tedy základna LE = EM. A ježto ∠LEM = R, neboť je v polokruhu, tedy LM² = 2 LE².",
+        "cs_mod": "Jelikož totiž LK = KM, odvěsna KE je společná a obě dvojice svírají pravé úhly, rovná se přepona LE přeponě EM (I.4). A protože obvodový úhel LEM nad průměrem půlkruhu je podle Thaletovy věty pravý (III.31), je podle Pythagorovy věty čtverec nad LM dvojnásobkem čtverce nad LE (LM² = 2 · LE², I.47).",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XIII.14#proof@10",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "epei gar isē estin hē LK tēi KM, koinē de hē KE, kai gōnias orthas periechousin, basis ara hē LE basei tēi EM estin isē. kai epei orthē estin hē hypo LEM gōnia; en hēmikykliōi gar; to ara apo tēs LM diplasion esti tou apo tēs LE.",
+        "claim": "Jelikož totiž LK = KM, odvěsna KE je společná a obě dvojice svírají pravé úhly, rovná se přepona LE…",
+        "focus": [
+          "seg:EK",
+          "seg:KL",
+          "seg:KM",
+          "seg:LE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "meanProp",
+          "simAA"
+        ],
+        "grc": "πάλιν, ἐπεὶ ἴση ἐστὶν ἡ ΑΓ τῇ ΓΒ, διπλασία ἐστὶν ἡ ΑΒ τῆς ΒΓ. ὡς δὲ ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ἀπὸ τῆς ΑΒ πρὸς τὸ ἀπὸ τῆς ΒΔ· διπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΒΔ.",
+        "en": "Again, since AC is equal to CB, AB is double of BC. But, as AB is to BC, so is the square on AB to the square on BD; therefore the square on AB is double of the square on BD.",
+        "cs": "Dále, ježto AC = CB, jest AB = 2 BC. A AB : BC = AB² : BD² (VI. viii., V. vým. 9.); tedy AB² = 2 BD².",
+        "cs_mod": "Dále, protože v půlkruhu dané koule platí AC = CB, je průměr AB dvojnásobkem úsečky BC. V jakém poměru je však AB k BC, v takovém poměru je čtverec nad AB ke čtverci nad BD (VI.8, Def. V.9), a proto je čtverec nad AB dvojnásobkem čtverce nad BD (AB² = 2 · BD²).",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XIII.14#proof@10",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "palin, epei isē estin hē AG tēi GB, diplasia estin hē AB tēs BG. hōs de hē AB pros tēn BG, houtōs to apo tēs AB pros to apo tēs BD; diplasion ara esti to apo tēs AB tou apo tēs BD.",
+        "claim": "Dále, protože v půlkruhu dané koule platí AC = CB, je průměr AB dvojnásobkem úsečky BC. V jakém…",
+        "focus": [
+          "seg:AB",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "squareOn",
+          "ratioTrans"
+        ],
+        "grc": "ἐδείχθη δὲ καὶ τὸ ἀπὸ τῆς ΛΜ διπλάσιον τοῦ ἀπὸ τῆς ΛΕ. καί ἐστιν ἴσον τὸ ἀπὸ τῆς ΔΒ τῷ ἀπὸ τῆς ΛΕ· ἴση γὰρ κεῖται ἡ ΕΘ τῇ ΔΒ. ἴσον ἄρα καὶ τὸ ἀπὸ τῆς ΑΒ τῷ ἀπὸ τῆς ΛΜ· ἴση ἄρα ἡ ΑΒ τῇ ΛΜ. καί ἐστιν ἡ ΑΒ ἡ τῆς δοθείσης σφαίρας διάμετρος· ἡ ΛΜ ἄρα ἴση ἐστὶ τῇ τῆς δοθείσης σφαίρας διαμέτρῳ.",
+        "en": "But the square on LM was also proved double of the square on LE. And the square on DB is equal to the square on LE, for EH was made equal to DB. Therefore the square on AB is also equal to the square on LM; therefore AB is equal to LM. And AB is the diameter of the given sphere; therefore LM is equal to the diameter of the given sphere.",
+        "cs": "Bylo však dokázáno, že též LM² = 2 LE². Také DB² = LE², neboť EH (= EL) vzali jsme za stejnou s DB. Tedy též AB² = LM²; pročež AB = LM. I jest AB průměr dané koule; a tak LM se rovná průměru koule dané.",
+        "cs_mod": "Bylo však již dokázáno, že také LM² = 2 · LE². Přitom platí DB² = LE², neboť strana čtverce EH (rovná hraně LE) byla zvolena rovná úsečce DB. Proto se i čtverec nad AB rovná čtverci nad LM, odkud AB = LM. A protože AB je průměr dané koule, rovná se průměr LM průměru dané koule.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XIII.14#proof@10",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "edeichthē de kai to apo tēs LM diplasion tou apo tēs LE. kai estin ison to apo tēs DB tōi apo tēs LE; isē gar keitai hē ETH tēi DB. ison ara kai to apo tēs AB tōi apo tēs LM; isē ara hē AB tēi LM. kai estin hē AB hē tēs dotheisēs sphairas diametros; hē LM ara isē esti tēi tēs dotheisēs sphairas diametrōi.",
+        "claim": "Bylo však již dokázáno, že také LM² = 2 · LE². Přitom platí DB² = LE², neboť strana čtverce EH (rovná…",
+        "focus": [
+          "seg:AB",
+          "seg:DB",
+          "seg:LE"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "platonicSolid",
+          "sphereVol"
+        ],
+        "grc": "περιείληπται ἄρα τὸ ὀκτάεδρον τῇ δοθείσῃ σφαίρᾳ. καὶ συναποδέδεικται, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει διπλασίων ἐστὶ τῆς τοῦ ὀκταέδρου πλευρᾶς· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the octahedron has been comprehended in the given sphere, and it has been demonstrated at the same time that the square on the diameter of the sphere is double of the square on the side of the octahedron. Q. E. D.",
+        "cs": "Tedy osmistěn jest opsán danou kulí; a spolu dokázáno jest, že čtverec průměru kulového je dvakrát větší nežli čtverec osmistěnové strany; což právě bylo dokázati.",
+        "cs_mod": "Pravidelnému osmistěnu je tedy opsána daná koule a současně bylo dokázáno, že čtverec průměru koule se rovná dvojnásobku čtverce hrany osmistěnu; což bylo třeba dokázat.",
+        "step": 13,
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.14)",
+        "grc_lat": "perieilēptai ara to oktaedron tēi dotheisēi sphairai. kai synapodedeiktai, hoti hē tēs sphairas diametros dynamei diplasiōn esti tēs tou oktaedrou pleuras; hoper edei deixai.",
+        "claim": "Pravidelnému osmistěnu je tedy opsána daná koule a současně bylo dokázáno, že čtverec průměru koule…",
+        "focus": [
+          "seg:AB",
+          "seg:C",
+          "seg:CD"
+        ]
+      }
+    ],
+    "title_en": "To construct an octahedron and comprehend it in a sphere, as in the preceding case; and to prove that the square on the diameter of the sphere is double of the square on the side of the octahedron.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:C",
+        "seg:CD",
+        "seg:DB",
+        "seg:EG",
+        "seg:EK",
+        "seg:FK",
+        "seg:GK",
+        "seg:HF",
+        "seg:HK",
+        "seg:K",
+        "seg:KL",
+        "seg:KM",
+        "seg:LE",
+        "seg:LF",
+        "seg:LG"
+      ],
+      "circles": [
+        "circle:O,R|Koule"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ADB",
+        "tri:EFGH",
+        "tri:EKH",
+        "tri:LEH",
+        "tri:LKE"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.12",
+        "I.47",
+        "I.4",
+        "III.31"
+      ],
+      "hidden_or_axiomatic": [
+        "XI.21 (součet stěnových úhlů < 360°)"
+      ]
+    },
+    "negative_conditions": [
+      "Podle XI.21 musí součet stěnových úhlů v každém vrcholu pravidelného mnohostěnu být přísně menší než 360°."
+    ]
+  },
+  {
+    "id": "XIII.15",
+    "book": 13,
+    "number": 15,
+    "roman": "XV",
+    "kind": "construction",
+    "title_cs": "Sestrojit krychli, opsat jí danou kouli stejně jako čtyřstěnu a dokázat, že čtverec průměru koule se rovná trojnásobku čtverce hrany krychle (d² = 3 · a₆²).",
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "3. Platónské těleso — krychle (XIII.15)",
+        "text": "Krychle (κύβος, pravidelný šestistěn) používá stejné dělení průměru AB bodem C v poměru AC : CB = 2 : 1 jako čtyřstěn v XIII.13: zatímco delší tětiva AD = d·√(2/3) je hranou čtyřstěnu, kratší tětiva DB = d/√3 je hranou krychle, takže d² = 3·a₆²."
+      },
+      {
+        "step": 6,
+        "source": "Thaletova věta v prostoru pro vrcholy krychle",
+        "text": "Eukleidés dokazuje pomocí XI.4, že hrana GF je kolmá k boční stěně FK, a tedy i ke stěnové úhlopříčce FK. Tím vzniká pravý úhel KFG nad tělesovou úhlopříčkou KG, takže půlkruh nad průměrem KG prochází vrcholem F — a ze symetrie všemi osmi vrcholy krychle."
+      },
+      {
+        "step": 8,
+        "source": "Prostorová Pythagorova věta · GK² = 3·EK²",
+        "text": "Dvojím použitím Pythagorovy věty (I.47) — nejprve ve čtvercové podstavě EG² = EF² + FG² = 2·EK² a poté v diagonálním řezu GK² = GE² + EK² = 3·EK² — odvozuje Eukleidés délku tělesové úhlopříčky krychle d = a₆·√3, kterou později využije jako základnu pro stavbu dvanáctistěnu (XIII.17)."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "platonicSolid",
+          "sphereVol"
+        ],
+        "grc": "κύβον συστήσασθαι καὶ σφαίρᾳ περιλαβεῖν, ᾗ καὶ τὴν πυραμίδα, καὶ δεῖξαι, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει τριπλασίων ἐστὶ τῆς τοῦ κύβου πλευρᾶς.",
+        "en": "To construct a cube and comprehend it in a sphere, like the pyramid; and to prove that the square on the diameter of the sphere is triple of the square on the side of the cube.",
+        "cs": "Sestroj krychli a opiš kulí, jako prve jehlan, a dokaž, že čtverec průměru kulového je třikrát větší nežli čtverec krychlové strany.",
+        "cs_mod": "Sestrojit krychli, opsat jí danou kouli stejně jako čtyřstěnu a dokázat, že čtverec průměru koule se rovná trojnásobku čtverce hrany krychle (d² = 3 · a₆²).",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.15)",
+        "grc_lat": "kybon systēsasthai kai sphairai perilabein, hēi kai tēn pyramida, kai deixai, hoti hē tēs sphairas diametros dynamei triplasiōn esti tēs tou kybou pleuras.",
+        "claim": "Sestrojit krychli, opsat jí danou kouli stejně jako čtyřstěnu a dokázat, že čtverec průměru koule se…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "cutPart",
+          "compass"
+        ],
+        "grc": "Ἐκκείσθω ἡ τῆς δοθείσης σφαίρας διάμετρος ἡ ΑΒ καὶ τετμήσθω κατὰ τὸ Γ ὥστε διπλῆν εἶναι τὴν ΑΓ τῆς ΓΒ, καὶ γεγράφθω ἐπὶ τῆς ΑΒ ἡμικύκλιον τὸ ΑΔΒ, καὶ ἀπὸ τοῦ Γ τῇ ΑΒ πρὸς ὀρθὰς ἤχθω ἡ ΓΔ, καὶ ἐπεζεύχθω ἡ ΔΒ,",
+        "en": "Let the diameter AB of the given sphere be set out, and let it be cut at C so that AC is double of CB; let the semicircle ADB be described on AB, let CD be drawn from C at right angles to AB, and let DB be joined;",
+        "cs": "Za průměr dané koule mějmež AB a rozdělme jej v C tak, aby byla AC = 2 CB, a narýsujme na AB polokruh ADB a v C vztyčme na AB kolmici CD a veďme spojnici DB;",
+        "cs_mod": "Nechť je dán průměr AB dané koule a nechť je rozdělen bodem C tak, že AC = 2 · CB; nad průměrem AB opišme půlkruh ADB, v bodě C vztyčme kolmici CD k AB a spojme body D a B.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "Ekkeisthō hē tēs dotheisēs sphairas diametros hē AB kai tetmēsthō kata to G hōste diplēn einai tēn AG tēs GB, kai gegraphthō epi tēs AB hēmikyklion to ADB, kai apo tou G tēi AB pros orthas ēchthō hē GD, kai epezeuchthō hē DB,",
+        "claim": "Nechť je dán průměr AB dané koule a nechť je rozdělen bodem C tak, že AC = 2 · CB; nad průměrem AB…",
+        "focus": [
+          "tri:ADB",
+          "seg:AB",
+          "seg:AC",
+          "seg:C",
+          "seg:CB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "squareOn",
+          "planePerp"
+        ],
+        "grc": "καὶ ἐκκείσθω τετράγωνον τὸ ΕΖΗΘ ἴσην ἔχον τὴν πλευρὰν τῇ ΔΒ, καὶ ἀπὸ τῶν Ε, Ζ, Η, Θ τῷ τοῦ ΕΖΗΘ τετραγώνου ἐπιπέδῳ πρὸς ὀρθὰς ἤχθωσαν αἱ ΕΚ, ΖΛ, ΗΜ, ΘΝ, καὶ ἀφῃρήσθω ἀπὸ ἑκάστης τῶν ΕΚ, ΖΛ, ΗΜ, ΘΝ μιᾷ τῶν ΕΖ, ΖΗ, ΗΘ, ΘΕ ἴση ἑκάστη τῶν ΕΚ, ΖΛ, ΗΜ, ΘΝ, καὶ ἐπεζεύχθωσαν αἱ ΚΛ, ΛΜ, ΜΝ, ΝΚ· κύβος ἄρα συνέσταται ὁ ΖΝ ὑπὸ ἓξ τετραγώνων ἴσων περιεχόμενος.",
+        "en": "let the square EFGH having its side equal to DB be set out, from E, F, G, H let EK, FL, GM, HN be drawn at right angles to the plane of the square EFGH, from EK, FL, GM, HN let EK, FL, GM, HN respectively be cut off equal to one of the straight lines EF, FG, GH, HE, and let KL, LM, MN, NK be joined; therefore the cube FN has been constructed which is contained by six equal squares.",
+        "cs": "i mějme čtverec EFGH, aby strana jeho byla stejná s DB, a z bodův E, F, G, H vztyčme na rovině čtverce EFGH kolmice EK, FL, GM, HN a odřízněmež od přímek EK, FL, GM, HN úsečky EK, FL, GM, HN, jednotlivě stejné s některou z přímek EF, FG, GH, HE, a veďme spojnice KL, LM, MN, NK; tedy sestavena jest krychle FN, omezena šesti stejnými čtyřúhelníky (čtverci).",
+        "cs_mod": "Sestrojme čtverec EFGH o straně rovné úsečce DB, z jeho vrcholů E, F, G, H vztyčme kolmice EK, FL, GM, HN k rovině čtverce EFGH (XI.12), vytkněme na každé z nich úsečku rovnou straně čtverce EFGH a spojme horní vrcholy KL, LM, MN, NK; tím je sestrojena krychle FN omezená šesti shodnými čtverci.",
+        "step": 2,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "kai ekkeisthō tetragōnon to EZĒTh isēn echon tēn pleuran tēi DB, kai apo tōn E, Z, Ē, TH tōi tou EZĒTh tetragōnou epipedōi pros orthas ēchthōsan hai EK, ZL, ĒM, THN, kai aphēirēsthō apo hekastēs tōn EK, ZL, ĒM, THN miai tōn EZ, ZĒ, ĒTH, THE isē hekastē tōn EK, ZL, ĒM, THN, kai epezeuchthōsan hai KL, LM, MN, NK; kybos ara synestatai ho ZN hypo hex tetragōnōn isōn periechomenos.",
+        "claim": "Sestrojme čtverec EFGH o straně rovné úsečce DB, z jeho vrcholů E, F, G, H vztyčme kolmice EK, FL,…",
+        "focus": [
+          "tri:EFGH",
+          "seg:DB",
+          "seg:E",
+          "seg:EF",
+          "seg:EK",
+          "seg:F"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "sphereVol",
+          "platonicSolid"
+        ],
+        "grc": "δεῖ δὴ αὐτὸν καὶ σφαίρᾳ περιλαβεῖν τῇ δοθείσῃ καὶ δεῖξαι, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει τριπλασία ἐστὶ τῆς πλευρᾶς τοῦ κύβου.",
+        "en": "It is then required to comprehend it in the given sphere, and to prove that the square on the diameter of the sphere is triple of the square on the side of the cube.",
+        "cs": "Má se ovšem též opsati danou kulí a dokázati, že čtverec průměru kulového je třikrát větší nežli čtverec krychlové strany (hrany).",
+        "cs_mod": "Nyní je třeba této krychli opsat danou kouli a dokázat, že čtverec průměru koule se rovná trojnásobku čtverce hrany krychle.",
+        "step": 3,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "dei dē auton kai sphairai perilabein tēi dotheisēi kai deixai, hoti hē tēs sphairas diametros dynamei triplasia esti tēs pleuras tou kybou.",
+        "claim": "Nyní je třeba této krychli opsat danou kouli a dokázat, že čtverec průměru koule se rovná trojnásobku…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "ἐπεζεύχθωσαν γὰρ αἱ ΚΗ, ΕΗ.",
+        "en": "For let KG, EG be joined.",
+        "cs": "Nuže veďme spojnice KG, EG.",
+        "cs_mod": "Spojme tělesovou úhlopříčku KG a stěnovou úhlopříčku EG.",
+        "step": 4,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "epezeuchthōsan gar hai KĒ, EĒ.",
+        "claim": "Spojme tělesovou úhlopříčku KG a stěnovou úhlopříčku EG.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "thales"
+        ],
+        "grc": "καὶ ἐπεὶ ὀρθή ἐστιν ἡ ὑπὸ ΚΕΗ γωνία διὰ τὸ καὶ τὴν ΚΕ ὀρθὴν εἶναι πρὸς τὸ ΕΗ ἐπίπεδον δηλαδὴ καὶ πρὸς τὴν ΕΗ εὐθεῖαν, τὸ ἄρα ἐπὶ τῆς ΚΗ γραφόμενον ἡμικύκλιον ἥξει καὶ διὰ τοῦ Ε σημείου.",
+        "en": "Then, since the angle KEG is right, because KE is also at right angles to the plane EG and of course to the straight line EG also, [XI. Def. 3] therefore the semicircle described on KG will also pass through the point E.",
+        "cs": "A ježto ∠KEG = R, protože i KE jest na rovině EG i, jak patrno, na přímce EG kolmo, tedy polokruh rýsovaný na KG půjde též bodem E.",
+        "cs_mod": "Protože hrana KE je kolmá k rovině podstavy EG, a tedy i ke stěnové úhlopříčce EG (Def. XI.3), je úhel KEG pravý; proto půlkruh opsaný nad průměrem KG projde také vrcholem E (III.31).",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XIII.15#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "op_label": "Důkaz (a · 1/5)",
+        "grc_lat": "kai epei orthē estin hē hypo KEĒ gōnia dia to kai tēn KE orthēn einai pros to EĒ epipedon dēladē kai pros tēn EĒ eutheian, to ara epi tēs KĒ graphomenon hēmikyklion hēxei kai dia tou E sēmeiou.",
+        "claim": "Protože hrana KE je kolmá k rovině podstavy EG, a tedy i ke stěnové úhlopříčce EG (Def. XI.3), je…",
+        "focus": [
+          "tri:KEG",
+          "seg:E",
+          "seg:EK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "thales"
+        ],
+        "grc": "πάλιν, ἐπεὶ ἡ ΗΖ ὀρθή ἐστι πρὸς ἑκατέραν τῶν ΖΛ, ΖΕ, καὶ πρὸς τὸ ΖΚ ἄρα ἐπίπεδον ὀρθή ἐστιν ἡ ΗΖ· ὥστε καὶ ἐὰν ἐπιζεύξωμεν τὴν ΖΚ, ἡ ΗΖ ὀρθὴ ἔσται καὶ πρὸς τὴν ΖΚ· καὶ διὰ τοῦτο πάλιν τὸ ἐπὶ τῆς ΗΚ γραφόμενον ἡμικύκλιον ἥξει καὶ διὰ τοῦ Ζ. ὁμοίως καὶ διὰ τῶν λοιπῶν τοῦ κύβου σημείων ἥξει.",
+        "en": "Again, since GF is at right angles to each of the straight lines FL, FE, GF is also at right angles to the plane FK; hence also, if we join FK, GF will be at right angles to FK; and for this reason again the semicircle described on GK will also pass through F. Similarly it will also pass through the remaining angular points of the cube.",
+        "cs": "Dále, ježto GF jest kolmo na FL a FE, také tedy na rovině FK jest GF kolmo; a tak, když spojíme též F s K, kolmo bude GF i na FK; a z té příčiny opět polokruh na GK rýsovaný půjde i bodem F. Podobně půjde též ostatními body (rohy) té krychle.",
+        "cs_mod": "Dále, protože hrana GF je kolmá k oběma hranám FL a FE, je kolmá i k celé boční stěně FK (XI.4); spojíme-li tedy F s K, bude GF kolmá i ke stěnové úhlopříčce FK, a proto půlkruh opsaný nad průměrem GK projde i vrcholem F. Obdobně projde i všemi zbývajícími vrcholy krychle.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.15#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "op_label": "Důkaz (b · 2/5)",
+        "grc_lat": "palin, epei hē ĒZ orthē esti pros hekateran tōn ZL, ZE, kai pros to ZK ara epipedon orthē estin hē ĒZ; hōste kai ean epizeuxōmen tēn ZK, hē ĒZ orthē estai kai pros tēn ZK; kai dia touto palin to epi tēs ĒK graphomenon hēmikyklion hēxei kai dia tou Z. homoiōs kai dia tōn loipōn tou kybou sēmeiōn hēxei.",
+        "claim": "Dále, protože hrana GF je kolmá k oběma hranám FL a FE, je kolmá i k celé boční stěně FK (XI.4);…",
+        "focus": [
+          "seg:EF",
+          "seg:F",
+          "seg:FG",
+          "seg:FL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "sphereVol"
+        ],
+        "grc": "ἐὰν δὴ μενούσης τῆς ΚΗ περιενεχθὲν τὸ ἡμικύκλιον εἰς τὸ αὐτὸ ἀποκατασταθῇ, ὅθεν ἤρξατο φέρεσθαι, ἔσται σφαίρᾳ περιειλημμένος ὁ κύβος. λέγω δή, ὅτι καὶ τῇ δοθείσῃ.",
+        "en": "If then, KG remaining fixed, the semicircle be carried round and restored to the same position from which it began to be moved, the cube will be comprehended in a sphere. I say next that it is also comprehended in the given sphere.",
+        "cs": "Když se tedy polokruh otočí kolem pevné osy KG, až se vrátí do téhož postavení, odkud počal se otáčeti, krychle bude opsána kulí. Pravím ovšem, že také danou.",
+        "cs_mod": "Otočí-li se tedy půlkruh kolem pevné osy KG až zpět do své výchozí polohy, bude krychle vepsána do koule. Tvrdím dále, že tato koule je shodná s danou koulí.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.15#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "op_label": "Důkaz (c · 3/5)",
+        "grc_lat": "ean dē menousēs tēs KĒ perienechthen to hēmikyklion eis to auto apokatastathēi, hothen ērxato pheresthai, estai sphairai perieilēmmenos ho kybos. legō dē, hoti kai tēi dotheisēi.",
+        "claim": "Otočí-li se tedy půlkruh kolem pevné osy KG až zpět do své výchozí polohy, bude krychle vepsána do…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras",
+          "squareOn"
+        ],
+        "grc": "ἐπεὶ γὰρ ἴση ἐστὶν ἡ ΗΖ τῇ ΖΕ, καί ἐστιν ὀρθὴ ἡ πρὸς τῷ Ζ γωνία, τὸ ἄρα ἀπὸ τῆς ΕΗ διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΕΖ. ἴση δὲ ἡ ΕΖ τῇ ΕΚ· τὸ ἄρα ἀπὸ τῆς ΕΗ διπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΕΚ· ὥστε τὰ ἀπὸ τῶν ΗΕ, ΕΚ, τουτέστι τὸ ἀπὸ τῆς ΗΚ, τριπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΕΚ.",
+        "en": "For, since GF is equal to FE, and the angle at F is right, therefore the square on EG is double of the square on EF. But EF is equal to EK; therefore the square on EG is double of the square on EK; hence the squares on GE, EK, that is the square on GK [I. 47], is triple of the square on EK.",
+        "cs": "Poněvadž totiž GF = FE a ∠ při F = R, tedy EG² = 2 EF². Avšak EF = EK; pročež EG² = 2 EK²; a tak GE² + EK² (t. j. GK²) = 3 EK².",
+        "cs_mod": "Protože totiž GF = FE a úhel u vrcholu F je pravý, je čtverec stěnové úhlopříčky EG dvojnásobkem čtverce hrany EF. Jelikož však EF = EK, platí EG² = 2 · EK², a tedy součet čtverců nad GE a EK, tj. podle Pythagorovy věty čtverec tělesové úhlopříčky GK (I.47), je trojnásobkem čtverce hrany EK (GK² = 3 · EK²).",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.15#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "op_label": "Důkaz (d · 4/5)",
+        "grc_lat": "epei gar isē estin hē ĒZ tēi ZE, kai estin orthē hē pros tōi Z gōnia, to ara apo tēs EĒ diplasion esti tou apo tēs EZ. isē de hē EZ tēi EK; to ara apo tēs EĒ diplasion esti tou apo tēs EK; hōste ta apo tōn ĒE, EK, toutesti to apo tēs ĒK, triplasion esti tou apo tēs EK.",
+        "claim": "Protože totiž GF = FE a úhel u vrcholu F je pravý, je čtverec stěnové úhlopříčky EG dvojnásobkem…",
+        "focus": [
+          "seg:EF",
+          "seg:EK",
+          "seg:F",
+          "seg:FG"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "meanProp",
+          "ratioTrans"
+        ],
+        "grc": "καὶ ἐπεὶ τριπλασίων ἐστὶν ἡ ΑΒ τῆς ΒΓ, ὡς δὲ ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ἀπὸ τῆς ΑΒ πρὸς τὸ ἀπὸ τῆς ΒΔ, τριπλάσιον ἄρα τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΒΔ. ἐδείχθη δὲ καὶ τὸ ἀπὸ τῆς ΗΚ τοῦ ἀπὸ τῆς ΚΕ τριπλάσιον. καὶ κεῖται ἴση ἡ ΚΕ τῇ ΔΒ· ἴση ἄρα καὶ ἡ ΚΗ τῇ ΑΒ. καί ἐστιν ἡ ΑΒ τῆς δοθείσης σφαίρας διάμετρος· καὶ ἡ ΚΗ ἄρα ἴση ἐστὶ τῇ τῆς δοθείσης σφαίρας διαμέτρῳ.",
+        "en": "And, since AB is triple of BC, while, as AB is to BC, so is the square on AB to the square on BD, therefore the square on AB is triple of the square on BD. But the square on GK was also proved triple of the square on KE. And KE was made equal to DB; therefore KG is also equal to AB. And AB is the diameter of the given sphere; therefore KG is also equal to the diameter of the given sphere.",
+        "cs": "A ježto AB = 3 BC a AB : BC = AB² : BD² (VI. viii., V. vým. 9.), tedy AB² = 3 BD². Bylo však dokázáno, že též GK² = 3 KE². A KE vzata za stejnou s DB; pročež také KG = AB. I jest AB průměr dané koule; proto i KG se rovná průměru koule dané.",
+        "cs_mod": "A protože v půlkruhu dané koule platí AB = 3 · BC a zároveň AB : BC = AB² : BD² (VI.8), je čtverec nad AB trojnásobkem čtverce nad BD (AB² = 3 · BD²). Bylo však dokázáno, že také GK² = 3 · KE², a hrana KE byla zvolena rovná úsečce DB; proto se i tělesová úhlopříčka KG rovná průměru AB dané koule.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.15#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "op_label": "Důkaz (e · 5/5)",
+        "grc_lat": "kai epei triplasiōn estin hē AB tēs BG, hōs de hē AB pros tēn BG, houtōs to apo tēs AB pros to apo tēs BD, triplasion ara to apo tēs AB tou apo tēs BD. edeichthē de kai to apo tēs ĒK tou apo tēs KE triplasion. kai keitai isē hē KE tēi DB; isē ara kai hē KĒ tēi AB. kai estin hē AB tēs dotheisēs sphairas diametros; kai hē KĒ ara isē esti tēi tēs dotheisēs sphairas diametrōi.",
+        "claim": "A protože v půlkruhu dané koule platí AB = 3 · BC a zároveň AB : BC = AB² : BD² (VI.8), je čtverec…",
+        "focus": [
+          "seg:AB",
+          "seg:CB",
+          "seg:DB",
+          "seg:EK"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "platonicSolid",
+          "sphereVol"
+        ],
+        "grc": "τῇ δοθείσῃ ἄρα σφαίρᾳ περιείληπται ὁ κύβος· καὶ συναποδέδεικται, ὅτι ἡ τῆς σφαίρας διάμετρος δυνάμει τριπλασίων ἐστὶ τῆς τοῦ κύβου πλευρᾶς· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the cube has been comprehended in the given sphere; and it has been demonstrated at the same time that the square on the diameter of the sphere is triple of the square on the side of the cube. Q. E. D.",
+        "cs": "Tedy danou kulí jest krychle opsána; a spolu dokázáno jest, že čtverec kulového průměru je třikrát větší nežli čtverec krychlové strany; což právě bylo dokázati.",
+        "cs_mod": "Krychli je tedy opsána daná koule a současně bylo dokázáno, že čtverec průměru koule se rovná trojnásobku čtverce hrany krychle; což bylo třeba dokázat.",
+        "step": 10,
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.15)",
+        "grc_lat": "tēi dotheisēi ara sphairai perieilēptai ho kybos; kai synapodedeiktai, hoti hē tēs sphairas diametros dynamei triplasiōn esti tēs tou kybou pleuras; hoper edei deixai.",
+        "claim": "Krychli je tedy opsána daná koule a současně bylo dokázáno, že čtverec průměru koule se rovná…",
+        "focus": [
+          "seg:E"
+        ]
+      }
+    ],
+    "title_en": "To construct a cube and comprehend it in a sphere, like the pyramid; and to prove that the square on the diameter of the sphere is triple of the square on the side of the cube.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:C",
+        "seg:CB",
+        "seg:CD",
+        "seg:DB",
+        "seg:E",
+        "seg:EF",
+        "seg:EK",
+        "seg:F",
+        "seg:FG",
+        "seg:FL",
+        "seg:G",
+        "seg:GM",
+        "seg:H",
+        "seg:HN"
+      ],
+      "circles": [
+        "circle:O,R|Koule"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ADB",
+        "tri:EFGH",
+        "tri:KEG"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "Def.XI.3",
+        "I.47"
+      ],
+      "hidden_or_axiomatic": [
+        "XI.21 (součet stěnových úhlů < 360°)"
+      ]
+    },
+    "negative_conditions": [
+      "Podle XI.21 musí součet stěnových úhlů v každém vrcholu pravidelného mnohostěnu být přísně menší než 360°."
+    ]
+  }
+]

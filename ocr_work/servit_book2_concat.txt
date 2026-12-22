@@ -1,0 +1,433 @@
+I.
+
+Když jsou dvě přímky a jedna z nich se rozdělí na několik dílů, pravoúhelník sevřený těmi dvěma přímkami rovná
+se pravoúhelníkům sevřeným přímkou nerozdělenou a kaž- K
+dou z úseček. t
+
+Buďte dvě přímky A, BC, a BC buď rozdělena jakkoli v bodech
+| D, E'; pravím, že pravoúhelník sevřený
+A" přímkami A, BC rovná se pravoúhelníkům
+B D B C sevřeným přímkami A, BD a A, DE a
+| ještě A, EC i
+Nuže veďme z B k BC kolmici BZ,
+a budiž BG — A a z G vedme GH || BC
+a z D, E, C vedme DK, EL, CH rovno'běžně s BG.
+Patrně BH—= BK- DL-+ EH. A BH
+jest z A, BC, neboť je sevřen přímkami
+7 K Z H GB, BC; BG pak— A; BK jest z A,
+PF . BD, neboť sevřen jest přímkami GB, BD;
+| BG pak= A. DL je z A, DE, neboť
+DK, t. j. BW —= A. A podobně ještě EH je z A, EC; tedy pravoúhelník z A4, BC rovná se pravoúhelníkům z 4, BD a z A, DE a ještě
+z A, BC.
+
+Když jsou tedy dvě přímky — —.
+
+II.
+
+Když se přímka libovolně rozdělí, pravoúhelníky
+| sevřené celou a oběma úsečkami
+A C B rovnají se čtverci z celé.
+
+x
+
+Nuže přímka AB buď libovolně rozdělena v bodě C; pravím, že pravoúhelník
+sevřený přímkami AB, BC i s pravoúhelníkem z BA, AC rovná se čtverci z 48.)
+
+M Nuže narýsujme z AB čtverec ADEB
+a z C veďme CF rovnoběžně s AD nebo BP.
+
+AE patrnějse rovná AF++ CE. I jest AE
+
+čtverec z 48; AF pak pravoúhelník z BA,
+| AC, neboť je sevřen přímkami DA, AC, a
+D z E | AD— AB; CE pak je z AB, BC, neboť
+| BZ — AB. Tedy rovnoběžník z B4A, AC
+
+spolu s rovnoběžníkem z AB, BC rovná se čtverci z AB.
+
+Když se tedy přímka libovolně rozdělí, — —.
+
+") Algebraicky: buď a== b 4 c, bude ab + ac—= až.
+
+III.
+Když se přímka libovolně rozdělí, pravoúhelník
+celou přímkou a jednou úsečkou sevřený rovná se
+pravoúhelníku úsečkami sevřenému a čtverči z řečené 4 C B
+úsečky.
+
+Nuže přímka AB buď libovolně rozdělena v C; pravím, že pravoúhelník sevřený přímkami AB, BC rovná se pravoúhelníku sevřenému. úsečkami AC, CB
+se čtvercem z BC.)
+
+Nuže narýsujme z CB čtverec, prodlužme ZD do F az A vedme AP||CD: |
+nebo BEF. Patrně AE— AD- CZ a jest z D E
+AE pravoúhelník z AB, BC; neboť se- |
+vřen je přímkami AB, BE a BE— BC. AD pak je z AC, CB, neboť
+DC-==CB. DB pak je čtverec z CB. Tedy pravoúhelník z AB, BC
+rovná se pravoúhelníku z AC, CB se čtvercem z BC.
+
+Když se tedy přímka libovolně rozdělí — —.
+
+IV.
+Když se přímka libovolně rozdělí, čtverecz celé
+i v o A v * d z
+rovná se čtvercům z úseček a dvojnásobnému pravoúhelníku úsečkami sevřenému. |
+Nuže přímka AB buď libovolně rozdělena v C; pravím, že'čtverec
+
+z AB rovná se čtvercům z AC.a z CB a dvojnásobnému pravoúhelníku úsečkami AC, CB sevřenému. %) ; :
+
+Nuže nařýsujme z AB čtverec ADEB, A c á
+veďme spojnici BD, z bodu C veďme $$
+CF || 4D nebo BF a bodem (© veďme o
+HK || AB nebo DE. A ježto CF | AD a KH) da K
+
+protíná je BD, vnější AX CGB rovná se
+vnitřnímu protějšímu (souhlasnému) ADB.
+
+Avšak X A4DB— ABD, ježto též strana o
+
+BA— AD, tedy též ACGB= GBC, a. a
+
+tak i strana BC = CG... Avšak CB= GK |
+
+a CG —= BK, tedy též GK=— KB; tedy ie F
+
+CGKB. rovnostranný. Pravím ovšem, že D Was Vos
+
+také pravoúhlý. Neboť ježto CGE || BK [a |
+
+protíná je přímka CB), tedy A KBC 4+ GCB = 2R. Avšak A KBC je
+pravý, pravým tedy též X BCG; a tak i protější CGK a GKB jsou
+pravé. Tedy CGKB jest pravoúhelník; dokázáno však, že i stejnostranný, jest to tedy čtverec, a.je z CB. Z téže příčiny ovšem
+
+» Buď a=b 44 v, bude ac== be 0.
+% Buď a== bc, bude = P+R Y+ 2.
+
+i HF je čtverec, a jest z HG, t.j. AC. Tedy AF, KC jsou čtverce
+z AC, CB. A ježto 4G = GE (I. xLut.) a jest 4G z AC, CB, neboť
+(1C= CB; tedy též GB = AC x CB; tedy AG +GE=2ACxCB.
+Jsou pak HF, CK čtverce z AC, CB; tedy ty čtyři JHF4+ CK+ AO 4+ GB
+= AO + CB+4+ 2 ACx CB. Avšak HF, CK, 4G, GE je celý ADEB,
+což je čtverec z AB; tedy AB = AAC + CB PR2AC x CB.
+
+Když se tedy přímka libovolně rozdělí, — —.
+
+[Důstledek.
+
+Z toho zajisté patrno, že ve čtvercích rovnoběžníky objímající
+úhlopříčku jsou čtverce.| |
+
+V.
+
+Když se přímka rozdělí v úsečky stejné a nestejné, pravoúhelník nestejnými úsečkami celé sevřený se čtvercem úsečky mezi průsečíky rovná se
+čtverci půlky.
+
+Nuže rozdělme jakousi přímku AB na úsečky stejné v (C a nestejné v D ; pravím, že AD x DB- CD =
+
+A CD p CB.
+
+pa Nuže narýsujme z CB čtverec CEFB
+
+No a spojnici BF a z D veďme DG||CH
+
+-xx nebo BF, z H pak KM| AB nebo EF
+
+M Ho) a dále z A veďme AK|| CL nebo BM.
+*X Z|MW -| 0; Mi A ježto doplněk CH rovná se doplňku
+„< Do HF, společným přičtěme 2M; tedy celý
+F G F CM= DF. Avšak CM== AL, ježto též
+
+AC= CB; tedy též AL = DF. Společným
+přičtěme CH; celý tedy AH rovná se soudélníku MNO. Avšak AH
+je z AD, DB; neboť DH— DB; tedy též soudélník MNO LG =
+AD >wx DB + CD). Avšak soudélník MNO+LG je celý čtverec CEFB,
+jenž je z CB; tedy AD x DB+ CDP = CB.
+
+Když se tedy přímka rozdělí v úsečky stejné a — —.
+
+VI.
+
+Když se rozpůlí přímkaa připojí sekní vpřímém
+směru jiná, pravoúhelník z celé s připojenou az připojené spolu se čtvercem z půlky rovná se čtverci
+z půlky a připojené.
+
+Nuže buď nějaká přímka AB rozpůlena v bodě C, k ní buď přibo ookkami hodrež a+b o (4D)
+
+pojena v přímém směru přímka BD; 4,4 C B
+pravím, že AD >w DB- CB*— BD). VA
+Nuže buď narýsován z CD čtverec Pat At
+CEFD a spojnice DJE, a z bodu 5 veďme R 20 a
+BG||EC nebo JF a z bodu H vedme «X L Kaa h
+KM || AB nebo EF a rovněž z A vedme a $
+AK||CE nebo DM. „$$ PD
+Ježto tedy 4C—= CB, též AL= CH; o
+avšak CH — HF (l xL111.); tedy též AL = E G ra
+HF. Společným přičtěme CM; celý tedy
+AM rovná se soudélníku NOP. Avšak AM je z AD, DB, neboť
+DM— DB; tedy též soudélník NOP— AD > DB. Společným přištěmež LG — BC*; tedy AD x DB+ CB = NOP++- LG. Avšak
+NOP+- LG je čtverec CEFD celý, jenž je z CD; tedy ADxŘ DB+
+CB*—= CD?.
+
+Když se tedy rozpůlí přímka a připojí se — —.
+VII.
+Když se přímka libovolně rozdělí, čtverec celé a
+čtverec jedné úsečky součtem rovnají se dvojnásobnému pravoúhelníku z celé a řečené úsečky a čtverci
+úsečky zbývající.
+
+Nuže rozdělme nějakou přímku AB v bodě C; pravím, že
+AB? 4+ BC? = 2 AB x BC 4 CA?. 9)
+
+Nuže narýsujme z AB čtverec ADZB,
+a útvar buď linkami vyznačen. ?)
+
+Ježto zajisté AG — GZ, společným přičtěme CZF; tedy celý AF—= CZ; tedy AF
+CE--2 AF. Avšak AF -4 CE jest sou- T
+délník KLM a CF čtverec; tedy soudélník
+KLM 4- CF = 2 AF. Jest pak 2 AB x BC=
+2 AF, neboť BF=— BC; tedy | soudélník
+KLM 4- CF=?2 AB >< BC. Společným při- p
+čtěme DG, což je čtverec Z AC; tedy o
+soudélník KLM- BG 4+ GD = 2 ABx BC D
+4- AC?. Avšak KLM + BG + GD= ADŽB
+4+ CF, což jsou čtverce Z AB a BC: tedy AB*4+ BC = 2 AB x
+BC + AC"
+
+Když se tedy přímka libovolně rozdělí, čtverec — —.
+
+$%) Půlkou přímky buď a, připojenou b; bude (244+ )b4 = (a + by).
+
+bude (++ V=2(a+b)b+ od, n (a+bvy+ d=2(4 + b)a 4+- bř.
+
+VIII.
+Když se přímka libovolně rozdělí, čtyřnásobný
+pravoúhelník z celé a jedné úsečky spolu se čtvercem
+úsečky zbývající rovná se čtverci celé a řečené úsečky vjedno vzatých. .
+
+Nuže rozdělme libovolně nějakou přímku AB v bodě C; pravím,
+že čtyřnásobný pravoúhelník z AB, BC spolu se čtvercem z AC rovná
+se čtverci z AB, BC v jedno vzatých. 9)
+
+Nuže veďme dále přímým směrem BD a buď BD=— (B, a narýsujme z AD čtverec AZFD, a útvar vyznačme dvojími linkami.)
+
+Ježto tedy CB=— BD, avšak CB=GKX,
+
+A : C B D BC— KN, tedy GK= KN. Z téže příčiny
+Jo T $| patrně OR= RP: A ježto BC= BD a GK
+(16 15 |x = KN, tedy též CK= KD a GR= RN.
+„$KY Avšak CK= FN, neboť jsou to doplňky
+
+; p rovnoběžníku; tedy též KD = GR; tedy
+
+J (7 všechny čtyři DK, CK, GR, RN jsou si
+
+„<U T rovny. Ty čtyři tedy jsou čtyřikrát větší
+$$ než CK. Ježto dále CB=—= BD, avšak BD=—=
+M BK, t. j. CG, a CB= GK, t.j. GO, tedy
+a též CG = GE. A ježto CG=—G0 a JR =
+F Hm L F BP, též AG = MO a OL =— RF. Avšak
+MO= AL, neboť to doplňky rovnoběžníku
+ML; tedy též 4G = RF; tedy ty čtyři 4G, MO, OL, RF jsou si rovny;
+tedy ty čtyři jsou čtyřikrát větší než 4G. Bylo pak dokázáno, že též čtyři
+CK, KD, GR, RN čtyřikrát větší než CK; tedy všech osm obsahujících
+soudélník STU je čtyřikrát větší než AK. A ježto AK je z AB, BC, neboť
+BK=— BD, tedy 4 AB wx BD — 4 AK. Dokázáno však bylo, že též soudélník STU=4 AK; tedy 3 AB x BD— STU. Společným buď OH,
+což rovno čtverci z AC; tedy 4 AB x BD + AC*—= STU- OH. Avšak
+STU- OH jest celý čtverec AEFD, jenž je z AD; tedy 4 AB x BD
+4+ 40*—= AD% BD však = BC. Tedy 4 4Bx BC- AC* = AD?, t. j.
+čtverci z AB a BC v jedno vzatých.
+
+Když se tedy přímka libovolně rozdělí, čtyřnásobný — —.
+
+SK
+S
+
+IX.
+
+Když se rozdělí přímka na úsečky stejné a nestejné,
+čtverce nestejných úseček přímky celé jsou dvakrát větší
+nežli čtverce z půlky a z úsečky mezi průsečíky.
+
+Nuže rozdělme nějakou přímku 48 na. úsečky stejné v C anestejné v D; pravím, že čtverce z AD a z DB dvakrát větší jsou nežli
+čtverce z AC a z CD.)
+
+8% Úsečkami buďtež a, b; :
+bude 4(a)-)bYR% dS=[(a)+eb) RP] n. 4(a) b)a)b W = [(a 4 b) ++ aj!
+9% Jednak MN, CH, jednak OP, BL (a úhlopříčkou DE).
+
+omni ooo ví kosdkaž s ak b ?
+
+Nuže z C vedena buď CZ? kolmo k AB a buď CE= AC nebo
+CB, a spojnice AZ, EB, a z D vedme DF|EC a z F FG| AB a
+spojnici AF. A ježto 4AC0C= CE, též A EFAC== AKC, a ježto při C jest
+pravý, tedy ostatní BAC- AWC= R a jsou stejné; tedy AXCEA=
+R R
+
+CAE = ba Z téže příčiny ovšem AXCEB i EBC jsou každý Pů celý
+tedy AEB= R. A ježto GEF=5 a EGF= R, neboť se rovná vnitřnímu protějšímu (souhlasnému) ECP; tedy zbývající BrG = a tak
+též strana FG = GF. Ježto dále ZB jest : a FDB=—= R, neboť se
+rovná opět vnitřnímu protějšímu (souhlasnému) ECB; tedy zbývající- BFD =% tedy A B— DPRB; atak též strana FD— DB. A ježto
+
+AC= CE, také AC*==CE"*; tedy AC?
+4+ CE*—=2 AC. Avšak AC- CE*=
+EA? neboť AX ACE== R; tedy BA)—
+2 AC?. Dále, ježto EG — GF, také HG*
+4+GF: = 2GP. Avšak EFG++GP =
+ZF; tedy EF" 2GF*. GF však se
+rovná CD; tedy EF?—=2CD?. Jest pak
+i EA*==2 ACP; tedy ABRA BFR 2 (4C
+4- CD?). Avšak A£* 4 EF*—= AF" neboť
+AÁBPF—= R; tedy AF 2(40C3+P CD). Též AFP = AD* + DF?,
+neboť A D= R. Tedy 4D*4 DF*—=2(4C?4- CD). DF však rovná
+se DB; tedy AD* 4 DB—=2(AC* + CD).
+
+Když se tedy rozdělí přímka na úsečky stejné a nestejné — —.
+
+Pe
+
+X.
+
+Když se přímka rozpůlí a připojí se kní vpřímém
+směru jiná, čtverce z celé s připojenou a z připojené
+jsou celkem dvakrát větší nežli čtverec z půlky se
+čtvercem z půlky a připojené v jedno vzatých.
+
+Nuže buď nějaká přímka AB rozpůlena v C a k ní ve směru přímém
+připojena jiná BD; pravím, že ADDB*—=2(4C* 4 CDM)
+
+Nuže z bodu C veďme CE | AB a
+buď CE=—= AC nebo CB, a spojme EA,
+EB a z E vedme EF || AD a z D veďdme 4
+FD | CE. A ježto rovnoběžky EC, FD
+protíná nějaká přímka EF, tedy XCEF
+4 EFD = 2R; tedy (CEB +4- EFD) < 2B;
+přímky však při menších úhlech než jsou dva pravé, prodlouženy
+
+jsouce, se stýkají; tedy EB, FD, prodlouženy jsouce směrem k B,
+D, se setkají. Buďte prodlouženy a stýkejte se v G, a spojme AG.
+A ježto AC = CE, též A EAC = AEC. Z téže příčiny ovšem ACEB=
+
+EBC= F. tedy X AEB = R. A ježto A EBC—= Z, tedy též A DBG =
+
+2 3
+5- Jest pak i AX BDG== R, neboť je stejný s DCE, totiž střídavý ; tedy
+zbývající ADGB=5, pročež A DGB = DBG); a tak i strana BD =
+GD. Dále, ježto JZ EGF= Ž a úhel při F= R, neboť se rovná pro
+tějšímu při C; tedy zbývající YPBG=Ž; tedy XEGF = FEG; a
+tak i strana GF= EF. A ježto EC*— CA?, tedy BO + CA*=2 CA.
+Avšak EC* + CA*=: EA?; tedy EA?—2 AC. Ježto dále FG = EF,
+také FG* = FE*; tedy GF*4 FE*—= 2 EF*?*. Avšak GP + FE*= EG? ;
+tedy FG*=2 EF. Avšak EF= CD; tedy EG*=2CD*. Bylo pak dokázáno, že též EA*== 2 AC? ; tedy AE*+- KG? = 2(4C* -+ CD%). Avšak
+AB4+ BG*= AG*; AG*= 2(AČ* 4- CDY). Čtverec pak 4GR— ADODG*; tedy AD ++DG=2(40C*4 CD; DG pak — DB: tedy AD*4DB =2(AC* 4+ CDY. .
+Když se tedy přímka rozpůlí a připojí se — —.
+
+XI.
+
+Rozděl danou přímku tak, aby pravoúhelníkzcelé
+a z jedné úsečky rovnal se čtverci úsečky zbývající.
+Danou přímkou buď AB; má se tedy AB rozděliti, aby pravoúhelník z celé a z jedné úsečky rovnal se čtverci úsečky zbývající.
+| Nuže narýsujme z AB čtverec ABDC a
+F G rozpolme AC v bodě Z i spojme BF a prodlužme CA do F, a buď EF= BR, a narýsujme z AF čtverec FH a prodlužme GH do
+K; pravím, že AB jest rozdělena v H, takže
+A — B činí pravoúhelník z AB, BH rovným čtverci
+Neboť AC rozpůlena jest v £Z a připojena
+0 k ní FA, tedy pravoúhelník CP>< FA + AF? =
+ků (i EF% (II. v1). Avšak EF— EB; tedy CFx<
+FA AE*= EB% Ale EB*—= BA*+ AE),
+neboť A je pravý; tedy CF>x FA AE? =
+C K D BA*+ AE?*; odečtěme společný AE% tedy
+zbývající CF>x FA = AB*". I jest FK=CFx
+FA, neboť 4F— FG; ADpak— AB?; tedy FK=— AD. Odečten buď
+společný AK, zbývající tedy FH = HD. 1 jest HD— AB x BH, neboť
+AB= BD; a FH= AH*; tedy pravoúhelník AB>w BH — HA?*.
+Tedy daná přímka AB rozdělena je v H, takže pravoúhelník
+AB> BH činí rovným čtverci HA*; což právě bylo vykonati.
+
+XII.
+
+V trojúhelnících tupoúhlých čtverec strany proti
+úhlu tupému větší jest nežli čtverce stran tupý úhel
+svírajících odvojnásobný pravoúhelníksevřený jedním
+ramenem úhlu tupého, na něž dopadá kolmice; a vnější
+úsečkou při úhlu tupém, již kolmice omezuje. B
+
+Tupoúhlým trojúhelníkem buď A4B0 a
+měj tupý X BAC, a vedena buď z bodu B
+na prodlouženou CA kolmice BD; pravím,
+že B(*— BA*+ ACR 4 2 CA x AD.
+
+Neboť ježto přímka CD nahodile rozdělena v bodě A, tedy DC*— (C4?* + AD?
+4 2 CA >< AD (II. 1v.). Společným příičtěme z p č
+DB*; tedy CD*4 DP—= CA PAD
+DB?4+2(A%x AD. Avšak CD*4 DP*= CB, neboť A D= R; avšak
+AD*4- DB*— AB; tedy C5%— 04? AB*4- 2 CA x AD.
+
+Tedy v trojúhelnících tupoúhlých — —.
+
+XIII.
+
+V trojúhelnících ostroúhlých čtverec strany proti
+úhlu ostrému jest menší nežli čtverec stran úhel ostrý
+svírajících o dvojnásobný pravoúhelník sevřený jedním ramenem úhlu ostrého, na něž dopadá kolmice, a
+vnitřní úsečkou jeho při úhlu
+ostrém, již kolmice omezuje.
+
+Ostroúblým trojúhelníkem buď ABC a
+měj ostrý X 8, a vedena buď z bodu A
+na BC kolmice AD; pravím, že AC
+2CBx BD = CB*+ BA?
+
+Neboť ježto přímka CB jest nahodile rozdělena v D,tedy CB + BD—=2CB>xBD-+
+DC? (I. VI). Společným přičtěme DA?;
+tedy CB + BD + DA? =2CB x BD++
+AD* 4+ DC*. Avšak BD*4+ DA*—= AP,
+neboť AX D—= R; čtvercům pak AD*+ DŮ* = AC?; tedy CB* + BA =
+ACP 2CBx BD; a tak pouhý A40*< (CB*4 BA? o dvojnásobný
+pravoúhelník CB :x BD. v.
+
+Tedy v trojúhelnících ostroúhlých — —.
+
+A
+
+XIV.
+mSestrojčtverecrovný danému útvarupřímkovému
+
+Daným útvarem přímkovým (čtyřúhelníkem) buď 4; má se tedy
+sestrojiti čtverec útvaru přímkovému A rovný.
+
+Nuže buď sestrojen útvaru přímkovému A rovný obdélník BD.
+Jest-li ovšem BHF= ED, byl by úkol vykonán; neboť sestrojen jest
+
+8
+
+čtverec BD rovný útvaru přímkovému A; pakli ne, jest BE nebo ED
+větší. Buď větší BZ a prodloužena buď do F, a buď ED — EF, a roz3 3
+
+polme BF v G a ze středu G narýsujme poloměrem GB nebo GF polokruh BAF a prodlužme DE do Hivedďme
+spojnici GH.
+Ježto tedy přímka BF rozdělena v G
+M na díly stejné, na nestejné pak v E, tedy
+Z BEx EF+ EG*= GF (I. v.). GF však —
+-| GH ; tedy BExEF+GE*—= GH?. Tomu
+
+/ a Y však se rovnají čtverce HE* 4+- EG? Tedy
+
+í Ko p | pravoúhelník BEx EF+GE*= HE*+4
+B G -p EG*. Odečtěme společný GE*"; tedy zbývající pravoúhelník BE x EF = EH?*.
+
+c D Avšak BE»>w EF = BD, neboť EF — ED,
+
+tedy BD = HE?*. BD však je rovno útvaru
+
+přímkovému A. Tedy též útvar přímkový A rovná se čtverci, jenž
+bude narýsován z EH.
+
+Tedy danému útvaru přímkovému A rovný čtverec je sestrojen,
+
+jenž bude narýsován z £H; což právě bylo vykonati.
+
+B
+
+NN
+.
+
+9.
+10.

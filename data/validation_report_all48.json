@@ -1,0 +1,414 @@
+{
+  "file": "data/book1_all48_aligned.json",
+  "propositions_checked": 48,
+  "errors": [
+    "[I.1#step2(construction)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...oloměrem AB sestrojme kružnici BCD,') — zvyšte num_predict!",
+    "[I.1#step3(construction)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...oloměrem BA sestrojme kružnici ACE,') — zvyšte num_predict!",
+    "[I.11#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.11#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.12#step1(setting_out)] (cs) Číslice smíchaná s geometrickým písmenem (OCR artefakt): 'A2'",
+    "[I.13#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('... avšak úhly ∠CBE a ∠EBD jsou pravé;') — zvyšte num_predict!",
+    "[I.14#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.16#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.16#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.21#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...ázalo se, že (AB + AC) > (BE + EC);') — zvyšte num_predict!",
+    "[I.22#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.22#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.22#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.25#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.25#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.26#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.26#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.26#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...ny zbývajícím stranám, konkrétně AC') — zvyšte num_predict!",
+    "[I.26#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.27#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.27#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.27#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.29#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.29#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...H a GHD. [C.N. 2] Ale součet úhlů E') — zvyšte num_predict!",
+    "[I.31#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.31#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.31#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.34#step1(setting_out)] Chybí vrstva 'cs'.",
+    "[I.34#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.34#step3(conclusion)] Chybí vrstva 'cs'.",
+    "[I.35#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...tedy rovny. Přičtěme společně △GBC;') — zvyšte num_predict!",
+    "[I.37#step0(enunciation)] MATEMATICKÁ CHYBA (obsah vs. shodnost): věty I.35–I.41 dokazují rovnost OBSAHŮ, nikoli shodnost útvarů!",
+    "[I.37#step2(proof)] MATEMATICKÁ CHYBA (obsah vs. shodnost): věty I.35–I.41 dokazují rovnost OBSAHŮ, nikoli shodnost útvarů!",
+    "[I.40#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.40#step2(proof)] MATEMATICKÁ CHYBA (obsah vs. shodnost): věty I.35–I.41 dokazují rovnost OBSAHŮ, nikoli shodnost útvarů!",
+    "[I.40#step3(conclusion)] MATEMATICKÁ CHYBA (obsah vs. shodnost): věty I.35–I.41 dokazují rovnost OBSAHŮ, nikoli shodnost útvarů!",
+    "[I.44#step2(proof)] (cs) Neopravené rovnítko '—=' z OCR: '—='",
+    "[I.45#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.45#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...GL jsou rovny dvěma pravým úhlům; [') — zvyšte num_predict!",
+    "[I.47#step0(enunciation)] FATÁLNÍ MATEMATICKÁ CHYBA (Pythagoras): 'subtending the right angle' (proti pravému úhlu / přepona) přeloženo jako 'svírá pravý úhel'!",
+    "[I.47#step2(proof)] Chybí vrstva 'cs'.",
+    "[I.47#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...ože opět mají stejnou základnu FB a') — zvyšte num_predict!",
+    "[I.48#step2(proof)] OŘÍZNUTÝ VÝSTUP (truncation): cs_mod končí uprostřed věty ('...DAC = ∠BAC. Úhel DAC je však pravý;') — zvyšte num_predict!"
+  ],
+  "warnings": [
+    "[I.5#step6(conclusion)] cs_mod je podezřele dlouhé oproti cs (134/41 znaků, poměr 3.27).",
+    "[I.11] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.12] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.12#step2(proof)] cs_mod je podezřele dlouhé oproti cs (778/244 znaků, poměr 3.19).",
+    "[I.12#step2(proof)] Nesmyslný geometrický termín v cs_mod: 'rovnostranných úhl'",
+    "[I.13] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.14] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.14#step2(proof)] Nevhodný překlad / kalk v cs_mod: 'Říci budu'",
+    "[I.14#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 13'",
+    "[I.15] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.15#step2(proof)] (cs) Neznámé geometrické označení 'AKD' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E']).",
+    "[I.16] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.16#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 10'",
+    "[I.17] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.18] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.18#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 3'",
+    "[I.19] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.19#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 5'",
+    "[I.20] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.21] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.21#step2(proof)] (cs) Neznámé geometrické označení 'HE' (písmena mimo abecedu věty ['A', 'B', 'C', 'D', 'E']).",
+    "[I.22] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.22#step2(proof)] Známý gramatický/věcný úlet 8B modelu v cs_mod: 'Sestrojeď'",
+    "[I.22#step2(proof)] Nevhodný překlad / kalk v cs_mod: 'poločáře'",
+    "[I.22#step3(conclusion)] Nevhodný překlad / kalk v cs_mod: 'K. E. F.'",
+    "[I.23] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.23#step2(proof)] Přežívající OCR zkomolenina římské číslice v cs_mod: 'I. xx11'",
+    "[I.24] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.25] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.25#step3(conclusion)] Falešný přítel 'střídavě' v cs_mod (v EN není 'alternate angles', má být 'po řadě').",
+    "[I.26] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.27] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.27#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 16'",
+    "[I.28] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.29] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.29#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 13'",
+    "[I.29#step3(conclusion)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 13'",
+    "[I.30] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.31] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.31#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 23'",
+    "[I.31#step3(conclusion)] Nevhodný překlad / kalk v cs_mod: 'K. E. F.'",
+    "[I.32] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.32#step2(proof)] cs_mod je podezřele dlouhé oproti cs (249/66 znaků, poměr 3.77).",
+    "[I.32#step3(conclusion)] Nevhodný překlad / kalk v cs_mod: 'Prohlásím'",
+    "[I.33] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.33#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 29'",
+    "[I.34] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.35] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.36] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.36#step2(proof)] cs_mod je podezřele krátké oproti cs (100/332 znaků, poměr 0.30).",
+    "[I.37] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.37#step2(proof)] Přežívající OCR zkomolenina římské číslice v cs_mod: 'I. xxxrv'",
+    "[I.38] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.39] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.40] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.40#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 31'",
+    "[I.40#step3(conclusion)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 38'",
+    "[I.41] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.41#step2(proof)] Přežívající OCR zkomolenina římské číslice v cs_mod: 'I. xxxvn'",
+    "[I.42] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.43] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.44] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.44#step2(proof)] Přežívající OCR zkomolenina římské číslice v cs_mod: 'I. xui111'",
+    "[I.45] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.45#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 42'",
+    "[I.46] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.47] Chybí definice negativních podmínek (negative_conditions).",
+    "[I.47#step2(proof)] Nevhodný překlad / kalk v cs_mod: 'záramené'",
+    "[I.47#step2(proof)] Prosáklá anglická značka z EN reference do cs_mod: '[I. 14'",
+    "[I.47#step3(conclusion)] cs_mod je podezřele krátké oproti cs (85/965 znaků, poměr 0.09).",
+    "[I.48] Chybí definice negativních podmínek (negative_conditions)."
+  ],
+  "stats": {
+    "I.1": {
+      "segments": 10,
+      "footnotes": 4,
+      "errors": 2,
+      "warnings": 0
+    },
+    "I.2": {
+      "segments": 7,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.3": {
+      "segments": 5,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.4": {
+      "segments": 8,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.5": {
+      "segments": 7,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.6": {
+      "segments": 5,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.7": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.8": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.9": {
+      "segments": 6,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.10": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "I.11": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 1
+    },
+    "I.12": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 1,
+      "warnings": 3
+    },
+    "I.13": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 1,
+      "warnings": 1
+    },
+    "I.14": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 1,
+      "warnings": 3
+    },
+    "I.15": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.16": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "I.17": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.18": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.19": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.20": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.21": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 1,
+      "warnings": 2
+    },
+    "I.22": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 3,
+      "warnings": 4
+    },
+    "I.23": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.24": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.25": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "I.26": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 4,
+      "warnings": 1
+    },
+    "I.27": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 3,
+      "warnings": 2
+    },
+    "I.28": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.29": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 3
+    },
+    "I.30": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.31": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 3,
+      "warnings": 3
+    },
+    "I.32": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 3
+    },
+    "I.33": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.34": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 3,
+      "warnings": 1
+    },
+    "I.35": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 1,
+      "warnings": 1
+    },
+    "I.36": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.37": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "I.38": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.39": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.40": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 3,
+      "warnings": 3
+    },
+    "I.41": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "I.42": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.43": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.44": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 1,
+      "warnings": 2
+    },
+    "I.45": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 2,
+      "warnings": 2
+    },
+    "I.46": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "I.47": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 3,
+      "warnings": 4
+    },
+    "I.48": {
+      "segments": 4,
+      "footnotes": 0,
+      "errors": 1,
+      "warnings": 1
+    }
+  },
+  "total_segments": 216,
+  "total_footnotes": 28
+}

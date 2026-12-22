@@ -1,0 +1,1119 @@
+[
+  {
+    "id": "XIII.18",
+    "book": 13,
+    "number": 18,
+    "roman": "XVIII",
+    "title_cs": "Sestrojení a porovnání hran všech pěti Platónských těles v jediném půlkruhu a důkaz jejich úplnosti",
+    "kind": "construction",
+    "dependencies": {
+      "explicit": [
+        "I.32",
+        "IV.14",
+        "IV.15",
+        "Def.V.9",
+        "VI.4",
+        "VI.8",
+        "VI.20",
+        "Def.XI.11",
+        "XI.21",
+        "XIII.9",
+        "XIII.10",
+        "XIII.13",
+        "XIII.14",
+        "XIII.15",
+        "XIII.16",
+        "XIII.17"
+      ],
+      "hidden_or_axiomatic": [
+        "XI.21 (součet rovinných úhlů tvořících konvexní prostorový úhel je přísně menší než 4 pravé úhly = 360°)",
+        "Def.XI.11 (prostorový úhel je sevřen nejméně třemi rovinnými úhly)",
+        "Def.VI.3 a VI.30 (dělení úsečky v krajním a středním poměru — zlatý řez)"
+      ]
+    },
+    "negative_conditions": [
+      "Podle Def.XI.11 musí každý vrcholový prostorový úhel svírat alespoň 3 rovinné úhly a podle XI.21 musí být jejich součet přísně menší než čtyři pravé úhly (360°); proto nemůže existovat šestý pravidelný mnohostěn.",
+      "Hrany dvacetistěnu (minor) a dvanáctistěnu (apotoma) jsou nesouměřitelné (i ve čtverci) jak s průměrem opsané koule, tak s hranami čtyřstěnu, osmistěnu a krychle i mezi sebou navzájem."
+    ],
+    "footnotes": [
+      {
+        "id": "fn_XIII.18_1",
+        "step": 0,
+        "source": "Přehled hran 5 Platónských těles",
+        "text": "Vzhledem k průměru opsané koule d = AB (a poloměru R = d/2) mají hrany pěti Platónských těles sestrojené v jediném půlkruhu AEB tyto přesné hodnoty: čtyřstěn a₄ = AF = d·√(2/3) ≈ 0,8165 d; osmistěn a₈ = BE = d/√2 ≈ 0,7071 d; krychle a₆ = BF = d/√3 ≈ 0,5774 d; dvacetistěn a₂₀ = MB = d·√((5 − √5)/10) ≈ 0,5257 d (iracionální úsečka typu minor); dvanáctistěn a₁₂ = NB = a₆/φ = d·(√15 − √3)/6 ≈ 0,3568 d (iracionální úsečka typu apotoma). Platí přísné uspořádání a₄ > a₈ > a₆ > a₂₀ > a₁₂ a pro čtverce prvních tří těles celočíselný poměr d² : a₄² : a₈² : a₆² = 6 : 4 : 3 : 2."
+      },
+      {
+        "id": "fn_XIII.18_2",
+        "step": 11,
+        "source": "Značení bodů a geometrie dvacetistěnu",
+        "text": "Řeckým písmenům Α, Β, Γ, Δ, Ε, Ζ, Η, Θ, Κ, Λ, Μ, Ν (s tradičním vynecháním Ι) odpovídají v Heathově i Servítově překladu body A, B, C, D, E, F, G, H, K, L, M, N. Tečna AG = AB se spojnicí GC vytváří na půlkružnici bod H se sklonem tan(∠ACG) = 2, díky čemuž průmět CK = BC/√5 přímo vymezuje poloměr KL = 2·CK = d/√5 kružnice „pětiúhelníkového pásu“ dvacetistěnu z XIII.16."
+      },
+      {
+        "id": "fn_XIII.18_3",
+        "step": 30,
+        "source": "Kombinatorika vrcholů podle XI.21",
+        "text": "Stýká-li se ve vrcholu q ≥ 3 shodných pravidelných p-úhelníků (p ≥ 3) o vnitřním úhlu α_p = ((p − 2)/p)·180°, vyžaduje věta XI.21 nerovnost q·α_p < 360°, což je ekvivalentní diofantické nerovnosti (p − 2)(q − 2) < 4. Ta má v celých číslech p, q ≥ 3 právě pět řešení (Schläfliho symboly {p, q}): {3, 3} čtyřstěn (180°), {3, 4} osmistěn (240°), {3, 5} dvacetistěn (300°), {4, 3} krychle (270°) a {5, 3} dvanáctistěn (324°)."
+      },
+      {
+        "id": "fn_XIII.18_4",
+        "step": 37,
+        "source": "Závěrečné Lemma (Servítův „Výtěžek“)",
+        "text": "Závěrečné Lemma (u Servíta z r. 1907 přeložené dobovým termínem „Výtěžek“), jež dokazuje, že vnitřní úhel pravidelného pětiúhelníku činí 1 + 1/5 pravého úhlu (108°), i krátká vsuvka v řeckém textu kroku 29 (τῆς δὲ ΛΜ μείζων ἐστὶν ἡ ΜΒ, kterou Heiberg uzavírá do závorek a Heath se Servítem ji vypouštějí) byly v antické rukopisné tradici připojeny pro úplnost závěrečného důkazu celé třinácté knihy Základů."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "op_label": "Znění věty (XIII.18)",
+        "tools": [
+          "fiveSolids",
+          "platonicSolid"
+        ],
+        "grc": "τὰς πλευρὰς τῶν πέντε σχημάτων ἐκθέσθαι καὶ συγκρῖναι πρὸς ἀλλήλας.",
+        "en": "To set out the sides of the five figures and to compare them with one another.",
+        "cs": "Urči hrany těch pěti útvarův a navzájem přirovnej.",
+        "cs_mod": "Sestrojit hrany všech pěti pravidelných těles a porovnat je mezi sebou.",
+        "claim": "Sestrojit hrany všech pěti pravidelných těles a porovnat je mezi sebou.",
+        "step": 0,
+        "geom_step": 0,
+        "grc_lat": "tas pleuras tōn pente schēmatōn ekthesthai kai synkrinai pros allēlas.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "op_label": "Zadání průměru koule AB a jeho dělení v bodech C a D",
+        "tools": [
+          "bisectSeg",
+          "cutPart"
+        ],
+        "grc": "Ἐκκείσθω ἡ τῆς δοθείσης σφαίρας διάμετρος ἡ ΑΒ, καὶ τετμήσθω κατὰ τὸ Γ ὥστε ἴσην εἶναι τὴν ΑΓ τῇ ΓΒ, κατὰ δὲ τὸ Δ ὥστε διπλασίονα εἶναι τὴν ΑΔ τῆς ΔΒ,",
+        "en": "Let AB, the diameter of the given sphere, be set out, and let it be cut at C so that AC is equal to CB, and at D so that AD is double of DB;",
+        "cs": "Průměrem koule dané budiž AB, a rozdělme jej v C tak, aby byla AC = CB, a v D tak, aby byla AD = 2 DB,",
+        "cs_mod": "Nechť je dán průměr dané koule AB; rozdělme jej v bodě C na poloviny tak, aby platilo AC = CB, a v bodě D na třetiny tak, aby úsečka AD byla dvojnásobkem DB;",
+        "claim": "Průměr koule AB půlíme v bodě C (AC = CB) a dělíme v bodě D v poměru AD = 2·DB.",
+        "step": 1,
+        "geom_step": 1,
+        "grc_lat": "Ekkeisthō hē tēs dotheisēs sphairas diametros hē AB, kai tetmēsthō kata to G hōste isēn einai tēn AG tēi GB, kata de to D hōste diplasiona einai tēn AD tēs DB,",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD",
+          "seg:C",
+          "seg:CB",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Konstrukce půlkružnice AEB a kolmic CE, DF",
+        "tools": [
+          "compass",
+          "perpAt"
+        ],
+        "grc": "καὶ γεγράφθω ἐπὶ τῆς ΑΒ ἡμικύκλιον τὸ ΑΕΒ, καὶ ἀπὸ τῶν Γ, Δ τῇ ΑΒ πρὸς ὀρθὰς ἤχθωσαν αἱ ΓΕ, ΔΖ,",
+        "en": "let the semicircle AEB be described on AB, from C, D let CE, DF be drawn at right angles to AB,",
+        "cs": "a na AB narýsujme polokruh AEB a v bodech C, D vztyčme na AB kolmice CE, DF",
+        "cs_mod": "nad průměrem AB opišme půlkružnici AEB a v bodech C, D vztyčme k přímce AB kolmice CE, DF,",
+        "claim": "Nad průměrem AB opíšeme půlkružnici AEB a v bodech C, D vztyčíme kolmice CE a DF.",
+        "step": 2,
+        "geom_step": 2,
+        "orig_group": "XIII.18#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "grc_lat": "kai gegraphthō epi tēs AB hēmikyklion to AEB, kai apo tōn G, D tēi AB pros orthas ēchthōsan hai GE, DZ,",
+        "focus": [
+          "tri:AEB",
+          "seg:AB",
+          "seg:C",
+          "seg:CE",
+          "seg:D",
+          "seg:DF"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Sestrojení tětiv AF, FB, EB",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "καὶ ἐπεζεύχθωσαν αἱ ΑΖ, ΖΒ, ΕΒ.",
+        "en": "and let AF, FB, EB be joined.",
+        "cs": "a veďme spojnice AF, FB, EB.",
+        "cs_mod": "a sestrojme tětivy AF, FB a EB.",
+        "claim": "Spojíme tětivy AF, FB a EB v půlkruhu AEB.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XIII.18#construction@2",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "grc_lat": "kai epezeuchthōsan hai AZ, ZB, EB.",
+        "focus": [
+          "seg:AF",
+          "seg:EB",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Poměr průměru BA k úseku AD (BA = 3/2 AD)",
+        "tools": [
+          "componendo",
+          "separando"
+        ],
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΑΔ τῆς ΔΒ, τριπλῆ ἄρα ἐστὶν ἡ ΑΒ τῆς ΒΔ. ἀναστρέψαντι ἡμιολία ἄρα ἐστὶν ἡ ΒΑ τῆς ΑΔ.",
+        "en": "Then, since AD is double of DB, therefore AB is triple of BD. Convertendo, therefore, BA is one and a half times AD.",
+        "cs": "A ježto AD = 2 DB, tedy AB = 3 BD. Pročež zvratně BA = 3/2 AD.",
+        "cs_mod": "Protože AD = 2·DB, je celá úsečka AB trojnásobkem BD (AB = 3·BD). Obrácením poměru k doplňku (convertendo) je tedy BA rovno 3/2 úsečky AD.",
+        "claim": "Z AD = 2·DB plyne AB = 3·BD, a tedy BA = (3/2)·AD.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 7,
+        "grc_lat": "kai epei diplē estin hē AD tēs DB, triplē ara estin hē AB tēs BD. anastrepsanti hēmiolia ara estin hē BA tēs AD.",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Eukleidova věta o odvěsně pro AF (BA² = 3/2 AF²)",
+        "tools": [
+          "thales",
+          "euclidAlt"
+        ],
+        "grc": "ὡς δὲ ἡ ΒΑ πρὸς τὴν ΑΔ, οὕτως τὸ ἀπὸ τῆς ΒΑ πρὸς τὸ ἀπὸ τῆς ΑΖ· ἰσογώνιον γάρ ἐστι τὸ ΑΖΒ τρίγωνον τῷ ΑΖΔ τριγώνῳ· ἡμιόλιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΒΑ τοῦ ἀπὸ τῆς ΑΖ.",
+        "en": "But, as BA is to AD, so is the square on BA to the square on AF, [V. Def. 9, VI. 8] for the triangle AFB is equiangular with the triangle AFD; therefore the square on BA is one and a half times the square on AF.",
+        "cs": "A BA : AD = BA² : AF² (V. vým. 9. pozn., VI. VIII.); tedy △AFB je s △AFD stejnoúhlý; pročež BA² = 3/2 AF².",
+        "cs_mod": "Avšak jak se má BA k AD, tak se má čtverec nad BA ke čtverci nad AF [Def. V.9, VI.8], neboť pravoúhlý trojúhelník AFB je podobný trojúhelníku AFD; čtverec nad BA je tudíž roven 3/2 čtverce nad AF.",
+        "claim": "Z podobnosti pravoúhlých trojúhelníků AFB a AFD platí BA² : AF² = BA : AD = 3 : 2.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 7,
+        "grc_lat": "hōs de hē BA pros tēn AD, houtōs to apo tēs BA pros to apo tēs AZ; isogōnion gar esti to AZB trigōnon tōi AZD trigōnōi; hēmiolion ara esti to apo tēs BA tou apo tēs AZ.",
+        "focus": [
+          "tri:AFB",
+          "tri:AFD",
+          "seg:AB",
+          "seg:AD",
+          "seg:AF"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Určení hrany čtyřstěnu AF podle XIII.13",
+        "tools": [
+          "platonicSolid",
+          "squareOn"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ τῆς σφαίρας διάμετρος δυνάμει ἡμιολία τῆς πλευρᾶς τῆς πυραμίδος. καί ἐστιν ἡ ΑΒ ἡ τῆς σφαίρας διάμετρος· ἡ ΑΖ ἄρα ἴση ἐστὶ τῇ πλευρᾷ τῆς πυραμίδος.",
+        "en": "But the square on the diameter of the sphere is also one and a half times the square on the side of the pyramid. [XIII. 13] And AB is the diameter of the sphere; therefore AF is equal to the side of the pyramid.",
+        "cs": "Jest pak i čtverec kulového průměru půldruhakrát větší nežli čtverec hrany jehlanové (XIII. XIII.). A průměrem kulovým jest AB; AF tedy se rovná hraně jehlanové.",
+        "cs_mod": "Podle věty [XIII.13] je však čtverec nad průměrem opsané koule rovněž 3/2 čtverce nad hranou pravidelného čtyřstěnu (jehlanu). A protože AB je průměr koule, rovná se úsečka AF hraně čtyřstěnu (a₄ = AF).",
+        "claim": "Porovnáním s XIII.13 je tětiva AF hranou pravidelného čtyřstěnu (a₄ = AF).",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 7,
+        "grc_lat": "esti de kai hē tēs sphairas diametros dynamei hēmiolia tēs pleuras tēs pyramidos. kai estin hē AB hē tēs sphairas diametros; hē AZ ara isē esti tēi pleurai tēs pyramidos.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AF"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Eukleidova věta o odvěsně pro BF (AB² = 3·BF²)",
+        "tools": [
+          "euclidAlt",
+          "meanProp"
+        ],
+        "grc": "πάλιν, ἐπεὶ διπλασίων ἐστὶν ἡ ΑΔ τῆς ΔΒ, τριπλῆ ἄρα ἐστὶν ἡ ΑΒ τῆς ΒΔ. ὡς δὲ ἡ ΑΒ πρὸς τὴν ΒΔ, οὕτως τὸ ἀπὸ τῆς ΑΒ πρὸς τὸ ἀπὸ τῆς ΒΖ· τριπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΒΖ.",
+        "en": "Again, since AD is double of DB, therefore AB is triple of BD. But, as AB is to BD, so is the square on AB to the square on BF; [VI. 8, V. Def. 9] therefore the square on AB is triple of the square on BF.",
+        "cs": "Dále, ježto AD = 2 DB, tedy AB = 3 BD. Avšak AB : BD = AB² : BF² (VI. VIII., V. vým. 9. pozn.); pročež AB² = 3 BF².",
+        "cs_mod": "Dále, jelikož AD = 2·DB, platí AB = 3·BD. Podle Eukleidovy věty o odvěsně [VI.8, Def. V.9] se však AB má k BD jako čtverec nad AB ke čtverci nad BF; čtverec nad AB je tedy trojnásobkem čtverce nad BF.",
+        "claim": "Z poměru AB = 3·BD a věty o odvěsně plyne AB² = 3·BF².",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 7,
+        "grc_lat": "palin, epei diplasiōn estin hē AD tēs DB, triplē ara estin hē AB tēs BD. hōs de hē AB pros tēn BD, houtōs to apo tēs AB pros to apo tēs BZ; triplasion ara esti to apo tēs AB tou apo tēs BZ.",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:DB",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Určení hrany krychle BF podle XIII.15",
+        "tools": [
+          "platonicSolid",
+          "squareOn"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ τῆς σφαίρας διάμετρος δυνάμει τριπλασίων τῆς τοῦ κύβου πλευρᾶς. καί ἐστιν ἡ ΑΒ ἡ τῆς σφαίρας διάμετρος· ἡ ΒΖ ἄρα τοῦ κύβου ἐστὶ πλευρά.",
+        "en": "But the square on the diameter of the sphere is also triple of the square on the side of the cube. [XIII. 15] And AB is the diameter of the sphere; therefore BF is the side of the cube.",
+        "cs": "Jest pak i čtverec průměru kulového třikrát větší nežli čtverec hrany krychlové (XIII. XV.). A průměrem kulovým jest AB; tedy BF jest hrana krychlová.",
+        "cs_mod": "Podle věty [XIII.15] je však čtverec nad průměrem koule rovněž trojnásobkem čtverce nad hranou krychle. A protože AB je průměr koule, je úsečka BF hranou krychle (a₆ = BF).",
+        "claim": "Porovnáním s XIII.15 je tětiva BF hranou krychle (a₆ = BF).",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 7,
+        "grc_lat": "esti de kai hē tēs sphairas diametros dynamei triplasiōn tēs tou kybou pleuras. kai estin hē AB hē tēs sphairas diametros; hē BZ ara tou kybou esti pleura.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Čtverec nad průměrem a tětivou BE (AB² = 2·BE²)",
+        "tools": [
+          "euclidAlt",
+          "pythagoras"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΓ τῇ ΓΒ, διπλῆ ἄρα ἐστὶν ἡ ΑΒ τῆς ΒΓ. ὡς δὲ ἡ ΑΒ πρὸς τὴν ΒΓ, οὕτως τὸ ἀπὸ τῆς ΑΒ πρὸς τὸ ἀπὸ τῆς ΒΕ· διπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΒΕ.",
+        "en": "And, since AC is equal to CB, therefore AB is double of BC. But, as AB is to BC, so is the square on AB to the square on BE; therefore the square on AB is double of the square on BE.",
+        "cs": "A ježto AC = CB, tedy AB = 2 BC. Avšak AB : BC = AB² : BE²; pročež AB² = 2 BE².",
+        "cs_mod": "A jelikož AC = CB, je průměr AB dvojnásobkem poloměru BC. Přitom se AB má k BC jako čtverec nad AB ke čtverci nad BE; čtverec nad AB je tedy dvojnásobkem čtverce nad BE.",
+        "claim": "Ze středu C (AB = 2·BC) plyne AB² = 2·BE².",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 7,
+        "grc_lat": "kai epei isē estin hē AG tēi GB, diplē ara estin hē AB tēs BG. hōs de hē AB pros tēn BG, houtōs to apo tēs AB pros to apo tēs BE; diplasion ara esti to apo tēs AB tou apo tēs BE.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC",
+          "seg:CB",
+          "seg:EB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Určení hrany osmistěnu BE podle XIII.14",
+        "tools": [
+          "platonicSolid",
+          "squareOn"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ τῆς σφαίρας διάμετρος δυνάμει διπλασίων τῆς τοῦ ὀκταέδρου πλευρᾶς. καί ἐστιν ἡ ΑΒ ἡ τῆς δοθείσης σφαίρας διάμετρος· ἡ ΒΕ ἄρα τοῦ ὀκταέδρου ἐστὶ πλευρά.",
+        "en": "But the square on the diameter of the sphere is also double of the square on the side of the octahedron. [XIII. 14] And AB is the diameter of the given sphere; therefore BE is the side of the octahedron.",
+        "cs": "A čtverec průměru kulového je také dvakrát větší nežli čtverec hrany osmistěnové (XIII. XIV.). I jest AB průměrem dané koule; tedy BE jest hrana osmistěnová.",
+        "cs_mod": "Podle věty [XIII.14] je však čtverec nad průměrem koule rovněž dvojnásobkem čtverce nad hranou pravidelného osmistěnu. A protože AB je průměr dané koule, je úsečka BE hranou osmistěnu (a₈ = BE).",
+        "claim": "Porovnáním s XIII.14 je tětiva BE hranou pravidelného osmistěnu (a₈ = BE).",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 7,
+        "grc_lat": "esti de kai hē tēs sphairas diametros dynamei diplasiōn tēs tou oktaedrou pleuras. kai estin hē AB hē tēs dotheisēs sphairas diametros; hē BE ara tou oktaedrou esti pleura.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:EB"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Konstrukce kolmice AG = AB, spojnice GC a kolmice HK",
+        "tools": [
+          "perpAt",
+          "perpDrop"
+        ],
+        "grc": "ἤχθω δὴ ἀπὸ τοῦ Α σημείου τῇ ΑΒ εὐθείᾳ πρὸς ὀρθὰς ἡ ΑΗ, καὶ κείσθω ἡ ΑΗ ἴση τῇ ΑΒ, καὶ ἐπεζεύχθω ἡ ΗΓ, καὶ ἀπὸ τοῦ Θ ἐπὶ τὴν ΑΒ κάθετος ἤχθω ἡ ΘΚ.",
+        "en": "Next, let AG be drawn from the point A at right angles to the straight line AB, let AG be made equal to AB, let GC be joined, and from H let HK be drawn perpendicular to AB.",
+        "cs": "Vztyčme již v bodě A na přímce AB kolmici AG a budiž AG = AB, a veďme spojnici GC a z H spusťme na AB kolmici HK.",
+        "cs_mod": "Nyní v bodě A vztyčme k přímce AB kolmici AG tak, aby platilo AG = AB, spojme bod G se středem C (přičemž spojnice GC protne půlkružnici v bodě H) a z průsečíku H spusťme kolmici HK na průměr AB.",
+        "claim": "Vztyčíme tečnu AG = AB, spojíme GC a z průsečíku H s půlkružnicí spustíme kolmici HK na AB.",
+        "step": 11,
+        "geom_step": 2,
+        "grc_lat": "ēchthō dē apo tou A sēmeiou tēi AB eutheiai pros orthas hē AĒ, kai keisthō hē AĒ isē tēi AB, kai epezeuchthō hē ĒG, kai apo tou TH epi tēn AB kathetos ēchthō hē THK.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AG",
+          "seg:C",
+          "seg:GC",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Podobnost △GAC a △HKC (HK = 2·KC)",
+        "tools": [
+          "simAA",
+          "thalesParallel"
+        ],
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΗΑ τῆς ΑΓ· ἴση γὰρ ἡ ΗΑ τῇ ΑΒ· ὡς δὲ ἡ ΗΑ πρὸς τὴν ΑΓ, οὕτως ἡ ΘΚ πρὸς τὴν ΚΓ, διπλῆ ἄρα καὶ ἡ ΘΚ τῆς ΚΓ.",
+        "en": "Then, since GA is double of AC, for GA is equal to AB, and, as GA is to AC, so is HK to KC, therefore HK is also double of KC.",
+        "cs": "A ježto GA = 2 AC (neboť GA = AB) a GA : AC = HK : KC, tedy HK = 2 KC.",
+        "cs_mod": "Protože GA = 2·AC (neboť GA = AB) a z podobnosti pravoúhlých trojúhelníků GAC a HKC platí GA : AC = HK : KC, je také kolmice HK dvojnásobkem úseku KC (HK = 2·KC).",
+        "claim": "Z podobnosti △GAC ~ △HKC a vztahu GA = 2·AC plyne HK = 2·KC.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 4,
+        "grc_lat": "kai epei diplē estin hē ĒA tēs AG; isē gar hē ĒA tēi AB; hōs de hē ĒA pros tēn AG, houtōs hē THK pros tēn KG, diplē ara kai hē THK tēs KG.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AG"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Pythagorova věta v △HKC (BC² = 5·CK²)",
+        "tools": [
+          "pythagoras",
+          "squareOn"
+        ],
+        "grc": "τετραπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΘΚ τοῦ ἀπὸ τῆς ΚΓ· τὰ ἄρα ἀπὸ τῶν ΘΚ, ΚΓ, ὅπερ ἐστὶ τὸ ἀπὸ τῆς ΘΓ, πενταπλάσιόν ἐστι τοῦ ἀπὸ τῆς ΚΓ. ἴση δὲ ἡ ΘΓ τῇ ΓΒ· πενταπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΒΓ τοῦ ἀπὸ τῆς ΓΚ.",
+        "en": "Therefore the square on HK is quadruple of the square on KC; therefore the squares on HK, KC, that is, the square on HC, is five times the square on KC. But HC is equal to CB; therefore the square on BC is five times the square on CK.",
+        "cs": "Proto HK² = 4 KC²; tedy HK² + KC² (= HC²) = 5 KC². Avšak HC = CB; pročež BC² = 5 CK².",
+        "cs_mod": "Čtverec nad HK je tudíž čtyřnásobkem čtverce nad KC; součet čtverců nad HK a KC, tedy podle Pythagorovy věty čtverec nad poloměrem HC, je tak pětinásobkem čtverce nad KC. Protože však poloměr HC se rovná poloměru CB, platí BC² = 5·CK².",
+        "claim": "Podle Pythagorovy věty je HC² = HK² + KC² = 5·KC², a protože HC = CB, platí BC² = 5·CK².",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 4,
+        "grc_lat": "tetraplasion ara esti to apo tēs THK tou apo tēs KG; ta ara apo tōn THK, KG, hoper esti to apo tēs THG, pentaplasion esti tou apo tēs KG. isē de hē THG tēi GB; pentaplasion ara esti to apo tēs BG tou apo tēs GK.",
+        "focus": [
+          "seg:CB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Odvození vztahu BC = 3·CD a BC² = 9·CD²",
+        "tools": [
+          "separando",
+          "squareOn"
+        ],
+        "grc": "καὶ ἐπεὶ διπλῆ ἐστιν ἡ ΑΒ τῆς ΓΒ, ὧν ἡ ΑΔ τῆς ΔΒ ἐστι διπλῆ, λοιπὴ ἄρα ἡ ΒΔ λοιπῆς τῆς ΔΓ ἐστι διπλῆ. τριπλῆ ἄρα ἡ ΒΓ τῆς ΓΔ· ἐνναπλάσιον ἄρα τὸ ἀπὸ τῆς ΒΓ τοῦ ἀπὸ τῆς ΓΔ.",
+        "en": "And, since AB is double of CB, and, in them, AD is double of DB, therefore the remainder BD is double of the remainder DC. Therefore BC is triple of CD; therefore the square on BC is nine times the square on CD.",
+        "cs": "A ježto AB = 2 CB, z čehož AD = 2 DB, tedy zbývající BD = 2 DC. Pročež BC = 3 CD; tedy BC² = 9 CD².",
+        "cs_mod": "Jelikož celá úsečka AB = 2·CB a její část AD = 2·DB, je i zbývající část BD dvojnásobkem zbývající části DC (BD = 2·DC). Odtud BC = 3·CD, a čtverec nad BC je tudíž devítinásobkem čtverce nad CD (BC² = 9·CD²).",
+        "claim": "Z AB = 2·CB a AD = 2·DB plyne BD = 2·DC, takže BC = 3·CD a BC² = 9·CD².",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 4,
+        "grc_lat": "kai epei diplē estin hē AB tēs GB, hōn hē AD tēs DB esti diplē, loipē ara hē BD loipēs tēs DG esti diplē. triplē ara hē BG tēs GD; ennaplasion ara to apo tēs BG tou apo tēs GD.",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:CB",
+          "seg:DB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Porovnání délek CK > CD",
+        "tools": [
+          "ratioDef7"
+        ],
+        "grc": "πενταπλάσιον δὲ τὸ ἀπὸ τῆς ΒΓ τοῦ ἀπὸ τῆς ΓΚ· μεῖζον ἄρα τὸ ἀπὸ τῆς ΓΚ τοῦ ἀπὸ τῆς ΓΔ. μείζων ἄρα ἐστὶν ἡ ΓΚ τῆς ΓΔ.",
+        "en": "But the square on BC is five times the square on CK; therefore the square on CK is greater than the square on CD; therefore CK is greater than CD.",
+        "cs": "Avšak BC² = 5 CK²; pročež CK² > CD²; tedy CK > CD.",
+        "cs_mod": "Avšak BC² = 5·CK² (zatímco BC² = 9·CD²); čtverec nad CK je proto větší než čtverec nad CD, a tedy úsečka CK je delší než CD.",
+        "claim": "Z porovnání 5·CK² = BC² = 9·CD² plyne CK² > CD², a tedy CK > CD.",
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@12",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 4,
+        "grc_lat": "pentaplasion de to apo tēs BG tou apo tēs GK; meizon ara to apo tēs GK tou apo tēs GD. meizōn ara estin hē GK tēs GD.",
+        "focus": [
+          "seg:CB"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Přenesení CL = CK, vztyčení kolmice LM a spojnice MB",
+        "tools": [
+          "transferSeg",
+          "perpAt"
+        ],
+        "grc": "κείσθω τῇ ΓΚ ἴση ἡ ΓΛ, καὶ ἀπὸ τοῦ Λ τῇ ΑΒ πρὸς ὀρθὰς ἤχθω ἡ ΛΜ, καὶ ἐπεζεύχθω ἡ ΜΒ.",
+        "en": "Let CL be made equal to CK, from L let LM be drawn at right angles to AB, and let MB be joined.",
+        "cs": "Dejme tomu, že CL = CK, a vztyčme v L na AB kolmici LM a veďme spojnici MB.",
+        "cs_mod": "Nanesme od středu C směrem k B úsečku CL rovnou CK, v bodě L vztyčme k průměru AB kolmici LM až k půlkružnici v bodě M a sestrojme tětivu MB.",
+        "claim": "Naneseme CL = CK, v bodě L vztyčíme kolmici LM k půlkružnici a spojíme tětivu MB.",
+        "step": 16,
+        "geom_step": 2,
+        "grc_lat": "keisthō tēi GK isē hē GL, kai apo tou L tēi AB pros orthas ēchthō hē LM, kai epezeuchthō hē MB.",
+        "focus": [
+          "seg:AB",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Zdvojnásobení úseček BC a CK (AB² = 5·KL²)",
+        "tools": [
+          "equimultiple",
+          "squareOn"
+        ],
+        "grc": "καὶ ἐπεὶ πενταπλάσιόν ἐστι τὸ ἀπὸ τῆς ΒΓ τοῦ ἀπὸ τῆς ΓΚ, καί ἐστι τῆς μὲν ΒΓ διπλῆ ἡ ΑΒ, τῆς δὲ ΓΚ διπλῆ ἡ ΚΛ, πενταπλάσιον ἄρα ἐστὶ τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΚΛ.",
+        "en": "Now, since the square on BC is five times the square on CK, and AB is double of BC, and KL double of CK, therefore the square on AB is five times the square on KL.",
+        "cs": "A ježto BC² = 5 CK² a AB = 2 BC i KL = 2 CK, tedy AB² = 5 KL².",
+        "cs_mod": "Protože platí BC² = 5·CK² a přitom AB = 2·BC a KL = 2·CK, je také čtverec nad průměrem AB pětinásobkem čtverce nad úsečkou KL (AB² = 5·KL²).",
+        "claim": "Zdvojnásobením BC na AB a CK na KL dostáváme z BC² = 5·CK² vztah AB² = 5·KL².",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@17",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 4,
+        "grc_lat": "kai epei pentaplasion esti to apo tēs BG tou apo tēs GK, kai esti tēs men BG diplē hē AB, tēs de GK diplē hē KL, pentaplasion ara esti to apo tēs AB tou apo tēs KL.",
+        "focus": [
+          "seg:AB",
+          "seg:CB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Úsečka KL jako poloměr a strana šestiúhelníku kružnice dvacetistěnu",
+        "tools": [
+          "platonicSolid",
+          "pentHexDec"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ τῆς σφαίρας διάμετρος δυνάμει πενταπλασίων τῆς ἐκ τοῦ κέντρου τοῦ κύκλου, ἀφʼ οὗ τὸ εἰκοσάεδρον ἀναγέγραπται. καί ἐστιν ἡ ΑΒ ἡ τῆς σφαίρας διάμετρος· ἡ ΚΛ ἄρα ἐκ τοῦ κέντρου ἐστὶ τοῦ κύκλου, ἀφʼ οὗ τὸ εἰκοσάεδρον ἀναγέγραπται· ἡ ΚΛ ἄρα ἑξαγώνου ἐστὶ πλευρὰ τοῦ εἰρημένου κύκλου.",
+        "en": "But the square on the diameter of the sphere is also five times the square on the radius of the circle from which the icosahedron has been described. [XIII. 16, Por.] And AB is the diameter of the sphere; therefore KL is the radius of the circle from which the icosahedron has been described; therefore KL is a side of the hexagon in the said circle. [IV. 15, Por.]",
+        "cs": "Jest pak i čtverec průměru kulového roven pateronásobnému čtverci kruhového poloměru, na němž narýsován dvacetistěn (XIII. XVI. důsl.). A průměrem kulovým jest AB; pročež KL jest poloměrem kruhu, na němž narýsován dvacetistěn; tedy KL je stranou šestiúhelníku (pravid.) v řečeném kruhu.",
+        "cs_mod": "Podle důsledku věty [XIII.16] je však čtverec nad průměrem koule rovněž pětinásobkem čtverce nad poloměrem kružnice, nad níž je sestrojen pravidelný dvacetistěn. Jelikož AB je průměr koule, je úsečka KL poloměrem této kružnice dvacetistěnu, a tedy podle důsledku [IV.15] stranou pravidelného šestiúhelníku vepsaného do uvedené kružnice.",
+        "claim": "Podle XIII.16 důsl. a IV.15 důsl. je KL poloměrem i stranou šestiúhelníku kružnice dvacetistěnu.",
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@17",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 4,
+        "grc_lat": "esti de kai hē tēs sphairas diametros dynamei pentaplasiōn tēs ek tou kentrou tou kyklou, aph' hou to eikosaedron anagegraptai. kai estin hē AB hē tēs sphairas diametros; hē KL ara ek tou kentrou esti tou kyklou, aph' hou to eikosaedron anagegraptai; hē KL ara hexagōnou esti pleura tou eirēmenou kyklou.",
+        "focus": [
+          "seg:AB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Úsečky AK a LB jako strany desetiúhelníku kružnice dvacetistěnu",
+        "tools": [
+          "pentHexDec",
+          "separando"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ τῆς σφαίρας διάμετρος σύγκειται ἔκ τε τῆς τοῦ ἑξαγώνου καὶ δύο τῶν τοῦ δεκαγώνου τῶν εἰς τὸν εἰρημένον κύκλον ἐγγραφομένων, καί ἐστιν ἡ μὲν ΑΒ ἡ τῆς σφαίρας διάμετρος, ἡ δὲ ΚΛ ἑξαγώνου πλευρά, καὶ ἴση ἡ ΑΚ τῇ ΛΒ, ἑκατέρα ἄρα τῶν ΑΚ, ΛΒ δεκαγώνου ἐστὶ πλευρὰ τοῦ ἐγγραφομένου εἰς τὸν κύκλον, ἀφʼ οὗ τὸ εἰκοσάεδρον ἀναγέγραπται.",
+        "en": "And, since the diameter of the sphere is made up of the side of the hexagon and two of the sides of the decagon inscribed in the same circle, [XIII. 16, Por.] and AB is the diameter of the sphere, while KL is a side of the hexagon, and AK is equal to LB, therefore each of the straight lines AK, LB is a side of the decagon inscribed in the circle from which the icosahedron has been described.",
+        "cs": "A ježto průměr kulový se skládá ze strany šestiúhelníku a ze dvou stran desetiúhelníku, vepsaných v řečený kruh (XIII. XVI. důsl.), a průměrem kulovým jest AB, stranou pak šestiúhelníkovou KL a AK = LB, tedy AK, LB jsou stranami desetiúhelníku, vepsaného v kruh, na němž narýsován dvacetistěn.",
+        "cs_mod": "Protože se průměr koule skládá ze strany pravidelného šestiúhelníku a ze dvou stran pravidelného desetiúhelníku vepsaných do téže kružnice [XIII.16, důsledek], a protože AB je průměr koule, KL strana šestiúhelníku a ze symetrie platí AK = LB, je každá z úseček AK a LB stranou pravidelného desetiúhelníku vepsaného do kružnice, nad níž je sestrojen dvacetistěn.",
+        "claim": "Ze symetrie AK = LB a rozkladu průměru AB = KL + 2·LB plyne, že AK a LB jsou strany desetiúhelníku.",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@17",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 4,
+        "grc_lat": "kai epei hē tēs sphairas diametros synkeitai ek te tēs tou hexagōnou kai dyo tōn tou dekagōnou tōn eis ton eirēmenon kyklon engraphomenōn, kai estin hē men AB hē tēs sphairas diametros, hē de KL hexagōnou pleura, kai isē hē AK tēi LB, hekatera ara tōn AK, LB dekagōnou esti pleura tou engraphomenou eis ton kyklon, aph' hou to eikosaedron anagegraptai.",
+        "focus": [
+          "seg:AB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Určení hrany dvacetistěnu MB podle XIII.10 a XIII.16",
+        "tools": [
+          "pentHexDec",
+          "platonicSolid"
+        ],
+        "grc": "καὶ ἐπεὶ δεκαγώνου μὲν ἡ ΛΒ, ἑξαγώνου δὲ ἡ ΜΛ· ἴση γάρ ἐστι τῇ ΚΛ, ἐπεὶ καὶ τῇ ΘΚ· ἴσον γὰρ ἀπέχουσιν ἀπὸ τοῦ κέντρου· καί ἐστιν ἑκατέρα τῶν ΘΚ, ΚΛ διπλασίων τῆς ΚΓ· πενταγώνου ἄρα ἐστὶν ἡ ΜΒ. ἡ δὲ τοῦ πενταγώνου ἐστὶν ἡ τοῦ εἰκοσαέδρου· εἰκοσαέδρου ἄρα ἐστὶν ἡ ΜΒ.",
+        "en": "And, since LB belongs to a decagon, and ML to a hexagon, for ML is equal to KL, since it is also equal to HK, being the same distance from the centre, and each of the straight lines HK, KL is double of KC, therefore MB belongs to a pentagon. [XIII. 10] But the side of the pentagon is the side of the icosahedron; [XIII. 16] therefore MB belongs to the icosahedron.",
+        "cs": "A ježto LB přísluší desetiúhelníku a ML šestiúhelníku (neboť ML = KL, ježto též ML = HK, poněvadž jsou od středu stejně vzdáleny, a HK = 2 KC = KL), tedy MB přísluší pětiúhelníku (XIII. X.). Strana pak pětiúhelníková je hranou dvacetistěnovou (XIII. XVI.); pročež MB přísluší dvacetistěnu.",
+        "cs_mod": "A jelikož odvěsna LB je stranou desetiúhelníku a kolmá odvěsna ML stranou šestiúhelníku (neboť ML = KL, jelikož ML = HK ze stejné vzdálenosti od středu C, a obě úsečky HK i KL se rovnají 2·KC), je přepona MB podle věty [XIII.10] stranou pravidelného pětiúhelníku. Strana tohoto pětiúhelníku je však podle [XIII.16] hranou dvacetistěnu; úsečka MB je tedy hranou pravidelného dvacetistěnu (a₂₀ = MB).",
+        "claim": "Podle XIII.10 a XIII.16 je přepona MB z odvěsen LB (desetiúhelník) a ML (šestiúhelník) hranou dvacetistěnu.",
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@17",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 4,
+        "grc_lat": "kai epei dekagōnou men hē LB, hexagōnou de hē ML; isē gar esti tēi KL, epei kai tēi THK; ison gar apechousin apo tou kentrou; kai estin hekatera tōn THK, KL diplasiōn tēs KG; pentagōnou ara estin hē MB. hē de tou pentagōnou estin hē tou eikosaedrou; eikosaedrou ara estin hē MB.",
+        "focus": [
+          "seg:A",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Zlatý řez hrany krychle FB v bodě N — hrana dvanáctistěnu NB",
+        "tools": [
+          "goldenCut",
+          "platonicSolid"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ ΖΒ κύβου ἐστὶ πλευρά, τετμήσθω ἄκρον καὶ μέσον λόγον κατὰ τὸ Ν, καὶ ἔστω μεῖζον τμῆμα τὸ ΝΒ· ἡ ΝΒ ἄρα δωδεκαέδρου ἐστὶ πλευρά.",
+        "en": "Now, since FB is a side of the cube, let it be cut in extreme and mean ratio at N, and let NB be the greater segment; therefore NB is a side of the dodecahedron. [XIII. 17, Por.]",
+        "cs": "A ježto FB jest hranou krychlovou, rozdělme ji v N poměrem krajním a středním, a větší úsečkou budiž NB; tedy NB jest hranou dvanáctistěnovou (XIII. XVII. důsl.).",
+        "cs_mod": "A protože úsečka FB je hranou krychle, rozdělme ji v bodě N zlatým řezem (v krajním a středním poměru) tak, aby větším úsekem byla úsečka NB; podle důsledku věty [XIII.17] je pak NB hranou pravidelného dvanáctistěnu (a₁₂ = NB).",
+        "claim": "Rozdělením hrany krychle FB zlatým řezem v bodě N je větší úsek NB hranou dvanáctistěnu (a₁₂ = NB).",
+        "step": 21,
+        "geom_step": 2,
+        "grc_lat": "kai epei hē ZB kybou esti pleura, tetmēsthō akron kai meson logon kata to N, kai estō meizon tmēma to NB; hē NB ara dōdekaedrou esti pleura.",
+        "focus": [
+          "seg:A",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Společný poměr čtverců průměru a prvních tří hran (6 : 4 : 3 : 2)",
+        "tools": [
+          "fiveSolids",
+          "leastRatio"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ τῆς σφαίρας διάμετρος ἐδείχθη τῆς μὲν ΑΖ πλευρᾶς τῆς πυραμίδος δυνάμει ἡμιολία, τῆς δὲ τοῦ ὀκταέδρου τῆς ΒΕ δυνάμει διπλασίων, τῆς δὲ τοῦ κύβου τῆς ΖΒ δυνάμει τριπλασίων, οἵων ἄρα ἡ τῆς σφαίρας διάμετρος δυνάμει ἕξ, τοιούτων ἡ μὲν τῆς πυραμίδος τεσσάρων, ἡ δὲ τοῦ ὀκταέδρου τριῶν, ἡ δὲ τοῦ κύβου δύο.",
+        "en": "And, since the square on the diameter of the sphere was proved to be one and a half times the square on the side AF of the pyramid, double of the square on the side BE of the octahedron and triple of the side FB of the cube, therefore, of parts of which the square on the diameter of the sphere contains six, the square on the side of the pyramid contains four, the square on the side of the octahedron three, and the square on the side of the cube two.",
+        "cs": "A ježto bylo dokázáno, že čtverec kulového průměru jest půldruhakrát větší než AF², čtverec to hrany jehlanové, a dvakrát větší nežli BE² hrany osmistěnové a třikrát větší nežli FB² hrany krychlové, jakých dílů má tedy ve dvojmoci průměr kulový šest, takové hrana jehlanová ve dvojmoci čtyři, osmistěnová tři a krychlová dva.",
+        "cs_mod": "A jelikož bylo dokázáno, že čtverec nad průměrem koule je 3/2 čtverce nad hranou čtyřstěnu AF, dvojnásobkem čtverce nad hranou osmistěnu BE a trojnásobkem čtverce nad hranou krychle FB, platí: obsahuje-li čtverec nad průměrem koule 6 stejných dílů, pak čtverec nad hranou čtyřstěnu obsahuje 4 takové díly, čtverec nad hranou osmistěnu 3 a čtverec nad hranou krychle 2 (d² : a₄² : a₈² : a₆² = 6 : 4 : 3 : 2).",
+        "claim": "Čtverce průměru koule a hran čtyřstěnu, osmistěnu a krychle jsou v poměru 6 : 4 : 3 : 2.",
+        "step": 22,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@22",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "grc_lat": "kai epei hē tēs sphairas diametros edeichthē tēs men AZ pleuras tēs pyramidos dynamei hēmiolia, tēs de tou oktaedrou tēs BE dynamei diplasiōn, tēs de tou kybou tēs ZB dynamei triplasiōn, hoiōn ara hē tēs sphairas diametros dynamei hex, toioutōn hē men tēs pyramidos tessarōn, hē de tou oktaedrou triōn, hē de tou kybou dyo.",
+        "focus": [
+          "seg:A",
+          "seg:AF",
+          "seg:EB",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Racionální poměry čtverců hran čtyřstěnu, osmistěnu a krychle",
+        "tools": [
+          "commensurable",
+          "exAequali"
+        ],
+        "grc": "ἡ μὲν ἄρα τῆς πυραμίδος πλευρὰ τῆς μὲν τοῦ ὀκταέδρου πλευρᾶς δυνάμει ἐστὶν ἐπίτριτος, τῆς δὲ τοῦ κύβου δυνάμει διπλῆ, ἡ δὲ τοῦ ὀκταέδρου τῆς τοῦ κύβου δυνάμει ἡμιολία. αἱ μὲν οὖν εἰρημέναι τῶν τριῶν σχημάτων πλευραί, λέγω δὴ πυραμίδος καὶ ὀκταέδρου καὶ κύβου, πρὸς ἀλλήλας εἰσὶν ἐν λόγοις ῥητοῖς.",
+        "en": "Therefore the square on the side of the pyramid is fourthirds of the square on the side of the octahedron, and double of the square on the side of the cube; and the square on the side of the octahedron is one and a half times the square on the side of the cube. The said sides, therefore, of the three figures, I mean the pyramid, the octahedron and the cube, are to one another in rational ratios.",
+        "cs": "Pročež hrana jehlanová ve dvojmoci rovná se čtyřem třetinám hrany osmistěnové nebo dvojnásobku hrany krychlové (ve dvojmoci), hrana pak osmistěnová rovná se ve dvojmoci půldruhanásobné hraně krychlové. Tedy řečené hrany těch tří útvarů, míním totiž jehlanu a osmistěnu a krychle, mají se k sobě poměry změrnými.",
+        "cs_mod": "Čtverec nad hranou čtyřstěnu se tedy rovná 4/3 čtverce nad hranou osmistěnu a dvojnásobku čtverce nad hranou krychle, kdežto čtverec nad hranou osmistěnu se rovná 3/2 čtverce nad hranou krychle. Hrany těchto tří těles — čtyřstěnu, osmistěnu a krychle — jsou tedy navzájem v racionálních poměrech (souměřitelné ve čtverci, přičemž a₄ > a₈ > a₆).",
+        "claim": "Hrany čtyřstěnu, osmistěnu a krychle jsou navzájem v racionálních poměrech (souměřitelné ve čtverci) a a₄ > a₈ > a₆.",
+        "step": 23,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@22",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "grc_lat": "hē men ara tēs pyramidos pleura tēs men tou oktaedrou pleuras dynamei estin epitritos, tēs de tou kybou dynamei diplē, hē de tou oktaedrou tēs tou kybou dynamei hēmiolia. hai men oun eirēmenai tōn triōn schēmatōn pleurai, legō dē pyramidos kai oktaedrou kai kybou, pros allēlas eisin en logois rhētois.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Iracionalita hran dvacetistěnu (minor) a dvanáctistěnu (apotoma)",
+        "tools": [
+          "apotome",
+          "commensurable"
+        ],
+        "grc": "αἱ δὲ λοιπαὶ δύο, λέγω δὴ ἥ τε τοῦ εἰκοσαέδρου καὶ ἡ τοῦ δωδεκαέδρου, οὔτε πρὸς ἀλλήλας οὔτε πρὸς τὰς προειρημένας εἰσὶν ἐν λόγοις ῥητοῖς· ἄλογοι γάρ εἰσιν, ἡ μὲν ἐλάττων, ἡ δὲ ἀποτομή.",
+        "en": "But the remaining two, I mean the side of the icosahedron and the side of the dodecahedron, are not in rational ratios either to one another or to the aforesaid sides; for they are irrational, the one being minor [XIII. 16] and the other an apotome [XIII. 17].",
+        "cs": "Ostatní pak dvě, míním totiž dvacetistěnovou a dvanáctistěnovou, ani k sobě ani k oněm jmenovaným nemají se poměry změrnými; jsou totiž nezměrné, ona totiž nezměrná menší, tato úsečnice (XIII. XVI., XVII.).",
+        "cs_mod": "Zbývající dvě hrany — totiž hrana dvacetistěnu a hrana dvanáctistěnu — však nejsou v racionálním poměru (ani ve čtverci) ani navzájem, ani k předchozím třem hranám; jsou totiž vzhledem k racionálnímu průměru koule iracionální: hrana dvacetistěnu je tzv. menší iracionální úsečka (minor) [XIII.16] a hrana dvanáctistěnu je apotoma (úsečnice) [XIII.17].",
+        "claim": "Hrany dvacetistěnu (minor) a dvanáctistěnu (apotoma) jsou iracionální a nesouměřitelné s ostatními i navzájem.",
+        "step": 24,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@22",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "grc_lat": "hai de loipai dyo, legō dē hē te tou eikosaedrou kai hē tou dōdekaedrou, oute pros allēlas oute pros tas proeirēmenas eisin en logois rhētois; alogoi gar eisin, hē men elattōn, hē de apotomē.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "specification",
+        "op_label": "Tvrzení o nerovnosti hran: dvacetistěn MB > dvanáctistěn NB",
+        "tools": [
+          "fiveSolids",
+          "ratioDef7"
+        ],
+        "grc": "ὅτι μείζων ἐστὶν ἡ τοῦ εἰκοσαέδρου πλευρὰ ἡ ΜΒ τῆς τοῦ δωδεκαέδρου τῆς ΝΒ, δείξομεν οὕτως.",
+        "en": "That the side MB of the icosahedron is greater than the side NB of the dodecahedron we can prove thus.",
+        "cs": "Že hrana dvacetistěnová MB jest větší než dvanáctistěnová NB, dokážeme takto.",
+        "cs_mod": "Že je hrana dvacetistěnu MB větší než hrana dvanáctistěnu NB (a₂₀ > a₁₂), dokážeme takto.",
+        "claim": "Nyní dokážeme, že hrana dvacetistěnu MB je větší než hrana dvanáctistěnu NB.",
+        "step": 25,
+        "geom_step": 1,
+        "grc_lat": "hoti meizōn estin hē tou eikosaedrou pleura hē MB tēs tou dōdekaedrou tēs NB, deixomen houtōs.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Střední úměrná BF mezi DB a BA (AB : BD = FB² : BD²)",
+        "tools": [
+          "simAA",
+          "meanProp"
+        ],
+        "grc": "ἐπεὶ γὰρ ἰσογώνιόν ἐστι τὸ ΖΔΒ τρίγωνον τῷ ΖΑΒ τριγώνῳ, ἀνάλογόν ἐστιν ὡς ἡ ΔΒ πρὸς τὴν ΒΖ, οὕτως ἡ ΒΖ πρὸς τὴν ΒΑ. καὶ ἐπεὶ τρεῖς εὐθεῖαι ἀνάλογόν εἰσιν, ἔστιν ὡς ἡ πρώτη πρὸς τὴν τρίτην, οὕτως τὸ ἀπὸ τῆς πρώτης πρὸς τὸ ἀπὸ τῆς δευτέρας· ἔστιν ἄρα ὡς ἡ ΔΒ πρὸς τὴν ΒΑ, οὕτως τὸ ἀπὸ τῆς ΔΒ πρὸς τὸ ἀπὸ τῆς ΒΖ· ἀνάπαλιν ἄρα ὡς ἡ ΑΒ πρὸς τὴν ΒΔ, οὕτως τὸ ἀπὸ τῆς ΖΒ πρὸς τὸ ἀπὸ τῆς ΒΔ.",
+        "en": "For, since the triangle FDB is equiangular with the triangle FAB, [VI. 8] proportionally, as DB is to BF, so is BF to BA. [VI. 4] And, since the three straight lines are proportional, as the first is to the third, so is the square on the first to the square on the second; [V. Def. 9, VI. 20, Por.] therefore, as DB is to BA, so is the square on DB to the square on BF; therefore, inversely, as AB is to BD, so is the square on FB to the square on BD.",
+        "cs": "Poněvadž totiž △FDB je s △FAB stejnoúhlý, DB : BF = BF : BA. A ježto tři přímky jsou úměrné, první má se ke třetí jako čtverec z první ke čtverci z druhé; pročež DB : BA = DB² : BF². Tedy obráceně AB : BD = FB² : BD².",
+        "cs_mod": "Protože je pravoúhlý trojúhelník FDB podobný trojúhelníku FAB [VI.8], platí úměra DB : BF = BF : BA [VI.4]. Jsou-li pak tři úsečky v souvislé úměře, má se první ke třetí jako čtverec nad první ke čtverci nad druhou [Def. V.9, VI.20 důsl.]; platí tedy DB : BA = DB² : BF², a po převrácení poměrů AB : BD = FB² : BD².",
+        "claim": "Ze střední úměrné DB : BF = BF : BA plyne po převrácení AB : BD = FB² : BD².",
+        "step": 26,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@26",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 4,
+        "grc_lat": "epei gar isogōnion esti to ZDB trigōnon tōi ZAB trigōnōi, analogon estin hōs hē DB pros tēn BZ, houtōs hē BZ pros tēn BA. kai epei treis eutheiai analogon eisin, estin hōs hē prōtē pros tēn tritēn, houtōs to apo tēs prōtēs pros to apo tēs deuteras; estin ara hōs hē DB pros tēn BA, houtōs to apo tēs DB pros to apo tēs BZ; anapalin ara hōs hē AB pros tēn BD, houtōs to apo tēs ZB pros to apo tēs BD.",
+        "focus": [
+          "tri:FAB",
+          "tri:FDB",
+          "seg:AB",
+          "seg:DB",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Porovnání čtverců FB² = 3·BD² a AD² = 4·DB² (AL > AD > FB)",
+        "tools": [
+          "squareOn",
+          "ratioDef7"
+        ],
+        "grc": "τριπλῆ δὲ ἡ ΑΒ τῆς ΒΔ· τριπλάσιον ἄρα τὸ ἀπὸ τῆς ΖΒ τοῦ ἀπὸ τῆς ΒΔ. ἔστι δὲ καὶ τὸ ἀπὸ τῆς ΑΔ τοῦ ἀπὸ τῆς ΔΒ τετραπλάσιον· διπλῆ γὰρ ἡ ΑΔ τῆς ΔΒ· μεῖζον ἄρα τὸ ἀπὸ τῆς ΑΔ τοῦ ἀπὸ τῆς ΖΒ· μείζων ἄρα ἡ ΑΔ τῆς ΖΒ· πολλῷ ἄρα ἡ ΑΛ τῆς ΖΒ μείζων ἐστίν.",
+        "en": "But AB is triple of BD; therefore the square on FB is triple of the square on BD. But the square on AD is also quadruple of the square on DB, for AD is double of DB; therefore the square on AD is greater than the square on FB; therefore AD is greater than FB; therefore AL is by far greater than FB.",
+        "cs": "Avšak AB = 3 BD; pročež FB² = 3 BD². Také však AD² = 4 DB², neboť AD = 2 DB; tedy AD² > FB²; pročež AD > FB, a tak AL jest mnohem větší než FB.",
+        "cs_mod": "Avšak AB = 3·BD, a proto FB² = 3·BD². Zároveň však platí AD² = 4·DB², neboť AD = 2·DB; čtverec nad AD je tedy větší než čtverec nad FB, odkud plyne AD > FB — a tím spíše je delší úsečka AL mnohem větší než FB.",
+        "claim": "Protože FB² = 3·BD² a AD² = 4·BD², platí AD > FB, a tím spíše AL > FB.",
+        "step": 27,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@26",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 4,
+        "grc_lat": "triplē de hē AB tēs BD; triplasion ara to apo tēs ZB tou apo tēs BD. esti de kai to apo tēs AD tou apo tēs DB tetraplasion; diplē gar hē AD tēs DB; meizon ara to apo tēs AD tou apo tēs ZB; meizōn ara hē AD tēs ZB; pollōi ara hē AL tēs ZB meizōn estin.",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:DB",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Porovnání větších úseků zlatého řezu úseček AL a FB (KL > NB)",
+        "tools": [
+          "goldenCut",
+          "pentHexDec"
+        ],
+        "grc": "καὶ τῆς μὲν ΑΛ ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΚΛ, ἐπειδήπερ ἡ μὲν ΛΚ ἑξαγώνου ἐστίν, ἡ δὲ ΚΑ δεκαγώνου· τῆς δὲ ΖΒ ἄκρον καὶ μέσον λόγον τεμνομένης τὸ μεῖζον τμῆμά ἐστιν ἡ ΝΒ· μείζων ἄρα ἡ ΚΛ τῆς ΝΒ.",
+        "en": "And, when AL is cut in extreme and mean ratio, KL is the greater segment, inasmuch as LK belongs to a hexagon, and KA to a decagon; [XIII. 9] and, when FB is cut in extreme and mean ratio, NB is the greater segment; therefore KL is greater than NB.",
+        "cs": "A když se AL rozdělí poměrem krajním a středním, větší úsečkou jest KL, ježto právě LK náleží šestiúhelníku, KA však desetiúhelníku (XIII. IX.); když pak FB rozdělíme poměrem krajním a středním, větší úsečkou jest NB; tedy KL > NB.",
+        "cs_mod": "Když se přitom úsečka AL rozdělí zlatým řezem (v krajním a středním poměru), je jejím větším úsekem KL, neboť LK je stranou šestiúhelníku a KA stranou desetiúhelníku [XIII.9]; a když se zlatým řezem rozdělí kratší úsečka FB, je jejím větším úsekem NB. Protože AL > FB, je také větší úsek KL delší než NB (KL > NB).",
+        "claim": "Podle XIII.9 je KL větší částí zlatého řezu úsečky AL a NB větší částí kratší úsečky FB, takže KL > NB.",
+        "step": 28,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@26",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 4,
+        "grc_lat": "kai tēs men AL akron kai meson logon temnomenēs to meizon tmēma estin hē KL, epeidēper hē men LK hexagōnou estin, hē de KA dekagōnou; tēs de ZB akron kai meson logon temnomenēs to meizon tmēma estin hē NB; meizōn ara hē KL tēs NB.",
+        "focus": [
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Důkaz nerovnosti MB > LM > NB (a₂₀ > a₁₂)",
+        "tools": [
+          "pythagoras",
+          "fiveSolids"
+        ],
+        "grc": "ἴση δὲ ἡ ΚΛ τῇ ΛΜ· μείζων ἄρα ἡ ΛΜ τῆς ΝΒ τῆς δὲ ΛΜ μείζων ἐστὶν ἡ ΜΒ . πολλῷ ἄρα ἡ ΜΒ πλευρὰ οὖσα τοῦ εἰκοσαέδρου μείζων ἐστὶ τῆς ΝΒ πλευρᾶς οὔσης τοῦ δωδεκαέδρου· ὅπερ ἔδει δεῖξαι.",
+        "en": "But KL is equal to LM; therefore LM is greater than NB. Therefore MB, which is a side of the icosahedron, is by far greater than NB which is a side of the dodecahedron. Q. E. D.",
+        "cs": "A KL = LM; pročež LM > NB. Tedy MB, jsouc hranou dvacetistěnovou, jest o mnoho větší než hrana dvanáctistěnová NB; což právě bylo dokázati.",
+        "cs_mod": "Úsečka KL je však rovna kolmici LM, takže platí LM > NB, a přepona MB je ještě větší než odvěsna LM. Hrana dvacetistěnu MB je tedy tím spíše větší než hrana dvanáctistěnu NB (a₂₀ > a₁₂); což bylo dokázat.",
+        "claim": "Protože LM = KL > NB a přepona MB > LM, je hrana dvacetistěnu MB větší než hrana dvanáctistěnu NB.",
+        "step": 29,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@26",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 4,
+        "grc_lat": "isē de hē KL tēi LM; meizōn ara hē LM tēs NB tēs de LM meizōn estin hē MB . pollōi ara hē MB pleura ousa tou eikosaedrou meizōn esti tēs NB pleuras ousēs tou dōdekaedrou; hoper edei deixai.",
+        "focus": [
+          "seg:D"
+        ]
+      },
+      {
+        "part": "specification",
+        "op_label": "Tvrzení o neexistenci šestého pravidelného mnohostěnu",
+        "tools": [
+          "fiveSolids",
+          "solidAngle"
+        ],
+        "grc": "λέγω δή, ὅτι παρὰ τὰ εἰρημένα πέντε σχήματα οὐ συσταθήσεται ἕτερον σχῆμα περιεχόμενον ὑπὸ ἰσοπλεύρων τε καὶ ἰσογωνίων ἴσων ἀλλήλοις.",
+        "en": "I say next that no other figure, besides the said five figures, can be constructed which is contained by equilateral and equiangular figures equal to one another.",
+        "cs": "Pravím ještě, že kromě řečených pěti útvarův nesestrojíš útvaru jiného, jenž by byl omezen stejnými úhelníky stejnostrannými a stejnoúhlými.",
+        "cs_mod": "Tvrdím dále, že kromě uvedených pěti pravidelných těles nelze sestrojit žádný jiný mnohostěn, který by byl ohraničen shodnými pravidelnými (rovnostrannými a rovnoúhlými) mnohoúhelníky.",
+        "claim": "Kromě uvedených pěti Platónských těles neexistuje žádný jiný pravidelný mnohostěn.",
+        "step": 30,
+        "geom_step": 1,
+        "grc_lat": "legō dē, hoti para ta eirēmena pente schēmata ou systathēsetai heteron schēma periechomenon hypo isopleurōn te kai isogōniōn isōn allēlois.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Prostorové úhly z rovnostranných trojúhelníků (3, 4 a 5 stěn)",
+        "tools": [
+          "solidAngle",
+          "fiveSolids"
+        ],
+        "grc": "ὑπὸ μὲν γὰρ δύο τριγώνων ἢ ὅλως ἐπιπέδων στερεὰ γωνία οὐ συνίσταται. ὑπὸ δὲ τριῶν τριγώνων ἡ τῆς πυραμίδος, ὑπὸ δὲ τεσσάρων ἡ τοῦ ὀκταέδρου, ὑπὸ δὲ πέντε ἡ τοῦ εἰκοσαέδρου·",
+        "en": "For a solid angle cannot be constructed with two triangles, or indeed planes. With three triangles the angle of the pyramid is constructed, with four the angle of the octahedron, and with five the angle of the icosahedron;",
+        "cs": "Ze dvou trojúhelníkův anebo vůbec rovin zajisté úhel tělesový se nesestrojí (XI. vým. 11.). Ze tří pak trojúhelníkův úhel jehlanový, ze čtyř osmistěnový a z pěti dvacetistěnový;",
+        "cs_mod": "Ze dvou trojúhelníků, a vůbec ze dvou rovinných úhlů, totiž prostorový (tělesový) úhel vytvořit nelze [Def. XI.11]. Ze tří rovnostranných trojúhelníků vznikne prostorový úhel čtyřstěnu, ze čtyř prostorový úhel osmistěnu a z pěti prostorový úhel dvacetistěnu;",
+        "claim": "Ze dvou stěn prostorový úhel nevznikne; ze 3, 4 a 5 rovnostranných trojúhelníků vznikají vrcholy čtyřstěnu, osmistěnu a dvacetistěnu.",
+        "step": 31,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@31",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "grc_lat": "hypo men gar dyo trigōnōn ē holōs epipedōn sterea gōnia ou synistatai. hypo de triōn trigōnōn hē tēs pyramidos, hypo de tessarōn hē tou oktaedrou, hypo de pente hē tou eikosaedrou;",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Nemožnost prostorového úhlu ze 6 či více trojúhelníků podle XI.21",
+        "tools": [
+          "solidAngle",
+          "equilateral"
+        ],
+        "grc": "ὑπὸ δὲ ἓξ τριγώνων ἰσοπλεύρων τε καὶ ἰσογωνίων πρὸς ἑνὶ σημείῳ συνισταμένων οὐκ ἔσται στερεὰ γωνία· οὔσης γὰρ τῆς τοῦ ἰσοπλεύρου τριγώνου γωνίας διμοίρου ὀρθῆς ἔσονται αἱ ἓξ τέσσαρσιν ὀρθαῖς ἴσαι· ὅπερ ἀδύνατον· ἅπασα γὰρ στερεὰ γωνία ὑπὸ ἐλασσόνων ἢ τεσσάρων ὀρθῶν περιέχεται. διὰ τὰ αὐτὰ δὴ οὐδὲ ὑπὸ πλειόνων ἢ ἓξ γωνιῶν ἐπιπέδων στερεὰ γωνία συνίσταται.",
+        "en": "but a solid angle cannot be formed by six equilateral and equiangular triangles placed together at one point, for, the angle of the equilateral triangle being two-thirds of a right angle, the six will be equal to four right angles: which is impossible, for any solid angle is contained by angles less than four right angles. [XI. 21] For the same reason, neither can a solid angle be constructed by more than six plane angles.",
+        "cs": "ze šesti však trojúhelníků stejnostranných a stejnoúhlých, při jednom bodě sestavených, úhel tělesový nevznikne; poněvadž totiž úhel stejnostranného trojúhelníku rovná se dvěma třetinám pravého, těch šest bude rovno čtyřem pravým; což právě nemožné, neboť každý úhel tělesový svírají úhly (rovinné) součtem menší nežli čtyři pravé (XI. XXI.). Z téže příčiny ovšem nemožno úhlu tělesového sestrojiti ani z více úhlů rovinných nežli ze šesti.",
+        "cs_mod": "avšak ze šesti rovnostranných a rovnoúhlých trojúhelníků stýkajících se v jednom bodě prostorový úhel nevznikne: protože vnitřní úhel rovnostranného trojúhelníku činí 2/3 pravého úhlu (60°), rovnalo by se šest takových úhlů čtyřem pravým úhlům (360°), což je nemožné, neboť každý prostorový úhel je sevřen rovinnými úhly o součtu menším než čtyři pravé [XI.21]. Ze stejného důvodu nelze prostorový úhel sestavit ani z více než šesti takových rovinných úhlů.",
+        "claim": "Ze 6 či více rovnostranných trojúhelníků prostorový úhel nevznikne, neboť 6 × (2/3 R) = 4 R = 360° odporuje XI.21.",
+        "step": 32,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@31",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "grc_lat": "hypo de hex trigōnōn isopleurōn te kai isogōniōn pros heni sēmeiōi synistamenōn ouk estai sterea gōnia; ousēs gar tēs tou isopleurou trigōnou gōnias dimoirou orthēs esontai hai hex tessarsin orthais isai; hoper adynaton; hapasa gar sterea gōnia hypo elassonōn ē tessarōn orthōn periechetai. dia ta auta dē oude hypo pleionōn ē hex gōniōn epipedōn sterea gōnia synistatai.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Prostorové úhly ze čtverců (3 u krychle, 4 nemožné)",
+        "tools": [
+          "solidAngle",
+          "squareOn"
+        ],
+        "grc": "ὑπὸ δὲ τετραγώνων τριῶν ἡ τοῦ κύβου γωνία περιέχεται· ὑπὸ δὲ τεσσάρων ἀδύνατον· ἔσονται γὰρ πάλιν τέσσαρες ὀρθαί.",
+        "en": "By three squares the angle of the cube is contained, but by four it is impossible for a solid angle to be contained, for they will again be four right angles.",
+        "cs": "Třemi pak čtverci omezen jest úhel krychlový; čtyřmi však to nemožno, neboť opět to budou čtyři pravé.",
+        "cs_mod": "Třemi čtverci je sevřen prostorový úhel krychle; čtyřmi (nebo více) čtverci však prostorový úhel sevřen být nemůže, neboť jejich součet by opět činil čtyři pravé úhly (4 × 90° = 360°).",
+        "claim": "Tři čtverce tvoří vrchol krychle, kdežto čtyři čtverce dávají 4 R = 360°, takže prostorový úhel netvoří.",
+        "step": 33,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@31",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "grc_lat": "hypo de tetragōnōn triōn hē tou kybou gōnia periechetai; hypo de tessarōn adynaton; esontai gar palin tessares orthai.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Prostorové úhly z pravidelných pětiúhelníků (3 u dvanáctistěnu, 4 nemožné)",
+        "tools": [
+          "solidAngle",
+          "pentagon"
+        ],
+        "grc": "ὑπὸ δὲ πενταγώνων ἰσοπλεύρων καὶ ἰσογωνίων, ὑπὸ μὲν τριῶν ἡ τοῦ δωδεκαέδρου· ὑπὸ δὲ τεσσάρων ἀδύνατον· οὔσης γὰρ τῆς τοῦ πενταγώνου ἰσοπλεύρου γωνίας ὀρθῆς καὶ πέμπτου, ἔσονται αἱ τέσσαρες γωνίαι τεσσάρων ὀρθῶν μείζους· ὅπερ ἀδύνατον.",
+        "en": "By three equilateral and equiangular pentagons the angle of the dodecahedron is contained; but by four such it is impossible for any solid angle to be contained, for, the angle of the equilateral pentagon being a right angle and a fifth, the four angles will be greater than four right angles: which is impossible.",
+        "cs": "Pětiúhelníky stejnostrannými a stejnoúhlými, a to třemi, omezen dvanáctistěnový; čtyřmi však to nemožno; poněvadž totiž úhel stejnostranného (a stejnoúhlého) pětiúhelníku rovná se pravému a pětině, ty čtyři úhly budou čtyř pravých větší; což právě nemožné.",
+        "cs_mod": "Třemi rovnostrannými a rovnoúhlými pětiúhelníky je sevřen prostorový úhel dvanáctistěnu; čtyřmi takovými pětiúhelníky však žádný prostorový úhel sevřen být nemůže, neboť vnitřní úhel pravidelného pětiúhelníku se rovná jednomu a jedné pětině pravého úhlu (108°), takže čtyři takové úhly by byly větší než čtyři pravé (4 × 108° = 432° > 360°), což je nemožné.",
+        "claim": "Tři pravidelné pětiúhelníky tvoří vrchol dvanáctistěnu, ale čtyři dávají 4 × (6/5 R) > 4 R, což je nemožné.",
+        "step": 34,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@31",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "grc_lat": "hypo de pentagōnōn isopleurōn kai isogōniōn, hypo men triōn hē tou dōdekaedrou; hypo de tessarōn adynaton; ousēs gar tēs tou pentagōnou isopleurou gōnias orthēs kai pemptou, esontai hai tessares gōniai tessarōn orthōn meizous; hoper adynaton.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Vyloučení šestiúhelníků a všech dalších pravidelných mnohoúhelníků",
+        "tools": [
+          "solidAngle",
+          "angleSum"
+        ],
+        "grc": "οὐδὲ μὴν ὑπὸ πολυγώνων ἑτέρων σχημάτων περισχεθήσεται στερεὰ γωνία διὰ τὸ αὐτὸ ἄτοπον.",
+        "en": "Neither again will a solid angle be contained by other polygonal figures by reason of the same absurdity.",
+        "cs": "Ani zajisté jinými útvary mnohoúhlými nebude omezen úhel tělesový pro touž nemožnost.",
+        "cs_mod": "Ze stejného důvodu nemůže být žádný prostorový úhel sevřen ani jinými pravidelnými mnohoúhelníky s vyšším počtem stran (neboť již tři pravidelné šestiúhelníky dávají 3 × 120° = 360°).",
+        "claim": "Žádné pravidelné mnohoúhelníky se šesti či více stranami prostorový úhel vytvořit nemohou.",
+        "step": 35,
+        "geom_step": 2,
+        "orig_group": "XIII.18#proof@31",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "grc_lat": "oude mēn hypo polygōnōn heterōn schēmatōn perischethēsetai sterea gōnia dia to auto atopon.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "op_label": "Závěr důkazu úplnosti pěti Platónských těles",
+        "tools": [
+          "fiveSolids",
+          "solidAngle"
+        ],
+        "grc": "οὐκ ἄρα παρὰ τὰ εἰρημένα πέντε σχήματα ἕτερον σχῆμα στερεὸν συσταθήσεται ὑπὸ ἰσοπλεύρων τε καὶ ἰσογωνίων περιεχόμενον· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Tedy kromě řečených pěti útvarův nesestrojíš jiného útvaru tělesového, omezeného úhelníky stejnostrannými a stejnoúhlými; což právě bylo dokázati.",
+        "cs_mod": "Kromě uvedených pěti pravidelných těles tedy nelze sestrojit žádný jiný mnohostěn ohraničený shodnými pravidelnými mnohoúhelníky; což bylo dokázat.",
+        "claim": "Kromě pěti Platónských těles tedy nelze sestrojit žádný jiný pravidelný mnohostěn.",
+        "step": 36,
+        "geom_step": 2,
+        "grc_lat": "ouk ara para ta eirēmena pente schēmata heteron schēma stereon systathēsetai hypo isopleurōn te kai isogōniōn periechomenon; hoper edei deixai.",
+        "focus": [
+          "seg:D"
+        ]
+      },
+      {
+        "part": "specification",
+        "op_label": "Lemma: Tvrzení o vnitřním úhlu pravidelného pětiúhelníku (1 + 1/5 R)",
+        "tools": [
+          "pentagon",
+          "angleSum"
+        ],
+        "grc": "λῆμμα ὅτι δὲ ἡ τοῦ ἰσοπλεύρου καὶ ἰσογωνίου πενταγώνου γωνία ὀρθή ἐστι καὶ πέμπτου, οὕτω δεικτέον.",
+        "en": "Lemma. But that the angle of the equilateral and equiangular pentagon is a right angle and a fifth we must prove thus.",
+        "cs": "Výtěžek. Že pak úhel pětiúhelníku stejnostranného a stejnoúhlého rovná se pravému a pětině, dokázati třeba takto.",
+        "cs_mod": "Lemma. Že se vnitřní úhel rovnostranného a rovnoúhlého (pravidelného) pětiúhelníku rovná jednomu a jedné pětině pravého úhlu (108°), dokážeme takto.",
+        "claim": "Lemma: Vnitřní úhel pravidelného pětiúhelníku se rovná 1 + 1/5 pravého úhlu (108°).",
+        "step": 37,
+        "geom_step": 1,
+        "grc_lat": "lēmma hoti de hē tou isopleurou kai isogōniou pentagōnou gōnia orthē esti kai pemptou, houtō deikteon.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "construction",
+        "op_label": "Lemma: Opsání kružnice pětiúhelníku ABCDE a spojení středu F s vrcholy",
+        "tools": [
+          "circumcircle",
+          "ruler"
+        ],
+        "grc": "ἔστω γὰρ πεντάγωνον ἰσόπλευρον καὶ ἰσογώνιον τὸ ΑΒΓΔΕ, καὶ περιγεγράφθω περὶ αὐτὸ κύκλος ὁ ΑΒΓ ΔΕ, καὶ εἰλήφθω αὐτοῦ τὸ κέντρον τὸ Ζ, καὶ ἐπεζεύχθωσαν αἱ ΖΑ, ΖΒ, ΖΓ, ΖΔ, ΖΕ.",
+        "en": "Let ABCDE be an equilateral and equiangular pentagon, let the circle ABCDE be circumscribed about it, let its centre F be taken, and let FA, FB, FC, FD, FE be joined.",
+        "cs": "Nuže budiž pětiúhelníkem stejnostranným a stejnoúhlým ABCDE, a opišme kolem něho kružnici ABCDE a za střed její vezměme F, i veďme spojnice FA, FB, FC, FD, FE.",
+        "cs_mod": "Nechť ABCDE je pravidelný (rovnostranný a rovnoúhlý) pětiúhelník; opišme mu kružnici ABCDE [IV.14], vezměme její střed F a sestrojme poloměry FA, FB, FC, FD, FE.",
+        "claim": "Pravidelnému pětiúhelníku ABCDE opíšeme kružnici se středem F a spojíme poloměry FA, FB, FC, FD, FE.",
+        "step": 38,
+        "geom_step": 2,
+        "grc_lat": "estō gar pentagōnon isopleuron kai isogōnion to ABGDE, kai perigegraphthō peri auto kyklos ho ABG DE, kai eilēphthō autou to kentron to Z, kai epezeuchthōsan hai ZA, ZB, ZG, ZD, ZE.",
+        "focus": [
+          "seg:AF",
+          "seg:DF",
+          "seg:FB"
+        ]
+      },
+      {
+        "part": "proof",
+        "op_label": "Lemma: Středový úhel ∠AFB = 4/5 R a součet ∠FAB + ∠ABF = 6/5 R",
+        "tools": [
+          "bisectAngle",
+          "angleSum"
+        ],
+        "grc": "δίχα ἄρα τέμνουσι τὰς πρὸς τοῖς Α, Β, Γ, Δ, Ε τοῦ πενταγώνου γωνίας. καὶ ἐπεὶ αἱ πρὸς τῷ Ζ πέντε γωνίαι τέσσαρσιν ὀρθαῖς ἴσαι εἰσὶ καί εἰσιν ἴσαι, μία ἄρα αὐτῶν, ὡς ἡ ὑπὸ ΑΖΒ, μιᾶς ὀρθῆς ἐστι παρὰ πέμπτον· λοιπαὶ ἄρα αἱ ὑπὸ ΖΑΒ, ΑΒΖ μιᾶς εἰσιν ὀρθῆς καὶ πέμπτου.",
+        "en": "Therefore they bisect the angles of the pentagon at A, B, C, D, E. And, since the angles at F are equal to four right angles and are equal, therefore one of them, as the angle AFB, is one right angle less a fifth; therefore the remaining angles FAB, ABF consist of one right angle and a fifth.",
+        "cs": "Ty zajisté rozpolují úhly v pětiúhelníku při A, B, C, D, E. A ježto pět úhlů při F rovná se čtyřem pravým a jsou stejné, tedy jeden z nich, na př. AFB, rovná se pravému bez pětiny; pročež zbývající (v △AFB) součet ∠FAB + ∠ABF rovná se pravému a pětině.",
+        "cs_mod": "Tyto poloměry půlí vnitřní úhly pětiúhelníku při vrcholech A, B, C, D, E [IV.14]. A protože pět středových úhlů kolem bodu F dává v součtu čtyři pravé úhly (360°) a všechny jsou si rovny, činí jeden z nich, například ∠AFB, jeden pravý úhel bez pětiny (4/5 R = 72°); zbývající dva úhly ∠FAB a ∠ABF v trojúhelníku AFB tak v součtu dávají jeden a jednu pětinu pravého úhlu [I.32] (6/5 R = 108°).",
+        "claim": "Každý z pěti shodných středových úhlů u F činí 4/5 R (72°), takže ∠FAB + ∠ABF = 6/5 R (108°).",
+        "step": 39,
+        "geom_step": 2,
+        "grc_lat": "dicha ara temnousi tas pros tois A, B, G, D, E tou pentagōnou gōnias. kai epei hai pros tōi Z pente gōniai tessarsin orthais isai eisi kai eisin isai, mia ara autōn, hōs hē hypo AZB, mias orthēs esti para pempton; loipai ara hai hypo ZAB, ABZ mias eisin orthēs kai pemptou.",
+        "focus": [
+          "tri:AFB",
+          "tri:FAB",
+          "seg:A",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "op_label": "Lemma: Závěr důkazu — vnitřní úhel pravidelného pětiúhelníku je 6/5 R (108°)",
+        "tools": [
+          "congrSSS",
+          "pentagon"
+        ],
+        "grc": "ἴση δὲ ἡ ὑπὸ ΖΑΒ τῇ ὑπὸ ΖΒΓ· καὶ ὅλη ἄρα ἡ ὑπὸ ΑΒΓ τοῦ πενταγώνου γωνία μιᾶς ἐστιν ὀρθῆς καὶ πέμπτου· ὅπερ ἔδει δεῖξαι.",
+        "en": "But the angle FAB is equal to the angle FBC; therefore the whole angle ABC of the pentagon consists of one right angle and a fifth. Q. E. D.",
+        "cs": "Avšak ∠FAB = ∠FBC; tedy celý úhel pětiúhelníkový ABC jest roven pravému a pětině; což právě bylo dokázati.",
+        "cs_mod": "Avšak úhel ∠FAB je roven úhlu ∠FBC; celý vnitřní úhel ∠ABC pravidelného pětiúhelníku se tudíž rovná jednomu a jedné pětině pravého úhlu (6/5 R = 108°); což bylo dokázat.",
+        "claim": "Protože ∠FAB = ∠FBC, rovná se celý vnitřní úhel pětiúhelníku ∠ABC právě 1 + 1/5 pravého úhlu (108°).",
+        "step": 40,
+        "geom_step": 2,
+        "grc_lat": "isē de hē hypo ZAB tēi hypo ZBG; kai holē ara hē hypo ABG tou pentagōnou gōnia mias estin orthēs kai pemptou; hoper edei deixai.",
+        "focus": [
+          "tri:FAB",
+          "seg:D"
+        ]
+      }
+    ],
+    "title_en": "To set out the sides of the five figures and to compare them with one another.",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N"
+      ],
+      "segments": [
+        "seg:A",
+        "seg:AB",
+        "seg:AC",
+        "seg:AD",
+        "seg:AF",
+        "seg:AG",
+        "seg:C",
+        "seg:CB",
+        "seg:CE",
+        "seg:D",
+        "seg:DB",
+        "seg:DF",
+        "seg:EB",
+        "seg:FB",
+        "seg:GC",
+        "seg:H"
+      ],
+      "circles": [
+        "circle:O,R|Polokruh"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:AEB",
+        "tri:AFB",
+        "tri:AFD",
+        "tri:FAB",
+        "tri:FDB"
+      ]
+    }
+  }
+]

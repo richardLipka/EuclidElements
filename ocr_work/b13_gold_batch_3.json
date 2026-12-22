@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "XIII.7",
+    "book": 13,
+    "number": 7,
+    "roman": "VII",
+    "kind": "theorem",
+    "title_cs": "Jsou-li v rovnostranném pětiúhelníku tři vnitřní úhly — ať již po sobě jdoucí, nebo nesousední — sobě rovny, bude tento pětiúhelník rovnoúhlý.",
+    "title_en": "If three angles of an equilateral pentagon, taken either in order or not in order, be equal, the pentagon will be equiangular.",
+    "negative_conditions": [
+      "Rovnost tří vnitřních úhlů zaručuje rovnoúhlost pouze u konvexního rovnostranného pětiúhelníku (pro n ≥ 6 již tři shodné úhly k pravidelnosti rovnostranného n-úhelníku nestačí)."
+    ],
+    "dependencies": {
+      "explicit": [
+        "I.4",
+        "I.6",
+        "I.8",
+        "I.5"
+      ],
+      "hidden_or_axiomatic": [
+        "C.N.2 (sčítání shodných úhlů)",
+        "C.N.3 (odčítání shodných úseček)",
+        "Konvexita pětiúhelníku (existence vnitřního průsečíku F úhlopříček AC a BE)"
+      ]
+    },
+    "footnotes": [
+      {
+        "id": "fn_XIII.7_1",
+        "step": 0,
+        "category": "geometrie",
+        "anchor": "buď pořadem, buď mimo pořad",
+        "source": "Geometrie · Kombinatorická úplnost dvou případů",
+        "text": "Jakákoli trojice vrcholů pětiúhelníku tvoří až na rotační symetrii buď tři po sobě jdoucí vrcholy (A, B, C), nebo dva sousední a jeden nesousední (C, D a A). Pro n ≥ 6 již rovnost tří úhlů rovnostranného n-úhelníku rovnoúhlost nezaručuje."
+      },
+      {
+        "id": "fn_XIII.7_2",
+        "step": 3,
+        "category": "axiomatika",
+        "anchor": "průsečík F (Ζ) úhlopříček AC a BE",
+        "source": "Axiomatika · Implicitní průsečík úhlopříček",
+        "text": "Eukleidés v konstrukci sestrojuje spojnice AC, BE, FD (ΑΓ, ΒΕ, ΖΔ), aniž výslovně definuje bod F (Ζ) jako průsečík úhlopříček AC a BE; opírá se zde o zřejmou konvexitu pětiúhelníku."
+      },
+      {
+        "id": "fn_XIII.7_3",
+        "step": 12,
+        "category": "architektura",
+        "anchor": "využití v XIII.17 (dvanáctistěn)",
+        "source": "Architektura Knihy XIII · Příprava na dvanáctistěn",
+        "text": "Věta XIII.7 je klíčovým přípravným krokem pro konstrukci pravidelného dvanáctistěnu (XIII.17), kde Eukleidés nejprve dokáže rovinnost a rovnostrannost pětiúhelníkové stěny a její rovnoúhlost odvodí z rovnosti tří jejích vnitřních úhlů."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "ἐὰν πενταγώνου ἰσοπλεύρου αἱ τρεῖς γωνίαι ἤτοι αἱ κατὰ τὸ ἑξῆς ἢ αἱ μὴ κατὰ τὸ ἑξῆς ἴσαι ὦσιν, ἰσογώνιον ἔσται τὸ πεντάγωνον.",
+        "en": "If three angles of an equilateral pentagon, taken either in order or not in order, be equal, the pentagon will be equiangular.",
+        "cs": "Když jsou v stejnostranném pětiúhelníku tři úhly buď pořadem, buď mimo pořad sobě rovny, pětiúhelník bude stejnoúhlý.",
+        "cs_mod": "Jsou-li v rovnostranném pětiúhelníku tři vnitřní úhly — ať již po sobě jdoucí, nebo nesousední — sobě rovny, bude tento pětiúhelník i rovnoúhlý (tedy pravidelný).",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.7)",
+        "grc_lat": "ean pentagōnou isopleurou hai treis gōniai ētoi hai kata to hexēs ē hai mē kata to hexēs isai ōsin, isogōnion estai to pentagōnon.",
+        "claim": "Jsou-li v rovnostranném pětiúhelníku tři vnitřní úhly — ať již po sobě jdoucí, nebo nesousední — sobě…",
+        "focus": [
+          "seg:A",
+          "seg:AC",
+          "seg:AE"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "πενταγώνου γὰρ ἰσοπλεύρου τοῦ ΑΒΓΔΕ αἱ τρεῖς γωνίαι πρότερον αἱ κατὰ τὸ ἑξῆς αἱ πρὸς τοῖς Α, Β, Γ ἴσαι ἀλλήλαις ἔστωσαν·",
+        "en": "For in the equilateral pentagon ABCDE let, first, three angles taken in order, those at A, B, C, be equal to one another;",
+        "cs": "Nuže buďte v pětiúhelníku stejnostranném ABCDE nejprve pořadem tři úhly A, B, C sobě rovny;",
+        "cs_mod": "Nechť jsou v rovnostranném pětiúhelníku ABCDE nejprve sobě rovny tři po sobě jdoucí vnitřní úhly při vrcholech A, B, C.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "pentagōnou gar isopleurou tou ABGDE hai treis gōniai proteron hai kata to hexēs hai pros tois A, B, G isai allēlais estōsan;",
+        "claim": "Nechť jsou v rovnostranném pětiúhelníku ABCDE nejprve sobě rovny tři po sobě jdoucí vnitřní úhly při…",
+        "focus": [
+          "tri:ABCDE",
+          "seg:A",
+          "seg:B",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "λέγω, ὅτι ἰσογώνιόν ἐστι τὸ ΑΒΓΔΕ πεντάγωνον.",
+        "en": "I say that the pentagon ABCDE is equiangular.",
+        "cs": "pravím, že pětiúhelník ABCDE je stejnoúhlý.",
+        "cs_mod": "Tvrdím, že pětiúhelník ABCDE je rovnoúhlý.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti isogōnion esti to ABGDE pentagōnon.",
+        "claim": "Tvrdím, že pětiúhelník ABCDE je rovnoúhlý.",
+        "focus": [
+          "tri:ABCDE"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "ἐπεζεύχθωσαν γὰρ αἱ ΑΓ, ΒΕ, ΖΔ.",
+        "en": "For let AC, BE, FD be joined.",
+        "cs": "Nuže veďme spojnice AC, BE, FD.",
+        "cs_mod": "Sestrojme totiž úhlopříčky AC a BE (protínající se v bodě F) a spojnici FD.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "epezeuchthōsan gar hai AG, BE, ZD.",
+        "claim": "Sestrojme totiž úhlopříčky AC a BE (protínající se v bodě F) a spojnici FD.",
+        "focus": [
+          "seg:AC",
+          "seg:BE",
+          "seg:FD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΓΒ, ΒΑ δυσὶ ταῖς ΒΑ, ΑΕ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ, καὶ γωνία ἡ ὑπὸ ΓΒΑ γωνίᾳ τῇ ὑπὸ ΒΑΕ ἐστιν ἴση, βάσις ἄρα ἡ ΑΓ βάσει τῇ ΒΕ ἐστιν ἴση, καὶ τὸ ΑΒΓ τρίγωνον τῷ ΑΒΕ τριγώνῳ ἴσον, καὶ αἱ λοιπαὶ γωνίαι ταῖς λοιπαῖς γωνίαις ἴσαι ἔσονται, ὑφʼ ἃς αἱ ἴσαι πλευραὶ ὑποτείνουσιν, ἡ μὲν ὑπὸ ΒΓΑ τῇ ὑπὸ ΒΕΑ, ἡ δὲ ὑπὸ ΑΒΕ τῇ ὑπὸ ΓΑΒ·",
+        "en": "Now, since the two sides CB, BA are equal to the two sides BA, AE respectively, and the angle CBA is equal to the angle BAE, therefore the base AC is equal to the base BE, the triangle ABC is equal to the triangle ABE, and the remaining angles will be equal to the remaining angles, namely those which the equal sides subtend, [I. 4] that is, the angle BCA to the angle BEA, and the angle ABE to the angle CAB;",
+        "cs": "A ježto CB = BA = AE a ∠CBA = ∠BAE, tedy základna AC = BE a △ABC = △ABE i ostatní úhly rovny budou úhlům ostatním, proti nimž leží stejné strany, ∠BCA = ∠BEA, ∠ABE = ∠CAB;",
+        "cs_mod": "Protože dvě strany CB, BA se po řadě rovnají dvěma stranám BA, AE a sevřený úhel ∠CBA se rovná úhlu ∠BAE, rovná se podle věty sus (I.4) základna AC základně BE, trojúhelník ABC je shodný s trojúhelníkem ABE a zbývající úhly protilehlé stejným stranám si jsou rovny, totiž ∠BCA = ∠BEA a ∠ABE = ∠CAB.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "kai epei dyo hai GB, BA dysi tais BA, AE isai eisin hekatera hekaterai, kai gōnia hē hypo GBA gōniai tēi hypo BAE estin isē, basis ara hē AG basei tēi BE estin isē, kai to ABG trigōnon tōi ABE trigōnōi ison, kai hai loipai gōniai tais loipais gōniais isai esontai, hyph' has hai isai pleurai hypoteinousin, hē men hypo BGA tēi hypo BEA, hē de hypo ABE tēi hypo GAB;",
+        "claim": "Protože dvě strany CB, BA se po řadě rovnají dvěma stranám BA, AE a sevřený úhel ∠CBA se rovná úhlu…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABE",
+          "tri:BAE",
+          "tri:CBA",
+          "seg:AC",
+          "seg:AE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon",
+          "transferSeg"
+        ],
+        "grc": "ὥστε καὶ πλευρὰ ἡ ΑΖ πλευρᾷ τῇ ΒΖ ἐστιν ἴση. ἐδείχθη δὲ καὶ ὅλη ἡ ΑΓ ὅλῃ τῇ ΒΕ ἴση· καὶ λοιπὴ ἄρα ἡ ΖΓ λοιπῇ τῇ ΖΕ ἐστιν ἴση.",
+        "en": "hence the side AF is also equal to the side BF. [I. 6] But the whole AC was also proved equal to the whole BE; therefore the remainder FC is also equal to the remainder FE.",
+        "cs": "pročež i strana AF = BF. Bylo pak dokázáno, že též celá AC = BE; tedy též zbývající FC = FE.",
+        "cs_mod": "Z rovnosti úhlů při základně AB plyne podle I.6 i rovnost ramen AF = BF; protože však celá úhlopříčka AC byla dokázána rovnou celé úhlopříčce BE, rovná se i zbývající úsečka FC zbývající úsečce FE.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "hōste kai pleura hē AZ pleurai tēi BZ estin isē. edeichthē de kai holē hē AG holēi tēi BE isē; kai loipē ara hē ZG loipēi tēi ZE estin isē.",
+        "claim": "Z rovnosti úhlů při základně AB plyne podle I.6 i rovnost ramen AF = BF; protože však celá úhlopříčka…",
+        "focus": [
+          "seg:AC",
+          "seg:AF",
+          "seg:BA",
+          "seg:BE",
+          "seg:BF",
+          "seg:FC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ ΓΔ τῇ ΔΕ ἴση. δύο δὴ αἱ ΖΓ, ΓΔ δυσὶ ταῖς ΖΕ, ΕΔ ἴσαι εἰσίν· καὶ βάσις αὐτῶν κοινὴ ἡ ΖΔ· γωνία ἄρα ἡ ὑπὸ ΖΓΔ γωνίᾳ τῇ ὑπὸ ΖΕΔ ἐστιν ἴση.",
+        "en": "But CD is also equal to DE. Therefore the two sides FC, CD are equal to the two sides FE, ED; and the base FD is common to them; therefore the angle FCD is equal to the angle FED. [I. 8]",
+        "cs": "Jest pak i CD = DE; tedy FC, CD jsou stejné s FE, ED a základnou jejich společnou FD; tedy ∠FCD = ∠FED.",
+        "cs_mod": "Zároveň je však CD = DE (neboť pětiúhelník je rovnostranný). Dvě strany FC, CD se tudíž rovnají dvěma stranám FE, ED a základna FD je jim společná; podle věty sss (I.8) se tedy úhel ∠FCD rovná úhlu ∠FED.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "esti de kai hē GD tēi DE isē. dyo dē hai ZG, GD dysi tais ZE, ED isai eisin; kai basis autōn koinē hē ZD; gōnia ara hē hypo ZGD gōniai tēi hypo ZED estin isē.",
+        "claim": "Zároveň je však CD = DE (neboť pětiúhelník je rovnostranný). Dvě strany FC, CD se tudíž rovnají dvěma…",
+        "focus": [
+          "seg:CD",
+          "seg:DE",
+          "seg:FC",
+          "seg:FD",
+          "seg:FE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon",
+          "angleSum"
+        ],
+        "grc": "ἐδείχθη δὲ καὶ ἡ ὑπὸ ΒΓΑ τῇ ὑπὸ ΑΕΒ ἴση· καὶ ὅλη ἄρα ἡ ὑπὸ ΒΓΔ ὅλῃ τῇ ὑπὸ ΑΕΔ ἴση. ἀλλʼ ἡ ὑπὸ ΒΓΔ ἴση ὑπόκειται ταῖς πρὸς τοῖς Α, Β γωνίαις· καὶ ἡ ὑπὸ ΑΕΔ ἄρα ταῖς πρὸς τοῖς Α, Β γωνίαις ἴση ἐστίν.",
+        "en": "But the angle BCA was also proved equal to the angle AEB; therefore the whole angle BCD is also equal to the whole angle AED. But, by hypothesis, the angle BCD is equal to the angles at A, B; therefore the angle AED is also equal to the angles at A, B.",
+        "cs": "Bylo pak dokázáno, že též ∠BCA = ∠AEB, pročež i celý ∠BCD = ∠AED. Avšak jest podmínkou, že ∠BCD = ∠A = ∠B; tedy též ∠AED = ∠A = ∠B.",
+        "cs_mod": "Bylo však již dokázáno, že i ∠BCA = ∠AEB; sečtením tedy dostáváme, že celý vnitřní úhel ∠BCD se rovná celému vnitřnímu úhlu ∠AED. Podle předpokladu se však úhel ∠BCD rovná úhlům při vrcholech A a B, takže i úhel ∠AED se rovná úhlům při A a B.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "edeichthē de kai hē hypo BGA tēi hypo AEB isē; kai holē ara hē hypo BGD holēi tēi hypo AED isē. all' hē hypo BGD isē hypokeitai tais pros tois A, B gōniais; kai hē hypo AED ara tais pros tois A, B gōniais isē estin.",
+        "claim": "Bylo však již dokázáno, že i ∠BCA = ∠AEB; sečtením tedy dostáváme, že celý vnitřní úhel ∠BCD se rovná…",
+        "focus": [
+          "seg:A",
+          "seg:B"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon",
+          "congrSSS"
+        ],
+        "grc": "ὁμοίως δὴ δείξομεν, ὅτι καὶ ἡ ὑπὸ ΓΔΕ γωνία ἴση ἐστὶ ταῖς πρὸς τοῖς Α, Β, Γ γωνίαις· ἰσογώνιον ἄρα ἐστὶ τὸ ΑΒΓΔΕ πεντάγωνον.",
+        "en": "Similarly we can prove that the angle CDE is also equal to the angles at A, B, C; therefore the pentagon ABCDE is equiangular.",
+        "cs": "Podobně ovšem dokážeme, že též ∠CDE = ∠A i ∠B i ∠C; tedy pětiúhelník ABCDE jest stejnoúhlý.",
+        "cs_mod": "Stejným způsobem dokážeme, že také úhel ∠CDE se rovná úhlům při vrcholech A, B, C; pětiúhelník ABCDE je tedy v prvním případě rovnoúhlý.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "homoiōs dē deixomen, hoti kai hē hypo GDE gōnia isē esti tais pros tois A, B, G gōniais; isogōnion ara esti to ABGDE pentagōnon.",
+        "claim": "Stejným způsobem dokážeme, že také úhel ∠CDE se rovná úhlům při vrcholech A, B, C; pětiúhelník ABCDE…",
+        "focus": [
+          "tri:ABCDE",
+          "seg:A",
+          "seg:B",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "ἀλλὰ δὴ μὴ ἔστωσαν ἴσαι αἱ κατὰ τὸ ἑξῆς γωνίαι, ἀλλʼ ἔστωσαν ἴσαι αἱ πρὸς τοῖς Α, Γ, Δ σημείοις· λέγω, ὅτι καὶ οὕτως ἰσογώνιόν ἐστι τὸ ΑΒΓΔΕ πεντάγωνον.",
+        "en": "Next, let the given equal angles not be angles taken in order, but let the angles at the points A, C, D be equal; I say that in this case too the pentagon ABCDE is equiangular.",
+        "cs": "Avšak již nebuďtež úhly po řadě stejné, nýbrž stejné buďte při bodech A, C, D; pravím, že i takto pětiúhelník ABCDE je stejnoúhlý.",
+        "cs_mod": "Nechť nyní dané tři shodné úhly nejdou v pořadí za sebou, nýbrž nechť jsou si rovny úhly při vrcholech A, C, D; tvrdím, že i v tomto případě je pětiúhelník ABCDE rovnoúhlý.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "alla dē mē estōsan isai hai kata to hexēs gōniai, all' estōsan isai hai pros tois A, G, D sēmeiois; legō, hoti kai houtōs isogōnion esti to ABGDE pentagōnon.",
+        "claim": "Nechť nyní dané tři shodné úhly nejdou v pořadí za sebou, nýbrž nechť jsou si rovny úhly při…",
+        "focus": [
+          "tri:ABCDE",
+          "seg:A",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "ἐπεζεύχθω γὰρ ἡ ΒΔ.",
+        "en": "For let BD be joined.",
+        "cs": "Nuže veďme spojnici BD.",
+        "cs_mod": "Sestrojme totiž úhlopříčku BD.",
+        "step": 10,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "epezeuchthō gar hē BD.",
+        "claim": "Sestrojme totiž úhlopříčku BD.",
+        "focus": [
+          "seg:A",
+          "seg:AC",
+          "seg:AE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΒΑ, ΑΕ δυσὶ ταῖς ΒΓ, ΓΔ ἴσαι εἰσὶ καὶ γωνίας ἴσας περιέχουσιν, βάσις ἄρα ἡ ΒΕ βάσει τῇ ΒΔ ἴση ἐστίν, καὶ τὸ ΑΒΕ τρίγωνον τῷ ΒΓΔ τριγώνῳ ἴσον ἐστίν, καὶ αἱ λοιπαὶ γωνίαι ταῖς λοιπαῖς γωνίαις ἴσαι ἔσονται, ὑφʼ ἃς αἱ ἴσαι πλευραὶ ὑποτείνουσιν· ἴση ἄρα ἐστὶν ἡ ὑπὸ ΑΕΒ γωνία τῇ ὑπὸ ΓΔΒ.",
+        "en": "Then, since the two sides BA, AE are equal to the two sides BC, CD, and they contain equal angles, therefore the base BE is equal to the base BD, the triangle ABE is equal to the triangle BCD, and the remaining angles will be equal to the remaining angles, namely those which the equal sides subtend; [I. 4] therefore the angle AEB is equal to the angle CDB.",
+        "cs": "A ježto strany BA, AE = BC, CD a svírají stejné úhly, tedy základna BE = BD a △ABE = △BCD, i ostatní úhly rovny budou ostatním úhlům, proti nimž leží stejné strany; tedy ∠AEB = ∠CDB.",
+        "cs_mod": "Protože dvě strany BA, AE se rovnají dvěma stranám BC, CD a svírají shodné úhly (při vrcholech A a C), rovná se podle věty sus (I.4) základna BE základně BD, trojúhelník ABE je shodný s trojúhelníkem BCD a zbývající úhly protilehlé stejným stranám si jsou rovny; proto platí ∠AEB = ∠CDB.",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@11",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei dyo hai BA, AE dysi tais BG, GD isai eisi kai gōnias isas periechousin, basis ara hē BE basei tēi BD isē estin, kai to ABE trigōnon tōi BGD trigōnōi ison estin, kai hai loipai gōniai tais loipais gōniais isai esontai, hyph' has hai isai pleurai hypoteinousin; isē ara estin hē hypo AEB gōnia tēi hypo GDB.",
+        "claim": "Protože dvě strany BA, AE se rovnají dvěma stranám BC, CD a svírají shodné úhly (při vrcholech A a…",
+        "focus": [
+          "tri:ABE",
+          "seg:A",
+          "seg:AE",
+          "seg:BA",
+          "seg:BE",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon",
+          "congrSAS"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ ὑπὸ ΒΕΔ γωνία τῇ ὑπὸ ΒΔΕ ἴση, ἐπεὶ καὶ πλευρὰ ἡ ΒΕ πλευρᾷ τῇ ΒΔ ἐστιν ἴση. καὶ ὅλη ἄρα ἡ ὑπὸ ΑΕΔ γωνία ὅλῃ τῇ ὑπὸ ΓΔΕ ἐστιν ἴση.",
+        "en": "But the angle BED is also equal to the angle BDE, since the side BE is also equal to the side BD. [I. 5] Therefore the whole angle AED is equal to the whole angle CDE.",
+        "cs": "Jest pak i ∠BED = ∠BDE, ježto i strana BE = BD. Pročež i celý ∠AED = ∠CDE.",
+        "cs_mod": "Avšak v rovnoramenném trojúhelníku BED platí podle I.5 také ∠BED = ∠BDE, neboť strana BE se rovná straně BD. Sečtením tedy dostáváme, že celý vnitřní úhel ∠AED se rovná celému vnitřnímu úhlu ∠CDE.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@11",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "esti de kai hē hypo BED gōnia tēi hypo BDE isē, epei kai pleura hē BE pleurai tēi BD estin isē. kai holē ara hē hypo AED gōnia holēi tēi hypo GDE estin isē.",
+        "claim": "Avšak v rovnoramenném trojúhelníku BED platí podle I.5 také ∠BED = ∠BDE, neboť strana BE se rovná…",
+        "focus": [
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "ἀλλὰ ἡ ὑπὸ ΓΔΕ ταῖς πρὸς τοῖς Α, Γ γωνίαις ὑπόκειται ἴση· καὶ ἡ ὑπὸ ΑΕΔ ἄρα γωνία ταῖς πρὸς τοῖς Α, Γ ἴση ἐστίν. διὰ τὰ αὐτὰ δὴ καὶ ἡ ὑπὸ ΑΒΓ ἴση ἐστὶ ταῖς πρὸς τοῖς Α, Γ, Δ γωνίαις.",
+        "en": "But the angle CDE is, by hypothesis, equal to the angles at A, C; therefore the angle AED is also equal to the angles at A, C. For the same reason the angle ABC is also equal to the angles at A, C, D.",
+        "cs": "Avšak jest podmínkou, že ∠CDE = ∠A, ∠C; tedy též ∠AED = ∠A, ∠C. Z téže příčiny ovšem i ∠ABC = ∠A, ∠C, ∠D.",
+        "cs_mod": "Podle předpokladu se však úhel ∠CDE rovná úhlům při vrcholech A a C; proto se i úhel ∠AED rovná úhlům při A a C. Ze stejného důvodu (vedením úhlopříčky AD) se pak i pátý úhel ∠ABC rovná úhlům při vrcholech A, C, D.",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XIII.7#proof@11",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "alla hē hypo GDE tais pros tois A, G gōniais hypokeitai isē; kai hē hypo AED ara gōnia tais pros tois A, G isē estin. dia ta auta dē kai hē hypo ABG isē esti tais pros tois A, G, D gōniais.",
+        "claim": "Podle předpokladu se však úhel ∠CDE rovná úhlům při vrcholech A a C; proto se i úhel ∠AED rovná úhlům…",
+        "focus": [
+          "tri:ABC",
+          "seg:A",
+          "seg:C",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "pentagon"
+        ],
+        "grc": "ἰσογώνιον ἄρα ἐστὶ τὸ ΑΒΓΔΕ πεντάγωνον· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the pentagon ABCDE is equiangular. Q. E. D.",
+        "cs": "Tedy pětiúhelník ABCDE je stejnoúhlý; což právě bylo dokázati.",
+        "cs_mod": "Pětiúhelník ABCDE je tedy v obou případech rovnoúhlý, což bylo třeba dokázat.",
+        "step": 14,
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.7)",
+        "grc_lat": "isogōnion ara esti to ABGDE pentagōnon; hoper edei deixai.",
+        "claim": "Pětiúhelník ABCDE je tedy v obou případech rovnoúhlý, což bylo třeba dokázat.",
+        "focus": [
+          "tri:ABCDE",
+          "seg:D"
+        ]
+      }
+    ],
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F"
+      ],
+      "segments": [
+        "seg:A",
+        "seg:AC",
+        "seg:AE",
+        "seg:AF",
+        "seg:B",
+        "seg:BA",
+        "seg:BE",
+        "seg:BF",
+        "seg:C",
+        "seg:CB",
+        "seg:CD",
+        "seg:D",
+        "seg:DE",
+        "seg:FC",
+        "seg:FD",
+        "seg:FE"
+      ],
+      "circles": [
+        "circle:O,R|K"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCDE",
+        "tri:ABE",
+        "tri:BAE",
+        "tri:CBA"
+      ]
+    }
+  },
+  {
+    "id": "XIII.8",
+    "book": 13,
+    "number": 8,
+    "roman": "VIII",
+    "kind": "theorem",
+    "title_cs": "Protínají-li se v rovnostranném a rovnoúhlém pětiúhelníku úhlopříčky protilehlé dvěma sousedním úhlům, dělí se navzájem v poměru vnějším a středním (ve zlatém řezu) a jejich větší úseky se rovnají straně pětiúhelníku.",
+    "title_en": "If in an equilateral and equiangular pentagon straight lines subtend two angles taken in order, they cut one another in extreme and mean ratio, and their greater segments are equal to the side of the pentagon.",
+    "negative_conditions": [
+      "Pětiúhelník musí být současně rovnostranný i rovnoúhlý, aby mu bylo možné opsat kružnici podle IV.14 a aby shodným stranám odpovídaly shodné oblouky (III.28)."
+    ],
+    "dependencies": {
+      "explicit": [
+        "IV.14",
+        "I.4",
+        "I.32",
+        "III.28",
+        "VI.33",
+        "I.6",
+        "I.5",
+        "VI.4",
+        "V.14"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.VI.3 (definice dělení v poměru vnějším a středním — zlatý řez)",
+        "C.N.1 (tranzitivita rovnosti)"
+      ]
+    },
+    "footnotes": [
+      {
+        "id": "fn_XIII.8_1",
+        "step": 0,
+        "category": "geometrie",
+        "anchor": "zlatý řez úhlopříček pentagramu",
+        "source": "Geometrie · Zlatý řez v pravidelném pětiúhelníku",
+        "text": "Označíme-li stranu pravidelného pětiúhelníku a = s₅ a délku jeho úhlopříčky d, dokazuje věta úměru d : a = a : (d − a), odkud d = φ · a se zlatým poměrem φ = (1 + √5)/2."
+      },
+      {
+        "id": "fn_XIII.8_2",
+        "step": 6,
+        "category": "metoda",
+        "anchor": "opsaná kružnice a obvodové úhly",
+        "source": "Metoda důkazu · Obvodové úhly nad oblouky (VI.33)",
+        "text": "Opsáním kružnice podle IV.14 převádí Eukleidés úhly mezi úhlopříčkami na obvodové úhly: oblouk EDC tvoří 2/5 kružnice a oblouk CB 1/5 kružnice, takže podle VI.33 platí ∠EAC = 2 ∠BAC (72° = 2 · 36°)."
+      },
+      {
+        "id": "fn_XIII.8_3",
+        "step": 10,
+        "category": "architektura",
+        "anchor": "hrana krychle a dvanáctistěnu",
+        "source": "Architektura Knihy XIII · Vztah krychle a dvanáctistěnu",
+        "text": "V konstrukci pravidelného dvanáctistěnu (XIII.17) tvoří hrana vepsané krychle úhlopříčku pětiúhelníkové stěny; podle XIII.8 je proto hrana dvanáctistěnu větším úsekem zlatého řezu hrany krychle."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "pentagon",
+          "goldenCut"
+        ],
+        "grc": "ἐὰν πενταγώνου ἰσοπλεύρου καὶ ἰσογωνίου τὰς κατὰ τὸ ἑξῆς δύο γωνίας ὑποτείνωσιν εὐθεῖαι, ἄκρον καὶ μέσον λόγον τέμνουσιν ἀλλήλας, καὶ τὰ μείζονα αὐτῶν τμήματα ἴσα ἐστὶ τῇ τοῦ πενταγώνου πλευρᾷ.",
+        "en": "If in an equilateral and equiangular pentagon straight lines subtend two angles taken in order, they cut one another in extreme and mean ratio, and their greater segments are equal to the side of the pentagon.",
+        "cs": "Když jsou v pětiúhelníku stejnostranném a stejnoúhlém proti dvěma sousedním úhlům úhlopříčky, protínají se navzájem poměrem krajním a středním, a větší jejich úsečky rovnají se stranám pětiúhelníku.",
+        "cs_mod": "Vedeme-li v rovnostranném a rovnoúhlém (pravidelném) pětiúhelníku úhlopříčky protilehlé dvěma po sobě jdoucím úhlům, protínají se navzájem v poměru vnějším a středním (ve zlatém řezu) a jejich větší úseky se rovnají straně pětiúhelníku.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.8)",
+        "grc_lat": "ean pentagōnou isopleurou kai isogōniou tas kata to hexēs dyo gōnias hypoteinōsin eutheiai, akron kai meson logon temnousin allēlas, kai ta meizona autōn tmēmata isa esti tēi tou pentagōnou pleurai.",
+        "claim": "Vedeme-li v rovnostranném a rovnoúhlém (pravidelném) pětiúhelníku úhlopříčky protilehlé dvěma po sobě…",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AC"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "pentagon",
+          "ruler"
+        ],
+        "grc": "πενταγώνου γὰρ ἰσοπλεύρου καὶ ἰσογωνίου τοῦ ΑΒΓ ΔΕ δύο γωνίας τὰς κατὰ τὸ ἑξῆς τὰς πρὸς τοῖς Α, Β ὑποτεινέτωσαν εὐθεῖαι αἱ ΑΓ, ΒΕ τέμνουσαι ἀλλήλας κατὰ τὸ Θ σημεῖον·",
+        "en": "For in the equilateral and equiangular pentagon ABCDE let the straight lines AC, BE, cutting one another at the point H, subtend two angles taken in order, the angles at A, B;",
+        "cs": "Nuže buďte v pětiúhelníku stejnostranném a stejnoúhlém ABCDE po řadě proti dvěma úhlům A, B úhlopříčky AC, BE navzájem se protínající v bodě H;",
+        "cs_mod": "Nechť v rovnostranném a rovnoúhlém pětiúhelníku ABCDE leží naproti dvěma po sobě jdoucím úhlům při vrcholech A a B úhlopříčky AC a BE, které se navzájem protínají v bodě H.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "pentagōnou gar isopleurou kai isogōniou tou ABG DE dyo gōnias tas kata to hexēs tas pros tois A, B hypoteinetōsan eutheiai hai AG, BE temnousai allēlas kata to TH sēmeion;",
+        "claim": "Nechť v rovnostranném a rovnoúhlém pětiúhelníku ABCDE leží naproti dvěma po sobě jdoucím úhlům při…",
+        "focus": [
+          "tri:ABCDE",
+          "seg:A",
+          "seg:AC",
+          "seg:B",
+          "seg:BE",
+          "seg:H"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "goldenCut",
+          "pentagon"
+        ],
+        "grc": "λέγω, ὅτι ἑκατέρα αὐτῶν ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Θ σημεῖον, καὶ τὰ μείζονα αὐτῶν τμήματα ἴσα ἐστὶ τῇ τοῦ πενταγώνου πλευρᾷ.",
+        "en": "I say that each of them has been cut in extreme and mean ratio at the point H, and their greater segments are equal to the side of the pentagon.",
+        "cs": "pravím, že jedna i druhá rozdělena je v bodě H poměrem krajním a středním a větší jejich úsečky že se rovnají stranám pětiúhelníku.",
+        "cs_mod": "Tvrdím, že každá z obou úhlopříček je v bodě H rozdělena v poměru vnějším a středním (ve zlatém řezu) a že jejich větší úseky se rovnají straně pětiúhelníku.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti hekatera autōn akron kai meson logon tetmētai kata to TH sēmeion, kai ta meizona autōn tmēmata isa esti tēi tou pentagōnou pleurai.",
+        "claim": "Tvrdím, že každá z obou úhlopříček je v bodě H rozdělena v poměru vnějším a středním (ve zlatém řezu)…",
+        "focus": [
+          "seg:H"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "circumcircle"
+        ],
+        "grc": "περιγεγράφθω γὰρ περὶ τὸ ΑΒΓΔΕ πεντάγωνον κύκλος ὁ ΑΒΓΔΕ.",
+        "en": "For let the circle ABCDE be circumscribed about the pentagon ABCDE. [IV. 14]",
+        "cs": "Nuže opišme kolem pětiúhelníku ABCDE kruh ABCDE.",
+        "cs_mod": "Opišme totiž podle IV.14 pravidelnému pětiúhelníku ABCDE kružnici ABCDE.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "perigegraphthō gar peri to ABGDE pentagōnon kyklos ho ABGDE.",
+        "claim": "Opišme totiž podle IV.14 pravidelnému pětiúhelníku ABCDE kružnici ABCDE.",
+        "focus": [
+          "tri:ABCDE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο εὐθεῖαι αἱ ΕΑ, ΑΒ δυσὶ ταῖς ΑΒ, ΒΓ ἴσαι εἰσὶ καὶ γωνίας ἴσας περιέχουσιν, βάσις ἄρα ἡ ΒΕ βάσει τῇ ΑΓ ἴση ἐστίν, καὶ τὸ ΑΒΕ τρίγωνον τῷ ΑΒΓ τριγώνῳ ἴσον ἐστίν, καὶ αἱ λοιπαὶ γωνίαι ταῖς λοιπαῖς γωνίαις ἴσαι ἔσονται ἑκατέρα ἑκατέρᾳ, ὑφʼ ἃς αἱ ἴσαι πλευραὶ ὑποτείνουσιν.",
+        "en": "Then, since the two straight lines EA, AB are equal to the two AB, BC, and they contain equal angles, therefore the base BE is equal to the base AC, the triangle ABE is equal to the triangle ABC, and the remaining angles will be equal to the remaining angles respectively, namely those which the equal sides subtend. [I. 4]",
+        "cs": "A ježto dvě strany EA, AB rovnají se dvěma stranám AB, BC a svírají stejné úhly, tedy základna BE = AC a △ABE = △ABC i ostatní úhly budou jednotlivě rovny ostatním úhlům, proti nimž leží stejné strany.",
+        "cs_mod": "Protože dvě strany EA, AB se rovnají dvěma stranám AB, BC a svírají shodné vnitřní úhly pětiúhelníku, rovná se podle věty sus (I.4) základna BE základně AC, trojúhelník ABE je shodný s trojúhelníkem ABC a zbývající úhly protilehlé stejným stranám si jsou po řadě rovny.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XIII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 7,
+        "op_label": "Důkaz (a · 1/7)",
+        "grc_lat": "kai epei dyo eutheiai hai EA, AB dysi tais AB, BG isai eisi kai gōnias isas periechousin, basis ara hē BE basei tēi AG isē estin, kai to ABE trigōnon tōi ABG trigōnōi ison estin, kai hai loipai gōniai tais loipais gōniais isai esontai hekatera hekaterai, hyph' has hai isai pleurai hypoteinousin.",
+        "claim": "Protože dvě strany EA, AB se rovnají dvěma stranám AB, BC a svírají shodné vnitřní úhly pětiúhelníku,…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABE",
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum"
+        ],
+        "grc": "ἴση ἄρα ἐστὶν ἡ ὑπὸ ΒΑΓ γωνία τῇ ὑπὸ ΑΒΕ· διπλῆ ἄρα ἡ ὑπὸ ΑΘΕ τῆς ὑπὸ ΒΑΘ.",
+        "en": "Therefore the angle BAC is equal to the angle ABE; therefore the angle AHE is double of the angle BAH. [I. 32]",
+        "cs": "Tedy ∠BAC = ∠ABE; pročež ∠AHE = 2 ∠BAH.",
+        "cs_mod": "Z toho plyne ∠BAC = ∠ABE; vnější úhel ∠AHE trojúhelníku ABH se proto podle I.32 rovná součtu dvou vnitřních protilehlých úhlů ∠BAH + ∠ABH, a je tedy dvojnásobkem úhlu ∠BAH.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XIII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 7,
+        "op_label": "Důkaz (b · 2/7)",
+        "grc_lat": "isē ara estin hē hypo BAG gōnia tēi hypo ABE; diplē ara hē hypo ATHE tēs hypo BATH.",
+        "claim": "Z toho plyne ∠BAC = ∠ABE; vnější úhel ∠AHE trojúhelníku ABH se proto podle I.32 rovná součtu dvou…",
+        "focus": [
+          "tri:ABE",
+          "tri:AHE",
+          "tri:BAC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "circumcircle",
+          "altSegment"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ ὑπὸ ΕΑΓ τῆς ὑπὸ ΒΑΓ διπλῆ, ἐπειδήπερ καὶ περιφέρεια ἡ ΕΔΓ περιφερείας τῆς ΓΒ ἐστι διπλῆ· ἴση ἄρα ἡ ὑπὸ ΘΑΕ γωνία τῇ ὑπὸ ΑΘΕ· ὥστε καὶ ἡ ΘΕ εὐθεῖα τῇ ΕΑ, τουτέστι τῇ ΑΒ ἐστιν ἴση.",
+        "en": "But the angle EAC is also double of the angle BAC, inasmuch as the circumference EDC is also double of the circumference CB; [III. 28, VI. 33] therefore the angle HAE is equal to the angle AHE; hence the straight line HE is also equal to EA, that is, to AB. [I. 6]",
+        "cs": "Jest pak i ∠EAC = 2 ∠BAC, ježto zajisté i oblouk EDC = 2 · CB; tedy ∠HAE = ∠AHE, pročež i přímka HE = EA, t. j. AB.",
+        "cs_mod": "Avšak také obvodový úhel ∠EAC je dvojnásobkem obvodového úhlu ∠BAC, poněvadž příslušný oblouk kružnice EDC je podle III.28 dvojnásobkem oblouku CB (VI.33); proto se úhel ∠HAE rovná úhlu ∠AHE, odkud podle I.6 plyne, že i úsečka HE se rovná straně EA, tedy straně pětiúhelníku AB.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 7,
+        "op_label": "Důkaz (c · 3/7)",
+        "grc_lat": "esti de kai hē hypo EAG tēs hypo BAG diplē, epeidēper kai periphereia hē EDG periphereias tēs GB esti diplē; isē ara hē hypo THAE gōnia tēi hypo ATHE; hōste kai hē THE eutheia tēi EA, toutesti tēi AB estin isē.",
+        "claim": "Avšak také obvodový úhel ∠EAC je dvojnásobkem obvodového úhlu ∠BAC, poněvadž příslušný oblouk…",
+        "focus": [
+          "tri:AHE",
+          "tri:BAC",
+          "seg:AB",
+          "seg:BC",
+          "seg:EA",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS",
+          "pentagon"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΒΑ εὐθεῖα τῇ ΑΕ, ἴση ἐστὶ καὶ γωνία ἡ ὑπὸ ΑΒΕ τῇ ὑπὸ ΑΕΒ. ἀλλὰ ἡ ὑπὸ ΑΒΕ τῇ ὑπὸ ΒΑΘ ἐδείχθη ἴση· καὶ ἡ ὑπὸ ΒΕΑ ἄρα τῇ ὑπὸ ΒΑΘ ἐστιν ἴση.",
+        "en": "And, since the straight line BA is equal to AE, the angle ABE is also equal to the angle AEB. [I. 5] But the angle ABE was proved equal to the angle BAH; therefore the angle BEA is also equal to the angle BAH.",
+        "cs": "A ježto BA = AE, též ∠ABE = ∠AEB. Avšak dokázáno, že ∠ABE = ∠BAH; tedy též ∠BEA = ∠BAH.",
+        "cs_mod": "Protože se strana BA rovná straně AE, rovná se v rovnoramenném trojúhelníku ABE podle I.5 také úhel ∠ABE úhlu ∠AEB. Bylo však již dokázáno, že ∠ABE = ∠BAH; proto platí i ∠BEA = ∠BAH.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 7,
+        "op_label": "Důkaz (d · 4/7)",
+        "grc_lat": "kai epei isē estin hē BA eutheia tēi AE, isē esti kai gōnia hē hypo ABE tēi hypo AEB. alla hē hypo ABE tēi hypo BATH edeichthē isē; kai hē hypo BEA ara tēi hypo BATH estin isē.",
+        "claim": "Protože se strana BA rovná straně AE, rovná se v rovnoramenném trojúhelníku ABE podle I.5 také úhel…",
+        "focus": [
+          "tri:ABE",
+          "seg:AB",
+          "seg:EA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum",
+          "simAA"
+        ],
+        "grc": "καὶ κοινὴ τῶν δύο τριγώνων τοῦ τε ΑΒΕ καὶ τοῦ ΑΒΘ ἐστιν ἡ ὑπὸ ΑΒΕ· λοιπὴ ἄρα ἡ ὑπὸ ΒΑΕ γωνία λοιπῇ τῇ ὑπὸ ΑΘΒ ἐστιν ἴση· ἰσογώνιον ἄρα ἐστὶ τὸ ΑΒΕ τρίγωνον τῷ ΑΒΘ τριγώνῳ· ἀνάλογον ἄρα ἐστὶν ὡς ἡ ΕΒ πρὸς τὴν ΒΑ, οὕτως ἡ ΑΒ πρὸς τὴν ΒΘ.",
+        "en": "And the angle ABE is common to the two triangles ABE and ABH; therefore the remaining angle BAE is equal to the remaining angle AHB; [I. 32] therefore the triangle ABE is equiangular with the triangle ABH; therefore, proportionally, as EB is to BA, so is AB to BH. [VI. 4]",
+        "cs": "A společným úhlem obou trojúhelníkův ABE, ABH jest ∠ABE; tedy zbývající ∠BAE = ∠AHB; pročež △ABE je s △ABH stejnoúhlý; tedy EB : BA = AB : BH.",
+        "cs_mod": "Úhel ∠ABE je přitom oběma trojúhelníkům ABE a ABH společný, takže podle I.32 se i zbývající úhel ∠BAE rovná zbývajícímu úhlu ∠AHB; trojúhelník ABE se tedy shoduje v úhlech s trojúhelníkem ABH a je mu podobný, odkud podle VI.4 plyne úměra EB : BA = AB : BH.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 7,
+        "op_label": "Důkaz (e · 5/7)",
+        "grc_lat": "kai koinē tōn dyo trigōnōn tou te ABE kai tou ABTH estin hē hypo ABE; loipē ara hē hypo BAE gōnia loipēi tēi hypo ATHB estin isē; isogōnion ara esti to ABE trigōnon tōi ABTH trigōnōi; analogon ara estin hōs hē EB pros tēn BA, houtōs hē AB pros tēn BTH.",
+        "claim": "Úhel ∠ABE je přitom oběma trojúhelníkům ABE a ABH společný, takže podle I.32 se i zbývající úhel ∠BAE…",
+        "focus": [
+          "tri:ABE",
+          "seg:AB",
+          "seg:BE",
+          "seg:BH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "goldenCut"
+        ],
+        "grc": "ἴση δὲ ἡ ΒΑ τῇ ΕΘ· ὡς ἄρα ἡ ΒΕ πρὸς τὴν ΕΘ, οὕτως ἡ ΕΘ πρὸς τὴν ΘΒ. μείζων δὲ ἡ ΒΕ τῆς ΕΘ· μείζων ἄρα καὶ ἡ ΕΘ τῆς ΘΒ.",
+        "en": "But BA is equal to EH; therefore, as BE is to EH, so is EH to HB. And BE is greater than EH; therefore EH is also greater than HB. [V. 14]",
+        "cs": "Avšak BA = EH, tedy BE : EH = EH : HB; BE však > EH, tedy též EH > HB.",
+        "cs_mod": "Protože však BA = EH, platí úměra BE : EH = EH : HB. A jelikož celá úhlopříčka BE je větší než její část EH, je podle V.14 také úsek EH větší než úsek HB.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 7,
+        "op_label": "Důkaz (f · 6/7)",
+        "grc_lat": "isē de hē BA tēi ETH; hōs ara hē BE pros tēn ETH, houtōs hē ETH pros tēn THB. meizōn de hē BE tēs ETH; meizōn ara kai hē ETH tēs THB.",
+        "claim": "Protože však BA = EH, platí úměra BE : EH = EH : HB. A jelikož celá úhlopříčka BE je větší než její…",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:BE",
+          "seg:BH",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "goldenCut",
+          "pentagon"
+        ],
+        "grc": "ἡ ΒΕ ἄρα ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Θ, καὶ τὸ μεῖζον τμῆμα τὸ ΘΕ ἴσον ἐστὶ τῇ τοῦ πενταγώνου πλευρᾷ.",
+        "en": "Therefore BE has been cut in extreme and mean ratio at H, and the greater segment HE is equal to the side of the pentagon.",
+        "cs": "BE tedy je rozdělena v H poměrem krajním a středním, a větší úsečka HE rovná se straně pětiúhelníku.",
+        "cs_mod": "Úhlopříčka BE je tedy v bodě H rozdělena v poměru vnějším a středním (ve zlatém řezu) a její větší úsek HE se rovná straně pětiúhelníku.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XIII.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 7,
+        "op_label": "Důkaz (g · 7/7)",
+        "grc_lat": "hē BE ara akron kai meson logon tetmētai kata to TH, kai to meizon tmēma to THE ison esti tēi tou pentagōnou pleurai.",
+        "claim": "Úhlopříčka BE je tedy v bodě H rozdělena v poměru vnějším a středním (ve zlatém řezu) a její větší…",
+        "focus": [
+          "seg:BE",
+          "seg:H",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "goldenCut",
+          "pentagon"
+        ],
+        "grc": "ὁμοίως δὴ δείξομεν, ὅτι καὶ ἡ ΑΓ ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Θ, καὶ τὸ μεῖζον αὐτῆς τμῆμα ἡ ΓΘ ἴσον ἐστὶ τῇ τοῦ πενταγώνου πλευρᾷ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Similarly we can prove that AC has also been cut in extreme and mean ratio at H, and its greater segment CH is equal to the side of the pentagon. Q. E. D.",
+        "cs": "Podobně ovšem dokážeme, že též AC je v H rozdělena poměrem krajním a středním a že větší úsečka její CH rovná se straně pětiúhelníku; což právě bylo dokázati.",
+        "cs_mod": "Stejným způsobem dokážeme, že také druhá úhlopříčka AC je v bodě H rozdělena v poměru vnějším a středním a že její větší úsek CH se rovná straně pětiúhelníku, což bylo třeba dokázat.",
+        "step": 11,
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.8)",
+        "grc_lat": "homoiōs dē deixomen, hoti kai hē AG akron kai meson logon tetmētai kata to TH, kai to meizon autēs tmēma hē GTH ison esti tēi tou pentagōnou pleurai; hoper edei deixai.",
+        "claim": "Stejným způsobem dokážeme, že také druhá úhlopříčka AC je v bodě H rozdělena v poměru vnějším a…",
+        "focus": [
+          "seg:AC",
+          "seg:CH",
+          "seg:H"
+        ]
+      }
+    ],
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:H"
+      ],
+      "segments": [
+        "seg:A",
+        "seg:AB",
+        "seg:AC",
+        "seg:B",
+        "seg:BC",
+        "seg:BE",
+        "seg:BH",
+        "seg:CH",
+        "seg:EA",
+        "seg:H",
+        "seg:HE"
+      ],
+      "circles": [
+        "circle:O,R|K"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABCDE",
+        "tri:ABE",
+        "tri:AHE",
+        "tri:BAC"
+      ]
+    }
+  },
+  {
+    "id": "XIII.9",
+    "book": 13,
+    "number": 9,
+    "roman": "IX",
+    "kind": "theorem",
+    "title_cs": "Spojí-li se v přímce strana pravidelného šestiúhelníku a strana pravidelného desetiúhelníku vepsaných do téže kružnice, je celá úsečka rozdělena v poměru vnějším a středním (ve zlatém řezu) a jejím větším úsekem je strana šestiúhelníku.",
+    "title_en": "If the side of the hexagon and that of the decagon inscribed in the same circle be added together, the whole straight line has been cut in extreme and mean ratio, and its greater segment is the side of the hexagon.",
+    "negative_conditions": [
+      "Strana šestiúhelníku CD musí být sestrojena v přímém prodloužení strany desetiúhelníku BC (body B, C, D jsou kolineární v tomto pořadí) a oba mnohoúhelníky musí být vepsány do téže kružnice."
+    ],
+    "dependencies": {
+      "explicit": [
+        "VI.33",
+        "I.5",
+        "I.32",
+        "IV.15",
+        "VI.4"
+      ],
+      "hidden_or_axiomatic": [
+        "III.1 (nalezení středu kružnice)",
+        "V.14 (uspořádání členů úměry)",
+        "Def.VI.3 (definice dělení v poměru vnějším a středním — zlatý řez)"
+      ]
+    },
+    "footnotes": [
+      {
+        "id": "fn_XIII.9_1",
+        "step": 0,
+        "category": "geometrie",
+        "anchor": "strana šestiúhelníku a desetiúhelníku",
+        "source": "Geometrie · Algebraický vztah s₆ = R a s₁₀ = R/φ",
+        "text": "Protože strana pravidelného šestiúhelníku se rovná poloměru opsané kružnice (s₆ = R, IV.15 důsl.), vyjadřuje úměra (R + s₁₀) : R = R : s₁₀ skutečnost, že s₁₀ = R · (√5 − 1)/2 je větším úsekem zlatého řezu samotného poloměru R (srov. XIII.5)."
+      },
+      {
+        "id": "fn_XIII.9_2",
+        "step": 8,
+        "category": "metoda",
+        "anchor": "zlaté trojúhelníky EBC a EBD",
+        "source": "Metoda důkazu · Zlatý trojúhelník 36°–72°–72°",
+        "text": "Středový úhel pravidelného desetiúhelníku činí ∠BEC = 36°, takže rovnoramenný △EBC má úhly 36°, 72°, 72°. Prodloužením základny o CD = R vzniká △ECD s úhly 36°, 36°, 108° a celý △EBD má opět úhly 72°, 36°, 72°, je tedy podobný △EBC."
+      },
+      {
+        "id": "fn_XIII.9_3",
+        "step": 11,
+        "category": "architektura",
+        "anchor": "příprava na XIII.10 a XIII.16",
+        "source": "Architektura Knihy XIII · Příprava na XIII.10 (s₅² = s₆² + s₁₀²)",
+        "text": "Věta XIII.9 je klíčovým článkem pro následující slavnou větu XIII.10 (s₅² = s₆² + s₁₀²), na níž spočívá konstrukce pravidelného dvacetistěnu vepsaného do koule (XIII.16)."
+      }
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "pentHexDec",
+          "goldenCut"
+        ],
+        "grc": "ἐὰν ἡ τοῦ ἑξαγώνου πλευρὰ καὶ ἡ τοῦ δεκαγώνου τῶν εἰς τὸν αὐτὸν κύκλον ἐγγραφομένων συντεθῶσιν, ἡ ὅλη εὐθεῖα ἄκρον καὶ μέσον λόγον τέτμηται, καὶ τὸ μεῖζον αὐτῆς τμῆμά ἐστιν ἡ τοῦ ἑξαγώνου πλευρά.",
+        "en": "If the side of the hexagon and that of the decagon inscribed in the same circle be added together, the whole straight line has been cut in extreme and mean ratio, and its greater segment is the side of the hexagon.",
+        "cs": "Když se sečtou strana šestiúhelníku a strana desetiúhelníku, do téhož kruhu vepsaných, celá přímka jest rozdělena poměrem krajním a středním a její úsečkou větší je strana šestiúhelníku.",
+        "cs_mod": "Spojí-li se v přímce strana pravidelného šestiúhelníku a strana pravidelného desetiúhelníku vepsaných do téže kružnice, je celá výsledná úsečka rozdělena v poměru vnějším a středním (ve zlatém řezu) a jejím větším úsekem je strana šestiúhelníku.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XIII.9)",
+        "grc_lat": "ean hē tou hexagōnou pleura kai hē tou dekagōnou tōn eis ton auton kyklon engraphomenōn syntethōsin, hē holē eutheia akron kai meson logon tetmētai, kai to meizon autēs tmēma estin hē tou hexagōnou pleura.",
+        "claim": "Spojí-li se v přímce strana pravidelného šestiúhelníku a strana pravidelného desetiúhelníku vepsaných…",
+        "focus": [
+          "seg:AC",
+          "seg:BC",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "pentHexDec",
+          "ruler"
+        ],
+        "grc": "ἔστω κύκλος ὁ ΑΒΓ, καὶ τῶν εἰς τὸν ΑΒΓ κύκλον ἐγγραφομένων σχημάτων, δεκαγώνου μὲν ἔστω πλευρὰ ἡ ΒΓ, ἑξαγώνου δὲ ἡ ΓΔ, καὶ ἔστωσαν ἐπʼ εὐθείας·",
+        "en": "Let ABC be a circle; of the figures inscribed in the circle ABC let BC be the side of a decagon, CD that of a hexagon, and let them be in a straight line;",
+        "cs": "Mějme kruh ABC a útvarů do kruhu ABC vepsaných, a to desetiúhelníku buď stranou BC, šestiúhelníku pak CD, a čiňte přímku;",
+        "cs_mod": "Nechť je dána kružnice ABC a z pravidelných mnohoúhelníků vepsaných do kružnice ABC nechť je úsečka BC stranou desetiúhelníku a úsečka CD stranou šestiúhelníku, přičemž leží v téže přímce.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō kyklos ho ABG, kai tōn eis ton ABG kyklon engraphomenōn schēmatōn, dekagōnou men estō pleura hē BG, hexagōnou de hē GD, kai estōsan ep' eutheias;",
+        "claim": "Nechť je dána kružnice ABC a z pravidelných mnohoúhelníků vepsaných do kružnice ABC nechť je úsečka…",
+        "focus": [
+          "tri:ABC",
+          "seg:BC",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "goldenCut",
+          "pentHexDec"
+        ],
+        "grc": "λέγω, ὅτι ἡ ὅλη εὐθεῖα ἡ ΒΔ ἄκρον καὶ μέσον λόγον τέτμηται, καὶ τὸ μεῖζον αὐτῆς τμῆμά ἐστιν ἡ ΓΔ.",
+        "en": "I say that the whole straight line BD has been cut in extreme and mean ratio, and CD is its greater segment.",
+        "cs": "pravím, že celá přímka BD je rozdělena poměrem krajním a středním a větší úsečkou její že je CD.",
+        "cs_mod": "Tvrdím, že celá složená úsečka BD je v bodě C rozdělena v poměru vnějším a středním (ve zlatém řezu) a jejím větším úsekem je úsečka CD.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti hē holē eutheia hē BD akron kai meson logon tetmētai, kai to meizon autēs tmēma estin hē GD.",
+        "claim": "Tvrdím, že celá složená úsečka BD je v bodě C rozdělena v poměru vnějším a středním (ve zlatém řezu)…",
+        "focus": [
+          "seg:BD",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "findCenter",
+          "ruler"
+        ],
+        "grc": "εἰλήφθω γὰρ τὸ κέντρον τοῦ κύκλου τὸ Ε σημεῖον, καὶ ἐπεζεύχθωσαν αἱ ΕΒ, ΕΓ, ΕΔ, καὶ διήχθω ἡ ΒΕ ἐπὶ τὸ Α.",
+        "en": "For let the centre of the circle, the point E, be taken, let EB, EC, ED be joined, and let BE be carried through to A.",
+        "cs": "Nuže vezměme za střed kruhu bod E a veďme spojnice EB, EC, ED a prodlužme BE do A.",
+        "cs_mod": "Najděme totiž střed E kružnice (III.1), sestrojme spojnice EB, EC, ED a prodlužme poloměr BE na průměr BA.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "eilēphthō gar to kentron tou kyklou to E sēmeion, kai epezeuchthōsan hai EB, EG, ED, kai diēchthō hē BE epi to A.",
+        "claim": "Najděme totiž střed E kružnice (III.1), sestrojme spojnice EB, EC, ED a prodlužme poloměr BE na…",
+        "focus": [
+          "seg:E",
+          "seg:EB",
+          "seg:EC",
+          "seg:ED"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentHexDec",
+          "equimultiple"
+        ],
+        "grc": "ἐπεὶ δεκαγώνου ἰσοπλεύρου πλευρά ἐστιν ἡ ΒΓ, πενταπλασίων ἄρα ἡ ΑΓΒ περιφέρεια τῆς ΒΓ περιφερείας· τετραπλασίων ἄρα ἡ ΑΓ περιφέρεια τῆς ΓΒ.",
+        "en": "Since BC is the side of an equilateral decagon, therefore the circumference ACB is five times the circumference BC; therefore the circumference AC is quadruple of CB.",
+        "cs": "Ježto stranou desetiúhelníku stejnostranného jest BC, tedy oblouk ACB je pětkrát větší než oblouk BC, pročež obl. AC = 4 obl. CB.",
+        "cs_mod": "Protože tětiva BC je stranou rovnostranného desetiúhelníku vepsaného do kružnice, je půlkružnice ACB pětinásobkem oblouku BC; zbývající oblouk AC je tedy čtyřnásobkem oblouku CB.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XIII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 7,
+        "op_label": "Důkaz (a · 1/7)",
+        "grc_lat": "epei dekagōnou isopleurou pleura estin hē BG, pentaplasiōn ara hē AGB periphereia tēs BG periphereias; tetraplasiōn ara hē AG periphereia tēs GB.",
+        "claim": "Protože tětiva BC je stranou rovnostranného desetiúhelníku vepsaného do kružnice, je půlkružnice ACB…",
+        "focus": [
+          "tri:ACB",
+          "seg:AC",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "altSegment",
+          "ratioDef5"
+        ],
+        "grc": "ὡς δὲ ἡ ΑΓ περιφέρεια πρὸς τὴν ΓΒ, οὕτως ἡ ὑπὸ ΑΕΓ γωνία πρὸς τὴν ὑπὸ ΓΕΒ· τετραπλασίων ἄρα ἡ ὑπὸ ΑΕΓ τῆς ὑπὸ ΓΕΒ.",
+        "en": "But, as the circumference AC is to CB, so is the angle AEC to the angle CEB; [VI. 33] therefore the angle AEC is quadruple of the angle CEB.",
+        "cs": "A jako se má obl. AC k obl. CB, tak ∠AEC k ∠CEB; tedy ∠AEC = 4 ∠CEB.",
+        "cs_mod": "Jak se má oblouk kružnice AC k oblouku CB, tak se má podle VI.33 středový úhel ∠AEC ke středovému úhlu ∠CEB; proto je úhel ∠AEC čtyřnásobkem úhlu ∠CEB.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XIII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 7,
+        "op_label": "Důkaz (b · 2/7)",
+        "grc_lat": "hōs de hē AG periphereia pros tēn GB, houtōs hē hypo AEG gōnia pros tēn hypo GEB; tetraplasiōn ara hē hypo AEG tēs hypo GEB.",
+        "claim": "Jak se má oblouk kružnice AC k oblouku CB, tak se má podle VI.33 středový úhel ∠AEC ke středovému…",
+        "focus": [
+          "tri:AEC",
+          "tri:CEB",
+          "seg:AC",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἡ ὑπὸ ΕΒΓ γωνία τῇ ὑπὸ ΕΓΒ, ἡ ἄρα ὑπὸ ΑΕΓ γωνία διπλασία ἐστὶ τῆς ὑπὸ ΕΓΒ.",
+        "en": "And, since the angle EBC is equal to the angle ECB, [I. 5] therefore the angle AEC is double of the angle ECB. [I. 32]",
+        "cs": "A ježto ∠EBC = ∠ECB, tedy ∠AEC = 2 ∠ECB.",
+        "cs_mod": "A protože v rovnoramenném trojúhelníku EBC (kde EB = EC jsou poloměry) platí podle I.5 rovnost ∠EBC = ∠ECB, je vnější úhel ∠AEC podle I.32 roven součtu ∠EBC + ∠ECB, tedy dvojnásobku úhlu ∠ECB.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XIII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 7,
+        "op_label": "Důkaz (c · 3/7)",
+        "grc_lat": "kai epei isē hē hypo EBG gōnia tēi hypo EGB, hē ara hypo AEG gōnia diplasia esti tēs hypo EGB.",
+        "claim": "A protože v rovnoramenném trojúhelníku EBC (kde EB = EC jsou poloměry) platí podle I.5 rovnost ∠EBC =…",
+        "focus": [
+          "tri:AEC",
+          "tri:EBC",
+          "seg:EB",
+          "seg:EC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pentHexDec",
+          "angleSum"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΕΓ εὐθεῖα τῇ ΓΔ· ἑκατέρα γὰρ αὐτῶν ἴση ἐστὶ τῇ τοῦ ἑξαγώνου πλευρᾷ τοῦ εἰς τὸν ΑΒΓ κύκλον ἐγγραφομένου· ἴση ἐστὶ καὶ ἡ ὑπὸ ΓΕΔ γωνία τῇ ὑπὸ ΓΔΕ γωνίᾳ· διπλασία ἄρα ἡ ὑπὸ ΕΓΒ γωνία τῆς ὑπὸ ΕΔΓ.",
+        "en": "And, since the straight line EC is equal to CD, for each of them is equal to the side of the hexagon inscribed in the circle ABC, [IV. 15, Por.] the angle CED is also equal to the angle CDE; [I. 5] therefore the angle ECB is double of the angle EDC. [I. 32]",
+        "cs": "A ježto EC = CD, neboť jedna i druhá z nich rovná se straně šestiúhelníku do kruhu ABC vepsaného, též ∠CED = ∠CDE. Tedy ∠ECB = 2 ∠EDC.",
+        "cs_mod": "Protože se poloměr EC rovná úsečce CD — neboť obě úsečky jsou podle důsledku IV.15 rovny straně pravidelného šestiúhelníku vepsaného do kružnice ABC — platí v rovnoramenném trojúhelníku ECD podle I.5 rovnost ∠CED = ∠CDE; vnější úhel ∠ECB tohoto trojúhelníku je tudíž podle I.32 dvojnásobkem úhlu ∠EDC.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XIII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 7,
+        "op_label": "Důkaz (d · 4/7)",
+        "grc_lat": "kai epei isē estin hē EG eutheia tēi GD; hekatera gar autōn isē esti tēi tou hexagōnou pleurai tou eis ton ABG kyklon engraphomenou; isē esti kai hē hypo GED gōnia tēi hypo GDE gōniai; diplasia ara hē hypo EGB gōnia tēs hypo EDG.",
+        "claim": "Protože se poloměr EC rovná úsečce CD — neboť obě úsečky jsou podle důsledku IV.15 rovny straně…",
+        "focus": [
+          "tri:ABC",
+          "seg:CD",
+          "seg:EC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equimultiple"
+        ],
+        "grc": "ἀλλὰ τῆς ὑπὸ ΕΓΒ διπλασία ἐδείχθη ἡ ὑπὸ ΑΕΓ· τετραπλασία ἄρα ἡ ὑπὸ ΑΕΓ τῆς ὑπὸ ΕΔΓ. ἐδείχθη δὲ καὶ τῆς ὑπὸ ΒΕΓ τετραπλασία ἡ ὑπὸ ΑΕΓ· ἴση ἄρα ἡ ὑπὸ ΕΔΓ τῇ ὑπὸ ΒΕΓ.",
+        "en": "But the angle AEC was proved double of the angle ECB; therefore the angle AEC is quadruple of the angle EDC. But the angle AEC was also proved quadruple of the angle BEC; therefore the angle EDC is equal to the angle BEC.",
+        "cs": "Avšak dokázáno, že ∠AEC = 2 ∠ECB, tedy ∠AEC = 4 ∠EDC. Dokázáno pak, že též ∠AEC = 4 ∠BEC; pročež ∠EDC = ∠BEC.",
+        "cs_mod": "Bylo však již dokázáno, že úhel ∠AEC je dvojnásobkem úhlu ∠ECB, a je tedy čtyřnásobkem úhlu ∠EDC. Zároveň však bylo dokázáno, že úhel ∠AEC je čtyřnásobkem úhlu ∠BEC; proto se úhel ∠EDC rovná úhlu ∠BEC.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XIII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 7,
+        "op_label": "Důkaz (e · 5/7)",
+        "grc_lat": "alla tēs hypo EGB diplasia edeichthē hē hypo AEG; tetraplasia ara hē hypo AEG tēs hypo EDG. edeichthē de kai tēs hypo BEG tetraplasia hē hypo AEG; isē ara hē hypo EDG tēi hypo BEG.",
+        "claim": "Bylo však již dokázáno, že úhel ∠AEC je dvojnásobkem úhlu ∠ECB, a je tedy čtyřnásobkem úhlu ∠EDC.…",
+        "focus": [
+          "tri:AEC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum",
+          "simAA"
+        ],
+        "grc": "κοινὴ δὲ τῶν δύο τριγώνων, τοῦ τε ΒΕΓ καὶ τοῦ ΒΕΔ, ἡ ὑπὸ ΕΒΔ γωνία· καὶ λοιπὴ ἄρα ἡ ὑπὸ ΒΕΔ τῇ ὑπὸ ΕΓΒ ἐστιν ἴση· ἰσογώνιον ἄρα ἐστὶ τὸ ΕΒΔ τρίγωνον τῷ ΕΒΓ τριγώνῳ. ἀνάλογον ἄρα ἐστὶν ὡς ἡ ΔΒ πρὸς τὴν ΒΕ, οὕτως ἡ ΕΒ πρὸς τὴν ΒΓ.",
+        "en": "But the angle EBD is common to the two triangles BEC and BED; therefore the remaining angle BED is also equal to the remaining angle ECB; [I. 32] therefore the triangle EBD is equiangular with the triangle EBC. Therefore, proportionally, as DB is to BE, so is EB to BC. [VI. 4]",
+        "cs": "Oběma však trojúhelníkům, BEC i BED, společný jest ∠EBD; pročež i zbývající ∠BED = ∠ECB; tedy △EBD je s △EBC stejnoúhlý. Proto DB : BE = EB : BC.",
+        "cs_mod": "Úhel ∠EBD je přitom oběma trojúhelníkům BEC a BED společný, takže se podle I.32 i zbývající úhel ∠BED rovná zbývajícímu úhlu ∠ECB; trojúhelník EBD se tedy shoduje v úhlech s trojúhelníkem EBC a je mu podobný, odkud podle VI.4 plyne úměra DB : BE = EB : BC.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XIII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 7,
+        "op_label": "Důkaz (f · 6/7)",
+        "grc_lat": "koinē de tōn dyo trigōnōn, tou te BEG kai tou BED, hē hypo EBD gōnia; kai loipē ara hē hypo BED tēi hypo EGB estin isē; isogōnion ara esti to EBD trigōnon tōi EBG trigōnōi. analogon ara estin hōs hē DB pros tēn BE, houtōs hē EB pros tēn BG.",
+        "claim": "Úhel ∠EBD je přitom oběma trojúhelníkům BEC a BED společný, takže se podle I.32 i zbývající úhel ∠BED…",
+        "focus": [
+          "tri:EBC",
+          "seg:BC",
+          "seg:BD",
+          "seg:EB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "goldenCut"
+        ],
+        "grc": "ἴση δὲ ἡ ΕΒ τῇ ΓΔ. ἔστιν ἄρα ὡς ἡ ΒΔ πρὸς τὴν ΔΓ, οὕτως ἡ ΔΓ πρὸς τὴν ΓΒ. μείζων δὲ ἡ ΒΔ τῆς ΔΓ· μείζων ἄρα καὶ ἡ ΔΓ τῆς ΓΒ.",
+        "en": "But EB is equal to CD. Therefore, as BD is to DC, so is DC to CB. And BD is greater than DC; therefore DC is also greater than CB.",
+        "cs": "Avšak EB = CD. Pročež BD : DC = DC : CB. Avšak BD > DC; tedy též DC > CB.",
+        "cs_mod": "Poloměr EB se však rovná straně šestiúhelníku CD. Platí tudíž úměra BD : DC = DC : CB; a protože celá úsečka BD je větší než její část DC, je také úsek DC větší než úsek CB (V.14).",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XIII.9#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 7,
+        "op_label": "Důkaz (g · 7/7)",
+        "grc_lat": "isē de hē EB tēi GD. estin ara hōs hē BD pros tēn DG, houtōs hē DG pros tēn GB. meizōn de hē BD tēs DG; meizōn ara kai hē DG tēs GB.",
+        "claim": "Poloměr EB se však rovná straně šestiúhelníku CD. Platí tudíž úměra BD : DC = DC : CB; a protože celá…",
+        "focus": [
+          "seg:BC",
+          "seg:BD",
+          "seg:CD",
+          "seg:EB"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "goldenCut",
+          "pentHexDec"
+        ],
+        "grc": "ἡ ΒΔ ἄρα εὐθεῖα ἄκρον καὶ μέσον λόγον τέτμηται κατὰ τὸ Γ, καὶ τὸ μεῖζον τμῆμα αὐτῆς ἐστιν ἡ ΔΓ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the straight line BD has been cut in extreme and mean ratio, and DC is its greater segment. Q. E. D.",
+        "cs": "Tedy přímka BD jest rozdělena poměrem krajním a středním, a větší úsečkou její jest DC; což právě bylo dokázati.",
+        "cs_mod": "Úsečka BD je tedy v bodě C rozdělena v poměru vnějším a středním (ve zlatém řezu) a jejím větším úsekem je strana šestiúhelníku DC, což bylo třeba dokázat.",
+        "step": 11,
+        "geom_step": 2,
+        "op_label": "Závěr (XIII.9)",
+        "grc_lat": "hē BD ara eutheia akron kai meson logon tetmētai kata to G, kai to meizon tmēma autēs estin hē DG; hoper edei deixai.",
+        "claim": "Úsečka BD je tedy v bodě C rozdělena v poměru vnějším a středním (ve zlatém řezu) a jejím větším…",
+        "focus": [
+          "seg:BD",
+          "seg:CD",
+          "seg:E"
+        ]
+      }
+    ],
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E"
+      ],
+      "segments": [
+        "seg:AC",
+        "seg:BC",
+        "seg:BD",
+        "seg:CD",
+        "seg:E",
+        "seg:EB",
+        "seg:EC",
+        "seg:ED"
+      ],
+      "circles": [
+        "circle:O,R|K"
+      ],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ACB",
+        "tri:AEC",
+        "tri:CEB",
+        "tri:EBC"
+      ]
+    }
+  }
+]

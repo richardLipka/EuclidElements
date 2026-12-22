@@ -1,0 +1,64 @@
+I.1[0|enunciation]: Na dané úsečce sestrojíme rovnostranný trojúhelník.
+I.1[1|setting_out]: Nechť je daná úsečka AB.
+I.1[2|specification]: Mělo by tedy být sestrojeno rovnoramenný trojúhelník na úsečce AB.
+I.1[3|construction]: Ze středu A poloměrem AB nechť je narýsována kružnice BCD.
+I.1[4|construction]: a opět ze středu B poloměrem BA nechť je narýsována kružnice ACE.
+I.1[5|construction]: a od bodu C, v němž se kružnice protínají, veďme spojnice AC a BC.
+I.1[6|proof]: Protože bod A je středem kružnice CDB, úsečka AC je rovna úsečce AB.
+I.1[7|proof]: Protože bod B je středem kružnice CAE, úsečka BC je rovna úsečce BA.
+I.1[8|proof]: Proto bylo dokázáno, že úsečka CA je rovna úsečce AB; tedy úsečky CA a CB jsou rovny úsečce AB. Veličiny, které se rovnají stejné veličině, jsou rovny i mezi sebou; [C.N. 1] proto je úsečka CA rovna úsečce CB. Tedy úsečky CA, AB a BC jsou si rovny.
+I.1[9|conclusion]: Je tedy trojúhelník ABC rovnostranný a byl postaven na dané úsečce AB; což bylo třeba sestrojit.
+I.2[0|enunciation]: Nechť je dáno, že z bodu E má být přenesena úsečka rovnající se úsečce AB.
+I.2[1|setting_out]: Nechť je dán bod A a úsečka BC; sestrojíme přímku, která vychází z bodu A a má stejnou délku jako úsečka BC.
+I.2[2|construction]: Nechť je dán bod A a úsečka BC; sestrojíme spojnici AB a na ní sestrojíme rovnostranný trojúhelník DAB. || NOTE: Používáme konstrukci z I.1 pro sestavení rovnostranného trojúhelníku.
+I.2[3|construction]: A prodlužme úsečky DA a DB v přímky AE a BF.
+I.2[4|construction]: A ze středu B poloměrem BC narýsujme kružnici CGH a též ze středu D poloměrem DG narýsujme kružnici GKL.
+I.2[5|proof]: Protože bod B je středem kružnice CGH, pak BC se rovná BG. Stejně tak, protože bod D je středem kružnice GKL, pak DL se rovná DG, a tedy DA se rovná DB; proto zbytek AL se rovná zbytek BG. Bylo již dokázáno, že též BC se rovná BG. Tyto velikosti jsou tedy rovny nejen sobě navzájem, ale i stejné veličině; proto i AL se rovná BC. || NOTE: [C.N. 3] – Common Notion 3 (Společná poznámka 3) z Eukleidových Základů. [C.N. 1] – Common Notion 1 (Společná poznámka 1) z Eukleidových Základů.
+I.2[6|conclusion]: Tedy z daného bodu A vedeme úsečku AL rovnou úsečce BC, což bylo třeba sestrojit.
+I.3[0|enunciation]: Dány dvě úsečky nestejné délky, odděl od té delší úsečku rovnou té kratší.
+I.3[1|setting_out]: Nechť jsou AB a C dvě dané úsečky nestejné délky, přičemž AB je delší. Je třeba od úsečky AB oddělit úsečku rovnou úsečce C.
+I.3[2|construction]: Při bodě A nechť leží úsečka AD, která je rovna úsečce C. Ze středu A a poloměru AD narýsujme kružnici DEF. || NOTE: Používáme konstrukční postupy I.2 a III.1 (Post. 3).
+I.3[3|proof]: Jelikož je bod A středem kružnice DEF, platí AE = AD. Tedy každá z úseček AE a C se rovná úsečce AD, a proto i AE = C.
+I.3[4|conclusion]: Z dvou daných úseček AB a C, kde AB je delší než C, byla od větší úsečky AB oddělena úsečka AE, která se rovná menší úsečce C; což bylo třeba sestrojit.
+I.4[0|enunciation]: Když mají dva trojúhelníky dvě úsečky shodné se dvěma úsečkami a úhly sevřené těmito úsečkami stejné, pak budou mít i úsečky základny shodné a oba trojúhelníky budou shodné, přičemž ostatní úhly budou shodné s ostatními úhly, které jim proti sobě leží.
+I.4[1|setting_out]: Nechť jsou △ABC a △DEF dva trojúhelníky, které mají úsečky AB a AC shodné s úsečkami DE a DF, přičemž AB je shodné s DE a AC je shodné s DF, a ∠BAC je shodný s ∠EDF.
+I.4[2|specification]: Prohlásím, že i úsečka BC je rovna úsečce EF a trojúhelníky △ABC a △DEF jsou shodné, přičemž ostatní úhly budou po řadě shodné s ostatními úhly, proti nimž leží shodné úsečky; konkrétně úhel ABC se shoduje s DEF a úhel ACB se shoduje s DFE.
+I.4[3|proof]: Neboť přikládáme-li △ABC na △DEF a klademe-li bod A na bod D a úsečku AB na úsečku DE, také bod B bude krýt bod E, ježto úsečka AB je rovna úsečce DE.
+I.4[4|proof]: a když úsečka AB kryje úsečku DE, též úsečka AC bude kryt DF, ježto ∠BAC = ∠EDF; a tak i bod C bude kryt bod F, protože opět AC = DF.
+I.4[5|proof]: Avšak jistě B kryje E; a tudíž základna BC kryje úsečku EF. Neboť kdyby se kryly body B s E a C s F, avšak základna BC by se nekryla s EF, pak dvě polopřímky by omezovaly plochu, což je nemožné. Tedy musí se základna BC kryt s úsečkou EF a bude jí rovna.
+I.4[6|proof]: A tudíž celý trojúhelník ABC bude kryt s celým △DEF a bude mu roven, i ostatní úhly budou kryty s úhly ostatními a budou jim rovny, ∠ABC = ∠DEF, ∠ACB = ∠DFE.
+I.4[7|conclusion]: Když mají dva trojúhelníky dvě úsečky s dvěma úsečkami shodné a úhly sevřené těmito úsečkami shodné, pak budou mít i úsečky základny shodné a oba trojúhelníky budou shodné, a zbývající úhly budou shodné, a to úhly, které příslušné úsečky vytvářejí.
+I.5[0|enunciation]: V rovnoramenných trojúhelnících jsou úhly při základně shodné a pokud se ramena prodlouží, budou úhly pod základnou také shodné.
+I.5[1|setting_out]: Nechť je trojúhelník ABC rovnoramenný a nechť AB = AC; a nechť jsou přímky AB a AC prodlouženy úsečkami BD a CE. Tvrdím, že ∠ABC = ∠ACB a ∠CBD = ∠BCE. || NOTE: Použitá terminologie odpovídá moderní geometrické praxi. Slovo "úsečka" nahrazuje archaické "přímku" v kontextu délek a oddělení částí.
+I.5[2|construction]: Nuže vezměme libovolný bod F na úsečce BD a od úsečky AE, která je delší, oddělme AG takové délky, aby byla rovna AF; a veďme úsečky FC a GB. || NOTE: Používáme moderní slovosled a nahrazujeme archaismy ("odřízněme" → "oddělme"). Zachováváme přesné označení bodů a úseček dle Servíta a EN reference.
+I.5[3|proof]: Protože AF je rovno AG a AB je rovno AC, pak jsou strany FA a AC shodné se stranami GA a AB, přičemž obě úsečky obsahují společný úhel ∠FAG. Tedy úsečka FC je rovna úsečce GB a △AFC je shodný s △AGB; ostatní úhly budou shodné s odpovídajícími úhly, totiž ∠ACF = ∠ABG a ∠AFC = ∠AGB.
+I.5[4|proof]: A protože celá úsečka AF je rovna celé úsečce AG a AB se rovná AC, pak zbytek BF je roven zbytků CG. Bylo dokázáno, že FC je také rovno GB; tedy obě úsečky BF a FC jsou shodné s oběma úsečkám CG a GB, po řadě. Rovněž ∠BFC se rovná ∠CGB a jejich společná základna BC. Tedy △BFC je také roven △CGB a ostatní úhly budou shodné s odpovídajícími úhly, totiž ∠FBC = ∠GCB a ∠BCF = ∠CBG.
+I.5[5|proof]: Protože úhel ABG byl dokázán roven úhlu ACF a v těchto úhlech je ∠CBG roven ∠BCF, pak zbývající úhel ABC je roven zbývajícímu úhlu ACB; a jsou to úhly při základně trojúhelníku ABC. Bylo také dokázáno, že ∠FBC se rovná ∠GCB; a jsou to úhly pod základnou.
+I.5[6|conclusion]: Tedy v trojúhelnících rovnoramenných úhly při základně jsou si rovny, a když se ramena prodlouží, úhly pod základnou budou také rovny.
+I.6[0|enunciation]: Když jsou v trojúhelníku dva úhly rovny, pak budou rovny i strany proti těmto úhlům ležící.
+I.6[1|setting_out]: Nechť je △ABC trojúhelník, ve kterém ∠ABC = ∠ACB; dokážeme, že i úsečka AB je rovna úsečce AC.
+I.6[2|construction]: Neboť jestliže úsečka AB není rovna úsečce AC, pak je jedna z nich větší. Předpokládejme, že větší je úsečka AB a oddělme od ní DB takovou, aby byla DB rovna úsečce AC, a spojme body C a D.
+I.6[3|proof]: Ježto tedy DB je rovna úsečce AC a úsečka BC je společná, pak jsou úsečky DB a BC shodné s úsečkami AC a CB v uvedeném pořadí; a úhel DBC je roven úhlu ACB; tedy úsečka DC je rovna úsečce AB a trojúhelník DBC je kongruentní trojúhelníku ACB, menšímu většímu, což je nesmysl; není tedy úsečka AB různá od úsečky AC; tedy jsou shodné.
+I.6[4|conclusion]: Když jsou si tedy v trojúhelníku dva úhly rovny, pak též strany proti těmto úhlům ležící budou rovny.
+I.7[0|enunciation]: Na dané přímce nelze z jiného bodu než z krajních bodů sestrojit dvě úsečky, které by byly rovnoběžné se dvěma jinými úsečkami a měly stejné koncovky na stejné straně, jako mají ty původní úsečky.
+I.7[1|setting_out]: Neboť jestliže je to možné, nechť na přímce AB jsou sestrojeny úsečky AC a CB, sbíhající se v bodě C. Nechť dále na téže přímce AB, na stejné straně, z jiného bodu D jsou sestrojeny dvě další úsečky AD a DB, které se setkávají v bodě D a jsou rovny úsečkám AC a CB, přičemž CA je rovna DA, sdílející s ní vrchol A, a CB je rovna DB, sdílející s ní vrchol B. Nechť je spojena úsečka CD.
+I.7[2|proof]: Jelikož AC je rovno AD, pak i ∠ACD je rovno ∠ADC; [I. 5] tedy ∠ADC je větší než ∠DCB, a proto je ∠CDB mnohem větší než ∠DCB.
+I.7[3|proof]: Jelikož CB je rovno DB, pak i ∠CDB je rovno ∠DCB; avšak ukázalo se, že je mnohem větší než tento úhel, což je nemožné.
+I.7[4|conclusion]: Tedy na téže přímce nelze sestrojit dvou úseček, které by vycházely z jiných bodů a byly by po řadě rovny dvěma daným úsečkám, s tím že by měly stejné paty na stejné straně.
+I.8[0|enunciation]: Jestliže mají dva trojúhelníky dvě a dvě strany shodné a také základnu shodnou se základnou, pak budou mít i úhly sevřené těmito shodnými stranami rovny.
+I.8[1|setting_out]: Nechť jsou ABC a DEF dva trojúhelníky, které mají strany AB a AC shodné se stranami DE a DF, přičemž platí AB = DE a AC = DF, a nechť je úsečka BC rovna úsečce EF; tvrdím, že pak i ∠BAC = ∠EDF.
+I.8[2|proof]: Neboť jestliže trojúhelník ABC přiložíme na trojúhelník DEF tak, že bod B leží nad bodem E a úsečka BC leží po úsečce EF, pak i bod C bude ležet nad bodem F, protože BC = EF.
+I.8[3|proof]: Když se pak úsečka BC překryje s úsečkou EF, překryjí se i úsečky BA a CA s úsečkami ED a DF. Protože kdyby se základna BC překrývala se základnou EF, ale úsečky BA a AC by se nepřekrývaly s úsečkami ED a DF, nýbrž by se odsunuly jako EG a GF, pak by byly postaveny na téže přímce z jiného bodu dvěma přímkami střídavě rovnými, ležícími na stejné straně paty. Takové úsečky však nelze sestrojit (I. VII.).
+I.8[4|proof]: Položí-li se tedy úsečka BC na úsečku EF, nelze, aby se úsečky BA a CA nekryly s úsečkami ED a DF; překryjí se tedy. A tím i úhel BAC bude překryt s úhlem EDF a bude mu roven.
+I.8[5|conclusion]: Když mají tedy dva trojúhelníky △ABC a △DEF dvě a dvě strany shodné, a také základny BC a EF jsou shodné, pak i úhly sevřené těmito shodnými stranami budou shodné. Q.E.D.
+I.9[0|enunciation]: Nechť je třeba rozpůlit daný úhel.
+I.9[1|setting_out]: Nechť je daný úhel přímkový BAC; má se tedy rozpůlit.
+I.9[2|construction]: Vezměme si libovolný bod D na úsečce AB a oddělme od úsečky AC část AE rovnou úsečce AD. || NOTE: Používáme "libovolný" místo "kterýkoli", což je běžnější v moderní češtině.
+I.9[3|construction]: Nechť je vedena úsečka DE a na ní zhotovíme rovnostranný trojúhelník DEF, a nechť je vedena úsečka AF; tvrdím, že úhel BAC je rozpůlen úsečkou AF.
+I.9[4|proof]: Neboť jestliže AD je rovno AE a AF je společná, pak jsou úsečky DA a AF shodné s úsečkami EA a AF v uvedeném pořadí. Základna DF je rovna základně EF; tedy ∠DAF = ∠EAF (I. VIII.).
+I.9[5|conclusion]: Daný úhel BAC je rozpůlen přímkou AF, což bylo třeba sestrojit.
+I.10[0|enunciation]: Nechť je dána úsečka AB, kterou máme rozdělit na dvě rovné části.
+I.10[1|setting_out]: Nechť je dána úsečka AB, kterou máme rozdělit na dvě rovné části. Máme sestrojit bod C na úsečce AB takový, že AC = CB.
+I.10[2|construction]: Sestrojme na dané úsečce ABC rovnostranný trojúhelník a poloměru úhlu ACB polopřímkou CD. || NOTE: Používáme konstrukční prvky z I.1 (sestrojení rovnostranného trojúhelníku) a I.9 (poloměr úhlu).
+I.10[3|proof]: Neboť jestliže AC je rovno CB a CD je společná, pak jsou úsečky AC, CD shodné s úsečkami BC, CD; a tudíž ∠ACD je roven ∠BCD. Proto je úsečka AD rovna úsečce BD.
+I.10[4|conclusion]: Danou úsečku omezenou je třeba rozpůlit.
