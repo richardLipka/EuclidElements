@@ -1,0 +1,90 @@
+{
+  "9": {
+    "number": 9,
+    "id": "XI.9",
+    "grc_paragraphs": [
+      "αἱ τῇ αὐτῇ εὐθείᾳ παράλληλοι καὶ μὴ οὖσαι αὐτῇ ἐν τῷ αὐτῷ ἐπιπέδῳ καὶ ἀλλήλαις εἰσὶ παράλληλοι.",
+      "ἔστω γὰρ ἑκατέρα τῶν ΑΒ, ΓΔ τῇ ΕΖ παράλληλος μὴ οὖσαι αὐτῇ ἐν τῷ αὐτῷ ἐπιπέδῳ· λέγω, ὅτι παράλληλός ἐστιν ἡ ΑΒ τῇ ΓΔ.",
+      "εἰλήφθω γὰρ ἐπὶ τῆς ΕΖ τυχὸν σημεῖον τὸ Η, καὶ ἀπʼ αὐτοῦ τῇ ΕΖ ἐν μὲν τῷ διὰ τῶν ΕΖ, ΑΒ ἐπιπέδῳ πρὸς ὀρθὰς ἤχθω ἡ ΗΘ, ἐν δὲ τῷ διὰ τῶν ΖΕ, ΓΔ τῇ ΕΖ πάλιν πρὸς ὀρθὰς ἤχθω ἡ ΗΚ. καὶ ἐπεὶ ἡ ΕΖ πρὸς ἑκατέραν τῶν ΗΘ, ΗΚ ὀρθή ἐστιν, ἡ ΕΖ ἄρα καὶ τῷ διὰ τῶν ΗΘ, ΗΚ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. καί ἐστιν ἡ ΕΖ τῇ ΑΒ παράλληλος· καὶ ἡ ΑΒ ἄρα τῷ διὰ τῶν ΘΗΚ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΓΔ τῷ διὰ τῶν ΘΗΚ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν· ἑκατέρα ἄρα τῶν ΑΒ, ΓΔ τῷ διὰ τῶν ΘΗΚ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. ἐὰν δὲ δύο εὐθεῖαι τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ὦσιν, παράλληλοί εἰσιν αἱ εὐθεῖαι· παράλληλος ἄρα ἐστὶν ἡ ΑΒ τῇ ΓΔ· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "Straight lines which are parallel to the same straight line and are not in the same plane with it are also parallel to one another.",
+      "For let each of the straight lines AB, CD be parallel to EF, not being in the same plane with it; I say that AB is parallel to CD.",
+      "For let a point G be taken at random on EF, and from it let there be drawn GH, in the plane through EF, AB, at right angles to EF, and GK in the plane through FE, CD again at right angles to EF.",
+      "Now, since EF is at right angles to each of the straight lines GH, GK, therefore EF is also at right angles to the plane through GH, GK. [XI. 4]",
+      "And EF is parallel to AB; therefore AB is also at right angles to the plane through HG, GK. [XI. 8]",
+      "For the same reason CD is also at right angles to the plane through HG, GK; therefore each of the straight lines AB, CD is at right angles to the plane through HG, GK.",
+      "But if two straight lines be at right angles to the same plane, the straight lines are parallel; [XI. 6] therefore AB is parallel to CD."
+    ],
+    "servit_raw_ocr": "Přímky s touž přímkou rovnoběžné ikdyž s ní nejsou vtéže rovině, také navzájem jsou rovnoběžné.\n\nNuže buďtež 4B, CD rovnoběžné s EF, nejsouce s ní v téže rovině; pravím, že AB CD.\n\nNuže vytkněme na ZF nahodilý A bod G a v něm na rovině přímek EP, H AB veďme k E£F kolmici GH, v rovině pak přímek FE, CD veďme opět p E\n\nk EF kolmici GK. A ježto EF jest na GH i GK kolmo, tedy ZF jest kolmo\n\ntéž na rovině přímek GH, GK (XI. 1v.). F A EF 4B; pročež také AB jest kolmo\n\nna rovině HGK (XI. vim). Z téže * příčiny ovšem i CD jest kolmo na rovině ZGK; tedy AB i CD jsou na D\n\nrovině HGK kolmo. Když pak jsou dvě přímky na téže rovině kolmo, ty přímky jsou rovnoběžné (XI. v1.); pročež AB CD; což právě bylo dokázati."
+  },
+  "10": {
+    "number": 10,
+    "id": "XI.10",
+    "grc_paragraphs": [
+      "ἐὰν δύο εὐθεῖαι ἁπτόμεναι ἀλλήλων παρὰ δύο εὐθείας ἁπτομένας ἀλλήλων ὦσι μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ, ἴσας γωνίας περιέξουσιν.",
+      "δύο γὰρ εὐθεῖαι αἱ ΑΒ, ΒΓ ἁπτόμεναι ἀλλήλων παρὰ δύο εὐθείας τὰς ΔΕ, ΕΖ ἁπτομένας ἀλλήλων ἔστωσαν μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ· λέγω, ὅτι ἴση ἐστὶν ἡ ὑπὸ ΑΒΓ γωνία τῇ ὑπὸ ΔΕΖ.",
+      "Ἀπειλήφθωσαν γὰρ αἱ ΒΑ, ΒΓ, ΕΔ, ΕΖ ἴσαι ἀλλήλαις, καὶ ἐπεζεύχθωσαν αἱ ΑΔ, ΓΖ, ΒΕ, ΑΓ, ΔΖ. καὶ ἐπεὶ ἡ ΒΑ τῇ ΕΔ ἴση ἐστὶ καὶ παράλληλος, καὶ ἡ ΑΔ ἄρα τῇ ΒΕ ἴση ἐστὶ καὶ παράλληλος. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΓΖ τῇ ΒΕ ἴση ἐστὶ καὶ παράλληλος· ἑκατέρα ἄρα τῶν ΑΔ, ΓΖ τῇ ΒΕ ἴση ἐστὶ καὶ παράλληλος. αἱ δὲ τῇ αὐτῇ εὐθείᾳ παράλληλοι καὶ μὴ οὖσαι αὐτῇ ἐν τῷ αὐτῷ ἐπιπέδῳ καὶ ἀλλήλαις εἰσὶ παράλληλοι· παράλληλος ἄρα ἐστὶν ἡ ΑΔ τῇ ΓΖ καὶ ἴση. καὶ ἐπιζευγνύουσιν αὐτὰς αἱ ΑΓ, ΔΖ· καὶ ἡ ΑΓ ἄρα τῇ ΔΖ ἴση ἐστὶ καὶ παράλληλος. καὶ ἐπεὶ δύο αἱ ΑΒ, ΒΓ δυσὶ ταῖς ΔΕ, ΕΖ ἴσαι εἰσίν, καὶ βάσις ἡ ΑΓ βάσει τῇ ΔΖ ἴση, γωνία ἄρα ἡ ὑπὸ ΑΒΓ γωνίᾳ τῇ ὑπὸ ΔΕΖ ἐστιν ἴση.",
+      "ἐὰν ἄρα δύο εὐθεῖαι ἁπτόμεναι ἀλλήλων παρὰ δύο εὐθείας ἁπτομένας ἀλλήλων ὦσι μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ, ἴσας γωνίας περιέξουσιν· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two straight lines meeting one another be parallel to two straight lines meeting one another not in the same plane, they will contain equal angles.",
+      "For let the two straight lines AB, BC meeting one another be parallel to the two straight lines DE, EF meeting one another, not in the same plane; I say that the angle ABC is equal to the angle DEF.",
+      "For let BA, BC, ED, EF be cut off equal to one another, and let AD, CF, BE, AC, DF be joined.",
+      "Now, since BA is equal and parallel to ED, therefore AD is also equal and parallel to BE. [I. 33]",
+      "For the same reason CF is also equal and parallel to BE.",
+      "Therefore each of the straight lines AD, CF is equal and parallel to BE.",
+      "But straight lines which are parallel to the same straight line and are not in the same plane with it are parallel to one another; [XI. 9] therefore AD is parallel and equal to CF.",
+      "And AC, DF join them; therefore AC is also equal and parallel to DF. [I. 33]",
+      "Now, since the two sides AB, BC are equal to the two sides DE, EF, and the base AC is equal to the base DF, therefore the angle ABC is equal to the angle DEF. [I. 8]",
+      "Therefore etc."
+    ],
+    "servit_raw_ocr": "Když dvě přímky navzájem se stýkající jsou rovnoběžné se dvěma přímkami navzájem se stýkajícími a nejsou s nimi v téže rovině, budou svíratíi stejné úhly.\n\nNuže buďte dvě přímky navzájem se stýkající AB, BC rovnoběžné se dvěma přímkami navzájem se stýkajícími DH, EF a nebuďte s nimi v téže rovině ; pravím, že X ABC = DEF.\n\nNuže vezměme BA, BC a ED, EF střídavě za stejné a veďme spojnice AD), CF, BH, AC, DF. A ježto B4 = ED a jsou rovnoběžné, též AD je s BE stejná a rovnoběžná (I. xxx1m.). Z téže příčiny ovšem i CF je s BE stejná a rovnoběžná; tedy AD, CF jsou s BE stejné i rovnoběžné. Přímky pak s touž přímkou rovnoběžné, byť i nebyly s ní v téže rovině, jsou i navzájem rovnoběžné (XI. 1x.); pročež AZ je s CF rovnoběžná a stejná. A stýkají se s nimi AC, DF; tedy též AC je s DF stejná i rovnoběžná. A ježto obě strany AB, BC jsou s DE, EF střídavě stejné i základna 4C = DF, proto A ABC = DEF.\n\nKdyž tedy dvě přímky navzájem se stýkající — —"
+  },
+  "11": {
+    "number": 11,
+    "id": "XI.11",
+    "grc_paragraphs": [
+      "ἀπὸ τοῦ δοθέντος σημείου μετεώρου ἐπὶ τὸ δοθὲν ἐπίπεδον κάθετον εὐθεῖαν γραμμὴν ἀγαγεῖν.",
+      "ἔστω τὸ μὲν δοθὲν σημεῖον μετέωρον τὸ Α, τὸ δὲ δοθὲν ἐπίπεδον τὸ ὑποκείμενον· δεῖ δὴ ἀπὸ τοῦ Α σημείου ἐπὶ τὸ ὑποκείμενον ἐπίπεδον κάθετον εὐθεῖαν γραμμὴν ἀγαγεῖν.",
+      "διήχθω γάρ τις ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ εὐθεῖα, ὡς ἔτυχεν, ἡ ΒΓ, καὶ ἤχθω ἀπὸ τοῦ Α σημείου ἐπὶ τὴν ΒΓ κάθετος ἡ ΑΔ. εἰ μὲν οὖν ἡ ΑΔ κάθετός ἐστι καὶ ἐπὶ τὸ ὑποκείμενον ἐπίπεδον, γεγονὸς ἂν εἴη τὸ ἐπιταχθέν. εἰ δὲ οὔ, ἤχθω ἀπὸ τοῦ Δ σημείου τῇ ΒΓ ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς ἡ ΔΕ, καὶ ἤχθω ἀπὸ τοῦ Α ἐπὶ τὴν ΔΕ κάθετος ἡ ΑΖ, καὶ διὰ τοῦ Ζ σημείου τῇ ΒΓ παράλληλος ἤχθω ἡ ΗΘ.",
+      "καὶ ἐπεὶ ἡ ΒΓ ἑκατέρᾳ τῶν ΔΑ, ΔΕ πρὸς ὀρθάς ἐστιν, ἡ ΒΓ ἄρα καὶ τῷ διὰ τῶν ΕΔΑ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. καί ἐστιν αὐτῇ παράλληλος ἡ ΗΘ· ἐὰν δὲ ὦσι δύο εὐθεῖαι παράλληλοι, ἡ δὲ μία αὐτῶν ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ ἡ λοιπὴ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται· καὶ ἡ ΗΘ ἄρα τῷ διὰ τῶν ΕΔ, ΔΑ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ διὰ τῶν ΕΔ, ΔΑ ἐπιπέδῳ ὀρθή ἐστιν ἡ ΗΘ. ἅπτεται δὲ αὐτῆς ἡ ΑΖ οὖσα ἐν τῷ διὰ τῶν ΕΔ, ΔΑ ἐπιπέδῳ· ἡ ΗΘ ἄρα ὀρθή ἐστι πρὸς τὴν ΖΑ· ὥστε καὶ ἡ ΖΑ ὀρθή ἐστι πρὸς τὴν ΘΗ. ἔστι δὲ ἡ ΑΖ καὶ πρὸς τὴν ΔΕ ὀρθή· ἡ ΑΖ ἄρα πρὸς ἑκατέραν τῶν ΗΘ, ΔΕ ὀρθή ἐστιν. ἐὰν δὲ εὐθεῖα δυσὶν εὐθείαις τεμνούσαις ἀλλήλας ἐπὶ τῆς τομῆς πρὸς ὀρθὰς ἐπισταθῇ, καὶ τῷ διʼ αὐτῶν ἐπιπέδῳ πρὸς ὀρθὰς ἔσται· ἡ ΖΑ ἄρα τῷ διὰ τῶν ΕΔ, ΗΘ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. τὸ δὲ διὰ τῶν ΕΔ, ΗΘ ἐπίπεδόν ἐστι τὸ ὑποκείμενον· ἡ ΑΖ ἄρα τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+      "ἀπὸ τοῦ ἄρα δοθέντος σημείου μετεώρου τοῦ Α ἐπὶ τὸ ὑποκείμενον ἐπίπεδον κάθετος εὐθεῖα γραμμὴ ἦκται ἡ ΑΖ· ὅπερ ἔδει ποιῆσαι."
+    ],
+    "en_paragraphs": [
+      "From a given elevated point to draw a straight line perpendicular to a given plane.",
+      "Let A be the given elevated point, and the plane of reference the given plane; thus it is required to draw from the point A a straight line perpendicular to the plane of reference.",
+      "Let any straight line BC be drawn, at random, in the plane of reference, and let AD be drawn from the point A perpendicular to BC. [I. 12]",
+      "If then AD is also perpendicular to the plane of reference, that which was enjoined will have been done.",
+      "But, if not, let DE be drawn from the point D at right angles to BC and in the plane of reference, [I. 11] let AF be drawn from A perpendicular to DE, [I. 12] and let GH be drawn through the point F parallel to BC. [I. 31]",
+      "Now, since BC is at right angles to each of the straight lines DA, DE, therefore BC is also at right angles to the plane through ED, DA. [XI. 4]",
+      "And GH is parallel to it; but, if two straight lines be parallel, and one of them be at right angles to any plane, the remaining one will also be at right angles to the same plane; [XI. 8] therefore GH is also at right angles to the plane through ED, DA.",
+      "Therefore GH is also at right angles to all the straight lines which meet it and are in the plane through ED, DA. [XI. Def. 3]",
+      "But AF meets it and is in the plane through ED, DA; therefore GH is at right angles to FA, so that FA is also at right angles to GH.",
+      "But AF is also at right angles to DE; therefore AF is at right angles to each of the straight lines GH, DE.",
+      "But, if a straight line be set up at right angles to two straight lines which cut one another, at the point of section, it will also be at right angles to the plane through them; [XI. 4] therefore FA is at right angles to the plane through ED, GH.",
+      "But the plane through ED, GH is the plane of reference; therefore AF is at right angles to the plane of reference.",
+      "Therefore from the given elevated point A the straight line AF has been drawn perpendicular to the plane of reference. Q. E. F."
+    ],
+    "servit_raw_ocr": "Z daného bodu zvýšeného spusť na danou rovinu kolmici.\n\nDaným bodem zvýšeným budiž A, danou pak rovinou položená; má se tedy z bodu A na položenou rovinu spustiti kolmice.\n\nNuže veďme v položené rovině nějakou nahodilou přímku BC a z bodu A zřiďme na BC kolmici AD (I. xm1). Jestli tedy 42 kolmo i na položené rovině, byl by úkol vykonán. Pakli ne, veďme z bodu JD na položené rovině k BC kolmici DE a veďme z A k DE kolmici AF a bodem F veďme GH rovnoběžně s BC\n\nA ježto BC jest na DA i DE kolmo, \"tedy BC jest i na rovině EDA kolmo.A s ní rovnoběžná jest GH; když pak jsou dvě přímky rovnoběžné a jedna\n\nz nich jest na nějaké rovině kolmo, i zbývající na téže rovině bude kolmo (XI. vit.); pročež i GH jest kolmo na rovině přímek ED, D4, I na všech tedy přímkách s ní se stýkajících a jsoucích v rovlně přímek ED, DA jest GH kolmo. Stýká však se s ní A/, jsouo v rovině přímek ED, DA; pročež GH jest na FA kolmo; a tak i FA HG. Také však AF DE; tedy AF jest kolmo na ©GH i DE. Kdy. pak se postaví přímka na dvě přímky navzájem se stýkající ve styčném bodě kolmo, také na jejich rovině bude kolmo. Tedy HA jest kolmo na rovině přímek E£ZD, GH. Rovina pak přímek ED, GH jest rovina položená; pročež AF jest na položené rovině kolmo.\n\nZ daného tedy bodu zvýšeného 4 spuštěna jest na položenou rovinu kolmice AF; což právě bylo vykonati."
+  },
+  "12": {
+    "number": 12,
+    "id": "XI.12",
+    "grc_paragraphs": [
+      "τῷ δοθέντι ἐπιπέδῳ ἀπὸ τοῦ πρὸς αὐτῷ δοθέντος σημείου πρὸς ὀρθὰς εὐθεῖαν γραμμὴν ἀναστῆσαι.",
+      "ἔστω τὸ μὲν δοθὲν ἐπίπεδον τὸ ὑποκείμενον, τὸ δὲ πρὸς αὐτῷ σημεῖον τὸ Α· δεῖ δὴ ἀπὸ τοῦ Α σημείου τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς εὐθεῖαν γραμμὴν ἀναστῆσαι.",
+      "νενοήσθω τι σημεῖον μετέωρον τὸ Β, καὶ ἀπὸ τοῦ Β ἐπὶ τὸ ὑποκείμενον ἐπίπεδον κάθετος ἤχθω ἡ ΒΓ, καὶ διὰ τοῦ Α σημείου τῇ ΒΓ παράλληλος ἤχθω ἡ ΑΔ.",
+      "ἐπεὶ οὖν δύο εὐθεῖαι παράλληλοί εἰσιν αἱ ΑΔ, ΓΒ, ἡ δὲ μία αὐτῶν ἡ ΒΓ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν, καὶ ἡ λοιπὴ ἄρα ἡ ΑΔ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+      "τῷ ἄρα δοθέντι ἐπιπέδῳ ἀπὸ τοῦ πρὸς αὐτῷ σημείου τοῦ Α πρὸς ὀρθὰς ἀνέσταται ἡ ΑΔ· ὅπερ ἔδει ποιῆσαι."
+    ],
+    "en_paragraphs": [
+      "To set up a straight line at right angles to a given plane from a given point in it.",
+      "Let the plane of reference be the given plane, and A the point in it; thus it is required to set up from the point A a straight line at right angles to the plane of reference.",
+      "Let any elevated point B be conceived, from B let BC be drawn perpendicular to the plane of reference, [XI. 11] and through the point A let AD be drawn parallel to BC. [I. 31]",
+      "Then, since AD, CB are two parallel straight lines, while one of them, BC, is at right angles to the plane of reference, therefore the remaining one, AD, is also at right angles to the plane of reference. [XI. 8]",
+      "Therefore AD has been set up at right angles to the given plane from the point A in it."
+    ],
+    "servit_raw_ocr": "Vztyč na dané rovině z daného na ní bodu kolmici.\n\nDanou rovinou budiž rovina položená a bodem na ní buď 4; má se tedy z bodu A na položené rovině vztýčiti kolmice. 2 B\n\n* Mysleme si nějaký zvýšený bod B9)\n\na z B spustme na položenou rovinu kolmici BC (XI. x1.) a z bodu A veďme AD rovnoběžně s BC.\n\nJežto tedy dvě přímky AD, CB jsou rovnoběžné a jedna z nich BC jest na položené rovině kolmo, proto i zbývající AD jest na položené rovině kolmo (XI. vm).\n\nTedy jest na dané rovině z bodu na ní 4 vztýčena kolmice 4D; což právě bylo vykonati."
+  }
+}

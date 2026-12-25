@@ -1,0 +1,92 @@
+{
+  "1": {
+    "number": 1,
+    "id": "XI.1",
+    "grc_paragraphs": [
+      "εὐθείας γραμμῆς μέρος μέν τι οὐκ ἔστιν ἐν τῷ ὑποκειμένῳ, ἐπιπέδῳ, μέρος δέ τι ἐν μετεωροτέρῳ.",
+      "εἰ γὰρ δυνατόν, εὐθείας γραμμῆς τῆς ΑΒΓ μέρος μέν τι τὸ ΑΒ ἔστω ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, μέρος δέ τι τὸ ΒΓ ἐν μετεωροτέρῳ.",
+      "ἔσται δή τις τῇ ΑΒ συνεχὴς εὐθεῖα ἐπʼ εὐθείας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ. ἔστω ἡ ΒΔ· δύο ἄρα εὐθειῶν τῶν ΑΒΓ, ΑΒΔ κοινὸν τμῆμά ἐστιν ἡ ΑΒ· ὅπερ ἐστὶν ἀδύνατον, ἐπειδήπερ ἐὰν κέντρῳ τῷ Β καὶ διαστήματι τῷ ΑΒ κύκλον γράψωμεν, αἱ διάμετροι ἀνίσους ἀπολήψονται τοῦ κύκλου περιφερείας.",
+      "εὐθείας ἄρα γραμμῆς μέρος μέν τι οὐκ ἔστιν ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, τὸ δὲ ἐν μετεωροτέρῳ· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "A part of a straight line cannot be in the plane of reference and a part in a plane more elevated.",
+      "For, if possible, let a part AB of the straight line ABC be in the plane of reference, and a part BC in a plane more elevated.",
+      "There will then be in the plane of reference some straight line continuous with AB in a straight line.",
+      "Let it be BD; therefore AB is a common segment of the two straight lines ABC, ABD: which is impossible, inasmuch as, if we describe a circle with centre B and distance AB, the diameters will cut off unequal circumferences of the circle.",
+      "Therefore a part of a straight line cannot be in the plane of reference, and a part in a plane more elevated. Q. E. D."
+    ],
+    "servit_raw_ocr": "Není možno, by nějaká část přímky byla na roviněpoložené, nějaká pak část na zvýšené.\n\nNuže buď, možno-li, nějaká část AB přímky ABC na rovině položené a nějaká část BC na zvýšené. :\n\nBude tedy nějaká přímka s přímkou AB nepřetržitě v přímce na rovině položené. Buď to BD; dvou tedy přímek ABC, ABD společnou úsečkou jest 48; což práve' nemožno, jelikož průměry, když ze středu B a rozpětím AB narýsujeme kruh\"), zaberou nestejné oblouky kruhu.\n\nTedy není možno, by nějaká část přímky — —'"
+  },
+  "2": {
+    "number": 2,
+    "id": "XI.2",
+    "grc_paragraphs": [
+      "ἐὰν δύο εὐθεῖαι τέμνωσιν ἀλλήλας, ἐν ἑνί εἰσιν ἐπιπέδῳ, καὶ πᾶν τρίγωνον ἐν ἑνί ἐστιν ἐπιπέδῳ.",
+      "δύο γὰρ εὐθεῖαι αἱ ΑΒ, ΓΔ τεμνέτωσαν ἀλλήλας κατὰ τὸ Ε σημεῖον· λέγω, ὅτι αἱ ΑΒ, ΓΔ ἐν ἑνί εἰσιν ἐπιπέδῳ, καὶ πᾶν τρίγωνον ἐν ἑνί ἐστιν ἐπιπέδῳ.",
+      "εἰλήφθω γὰρ ἐπὶ τῶν ΕΓ, ΕΒ τυχόντα σημεῖα τὰ Ζ, Η, καὶ ἐπεζεύχθωσαν αἱ ΓΒ, ΖΗ, καὶ διήχθωσαν αἱ ΖΘ, ΗΚ· λέγω πρῶτον, ὅτι τὸ ΕΓΒ τρίγωνον ἐν ἑνί ἐστιν ἐπιπέδῳ. εἰ γάρ ἐστι τοῦ ΕΓΒ τριγώνου μέρος ἤτοι τὸ ΖΘΓ ἢ τὸ ΗΒΚ ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, τὸ δὲ λοιπὸν ἐν ἄλλῳ, ἔσται καὶ μιᾶς τῶν ΕΓ, ΕΒ εὐθειῶν μέρος μέν τι ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, τὸ δὲ ἐν ἄλλῳ. εἰ δὲ τοῦ ΕΓΒ τριγώνου τὸ ΖΓΒΗ μέρος ᾖ ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, τὸ δὲ λοιπὸν ἐν ἄλλῳ, ἔσται καὶ ἀμφοτέρων τῶν ΕΓ, ΕΒ εὐθειῶν μέρος μέν τι ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, τὸ δὲ ἐν ἄλλῳ· ὅπερ ἄτοπον ἐδείχθη. τὸ ἄρα ΕΓΒ τρίγωνον ἐν ἑνί ἐστιν ἐπιπέδῳ. ἐν ᾧ δέ ἐστι τὸ ΕΓΒ τρίγωνον, ἐν τούτῳ καὶ ἑκατέρα τῶν ΕΓ, ΕΒ, ἐν ᾧ δὲ ἑκατέρα τῶν ΕΓ, ΕΒ, ἐν τούτῳ καὶ αἱ ΑΒ, ΓΔ. αἱ ΑΒ, ΓΔ ἄρα εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ, καὶ πᾶν τρίγωνον ἐν ἑνί ἐστιν ἐπιπέδῳ· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two straight lines cut one another, they are in one plane, and every triangle is in one plane.",
+      "For let the two straight lines AB, CD cut one another at the point E; I say that AB, CD are in one plane, and every triangle is in one plane.",
+      "For let points F, G be taken at random on EC, EB, let CB, FG be joined, and let FH, GK be drawn across; I say first that the triangle ECB is in one plane.",
+      "For, if part of the triangle ECB, either FHC or GBK, is in the plane of reference, and the rest in another, a part also of one of the straight lines EC, EB will be in the plane of reference, and a part in another.",
+      "But, if the part FCBG of the triangle ECB be in the plane of reference, and the rest in another, a part also of both the straight lines EC, EB will be in the plane of reference and a part in another: which was proved absurd. [XI. 1]",
+      "Therefore the triangle ECB is in one plane.",
+      "But, in whatever plane the triangle ECB is, in that plane also is each of the straight lines EC, EB, and, in whatever plane each of the straight lines EC, EB is, in that plane are AB, CD also. [XI. 1]",
+      "Therefore the straight lines AB, CD are in one plane, and every triangle is in one plane. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se dvě přímky navzájem protínají, jsou v jediné rovině, a každý trojúhelník jest v jediné rovině.\n\nNuže protínejte se navzájem přímky AB, CD v bodě Z; pravím, že AB, CD jsou v jediné rovině a každý trojúhelník jest v jediné rovině.\n\nNuže vytkněme na EC, ZB nahodilé body F, © a veďme spojnice CB, FG a protněme je přímkami FH, GK; pravím nejprve, že A ECZ jest v jediné rovině. Neboť jestli část trojúhelníku ECB, buď FHC nebo GBK, v rovině položené, ostatek pak v jiné, také nějaká část přímky EC nebo EB bude vrovině C H K B položené, druhá pak v jiné; pakli část FCBG trojúhelníku ECB jest v rovině položené, ostatek pak v jiné, také nějaká část přímky EC i EB bude v rovině položené, druhá pak v jiné; což dokázáno nesmyslným (XI. 1). Tedy A ECB jest v jediné rovině. Ve které však je A ECB, v té také EC i EB; ve které však MWC i EB, v té též AB, CD. Pročež přímky AB, CD jsou v jediné rovině i každý trojúhelník jest v jediné rovině; což právě bylo dokázati.\n\n1) Totiž v rovině ACD, oblouk AC je menší, obl. ACD větší."
+  },
+  "3": {
+    "number": 3,
+    "id": "XI.3",
+    "grc_paragraphs": [
+      "ἐὰν δύο ἐπίπεδα τέμνῃ ἄλληλα, ἡ κοινὴ αὐτῶν τομὴ εὐθεῖά ἐστιν.",
+      "δύο γὰρ ἐπίπεδα τὰ ΑΒ, ΒΓ τεμνέτω ἄλληλα, κοινὴ δὲ αὐτῶν τομὴ ἔστω ἡ ΔΒ γραμμή· λέγω, ὅτι ἡ ΔΒ γραμμὴ εὐθεῖά ἐστιν.",
+      "εἰ γὰρ μή, ἐπεζεύχθω ἀπὸ τοῦ Δ ἐπὶ τὸ Β ἐν μὲν τῷ ΑΒ ἐπιπέδῳ εὐθεῖα ἡ ΔΕΒ, ἐν δὲ τῷ ΒΓ ἐπιπέδῳ εὐθεῖα ἡ ΔΖΒ. ἔσται δὴ δύο εὐθειῶν τῶν ΔΕΒ, ΔΖΒ τὰ αὐτὰ πέρατα, καὶ περιέξουσι δηλαδὴ χωρίον· ὅπερ ἄτοπον. οὐκ ἄρα αἱ ΔΕΒ, ΔΖΒ εὐθεῖαί εἰσιν. ὁμοίως δὴ δείξομεν, ὅτι οὐδὲ ἄλλη τις ἀπὸ τοῦ Δ ἐπὶ τὸ Β ἐπιζευγνυμένη εὐθεῖα ἔσται πλὴν τῆς ΔΒ κοινῆς τομῆς τῶν ΑΒ, ΒΓ ἐπιπέδων.",
+      "ἐὰν ἄρα δύο ἐπίπεδα τέμνῃ ἄλληλα, ἡ κοινὴ αὐτῶν τομὴ εὐθεῖά ἐστιν· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two planes cut one another, their common section is a straight line.",
+      "For let the two planes AB, BC cut one another, and let the line DB be their common section; I say that the line DB is a straight line.",
+      "For, if not, from D to B let the straight line DEB be joined in the plane AB, and in the plane BC the straight line DFB.",
+      "Then the two straight lines DEB, DFB will have the same extremities, and will clearly enclose an area: which is absurd.",
+      "Therefore DEB, DFB are not straight lines.",
+      "Similarly we can prove that neither will there be any other straight line joined from D to B except DB the common section of the planes AB, BC.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se dvě roviny navzájem protínají, společný průsek jejich jest přímka.\n\nNuže protínejte se navzájem roviny AB, BC a společným průsekem jejich budiž čára DZ; pravím, že čára DB je přímka.\n\nNuže, není-li, spojme 2 a B vrovině 4B přímkou DEB a v rovině BC přímkou FB. Budou míti zajisté obě přímky DEB a DFB společné konce a 4 budou patrně objímati plochu ; což právě\n\nnesmyslné. Tedy DEB, DFB nejsou\n\nČ přímky. Podobně zajisté dokážeme, že\n\nani žádná jiná z D do B vedená čára nebude přímka kromě ZB, společného to průseku rovin AZ, BC.\n\nKdyž se tedy dvě roviny navzájem protínají, společný průsek jejich je přímka; což právě bylo dokázati."
+  },
+  "4": {
+    "number": 4,
+    "id": "XI.4",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα δύο εὐθείαις τεμνούσαις ἀλλήλας πρὸς ὀρθὰς ἐπὶ τῆς κοινῆς τομῆς ἐπισταθῇ, καὶ τῷ διʼ αὐτῶν ἐπιπέδῳ πρὸς ὀρθὰς ἔσται.",
+      "εὐθεῖα γάρ τις ἡ ΕΖ δύο εὐθείαις ταῖς ΑΒ, ΓΔ τεμνούσαις ἀλλήλας κατὰ τὸ Ε σημεῖον ἀπὸ τοῦ Ε πρὸς ὀρθὰς ἐφεστάτω· λέγω, ὅτι ἡ ΕΖ καὶ τῷ διὰ τῶν ΑΒ, ΓΔ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+      "Ἀπειλήφθωσαν γὰρ αἱ ΑΕ, ΕΒ, ΓΕ, ΕΔ ἴσαι ἀλλήλαις, καὶ διήχθω τις διὰ τοῦ Ε, ὡς ἔτυχεν, ἡ ΗΕΘ, καὶ ἐπεζεύχθωσαν αἱ ΑΔ, ΓΒ, καὶ ἔτι ἀπὸ τυχόντος τοῦ Ζ ἐπεζεύχθωσαν αἱ ΖΑ, ΖΗ, ΖΔ, ΖΓ, ΖΘ, ΖΒ. καὶ ἐπεὶ δύο αἱ ΑΕ, ΕΔ δυσὶ ταῖς ΓΕ, ΕΒ ἴσαι εἰσὶ καὶ γωνίας ἴσας περιέχουσιν, βάσις ἄρα ἡ ΑΔ βάσει τῇ ΓΒ ἴση ἐστίν, καὶ τὸ ΑΕΔ τρίγωνον τῷ ΓΕΒ τριγώνῳ ἴσον ἔσται· ὥστε καὶ γωνία ἡ ὑπὸ ΔΑΕ γωνίᾳ τῇ ὑπὸ ΕΒΓ ἴση ἐστίν. ἔστι δὲ καὶ ἡ ὑπὸ ΑΕΗ γωνία τῇ ὑπὸ ΒΕΘ ἴση. δύο δὴ τρίγωνά ἐστι τὰ ΑΗΕ, ΒΕΘ τὰς δύο γωνίας δυσὶ γωνίαις ἴσας ἔχοντα ἑκατέραν ἑκατέρᾳ καὶ μίαν πλευρὰν μιᾷ πλευρᾷ ἴσην τὴν πρὸς ταῖς ἴσαις γωνίαις τὴν ΑΕ τῇ ΕΒ· καὶ τὰς λοιπὰς ἄρα πλευρὰς ταῖς λοιπαῖς πλευραῖς ἴσας ἕξουσιν. ἴση ἄρα ἡ μὲν ΗΕ τῇ ΕΘ, ἡ δὲ ΑΗ τῇ ΒΘ. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΕ τῇ ΕΒ, κοινὴ δὲ καὶ πρὸς ὀρθὰς ἡ ΖΕ, βάσις ἄρα ἡ ΖΑ βάσει τῇ ΖΒ ἐστιν ἴση. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΖΓ τῇ ΖΔ ἐστιν ἴση. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΔ τῇ ΓΒ, ἔστι δὲ καὶ ἡ ΖΑ τῇ ΖΒ ἴση, δύο δὴ αἱ ΖΑ, ΑΔ δυσὶ ταῖς ΖΒ, ΒΓ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ· καὶ βάσις ἡ ΖΔ βάσει τῇ ΖΓ ἐδείχθη ἴση· καὶ γωνία ἄρα ἡ ὑπὸ ΖΑΔ γωνίᾳ τῇ ὑπὸ ΖΒΓ ἴση ἐστίν. καὶ ἐπεὶ πάλιν ἐδείχθη ἡ ΑΗ τῇ ΒΘ ἴση, ἀλλὰ μὴν καὶ ἡ ΖΑ τῇ ΖΒ ἴση, δύο δὴ αἱ ΖΑ, ΑΗ δυσὶ ταῖς ΖΒ, ΒΘ ἴσαι εἰσίν. καὶ γωνία ἡ ὑπὸ ΖΑΗ ἐδείχθη ἴση τῇ ὑπὸ ΖΒΘ· βάσις ἄρα ἡ ΖΗ βάσει τῇ ΖΘ ἐστιν ἴση. καὶ ἐπεὶ πάλιν ἴση ἐδείχθη ἡ ΗΕ τῇ ΕΘ, κοινὴ δὲ ἡ ΕΖ, δύο δὴ αἱ ΗΕ, ΕΖ δυσὶ ταῖς ΘΕ, ΕΖ ἴσαι εἰσίν· καὶ βάσις ἡ ΖΗ βάσει τῇ ΖΘ ἴση· γωνία ἄρα ἡ ὑπὸ ΗΕΖ γωνίᾳ τῇ ὑπὸ ΘΕΖ ἴση ἐστίν. ὀρθὴ ἄρα ἑκατέρα τῶν ὑπὸ ΗΕΖ, ΘΕΖ γωνιῶν. ἡ ΖΕ ἄρα πρὸς τὴν ΗΘ τυχόντως διὰ τοῦ Ε ἀχθεῖσαν ὀρθή ἐστιν. ὁμοίως δὴ δείξομεν, ὅτι ἡ ΖΕ καὶ πρὸς πάσας τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας. εὐθεῖα δὲ πρὸς ἐπίπεδον ὀρθή ἐστιν, ὅταν πρὸς πάσας τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ αὐτῷ ἐπιπέδῳ ὀρθὰς ποιῇ γωνίας· ἡ ΖΕ ἄρα τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. τὸ δὲ ὑποκείμενον ἐπίπεδόν ἐστι τὸ διὰ τῶν ΑΒ, ΓΔ εὐθειῶν. ἡ ΖΕ ἄρα πρὸς ὀρθάς ἐστι τῷ διὰ τῶν ΑΒ, ΓΔ ἐπιπέδῳ.",
+      "ἐὰν ἄρα εὐθεῖα δύο εὐθείαις τεμνούσαις ἀλλήλας πρὸς ὀρθὰς ἐπὶ τῆς κοινῆς τομῆς ἐπισταθῇ, καὶ τῷ διʼ αὐτῶν ἐπιπέδῳ πρὸς ὀρθὰς ἔσται· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a straight line be set up at right angles to two straight lines which cut one another, at their common point of section, it will also be at right angles to the plane through them.",
+      "For let a straight line EF be set up at right angles to the two straight lines AB, CD, which cut one another at the point E, from E; I say that EF is also at right angles to the plane through AB, CD.",
+      "For let AE, EB, CE, ED be cut off equal to one another, and let any straight line GEH be drawn across through E, at random; let AD, CB be joined, and further let FA, FG, FD, FC, FH, FB be joined from the point F taken at random lton EFgt.",
+      "Now, since the two straight lines AE, ED are equal to the two straight lines CE, EB, and contain equal angles, [I. 15] therefore the base AD is equal to the base CB, and the triangle AED will be equal to the triangle CEB; [I. 4] so that the angle DAE is also equal to the angle EBC.",
+      "But the angle AEG is also equal to the angle BEH; [I. 15] therefore AGE, BEH are two triangles which have two angles equal to two angles respectively, and one side equal to one side, namely that adjacent to the equal angles, that is to say, AE to EB; therefore they will also have the remaining sides equal to the remaining sides. [I. 26]",
+      "Therefore GE is equal to EH, and AG to BH.",
+      "And, since AE is equal to EB, while FE is common and at right angles, therefore the base FA is equal to the base FB. [I. 4]",
+      "For the same reason FC is also equal to FD.",
+      "And, since AD is equal to CB, and FA is also equal to FB, the two sides FA, AD are equal to the two sides FB, BC respectively; and the base FD was proved equal to the base FC; therefore the angle FAD is also equal to the angle FBC. [I. 8]",
+      "And since, again, AG was proved equal to BH, and further FA also equal to FB, the two sides FA, AG are equal to the two sides FB, BH.",
+      "And the angle FAG was proved equal to the angle FBH; therefore the base FG is equal to the base FH. [I. 4]",
+      "Now since, again, GE was proved equal to EH, and EF is common, the two sides GE, EF are equal to the two sides HE, EF; and the base FG is equal to the base FH; therefore the angle GEF is equal to the angle HEF. [I. 8]",
+      "Therefore each of the angles GEF, HEF is right.",
+      "Therefore FE is at right angles to GH drawn at random through E.",
+      "Similarly we can prove that FE will also make right angles with all the straight lines which meet it and are in the plane of reference.",
+      "But a straight line is at right angles to a plane when it makes right angles with all the straight lines which meet it and are in that same plane; [XI. Def. 3] therefore FE is at right angles to the plane of reference.",
+      "But the plane of reference is the plane through the straight lines AB, CD.",
+      "Therefore FE is at right angles to the plane through AB, CD.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se postaví přímka na přímky dvě navzájem se protínající ve společném průseku kolmo, i na jejich?) rovině bude kolmo.\n\nNuže budiž z E vztýčena nějaká přímka ZZ na dvou přímkách AB, CD navzájem v bodě £' se protínajících kolmo; pravím, že EF : jest kolmo i na rovině přímek AB, CD.\n\nNuže odřízněmež úsečky navzájem stejné AF, Eb, CE, ED a veďme bodem £ jakkoli přímku GEH a spojnice AD, CB a ještě z nahodilého bodu 8) veďme spojnice FA, FG, FD, FC, FH, FB. A ježto dvě strany AE, ED jsou stejné s CZ, EB a svírají stejné úhly (vrcholové), tedy základna AD=CB a bude A AED= CEB; a tak iXA DAFE = EBC. Také však X AEG = BEH. Oba zajisté trojúhelníky AGE, BEH maji po dvou úhlech střídavě stejných a po jedné . straně stejné při stejných úhlech, t. AEF= EB; pročež i ostatní strany budou míti s ostatními stranami stejné. Tedy GE= EH, AG= BH. A ježto AE — EB, společnou pak kolmiče FE, tedy základna FA =— FB. Z téže příčiny ovšem i FC = FD. A ježto AD= (CB a též FA= FB, jest zajisté po dvou stranách, F4, AD a FB, BC, střídavě stejných ; také dokázáno, že základna FD= FC; pročež i A FA4D — FBC. A ježto dále bylo dokázáno, že 4G= BH, avšak zajisté i F4= FB; obě tedy FA, AG jsou s FB, BH střídavě\n\n2) Eukl. vě či uůzěv čmnéče, na rovině jimi proložené. \") Ovšem na kolmici EF, třebas i prodloužené\n\nstejné. Také dokázáno, že A FAGR = FBH; tedy základna FGra FH, A ježto dále bylo dokázáno, že GE= EH, společnou pak ZPF, obě zajisté GE, EF jsou střídavě stejné s HE, EF; i základna FG = FH; pročež A GEF=— HEF. Tedy A GEF= HEF= R. Proto FI? na HH, nahodile bodem E vedené, jest kolmo. Podobně zajisté dokážeme, že FE i se všemi přímkami s ní se stýkajícími a jsoucími v položené rovině bude činiti úhly pravé. Přímka pak jest na rovině kolmo, když se všemi přímkami s ní se stýkajícími a jsoucími v téže rovině činí úhly pravé; tedy FE stojí na položené rovině kolmo. Položená pak rovina je ta, jež proložena přímkami AB, CD. Tedy FE jest na rovině přímek AB, CD kolmo.\n\nKdyž se tedy postaví přímka na přímky dvě navzájem se protínající ve společném průseku kolmo, i na jejich rovině bude kolmo; což právě bylo dokázati."
+  }
+}

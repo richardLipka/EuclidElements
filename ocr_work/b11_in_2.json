@@ -1,0 +1,105 @@
+{
+  "5": {
+    "number": 5,
+    "id": "XI.5",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα τρισὶν εὐθείαις ἁπτομέναις ἀλλήλων πρὸς ὀρθὰς ἐπὶ τῆς κοινῆς τομῆς ἐπισταθῇ, αἱ τρεῖς εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ.",
+      "εὐθεῖα γάρ τις ἡ ΑΒ τρισὶν εὐθείαις ταῖς ΒΓ, ΒΔ, ΒΕ πρὸς ὀρθὰς ἐπὶ τῆς κατὰ τὸ Β ἁφῆς ἐφεστάτω· λέγω, ὅτι αἱ ΒΓ, ΒΔ, ΒΕ ἐν ἑνί εἰσιν ἐπιπέδῳ.",
+      "μὴ γάρ, ἀλλʼ εἰ δυνατόν, ἔστωσαν αἱ μὲν ΒΔ, ΒΕ ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, ἡ δὲ ΒΓ ἐν μετεωροτέρῳ, καὶ ἐκβεβλήσθω τὸ διὰ τῶν ΑΒ, ΒΓ ἐπίπεδον· κοινὴν δὴ τομὴν ποιήσει ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ εὐθεῖαν. ποιείτω τὴν ΒΖ. ἐν ἑνὶ ἄρα εἰσὶν ἐπιπέδῳ τῷ διηγμένῳ διὰ τῶν ΑΒ, ΒΓ αἱ τρεῖς εὐθεῖαι αἱ ΑΒ, ΒΓ, ΒΖ. καὶ ἐπεὶ ἡ ΑΒ ὀρθή ἐστι πρὸς ἑκατέραν τῶν ΒΔ, ΒΕ, καὶ τῷ διὰ τῶν ΒΔ, ΒΕ ἄρα ἐπιπέδῳ ὀρθή ἐστιν ἡ ΑΒ. τὸ δὲ διὰ τῶν ΒΔ, ΒΕ ἐπίπεδον τὸ ὑποκείμενόν ἐστιν· ἡ ΑΒ ἄρα ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον. ὥστε καὶ πρὸς πάσας τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας ἡ ΑΒ. ἅπτεται δὲ αὐτῆς ἡ ΒΖ οὖσα ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ· ἡ ἄρα ὑπὸ ΑΒΖ γωνία ὀρθή ἐστιν. ὑπόκειται δὲ καὶ ἡ ὑπὸ ΑΒΓ ὀρθή· ἴση ἄρα ἡ ὑπὸ ΑΒΖ γωνία τῇ ὑπὸ ΑΒΓ. καί εἰσιν ἐν ἑνὶ ἐπιπέδῳ· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα ἡ ΒΓ εὐθεῖα ἐν μετεωροτέρῳ ἐστὶν ἐπιπέδῳ· αἱ τρεῖς ἄρα εὐθεῖαι αἱ ΒΓ, ΒΔ, ΒΕ ἐν ἑνί εἰσιν ἐπιπέδῳ.",
+      "ἐὰν ἄρα εὐθεῖα τρισὶν εὐθείαις ἁπτομέναις ἀλλήλων ἐπὶ τῆς ἁφῆς πρὸς ὀρθὰς ἐπισταθῇ, αἱ τρεῖς εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a straight line be set up at right angles to three straight lines which meet one another, at their common point of section, the three straight lines are in one plane.",
+      "For let a straight line AB be set up at right angles to the three straight lines BC, BD, BE, at their point of meeting at B; I say that BC, BD, BE are in one plane.",
+      "For suppose they are not, but, if possible, let BD, BE be in the plane of reference and BC in one more elevated; let the plane through AB, BC be produced; it will thus make, as common section in the plane of reference, a straight line. [XI. 3]",
+      "Let it make BF.",
+      "Therefore the three straight lines AB, BC, BF are in one plane, namely that drawn through AB, BC.",
+      "Now, since AB is at right angles to each of the straight lines BD, BE, therefore AB is also at right angles to the plane through BD, BE. [XI. 4]",
+      "But the plane through BD, BE is the plane of reference; therefore AB is at right angles to the plane of reference.",
+      "Thus AB will also make right angles with all the straight lines which meet it and are in the plane of reference. [XI. Def. 3]",
+      "But BF which is in the plane of reference meets it; therefore the angle ABF is right.",
+      "But, by hypothesis, the angle ABC is also right; therefore the angle ABF is equal to the angle ABC.",
+      "And they are in one plane: which is impossible.",
+      "Therefore the straight line BC is not in a more elevated plane; therefore the three straight lines BC, BD, BE are in one plane.",
+      "Therefore, if a straight line be set up at right angles to three straight lines, at their point of meeting, the three straight lines are in one plane. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když se přímka na třech přímkách navzájem se stýkajících ve společném průseku postaví kolmo, ty tři přímky jsou vjediné rovině.\n\nNuže postavme nějakou přímku AB na třech přímkách BC, BD, BE ve styčném bodě B kolmo; pravím, že BC, BD, BE jsou v jediné rovině.\n\nNuže nebuďte, nýbrž, možno-li, buďte BD, BEv rovině položené, BC však ve zvýšené, a proložme přímkami AB, BC rovinu; bude zajisté společným průsekem v položené rovině přímka (XI. i11.). Budiž jí BF. Pročež jsou v jediné rovině, proložené přímkami AB, BO, tři přímky AB, BC, BF. A ježto AB jest na BD i BE kolmo, tedy jest AB kolmo také na rovině přímek BD, BE. Rovina pak přímek BD, BE jest položená; pročež AB jest kolmo na rovině položené. A tak i se všemi přímkami s ní se stýkajícími a jsoucími v té položené rovině činiti bude AZ pravé úhly. Stýká pak se s ní BF, jsouc v rovině položené; tedy ABF= R. Dáno však, že též 4BC = R; pročež A ABF— ABC. A jsou v jediné rovině*); což právě jest nemožné. Tedy přímka BC není v rovině zvýšené; pročež tři přímky BC, BD, BE jsou v jediné rovině.\n\nKdyž se tedy přímka — —%)."
+  },
+  "6": {
+    "number": 6,
+    "id": "XI.6",
+    "grc_paragraphs": [
+      "ἐὰν δύο εὐθεῖαι τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ὦσιν, παράλληλοι ἔσονται αἱ εὐθεῖαι.",
+      "δύο γὰρ εὐθεῖαι αἱ ΑΒ, ΓΔ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς ἔστωσαν· λέγω, ὅτι παράλληλός ἐστιν ἡ ΑΒ τῇ ΓΔ.",
+      "συμβαλλέτωσαν γὰρ τῷ ὑποκειμένῳ ἐπιπέδῳ κατὰ τὰ Β, Δ σημεῖα, καὶ ἐπεζεύχθω ἡ ΒΔ εὐθεῖα, καὶ ἤχθω τῇ ΒΔ πρὸς ὀρθὰς ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ἡ ΔΕ, καὶ κείσθω τῇ ΑΒ ἴση ἡ ΔΕ, καὶ ἐπεζεύχθωσαν αἱ ΒΕ, ΑΕ, ΑΔ.",
+      "καὶ ἐπεὶ ἡ ΑΒ ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας. ἅπτεται δὲ τῆς ΑΒ ἑκατέρα τῶν ΒΔ, ΒΕ οὖσα ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ· ὀρθὴ ἄρα ἐστὶν ἑκατέρα τῶν ὑπὸ ΑΒΔ, ΑΒΕ γωνιῶν. διὰ τὰ αὐτὰ δὴ καὶ ἑκατέρα τῶν ὑπὸ ΓΔΒ, ΓΔΕ ὀρθή ἐστιν. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΔΕ, κοινὴ δὲ ἡ ΒΔ, δύο δὴ αἱ ΑΒ, ΒΔ δυσὶ ταῖς ΕΔ, ΔΒ ἴσαι εἰσίν· καὶ γωνίας ὀρθὰς περιέχουσιν· βάσις ἄρα ἡ ΑΔ βάσει τῇ ΒΕ ἐστιν ἴση. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΔΕ, ἀλλὰ καὶ ἡ ΑΔ τῇ ΒΕ, δύο δὴ αἱ ΑΒ, ΒΕ δυσὶ ταῖς ΕΔ, ΔΑ ἴσαι εἰσίν· καὶ βάσις αὐτῶν κοινὴ ἡ ΑΕ· γωνία ἄρα ἡ ὑπὸ ΑΒΕ γωνίᾳ τῇ ὑπὸ ΕΔΑ ἐστιν ἴση. ὀρθὴ δὲ ἡ ὑπὸ ΑΒΕ· ὀρθὴ ἄρα καὶ ἡ ὑπὸ ΕΔΑ· ἡ ΕΔ ἄρα πρὸς τὴν ΔΑ ὀρθή ἐστιν. ἔστι δὲ καὶ πρὸς ἑκατέραν τῶν ΒΔ, ΔΓ ὀρθή. ἡ ΕΔ ἄρα τρισὶν εὐθείαις ταῖς ΒΔ, ΔΑ, ΔΓ πρὸς ὀρθὰς ἐπὶ τῆς ἁφῆς ἐφέστηκεν· αἱ τρεῖς ἄρα εὐθεῖαι αἱ ΒΔ, ΔΑ, ΔΓ ἐν ἑνί εἰσιν ἐπιπέδῳ. ἐν ᾧ δὲ αἱ ΔΒ, ΔΑ, ἐν τούτῳ καὶ ἡ ΑΒ· πᾶν γὰρ τρίγωνον ἐν ἑνί ἐστιν ἐπιπέδῳ· αἱ ἄρα ΑΒ, ΒΔ, ΔΓ εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ. καί ἐστιν ὀρθὴ ἑκατέρα τῶν ὑπὸ ΑΒΔ, ΒΔΓ γωνιῶν· παράλληλος ἄρα ἐστὶν ἡ ΑΒ τῇ ΓΔ.",
+      "ἐὰν ἄρα δύο εὐθεῖαι τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ὦσιν, παράλληλοι ἔσονται αἱ εὐθεῖαι· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two straight lines be at right angles to the same plane, the straight lines will be parallel.",
+      "For let the two straight lines AB, CD be at right angles to the plane of reference; I say that AB is parallel to CD.",
+      "For let them meet the plane of reference at the points B, D, let the straight line BD be joined, let DE be drawn, in the plane of reference, at right angles to BD, let DE be made equal to AB, and let BE, AE, AD be joined.",
+      "Now, since AB is at right angles to the plane of reference, it will also make right angles with all the straight lines which meet it and are in the plane of reference. [XI. Def. 3]",
+      "But each of the straight lines BD, BE is in the plane of reference and meets AB; therefore each of the angles ABD, ABE is right.",
+      "For the same reason each of the angles CDB, CDE is also right.",
+      "And, since AB is equal to DE, and BD is common, the two sides AB, BD are equal to the two sides ED, DB; and they include right angles; therefore the base AD is equal to the base BE. [I. 4]",
+      "And, since AB is equal to DE, while AD is also equal to BE, the two sides AB, BE are equal to the two sides ED, DA; and AE is their common base; therefore the angle ABE is equal to the angle EDA. [I. 8]",
+      "But the angle ABE is right; therefore the angle EDA is also right; therefore ED is at right angles to DA.",
+      "But it is also at right angles to each of the straight lines BD, DC; therefore ED is set up at right angles to the three straight lines BD, DA, DC at their point of meeting; therefore the three straight lines BD, DA, DC are in one plane. [XI. 5]",
+      "But, in whatever plane DB, DA are, in that plane is AB also, for every triangle is in one plane; [XI. 2] therefore the straight lines AB, BD, DC are in one plane.",
+      "And each of the angles ABD, BDC is right; therefore AB is parallel to CD. [I. 28]",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když jsou dvě přímky na téže rovině kolmo, ty přímky budou rovnoběžné.\n\n4) Totiž ABFC. *) Slova ze záhlaví tuto se opakují s dodavkem, »což právě bylo dokázati«.\n\nNuže buďte dvě přímky AB, CD na položené rovině kolmo; pravím, že A4B CD. . Nuže sbíhejte se s položenou rovinou v bodech B, D, i veďme spojnici BD a zřiďme na položené rovině DE BD a budiž DE= AB a veďdme spojnice BE, AE, AD.\n\nc A A ježto AB jest na položené rovině kolmo, také se všemi přímkami s ní se stýkajícími a jsoucími v položené rovině bude činiti úhly pravé. Stýkají pak se s AB i BD i BF, jsouce v položené rovině; pročež AXABD = ABE= R. Z téže příčiny ovšem\n\nB i AXCDB=CDE=R. A ježto 4B— DE a\n\np společnou B/), obě zajisté strany AB, BD\n\njsou střídavě stejné s ED, DB, a svírají\n\núhly pravé; tedy základna 4D — BE. A ježto\n\nF AB= DĚ, avšak též AD— BE, obě zajisté\n\nAB, BEZ jsou střídavě stejné s ED, DA; a\n\nzákladna jejich AE je společná; tedy A ABE— EDA. Avšak ABE —\n\nR, pročež i AX EDA= R; tedy jest ED DA. Je však kolmo též na\n\nBD i DC; tedy ED stojí kolmo na třech přímkách BD, DA, DC\n\nv bodě styčném. Pročež tři přímky BD, DA, DC jsou v jediné rovině\n\n(XI. v.). Ve které však jsou DB, D4, v té také AB, neboť každý trojúhelník jest v jediné rovině; jsou tedy přímky AB, BD, DC v jediné rovině. A X ABD, BDO jsou pravé; pročež AB CD U. xxvirr.).\n\nKdyž jsou tedy dvě přímky — —\n\nVIL"
+  },
+  "7": {
+    "number": 7,
+    "id": "XI.7",
+    "grc_paragraphs": [
+      "ἐὰν ὦσι δύο εὐθεῖαι παράλληλοι, ληφθῇ δὲ ἐφʼ ἑκατέρας αὐτῶν τυχόντα σημεῖα, ἡ ἐπὶ τὰ σημεῖα ἐπιζευγνυμένη εὐθεῖα ἐν τῷ αὐτῷ ἐπιπέδῳ ἐστὶ ταῖς παραλλήλοις.",
+      "ἔστωσαν δύο εὐθεῖαι παράλληλοι αἱ ΑΒ, ΓΔ, καὶ εἰλήφθω ἐφʼ ἑκατέρας αὐτῶν τυχόντα σημεῖα τὰ Ε, Ζ· λέγω, ὅτι ἡ ἐπὶ τὰ Ε, Ζ σημεῖα ἐπιζευγνυμένη εὐθεῖα ἐν τῷ αὐτῷ ἐπιπέδῳ ἐστὶ ταῖς παραλλήλοις.",
+      "μὴ γάρ, ἀλλʼ εἰ δυνατόν, ἔστω ἐν μετεωροτέρῳ ὡς ἡ ΕΗΖ, καὶ διήχθω διὰ τῆς ΕΗΖ ἐπίπεδον· τομὴν δὴ ποιήσει ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ εὐθεῖαν. ποιείτω ὡς τὴν ΕΖ· δύο ἄρα εὐθεῖαι αἱ ΕΗΖ, ΕΖ χωρίον περιέξουσιν· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα ἡ ἀπὸ τοῦ Ε ἐπὶ τὸ Ζ ἐπιζευγνυμένη εὐθεῖα ἐν μετεωροτέρῳ ἐστὶν ἐπιπέδῳ· ἐν τῷ διὰ τῶν ΑΒ, ΓΔ ἄρα παραλλήλων ἐστὶν ἐπιπέδῳ ἡ ἀπὸ τοῦ Ε ἐπὶ τὸ Ζ ἐπιζευγνυμένη εὐθεῖα.",
+      "ἐὰν ἄρα ὦσι δύο εὐθεῖαι παράλληλοι, ληφθῇ δὲ ἐφʼ ἑκατέρας αὐτῶν τυχόντα σημεῖα, ἡ ἐπὶ τὰ σημεῖα ἐπιζευγνυμένη εὐθεῖα ἐν τῷ αὐτῷ ἐπιπέδῳ ἐστὶ ταῖς παραλλήλοις· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two straight lines be parallel and points be taken at random on each of them, the straight line joining the points is in the same plane with the parallel straight lines.",
+      "Let AB, CD be two parallel straight lines, and let points E, F be taken at random on them respectively; I say that the straight line joining the points E, F is in the same plane with the parallel straight lines.",
+      "For suppose it is not, but, if possible, let it be in a more elevated plane as EGF, and let a plane be drawn through EGF; it will then make, as section in the plane of reference, a straight line. [XI. 3]",
+      "Let it make it, as EF; therefore the two straight lines EGF, EF will enclose an area: which is impossible.",
+      "Therefore the straight line joined from E to F is not in a plane more elevated; therefore the straight line joined from E to F is in the plane through the parallel straight lines AB, CD.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když jsou dvě přímky rovnoběžné a vytkne se na obou po nahodilém bodě, spojnice těch bodů je v téže rovinějako ty rovnoběžky.\n\nDvěma přímkami rovnoběžnými buďtež AB, CD, a vytkněme na\n\nobou nahodilé body E, /; pravím, že A E ZB spojnice bodův ZE, F je v téže rovině jako ty rovnoběžky.\n\nNuže nebuď, nýbrž, možno-li, budiž ve zvýšené jako EGF, a veďme přímkou EGF rovinu; průsekem zajisté činiti bude v rovině položené přímku (XI. 111.). Buď jí EF; atak dvě přímky EGF, EF budou c F D objímati plochu ; což právě jest nemožné.\n\nTedy spojnice bodův Z, F není v rovině zvýšené; pročež přímka body E, F spojující jest v rovině rovnoběžek AB, CD.\n\nKdyž jsou tedy dvě přímky rovnoběžné — —"
+  },
+  "8": {
+    "number": 8,
+    "id": "XI.8",
+    "grc_paragraphs": [
+      "ἐὰν ὦσι δύο εὐθεῖαι παράλληλοι, ἡ δὲ ἑτέρα αὐτῶν ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ ἡ λοιπὴ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται.",
+      "ἔστωσαν δύο εὐθεῖαι παράλληλοι αἱ ΑΒ, ΓΔ, ἡ δὲ ἑτέρα αὐτῶν ἡ ΑΒ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς ἔστω· λέγω, ὅτι καὶ ἡ λοιπὴ ἡ ΓΔ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται.",
+      "συμβαλλέτωσαν γὰρ αἱ ΑΒ, ΓΔ τῷ ὑποκειμένῳ ἐπιπέδῳ κατὰ τὰ Β, Δ σημεῖα, καὶ ἐπεζεύχθω ἡ ΒΔ· αἱ ΑΒ, ΓΔ, ΒΔ ἄρα ἐν ἑνί εἰσιν ἐπιπέδῳ. ἤχθω τῇ ΒΔ πρὸς ὀρθὰς ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ἡ ΔΕ, καὶ κείσθω τῇ ΑΒ ἴση ἡ ΔΕ, καὶ ἐπεζεύχθωσαν αἱ ΒΕ, ΑΕ, ΑΔ. καὶ ἐπεὶ ἡ ΑΒ ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν ἡ ΑΒ· ὀρθὴ ἄρα ἐστὶν ἑκατέρα τῶν ὑπὸ ΑΒΔ, ΑΒΕ γωνιῶν. καὶ ἐπεὶ εἰς παραλλήλους τὰς ΑΒ, ΓΔ εὐθεῖα ἐμπέπτωκεν ἡ ΒΔ, αἱ ἄρα ὑπὸ ΑΒΔ, ΓΔΒ γωνίαι δυσὶν ὀρθαῖς ἴσαι εἰσίν. ὀρθὴ δὲ ἡ ὑπὸ ΑΒΔ· ὀρθὴ ἄρα καὶ ἡ ὑπὸ ΓΔΒ· ἡ ΓΔ ἄρα πρὸς τὴν ΒΔ ὀρθή ἐστιν. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΔΕ, κοινὴ δὲ ἡ ΒΔ, δύο δὴ αἱ ΑΒ, ΒΔ δυσὶ ταῖς ΕΔ, ΔΒ ἴσαι εἰσίν· καὶ γωνία ἡ ὑπὸ ΑΒΔ γωνίᾳ τῇ ὑπὸ ΕΔΒ ἴση· ὀρθὴ γὰρ ἑκατέρα· βάσις ἄρα ἡ ΑΔ βάσει τῇ ΒΕ ἴση. καὶ ἐπεὶ ἴση ἐστὶν ἡ μὲν ΑΒ τῇ ΔΕ, ἡ δὲ ΒΕ τῇ ΑΔ, δύο δὴ αἱ ΑΒ, ΒΕ δυσὶ ταῖς ΕΔ, ΔΑ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ. καὶ βάσις αὐτῶν κοινὴ ἡ ΑΕ· γωνία ἄρα ἡ ὑπὸ ΑΒΕ γωνίᾳ τῇ ὑπὸ ΕΔΑ ἐστιν ἴση. ὀρθὴ δὲ ἡ ὑπὸ ΑΒΕ· ὀρθὴ ἄρα καὶ ἡ ὑπὸ ΕΔΑ· ἡ ΕΔ ἄρα πρὸς τὴν ΑΔ ὀρθή ἐστιν. ἔστι δὲ καὶ πρὸς τὴν ΔΒ ὀρθή· ἡ ΕΔ ἄρα καὶ τῷ διὰ τῶν ΒΔ, ΔΑ ἐπιπέδῳ ὀρθή ἐστιν. καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ διὰ τῶν ΒΔΑ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας ἡ ΕΔ. ἐν δὲ τῷ διὰ τῶν ΒΔΑ ἐπιπέδῳ ἐστὶν ἡ ΔΓ, ἐπειδήπερ ἐν τῷ διὰ τῶν ΒΔΑ ἐπιπέδῳ εἰσὶν αἱ ΑΒ, ΒΔ, ἐν ᾧ δὲ αἱ ΑΒ, ΒΔ, ἐν τούτῳ ἐστὶ καὶ ἡ ΔΓ. ἡ ΕΔ ἄρα τῇ ΔΓ πρὸς ὀρθάς ἐστιν· ὥστε καὶ ἡ ΓΔ τῇ ΔΕ πρὸς ὀρθάς ἐστιν. ἔστι δὲ καὶ ἡ ΓΔ τῇ ΒΔ πρὸς ὀρθάς. ἡ ΓΔ ἄρα δύο εὐθείαις τεμνούσαις ἀλλήλας ταῖς ΔΕ, ΔΒ ἀπὸ τῆς κατὰ τὸ Δ τομῆς πρὸς ὀρθὰς ἐφέστηκεν· ὥστε ἡ ΓΔ καὶ τῷ διὰ τῶν ΔΕ, ΔΒ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. τὸ δὲ διὰ τῶν ΔΕ, ΔΒ ἐπίπεδον τὸ ὑποκείμενόν ἐστιν· ἡ ΓΔ ἄρα τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+      "ἐὰν ἄρα ὦσι δύο εὐθεῖαι παράλληλοι, ἡ δὲ μία αὐτῶν ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ ἡ λοιπὴ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two straight lines be parallel, and one of them be at right angles to any plane, the remaining one will also be at right angles to the same plane.",
+      "Let AB, CD be two parallel straight lines, and let one of them, AB, be at right angles to the plane of reference; I say that the remaining one, CD, will also be at right angles to the same plane.",
+      "For let AB, CD meet the plane of reference at the points B, D, and let BD be joined; therefore AB, CD, BD are in one plane. [XI. 7]",
+      "Let DE be drawn, in the plane of reference, at right angles to BD, let DE be made equal to AB, and let BE, AE, AD be joined.",
+      "Now, since AB is at right angles to the plane of reference, therefore AB is also at right angles to all the straight lines which meet it and are in the plane of reference; [XI. Def. 3] therefore each of the angles ABD, ABE is right.",
+      "And, since the straight line BD has fallen on the parallels AB, CD, therefore the angles ABD, CDB are equal to two right angles. [I. 29]",
+      "But the angle ABD is right; therefore the angle CDB is also right; therefore CD is at right angles to BD.",
+      "And, since AB is equal to DE, and BD is common, the two sides AB, BD are equal to the two sides ED, DB; and the angle ABD is equal to the angle EDB, for each is right; therefore the base AD is equal to the base BE.",
+      "And, since AB is equal to DE, and BE to AD, the two sides AB, BE are equal to the two sides ED, DA respectively, and AE is their common base; therefore the angle ABE is equal to the angle EDA.",
+      "But the angle ABE is right; therefore the angle EDA is also right; therefore ED is at right angles to AD.",
+      "But it is also at right angles to DB; therefore ED is also at right angles to the plane through BD, DA. [XI. 4]",
+      "Therefore ED will also make right angles with all the straight lines which meet it and are in the plane through BD, DA.",
+      "But DC is in the plane through BD, DA, inasmuch as AB, BD are in the plane through BD, DA, [XI. 2] and DC is also in the plane in which AB, BD are.",
+      "Therefore ED is at right angles to DC, so that CD is also at right angles to DE.",
+      "But CD is also at right angles to BD.",
+      "Therefore CD is set up at right angles to the two straight lines DE, DB which cut one another, from the point of section at D; so that CD is also at right angles to the plane through DE, DB. [XI. 4]",
+      "But the plane through DE, DB is the plane of reference; therefore CD is at right angles to the plane of reference.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když jsou dvě přímky rovnoběžné a jedna z nich jest na nějaké rovině kolmo, i zbývající bude na téže rovině kolnro.\n\nDvěma přímkami rovnoběžnými buďtež 4B, CD, jedna pak z nich AB, buď na položené rovině kolmo; pravím, že také zbývající 0D bude na téže rovině kolmo.\n\nNuže stýkejte se 4B, CD s rovinou položenou v bodech B, D, a veďme spojnici BD; tedy AB, CD, BD jsou v jediné rovině (XI. v11.). Veďme k BD v položené rovině kolmici DF a buď Di? — AB a veďme spojnice BZ, AE, AD. A ježto AB jest na rovině položené kolmo, tož i na všech přímkách A 0 s ní se stýkajících a jsoucích v položené rovině jest 4B kolmo; pročež X ABD — ABE = R. A ježto přímka BD prochází rovnoběžkami AB, CD, tedy Z ABD 4+ CDB=2 R. ABD však jest úhel pravý; pročež i ACDB jest pravý; tedy CD BD. A ježio AB = DZ, společnou pak BD, obě zájisté 4B, BD jsou D s ED, DB střídavě stejné a AX ABD = EDB, neboť jsou oba pravé; tedy základna AD = BE. A ježto AB = DE a BE= AD, obě zajisté AB, BE jsou střídavě stejné s ED, AD fol a základnou jejich společnou AE; pročež A ABE= EDÁ. ABE však jest pravý, pravý tedy též EDA; tedy BED AD. Avšak jest kolmo též na DB; pročež ED jest kolmo i narovině přímek BD, DA. Také tedy se všemi přímkami s ní se stýkajícími a jsoucími v rovině BDA bude činiti ED úhly pravé. Avšak v rovině BDA jest DC, jelikož právě v rovině BDA jsou AB, BD, a ve které AB, BD, v té jest i DC. Tedy ED DC; a tak i CD DE. Avšak i CD BD. Pročež CD stojí na dvou přímkách DE, DB, navzájem se protínajících, v průseku D kolmo; a tak CD jest kolmo též na rovině DF, DB. Rovina pak přímek DE, DB jest položená; pročež CD jest na rovině položené kolmo.\n\nKdyž jsou tedy dvě přímky rovnoběžné — —"
+  }
+}

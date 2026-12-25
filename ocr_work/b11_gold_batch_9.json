@@ -1,0 +1,1393 @@
+[
+  {
+    "number": 32,
+    "title_cs": "Rovnoběžnostěny o stejné výšce mají objemy v poměru svých základen",
+    "footnotes": [
+      "Věta XI.32 je trojrozměrnou obdobou věty VI.1 (rovnoběžníky o stejné výšce mají obsahy v poměru svých základen). Konstrukce přistavení rovnoběžníku FH rovného AE k úsečce FG využívá větu I.45 (přistavení rovnoběžníku daného obsahu k dané úsečce v daném úhlu) a převádí porovnání obecných základen na řez jednoho rovnoběžnostěnu CK rovinou DG rovnoběžnou s protějšími stěnami (XI.25).",
+      "V závěrečném kroku důkazu Eukleidés (a Heath) označuje pomocný rovnoběžnostěn nejprve jako ΔΘ (DH) a poté pomocí jiné dvojice protějších vrcholů jako ΗΚ (GK). Servít (1907) toto označení sjednocuje na DH = AB, v moderním českém překladu zachováváme přesné řecké a anglické značení GK."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τὰ ὑπὸ τὸ αὐτὸ ὕψος ὄντα στερεὰ παραλληλεπίπεδα πρὸς ἄλληλά ἐστιν ὡς αἱ βάσεις.",
+        "en": "Parallelepipedal solids which are of the same height are to one another as their bases.",
+        "cs": "Rovnoběžnostěny o téže výšce mají se k sobě jako základny.",
+        "cs_mod": "Rovnoběžnostěny téže výšky jsou k sobě v témž poměru jako jejich základny.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.32)",
+        "grc_lat": "ta hypo to auto hypsos onta sterea parallēlepipeda pros allēla estin hōs hai baseis.",
+        "claim": "Rovnoběžnostěny téže výšky jsou k sobě v témž poměru jako jejich základny.",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἔστω ὑπὸ τὸ αὐτὸ ὕψος στερεὰ παραλληλεπίπεδα τὰ ΑΒ, ΓΔ·",
+        "en": "Let AB, CD be parallelepipedal solids of the same height;",
+        "cs": "Rovnoběžnostěny AB, CD mějte touž výšku;",
+        "cs_mod": "Nechť jsou dány rovnoběžnostěny AB a CD téže výšky.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō hypo to auto hypsos sterea parallēlepipeda ta AB, GD;",
+        "claim": "Nechť jsou dány rovnoběžnostěny AB a CD téže výšky.",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "λέγω, ὅτι τὰ ΑΒ, ΓΔ στερεὰ παραλληλεπίπεδα πρὸς ἄλληλά ἐστιν ὡς αἱ βάσεις, τουτέστιν ὅτι ἐστὶν ὡς ἡ ΑΕ βάσις πρὸς τὴν ΓΖ βάσιν, οὕτως τὸ ΑΒ στερεὸν πρὸς τὸ ΓΔ στερεόν.",
+        "en": "I say that the parallelepipedal solids AB, CD are to one another as their bases, that is, that, as the base AE is to the base CF, so is the solid AB to the solid CD.",
+        "cs": "pravím, že rovnoběžnostěny AB, CD mají se k sobě jako základny, t. j. AB : CD = AE : CF.",
+        "cs_mod": "Tvrzení: rovnoběžnostěny AB a CD jsou k sobě v témž poměru jako jejich základny, tj. jako základna AE k základně CF, tak těleso AB k tělesu CD.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti ta AB, GD sterea parallēlepipeda pros allēla estin hōs hai baseis, toutestin hoti estin hōs hē AE basis pros tēn GZ basin, houtōs to AB stereon pros to GD stereon.",
+        "claim": "Tvrzení: rovnoběžnostěny AB a CD jsou k sobě v témž poměru jako jejich základny, tj. jako základna AE…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD",
+          "seg:CF"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "parallelepiped",
+          "parallel"
+        ],
+        "grc": "παραβεβλήσθω γὰρ παρὰ τὴν ΖΗ τῷ ΑΕ ἴσον τὸ ΖΘ, καὶ ἀπὸ βάσεως μὲν τῆς ΖΘ, ὕψους δὲ τοῦ αὐτοῦ τῷ ΓΔ στερεὸν παραλληλεπίπεδον συμπεπληρώσθω τὸ ΗΚ.",
+        "en": "For let FH equal to AE be applied to FG, [I. 45] and on FH as base, and with the same height as that of CD, let the parallelepipedal solid GK be completed.",
+        "cs": "Nuže k FG přistavme FH, stejné s AE, a na základně FH do téže výšky jako CD doplňme rovnoběžnostěn GK.",
+        "cs_mod": "Přistavme k úsečce FG rovnoběžník FH rovný základně AE (I.45) a nad základnou FH o téže výšce jako CD doplňme rovnoběžnostěn GK.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "parabeblēsthō gar para tēn ZĒ tōi AE ison to ZTH, kai apo baseōs men tēs ZTH, hypsous de tou autou tōi GD stereon parallēlepipedon sympeplērōsthō to ĒK.",
+        "claim": "Přistavme k úsečce FG rovnoběžník FH rovný základně AE (I.45) a nad základnou FH o téže výšce jako CD…",
+        "focus": [
+          "seg:AE",
+          "seg:CD",
+          "seg:FG",
+          "seg:FH",
+          "seg:GK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἴσον δή ἐστι τὸ ΑΒ στερεὸν τῷ ΗΚ στερεῷ· ἐπί τε γὰρ ἴσων βάσεών εἰσι τῶν ΑΕ, ΖΘ καὶ ὑπὸ τὸ αὐτὸ ὕψος.",
+        "en": "Then the solid AB is equal to the solid GK; for they are on equal bases AE, FH and of the same height. [XI. 31]",
+        "cs": "Těleso AB zajisté je stejné s GK, neboť jsou na stejných základnách AE, FH a mají touž výšku.",
+        "cs_mod": "Těleso AB je pak rovno tělesu GK, neboť leží na rovných základnách AE, FH a mají tutéž výšku (XI.31).",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.32#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "ison dē esti to AB stereon tōi ĒK stereōi; epi te gar isōn baseōn eisi tōn AE, ZTH kai hypo to auto hypsos.",
+        "claim": "Těleso AB je pak rovno tělesu GK, neboť leží na rovných základnách AE, FH a mají tutéž výšku (XI.31).",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:FH",
+          "seg:GK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "planeParallel"
+        ],
+        "grc": "καὶ ἐπεὶ στερεὸν παραλληλεπίπεδον τὸ ΓΚ ἐπιπέδῳ τῷ ΔΗ τέτμηται παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις, ἔστιν ἄρα ὡς ἡ ΓΖ βάσις πρὸς τὴν ΖΘ βάσιν, οὕτως τὸ ΓΔ στερεὸν πρὸς τὸ ΔΘ στερεόν.",
+        "en": "And, since the parallelepipedal solid CK is cut by the plane DG which is parallel to opposite planes, therefore, as the base CF is to the base FH, so is the solid CD to the solid DH. [XI. 25]",
+        "cs": "A ježto rovnoběžnostěn CK protíná rovina DG, rovnoběžná s rovinami protějšími, tedy: základna CF : FH = CD : DH (XI. xxv.).",
+        "cs_mod": "Protože pak rovnoběžnostěn CK je protnut rovinou DG rovnoběžnou s protějšími stěnami, platí, že jako základna CF k základně FH, tak těleso CD k tělesu DH (XI.25).",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.32#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "kai epei stereon parallēlepipedon to GK epipedōi tōi DĒ tetmētai parallēlōi onti tois apenantion epipedois, estin ara hōs hē GZ basis pros tēn ZTH basin, houtōs to GD stereon pros to DTH stereon.",
+        "claim": "Protože pak rovnoběžnostěn CK je protnut rovinou DG rovnoběžnou s protějšími stěnami, platí, že jako…",
+        "focus": [
+          "seg:CD",
+          "seg:CF",
+          "seg:CK",
+          "seg:DG",
+          "seg:DH",
+          "seg:FH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "parallelepiped"
+        ],
+        "grc": "ἴση δὲ ἡ μὲν ΖΘ βάσις τῇ ΑΕ βάσει, τὸ δὲ ΗΚ στερεὸν τῷ ΑΒ στερεῷ· ἔστιν ἄρα καὶ ὡς ἡ ΑΕ βάσις πρὸς τὴν ΓΖ βάσιν, οὕτως τὸ ΑΒ στερεὸν πρὸς τὸ ΓΔ στερεόν.",
+        "en": "But the base FH is equal to the base AE, and the solid GK to the solid AB; therefore also, as the base AE is to the base CF, so is the solid AB to the solid CD.",
+        "cs": "Avšak základna FH = AE a těleso DH = AB; pročež také AB : CD = AE : CF.",
+        "cs_mod": "Avšak základna FH je rovna základně AE a těleso GK tělesu AB; tedy také jako základna AE k základně CF, tak těleso AB k tělesu CD.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.32#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "isē de hē men ZTH basis tēi AE basei, to de ĒK stereon tōi AB stereōi; estin ara kai hōs hē AE basis pros tēn GZ basin, houtōs to AB stereon pros to GD stereon.",
+        "claim": "Avšak základna FH je rovna základně AE a těleso GK tělesu AB; tedy také jako základna AE k základně…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD",
+          "seg:CF",
+          "seg:FH",
+          "seg:GK"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τὰ ἄρα ὑπὸ τὸ αὐτὸ ὕψος ὄντα στερεὰ παραλληλεπίπεδα πρὸς ἄλληλά ἐστιν ὡς αἱ βάσεις· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Tedy rovnoběžnostěny o téže výšce — —",
+        "cs_mod": "Rovnoběžnostěny téže výšky jsou tedy k sobě v témž poměru jako jejich základny, což bylo třeba dokázat.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.32)",
+        "grc_lat": "ta ara hypo to auto hypsos onta sterea parallēlepipeda pros allēla estin hōs hai baseis; hoper edei deixai.",
+        "claim": "Rovnoběžnostěny téže výšky jsou tedy k sobě v témž poměru jako jejich základny, což bylo třeba dokázat.",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD"
+        ]
+      }
+    ],
+    "id": "XI.32",
+    "book": 11,
+    "roman": "XXXII",
+    "title_en": "Parallelepipedal solids which are of the same height are to one another as their bases.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AE",
+        "seg:CD",
+        "seg:CF",
+        "seg:CK",
+        "seg:DG",
+        "seg:DH",
+        "seg:FG",
+        "seg:FH",
+        "seg:GK"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": []
+    },
+    "dependencies": {
+      "explicit": [
+        "I.45",
+        "XI.31",
+        "XI.25"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.9–13 (rovnoběžnostěny a hranoly)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 33,
+    "title_cs": "Podobné rovnoběžnostěny jsou k sobě ve trojnásobném poměru odpovídajících hran",
+    "footnotes": [
+      "Trojnásobný poměr (τριπλασίων λόγος, Def.V.10) odpovídá v moderní algebře třetí mocnině poměru: V(AB) : V(CD) = (AE : CF)³. Eukleidés jej buduje pomocí řetězce čtyř spojitě úměrných těles AB : EO = EO : QL = QL : KP, přičemž každý z kroků využívá XI.32 a VI.1.",
+      "Servít (1907) v poznámkách upozorňuje na nesoulad písmen mezi textem a obrázkem v Heibergově vydání i na omylem vynechané označení vrcholu A na konci prodloužené úsečky KE ve svém vlastním vyobrazení.",
+      "Závěrečný důsledek (Πόρισμα) označil Heiberg (a po něm i Servít poznámkou „Nejspíše cizí“) jako pravděpodobnou pozdější vsuvku; v rukopisech zároveň chybí slovo „spojitě“ (κατὰ τὸ συνεχές), které Heath doplňuje."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "parallelepiped",
+          "simPoly"
+        ],
+        "grc": "τὰ ὅμοια στερεὰ παραλληλεπίπεδα πρὸς ἄλληλα ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ὁμολόγων πλευρῶν.",
+        "en": "Similar parallelepipedal solids are to one another in the triplicate ratio of their corresponding sides.",
+        "cs": "Podobné rovnoběžnostěny mají se k sobě jako trojmoci stejnolehlých hran.",
+        "cs_mod": "Podobné rovnoběžnostěny jsou k sobě ve trojnásobném poměru svých odpovídajících hran.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.33)",
+        "grc_lat": "ta homoia sterea parallēlepipeda pros allēla en triplasioni logōi eisi tōn homologōn pleurōn.",
+        "claim": "Podobné rovnoběžnostěny jsou k sobě ve trojnásobném poměru svých odpovídajících hran.",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἔστω ὅμοια στερεὰ παραλληλεπίπεδα τὰ ΑΒ, ΓΔ, ὁμόλογος δὲ ἔστω ἡ ΑΕ τῇ ΓΖ·",
+        "en": "Let AB, CD be similar parallelepipedal solids, and let AE be the side corresponding to CF;",
+        "cs": "Podobnými rovnoběžnostěny buďtež AB, CD a budiž AE s CF stejnolehlou;",
+        "cs_mod": "Nechť jsou AB a CD podobné rovnoběžnostěny a hrana AE nechť odpovídá hraně CF.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō homoia sterea parallēlepipeda ta AB, GD, homologos de estō hē AE tēi GZ;",
+        "claim": "Nechť jsou AB a CD podobné rovnoběžnostěny a hrana AE nechť odpovídá hraně CF.",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD",
+          "seg:CF"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped",
+          "ratioDef5"
+        ],
+        "grc": "λέγω, ὅτι τὸ ΑΒ στερεὸν πρὸς τὸ ΓΔ στερεὸν τριπλασίονα λόγον ἔχει, ἤπερ ἡ ΑΕ πρὸς τὴν ΓΖ.",
+        "en": "I say that the solid AB has to the solid CD the ratio triplicate of that which AE has to CF.",
+        "cs": "pravím, že AB : CD = AE³ : CF³.",
+        "cs_mod": "Tvrzení: těleso AB má k tělesu CD poměr trojnásobný než hrana AE k hraně CF.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti to AB stereon pros to GD stereon triplasiona logon echei, ēper hē AE pros tēn GZ.",
+        "claim": "Tvrzení: těleso AB má k tělesu CD poměr trojnásobný než hrana AE k hraně CF.",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD",
+          "seg:CF"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "transferSeg"
+        ],
+        "grc": "ἐκβεβλήσθωσαν γὰρ ἐπʼ εὐθείας ταῖς ΑΕ, ΗΕ, ΘΕ αἱ ΕΚ, ΕΛ, ΕΜ, καὶ κείσθω τῇ μὲν ΓΖ ἴση ἡ ΕΚ, τῇ δὲ ΖΝ ἴση ἡ ΕΛ, καὶ ἔτι τῇ ΖΡ ἴση ἡ ΕΜ, καὶ συμπεπληρώσθω τὸ ΚΛ παραλληλόγραμμον καὶ τὸ ΚΟ στερεόν.",
+        "en": "For let EK, EL, EM be produced in a straight line with AE, GE, HE, let EK be made equal to CF, EL equal to FN, and further EM equal to FR, and let the parallelogram KL and the solid KP be completed.",
+        "cs": "Nuže prodlužme přímo AE, GE, HE o úsečky EK, EL, EM a budiž EK = CF, EL = FN a rovněž EM = FR a doplňme rovnoběžník KL i těleso KP.",
+        "cs_mod": "Prodlužme v přímce hrany AE, GE, HE o úsečky EK, EL, EM tak, aby EK = CF, EL = FN a EM = FR, a doplňme rovnoběžník KL i rovnoběžnostěn KP.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "ekbeblēsthōsan gar ep' eutheias tais AE, ĒE, THE hai EK, EL, EM, kai keisthō tēi men GZ isē hē EK, tēi de ZN isē hē EL, kai eti tēi ZR isē hē EM, kai sympeplērōsthō to KL parallēlogrammon kai to KO stereon.",
+        "claim": "Prodlužme v přímce hrany AE, GE, HE o úsečky EK, EL, EM tak, aby EK = CF, EL = FN a EM = FR, a…",
+        "focus": [
+          "seg:AE",
+          "seg:CF",
+          "seg:EK",
+          "seg:EL",
+          "seg:EM",
+          "seg:FN"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simPoly",
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΚΕ, ΕΛ δυσὶ ταῖς ΓΖ, ΖΝ ἴσαι εἰσίν, ἀλλὰ καὶ γωνία ἡ ὑπὸ ΚΕΛ γωνίᾳ τῇ ὑπὸ ΓΖΝ ἐστιν ἴση, ἐπειδήπερ καὶ ἡ ὑπὸ ΑΕΗ τῇ ὑπὸ ΓΖΝ ἐστιν ἴση διὰ τὴν ὁμοιότητα τῶν ΑΒ, ΓΔ στερεῶν, ἴσον ἄρα ἐστὶ καὶ ὅμοιον τὸ ΚΛ παραλληλόγραμμον τῷ ΓΝ παραλληλογράμμῳ.",
+        "en": "Now, since the two sides KE, EL are equal to the two sides CF, FN, while the angle KEL is also equal to the angle CFN, inasmuch as the angle AEG is also equal to the angle CFN because of the similarity of the solids AB, CD, therefore the parallelogram KL is equal ltand similargt to the parallelogram CN.",
+        "cs": "A ježto dvě strany KE, EL dvěma CF, FN jsou střídavě rovny; avšak i ∠KEL = ∠CFN, jelikož právě pro podobnost těles AB, CD i ∠AEG = ∠CFN, tedy rovnoběžník KL ≅ CN.",
+        "cs_mod": "Protože jsou dvě strany KE, EL rovny dvěma stranám CF, FN a také úhel KEL je roven úhlu CFN (neboť pro podobnost těles AB, CD je úhel AEG roven úhlu CFN), je rovnoběžník KL rovný a podobný rovnoběžníku CN.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei dyo hai KE, EL dysi tais GZ, ZN isai eisin, alla kai gōnia hē hypo KEL gōniai tēi hypo GZN estin isē, epeidēper kai hē hypo AEĒ tēi hypo GZN estin isē dia tēn homoiotēta tōn AB, GD stereōn, ison ara esti kai homoion to KL parallēlogrammon tōi GN parallēlogrammōi.",
+        "claim": "Protože jsou dvě strany KE, EL rovny dvěma stranám CF, FN a také úhel KEL je roven úhlu CFN (neboť…",
+        "focus": [
+          "tri:AEG",
+          "tri:CFN",
+          "tri:KEL",
+          "seg:AB",
+          "seg:CD",
+          "seg:CF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simPoly",
+          "parallelepiped"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ τὸ μὲν ΚΜ παραλληλόγραμμον ἴσον ἐστὶ καὶ ὅμοιον τῷ ΓΡ παραλληλογράμμῳ καὶ ἔτι τὸ ΕΟ τῷ ΔΖ· τρία ἄρα παραλληλόγραμμα τοῦ ΚΟ στερεοῦ τρισὶ παραλληλογράμμοις τοῦ ΓΔ στερεοῦ ἴσα ἐστὶ καὶ ὅμοια.",
+        "en": "For the same reason the parallelogram KM is also equal and similar to CR, and further EP to DF; therefore three parallelograms of the solid KP are equal and similar to three parallelograms of the solid CD.",
+        "cs": "Z téže příčiny ovšem také rovnoběžník KM ≅ CR a rovněž EP ≅ DF; tedy tři rovnoběžníky tělesa KP jsou shodné se třemi rovnoběžníky tělesa CD.",
+        "cs_mod": "Z téhož důvodu je také rovnoběžník KM rovný a podobný rovnoběžníku CR a rovněž EP rovnoběžníku DF; tedy tři stěny tělesa KP jsou rovné a podobné třem stěnám tělesa CD.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "dia ta auta dē kai to men KM parallēlogrammon ison esti kai homoion tōi GR parallēlogrammōi kai eti to EO tōi DZ; tria ara parallēlogramma tou KO stereou trisi parallēlogrammois tou GD stereou isa esti kai homoia.",
+        "claim": "Z téhož důvodu je také rovnoběžník KM rovný a podobný rovnoběžníku CR a rovněž EP rovnoběžníku DF;…",
+        "focus": [
+          "seg:CD",
+          "seg:CR",
+          "seg:KM",
+          "seg:KP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἀλλὰ τὰ μὲν τρία τρισὶ τοῖς ἀπεναντίον ἴσα ἐστὶ καὶ ὅμοια, τὰ δὲ τρία τρισὶ τοῖς ἀπεναντίον ἴσα ἐστὶ καὶ ὅμοια· ὅλον ἄρα τὸ ΚΟ στερεὸν ὅλῳ τῷ ΓΔ στερεῷ ἴσον ἐστὶ καὶ ὅμοιον.",
+        "en": "But the former three parallelograms are equal and similar to their opposites, and the latter three to their opposites; [XI. 24] therefore the whole solid KP is equal and similar to the whole solid CD. [XI. Def. 10]",
+        "cs": "Avšak jedna i druhá trojice je shodná jednotlivě se třemi rovinami protějšími; tedy celé těleso KP ≅ CD.",
+        "cs_mod": "Avšak první tři rovnoběžníky jsou rovné a podobné svým protějším stěnám a druhé tři rovněž svým protějším stěnám (XI.24); proto je celé těleso KP rovné a podobné celému tělesu CD (Def.XI.10).",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "alla ta men tria trisi tois apenantion isa esti kai homoia, ta de tria trisi tois apenantion isa esti kai homoia; holon ara to KO stereon holōi tōi GD stereōi ison esti kai homoion.",
+        "claim": "Avšak první tři rovnoběžníky jsou rovné a podobné svým protějším stěnám a druhé tři rovněž svým…",
+        "focus": [
+          "seg:CD",
+          "seg:KP"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "parallelepiped",
+          "parallel"
+        ],
+        "grc": "συμπεπληρώσθω τὸ ΗΚ παραλληλόγραμμον, καὶ ἀπὸ βάσεων μὲν τῶν ΗΚ, ΚΛ παραλληλογράμμων, ὕψους δὲ τοῦ αὐτοῦ τῷ ΑΒ στερεὰ συμπεπληρώσθω τὰ ΕΞ, ΛΠ.",
+        "en": "Let the parallelogram GK be completed, and on the parallelograms GK, KL as bases, and with the same height as that of AB, let the solids EO, LQ be completed.",
+        "cs": "Doplňme rovnoběžník GK a na základnách GK, KL do stejné výšky jako AB doplňme tělesa EO, LQ.",
+        "cs_mod": "Doplňme rovnoběžník GK a nad základnami GK a KL o téže výšce jako AB doplňme rovnoběžnostěny EO a LQ.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "sympeplērōsthō to ĒK parallēlogrammon, kai apo baseōn men tōn ĒK, KL parallēlogrammōn, hypsous de tou autou tōi AB sterea sympeplērōsthō ta EX, LP.",
+        "claim": "Doplňme rovnoběžník GK a nad základnami GK a KL o téže výšce jako AB doplňme rovnoběžnostěny EO a LQ.",
+        "focus": [
+          "seg:AB",
+          "seg:KL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simPoly",
+          "ratioTrans"
+        ],
+        "grc": "καὶ ἐπεὶ διὰ τὴν ὁμοιότητα τῶν ΑΒ, ΓΔ στερεῶν ἐστιν ὡς ἡ ΑΕ πρὸς τὴν ΓΖ, οὕτως ἡ ΕΗ πρὸς τὴν ΖΝ, καὶ ἡ ΕΘ πρὸς τὴν ΖΡ, ἴση δὲ ἡ μέν ΓΖ τῇ ΕΚ, ἡ δὲ ΖΝ τῇ ΕΛ, ἡ δὲ ΖΡ τῇ ΕΜ, ἔστιν ἄρα ὡς ἡ ΑΕ πρὸς τὴν ΕΚ, οὕτως ἡ ΗΕ πρὸς τὴν ΕΛ καὶ ἡ ΘΕ πρὸς τὴν ΕΜ.",
+        "en": "Then since; owing to the similarity of the solids AB, CD, as AE is to CF, so is EG to FN, and EH to FR, while CF is equal to EK, FN to EL, and FR to EM, therefore, as AE is to EK, so is GE to EL, and HE to EM.",
+        "cs": "A ježto pro podobnost těles AB, CD má se AE : CF = EG : FN = EH : FR a CF = EK, FN = EL, FR = EM, tedy AE : EK = GE : EL = HE : EM.",
+        "cs_mod": "Protože pro podobnost těles AB a CD platí AE : CF = EG : FN = EH : FR a zároveň CF = EK, FN = EL a FR = EM, platí AE : EK = GE : EL = HE : EM.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "kai epei dia tēn homoiotēta tōn AB, GD stereōn estin hōs hē AE pros tēn GZ, houtōs hē EĒ pros tēn ZN, kai hē ETH pros tēn ZR, isē de hē men GZ tēi EK, hē de ZN tēi EL, hē de ZR tēi EM, estin ara hōs hē AE pros tēn EK, houtōs hē ĒE pros tēn EL kai hē THE pros tēn EM.",
+        "claim": "Protože pro podobnost těles AB a CD platí AE : CF = EG : FN = EH : FR a zároveň CF = EK, FN = EL a FR…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD",
+          "seg:CF",
+          "seg:EK",
+          "seg:EL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simArea",
+          "ratioTrans"
+        ],
+        "grc": "ἀλλʼ ὡς μὲν ἡ ΑΕ πρὸς τὴν ΕΚ, οὕτως τὸ ΑΗ παραλληλόγραμμον πρὸς τὸ ΗΚ παραλληλόγραμμον, ὡς δὲ ἡ ΗΕ πρὸς τὴν ΕΛ, οὕτως τὸ ΗΚ πρὸς τὸ ΚΛ, ὡς δὲ ἡ ΘΕ πρὸς ΕΜ, οὕτως τὸ ΠΕ πρὸς τὸ ΚΜ· καὶ ὡς ἄρα τὸ ΑΗ παραλληλόγραμμον πρὸς τὸ ΗΚ, οὕτως τὸ ΗΚ πρὸς τὸ ΚΛ καὶ τὸ ΠΕ πρὸς τὸ ΚΜ.",
+        "en": "But, as AE is to EK, so is AG to the parallelogram GK, as GE is to EL, so is GK to KL, and, as HE is to EM, so is QE to KM; [VI. 1] therefore also, as the parallelogram AG is to GK, so is GK to KL, and QE to KM.",
+        "cs": "Avšak AE : EK = AG : GK a GE : EL = GK : KL a HE : EM = QE : KM; pročež také rovnoběžník AG : GK = GK : KL = QE : KM.",
+        "cs_mod": "Avšak AE : EK = AG : GK, GE : EL = GK : KL a HE : EM = QE : KM (VI.1); proto také platí pro rovnoběžníky AG : GK = GK : KL = QE : KM.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "all' hōs men hē AE pros tēn EK, houtōs to AĒ parallēlogrammon pros to ĒK parallēlogrammon, hōs de hē ĒE pros tēn EL, houtōs to ĒK pros to KL, hōs de hē THE pros EM, houtōs to PE pros to KM; kai hōs ara to AĒ parallēlogrammon pros to ĒK, houtōs to ĒK pros to KL kai to PE pros to KM.",
+        "claim": "Avšak AE : EK = AG : GK, GE : EL = GK : KL a HE : EM = QE : KM (VI.1); proto také platí pro…",
+        "focus": [
+          "seg:AE",
+          "seg:EK",
+          "seg:EL",
+          "seg:EM",
+          "seg:GE",
+          "seg:HE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "ratioTrans"
+        ],
+        "grc": "ἀλλʼ ὡς μὲν τὸ ΑΗ πρὸς τὸ ΗΚ, οὕτως τὸ ΑΒ στερεὸν πρὸς τὸ ΕΞ στερεόν, ὡς δὲ τὸ ΗΚ πρὸς τὸ ΚΛ, οὕτως τὸ ΞΕ στερεὸν πρὸς τὸ ΠΛ στερεόν, ὡς δὲ τὸ ΠΕ πρὸς τὸ ΚΜ, οὕτως τὸ ΠΛ στερεὸν πρὸς τὸ ΚΟ στερεόν· καὶ ὡς ἄρα τὸ ΑΒ στερεὸν πρὸς τὸ ΕΞ, οὕτως τὸ ΕΞ πρὸς τὸ ΠΛ καὶ τὸ ΠΛ πρὸς τὸ ΚΟ.",
+        "en": "But, as AG is to GK, so is the solid AB to the solid EO, as GK is to KL, so is the solid OE to the solid QL, and, as QE is to KM, so is the solid QL to the solid KP; [XI. 32] therefore also, as the solid AB is to EO, so is EO to QL, and QL to KP.",
+        "cs": "Avšak AG : GK = AB : EO a GK : KL = OE : QL a QE : KM = QL : KP (XI. xxxii.); tedy též AB : EO = EO : QL = QL : KP.",
+        "cs_mod": "Avšak AG : GK = AB : EO, GK : KL = OE : QL a QE : KM = QL : KP (XI.32); tedy také pro tělesa platí AB : EO = EO : QL = QL : KP.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "all' hōs men to AĒ pros to ĒK, houtōs to AB stereon pros to EX stereon, hōs de to ĒK pros to KL, houtōs to XE stereon pros to PL stereon, hōs de to PE pros to KM, houtōs to PL stereon pros to KO stereon; kai hōs ara to AB stereon pros to EX, houtōs to EX pros to PL kai to PL pros to KO.",
+        "claim": "Avšak AG : GK = AB : EO, GK : KL = OE : QL a QE : KM = QL : KP (XI.32); tedy také pro tělesa platí AB…",
+        "focus": [
+          "seg:AB",
+          "seg:KL",
+          "seg:KM",
+          "seg:KP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "geomProg",
+          "parallelepiped"
+        ],
+        "grc": "ἐὰν δὲ τέσσαρα μεγέθη κατὰ τὸ συνεχὲς ἀνάλογον ᾖ, τὸ πρῶτον πρὸς τὸ τέταρτον τριπλασίονα λόγον ἔχει ἤπερ πρὸς τὸ δεύτερον· τὸ ΑΒ ἄρα στερεὸν πρὸς τὸ ΚΟ τριπλασίονα λόγον ἔχει ἤπερ τὸ ΑΒ πρὸς τὸ ΕΞ.",
+        "en": "But, if four magnitudes be continuously proportional, the first has to the fourth the ratio triplicate of that which it has to the second; [V. Def. 10] therefore the solid AB has to KP the ratio triplicate of that which AB has to EO.",
+        "cs": "Když pak jsou čtyři veličiny spojitě úměrné, první se má ke čtvrté jako trojmoc z první ke trojmoci z druhé (V. vým. 10. pozn. 5.); pročež AB : KP = AB³ : EO³.",
+        "cs_mod": "Jsou-li však čtyři veličiny spojitě úměrné, má první ke čtvrté poměr trojnásobný než k druhé (Def.V.10); proto má těleso AB k tělesu KP poměr trojnásobný než AB k EO.",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "ean de tessara megethē kata to syneches analogon ēi, to prōton pros to tetarton triplasiona logon echei ēper pros to deuteron; to AB ara stereon pros to KO triplasiona logon echei ēper to AB pros to EX.",
+        "claim": "Jsou-li však čtyři veličiny spojitě úměrné, má první ke čtvrté poměr trojnásobný než k druhé…",
+        "focus": [
+          "seg:AB",
+          "seg:KP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "simArea"
+        ],
+        "grc": "ἀλλʼ ὡς τὸ ΑΒ πρὸς τὸ ΕΞ, οὕτως τὸ ΑΗ παραλληλόγραμμον πρὸς τὸ ΗΚ καὶ ἡ ΑΕ εὐθεῖα πρὸς τὴν ΕΚ· ὥστε καὶ τὸ ΑΒ στερεὸν πρὸς τὸ ΚΟ τριπλασίονα λόγον ἔχει ἤπερ ἡ ΑΕ πρὸς τὴν ΕΚ.",
+        "en": "But, as AB is to EO, so is the parallelogram AG to GK, and the straight line AE to EK [VI. 1]; hence the solid AB has also to KP the ratio triplicate of that which AE has to EK.",
+        "cs": "Avšak AB : EO = AG : GK = AE : EK; a tak i těleso AB : KP = AE³ : EK³.",
+        "cs_mod": "Avšak AB : EO = AG : GK = AE : EK (VI.1); odtud má těleso AB k tělesu KP rovněž poměr trojnásobný než úsečka AE k úsečce EK.",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "all' hōs to AB pros to EX, houtōs to AĒ parallēlogrammon pros to ĒK kai hē AE eutheia pros tēn EK; hōste kai to AB stereon pros to KO triplasiona logon echei ēper hē AE pros tēn EK.",
+        "claim": "Avšak AB : EO = AG : GK = AE : EK (VI.1); odtud má těleso AB k tělesu KP rovněž poměr trojnásobný než…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:EK",
+          "seg:KP"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "parallelepiped"
+        ],
+        "grc": "ἴσον δὲ τὸ μὲν ΚΟ στερεὸν τῷ ΓΔ στερεῷ, ἡ δὲ ΕΚ εὐθεῖα τῇ ΓΖ· καὶ τὸ ΑΒ ἄρα στερεὸν πρὸς τὸ ΓΔ στερεὸν τριπλασίονα λόγον ἔχει ἤπερ ἡ ὁμόλογος αὐτοῦ πλευρὰ ἡ ΑΕ πρὸς τὴν ὁμόλογον πλευρὰν τὴν ΓΖ.",
+        "en": "But the solid KP is equal to the solid CD, and the straight line EK to CF; therefore the solid AB has also to the solid CD the ratio triplicate of that which the corresponding side of it, AE, has to the corresponding side CF.",
+        "cs": "Avšak těleso KP = CD a hrana EK = CF; proto těleso AB má se k tělesu CD jako trojmoc stejnolehlé hrany jeho AE ke trojmoci stejnolehlé hrany CF.",
+        "cs_mod": "Těleso KP je však rovno tělesu CD a hrana EK hraně CF; proto má těleso AB k tělesu CD poměr trojnásobný než jeho odpovídající hrana AE k odpovídající hraně CF.",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XI.33#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "ison de to men KO stereon tōi GD stereōi, hē de EK eutheia tēi GZ; kai to AB ara stereon pros to GD stereon triplasiona logon echei ēper hē homologos autou pleura hē AE pros tēn homologon pleuran tēn GZ.",
+        "claim": "Těleso KP je však rovno tělesu CD a hrana EK hraně CF; proto má těleso AB k tělesu CD poměr…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD",
+          "seg:CF",
+          "seg:EK",
+          "seg:KP"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τὰ ἄρα ὅμοια στερεὰ παραλληλεπίπεδα ἐν τριπλασίονι λόγῳ ἐστὶ τῶν ὁμολόγων πλευρῶν· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Tedy podobné rovnoběžnostěny mají se k sobě — —",
+        "cs_mod": "Podobné rovnoběžnostěny jsou tedy k sobě ve trojnásobném poměru odpovídajících hran, což bylo třeba dokázat.",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XI.33#conclusion@14",
+        "orig_section": "conclusion",
+        "orig_label": "Závěr",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Závěr (a · 1/2)",
+        "grc_lat": "ta ara homoia sterea parallēlepipeda en triplasioni logōi esti tōn homologōn pleurōn; hoper edei deixai.",
+        "claim": "Podobné rovnoběžnostěny jsou tedy k sobě ve trojnásobném poměru odpovídajících hran, což bylo třeba…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "geomProg",
+          "parallelepiped"
+        ],
+        "grc": "Πόρισμα ἐκ δὴ τούτου φανερόν, ὅτι ἐὰν τέσσαρες εὐθεῖαι ἀνάλογον ὦσιν, ἔσται ὡς ἡ πρώτη πρὸς τὴν τετάρτην, οὕτω τὸ ἀπὸ τῆς πρώτης στερεὸν παραλληλεπίπεδον πρὸς τὸ ἀπὸ τῆς δευτέρας τὸ ὅμοιον καὶ ὁμοίως ἀναγραφόμενον, ἐπείπερ καὶ ἡ πρώτη πρὸς τὴν τετάρτην τριπλασίονα λόγον ἔχει ἤπερ πρὸς τὴν δευτέραν.",
+        "en": "Porism. From this it is manifest that, if four straight lines be ltcontinuouslygt proportional, as the first is to the fourth, so will a parallelepipedal solid on the first be to the similar and similarly described parallelepipedal solid on the second, inasmuch as the first has to the fourth the ratio triplicate of that which it has to the second.",
+        "cs": "Důsledek. Z toho zajisté patrno, když jsou čtyři přímky úměrné (spojitě), že první bude se míti ke čtvrté jako rovnoběžnostěn z první k rovnoběžnostěnu z druhé podobnému a podobně sestrojenému, ježto také první má se ke čtvrté jako trojmoc z první ke trojmoci z druhé.",
+        "cs_mod": "Důsledek. Z toho je zřejmé, že jsou-li čtyři úsečky spojitě úměrné, je první ke čtvrté v témž poměru jako rovnoběžnostěn sestrojený nad první k podobnému a podobně sestrojenému rovnoběžnostěnu nad druhou, protože i první ke čtvrté má poměr trojnásobný než k druhé.",
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XI.33#conclusion@14",
+        "orig_section": "conclusion",
+        "orig_label": "Závěr",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Závěr (b · 2/2)",
+        "grc_lat": "Porisma ek dē toutou phaneron, hoti ean tessares eutheiai analogon ōsin, estai hōs hē prōtē pros tēn tetartēn, houtō to apo tēs prōtēs stereon parallēlepipedon pros to apo tēs deuteras to homoion kai homoiōs anagraphomenon, epeiper kai hē prōtē pros tēn tetartēn triplasiona logon echei ēper pros tēn deuteran.",
+        "claim": "Důsledek. Z toho je zřejmé, že jsou-li čtyři úsečky spojitě úměrné, je první ke čtvrté v témž poměru…",
+        "focus": [
+          "seg:AB",
+          "seg:AE",
+          "seg:CD"
+        ]
+      }
+    ],
+    "id": "XI.33",
+    "book": 11,
+    "roman": "XXXIII",
+    "title_en": "Similar parallelepipedal solids are to one another in the triplicate ratio of their corresponding sides.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AE",
+        "seg:CD",
+        "seg:CF",
+        "seg:CN",
+        "seg:CR",
+        "seg:EK",
+        "seg:EL",
+        "seg:EM",
+        "seg:FN",
+        "seg:FR",
+        "seg:GE",
+        "seg:HE",
+        "seg:KL",
+        "seg:KM",
+        "seg:KP"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:AEG",
+        "tri:CFN",
+        "tri:KEL"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.24",
+        "Def.XI.10",
+        "VI.1",
+        "XI.32",
+        "Def.V.10"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.9–13 (rovnoběžnostěny a hranoly)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 34,
+    "title_cs": "Rovnoběžnostěny mají stejný objem právě tehdy, když jsou jejich základny nepřímo úměrné výškám",
+    "footnotes": [
+      "Věta XI.34 je prostorovou obdobou věty VI.14 (rovnoběžníky stejného obsahu s rovnými úhly mají strany nepřímo úměrné) a vyjadřuje vztah V = S · v v řecké teorii poměrů: S₁ : S₂ = v₂ : v₁ ⇔ V₁ = V₂. Důkaz postupuje systematicky ve čtyřech větvích: přímý a obrácený směr nejprve pro kolmé rovnoběžnostěny (s podrozborem rovných a nestejných základen) a poté redukcí spuštěním kolmic pro kosé rovnoběžnostěny.",
+      "Řecký rukopisný text obsahuje ve dvou pasážích přímého důkazu krátké dovětky sporem (u případu rovných i nestejných základen), které Heiberg označil jako pravděpodobnou pozdější vsuvku; Heath i Servít je v překladu vypouštějí (Servít poznamenává: „Následující, tuto vynechané řádky jsou asi podvrženy“).",
+      "Ve druhé části důkazu (kosé rovnoběžnostěny) Servít oproti Heibergovu vydání a Heathovi úmyslně zaměnil písmena na druhém tělese (označil paty kolmic X, Y, Z, m místo W, X, Y, a a pomocný kolmý hranol DY místo DX); v poli cs zachováváme autentické Servítovo značení, zatímco v cs_mod držíme přesné řecké a anglické písmenné označení."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τῶν ἴσων στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν· καὶ ὧν στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, ἴσα ἐστὶν ἐκεῖνα.",
+        "en": "In equal parallelepipedal solids the bases are reciprocally proportional to the heights; and those parallelepipedal solids in which the bases are reciprocally proportional to the heights are equal.",
+        "cs": "Základny stejných rovnoběžnostěnů mají se k sobě obráceným poměrem výšek; a kterých rovnoběžnostěnů základny mají se k sobě obráceným poměrem výšek, ty jsou stejné.",
+        "cs_mod": "U rovných rovnoběžnostěnů jsou základny nepřímo úměrné výškám; a naopak rovnoběžnostěny, jejichž základny jsou nepřímo úměrné výškám, jsou si rovny.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.34)",
+        "grc_lat": "tōn isōn stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin; kai hōn stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin, isa estin ekeina.",
+        "claim": "U rovných rovnoběžnostěnů jsou základny nepřímo úměrné výškám; a naopak rovnoběžnostěny, jejichž…",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἔστω ἴσα στερεὰ παραλληλεπίπεδα τὰ ΑΒ, ΓΔ·",
+        "en": "Let AB, CD be equal parallelepipedal solids;",
+        "cs": "Stejnými rovnoběžnostěny buďtež AB, CD;",
+        "cs_mod": "Nechť jsou AB a CD rovné rovnoběžnostěny.",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō isa sterea parallēlepipeda ta AB, GD;",
+        "claim": "Nechť jsou AB a CD rovné rovnoběžnostěny.",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "λέγω, ὅτι τῶν ΑΒ, ΓΔ στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, καί ἐστιν ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΓΔ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος.",
+        "en": "I say that in the parallelepipedal solids AB, CD the bases are reciprocally proportional to the heights, that is, as the base EH is to the base NQ, so is the height of the solid CD to the height of the solid AB.",
+        "cs": "pravím, že základny rovnoběžnostěnův AB, CD mají se k sobě obráceným poměrem výšek, a to základna EH k základně NQ jako výška tělesa CD k výšce tělesa AB.",
+        "cs_mod": "Tvrzení: u rovnoběžnostěnů AB a CD jsou základny nepřímo úměrné výškám, tj. jako základna EH k základně NQ, tak výška tělesa CD k výšce tělesa AB.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti tōn AB, GD stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin, kai estin hōs hē ETH basis pros tēn NP basin, houtōs to tou GD stereou hypsos pros to tou AB stereou hypsos.",
+        "claim": "Tvrzení: u rovnoběžnostěnů AB a CD jsou základny nepřímo úměrné výškám, tj. jako základna EH k…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "planePerp",
+          "parallelepiped"
+        ],
+        "grc": "ἔστωσαν γὰρ πρότερον αἱ ἐφεστηκυῖαι αἱ ΑΗ, ΕΖ, ΛΒ, ΘΚ, ΓΜ, ΝΞ, ΟΔ, ΠΡ πρὸς ὀρθὰς ταῖς βάσεσιν αὐτῶν· λέγω, ὅτι ἐστὶν ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως ἡ ΓΜ πρὸς τὴν ΑΗ.",
+        "en": "First, let the sides which stand up, namely AG, EF, LB, HK, CM, NO, PD, QR, be at right angles to their bases; I say that, as the base EH is to the base NQ, so is CM to AG.",
+        "cs": "Nuže buďte dříve zvýšené přímky AG, EF, LB, HK a CM, NO, PD, QR na základnách jejich kolmo; pravím, že základna EH : NQ = CM : AG.",
+        "cs_mod": "Nejprve nechť jsou boční hrany AG, EF, LB, HK a CM, NO, PD, QR kolmé k jejich základnám; tvrdím, že základna EH : NQ = CM : AG.",
+        "step": 3,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan gar proteron hai ephestēkyiai hai AĒ, EZ, LB, THK, GM, NX, OD, PR pros orthas tais basesin autōn; legō, hoti estin hōs hē ETH basis pros tēn NP basin, houtōs hē GM pros tēn AĒ.",
+        "claim": "Nejprve nechť jsou boční hrany AG, EF, LB, HK a CM, NO, PD, QR kolmé k jejich základnám; tvrdím, že…",
+        "focus": [
+          "seg:AG",
+          "seg:CM",
+          "seg:EF",
+          "seg:EH",
+          "seg:HK",
+          "seg:LB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "εἰ μὲν οὖν ἴση ἐστιν ἡ ΕΘ βάσις τῇ ΝΠ βάσει, ἔστι δὲ καὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ ἴσον, ἔσται καὶ ἡ ΓΜ τῇ ΑΗ ἴση.",
+        "en": "If now the base EH is equal to the base NQ, while the solid AB is also equal to the solid CD, CM will also be equal to AG.",
+        "cs": "Jest-li tedy základna EH = NQ, jest pak i těleso AB = CD, bude též CM = AG.",
+        "cs_mod": "Je-li tedy základna EH rovna základně NQ a zároveň je těleso AB rovno tělesu CD, bude také CM rovno AG.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "ei men oun isē estin hē ETH basis tēi NP basei, esti de kai to AB stereon tōi GD stereōi ison, estai kai hē GM tēi AĒ isē.",
+        "claim": "Je-li tedy základna EH rovna základně NQ a zároveň je těleso AB rovno tělesu CD, bude také CM rovno AG.",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD",
+          "seg:CM",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τὰ γὰρ ὑπὸ τὸ αὐτὸ ὕψος στερεὰ παραλληλεπίπεδα πρὸς ἄλληλά ἐστιν ὡς αἱ βάσεις εἰ γὰρ τῶν ΕΘ, ΝΠ βάσεων ἴσων οὐσῶν μὴ εἴη τὰ ΑΗ, ΓΜ ὕψη ἴσα, οὐδʼ ἄρα τὸ ΑΒ στερεὸν ἴσον ἔσται τῷ ΓΔ. ὑπόκειται δὲ ἴσον· οὐκ ἄρα ἄνισόν ἐστι τὸ ΓΜ ὕψος τῷ ΑΗ ὕψει· ἴσον ἄρα. καὶ ἔσται ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ, οὕτως ἡ ΓΜ πρὸς τὴν ΑΗ, καὶ φανερόν, ὅτι τῶν ΑΒ, ΓΔ στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν.",
+        "en": "For parallelepipedal solids of the same height are to one another as the bases; [XI. 32] and, as the base EH is to NQ, so will CM be to AG, and it is manifest that in the parallelepipedal solids AB, CD the bases are reciprocally proportional to the heights.",
+        "cs": "Neboť rovnoběžnostěny o stejné výšce mají se k sobě jako základny (XI. xxxii.). I bude základna EH : NQ = CM : AG, i patrno, že základny rovnoběžnostěnů mají se k sobě obráceným poměrem výšek.",
+        "cs_mod": "Rovnoběžnostěny o téže výšce jsou totiž v poměru svých základen (XI.32); proto bude EH : NQ = CM : AG a je zřejmé, že u rovnoběžnostěnů AB a CD jsou základny nepřímo úměrné výškám.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "ta gar hypo to auto hypsos sterea parallēlepipeda pros allēla estin hōs hai baseis ei gar tōn ETH, NP baseōn isōn ousōn mē eiē ta AĒ, GM hypsē isa, oud' ara to AB stereon ison estai tōi GD. hypokeitai de ison; ouk ara anison esti to GM hypsos tōi AĒ hypsei; ison ara. kai estai hōs hē ETH basis pros tēn NP, houtōs hē GM pros tēn AĒ, kai phaneron, hoti tōn AB, GD stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin.",
+        "claim": "Rovnoběžnostěny o téže výšce jsou totiž v poměru svých základen (XI.32); proto bude EH : NQ = CM : AG…",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD",
+          "seg:CM",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "μὴ ἔστω δὴ ἴση ἡ ΕΘ βάσις τῇ ΝΠ βάσει, ἀλλʼ ἔστω μείζων ἡ ΕΘ. ἔστι δὲ καὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ ἴσον· μείζων ἄρα ἐστὶ καὶ ἡ ΓΜ τῆς ΑΗ εἰ γὰρ μή, οὐδʼ ἄρα πάλιν τὰ ΑΒ, ΓΔ στερεὰ ἴσα ἔσται· ὑπόκειται δὲ ἴσα.",
+        "en": "Next, let the base EH not be equal to the base NQ, but let EH be greater. Now the solid AB is equal to the solid CD; therefore CM is also greater than AG.",
+        "cs": "Nebuď již základna EH = NQ, nýbrž větší buď EH. Jest pak i těleso AB = CD; pročež i CM > AG.",
+        "cs_mod": "Nyní nechť základna EH není rovna základně NQ, nýbrž nechť je EH větší. Protože je těleso AB rovno tělesu CD, je také výška CM větší než AG.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "mē estō dē isē hē ETH basis tēi NP basei, all' estō meizōn hē ETH. esti de kai to AB stereon tōi GD stereōi ison; meizōn ara esti kai hē GM tēs AĒ ei gar mē, oud' ara palin ta AB, GD sterea isa estai; hypokeitai de isa.",
+        "claim": "Nyní nechť základna EH není rovna základně NQ, nýbrž nechť je EH větší. Protože je těleso AB rovno…",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD",
+          "seg:CM",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "transferSeg",
+          "parallelepiped"
+        ],
+        "grc": "κείσθω οὖν τῇ ΑΗ ἴση ἡ ΓΤ, καὶ συμπεπληρώσθω ἀπὸ βάσεως μὲν τῆς ΝΠ, ὕψους δὲ τοῦ ΓΤ, στερεὸν παραλληλεπίπεδον τὸ ΦΓ.",
+        "en": "Let then CT be made equal to AG, and let the parallelepipedal solid VC be completed on NQ as base and with CT as height.",
+        "cs": "Budiž tedy AG = CT, a doplňme na základně NQ do výšky CT rovnoběžnostěn CV.",
+        "cs_mod": "Vytkněme tedy úsečku CT rovnou AG a doplňme nad základnou NQ o výšce CT rovnoběžnostěn VC.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "keisthō oun tēi AĒ isē hē GT, kai sympeplērōsthō apo baseōs men tēs NP, hypsous de tou GT, stereon parallēlepipedon to PHG.",
+        "claim": "Vytkněme tedy úsečku CT rovnou AG a doplňme nad základnou NQ o výšce CT rovnoběžnostěn VC.",
+        "focus": [
+          "seg:AG",
+          "seg:CT",
+          "seg:NQ",
+          "seg:VC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "parallelepiped"
+        ],
+        "grc": "καὶ ἐπεὶ ἴσον ἐστὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ, ἔξωθεν δὲ τὸ ΓΦ, τὰ δὲ ἴσα πρὸς τὸ αὐτὸ τὸν αὐτὸν ἔχει λόγον, ἔστιν ἄρα ὡς τὸ ΑΒ στερεὸν πρὸς τὸ ΓΦ στερεόν, οὕτως τὸ ΓΔ στερεὸν πρὸς τὸ ΓΦ στερεόν.",
+        "en": "Now, since the solid AB is equal to the solid CD, and CV is outside them, while equals have to the same the same ratio, [V. 7] therefore, as the solid AB is to the solid CV, so is the solid CD to the solid CV.",
+        "cs": "A ježto těleso AB = CD, vedle toho pak jest CV, stejné pak veličiny mají k témuž poměr týž, tedy AB : CV = CD : CV.",
+        "cs_mod": "Jelikož je těleso AB rovno tělesu CD a CV je další veličina, a rovné veličiny mají k téže veličině týž poměr (V.7), platí AB : CV = CD : CV.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei ison esti to AB stereon tōi GD stereōi, exōthen de to GPH, ta de isa pros to auto ton auton echei logon, estin ara hōs to AB stereon pros to GPH stereon, houtōs to GD stereon pros to GPH stereon.",
+        "claim": "Jelikož je těleso AB rovno tělesu CD a CV je další veličina, a rovné veličiny mají k téže veličině…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:VC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "simArea"
+        ],
+        "grc": "ἀλλʼ ὡς μὲν τὸ ΑΒ στερεὸν πρὸς τὸ ΓΦ στερεόν, οὕτως ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν· ἰσοϋψῆ γὰρ τὰ ΑΒ, ΓΦ στερεά· ὡς δὲ τὸ ΓΔ στερεὸν πρὸς τὸ ΓΦ στερεόν, οὕτως ἡ ΜΠ βάσις πρὸς τὴν ΤΠ βάσιν καὶ ἡ ΓΜ πρὸς τὴν ΓΤ· καὶ ὡς ἄρα ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως ἡ ΜΓ πρὸς τὴν ΓΤ.",
+        "en": "But, as the solid AB is to the solid CV, so is the base EH to the base NQ, for the solids AB, CV are of equal height; [XI. 32] and, as the solid CD is to the solid CV, so is the base MQ to the base TQ [XI. 25] and CM to CT [VI. 1]; therefore also, as the base EH is to the base NQ, so is MC to CT.",
+        "cs": "Avšak AB : CV = EH : NQ (XI. xxxii.), neboť tělesa AB, CV jsou stejně vysoká; a CD : CV = MQ : TQ = CM : CT; pročež i základna EH : NQ = MC : CT.",
+        "cs_mod": "Avšak AB : CV = EH : NQ, neboť tělesa AB a CV mají stejnou výšku (XI.32), a CD : CV = MQ : TQ (XI.25) = CM : CT (VI.1); proto také základna EH : NQ = MC : CT.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "all' hōs men to AB stereon pros to GPH stereon, houtōs hē ETH basis pros tēn NP basin; isoupsē gar ta AB, GPH sterea; hōs de to GD stereon pros to GPH stereon, houtōs hē MP basis pros tēn TP basin kai hē GM pros tēn GT; kai hōs ara hē ETH basis pros tēn NP basin, houtōs hē MG pros tēn GT.",
+        "claim": "Avšak AB : CV = EH : NQ, neboť tělesa AB a CV mají stejnou výšku (XI.32), a CD : CV = MQ : TQ (XI.25)…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:CM",
+          "seg:CT",
+          "seg:EH",
+          "seg:MQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "parallelepiped"
+        ],
+        "grc": "ἴση δὲ ἡ ΓΤ τῇ ΑΗ· καὶ ὡς ἄρα ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως ἡ ΜΓ πρὸς τὴν ΑΗ. τῶν ΑΒ, ΓΔ ἄρα στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν.",
+        "en": "But CT is equal to AG; therefore also, as the base EH is to the base NQ, so is MC to AG. Therefore in the parallelepipedal solids AB, CD the bases are reciprocally proportional to the heights.",
+        "cs": "Avšak CT = AG; pročež i základna EH : NQ = MC : AG. Tedy základny rovnoběžnostěnův AB, CD mají se k sobě obráceným poměrem výšek.",
+        "cs_mod": "Protože pak CT = AG, platí také EH : NQ = MC : AG. U rovnoběžnostěnů AB a CD jsou tedy základny nepřímo úměrné výškám.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@8",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "isē de hē GT tēi AĒ; kai hōs ara hē ETH basis pros tēn NP basin, houtōs hē MG pros tēn AĒ. tōn AB, GD ara stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin.",
+        "claim": "Protože pak CT = AG, platí také EH : NQ = MC : AG. U rovnoběžnostěnů AB a CD jsou tedy základny…",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD",
+          "seg:CM",
+          "seg:CT",
+          "seg:EH"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "πάλιν δὴ τῶν ΑΒ, ΓΔ στερεῶν παραλληλεπιπέδων ἀντιπεπονθέτωσαν αἱ βάσεις τοῖς ὕψεσιν, καὶ ἔστω ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΓΔ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος· λέγω, ὅτι ἴσον ἐστὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ.",
+        "en": "Again, in the parallelepipedal solids AB, CD let the bases be reciprocally proportional to the heights, that is, as the base EH is to the base NQ, so let the height of the solid CD be to the height of the solid AB; I say that the solid AB is equal to the solid CD.",
+        "cs": "Mějte se již naopak základny rovnoběžnostěnův AB, CD k sobě obráceným poměrem výšek, a to měj se EH k NQ jako výška tělesa CD k výšce tělesa AB; pravím, že těleso AB = CD.",
+        "cs_mod": "Naopak nechť jsou u rovnoběžnostěnů AB a CD základny nepřímo úměrné výškám, tj. nechť základna EH k základně NQ je jako výška tělesa CD k výšce tělesa AB; tvrdím, že těleso AB je rovno tělesu CD.",
+        "step": 11,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "palin dē tōn AB, GD stereōn parallēlepipedōn antipeponthetōsan hai baseis tois hypsesin, kai estō hōs hē ETH basis pros tēn NP basin, houtōs to tou GD stereou hypsos pros to tou AB stereou hypsos; legō, hoti ison esti to AB stereon tōi GD stereōi.",
+        "claim": "Naopak nechť jsou u rovnoběžnostěnů AB a CD základny nepřímo úměrné výškám, tj. nechť základna EH k…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "parallelepiped"
+        ],
+        "grc": "ἔστωσαν γὰρ πάλιν αἱ ἐφεστηκυῖαι πρὸς ὀρθὰς ταῖς βάσεσιν, καὶ εἰ μὲν ἴση ἐστὶν ἡ ΕΘ βάσις τῇ ΝΠ βάσει, καί ἐστιν ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΓΔ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος, ἴσον ἄρα ἐστὶ καὶ τὸ τοῦ ΓΔ στερεοῦ ὕψος τῷ τοῦ ΑΒ στερεοῦ ὕψει. τὰ δὲ ἐπὶ ἴσων βάσεων στερεὰ παραλληλεπίπεδα καὶ ὑπὸ τὸ αὐτὸ ὕψος ἴσα ἀλλήλοις ἐστίν· ἴσον ἄρα ἐστὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ.",
+        "en": "Let the sides which stand up be again at right angles to the bases. Now, if the base EH is equal to the base NQ, and, as the base EH is to the base NQ, so is the height of the solid CD to the height of the solid AB, therefore the height of the solid CD is also equal to the height of the solid AB. But parallelepipedal solids on equal bases and of the same height are equal to one another; [XI. 31] therefore the solid AB is equal to the solid CD.",
+        "cs": "Buďtež opět přímky zvýšené na základnách kolmo. A jest-li EH = NQ, a má se EH k NQ jako výška tělesa CD k výšce tělesa AB, tedy je také výška tělesa CD rovna výšce tělesa AB. Rovnoběžnostěny však o stejných základnách a o téže výšce jsou si rovny (XI. xxxi.); pročež těleso AB = CD.",
+        "cs_mod": "Nechť jsou boční hrany opět kolmé k základnám. Je-li základna EH rovna základně NQ a platí EH : NQ jako výška tělesa CD k výšce tělesa AB, pak je i výška tělesa CD rovna výšce tělesa AB. Rovnoběžnostěny na rovných základnách a o téže výšce jsou si však rovny (XI.31); tedy je těleso AB rovno tělesu CD.",
+        "step": 12,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "estōsan gar palin hai ephestēkyiai pros orthas tais basesin, kai ei men isē estin hē ETH basis tēi NP basei, kai estin hōs hē ETH basis pros tēn NP basin, houtōs to tou GD stereou hypsos pros to tou AB stereou hypsos, ison ara esti kai to tou GD stereou hypsos tōi tou AB stereou hypsei. ta de epi isōn baseōn sterea parallēlepipeda kai hypo to auto hypsos isa allēlois estin; ison ara esti to AB stereon tōi GD stereōi.",
+        "claim": "Nechť jsou boční hrany opět kolmé k základnám. Je-li základna EH rovna základně NQ a platí EH : NQ…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "transferSeg",
+          "parallelepiped"
+        ],
+        "grc": "μὴ ἔστω δὴ ἡ ΕΘ βάσις τῇ ΝΠ βάσει ἴση, ἀλλʼ ἔστω μείζων ἡ ΕΘ· μεῖζον ἄρα ἐστὶ καὶ τὸ τοῦ ΓΔ στερεοῦ ὕψος τοῦ τοῦ ΑΒ στερεοῦ ὕψους, τουτέστιν ἡ ΓΜ τῆς ΑΗ. κείσθω τῇ ΑΗ ἴση πάλιν ἡ ΓΤ, καὶ συμπεπληρώσθω ὁμοίως τὸ ΓΦ στερεόν.",
+        "en": "Next, let the base EH not be equal to the base NQ, but let EH be greater; therefore the height of the solid CD is also greater than the height of the solid AB, that is, CM is greater than AG. Let CT be again made equal to AG, and let the solid CV be similarly completed.",
+        "cs": "Nebuď již základna EH = NQ, nýbrž větší buď EH; větší tedy jest i výška tělesa CD než výška tělesa AB, t. j. CM > AG. Budiž opět AG = CT a podobně doplňme těleso CV.",
+        "cs_mod": "Nyní nechť základna EH není rovna základně NQ, nýbrž nechť je EH větší; potom je i výška tělesa CD větší než výška tělesa AB, tj. CM > AG. Vytkněme opět CT = AG a podobně doplňme těleso CV.",
+        "step": 13,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "mē estō dē hē ETH basis tēi NP basei isē, all' estō meizōn hē ETH; meizon ara esti kai to tou GD stereou hypsos tou tou AB stereou hypsous, toutestin hē GM tēs AĒ. keisthō tēi AĒ isē palin hē GT, kai sympeplērōsthō homoiōs to GPH stereon.",
+        "claim": "Nyní nechť základna EH není rovna základně NQ, nýbrž nechť je EH větší; potom je i výška tělesa CD…",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD",
+          "seg:CM",
+          "seg:CT",
+          "seg:EH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "simArea"
+        ],
+        "grc": "ἐπεί ἐστιν ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως ἡ ΜΓ πρὸς τὴν ΑΗ, ἴση δὲ ἡ ΑΗ τῇ ΓΤ, ἔστιν ἄρα ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως ἡ ΓΜ πρὸς τὴν ΓΤ. ἀλλʼ ὡς μὲν ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ ΑΒ στερεὸν πρὸς τὸ ΓΦ στερεόν· ἰσοϋψῆ γάρ ἐστι τὰ ΑΒ, ΓΦ στερεά· ὡς δὲ ἡ ΓΜ πρὸς τὴν ΓΤ, οὕτως ἥ τε ΜΠ βάσις πρὸς τὴν ΠΤ βάσιν καὶ τὸ ΓΔ στερεὸν πρὸς τὸ ΓΦ στερεόν.",
+        "en": "Since, as the base EH is to the base NQ, so is MC to AG, while AG is equal to CT, therefore, as the base EH is to the base NQ, so is CM to CT. But, as the base EH is to the base NQ, so is the solid AB to the solid CV, for the solids AB, CV are of equal height; [XI. 32] and, as CM is to CT, so is the base MQ to the base QT [VI. 1] and the solid CD to the solid CV. [XI. 25]",
+        "cs": "Ježto EH : NQ = MC : AG a AG = CT, tedy EH : NQ = CM : CT. Avšak EH : NQ = AB : CV, neboť jsou tělesa AB, CV stejně vysoká; a CM : CT = MQ : QT = CD : CV.",
+        "cs_mod": "Protože EH : NQ = MC : AG a AG = CT, platí EH : NQ = CM : CT. Avšak EH : NQ = AB : CV, neboť tělesa AB a CV mají stejnou výšku (XI.32), a CM : CT = MQ : QT (VI.1) = CD : CV (XI.25).",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@14",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "epei estin hōs hē ETH basis pros tēn NP basin, houtōs hē MG pros tēn AĒ, isē de hē AĒ tēi GT, estin ara hōs hē ETH basis pros tēn NP basin, houtōs hē GM pros tēn GT. all' hōs men hē ETH basis pros tēn NP basin, houtōs to AB stereon pros to GPH stereon; isoupsē gar esti ta AB, GPH sterea; hōs de hē GM pros tēn GT, houtōs hē te MP basis pros tēn PT basin kai to GD stereon pros to GPH stereon.",
+        "claim": "Protože EH : NQ = MC : AG a AG = CT, platí EH : NQ = CM : CT. Avšak EH : NQ = AB : CV, neboť tělesa…",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD",
+          "seg:CM",
+          "seg:CT",
+          "seg:EH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioTrans",
+          "parallelepiped"
+        ],
+        "grc": "καὶ ὡς ἄρα τὸ ΑΒ στερεὸν πρὸς τὸ ΓΦ στερεόν, οὕτως τὸ ΓΔ στερεὸν πρὸς τὸ ΓΦ στερεόν· ἑκάτερον ἄρα τῶν ΑΒ, ΓΔ πρὸς τὸ ΓΦ τὸν αὐτὸν ἔχει λόγον. ἴσον ἄρα ἐστὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore also, as the solid AB is to the solid CV, so is the solid CD to the solid CV; therefore each of the solids AB, CD has to CV the same ratio. Therefore the solid AB is equal to the solid CD. [V. 9]",
+        "cs": "Proto také AB : CV = CD : CV; tedy AB, CD mají k CV týž poměr. Tedy těleso AB = CD.",
+        "cs_mod": "Proto také AB : CV = CD : CV; obě tělesa AB i CD mají tedy k tělesu CV týž poměr. Z toho plyne, že těleso AB je rovno tělesu CD (V.9).",
+        "step": 15,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@14",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "kai hōs ara to AB stereon pros to GPH stereon, houtōs to GD stereon pros to GPH stereon; hekateron ara tōn AB, GD pros to GPH ton auton echei logon. ison ara esti to AB stereon tōi GD stereōi hoper edei deixai.",
+        "claim": "Proto také AB : CV = CD : CV; obě tělesa AB i CD mají tedy k tělesu CV týž poměr. Z toho plyne, že…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:VC"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planePerp",
+          "parallelepiped"
+        ],
+        "grc": "μὴ ἔστωσαν δὴ αἱ ἐφεστηκυῖαι αἱ ΖΕ, ΒΛ, ΗΑ, ΘΚ, ΞΝ, ΔΟ, ΜΓ, ΡΠ πρὸς ὀρθὰς ταῖς βάσεσιν αὐτῶν, καὶ ἤχθωσαν ἀπὸ τῶν Ζ, Η, Β, Κ, Ξ, Μ, Δ, Ρ σημείων ἐπὶ τὰ διὰ τῶν ΕΘ, ΝΠ ἐπίπεδα κάθετοι καὶ συμβαλλέτωσαν τοῖς ἐπιπέδοις κατὰ τὰ Σ, Τ, Υ, Φ, Χ, Ψ, Ω, #2, καὶ συμπεπληρώσθω τὰ ΖΦ, ΞΩ στερεά· λέγω, ὅτι καὶ οὕτως ἴσων ὄντων τῶν ΑΒ, ΓΔ στερεῶν ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν, καί ἐστιν ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΓΔ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος.",
+        "en": "Now let the sides which stand up, FE, BL, GA, HK, ON, DP, MC, RQ, not be at right angles to their bases; let perpendiculars be drawn from the points F, G, B, K, O, M, D, R to the planes through EH, NQ, and let them meet the planes at S, T, U, V, W, X, Y, a, and let the solids FV, Oa be completed; I say that, in this case too, if the solids AB, CD are equal, the bases are reciprocally proportional to the heights, that is, as the base EH is to the base NQ, so is the height of the solid CD to the height of the solid AB.",
+        "cs": "Nebuďte již přímky zvýšené FE, BL, GA, HK a ON, DP, MC, RQ na základnách jejich kolmo, i veďme z bodův F, G, B, K a O, M, D, R na roviny EH, NQ kolmice, a stýkejte se s rovinami v bodech S, T, U, V a X, Y, Z, m, a doplňme tělesa FV, OZ; pravím, že i tak, jest-li AB = CD, základny mají se k sobě obráceným poměrem výšek, a to EH k NQ jako výška tělesa CD k výšce tělesa AB.",
+        "cs_mod": "Nyní nechť boční hrany FE, BL, GA, HK a ON, DP, MC, RQ nejsou kolmé k jejich základnám. Spusťme z bodů F, G, B, K a O, M, D, R kolmice na roviny základen EH a NQ, nechť protínají tyto roviny v bodech S, T, U, V, W, X, Y, a, a doplňme tělesa FV a Oa. Tvrdím, že i v tomto případě, jsou-li tělesa AB a CD rovna, jsou základny nepřímo úměrné výškám, tj. základna EH k základně NQ je jako výška tělesa CD k výšce tělesa AB.",
+        "step": 16,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "mē estōsan dē hai ephestēkyiai hai ZE, BL, ĒA, THK, XN, DO, MG, RP pros orthas tais basesin autōn, kai ēchthōsan apo tōn Z, Ē, B, K, X, M, D, R sēmeiōn epi ta dia tōn ETH, NP epipeda kathetoi kai symballetōsan tois epipedois kata ta S, T, Y, PH, CH, PS, Ō, #2, kai sympeplērōsthō ta ZPH, XŌ sterea; legō, hoti kai houtōs isōn ontōn tōn AB, GD stereōn antipeponthasin hai baseis tois hypsesin, kai estin hōs hē ETH basis pros tēn NP basin, houtōs to tou GD stereou hypsos pros to tou AB stereou hypsos.",
+        "claim": "Nyní nechť boční hrany FE, BL, GA, HK a ON, DP, MC, RQ nejsou kolmé k jejich základnám. Spusťme z…",
+        "focus": [
+          "seg:AB",
+          "seg:AG",
+          "seg:CD",
+          "seg:CM",
+          "seg:EF",
+          "seg:EH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἐπεὶ ἴσον ἐστὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ, ἀλλὰ τὸ μὲν ΑΒ τῷ ΒΤ ἐστιν ἴσον· ἐπί τε γὰρ τῆς αὐτῆς βάσεώς εἰσι τῆς ΖΚ καὶ ὑπὸ τὸ αὐτὸ ὕψος ὧν αἱ ἐφεστῶσαι οὐκ εἰσὶν ἐπὶ τῶν αὐτῶν εὐθειῶν· τὸ δὲ ΓΔ στερεὸν τῷ ΔΨ ἐστιν ἴσον· ἐπί τε γὰρ πάλιν τῆς αὐτῆς βάσεώς εἰσι τῆς ΡΞ καὶ ὑπὸ τὸ αὐτὸ ὕψος ὧν αἱ ἐφεστῶσαι οὐκ εἰσὶν ἐπὶ τῶν αὐτῶν εὐθειῶν· καὶ τὸ ΒΤ ἄρα στερεὸν τῷ ΔΨ στερεῷ ἴσον ἐστίν",
+        "en": "Since the solid AB is equal to the solid CD, while AB is equal to BT, for they are on the same base FK and of the same height; [XI. 29, 30] and the solid CD is equal to DX, for they are again on the same base RO and of the same height; [id.] therefore the solid BT is also equal to the solid DX.",
+        "cs": "Ježto AB = CD, avšak AB = BT, neboť mají touž základnu FK a touž výšku, a CD = DY, neboť opět mají touž základnu RO a touž výšku; tedy BT = DY.",
+        "cs_mod": "Protože těleso AB = CD, přičemž AB = BT (leží na téže základně FK a mají tutéž výšku, XI.29, XI.30) a těleso CD = DX (leží na téže základně RO a mají tutéž výšku, XI.29, XI.30), je také těleso BT rovno tělesu DX.",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@17",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "epei ison esti to AB stereon tōi GD stereōi, alla to men AB tōi BT estin ison; epi te gar tēs autēs baseōs eisi tēs ZK kai hypo to auto hypsos hōn hai ephestōsai ouk eisin epi tōn autōn eutheiōn; to de GD stereon tōi DPS estin ison; epi te gar palin tēs autēs baseōs eisi tēs RX kai hypo to auto hypsos hōn hai ephestōsai ouk eisin epi tōn autōn eutheiōn; kai to BT ara stereon tōi DPS stereōi ison estin",
+        "claim": "Protože těleso AB = CD, přičemž AB = BT (leží na téže základně FK a mají tutéž výšku, XI.29, XI.30) a…",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "ratioTrans"
+        ],
+        "grc": "τῶν δὲ ἴσων στερεῶν παραλληλεπιπέδων, ὧν τὰ ὕψη πρὸς ὀρθάς ἐστι ταῖς βάσεσιν αὐτῶν, ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν. ἔστιν ἄρα ὡς ἡ ΖΚ βάσις πρὸς τὴν ΞΡ βάσιν, οὕτως τὸ τοῦ ΔΨ στερεοῦ ὕψος πρὸς τὸ τοῦ ΒΤ στερεοῦ ὕψος. ἴση δὲ ἡ μὲν ΖΚ βάσις τῇ ΕΘ βάσει, ἡ δὲ ΞΡ βάσις τῇ ΝΠ βάσει· ἔστιν ἄρα ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΔΨ στερεοῦ ὕψος πρὸς τὸ τοῦ ΒΤ στερεοῦ ὕψος.",
+        "en": "Therefore, as the base FK is to the base OR, so is the height of the solid DX to the height of the solid BT. [Part 1.] But the base FK is equal to the base EH, and the base OR to the base NQ; therefore, as the base EH is to the base NQ, so is the height of the solid DX to the height of the solid BT.",
+        "cs": "Pročež FK má se k OR jako výška tělesa DY k výšce tělesa BT. Avšak FK = EH a OR = NQ; tedy základna EH má se k základně NQ jako výška tělesa DY k výšce tělesa BT.",
+        "cs_mod": "U kolmých rovnoběžnostěnů tedy podle první části důkazu platí, že základna FK k základně OR je jako výška tělesa DX k výšce tělesa BT. Avšak základna FK = EH a základna OR = NQ; tedy základna EH k základně NQ je jako výška tělesa DX k výšce tělesa BT.",
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@17",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "tōn de isōn stereōn parallēlepipedōn, hōn ta hypsē pros orthas esti tais basesin autōn, antipeponthasin hai baseis tois hypsesin. estin ara hōs hē ZK basis pros tēn XR basin, houtōs to tou DPS stereou hypsos pros to tou BT stereou hypsos. isē de hē men ZK basis tēi ETH basei, hē de XR basis tēi NP basei; estin ara hōs hē ETH basis pros tēn NP basin, houtōs to tou DPS stereou hypsos pros to tou BT stereou hypsos.",
+        "claim": "U kolmých rovnoběžnostěnů tedy podle první části důkazu platí, že základna FK k základně OR je jako…",
+        "focus": [
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τὰ δʼ αὐτὰ ὕψη ἐστὶ τῶν ΔΨ, ΒΤ στερεῶν καὶ τῶν ΔΓ, ΒΑ· ἔστιν ἄρα ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΔΓ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος. τῶν ΑΒ, ΓΔ ἄρα στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν.",
+        "en": "But the solids DX, BT and the solids DC, BA have the same heights respectively; therefore, as the base EH is to the base NQ, so is the height of the solid DC to the height of the solid AB. Therefore in the parallelepipedal solids AB, CD the bases are reciprocally proportional to the heights.",
+        "cs": "Tělesa však DY s DC a BT s BA mají touž výšku; pročež EH má se k NQ jako výška tělesa DC k výšce tělesa AB. Tedy základny rovnoběžnostěnův AB, CD mají se k sobě obráceným poměrem výšek.",
+        "cs_mod": "Tělesa DX, BT mají však stejné výšky jako tělesa DC, BA; proto základna EH k základně NQ je jako výška tělesa DC k výšce tělesa AB. U rovnoběžnostěnů AB a CD jsou tedy základny nepřímo úměrné výškám.",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@17",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "ta d' auta hypsē esti tōn DPS, BT stereōn kai tōn DG, BA; estin ara hōs hē ETH basis pros tēn NP basin, houtōs to tou DG stereou hypsos pros to tou AB stereou hypsos. tōn AB, GD ara stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin.",
+        "claim": "Tělesa DX, BT mají však stejné výšky jako tělesa DC, BA; proto základna EH k základně NQ je jako…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "πάλιν δὴ τῶν ΑΒ, ΓΔ στερεῶν παραλληλεπιπέδων ἀντιπεπονθέτωσαν αἱ βάσεις τοῖς ὕψεσιν, καὶ ἔστω ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΓΔ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος· λέγω, ὅτι ἴσον ἐστὶ τὸ ΑΒ στερεὸν τῷ ΓΔ στερεῷ.",
+        "en": "Again, in the parallelepipedal solids AB, CD let the bases be reciprocally proportional to the heights, that is, as the base EH is to the base NQ, so let the height of the solid CD be to the height of the solid AB; I say that the solid AB is equal to the solid CD.",
+        "cs": "Mějte se již naopak základny rovnoběžnostěnův AB, CD k sobě obráceným poměrem výšek, a to základna EH měj se k NQ jako výška tělesa CD k výšce tělesa AB; pravím, že těleso AB = CD.",
+        "cs_mod": "Naopak nechť jsou u kosých rovnoběžnostěnů AB a CD základny nepřímo úměrné výškám, tj. základna EH k základně NQ nechť je jako výška tělesa CD k výšce tělesa AB; tvrdím, že těleso AB je rovno tělesu CD.",
+        "step": 20,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "palin dē tōn AB, GD stereōn parallēlepipedōn antipeponthetōsan hai baseis tois hypsesin, kai estō hōs hē ETH basis pros tēn NP basin, houtōs to tou GD stereou hypsos pros to tou AB stereou hypsos; legō, hoti ison esti to AB stereon tōi GD stereōi.",
+        "claim": "Naopak nechť jsou u kosých rovnoběžnostěnů AB a CD základny nepřímo úměrné výškám, tj. základna EH k…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "ratioTrans"
+        ],
+        "grc": "τῶν γὰρ αὐτῶν κατασκευασθέντων, ἐπεί ἐστιν ὡς ἡ ΕΘ βάσις πρὸς τὴν ΝΠ βάσιν, οὕτως τὸ τοῦ ΓΔ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος, ἴση δὲ ἡ μὲν ΕΘ βάσις τῇ ΖΚ βάσει, ἡ δὲ ΝΠ τῇ ΞΡ, ἔστιν ἄρα ὡς ἡ ΖΚ βάσις πρὸς τὴν ΞΡ βάσιν, οὕτως τὸ τοῦ ΓΔ στερεοῦ ὕψος πρὸς τὸ τοῦ ΑΒ στερεοῦ ὕψος. τὰ δʼ αὐτὰ ὕψη ἐστὶ τῶν ΑΒ, ΓΔ στερεῶν καὶ τῶν ΒΤ, ΔΨ· ἔστιν ἄρα ὡς ἡ ΖΚ βάσις πρὸς τὴν ΞΡ βάσιν, οὕτως τὸ τοῦ ΔΨ στερεοῦ ὕψος πρὸς τὸ τοῦ ΒΤ στερεοῦ ὕψος.",
+        "en": "For, with the same construction, since, as the base EH is to the base NQ, so is the height of the solid CD to the height of the solid AB, while the base EH is equal to the base FK, and NQ to OR, therefore, as the base FK is to the base OR, so is the height of the solid CD to the height of the solid AB. But the solids AB, CD and BT, DX have the same heights respectively; therefore, as the base FK is to the base OR, so is the height of the solid DX to the height of the solid BT.",
+        "cs": "Neboť, vykonáme-li touž úpravu, ježto EH má se k NQ jako výška tělesa CD k výšce tělesa AB a EH = FK, jakož i NQ = OR; tedy FK má se k OR jako výška tělesa CD k výšce tělesa AB. Avšak tělesa AB s BT a CD s DY mají touž výšku; pročež FK má se k OR jako výška tělesa DY k výšce tělesa BT.",
+        "cs_mod": "Provedeme-li tutéž konstrukci, pak z toho, že EH : NQ jako výška tělesa CD k výšce tělesa AB a EH = FK, NQ = OR, plyne, že základna FK k základně OR je jako výška tělesa CD k výšce tělesa AB. Tělesa AB, CD mají však stejné výšky jako tělesa BT, DX; proto základna FK k základně OR je jako výška tělesa DX k výšce tělesa BT.",
+        "step": 21,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@21",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "tōn gar autōn kataskeuasthentōn, epei estin hōs hē ETH basis pros tēn NP basin, houtōs to tou GD stereou hypsos pros to tou AB stereou hypsos, isē de hē men ETH basis tēi ZK basei, hē de NP tēi XR, estin ara hōs hē ZK basis pros tēn XR basin, houtōs to tou GD stereou hypsos pros to tou AB stereou hypsos. ta d' auta hypsē esti tōn AB, GD stereōn kai tōn BT, DPS; estin ara hōs hē ZK basis pros tēn XR basin, houtōs to tou DPS stereou hypsos pros to tou BT stereou hypsos.",
+        "claim": "Provedeme-li tutéž konstrukci, pak z toho, že EH : NQ jako výška tělesa CD k výšce tělesa AB a EH =…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:EH",
+          "seg:NQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τῶν ΒΤ, ΔΨ ἄρα στερεῶν παραλληλεπιπέδων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν ὧν δὲ στερεῶν παραλληλεπιπέδων τὰ ὕψη πρὸς ὀρθάς ἐστι ταῖς βάσεσιν αὐτῶν, ἀντιπεπόνθασι δὲ αἱ βάσεις τοῖς ὕψεσιν, ἴσα ἐστὶν ἐκεῖνα· ἴσον ἄρα ἐστὶ τὸ ΒΤ στερεὸν τῷ ΔΨ στερεῷ. ἀλλὰ τὸ μὲν ΒΤ τῷ ΒΑ ἴσον ἐστίν· ἐπί τε γὰρ τῆς αὐτῆς βάσεως εἰσι τῆς ΖΚ καὶ ὑπὸ τὸ αὐτὸ ὕψος ὧν αἱ ἐφεστῶσαι οὐκ εἰσὶν ἐπὶ τῶν αὐτῶν εὐθειῶν. τὸ δὲ ΔΨ στερεὸν τῷ ΔΓ στερεῷ ἴσον ἐστίν ἐπί τε γὰρ πάλιν τῆς αὐτῆς βάσεώς εἰσι τῆς ΞΡ καὶ ὑπὸ τὸ αὐτὸ ὕψος καὶ οὐκ ἐν ταῖς αὐταῖς εὐθείαις.",
+        "en": "Therefore in the parallelepipedal solids BT, DX the bases are reciprocally proportional to the heights; therefore the solid BT is equal to the solid DX. [Part 1.] But BT is equal to BA, for they are on the same base FK and of the same height; [XI. 29, 30] and the solid DX is equal to the solid DC. [id.]",
+        "cs": "Tedy základny rovnoběžnostěnů BT, DY mají se k sobě obráceným poměrem výšek; pročež těleso BT = DY. Avšak BT = BA, neboť mají touž základnu FK a touž výšku. A těleso DY = DC;",
+        "cs_mod": "U kolmých rovnoběžnostěnů BT a DX jsou tedy základny nepřímo úměrné výškám, a proto podle první části důkazu platí BT = DX. Avšak BT = BA (na téže základně FK a o téže výšce, XI.29, XI.30) a rovněž těleso DX = DC (XI.29, XI.30).",
+        "step": 22,
+        "geom_step": 2,
+        "orig_group": "XI.34#proof@21",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "tōn BT, DPS ara stereōn parallēlepipedōn antipeponthasin hai baseis tois hypsesin hōn de stereōn parallēlepipedōn ta hypsē pros orthas esti tais basesin autōn, antipeponthasi de hai baseis tois hypsesin, isa estin ekeina; ison ara esti to BT stereon tōi DPS stereōi. alla to men BT tōi BA ison estin; epi te gar tēs autēs baseōs eisi tēs ZK kai hypo to auto hypsos hōn hai ephestōsai ouk eisin epi tōn autōn eutheiōn. to de DPS stereon tōi DG stereōi ison estin epi te gar palin tēs autēs baseōs eisi tēs XR kai hypo to auto hypsos kai ouk en tais autais eutheiais.",
+        "claim": "U kolmých rovnoběžnostěnů BT a DX jsou tedy základny nepřímo úměrné výškám, a proto podle první části…",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "καὶ τὸ ΑΒ ἄρα στερεὸν τῷ ΓΔ στερεῷ ἐστιν ἴσον· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore the solid AB is also equal to the solid CD. Q. E. D.",
+        "cs": "tedy jest i těleso AB = CD; což právě bylo dokázati.",
+        "cs_mod": "Proto je také těleso AB rovno tělesu CD, což bylo třeba dokázat.",
+        "step": 23,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.34)",
+        "grc_lat": "kai to AB ara stereon tōi GD stereōi estin ison; hoper edei deixai.",
+        "claim": "Proto je také těleso AB rovno tělesu CD, což bylo třeba dokázat.",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      }
+    ],
+    "id": "XI.34",
+    "book": 11,
+    "roman": "XXXIV",
+    "title_en": "In equal parallelepipedal solids the bases are reciprocally proportional to the heights; and those parallelepipedal solids in which the bases are reciprocally proportional to the heights are equal.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:V",
+        "pt:W",
+        "pt:X",
+        "pt:Y"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AG",
+        "seg:CD",
+        "seg:CM",
+        "seg:CT",
+        "seg:EF",
+        "seg:EH",
+        "seg:HK",
+        "seg:LB",
+        "seg:MQ",
+        "seg:NO",
+        "seg:NQ",
+        "seg:PD",
+        "seg:QR",
+        "seg:TQ",
+        "seg:VC"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": []
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.32",
+        "V.7",
+        "XI.25",
+        "VI.1",
+        "XI.31",
+        "V.9",
+        "XI.29"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.9–13 (rovnoběžnostěny a hranoly)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  }
+]

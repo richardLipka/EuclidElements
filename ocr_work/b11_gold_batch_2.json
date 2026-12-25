@@ -1,0 +1,1072 @@
+[
+  {
+    "number": 5,
+    "title_cs": "Když se přímka na třech přímkách navzájem se stýkajících ve společném průseku postaví kolmo, ty tři přímky jsou v jediné rovině.",
+    "footnotes": [
+      "Tato věta je přímým důsledkem kritéria kolmosti přímky k rovině (XI.4) a jednoznačnosti kolmice vztyčené v jedné rovině k téže přímce (I.11): leží-li přímky BC a BF obě v rovině ABF a svírají s AB pravé úhly na téže straně, musí splynout.",
+      "Věta XI.5 je klíčová pro důkaz následující věty XI.6 (rovnoběžnost dvou kolmic k téže rovině), kde umožňuje prokázat koplanaritu tří přímek BD, DA, DC.",
+      "Moderně lze větu formulovat vektorově: všechny směry kolmé k nenulovému vektoru AB v trojrozměrném prostoru tvoří dvourozměrný podprostor (jedinou rovinu kolmou k AB)."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ἐὰν εὐθεῖα τρισὶν εὐθείαις ἁπτομέναις ἀλλήλων πρὸς ὀρθὰς ἐπὶ τῆς κοινῆς τομῆς ἐπισταθῇ, αἱ τρεῖς εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ.",
+        "en": "If a straight line be set up at right angles to three straight lines which meet one another, at their common point of section, the three straight lines are in one plane.",
+        "cs": "Když se přímka na třech přímkách navzájem se stýkajících ve společném průseku postaví kolmo, ty tři přímky jsou v jediné rovině.",
+        "cs_mod": "Je-li přímka kolmá ke třem navzájem se protínajícím přímkám v jejich společném průsečíku, leží tyto tři přímky v jedné rovině.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.5)",
+        "grc_lat": "ean eutheia trisin eutheiais haptomenais allēlōn pros orthas epi tēs koinēs tomēs epistathēi, hai treis eutheiai en heni eisin epipedōi.",
+        "claim": "Je-li přímka kolmá ke třem navzájem se protínajícím přímkám v jejich společném průsečíku, leží tyto…",
+        "focus": [
+          "seg:AB",
+          "seg:B",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "εὐθεῖα γάρ τις ἡ ΑΒ τρισὶν εὐθείαις ταῖς ΒΓ, ΒΔ, ΒΕ πρὸς ὀρθὰς ἐπὶ τῆς κατὰ τὸ Β ἁφῆς ἐφεστάτω·",
+        "en": "For let a straight line AB be set up at right angles to the three straight lines BC, BD, BE, at their point of meeting at B;",
+        "cs": "Nuže postavme nějakou přímku AB na třech přímkách BC, BD, BE ve styčném bodě B kolmo;",
+        "cs_mod": "Nechť je přímka AB kolmá ke třem přímkám BC, BD, BE v jejich společném bodě B;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "eutheia gar tis hē AB trisin eutheiais tais BG, BD, BE pros orthas epi tēs kata to B haphēs ephestatō;",
+        "claim": "Nechť je přímka AB kolmá ke třem přímkám BC, BD, BE v jejich společném bodě B;",
+        "focus": [
+          "seg:AB",
+          "seg:B",
+          "seg:BC",
+          "seg:BD",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "λέγω, ὅτι αἱ ΒΓ, ΒΔ, ΒΕ ἐν ἑνί εἰσιν ἐπιπέδῳ.",
+        "en": "I say that BC, BD, BE are in one plane.",
+        "cs": "pravím, že BC, BD, BE jsou v jediné rovině.",
+        "cs_mod": "tvrdím, že přímky BC, BD, BE leží v jedné rovině.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti hai BG, BD, BE en heni eisin epipedōi.",
+        "claim": "tvrdím, že přímky BC, BD, BE leží v jedné rovině.",
+        "focus": [
+          "seg:BC",
+          "seg:BD",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "ruler"
+        ],
+        "grc": "μὴ γάρ, ἀλλʼ εἰ δυνατόν, ἔστωσαν αἱ μὲν ΒΔ, ΒΕ ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ, ἡ δὲ ΒΓ ἐν μετεωροτέρῳ, καὶ ἐκβεβλήσθω τὸ διὰ τῶν ΑΒ, ΒΓ ἐπίπεδον· κοινὴν δὴ τομὴν ποιήσει ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ εὐθεῖαν. ποιείτω τὴν ΒΖ.",
+        "en": "For suppose they are not, but, if possible, let BD, BE be in the plane of reference and BC in one more elevated; let the plane through AB, BC be produced; it will thus make, as common section in the plane of reference, a straight line. [XI. 3] Let it make BF.",
+        "cs": "Nuže nebuďte, nýbrž, možno-li, buďte BD, BE v rovině položené, BC však ve zvýšené, a proložme přímkami AB, BC rovinu; bude zajisté společným průsekem v položené rovině přímka (XI. III.). Budiž jí BF.",
+        "cs_mod": "Kdyby tomu tak nebylo, nechť leží přímky BD, BE v základní rovině a přímka BC v jiné, výše položené rovině; proložme přímkami AB, BC rovinu. Ta protne základní rovinu ve společné přímce (XI.3); nechť je touto průsečnicí přímka BF.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XI.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 4,
+        "op_label": "Důkaz (a · 1/4)",
+        "grc_lat": "mē gar, all' ei dynaton, estōsan hai men BD, BE en tōi hypokeimenōi epipedōi, hē de BG en meteōroterōi, kai ekbeblēsthō to dia tōn AB, BG epipedon; koinēn dē tomēn poiēsei en tōi hypokeimenōi epipedōi eutheian. poieitō tēn BZ.",
+        "claim": "Kdyby tomu tak nebylo, nechť leží přímky BD, BE v základní rovině a přímka BC v jiné, výše položené…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BD",
+          "seg:BE",
+          "seg:BF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ἐν ἑνὶ ἄρα εἰσὶν ἐπιπέδῳ τῷ διηγμένῳ διὰ τῶν ΑΒ, ΒΓ αἱ τρεῖς εὐθεῖαι αἱ ΑΒ, ΒΓ, ΒΖ. καὶ ἐπεὶ ἡ ΑΒ ὀρθή ἐστι πρὸς ἑκατέραν τῶν ΒΔ, ΒΕ, καὶ τῷ διὰ τῶν ΒΔ, ΒΕ ἄρα ἐπιπέδῳ ὀρθή ἐστιν ἡ ΑΒ. τὸ δὲ διὰ τῶν ΒΔ, ΒΕ ἐπίπεδον τὸ ὑποκείμενόν ἐστιν· ἡ ΑΒ ἄρα ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον.",
+        "en": "Therefore the three straight lines AB, BC, BF are in one plane, namely that drawn through AB, BC. Now, since AB is at right angles to each of the straight lines BD, BE, therefore AB is also at right angles to the plane through BD, BE. [XI. 4] But the plane through BD, BE is the plane of reference; therefore AB is at right angles to the plane of reference.",
+        "cs": "Pročež jsou v jediné rovině, proložené přímkami AB, BC, tři přímky AB, BC, BF. A ježto AB jest na BD i BE kolmo, tedy jest AB kolmo také na rovině přímek BD, BE. Rovina pak přímek BD, BE jest položená; pročež AB jest kolmo na rovině položené.",
+        "cs_mod": "Tři přímky AB, BC, BF tedy leží v jedné rovině proložené přímkami AB, BC. Protože je přímka AB kolmá k oběma přímkám BD, BE, je AB kolmá také k rovině určené přímkami BD, BE (XI.4). Tato rovina je však základní rovinou, takže přímka AB je kolmá k základní rovině.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 4,
+        "op_label": "Důkaz (b · 2/4)",
+        "grc_lat": "en heni ara eisin epipedōi tōi diēgmenōi dia tōn AB, BG hai treis eutheiai hai AB, BG, BZ. kai epei hē AB orthē esti pros hekateran tōn BD, BE, kai tōi dia tōn BD, BE ara epipedōi orthē estin hē AB. to de dia tōn BD, BE epipedon to hypokeimenon estin; hē AB ara orthē esti pros to hypokeimenon epipedon.",
+        "claim": "Tři přímky AB, BC, BF tedy leží v jedné rovině proložené přímkami AB, BC. Protože je přímka AB kolmá…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:BD",
+          "seg:BE",
+          "seg:BF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ὥστε καὶ πρὸς πάσας τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας ἡ ΑΒ. ἅπτεται δὲ αὐτῆς ἡ ΒΖ οὖσα ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ· ἡ ἄρα ὑπὸ ΑΒΖ γωνία ὀρθή ἐστιν.",
+        "en": "Thus AB will also make right angles with all the straight lines which meet it and are in the plane of reference. [XI. Def. 3] But BF which is in the plane of reference meets it; therefore the angle ABF is right.",
+        "cs": "A tak i se všemi přímkami s ní se stýkajícími a jsoucími v té položené rovině činiti bude AB pravé úhly. Stýká pak se s ní BF, jsouc v rovině položené; tedy ∠ABF = R.",
+        "cs_mod": "Proto svírá přímka AB pravé úhly se všemi přímkami základní roviny, které ji protínají (Def.XI.3). Přímka BF leží v základní rovině a protíná AB, takže úhel ABF je pravý.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 4,
+        "op_label": "Důkaz (c · 3/4)",
+        "grc_lat": "hōste kai pros pasas tas haptomenas autēs eutheias kai ousas en tōi hypokeimenōi epipedōi orthas poiēsei gōnias hē AB. haptetai de autēs hē BZ ousa en tōi hypokeimenōi epipedōi; hē ara hypo ABZ gōnia orthē estin.",
+        "claim": "Proto svírá přímka AB pravé úhly se všemi přímkami základní roviny, které ji protínají (Def.XI.3).…",
+        "focus": [
+          "tri:ABF",
+          "seg:AB",
+          "seg:BF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp",
+          "perpAt"
+        ],
+        "grc": "ὑπόκειται δὲ καὶ ἡ ὑπὸ ΑΒΓ ὀρθή· ἴση ἄρα ἡ ὑπὸ ΑΒΖ γωνία τῇ ὑπὸ ΑΒΓ. καί εἰσιν ἐν ἑνὶ ἐπιπέδῳ· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα ἡ ΒΓ εὐθεῖα ἐν μετεωροτέρῳ ἐστὶν ἐπιπέδῳ· αἱ τρεῖς ἄρα εὐθεῖαι αἱ ΒΓ, ΒΔ, ΒΕ ἐν ἑνί εἰσιν ἐπιπέδῳ.",
+        "en": "But, by hypothesis, the angle ABC is also right; therefore the angle ABF is equal to the angle ABC. And they are in one plane: which is impossible. Therefore the straight line BC is not in a more elevated plane; therefore the three straight lines BC, BD, BE are in one plane.",
+        "cs": "Dáno však, že též ∠ABC = R; pročež ∠ABF = ∠ABC. A jsou v jediné rovině; což právě jest nemožné. Tedy přímka BC není v rovině zvýšené; pročež tři přímky BC, BD, BE jsou v jediné rovině.",
+        "cs_mod": "Podle předpokladu je však pravý také úhel ABC; proto se úhel ABF rovná úhlu ABC, a přitom leží oba v jedné rovině (ABF), což je nemožné. Přímka BC tedy neleží mimo základní rovinu; všechny tři přímky BC, BD, BE proto leží v jedné rovině.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.5#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 4,
+        "op_label": "Důkaz (d · 4/4)",
+        "grc_lat": "hypokeitai de kai hē hypo ABG orthē; isē ara hē hypo ABZ gōnia tēi hypo ABG. kai eisin en heni epipedōi; hoper estin adynaton. ouk ara hē BG eutheia en meteōroterōi estin epipedōi; hai treis ara eutheiai hai BG, BD, BE en heni eisin epipedōi.",
+        "claim": "Podle předpokladu je však pravý také úhel ABC; proto se úhel ABF rovná úhlu ABC, a přitom leží oba v…",
+        "focus": [
+          "tri:ABC",
+          "tri:ABF",
+          "seg:BC",
+          "seg:BD",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ἐὰν ἄρα εὐθεῖα τρισὶν εὐθείαις ἁπτομέναις ἀλλήλων ἐπὶ τῆς ἁφῆς πρὸς ὀρθὰς ἐπισταθῇ, αἱ τρεῖς εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore, if a straight line be set up at right angles to three straight lines, at their point of meeting, the three straight lines are in one plane. Q. E. D.",
+        "cs": "Když se tedy přímka na třech přímkách navzájem se stýkajících ve styčném bodě postaví kolmo, ty tři přímky jsou v jediné rovině; což právě bylo dokázati.",
+        "cs_mod": "Je-li tedy přímka kolmá ke třem navzájem se protínajícím přímkám v jejich společném bodě, leží tyto tři přímky v jedné rovině, což bylo třeba dokázat.",
+        "step": 7,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.5)",
+        "grc_lat": "ean ara eutheia trisin eutheiais haptomenais allēlōn epi tēs haphēs pros orthas epistathēi, hai treis eutheiai en heni eisin epipedōi; hoper edei deixai.",
+        "claim": "Je-li tedy přímka kolmá ke třem navzájem se protínajícím přímkám v jejich společném bodě, leží tyto…",
+        "focus": [
+          "seg:AB",
+          "seg:B",
+          "seg:BC"
+        ]
+      }
+    ],
+    "id": "XI.5",
+    "book": 11,
+    "roman": "V",
+    "title_en": "If a straight line be set up at right angles to three straight lines which meet one another, at their common point of section, the three straight lines are in one plane.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:B",
+        "seg:BC",
+        "seg:BD",
+        "seg:BE",
+        "seg:BF"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:ABF"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.3",
+        "XI.4",
+        "Def.XI.3"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.3–8 (kolmost a rovnoběžnost v prostoru)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 6,
+    "title_cs": "Když jsou dvě přímky na téže rovině kolmo, ty přímky budou rovnoběžné.",
+    "footnotes": [
+      "Aby Eukleidés mohl použít planimetrické kritérium rovnoběžnosti (I.28), musí nejprve dokázat, že přímky AB a CD leží v téže rovině (nejsou mimoběžné). K tomu sestrojí pomocnou kolmici DE = AB v základní rovině a dvěma shodnostmi trojúhelníků (I.4 a I.8) ukáže, že ED ⊥ DA.",
+      "Obrácení této věty tvoří věta XI.8: jsou-li dvě přímky rovnoběžné a jedna z nich je kolmá k rovině, je k téže rovině kolmá i druhá."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "planePerp",
+          "parallel"
+        ],
+        "grc": "ἐὰν δύο εὐθεῖαι τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ὦσιν, παράλληλοι ἔσονται αἱ εὐθεῖαι.",
+        "en": "If two straight lines be at right angles to the same plane, the straight lines will be parallel.",
+        "cs": "Když jsou dvě přímky na téže rovině kolmo, ty přímky budou rovnoběžné.",
+        "cs_mod": "Jsou-li dvě přímky kolmé k téže rovině, jsou navzájem rovnoběžné.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.6)",
+        "grc_lat": "ean dyo eutheiai tōi autōi epipedōi pros orthas ōsin, parallēloi esontai hai eutheiai.",
+        "claim": "Jsou-li dvě přímky kolmé k téže rovině, jsou navzájem rovnoběžné.",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:AE"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "δύο γὰρ εὐθεῖαι αἱ ΑΒ, ΓΔ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς ἔστωσαν·",
+        "en": "For let the two straight lines AB, CD be at right angles to the plane of reference;",
+        "cs": "Nuže buďte dvě přímky AB, CD na položené rovině kolmo;",
+        "cs_mod": "Nechť jsou dvě přímky AB, CD kolmé k základní rovině;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "dyo gar eutheiai hai AB, GD tōi hypokeimenōi epipedōi pros orthas estōsan;",
+        "claim": "Nechť jsou dvě přímky AB, CD kolmé k základní rovině;",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallel"
+        ],
+        "grc": "λέγω, ὅτι παράλληλός ἐστιν ἡ ΑΒ τῇ ΓΔ.",
+        "en": "I say that AB is parallel to CD.",
+        "cs": "pravím, že AB ∥ CD.",
+        "cs_mod": "tvrdím, že přímka AB je rovnoběžná s přímkou CD.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti parallēlos estin hē AB tēi GD.",
+        "claim": "tvrdím, že přímka AB je rovnoběžná s přímkou CD.",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "perpAt",
+          "transferSeg"
+        ],
+        "grc": "συμβαλλέτωσαν γὰρ τῷ ὑποκειμένῳ ἐπιπέδῳ κατὰ τὰ Β, Δ σημεῖα, καὶ ἐπεζεύχθω ἡ ΒΔ εὐθεῖα, καὶ ἤχθω τῇ ΒΔ πρὸς ὀρθὰς ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ἡ ΔΕ, καὶ κείσθω τῇ ΑΒ ἴση ἡ ΔΕ, καὶ ἐπεζεύχθωσαν αἱ ΒΕ, ΑΕ, ΑΔ.",
+        "en": "For let them meet the plane of reference at the points B, D, let the straight line BD be joined, let DE be drawn, in the plane of reference, at right angles to BD, let DE be made equal to AB, and let BE, AE, AD be joined.",
+        "cs": "Nuže sbíhejte se s položenou rovinou v bodech B, D, i veďme spojnici BD a zřiďme na položené rovině DE ⊥ BD a budiž DE = AB a veďme spojnice BE, AE, AD.",
+        "cs_mod": "Nechť tyto přímky protínají základní rovinu v bodech B a D. Spojme body B a D úsečkou BD, v základní rovině vztyčme k BD kolmici DE o délce DE = AB a spojme úsečkami BE, AE, AD.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "symballetōsan gar tōi hypokeimenōi epipedōi kata ta B, D sēmeia, kai epezeuchthō hē BD eutheia, kai ēchthō tēi BD pros orthas en tōi hypokeimenōi epipedōi hē DE, kai keisthō tēi AB isē hē DE, kai epezeuchthōsan hai BE, AE, AD.",
+        "claim": "Nechť tyto přímky protínají základní rovinu v bodech B a D. Spojme body B a D úsečkou BD, v základní…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:AE",
+          "seg:B",
+          "seg:BD",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ ΑΒ ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας. ἅπτεται δὲ τῆς ΑΒ ἑκατέρα τῶν ΒΔ, ΒΕ οὖσα ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ· ὀρθὴ ἄρα ἐστὶν ἑκατέρα τῶν ὑπὸ ΑΒΔ, ΑΒΕ γωνιῶν. διὰ τὰ αὐτὰ δὴ καὶ ἑκατέρα τῶν ὑπὸ ΓΔΒ, ΓΔΕ ὀρθή ἐστιν.",
+        "en": "Now, since AB is at right angles to the plane of reference, it will also make right angles with all the straight lines which meet it and are in the plane of reference. [XI. Def. 3] But each of the straight lines BD, BE is in the plane of reference and meets AB; therefore each of the angles ABD, ABE is right. For the same reason each of the angles CDB, CDE is also right.",
+        "cs": "A ježto AB jest na položené rovině kolmo, také se všemi přímkami s ní se stýkajícími a jsoucími v položené rovině bude činiti úhly pravé. Stýkají pak se s AB i BD i BE, jsouce v položené rovině; pročež ∠ABD = ∠ABE = R. Z téže příčiny ovšem i ∠CDB = ∠CDE = R.",
+        "cs_mod": "Protože je AB kolmá k základní rovině, svírá pravé úhly se všemi přímkami základní roviny, které ji protínají (Def.XI.3). Přímky BD a BE leží v základní rovině a protínají AB, takže úhly ABD i ABE jsou pravé. Z téhož důvodu jsou pravé také úhly CDB a CDE.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "op_label": "Důkaz (a · 1/5)",
+        "grc_lat": "kai epei hē AB orthē esti pros to hypokeimenon epipedon, kai pros pasas ara tas haptomenas autēs eutheias kai ousas en tōi hypokeimenōi epipedōi orthas poiēsei gōnias. haptetai de tēs AB hekatera tōn BD, BE ousa en tōi hypokeimenōi epipedōi; orthē ara estin hekatera tōn hypo ABD, ABE gōniōn. dia ta auta dē kai hekatera tōn hypo GDB, GDE orthē estin.",
+        "claim": "Protože je AB kolmá k základní rovině, svírá pravé úhly se všemi přímkami základní roviny, které ji…",
+        "focus": [
+          "tri:ABD",
+          "tri:ABE",
+          "tri:CDB",
+          "tri:CDE",
+          "seg:AB",
+          "seg:BD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΔΕ, κοινὴ δὲ ἡ ΒΔ, δύο δὴ αἱ ΑΒ, ΒΔ δυσὶ ταῖς ΕΔ, ΔΒ ἴσαι εἰσίν· καὶ γωνίας ὀρθὰς περιέχουσιν· βάσις ἄρα ἡ ΑΔ βάσει τῇ ΒΕ ἐστιν ἴση.",
+        "en": "And, since AB is equal to DE, and BD is common, the two sides AB, BD are equal to the two sides ED, DB; and they include right angles; therefore the base AD is equal to the base BE. [I. 4]",
+        "cs": "A ježto AB = DE a společnou BD, obě zajisté strany AB, BD jsou střídavě stejné s ED, DB, a svírají úhly pravé; tedy základna AD = BE.",
+        "cs_mod": "Protože AB = DE, strana BD je společná a svírané úhly ABD a EDB jsou oba pravé, jsou trojúhelníky ABD a EDB shodné podle věty sus (I.4), takže základna AD se rovná základně BE.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "op_label": "Důkaz (b · 2/5)",
+        "grc_lat": "kai epei isē estin hē AB tēi DE, koinē de hē BD, dyo dē hai AB, BD dysi tais ED, DB isai eisin; kai gōnias orthas periechousin; basis ara hē AD basei tēi BE estin isē.",
+        "claim": "Protože AB = DE, strana BD je společná a svírané úhly ABD a EDB jsou oba pravé, jsou trojúhelníky ABD…",
+        "focus": [
+          "tri:ABD",
+          "seg:AB",
+          "seg:AD",
+          "seg:BD",
+          "seg:BE",
+          "seg:DE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΔΕ, ἀλλὰ καὶ ἡ ΑΔ τῇ ΒΕ, δύο δὴ αἱ ΑΒ, ΒΕ δυσὶ ταῖς ΕΔ, ΔΑ ἴσαι εἰσίν· καὶ βάσις αὐτῶν κοινὴ ἡ ΑΕ· γωνία ἄρα ἡ ὑπὸ ΑΒΕ γωνίᾳ τῇ ὑπὸ ΕΔΑ ἐστιν ἴση. ὀρθὴ δὲ ἡ ὑπὸ ΑΒΕ· ὀρθὴ ἄρα καὶ ἡ ὑπὸ ΕΔΑ· ἡ ΕΔ ἄρα πρὸς τὴν ΔΑ ὀρθή ἐστιν.",
+        "en": "And, since AB is equal to DE, while AD is also equal to BE, the two sides AB, BE are equal to the two sides ED, DA; and AE is their common base; therefore the angle ABE is equal to the angle EDA. [I. 8] But the angle ABE is right; therefore the angle EDA is also right; therefore ED is at right angles to DA.",
+        "cs": "A ježto AB = DE, avšak též AD = BE, obě zajisté AB, BE jsou střídavě stejné s ED, DA; a základna jejich AE je společná; tedy ∠ABE = ∠EDA. Avšak ∠ABE = R, pročež i ∠EDA = R; tedy jest ED ⊥ DA.",
+        "cs_mod": "Dále platí AB = DE, AD = BE a základna AE je společná, takže trojúhelníky ABE a EDA jsou shodné podle věty sss (I.8) a úhel ABE se rovná úhlu EDA. Protože úhel ABE je pravý, je pravý i úhel EDA; přímka ED je tedy kolmá k DA.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "op_label": "Důkaz (c · 3/5)",
+        "grc_lat": "kai epei isē estin hē AB tēi DE, alla kai hē AD tēi BE, dyo dē hai AB, BE dysi tais ED, DA isai eisin; kai basis autōn koinē hē AE; gōnia ara hē hypo ABE gōniai tēi hypo EDA estin isē. orthē de hē hypo ABE; orthē ara kai hē hypo EDA; hē ED ara pros tēn DA orthē estin.",
+        "claim": "Dále platí AB = DE, AD = BE a základna AE je společná, takže trojúhelníky ABE a EDA jsou shodné podle…",
+        "focus": [
+          "tri:ABE",
+          "tri:EDA",
+          "seg:AB",
+          "seg:AD",
+          "seg:AE",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ἔστι δὲ καὶ πρὸς ἑκατέραν τῶν ΒΔ, ΔΓ ὀρθή. ἡ ΕΔ ἄρα τρισὶν εὐθείαις ταῖς ΒΔ, ΔΑ, ΔΓ πρὸς ὀρθὰς ἐπὶ τῆς ἁφῆς ἐφέστηκεν· αἱ τρεῖς ἄρα εὐθεῖαι αἱ ΒΔ, ΔΑ, ΔΓ ἐν ἑνί εἰσιν ἐπιπέδῳ. ἐν ᾧ δὲ αἱ ΔΒ, ΔΑ, ἐν τούτῳ καὶ ἡ ΑΒ· πᾶν γὰρ τρίγωνον ἐν ἑνί ἐστιν ἐπιπέδῳ· αἱ ἄρα ΑΒ, ΒΔ, ΔΓ εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ.",
+        "en": "But it is also at right angles to each of the straight lines BD, DC; therefore ED is set up at right angles to the three straight lines BD, DA, DC at their point of meeting; therefore the three straight lines BD, DA, DC are in one plane. [XI. 5] But, in whatever plane DB, DA are, in that plane is AB also, for every triangle is in one plane; [XI. 2] therefore the straight lines AB, BD, DC are in one plane.",
+        "cs": "Je však kolmo též na BD i DC; tedy ED stojí kolmo na třech přímkách BD, DA, DC v bodě styčném. Pročež tři přímky BD, DA, DC jsou v jediné rovině (XI. V.). Ve které však jsou DB, DA, v té také AB, neboť každý trojúhelník jest v jediné rovině; jsou tedy přímky AB, BD, DC v jediné rovině.",
+        "cs_mod": "Přímka ED je však kolmá také k oběma přímkám BD a DC; stojí tedy kolmo ke třem přímkám BD, DA, DC v jejich společném bodě D, a tyto tři přímky proto leží v jedné rovině (XI.5). V rovině určené přímkami DB a DA však leží také strana AB, neboť každý trojúhelník leží v jedné rovině (XI.2). Přímky AB, BD, DC tedy leží v jedné rovině.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "op_label": "Důkaz (d · 4/5)",
+        "grc_lat": "esti de kai pros hekateran tōn BD, DG orthē. hē ED ara trisin eutheiais tais BD, DA, DG pros orthas epi tēs haphēs ephestēken; hai treis ara eutheiai hai BD, DA, DG en heni eisin epipedōi. en hōi de hai DB, DA, en toutōi kai hē AB; pan gar trigōnon en heni estin epipedōi; hai ara AB, BD, DG eutheiai en heni eisin epipedōi.",
+        "claim": "Přímka ED je však kolmá také k oběma přímkám BD a DC; stojí tedy kolmo ke třem přímkám BD, DA, DC v…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BD",
+          "seg:CD",
+          "seg:D",
+          "seg:DE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelAngles"
+        ],
+        "grc": "καί ἐστιν ὀρθὴ ἑκατέρα τῶν ὑπὸ ΑΒΔ, ΒΔΓ γωνιῶν· παράλληλος ἄρα ἐστὶν ἡ ΑΒ τῇ ΓΔ.",
+        "en": "And each of the angles ABD, BDC is right; therefore AB is parallel to CD. [I. 28]",
+        "cs": "A ∠ABD, ∠BDC jsou pravé; pročež AB ∥ CD (I. XXVIII.).",
+        "cs_mod": "Protože jsou oba vnitřní přilehlé úhly ABD a BDC pravé (jejich součet jsou dva pravé úhly), je přímka AB rovnoběžná s CD (I.28).",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.6#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "op_label": "Důkaz (e · 5/5)",
+        "grc_lat": "kai estin orthē hekatera tōn hypo ABD, BDG gōniōn; parallēlos ara estin hē AB tēi GD.",
+        "claim": "Protože jsou oba vnitřní přilehlé úhly ABD a BDC pravé (jejich součet jsou dva pravé úhly), je přímka…",
+        "focus": [
+          "tri:ABD",
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "planePerp",
+          "parallel"
+        ],
+        "grc": "ἐὰν ἄρα δύο εὐθεῖαι τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ὦσιν, παράλληλοι ἔσονται αἱ εὐθεῖαι· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Když jsou tedy dvě přímky na téže rovině kolmo, ty přímky budou rovnoběžné; což právě bylo dokázati.",
+        "cs_mod": "Jsou-li tedy dvě přímky kolmé k téže rovině, jsou navzájem rovnoběžné, což bylo třeba dokázat.",
+        "step": 9,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.6)",
+        "grc_lat": "ean ara dyo eutheiai tōi autōi epipedōi pros orthas ōsin, parallēloi esontai hai eutheiai; hoper edei deixai.",
+        "claim": "Jsou-li tedy dvě přímky kolmé k téže rovině, jsou navzájem rovnoběžné, což bylo třeba dokázat.",
+        "focus": [
+          "seg:D"
+        ]
+      }
+    ],
+    "id": "XI.6",
+    "book": 11,
+    "roman": "VI",
+    "title_en": "If two straight lines be at right angles to the same plane, the straight lines will be parallel.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AD",
+        "seg:AE",
+        "seg:B",
+        "seg:BD",
+        "seg:BE",
+        "seg:CD",
+        "seg:D",
+        "seg:DE"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABD",
+        "tri:ABE",
+        "tri:CDB",
+        "tri:CDE",
+        "tri:EDA"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "Def.XI.3",
+        "I.4",
+        "I.8",
+        "XI.5",
+        "XI.2",
+        "I.28"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.3–8 (kolmost a rovnoběžnost v prostoru)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 7,
+    "title_cs": "Když jsou dvě přímky rovnoběžné a vytkne se na obou po nahodilém bodě, spojnice těch bodů je v téže rovině jako ty rovnoběžky.",
+    "footnotes": [
+      "Eukleidés zde předpokládá (podle Def.I.23), že dvě rovnoběžné přímky leží v jedné rovině. Důkaz sporem využívá větu XI.3 o průsečnici dvou rovin a první postulát (jednoznačenost přímky dvěma body — dvě přímky nemohou uzavírat plochu).",
+      "Komentátoři (např. Simson a Heath) upozorňují, že pokud je pro jakékoli dva body v rovině celá jejich spojnice obsažena v této rovině (což je moderní incidenční axiom roviny), je XI.7 bezprostředním důsledkem této vlastnosti bez nutnosti vést pomocnou rovinu."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "parallel",
+          "ruler"
+        ],
+        "grc": "ἐὰν ὦσι δύο εὐθεῖαι παράλληλοι, ληφθῇ δὲ ἐφʼ ἑκατέρας αὐτῶν τυχόντα σημεῖα, ἡ ἐπὶ τὰ σημεῖα ἐπιζευγνυμένη εὐθεῖα ἐν τῷ αὐτῷ ἐπιπέδῳ ἐστὶ ταῖς παραλλήλοις.",
+        "en": "If two straight lines be parallel and points be taken at random on each of them, the straight line joining the points is in the same plane with the parallel straight lines.",
+        "cs": "Když jsou dvě přímky rovnoběžné a vytkne se na obou po nahodilém bodě, spojnice těch bodů je v téže rovině jako ty rovnoběžky.",
+        "cs_mod": "Jsou-li dány dvě rovnoběžné přímky a na každé z nich zvolíme libovolný bod, leží spojnice těchto dvou bodů v téže rovině jako obě rovnoběžky.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.7)",
+        "grc_lat": "ean ōsi dyo eutheiai parallēloi, lēphthēi de eph' hekateras autōn tychonta sēmeia, hē epi ta sēmeia epizeugnymenē eutheia en tōi autōi epipedōi esti tais parallēlois.",
+        "claim": "Jsou-li dány dvě rovnoběžné přímky a na každé z nich zvolíme libovolný bod, leží spojnice těchto dvou…",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:E"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "parallel"
+        ],
+        "grc": "ἔστωσαν δύο εὐθεῖαι παράλληλοι αἱ ΑΒ, ΓΔ, καὶ εἰλήφθω ἐφʼ ἑκατέρας αὐτῶν τυχόντα σημεῖα τὰ Ε, Ζ·",
+        "en": "Let AB, CD be two parallel straight lines, and let points E, F be taken at random on them respectively;",
+        "cs": "Dvěma přímkami rovnoběžnými buďtež AB, CD, a vytkněme na obou nahodilé body E, F;",
+        "cs_mod": "Nechť jsou AB, CD dvě rovnoběžné přímky a nechť jsou na nich postupně zvoleny libovolné body E a F;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan dyo eutheiai parallēloi hai AB, GD, kai eilēphthō eph' hekateras autōn tychonta sēmeia ta E, Z;",
+        "claim": "Nechť jsou AB, CD dvě rovnoběžné přímky a nechť jsou na nich postupně zvoleny libovolné body E a F;",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:E",
+          "seg:F"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "λέγω, ὅτι ἡ ἐπὶ τὰ Ε, Ζ σημεῖα ἐπιζευγνυμένη εὐθεῖα ἐν τῷ αὐτῷ ἐπιπέδῳ ἐστὶ ταῖς παραλλήλοις.",
+        "en": "I say that the straight line joining the points E, F is in the same plane with the parallel straight lines.",
+        "cs": "pravím, že spojnice bodův E, F je v téže rovině jako ty rovnoběžky.",
+        "cs_mod": "tvrdím, že přímka spojující body E a F leží v téže rovině jako obě rovnoběžky.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti hē epi ta E, Z sēmeia epizeugnymenē eutheia en tōi autōi epipedōi esti tais parallēlois.",
+        "claim": "tvrdím, že přímka spojující body E a F leží v téže rovině jako obě rovnoběžky.",
+        "focus": [
+          "seg:E",
+          "seg:F"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ruler",
+          "planeParallel"
+        ],
+        "grc": "μὴ γάρ, ἀλλʼ εἰ δυνατόν, ἔστω ἐν μετεωροτέρῳ ὡς ἡ ΕΗΖ, καὶ διήχθω διὰ τῆς ΕΗΖ ἐπίπεδον· τομὴν δὴ ποιήσει ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ εὐθεῖαν. ποιείτω ὡς τὴν ΕΖ· δύο ἄρα εὐθεῖαι αἱ ΕΗΖ, ΕΖ χωρίον περιέξουσιν· ὅπερ ἐστὶν ἀδύνατον.",
+        "en": "For suppose it is not, but, if possible, let it be in a more elevated plane as EGF, and let a plane be drawn through EGF; it will then make, as section in the plane of reference, a straight line. [XI. 3] Let it make it, as EF; therefore the two straight lines EGF, EF will enclose an area: which is impossible.",
+        "cs": "Nuže nebuď, nýbrž, možno-li, budiž ve zvýšené jako EGF, a veďme přímkou EGF rovinu; průsekem zajisté činiti bude v rovině položené přímku (XI. III.). Buď jí EF; a tak dvě přímky EGF, EF budou objímati plochu; což právě jest nemožné.",
+        "cs_mod": "Kdyby tomu tak nebylo, nechť spojnice leží v jiné, výše položené rovině jako EGF, a proložme touto přímkou EGF rovinu. Ta protne základní rovinu v přímce (XI.3); nechť je touto průsečnicí EF. Pak by dvě různé přímky EGF a EF uzavíraly plochu, což je nemožné.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XI.7#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Důkaz (a · 1/2)",
+        "grc_lat": "mē gar, all' ei dynaton, estō en meteōroterōi hōs hē EĒZ, kai diēchthō dia tēs EĒZ epipedon; tomēn dē poiēsei en tōi hypokeimenōi epipedōi eutheian. poieitō hōs tēn EZ; dyo ara eutheiai hai EĒZ, EZ chōrion periexousin; hoper estin adynaton.",
+        "claim": "Kdyby tomu tak nebylo, nechť spojnice leží v jiné, výše položené rovině jako EGF, a proložme touto…",
+        "focus": [
+          "tri:EGF",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ruler",
+          "parallel"
+        ],
+        "grc": "οὐκ ἄρα ἡ ἀπὸ τοῦ Ε ἐπὶ τὸ Ζ ἐπιζευγνυμένη εὐθεῖα ἐν μετεωροτέρῳ ἐστὶν ἐπιπέδῳ· ἐν τῷ διὰ τῶν ΑΒ, ΓΔ ἄρα παραλλήλων ἐστὶν ἐπιπέδῳ ἡ ἀπὸ τοῦ Ε ἐπὶ τὸ Ζ ἐπιζευγνυμένη εὐθεῖα.",
+        "en": "Therefore the straight line joined from E to F is not in a plane more elevated; therefore the straight line joined from E to F is in the plane through the parallel straight lines AB, CD.",
+        "cs": "Tedy spojnice bodův E, F není v rovině zvýšené; pročež přímka body E, F spojující jest v rovině rovnoběžek AB, CD.",
+        "cs_mod": "Spojnice bodů E a F tedy neleží mimo základní rovinu; leží proto v rovině určené rovnoběžkami AB a CD.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.7#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Důkaz (b · 2/2)",
+        "grc_lat": "ouk ara hē apo tou E epi to Z epizeugnymenē eutheia en meteōroterōi estin epipedōi; en tōi dia tōn AB, GD ara parallēlōn estin epipedōi hē apo tou E epi to Z epizeugnymenē eutheia.",
+        "claim": "Spojnice bodů E a F tedy neleží mimo základní rovinu; leží proto v rovině určené rovnoběžkami AB a CD.",
+        "focus": [
+          "seg:AB",
+          "seg:CD",
+          "seg:E",
+          "seg:F"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "parallel",
+          "ruler"
+        ],
+        "grc": "ἐὰν ἄρα ὦσι δύο εὐθεῖαι παράλληλοι, ληφθῇ δὲ ἐφʼ ἑκατέρας αὐτῶν τυχόντα σημεῖα, ἡ ἐπὶ τὰ σημεῖα ἐπιζευγνυμένη εὐθεῖα ἐν τῷ αὐτῷ ἐπιπέδῳ ἐστὶ ταῖς παραλλήλοις· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Když jsou tedy dvě přímky rovnoběžné a vytkne se na obou po nahodilém bodě, spojnice těch bodů je v téže rovině jako ty rovnoběžky; což právě bylo dokázati.",
+        "cs_mod": "Spojnice dvou libovolných bodů ležících na dvou rovnoběžkách tedy vždy leží v téže rovině jako tyto rovnoběžky, což bylo třeba dokázat.",
+        "step": 5,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.7)",
+        "grc_lat": "ean ara ōsi dyo eutheiai parallēloi, lēphthēi de eph' hekateras autōn tychonta sēmeia, hē epi ta sēmeia epizeugnymenē eutheia en tōi autōi epipedōi esti tais parallēlois; hoper edei deixai.",
+        "claim": "Spojnice dvou libovolných bodů ležících na dvou rovnoběžkách tedy vždy leží v téže rovině jako tyto…",
+        "focus": [
+          "seg:E"
+        ]
+      }
+    ],
+    "id": "XI.7",
+    "book": 11,
+    "roman": "VII",
+    "title_en": "If two straight lines be parallel and points be taken at random on each of them, the straight line joining the points is in the same plane with the parallel straight lines.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:CD",
+        "seg:E",
+        "seg:EF",
+        "seg:F"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:EGF"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.3"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.3–8 (kolmost a rovnoběžnost v prostoru)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 8,
+    "title_cs": "Když jsou dvě přímky rovnoběžné a jedna z nich jest na nějaké rovině kolmo, i zbývající bude na téže rovině kolmo.",
+    "footnotes": [
+      "Věta XI.8 je přesným obrácením věty XI.6. Konstrukce pomocné kolmice DE = AB v základní rovině i první polovina důkazu (shodnosti podle I.4 a I.8 vedoucí k ED ⊥ AD) jsou zcela paralelní s důkazem XI.6.",
+      "V závěru Eukleidés dvakrát aplikuje kritérium kolmosti přímky k rovině (XI.4): nejprve ukáže, že ED je kolmá k rovině BDA (a tedy i k přímce DC ležící v této rovině), a poté z kolmosti CD ke dvěma různoběžkám DE a DB v základní rovině vyvodí, že CD je kolmá k celé základní rovině."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "parallel",
+          "planePerp"
+        ],
+        "grc": "ἐὰν ὦσι δύο εὐθεῖαι παράλληλοι, ἡ δὲ ἑτέρα αὐτῶν ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ ἡ λοιπὴ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται.",
+        "en": "If two straight lines be parallel, and one of them be at right angles to any plane, the remaining one will also be at right angles to the same plane.",
+        "cs": "Když jsou dvě přímky rovnoběžné a jedna z nich jest na nějaké rovině kolmo, i zbývající bude na téže rovině kolmo.",
+        "cs_mod": "Jsou-li dvě přímky rovnoběžné a jedna z nich je kolmá k nějaké rovině, je k téže rovině kolmá i druhá z nich.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.8)",
+        "grc_lat": "ean ōsi dyo eutheiai parallēloi, hē de hetera autōn epipedōi tini pros orthas ēi, kai hē loipē tōi autōi epipedōi pros orthas estai.",
+        "claim": "Jsou-li dvě přímky rovnoběžné a jedna z nich je kolmá k nějaké rovině, je k téže rovině kolmá i druhá…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:AE"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "parallel",
+          "planePerp"
+        ],
+        "grc": "ἔστωσαν δύο εὐθεῖαι παράλληλοι αἱ ΑΒ, ΓΔ, ἡ δὲ ἑτέρα αὐτῶν ἡ ΑΒ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς ἔστω·",
+        "en": "Let AB, CD be two parallel straight lines, and let one of them, AB, be at right angles to the plane of reference;",
+        "cs": "Dvěma přímkami rovnoběžnými buďtež AB, CD, jedna pak z nich AB, buď na položené rovině kolmo;",
+        "cs_mod": "Nechť jsou AB, CD dvě rovnoběžné přímky a nechť je jedna z nich, AB, kolmá k základní rovině;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan dyo eutheiai parallēloi hai AB, GD, hē de hetera autōn hē AB tōi hypokeimenōi epipedōi pros orthas estō;",
+        "claim": "Nechť jsou AB, CD dvě rovnoběžné přímky a nechť je jedna z nich, AB, kolmá k základní rovině;",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "λέγω, ὅτι καὶ ἡ λοιπὴ ἡ ΓΔ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται.",
+        "en": "I say that the remaining one, CD, will also be at right angles to the same plane.",
+        "cs": "pravím, že také zbývající CD bude na téže rovině kolmo.",
+        "cs_mod": "tvrdím, že i druhá přímka CD bude kolmá k téže rovině.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti kai hē loipē hē GD tōi autōi epipedōi pros orthas estai.",
+        "claim": "tvrdím, že i druhá přímka CD bude kolmá k téže rovině.",
+        "focus": [
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "perpAt",
+          "transferSeg"
+        ],
+        "grc": "συμβαλλέτωσαν γὰρ αἱ ΑΒ, ΓΔ τῷ ὑποκειμένῳ ἐπιπέδῳ κατὰ τὰ Β, Δ σημεῖα, καὶ ἐπεζεύχθω ἡ ΒΔ· αἱ ΑΒ, ΓΔ, ΒΔ ἄρα ἐν ἑνί εἰσιν ἐπιπέδῳ. ἤχθω τῇ ΒΔ πρὸς ὀρθὰς ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ἡ ΔΕ, καὶ κείσθω τῇ ΑΒ ἴση ἡ ΔΕ, καὶ ἐπεζεύχθωσαν αἱ ΒΕ, ΑΕ, ΑΔ.",
+        "en": "For let AB, CD meet the plane of reference at the points B, D, and let BD be joined; therefore AB, CD, BD are in one plane. [XI. 7] Let DE be drawn, in the plane of reference, at right angles to BD, let DE be made equal to AB, and let BE, AE, AD be joined.",
+        "cs": "Nuže stýkejte se AB, CD s rovinou položenou v bodech B, D, a veďme spojnici BD; tedy AB, CD, BD jsou v jediné rovině (XI. VII.). Veďme k BD v položené rovině kolmici DE a buď DE = AB a veďme spojnice BE, AE, AD.",
+        "cs_mod": "Nechť přímky AB, CD protínají základní rovinu v bodech B a D, a spojme body B a D úsečkou BD; přímky AB, CD, BD tedy leží v jedné rovině (XI.7). V základní rovině vztyčme k BD kolmici DE tak, aby platilo DE = AB, a spojme úsečkami BE, AE, AD.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "symballetōsan gar hai AB, GD tōi hypokeimenōi epipedōi kata ta B, D sēmeia, kai epezeuchthō hē BD; hai AB, GD, BD ara en heni eisin epipedōi. ēchthō tēi BD pros orthas en tōi hypokeimenōi epipedōi hē DE, kai keisthō tēi AB isē hē DE, kai epezeuchthōsan hai BE, AE, AD.",
+        "claim": "Nechť přímky AB, CD protínají základní rovinu v bodech B a D, a spojme body B a D úsečkou BD; přímky…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:AE",
+          "seg:B",
+          "seg:BD",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ ΑΒ ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν ἡ ΑΒ· ὀρθὴ ἄρα ἐστὶν ἑκατέρα τῶν ὑπὸ ΑΒΔ, ΑΒΕ γωνιῶν.",
+        "en": "Now, since AB is at right angles to the plane of reference, therefore AB is also at right angles to all the straight lines which meet it and are in the plane of reference; [XI. Def. 3] therefore each of the angles ABD, ABE is right.",
+        "cs": "A ježto AB jest na rovině položené kolmo, tož i na všech přímkách s ní se stýkajících a jsoucích v položené rovině jest AB kolmo; pročež ∠ABD = ∠ABE = R.",
+        "cs_mod": "Protože je AB kolmá k základní rovině, je kolmá ke všem přímkám základní roviny, které ji protínají (Def.XI.3); oba úhly ABD a ABE jsou tedy pravé.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 7,
+        "op_label": "Důkaz (a · 1/7)",
+        "grc_lat": "kai epei hē AB orthē esti pros to hypokeimenon epipedon, kai pros pasas ara tas haptomenas autēs eutheias kai ousas en tōi hypokeimenōi epipedōi pros orthas estin hē AB; orthē ara estin hekatera tōn hypo ABD, ABE gōniōn.",
+        "claim": "Protože je AB kolmá k základní rovině, je kolmá ke všem přímkám základní roviny, které ji protínají…",
+        "focus": [
+          "tri:ABD",
+          "tri:ABE",
+          "seg:AB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelAngles"
+        ],
+        "grc": "καὶ ἐπεὶ εἰς παραλλήλους τὰς ΑΒ, ΓΔ εὐθεῖα ἐμπέπτωκεν ἡ ΒΔ, αἱ ἄρα ὑπὸ ΑΒΔ, ΓΔΒ γωνίαι δυσὶν ὀρθαῖς ἴσαι εἰσίν. ὀρθὴ δὲ ἡ ὑπὸ ΑΒΔ· ὀρθὴ ἄρα καὶ ἡ ὑπὸ ΓΔΒ· ἡ ΓΔ ἄρα πρὸς τὴν ΒΔ ὀρθή ἐστιν.",
+        "en": "And, since the straight line BD has fallen on the parallels AB, CD, therefore the angles ABD, CDB are equal to two right angles. [I. 29] But the angle ABD is right; therefore the angle CDB is also right; therefore CD is at right angles to BD.",
+        "cs": "A ježto přímka BD prochází rovnoběžkami AB, CD, tedy ∠ABD + ∠CDB = 2 R. ∠ABD však jest úhel pravý; pročež i ∠CDB jest pravý; tedy CD ⊥ BD.",
+        "cs_mod": "Protože přímka BD protíná rovnoběžky AB a CD, rovná se součet vnitřních přilehlých úhlů ABD a CDB dvěma pravým úhlům (I.29). Jelikož je úhel ABD pravý, je pravý i úhel CDB; přímka CD je tedy kolmá k BD.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 7,
+        "op_label": "Důkaz (b · 2/7)",
+        "grc_lat": "kai epei eis parallēlous tas AB, GD eutheia empeptōken hē BD, hai ara hypo ABD, GDB gōniai dysin orthais isai eisin. orthē de hē hypo ABD; orthē ara kai hē hypo GDB; hē GD ara pros tēn BD orthē estin.",
+        "claim": "Protože přímka BD protíná rovnoběžky AB a CD, rovná se součet vnitřních přilehlých úhlů ABD a CDB…",
+        "focus": [
+          "tri:ABD",
+          "tri:CDB",
+          "seg:AB",
+          "seg:BD",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΔΕ, κοινὴ δὲ ἡ ΒΔ, δύο δὴ αἱ ΑΒ, ΒΔ δυσὶ ταῖς ΕΔ, ΔΒ ἴσαι εἰσίν· καὶ γωνία ἡ ὑπὸ ΑΒΔ γωνίᾳ τῇ ὑπὸ ΕΔΒ ἴση· ὀρθὴ γὰρ ἑκατέρα· βάσις ἄρα ἡ ΑΔ βάσει τῇ ΒΕ ἴση.",
+        "en": "And, since AB is equal to DE, and BD is common, the two sides AB, BD are equal to the two sides ED, DB; and the angle ABD is equal to the angle EDB, for each is right; therefore the base AD is equal to the base BE.",
+        "cs": "A ježto AB = DE, společnou pak BD, obě zajisté AB, BD jsou s ED, DB střídavě stejné a ∠ABD = ∠EDB, neboť jsou oba pravé; tedy základna AD = BE.",
+        "cs_mod": "Protože AB = DE, strana BD je společná a úhel ABD se rovná úhlu EDB (oba jsou pravé), jsou trojúhelníky ABD a EDB shodné podle věty sus (I.4), takže základna AD se rovná základně BE.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 7,
+        "op_label": "Důkaz (c · 3/7)",
+        "grc_lat": "kai epei isē estin hē AB tēi DE, koinē de hē BD, dyo dē hai AB, BD dysi tais ED, DB isai eisin; kai gōnia hē hypo ABD gōniai tēi hypo EDB isē; orthē gar hekatera; basis ara hē AD basei tēi BE isē.",
+        "claim": "Protože AB = DE, strana BD je společná a úhel ABD se rovná úhlu EDB (oba jsou pravé), jsou…",
+        "focus": [
+          "tri:ABD",
+          "tri:EDB",
+          "seg:AB",
+          "seg:AD",
+          "seg:BD",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ μὲν ΑΒ τῇ ΔΕ, ἡ δὲ ΒΕ τῇ ΑΔ, δύο δὴ αἱ ΑΒ, ΒΕ δυσὶ ταῖς ΕΔ, ΔΑ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ. καὶ βάσις αὐτῶν κοινὴ ἡ ΑΕ· γωνία ἄρα ἡ ὑπὸ ΑΒΕ γωνίᾳ τῇ ὑπὸ ΕΔΑ ἐστιν ἴση. ὀρθὴ δὲ ἡ ὑπὸ ΑΒΕ· ὀρθὴ ἄρα καὶ ἡ ὑπὸ ΕΔΑ· ἡ ΕΔ ἄρα πρὸς τὴν ΑΔ ὀρθή ἐστιν.",
+        "en": "And, since AB is equal to DE, and BE to AD, the two sides AB, BE are equal to the two sides ED, DA respectively, and AE is their common base; therefore the angle ABE is equal to the angle EDA. But the angle ABE is right; therefore the angle EDA is also right; therefore ED is at right angles to AD.",
+        "cs": "A ježto AB = DE a BE = AD, obě zajisté AB, BE jsou střídavě stejné s ED, DA a základnou jejich společnou AE; pročež ∠ABE = ∠EDA. ∠ABE však jest pravý, pravý tedy též ∠EDA; tedy ED ⊥ AD.",
+        "cs_mod": "Jelikož AB = DE, BE = AD a základna AE je společná, jsou trojúhelníky ABE a EDA shodné podle věty sss (I.8), takže úhel ABE se rovná úhlu EDA. Protože úhel ABE je pravý, je pravý i úhel EDA; přímka ED je tedy kolmá k AD.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 7,
+        "op_label": "Důkaz (d · 4/7)",
+        "grc_lat": "kai epei isē estin hē men AB tēi DE, hē de BE tēi AD, dyo dē hai AB, BE dysi tais ED, DA isai eisin hekatera hekaterai. kai basis autōn koinē hē AE; gōnia ara hē hypo ABE gōniai tēi hypo EDA estin isē. orthē de hē hypo ABE; orthē ara kai hē hypo EDA; hē ED ara pros tēn AD orthē estin.",
+        "claim": "Jelikož AB = DE, BE = AD a základna AE je společná, jsou trojúhelníky ABE a EDA shodné podle věty sss…",
+        "focus": [
+          "tri:ABE",
+          "tri:EDA",
+          "seg:AB",
+          "seg:AD",
+          "seg:AE",
+          "seg:BE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ἔστι δὲ καὶ πρὸς τὴν ΔΒ ὀρθή· ἡ ΕΔ ἄρα καὶ τῷ διὰ τῶν ΒΔ, ΔΑ ἐπιπέδῳ ὀρθή ἐστιν. καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ διὰ τῶν ΒΔΑ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας ἡ ΕΔ.",
+        "en": "But it is also at right angles to DB; therefore ED is also at right angles to the plane through BD, DA. [XI. 4] Therefore ED will also make right angles with all the straight lines which meet it and are in the plane through BD, DA.",
+        "cs": "Avšak jest kolmo též na DB; pročež ED jest kolmo i na rovině přímek BD, DA. Také tedy se všemi přímkami s ní se stýkajícími a jsoucími v rovině BDA bude činiti ED úhly pravé.",
+        "cs_mod": "Přímka ED je však kolmá také k DB; proto je ED kolmá k rovině určené přímkami BD a DA (XI.4). Svírá tedy pravé úhly se všemi přímkami roviny BDA, které ji protínají (Def.XI.3).",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 7,
+        "op_label": "Důkaz (e · 5/7)",
+        "grc_lat": "esti de kai pros tēn DB orthē; hē ED ara kai tōi dia tōn BD, DA epipedōi orthē estin. kai pros pasas ara tas haptomenas autēs eutheias kai ousas en tōi dia tōn BDA epipedōi orthas poiēsei gōnias hē ED.",
+        "claim": "Přímka ED je však kolmá také k DB; proto je ED kolmá k rovině určené přímkami BD a DA (XI.4). Svírá…",
+        "focus": [
+          "seg:AD",
+          "seg:BD",
+          "seg:DE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ἐν δὲ τῷ διὰ τῶν ΒΔΑ ἐπιπέδῳ ἐστὶν ἡ ΔΓ, ἐπειδήπερ ἐν τῷ διὰ τῶν ΒΔΑ ἐπιπέδῳ εἰσὶν αἱ ΑΒ, ΒΔ, ἐν ᾧ δὲ αἱ ΑΒ, ΒΔ, ἐν τούτῳ ἐστὶ καὶ ἡ ΔΓ. ἡ ΕΔ ἄρα τῇ ΔΓ πρὸς ὀρθάς ἐστιν· ὥστε καὶ ἡ ΓΔ τῇ ΔΕ πρὸς ὀρθάς ἐστιν.",
+        "en": "But DC is in the plane through BD, DA, inasmuch as AB, BD are in the plane through BD, DA, [XI. 2] and DC is also in the plane in which AB, BD are. Therefore ED is at right angles to DC, so that CD is also at right angles to DE.",
+        "cs": "Avšak v rovině BDA jest DC, jelikož právě v rovině BDA jsou AB, BD, a ve které AB, BD, v té jest i DC. Tedy ED ⊥ DC; a tak i CD ⊥ DE.",
+        "cs_mod": "V rovině BDA však leží i přímka DC, protože v rovině BDA leží přímky AB a BD (XI.2) a v téže rovině s nimi leží i DC. Přímka ED je tedy kolmá k DC, a tudíž je také CD kolmá k DE.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 7,
+        "op_label": "Důkaz (f · 6/7)",
+        "grc_lat": "en de tōi dia tōn BDA epipedōi estin hē DG, epeidēper en tōi dia tōn BDA epipedōi eisin hai AB, BD, en hōi de hai AB, BD, en toutōi esti kai hē DG. hē ED ara tēi DG pros orthas estin; hōste kai hē GD tēi DE pros orthas estin.",
+        "claim": "V rovině BDA však leží i přímka DC, protože v rovině BDA leží přímky AB a BD (XI.2) a v téže rovině s…",
+        "focus": [
+          "seg:AB",
+          "seg:AD",
+          "seg:BD",
+          "seg:CD",
+          "seg:DE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "ἔστι δὲ καὶ ἡ ΓΔ τῇ ΒΔ πρὸς ὀρθάς. ἡ ΓΔ ἄρα δύο εὐθείαις τεμνούσαις ἀλλήλας ταῖς ΔΕ, ΔΒ ἀπὸ τῆς κατὰ τὸ Δ τομῆς πρὸς ὀρθὰς ἐφέστηκεν· ὥστε ἡ ΓΔ καὶ τῷ διὰ τῶν ΔΕ, ΔΒ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. τὸ δὲ διὰ τῶν ΔΕ, ΔΒ ἐπίπεδον τὸ ὑποκείμενόν ἐστιν· ἡ ΓΔ ἄρα τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+        "en": "But CD is also at right angles to BD. Therefore CD is set up at right angles to the two straight lines DE, DB which cut one another, from the point of section at D; so that CD is also at right angles to the plane through DE, DB. [XI. 4] But the plane through DE, DB is the plane of reference; therefore CD is at right angles to the plane of reference.",
+        "cs": "Avšak i CD ⊥ BD. Pročež CD stojí na dvou přímkách DE, DB, navzájem se protínajících, v průseku D kolmo; a tak CD jest kolmo též na rovině DE, DB. Rovina pak přímek DE, DB jest položená; pročež CD jest na rovině položené kolmo.",
+        "cs_mod": "Přímka CD je však kolmá také k BD. Stojí tedy kolmo ke dvěma navzájem se protínajícím přímkám DE a DB v jejich průsečíku D, takže je kolmá k rovině určené přímkami DE a DB (XI.4). Protože touto rovinou je základní rovina, je přímka CD kolmá k základní rovině.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XI.8#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 7,
+        "op_label": "Důkaz (g · 7/7)",
+        "grc_lat": "esti de kai hē GD tēi BD pros orthas. hē GD ara dyo eutheiais temnousais allēlas tais DE, DB apo tēs kata to D tomēs pros orthas ephestēken; hōste hē GD kai tōi dia tōn DE, DB epipedōi pros orthas estin. to de dia tōn DE, DB epipedon to hypokeimenon estin; hē GD ara tōi hypokeimenōi epipedōi pros orthas estin.",
+        "claim": "Přímka CD je však kolmá také k BD. Stojí tedy kolmo ke dvěma navzájem se protínajícím přímkám DE a DB…",
+        "focus": [
+          "seg:BD",
+          "seg:CD",
+          "seg:D",
+          "seg:DE"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "parallel",
+          "planePerp"
+        ],
+        "grc": "ἐὰν ἄρα ὦσι δύο εὐθεῖαι παράλληλοι, ἡ δὲ μία αὐτῶν ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ ἡ λοιπὴ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Když jsou tedy dvě přímky rovnoběžné a jedna z nich jest na nějaké rovině kolmo, i zbývající bude na téže rovině kolmo; což právě bylo dokázati.",
+        "cs_mod": "Jsou-li tedy dvě přímky rovnoběžné a jedna z nich je kolmá k nějaké rovině, je k téže rovině kolmá i druhá z nich, což bylo třeba dokázat.",
+        "step": 11,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.8)",
+        "grc_lat": "ean ara ōsi dyo eutheiai parallēloi, hē de mia autōn epipedōi tini pros orthas ēi, kai hē loipē tōi autōi epipedōi pros orthas estai; hoper edei deixai.",
+        "claim": "Jsou-li tedy dvě přímky rovnoběžné a jedna z nich je kolmá k nějaké rovině, je k téže rovině kolmá i…",
+        "focus": [
+          "seg:D"
+        ]
+      }
+    ],
+    "id": "XI.8",
+    "book": 11,
+    "roman": "VIII",
+    "title_en": "If two straight lines be parallel, and one of them be at right angles to any plane, the remaining one will also be at right angles to the same plane.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AD",
+        "seg:AE",
+        "seg:B",
+        "seg:BD",
+        "seg:BE",
+        "seg:CD",
+        "seg:D",
+        "seg:DE"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABD",
+        "tri:ABE",
+        "tri:CDB",
+        "tri:EDA",
+        "tri:EDB"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.7",
+        "Def.XI.3",
+        "I.29",
+        "XI.4",
+        "XI.2"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.3–8 (kolmost a rovnoběžnost v prostoru)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  }
+]

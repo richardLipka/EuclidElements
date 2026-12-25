@@ -1,0 +1,1321 @@
+[
+  {
+    "number": 24,
+    "title_cs": "Protější stěny rovnoběžnostěnu jsou shodné rovnoběžníky",
+    "footnotes": [
+      "Eukleidés ve znění věty mlčky předpokládá, že těleso je omezeno právě šesti rovnoběžnými rovinami (třemi dvojicemi), tedy jde o rovnoběžnostěn. Jak upozorňuje František Servít v poznámkách 14 a 15 (a v anglické tradici R. Simson a T. L. Heath), pro obecný mnohostěn s dvojicemi rovnoběžných protějších stěn — například pravidelný osmistěn či šestiboký hranol — tvrzení neplatí.",
+      "Důkaz nejen ukazuje rovnost obsahů protějších stěn (v řeckém textu ἴσα), ale prostřednictvím vět XI.10, I.34 a I.4 fakticky prokazuje jejich shodnost, na což navazují následující věty o rovnoběžnostěnech (XI.25, XI.27)."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "planeParallel",
+          "parallelepiped"
+        ],
+        "grc": "ἐὰν στερεὸν ὑπὸ παραλλήλων ἐπιπέδων περιέχηται, τὰ ἀπεναντίον αὐτοῦ ἐπίπεδα ἴσα τε καὶ παραλληλόγραμμά ἐστιν.",
+        "en": "If a solid be contained by parallel planes, the opposite planes in it are equal and parallelogrammic.",
+        "cs": "Když těleso omezují roviny rovnoběžné, protější roviny jeho jsou stejné rovnoběžníky.",
+        "cs_mod": "Je-li těleso omezeno rovnoběžnými rovinami, jsou jeho protější stěny shodné rovnoběžníky.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.24)",
+        "grc_lat": "ean stereon hypo parallēlōn epipedōn periechētai, ta apenantion autou epipeda isa te kai parallēlogramma estin.",
+        "claim": "Je-li těleso omezeno rovnoběžnými rovinami, jsou jeho protější stěny shodné rovnoběžníky.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "planeParallel",
+          "parallelepiped"
+        ],
+        "grc": "στερεὸν γὰρ τὸ ΓΔΘΗ ὑπὸ παραλλήλων ἐπιπέδων περιεχέσθω τῶν ΑΓ, ΗΖ, ΑΘ, ΔΖ, ΒΖ, ΑΕ·",
+        "en": "For let the solid CDHG be contained by the parallel planes AC, GF, AH, DF, BF, AE;",
+        "cs": "Nuže omezujtež těleso CDHG roviny rovnoběžné AC, GF, AH, DF, BF, AE;",
+        "cs_mod": "Nechť je těleso CDHG omezeno rovnoběžnými rovinami AC, GF, AH, DF, BF, AE;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "stereon gar to GDThĒ hypo parallēlōn epipedōn periechesthō tōn AG, ĒZ, ATH, DZ, BZ, AE;",
+        "claim": "Nechť je těleso CDHG omezeno rovnoběžnými rovinami AC, GF, AH, DF, BF, AE;",
+        "focus": [
+          "tri:CDHG",
+          "seg:AC",
+          "seg:AE",
+          "seg:AH",
+          "seg:BF",
+          "seg:DF"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "λέγω, ὅτι τὰ ἀπεναντίον αὐτοῦ ἐπίπεδα ἴσα τε καὶ παραλληλόγραμμά ἐστιν.",
+        "en": "I say that the opposite planes in it are equal and parallelogrammic.",
+        "cs": "pravím, že protější roviny jeho jsou stejné rovnoběžníky.",
+        "cs_mod": "tvrdím, že jeho protější stěny jsou shodné rovnoběžníky.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti ta apenantion autou epipeda isa te kai parallēlogramma estin.",
+        "claim": "tvrdím, že jeho protější stěny jsou shodné rovnoběžníky.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planeParallel"
+        ],
+        "grc": "ἐπεὶ γὰρ δύο ἐπίπεδα παράλληλα τὰ ΒΗ, ΓΕ ὑπὸ ἐπιπέδου τοῦ ΑΓ τέμνεται, αἱ κοιναὶ αὐτῶν τομαὶ παράλληλοί εἰσιν. παράλληλος ἄρα ἐστὶν ἡ ΑΒ τῇ ΔΓ.",
+        "en": "For, since the two parallel planes BG, CE are cut by the plane AC, their common sections are parallel. [XI. 16] Therefore AB is parallel to DC.",
+        "cs": "Neboť ježto dvě roviny rovnoběžné BG, CE protíná rovina AC, společné průseky jejich jsou rovnoběžné; tedy AB ∥ DC.",
+        "cs_mod": "Protože dvě rovnoběžné roviny BG a CE protíná rovina AC, jsou jejich průsečnice rovnoběžné (XI.16). Přímka AB je tedy rovnoběžná s DC.",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XI.24#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "epei gar dyo epipeda parallēla ta BĒ, GE hypo epipedou tou AG temnetai, hai koinai autōn tomai parallēloi eisin. parallēlos ara estin hē AB tēi DG.",
+        "claim": "Protože dvě rovnoběžné roviny BG a CE protíná rovina AC, jsou jejich průsečnice rovnoběžné (XI.16).…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:BG",
+          "seg:CE",
+          "seg:DC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planeParallel"
+        ],
+        "grc": "πάλιν, ἐπεὶ δύο ἐπίπεδα παράλληλα τὰ ΒΖ, ΑΕ ὑπὸ ἐπιπέδου τοῦ ΑΓ τέμνεται, αἱ κοιναὶ αὐτῶν τομαὶ παράλληλοί εἰσιν. παράλληλος ἄρα ἐστὶν ἡ ΒΓ τῇ ΑΔ.",
+        "en": "Again, since the two parallel planes BF, AE are cut by the plane AC, their common sections are parallel. [XI. 16] Therefore BC is parallel to AD.",
+        "cs": "Dále, ježto dvě roviny rovnoběžné BF, AE protíná rovina AC, společné průseky jejich jsou rovnoběžné; tedy BC ∥ AD.",
+        "cs_mod": "Dále, protože dvě rovnoběžné roviny BF a AE protíná rovina AC, jsou jejich průsečnice rovnoběžné (XI.16). Přímka BC je tedy rovnoběžná s AD.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.24#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "palin, epei dyo epipeda parallēla ta BZ, AE hypo epipedou tou AG temnetai, hai koinai autōn tomai parallēloi eisin. parallēlos ara estin hē BG tēi AD.",
+        "claim": "Dále, protože dvě rovnoběžné roviny BF a AE protíná rovina AC, jsou jejich průsečnice rovnoběžné…",
+        "focus": [
+          "seg:AC",
+          "seg:AD",
+          "seg:AE",
+          "seg:BC",
+          "seg:BF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallel",
+          "parallelepiped"
+        ],
+        "grc": "ἐδείχθη δὲ καὶ ἡ ΑΒ τῇ ΔΓ παράλληλος· παραλληλόγραμμον ἄρα ἐστὶ τὸ ΑΓ. ὁμοίως δὴ δείξομεν, ὅτι καὶ ἕκαστον τῶν ΔΖ, ΖΗ, ΗΒ, ΒΖ, ΑΕ παραλληλόγραμμόν ἐστιν.",
+        "en": "But AB was also proved parallel to DC; therefore AC is a parallelogram. Similarly we can prove that each of the planes DF, FG, GB, BF, AE is a parallelogram.",
+        "cs": "Bylo pak dokázáno, že též AB ∥ DC; tedy AC jest rovnoběžník. Podobně zajisté dokážeme, že také DF, FG, GB, BF, AE jsou rovnoběžníky.",
+        "cs_mod": "Bylo však dokázáno, že i AB je rovnoběžná s DC; stěna AC je tedy rovnoběžník. Obdobně dokážeme, že každá ze stěn DF, FG, GB, BF, AE je rovnoběžník.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.24#proof@3",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "edeichthē de kai hē AB tēi DG parallēlos; parallēlogrammon ara esti to AG. homoiōs dē deixomen, hoti kai hekaston tōn DZ, ZĒ, ĒB, BZ, AE parallēlogrammon estin.",
+        "claim": "Bylo však dokázáno, že i AB je rovnoběžná s DC; stěna AC je tedy rovnoběžník. Obdobně dokážeme, že…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AE",
+          "seg:BF",
+          "seg:BG",
+          "seg:DC"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "ἐπεζεύχθωσαν αἱ ΑΘ, ΔΖ.",
+        "en": "Let AH, DF be joined.",
+        "cs": "Veďme spojnice AH, DF.",
+        "cs_mod": "Sestrojme úhlopříčky AH a DF.",
+        "step": 6,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "epezeuchthōsan hai ATH, DZ.",
+        "claim": "Sestrojme úhlopříčky AH a DF.",
+        "focus": [
+          "seg:AH",
+          "seg:DF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planeParallel",
+          "parallelAngles"
+        ],
+        "grc": "καὶ ἐπεὶ παράλληλός ἐστιν ἡ μὲν ΑΒ τῇ ΔΓ, ἡ δὲ ΒΘ τῇ ΓΖ, δύο δὴ αἱ ΑΒ, ΒΘ ἁπτόμεναι ἀλλήλων παρὰ δύο εὐθείας τὰς ΔΓ, ΓΖ ἁπτομένας ἀλλήλων εἰσὶν οὐκ ἐν τῷ αὐτῷ ἐπιπέδῳ· ἴσας ἄρα γωνίας περιέξουσιν· ἴση ἄρα ἡ ὑπὸ ΑΒΘ γωνία τῇ ὑπὸ ΔΓΖ.",
+        "en": "Then, since AB is parallel to DC, and BH to CF, the two straight lines AB, BH which meet one another are parallel to the two straight lines DC, CF which meet one another, not in the same plane; therefore they will contain equal angles; [XI. 10] therefore the angle ABH is equal to the angle DCF.",
+        "cs": "A ježto AB ∥ DC, BH ∥ CF, dvě tedy přímky AB, BH navzájem se stýkající jsou rovnoběžné se dvěma přímkami DC, CF v netéže rovině; pročež budou svírati stejné úhly (XI. x.); tedy ∠ ABH = DCF.",
+        "cs_mod": "Protože AB ∥ DC a BH ∥ CF, jsou dvě protínající se přímky AB, BH rovnoběžné se dvěma protínajícími se přímkami DC, CF ležícími v jiné rovině; svírají tedy shodné úhly (XI.10), takže ∠ABH = ∠DCF.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.24#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei parallēlos estin hē men AB tēi DG, hē de BTH tēi GZ, dyo dē hai AB, BTH haptomenai allēlōn para dyo eutheias tas DG, GZ haptomenas allēlōn eisin ouk en tōi autōi epipedōi; isas ara gōnias periexousin; isē ara hē hypo ABTH gōnia tēi hypo DGZ.",
+        "claim": "Protože AB ∥ DC a BH ∥ CF, jsou dvě protínající se přímky AB, BH rovnoběžné se dvěma protínajícími se…",
+        "focus": [
+          "tri:ABH",
+          "tri:DCF",
+          "seg:AB",
+          "seg:BH",
+          "seg:CF",
+          "seg:DC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΑΒ, ΒΘ δυσὶ ταῖς ΔΓ, ΓΖ ἴσαι εἰσίν, καὶ γωνία ἡ ὑπὸ ΑΒΘ γωνίᾳ τῇ ὑπὸ ΔΓΖ ἐστιν ἴση, βάσις ἄρα ἡ ΑΘ βάσει τῇ ΔΖ ἐστιν ἴση, καὶ τὸ ΑΒΘ τρίγωνον τῷ ΔΓΖ τριγώνῳ ἴσον ἐστίν.",
+        "en": "And, since the two sides AB, BH are equal to the two sides DC, CF, [I. 34] and the angle ABH is equal to the angle DCF, therefore the base AH is equal to the base DF, and the triangle ABH is equal to the triangle DCF. [I. 4]",
+        "cs": "A ježto AB, BH jsou se dvěma DC, CF střídavě stejné a ∠ ABH = DCF, tedy základna AH = DF a △ ABH = DCF.",
+        "cs_mod": "A protože dvě strany AB, BH jsou rovny stranám DC, CF (I.34) a ∠ABH = ∠DCF, je základna AH rovna základně DF a trojúhelník ABH je shodný s trojúhelníkem DCF (I.4).",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.24#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "kai epei dyo hai AB, BTH dysi tais DG, GZ isai eisin, kai gōnia hē hypo ABTH gōniai tēi hypo DGZ estin isē, basis ara hē ATH basei tēi DZ estin isē, kai to ABTH trigōnon tōi DGZ trigōnōi ison estin.",
+        "claim": "A protože dvě strany AB, BH jsou rovny stranám DC, CF (I.34) a ∠ABH = ∠DCF, je základna AH rovna…",
+        "focus": [
+          "tri:ABH",
+          "tri:DCF",
+          "seg:AB",
+          "seg:AH",
+          "seg:BH",
+          "seg:CF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "καί ἐστι τοῦ μὲν ΑΒΘ διπλάσιον τὸ ΒΗ παραλληλόγραμμον, τοῦ δὲ ΔΓΖ διπλάσιον τὸ ΓΕ παραλληλόγραμμον· ἴσον ἄρα τὸ ΒΗ παραλληλόγραμμον τῷ ΓΕ παραλληλογράμμῳ. ὁμοίως δὴ δείξομεν, ὅτι καὶ τὸ μὲν ΑΓ τῷ ΗΖ ἐστιν ἴσον, τὸ δὲ ΑΕ τῷ ΒΖ.",
+        "en": "And the parallelogram BG is double of the triangle ABH, and the parallelogram CE double of the triangle DCF; [I. 34] therefore the parallelogram BG is equal to the parallelogram CE. Similarly we can prove that AC is also equal to GF, and AE to BF.",
+        "cs": "I jest rovnoběžník BG = 2 ABH a CE = 2 DCF; pročež rovnoběžník BG = CE. Podobně ovšem dokážeme, že také AC = GF a AE = BF.",
+        "cs_mod": "Rovnoběžník BG má však dvojnásobný obsah oproti trojúhelníku ABH a rovnoběžník CE dvojnásobný obsah oproti trojúhelníku DCF (I.34); rovnoběžník BG je tedy roven rovnoběžníku CE. Obdobně dokážeme, že AC = GF a AE = BF.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.24#proof@7",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "kai esti tou men ABTH diplasion to BĒ parallēlogrammon, tou de DGZ diplasion to GE parallēlogrammon; ison ara to BĒ parallēlogrammon tōi GE parallēlogrammōi. homoiōs dē deixomen, hoti kai to men AG tōi ĒZ estin ison, to de AE tōi BZ.",
+        "claim": "Rovnoběžník BG má však dvojnásobný obsah oproti trojúhelníku ABH a rovnoběžník CE dvojnásobný obsah…",
+        "focus": [
+          "tri:ABH",
+          "tri:DCF",
+          "seg:AC",
+          "seg:AE",
+          "seg:BF",
+          "seg:BG"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἐὰν ἄρα στερεὸν ὑπὸ παραλλήλων ἐπιπέδων περιέχηται, τὰ ἀπεναντίον αὐτοῦ ἐπίπεδα ἴσα τε καὶ παραλληλόγραμμά ἐστιν· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Když tedy těleso omezují roviny rovnoběžné, protější roviny jeho jsou stejné rovnoběžníky; což právě bylo dokázati.",
+        "cs_mod": "Je-li tedy těleso omezeno rovnoběžnými rovinami, jsou jeho protější stěny shodné rovnoběžníky, což bylo třeba dokázat.",
+        "step": 10,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.24)",
+        "grc_lat": "ean ara stereon hypo parallēlōn epipedōn periechētai, ta apenantion autou epipeda isa te kai parallēlogramma estin; hoper edei deixai.",
+        "claim": "Je-li tedy těleso omezeno rovnoběžnými rovinami, jsou jeho protější stěny shodné rovnoběžníky, což…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      }
+    ],
+    "id": "XI.24",
+    "book": 11,
+    "roman": "XXIV",
+    "title_en": "If a solid be contained by parallel planes, the opposite planes in it are equal and parallelogrammic.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:AD",
+        "seg:AE",
+        "seg:AH",
+        "seg:BC",
+        "seg:BF",
+        "seg:BG",
+        "seg:BH",
+        "seg:CE",
+        "seg:CF",
+        "seg:DC",
+        "seg:DF",
+        "seg:GF"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABH",
+        "tri:CDHG",
+        "tri:DCF"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.16",
+        "XI.10",
+        "I.34",
+        "I.4"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.9–13 (rovnoběžnostěny a hranoly)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 25,
+    "title_cs": "Rovina rovnoběžná se stěnami rovnoběžnostěnu dělí jeho objem v poměru podstav",
+    "footnotes": [
+      "Eukleidés zde poprvé v XI. knize užívá Eudoxovu obecnou teorii poměrů (Def.V.5), díky níž důkaz platí jak pro souměřitelné, tak pro nesouměřitelné podstavy. Postup je přímou prostorovou analogií rovinné věty VI.1 o rovnoběžnících stejné výšky.",
+      "Servít v poznámce 16 připomíná definici rovnoběžnostěnu jako tělesa omezeného šesti rovnoběžníky, z nichž každé dva protější jsou rovnoběžné. V řeckém textu je přitom implicitně využito, že rovnoběžnostěny se shodnými stěnami a stejnou orientací mají stejný objem (srov. Def.XI.10)."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "parallelepiped",
+          "planeParallel"
+        ],
+        "grc": "ἐὰν στερεὸν παραλληλεπίπεδον ἐπιπέδῳ τμηθῇ παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις, ἔσται ὡς ἡ βάσις πρὸς τὴν βάσιν, οὕτως τὸ στερεὸν πρὸς τὸ στερεόν.",
+        "en": "If a parallelepipedal solid be cut by a plane which is parallel to the opposite planes, then, as the base is to the base, so will the solid be to the solid.",
+        "cs": "Když rovnoběžnostěn protne rovina rovnoběžná s rovinami protějšími, bude se míti základna k základně jako těleso k tělesu.",
+        "cs_mod": "Je-li rovnoběžnostěn rozdělen rovinou rovnoběžnou s protějšími stěnami, pak poměr podstav se rovná poměru příslušných těles.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.25)",
+        "grc_lat": "ean stereon parallēlepipedon epipedōi tmēthēi parallēlōi onti tois apenantion epipedois, estai hōs hē basis pros tēn basin, houtōs to stereon pros to stereon.",
+        "claim": "Je-li rovnoběžnostěn rozdělen rovinou rovnoběžnou s protějšími stěnami, pak poměr podstav se rovná…",
+        "focus": [
+          "seg:AE",
+          "seg:AH",
+          "seg:AK"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "parallelepiped",
+          "planeParallel"
+        ],
+        "grc": "στερεὸν γὰρ παραλληλεπίπεδον τὸ ΑΒΓΔ ἐπιπέδῳ τῷ ΖΗ τετμήσθω παραλλήλῳ ὄντι τοῖς ἀπεναντίον ἐπιπέδοις τοῖς ΡΑ, ΔΘ·",
+        "en": "For let the parallelepipedal solid ABCD be cut by the plane FG which is parallel to the opposite planes RA, DH;",
+        "cs": "Nuže protínej rovnoběžnostěn ABCD rovina FG, rovnoběžná s protějšími rovinami RA, DH;",
+        "cs_mod": "Nechť je rovnoběžnostěn ABCD rozdělen rovinou FG rovnoběžnou s protějšími stěnami RA a DH;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "stereon gar parallēlepipedon to ABGD epipedōi tōi ZĒ tetmēsthō parallēlōi onti tois apenantion epipedois tois RA, DTH;",
+        "claim": "Nechť je rovnoběžnostěn ABCD rozdělen rovinou FG rovnoběžnou s protějšími stěnami RA a DH;",
+        "focus": [
+          "tri:ABCD",
+          "seg:DH",
+          "seg:FG",
+          "seg:RA"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped",
+          "ratioDef5"
+        ],
+        "grc": "λέγω, ὅτι ἐστὶν ὡς ἡ ΑΕΖΦ βάσις πρὸς τὴν ΕΘΓΖ βάσιν, οὕτως τὸ ΑΒΖΥ στερεὸν πρὸς τὸ ΕΗΓΔ στερεόν.",
+        "en": "I say that, as the base AEFV is to the base EHCF, so is the solid ABFU to the solid EGCD.",
+        "cs": "pravím, že AEFV : EHCF = ABFU : EGCD.",
+        "cs_mod": "tvrdím, že podstava AEFV se má k podstavě EHCF jako těleso ABFU k tělesu EGCD.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti estin hōs hē AEZPh basis pros tēn EThGZ basin, houtōs to ABZY stereon pros to EĒGD stereon.",
+        "claim": "tvrdím, že podstava AEFV se má k podstavě EHCF jako těleso ABFU k tělesu EGCD.",
+        "focus": [
+          "tri:ABFU",
+          "tri:AEFV",
+          "tri:EGCD",
+          "tri:EHCF"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler",
+          "parallelepiped"
+        ],
+        "grc": "Ἐκβεβλήσθω γὰρ ἡ ΑΘ ἐφʼ ἑκάτερα τὰ μέρη, καὶ κείσθωσαν τῇ μὲν ΑΕ ἴσαι ὁσαιδηποτοῦν αἱ ΑΚ, ΚΛ, τῇ δὲ ΕΘ ἴσαι ὁσαιδηποτοῦν αἱ ΘΜ, ΜΝ, καὶ συμπεπληρώσθω τὰ ΛΟ, ΚΦ, ΘΧ, ΜΣ παραλληλόγραμμα καὶ τὰ ΛΠ, ΚΡ, ΔΜ, ΜΤ στερεά.",
+        "en": "For let AH be produced in each direction, let any number of straight lines whatever, AK, KL, be made equal to AE, and any number whatever, HM, MN, equal to EH; and let the parallelograms LP, KV, HW, MS and the solids LQ, KR, DM, MT be completed.",
+        "cs": "Nuže prodlužme AH na obě strany, a buď s přímkou AE několik stejných AK, KL a s EH několik stejných HM, MN, a doplňme rovnoběžníky LP, KV, HX, MS a tělesa LQ, KR, DM, MT.",
+        "cs_mod": "Prodlužme úsečku AH na obě strany, nanesme libovolný počet úseček AK, KL rovných AE a libovolný počet úseček HM, MN rovných EH a doplňme rovnoběžníky LP, KV, HW, MS a tělesa LQ, KR, DM, MT.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "Ekbeblēsthō gar hē ATH eph' hekatera ta merē, kai keisthōsan tēi men AE isai hosaidēpotoun hai AK, KL, tēi de ETH isai hosaidēpotoun hai THM, MN, kai sympeplērōsthō ta LO, KPH, THCH, MS parallēlogramma kai ta LP, KR, DM, MT sterea.",
+        "claim": "Prodlužme úsečku AH na obě strany, nanesme libovolný počet úseček AK, KL rovných AE a libovolný počet…",
+        "focus": [
+          "seg:AE",
+          "seg:AH",
+          "seg:AK",
+          "seg:EH",
+          "seg:HM",
+          "seg:HW"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "καὶ ἐπεὶ ἴσαι εἰσὶν αἱ ΛΚ, ΚΑ, ΑΕ εὐθεῖαι ἀλλήλαις, ἴσα ἐστὶ καὶ τὰ μὲν ΛΟ, ΚΦ, ΑΖ παραλληλόγραμμα ἀλλήλοις, τὰ δὲ ΚΞ, ΚΒ, ΑΗ ἀλλήλοις καὶ ἔτι τὰ ΛΨ, ΚΠ, ΑΡ ἀλλήλοις· ἀπεναντίον γάρ.",
+        "en": "Then, since the straight lines LK, KA, AE are equal to one another, the parallelograms LP, KV, AF are also equal to one another, KO, KB, AG are equal to one another, and further LX, KQ, AR are equal to one another, for they are opposite. [XI. 24]",
+        "cs": "A ježto LK = KA = AE, také rovnoběžníky LP, KV, AF jsou si rovny, rovněž KO, KB, AG a též LY, KQ, AR; neboť jsou protější (XI. xxiv.).",
+        "cs_mod": "Protože úsečky LK, KA, AE jsou si navzájem rovny, jsou si rovny i rovnoběžníky LP, KV, AF, dále rovnoběžníky KO, KB, AG a konečně LX, KQ, AR, neboť jsou protější (XI.24).",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.25#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "kai epei isai eisin hai LK, KA, AE eutheiai allēlais, isa esti kai ta men LO, KPH, AZ parallēlogramma allēlois, ta de KX, KB, AĒ allēlois kai eti ta LPS, KP, AR allēlois; apenantion gar.",
+        "claim": "Protože úsečky LK, KA, AE jsou si navzájem rovny, jsou si rovny i rovnoběžníky LP, KV, AF, dále…",
+        "focus": [
+          "seg:AE",
+          "seg:AK",
+          "seg:KL",
+          "seg:KV",
+          "seg:LP",
+          "seg:RA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ τὰ μὲν ΕΓ, ΘΧ, ΜΣ παραλληλόγραμμα ἴσα εἰσὶν ἀλλήλοις, τὰ δὲ ΘΗ, ΘΙ, ΙΝ ἴσα εἰσὶν ἀλλήλοις, καὶ ἔτι τὰ ΔΘ, ΜΩ, ΝΤ·",
+        "en": "For the same reason the parallelograms EC, HW, MS are also equal to one another, HG, HI, IN are equal to one another, and further DH, MY, NT are equal to one another.",
+        "cs": "Z téže příčiny ovšem také rovnoběžníky EC, HX, MS jsou si rovny, rovněž HG, HI, IN a též DH, MŽ, NT;",
+        "cs_mod": "Ze stejného důvodu jsou si rovny i rovnoběžníky EC, HW, MS, dále HG, HI, IN a rovněž DH, MY, NT.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.25#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "dia ta auta dē kai ta men EG, THCH, MS parallēlogramma isa eisin allēlois, ta de THĒ, THI, IN isa eisin allēlois, kai eti ta DTH, MŌ, NT;",
+        "claim": "Ze stejného důvodu jsou si rovny i rovnoběžníky EC, HW, MS, dále HG, HI, IN a rovněž DH, MY, NT.",
+        "focus": [
+          "seg:DH",
+          "seg:HW",
+          "seg:MS"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "τρία ἄρα ἐπίπεδα τῶν ΛΠ, ΚΡ, ΑΥ στερεῶν τρισὶν ἐπιπέδοις ἐστὶν ἴσα. ἀλλὰ τὰ τρία τρισὶ τοῖς ἀπεναντίον ἐστὶν ἴσα· τὰ ἄρα τρία στερεὰ τὰ ΛΠ, ΚΡ, ΑΥ ἴσα ἀλλήλοις ἐστίν. διὰ τὰ αὐτὰ δὴ καὶ τὰ τρία στερεὰ τὰ ΕΔ, ΔΜ, ΜΤ ἴσα ἀλλήλοις ἐστίν·",
+        "en": "Therefore in the solids LQ, KR, AU three planes are equal to three planes. But the three planes are equal to the three opposite; therefore the three solids LQ, KR, AU are equal to one another. For the same reason the three solids ED, DM, MT are also equal to one another.",
+        "cs": "tedy tři roviny těles LQ, KR, AU jsou třem rovinám rovny. Avšak ty tři jsou rovny třem rovinám protějším; pročež ta tři tělesa LQ, KR, AU jsou si rovna (XI. xxiv.). Z téže příčiny ovšem i tři tělesa ED, DM, MT jsou si rovna.",
+        "cs_mod": "V tělesech LQ, KR, AU jsou tedy vždy tři stěny rovny třem stěnám. Tyto tři stěny jsou však rovny třem stěnám protějším; tři tělesa LQ, KR, AU jsou si proto navzájem rovna. Ze stejného důvodu jsou si navzájem rovna i tři tělesa ED, DM, MT.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.25#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "tria ara epipeda tōn LP, KR, AY stereōn trisin epipedois estin isa. alla ta tria trisi tois apenantion estin isa; ta ara tria sterea ta LP, KR, AY isa allēlois estin. dia ta auta dē kai ta tria sterea ta ED, DM, MT isa allēlois estin;",
+        "claim": "V tělesech LQ, KR, AU jsou tedy vždy tři stěny rovny třem stěnám. Tyto tři stěny jsou však rovny třem…",
+        "focus": [
+          "seg:KR",
+          "seg:LQ"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equimultiple",
+          "parallelepiped"
+        ],
+        "grc": "ὁσαπλασίων ἄρα ἐστὶν ἡ ΛΖ βάσις τῆς ΑΖ βάσεως, τοσαυταπλάσιόν ἐστι καὶ τὸ ΛΥ στερεὸν τοῦ ΑΥ στερεοῦ. διὰ τὰ αὐτὰ δὴ ὁσαπλασίων ἐστὶν ἡ ΝΖ βάσις τῆς ΖΘ βάσεως, τοσαυταπλάσιόν ἐστι καὶ τὸ ΝΥ στερεὸν τοῦ ΘΥ στερεοῦ.",
+        "en": "Therefore, whatever multiple the base LF is of the base AF, the same multiple also is the solid LU of the solid AU. For the same reason, whatever multiple the base NF is of the base FH, the same multiple also is the solid NU of the solid HU.",
+        "cs": "Tedy kolikrát větší jest LF než základna AF, tolikrát větší je též těleso LU než AU. Z téže příčiny ovšem, kolikrát větší jest základna NF než FH, tolikrát větší je též těleso NU než HU.",
+        "cs_mod": "Jakým násobkem je tedy podstava LF podstavy AF, týmž násobkem je i těleso LU tělesa AU. Ze stejného důvodu jakým násobkem je podstava NF podstavy FH, týmž násobkem je i těleso NU tělesa HU.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.25#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "hosaplasiōn ara estin hē LZ basis tēs AZ baseōs, tosautaplasion esti kai to LY stereon tou AY stereou. dia ta auta dē hosaplasiōn estin hē NZ basis tēs ZTH baseōs, tosautaplasion esti kai to NY stereon tou THY stereou.",
+        "claim": "Jakým násobkem je tedy podstava LF podstavy AF, týmž násobkem je i těleso LU tělesa AU. Ze stejného…",
+        "focus": [
+          "seg:AE",
+          "seg:AH",
+          "seg:AK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "equimultiple",
+          "ratioDef5"
+        ],
+        "grc": "καὶ εἰ ἴση ἐστὶν ἡ ΛΖ βάσις τῇ ΝΖ βάσει, ἴσον ἐστὶ καὶ τὸ ΛΥ στερεὸν τῷ ΝΥ στερεῷ, καὶ εἰ ὑπερέχει ἡ ΛΖ βάσις τῆς ΝΖ βάσεως, ὑπερέχει καὶ τὸ ΛΥ στερεὸν τοῦ ΝΥ στερεοῦ, καὶ εἰ ἐλλείπει, ἐλλείπει.",
+        "en": "And, if the base LF is equal to the base NF, the solid LU is also equal to the solid NU; if the base LF exceeds the base NF, the solid LU also exceeds the solid NU; and, if one falls short, the other falls short.",
+        "cs": "A jestli základna LF = NF, také těleso LU = NU, a jestli základna LF > NF, také těleso LU > NU, a jestli menší, menší.",
+        "cs_mod": "A je-li podstava LF rovna podstavě NF, je také těleso LU rovno tělesu NU; je-li podstava LF větší než podstava NF, je i těleso LU větší než těleso NU; a je-li menší, je menší.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.25#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "kai ei isē estin hē LZ basis tēi NZ basei, ison esti kai to LY stereon tōi NY stereōi, kai ei hyperechei hē LZ basis tēs NZ baseōs, hyperechei kai to LY stereon tou NY stereou, kai ei elleipei, elleipei.",
+        "claim": "A je-li podstava LF rovna podstavě NF, je také těleso LU rovno tělesu NU; je-li podstava LF větší než…",
+        "focus": [
+          "seg:AE",
+          "seg:AH",
+          "seg:AK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ratioDef5",
+          "equimultiple"
+        ],
+        "grc": "τεσσάρων δὴ ὄντων μεγεθῶν, δύο μὲν βάσεων τῶν ΑΖ, ΖΘ, δύο δὲ στερεῶν τῶν ΑΥ, ΥΘ, εἴληπται ἰσάκις πολλαπλάσια τῆς μὲν ΑΖ βάσεως καὶ τοῦ ΑΥ στερεοῦ ἥ τε ΛΖ βάσις καὶ τὸ ΛΥ στερεόν, τῆς δὲ ΘΖ βάσεως καὶ τοῦ ΘΥ στερεοῦ ἥ τε ΝΖ βάσις καὶ τὸ ΝΥ στερεόν, καὶ δέδεικται, ὅτι εἰ ὑπερέχει ἡ ΛΖ βάσις τῆς ΖΝ βάσεως, ὑπερέχει καὶ τὸ ΛΥ στερεὸν τοῦ ΝΥ στερεοῦ, καὶ εἰ ἴση, ἴσον, καὶ εἰ ἐλλείπει, ἐλλείπει.",
+        "en": "Therefore, there being four magnitudes, the two bases AF, FH, and the two solids AU, UH, equimultiples have been taken of the base AF and the solid AU, namely the base LF and the solid LU, and equimultiples of the base HF and the solid HU, namely the base NF and the solid NU, and it has been proved that, if the base LF exceeds the base FN, the solid LU also exceeds the solid NU, if the bases are equal, the solids are equal, and if the base falls short, the solid falls short.",
+        "cs": "Když jsou tedy čtyři veličiny, dvě základny AF, FH a dvě tělesa AU, UH, vzata jest základna LF a těleso LU za stejný násobek základny AF a tělesa AU i základna NF a těleso NU za stejný násobek základny HF a tělesa HU; také dokázáno jest, jestli základna LF větší než FN, že také těleso LU jest větší než NU, pakli stejná, stejné, pakli menší, menší.",
+        "cs_mod": "Máme tedy čtyři veličiny — dvě podstavy AF, FH a dvě tělesa AU, UH — a vzali jsme stejné násobky podstavy AF a tělesa AU, totiž podstavu LF a těleso LU, a stejné násobky podstavy HF a tělesa HU, totiž podstavu NF a těleso NU, přičemž bylo dokázáno, že převyšuje-li podstava LF podstavu FN, převyšuje i těleso LU těleso NU, jsou-li podstavy rovny, jsou si rovna tělesa, a je-li podstava menší, je menší i těleso.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.25#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "tessarōn dē ontōn megethōn, dyo men baseōn tōn AZ, ZTH, dyo de stereōn tōn AY, YTH, eilēptai isakis pollaplasia tēs men AZ baseōs kai tou AY stereou hē te LZ basis kai to LY stereon, tēs de THZ baseōs kai tou THY stereou hē te NZ basis kai to NY stereon, kai dedeiktai, hoti ei hyperechei hē LZ basis tēs ZN baseōs, hyperechei kai to LY stereon tou NY stereou, kai ei isē, ison, kai ei elleipei, elleipei.",
+        "claim": "Máme tedy čtyři veličiny — dvě podstavy AF, FH a dvě tělesa AU, UH — a vzali jsme stejné násobky…",
+        "focus": [
+          "seg:AE",
+          "seg:AH",
+          "seg:AK"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "ratioDef5",
+          "parallelepiped"
+        ],
+        "grc": "ἔστιν ἄρα ὡς ἡ ΑΖ βάσις πρὸς τὴν ΖΘ βάσιν, οὕτως τὸ ΑΥ στερεὸν πρὸς τὸ ΥΘ στερεόν· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore, as the base AF is to the base FH, so is the solid AU to the solid UH. [V. Def. 5] Q. E. D.",
+        "cs": "Tedy základna AF má se k základně FH jako těleso AU k tělesu UH; což právě bylo dokázati.",
+        "cs_mod": "Podstava AF se tedy má k podstavě FH jako těleso AU k tělesu UH (Def.V.5), což bylo třeba dokázat.",
+        "step": 10,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.25)",
+        "grc_lat": "estin ara hōs hē AZ basis pros tēn ZTH basin, houtōs to AY stereon pros to YTH stereon; hoper edei deixai.",
+        "claim": "Podstava AF se tedy má k podstavě FH jako těleso AU k tělesu UH (Def.V.5), což bylo třeba dokázat.",
+        "focus": [
+          "seg:AE",
+          "seg:AH",
+          "seg:AK"
+        ]
+      }
+    ],
+    "id": "XI.25",
+    "book": 11,
+    "roman": "XXV",
+    "title_en": "If a parallelepipedal solid be cut by a plane which is parallel to the opposite planes, then, as the base is to the base, so will the solid be to the solid.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:I",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R",
+        "pt:S",
+        "pt:T",
+        "pt:U",
+        "pt:V",
+        "pt:W",
+        "pt:X",
+        "pt:Y"
+      ],
+      "segments": [
+        "seg:AE",
+        "seg:AH",
+        "seg:AK",
+        "seg:DH",
+        "seg:EH",
+        "seg:FG",
+        "seg:HM",
+        "seg:HW",
+        "seg:KL",
+        "seg:KR",
+        "seg:KV",
+        "seg:LP",
+        "seg:LQ",
+        "seg:MN",
+        "seg:MS",
+        "seg:RA"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABCD",
+        "tri:ABFU",
+        "tri:AEFV",
+        "tri:EGCD",
+        "tri:EHCF"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.24",
+        "Def.V.5"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.9–13 (rovnoběžnostěny a hranoly)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 26,
+    "title_cs": "Sestrojení prostorového úhlu shodného s daným prostorovým úhlem na dané přímce v daném bodě",
+    "footnotes": [
+      "Eukleidova konstrukce je provedena pro trojhranný prostorový úhel; obecný mnohostěnný prostorový úhel lze rozložit na soustavu trojhranů. Jak upozorňuje Servít v poznámce 18, Eukleidés mlčky předpokládá (jako axiom), že dva trojhranné prostorové úhly omezené po řadě shodnými stěnovými úhly téže orientace jsou shodné — formální důkaz shodnosti trojhranů (a rozlišení zrcadlově symetrických případů) přinesla až novověká stereometrie.",
+      "Řecký rukopisný text za větou o rovnosti úhlů ΘΑΛ a ΖΔΓ obsahuje delší interpolaci opakující krok za krokem důkaz již předvedený pro dvojici úhlů ΒΑΘ a ΕΔΖ. Heiberg, Heath i Servít (pozn. 17: „Následuje část zbytečná a beze vší pochybnosti cizí“) ji označují za pozdější vsuvku; v řeckém textu je zde zachována v plném znění, zatímco anglický i český překlad uvádějí stručný odkaz „ze stejného důvodu“."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "πρὸς τῇ δοθείσῃ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῇ δοθείσῃ στερεᾷ γωνίᾳ ἴσην στερεὰν γωνίαν συστήσασθαι.",
+        "en": "On a given straight line, and at a given point on it, to construct a solid angle equal to a given solid angle.",
+        "cs": "Na dané přímce a při bodě na ní sestav úhel tělesový danému úhlu tělesovému rovný.",
+        "cs_mod": "Na dané přímce a v daném bodě na ní sestrojit prostorový úhel shodný s daným prostorovým úhlem.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.26)",
+        "grc_lat": "pros tēi dotheisēi eutheiai kai tōi pros autēi sēmeiōi tēi dotheisēi stereai gōniai isēn sterean gōnian systēsasthai.",
+        "claim": "Na dané přímce a v daném bodě na ní sestrojit prostorový úhel shodný s daným prostorovým úhlem.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AK"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἔστω ἡ μὲν δοθεῖσα εὐθεῖα ἡ ΑΒ, τὸ δὲ πρὸς αὐτῇ δοθὲν σημεῖον τὸ Α, ἡ δὲ δοθεῖσα στερεὰ γωνία ἡ πρὸς τῷ δ περιεχομένη ὑπὸ τῶν ὑπὸ ΕΔΓ, ΕΔΖ, ΖΔΓ γωνιῶν ἐπιπέδων·",
+        "en": "Let AB be the given straight line, A the given point on it, and the angle at D, contained by the angles EDC, EDF, FDC, the given solid angle;",
+        "cs": "Danou přímkou buď AB a daným na ní bodem A, daným pak úhlem tělesovým D, jejž svírají úhly rovinné EDC, EDF, FDC;",
+        "cs_mod": "Nechť je dána přímka AB, na ní bod A a prostorový úhel při vrcholu D omezený rovinnými úhly EDC, EDF a FDC;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō hē men dotheisa eutheia hē AB, to de pros autēi dothen sēmeion to A, hē de dotheisa sterea gōnia hē pros tōi d periechomenē hypo tōn hypo EDG, EDZ, ZDG gōniōn epipedōn;",
+        "claim": "Nechť je dána přímka AB, na ní bod A a prostorový úhel při vrcholu D omezený rovinnými úhly EDC, EDF…",
+        "focus": [
+          "tri:EDC",
+          "tri:EDF",
+          "tri:FDC",
+          "seg:A",
+          "seg:AB",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "δεῖ δὴ πρὸς τῇ ΑΒ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Α τῇ πρὸς τῷ Δ στερεᾷ γωνίᾳ ἴσην στερεὰν γωνίαν συστήσασθαι.",
+        "en": "thus it is required to construct on the straight line AB, and at the point A on it, a solid angle equal to the solid angle at D.",
+        "cs": "má se tedy na přímce AB při bodě na ní A sestaviti úhel tělesový rovný úhlu tělesovému D.",
+        "cs_mod": "je třeba na přímce AB v bodě A sestrojit prostorový úhel shodný s prostorovým úhlem při vrcholu D.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "dei dē pros tēi AB eutheiai kai tōi pros autēi sēmeiōi tōi A tēi pros tōi D stereai gōniai isēn sterean gōnian systēsasthai.",
+        "claim": "je třeba na přímce AB v bodě A sestrojit prostorový úhel shodný s prostorovým úhlem při vrcholu D.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:D"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planePerp",
+          "ruler"
+        ],
+        "grc": "εἰλήφθω γὰρ ἐπὶ τῆς ΔΖ τυχὸν σημεῖον τὸ Ζ, καὶ ἤχθω ἀπὸ τοῦ Ζ ἐπὶ τὸ διὰ τῶν ΕΔ, ΔΓ ἐπίπεδον κάθετος ἡ ΖΗ, καὶ συμβαλλέτω τῷ ἐπιπέδῳ κατὰ τὸ Η, καὶ ἐπεζεύχθω ἡ ΔΗ,",
+        "en": "For let a point F be taken at random on DF, let FG be drawn from F perpendicular to the plane through ED, DC, and let it meet the plane at G, [XI. 11] let DG be joined,",
+        "cs": "Nuže vytkněme na DF nahodilý bod F a spusťme z F na rovinu přímek ED, DC kolmici FG, a dopadej na rovinu v G, a veďme spojnici DG,",
+        "cs_mod": "Zvolme na hraně DF libovolný bod F, spusťme z F kolmici FG na rovinu přímek ED, DC tak, aby ji protla v bodě G (XI.11), a sestrojme spojnici DG;",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XI.26#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Konstrukce (a · 1/3)",
+        "grc_lat": "eilēphthō gar epi tēs DZ tychon sēmeion to Z, kai ēchthō apo tou Z epi to dia tōn ED, DG epipedon kathetos hē ZĒ, kai symballetō tōi epipedōi kata to Ē, kai epezeuchthō hē DĒ,",
+        "claim": "Zvolme na hraně DF libovolný bod F, spusťme z F kolmici FG na rovinu přímek ED, DC tak, aby ji protla…",
+        "focus": [
+          "seg:DC",
+          "seg:DF",
+          "seg:DG",
+          "seg:ED",
+          "seg:F",
+          "seg:FG"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "copyAngle",
+          "planePerp"
+        ],
+        "grc": "καὶ συνεστάτω πρὸς τῇ ΑΒ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Α τῇ μὲν ὑπὸ ΕΔΓ γωνίᾳ ἴση ἡ ὑπὸ ΒΑΛ, τῇ δὲ ὑπὸ ΕΔΗ ἴση ἡ ὑπὸ ΒΑΚ, καὶ κείσθω τῇ ΔΗ ἴση ἡ ΑΚ, καὶ ἀνεστάτω ἀπὸ τοῦ Κ σημείου τῷ διὰ τῶν ΒΑΛ ἐπιπέδῳ πρὸς ὀρθὰς ἡ ΚΘ, καὶ κείσθω ἴση τῇ ΗΖ ἡ ΚΘ, καὶ ἐπεζεύχθω ἡ ΘΑ· λέγω, ὅτι ἡ πρὸς τῷ Α στερεὰ γωνία περιεχομένη ὑπὸ τῶν ΒΑΛ, ΒΑΘ, ΘΑΛ γωνιῶν ἴση ἐστὶ τῇ πρὸς τῷ Δ στερεᾷ γωνίᾳ τῇ περιεχομένῃ ὑπὸ τῶν ΕΔΓ, ΕΔΖ, ΖΔΓ γωνιῶν.",
+        "en": "let there be constructed on the straight line AB and at the point A on it the angle BAL equal to the angle EDC, and the angle BAK equal to the angle EDG, [I. 23] let AK be made equal to DG, let KH be set up from the point K at right angles to the plane through BA, AL, [XI. 12] let KH be made equal to GF, and let HA be joined; I say that the solid angle at A, contained by the angles BAL, BAH, HAL is equal to the solid angle at D contained by the angles EDC, EDF, FDC.",
+        "cs": "i sestavme na přímce AB v bodě na ní A ∠ BAL stejný s EDC a ∠ BAK stejný s EDG, a budiž AK = DG, a vztyčme z bodu K na rovinu BAL kolmici KH, a budiž KH = FG, i veďme spojnici HA; pravím, že tělesový ∠ A, sevřený úhly BAL, BAH, HAL, roven jest úhlu tělesovému D, sevřenému úhly EDC, EDF, FDC.",
+        "cs_mod": "sestrojme na přímce AB v bodě A úhel BAL rovný úhlu EDC a úhel BAK rovný úhlu EDG (I.23), nanesme úsečku AK rovnou DG, vztyčme z bodu K kolmici KH k rovině přímek BA a AL (XI.12), nanesme KH rovnu GF a spojme H s A. Tvrdím, že prostorový úhel při vrcholu A omezený úhly BAL, BAH, HAL je shodný s prostorovým úhlem při vrcholu D omezeným úhly EDC, EDF, FDC.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.26#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Konstrukce (b · 2/3)",
+        "grc_lat": "kai synestatō pros tēi AB eutheiai kai tōi pros autēi sēmeiōi tōi A tēi men hypo EDG gōniai isē hē hypo BAL, tēi de hypo EDĒ isē hē hypo BAK, kai keisthō tēi DĒ isē hē AK, kai anestatō apo tou K sēmeiou tōi dia tōn BAL epipedōi pros orthas hē KTH, kai keisthō isē tēi ĒZ hē KTH, kai epezeuchthō hē THA; legō, hoti hē pros tōi A sterea gōnia periechomenē hypo tōn BAL, BATH, THAL gōniōn isē esti tēi pros tōi D stereai gōniai tēi periechomenēi hypo tōn EDG, EDZ, ZDG gōniōn.",
+        "claim": "sestrojme na přímce AB v bodě A úhel BAL rovný úhlu EDC a úhel BAK rovný úhlu EDG (I.23), nanesme…",
+        "focus": [
+          "tri:BAK",
+          "tri:BAL",
+          "tri:EDC",
+          "tri:EDF",
+          "tri:FDC",
+          "seg:A"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "transferSeg",
+          "ruler"
+        ],
+        "grc": "Ἀπειλήφθωσαν γὰρ ἴσαι αἱ ΑΒ, ΔΕ, καὶ ἐπεζεύχθωσαν αἱ ΘΒ, ΚΒ, ΖΕ, ΗΕ.",
+        "en": "For let AB, DE be cut off equal to one another, and let HB, KB, FE, GE be joined.",
+        "cs": "Nuže odřízněme stejná ramena AB, DE a veďme spojnice HB, KB, FE, GE.",
+        "cs_mod": "Odtěme totiž rovné úsečky AB a DE a sestrojme spojnice HB, KB, FE, GE.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.26#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Konstrukce (c · 3/3)",
+        "grc_lat": "Apeilēphthōsan gar isai hai AB, DE, kai epezeuchthōsan hai THB, KB, ZE, ĒE.",
+        "claim": "Odtěme totiž rovné úsečky AB a DE a sestrojme spojnice HB, KB, FE, GE.",
+        "focus": [
+          "seg:AB",
+          "seg:ED",
+          "seg:HB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ ΖΗ ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας· ὀρθὴ ἄρα ἐστὶν ἑκατέρα τῶν ὑπὸ ΖΗΔ, ΖΗΕ γωνιῶν. διὰ τὰ αὐτὰ δὴ καὶ ἑκατέρα τῶν ὑπὸ ΘΚΑ, ΘΚΒ γωνιῶν ὀρθή ἐστιν.",
+        "en": "Then, since FG is at right angles to the plane of reference, it will also make right angles with all the straight lines which meet it and are in the plane of reference; [XI. Def. 3] therefore each of the angles FGD, FGE is right. For the same reason each of the angles HKA, HKB is also right.",
+        "cs": "A ježto FG jest na rovině položené kolmo, tedy také se všemi přímkami s ní se stýkajícími a jsoucími v rovině položené činiti bude úhly pravé; pročež ∠ FGD = FGE = R. Z téže příčiny ovšem i ∠ HKA = HKB = R.",
+        "cs_mod": "Protože je FG kolmá k základní rovině, svírá pravý úhel se všemi přímkami v této rovině, které ji protínají (Def.XI.3); oba úhly FGD a FGE jsou tedy pravé. Ze stejného důvodu jsou pravé i oba úhly HKA a HKB.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.26#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 4,
+        "op_label": "Důkaz (a · 1/4)",
+        "grc_lat": "kai epei hē ZĒ orthē esti pros to hypokeimenon epipedon, kai pros pasas ara tas haptomenas autēs eutheias kai ousas en tōi hypokeimenōi epipedōi orthas poiēsei gōnias; orthē ara estin hekatera tōn hypo ZĒD, ZĒE gōniōn. dia ta auta dē kai hekatera tōn hypo THKA, THKB gōniōn orthē estin.",
+        "claim": "Protože je FG kolmá k základní rovině, svírá pravý úhel se všemi přímkami v této rovině, které ji…",
+        "focus": [
+          "seg:FG"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΚΑ, ΑΒ δύο ταῖς ΗΔ, ΔΕ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ, καὶ γωνίας ἴσας περιέχουσιν, βάσις ἄρα ἡ ΚΒ βάσει τῇ ΗΕ ἴση ἐστίν. ἔστι δὲ καὶ ἡ ΚΘ τῇ ΗΖ ἴση· καὶ γωνίας ὀρθὰς περιέχουσιν· ἴση ἄρα καὶ ἡ ΘΒ τῇ ΖΕ.",
+        "en": "And, since the two sides KA, AB are equal to the two sides GD, DE respectively, and they contain equal angles, therefore the base KB is equal to the base GE. [I. 4] But KH is also equal to GF, and they contain right angles; therefore HB is also equal to FE. [I. 4]",
+        "cs": "A ježto strany KA, AB jsou střídavě stejné s GD, DE a svírají stejné úhly, tedy základna KB = GE. Avšak též KH = GF, a svírají (t. KH s KB a FG s GE) stejné úhly; pročež HB = FE.",
+        "cs_mod": "Protože strany KA, AB jsou po řadě rovny stranám GD, DE a svírají shodné úhly, je základna KB rovna základně GE (I.4). Ale také KH = GF a svírají pravé úhly; proto je HB rovna FE (I.4).",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.26#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 4,
+        "op_label": "Důkaz (b · 2/4)",
+        "grc_lat": "kai epei dyo hai KA, AB dyo tais ĒD, DE isai eisin hekatera hekaterai, kai gōnias isas periechousin, basis ara hē KB basei tēi ĒE isē estin. esti de kai hē KTH tēi ĒZ isē; kai gōnias orthas periechousin; isē ara kai hē THB tēi ZE.",
+        "claim": "Protože strany KA, AB jsou po řadě rovny stranám GD, DE a svírají shodné úhly, je základna KB rovna…",
+        "focus": [
+          "seg:AB",
+          "seg:AK",
+          "seg:DG",
+          "seg:ED",
+          "seg:FG",
+          "seg:HB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS",
+          "congrSSS"
+        ],
+        "grc": "πάλιν ἐπεὶ δύο αἱ ΑΚ, ΚΘ δυσὶ ταῖς ΔΗ, ΗΖ ἴσαι εἰσίν, καὶ γωνίας ὀρθὰς περιέχουσιν, βάσις ἄρα ἡ ΑΘ βάσει τῇ ΖΔ ἴση ἐστίν. ἔστι δὲ καὶ ἡ ΑΒ τῇ ΔΕ ἴση· δύο δὴ αἱ ΘΑ, ΑΒ δύο ταῖς ΔΖ, ΔΕ ἴσαι εἰσίν. καὶ βάσις ἡ ΘΒ βάσει τῇ ΖΕ ἴση· γωνία ἄρα ἡ ὑπὸ ΒΑΘ γωνίᾳ τῇ ὑπὸ ΕΔΖ ἐστιν ἴση.",
+        "en": "Again, since the two sides AK, KH are equal to the two sides DG, GF, and they contain right angles, therefore the base AH is equal to the base FD. [I. 4] But AB is also equal to DE; therefore the two sides HA, AB are equal to the two sides DF, DE. And the base HB is equal to the base FE; therefore the angle BAH is equal to the angle EDF. [I. 8]",
+        "cs": "Dále ježto AK, KH jsou střídavě stejné s DG, GF a svírají stejné úhly, tedy základna AH = FD. Jest pak také AB = DE; pročež HA, AB jsou střídavě stejné s DF, DE, i základna HB = FE; tedy ∠ BAH = EDF.",
+        "cs_mod": "Dále, protože strany AK, KH jsou rovny stranám DG, GF a svírají pravé úhly, je základna AH rovna základně FD (I.4). Ale také AB = DE, takže strany HA, AB jsou rovny stranám DF, DE. A protože základna HB je rovna základně FE, je úhel BAH roven úhlu EDF (I.8).",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.26#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 4,
+        "op_label": "Důkaz (c · 3/4)",
+        "grc_lat": "palin epei dyo hai AK, KTH dysi tais DĒ, ĒZ isai eisin, kai gōnias orthas periechousin, basis ara hē ATH basei tēi ZD isē estin. esti de kai hē AB tēi DE isē; dyo dē hai THA, AB dyo tais DZ, DE isai eisin. kai basis hē THB basei tēi ZE isē; gōnia ara hē hypo BATH gōniai tēi hypo EDZ estin isē.",
+        "claim": "Dále, protože strany AK, KH jsou rovny stranám DG, GF a svírají pravé úhly, je základna AH rovna…",
+        "focus": [
+          "tri:EDF",
+          "seg:A",
+          "seg:AB",
+          "seg:AK",
+          "seg:DF",
+          "seg:DG"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS",
+          "solidAngle"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἡ ὑπὸ ΘΑΛ τῇ ὑπὸ ΖΔΓ ἐστιν ἴση ἐπειδήπερ ἐὰν ἀπολάβωμεν ἴσας τὰς ΑΛ, ΔΓ καὶ ἐπιζεύξωμεν τὰς ΚΛ, ΘΛ, ΗΓ, ΖΓ, ἐπεὶ ὅλη ἡ ὑπὸ ΒΑΛ ὅλῃ τῇ ὑπὸ ΕΔΓ ἐστιν ἴση, ὧν ἡ ὑπὸ ΒΑΚ τῇ ὑπὸ ΕΔΗ ὑπόκειται ἴση, λοιπὴ ἄρα ἡ ὑπὸ ΚΑΛ λοιπῇ τῇ ὑπὸ ΗΔΓ ἐστιν ἴση. καὶ ἐπεὶ δύο αἱ ΚΑ, ΑΛ δυσὶ ταῖς ΗΔ, ΔΓ ἴσαι εἰσίν, καὶ γωνίας ἴσας περιέχουσιν, βάσις ἄρα ἡ ΚΛ βάσει τῇ ΗΓ ἐστιν ἴση. ἔστι δὲ καὶ ἡ ΚΘ τῇ ΗΖ ἴση· δύο δὴ αἱ ΛΚ, ΚΘ δυσὶ ταῖς ΓΗ, ΗΖ εἰσιν ἴσαι· καὶ γωνίας ὀρθὰς περιέχουσιν· βάσις ἄρα ἡ ΘΛ βάσει τῇ ΖΓ ἐστιν ἴση. καὶ ἐπεὶ δύο αἱ ΘΑ, ΑΛ δυσὶ ταῖς ΖΔ, ΔΓ εἰσιν ἴσαι, καὶ βάσις ἡ ΘΛ βάσει τῇ ΖΓ ἐστιν ἴση, γωνία ἄρα ἡ ὑπὸ ΘΑΛ γωνίᾳ τῇ ὑπὸ ΖΔΓ ἐστιν ἴση. ἔστι δὲ καὶ ἡ ὑπὸ ΒΑΛ τῇ ὑπὸ ΕΔΓ ἴση.",
+        "en": "For the same reason the angle HAL is also equal to the angle FDC. And the angle BAL is also equal to the angle EDC.",
+        "cs": "Z téže příčiny ovšem i ∠ HAL = FDC. Jest pak i ∠ BAL = EDC.",
+        "cs_mod": "Ze stejného důvodu je také úhel HAL roven úhlu FDC. A rovněž platí ∠BAL = ∠EDC.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.26#proof@6",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 4,
+        "op_label": "Důkaz (d · 4/4)",
+        "grc_lat": "dia ta auta dē kai hē hypo THAL tēi hypo ZDG estin isē epeidēper ean apolabōmen isas tas AL, DG kai epizeuxōmen tas KL, THL, ĒG, ZG, epei holē hē hypo BAL holēi tēi hypo EDG estin isē, hōn hē hypo BAK tēi hypo EDĒ hypokeitai isē, loipē ara hē hypo KAL loipēi tēi hypo ĒDG estin isē. kai epei dyo hai KA, AL dysi tais ĒD, DG isai eisin, kai gōnias isas periechousin, basis ara hē KL basei tēi ĒG estin isē. esti de kai hē KTH tēi ĒZ isē; dyo dē hai LK, KTH dysi tais GĒ, ĒZ eisin isai; kai gōnias orthas periechousin; basis ara hē THL basei tēi ZG estin isē. kai epei dyo hai THA, AL dysi tais ZD, DG eisin isai, kai basis hē THL basei tēi ZG estin isē, gōnia ara hē hypo THAL gōniai tēi hypo ZDG estin isē. esti de kai hē hypo BAL tēi hypo EDG isē.",
+        "claim": "Ze stejného důvodu je také úhel HAL roven úhlu FDC. A rovněž platí ∠BAL = ∠EDC.",
+        "focus": [
+          "tri:BAL",
+          "tri:EDC",
+          "tri:FDC",
+          "seg:A"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "πρὸς ἄρα τῇ δοθείσῃ εὐθείᾳ τῇ ΑΒ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Α τῇ δοθείσῃ στερεᾷ γωνίᾳ τῇ πρὸς τῷ Δ ἴση συνέσταται· ὅπερ ἔδει ποιῆσαι.",
+        "en": "Therefore on the straight line AB, and at the point A on it, a solid angle has been constructed equal to the given solid angle at D. Q. E. F.",
+        "cs": "Na dané tedy přímce AB v bodě na ní A sestaven jest úhel tělesový A stejný s daným úhlem tělesovým D; což právě bylo vykonati.",
+        "cs_mod": "Na dané přímce AB a v bodě A na ní byl tedy sestrojen prostorový úhel shodný s daným prostorovým úhlem při vrcholu D, což bylo třeba sestrojit.",
+        "step": 10,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.26)",
+        "grc_lat": "pros ara tēi dotheisēi eutheiai tēi AB kai tōi pros autēi sēmeiōi tōi A tēi dotheisēi stereai gōniai tēi pros tōi D isē synestatai; hoper edei poiēsai.",
+        "claim": "Na dané přímce AB a v bodě A na ní byl tedy sestrojen prostorový úhel shodný s daným prostorovým…",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:D",
+          "seg:F"
+        ]
+      }
+    ],
+    "id": "XI.26",
+    "book": 11,
+    "roman": "XXVI",
+    "title_en": "On a given straight line, and at a given point on it, to construct a solid angle equal to a given solid angle.",
+    "kind": "construction",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L"
+      ],
+      "segments": [
+        "seg:A",
+        "seg:AB",
+        "seg:AK",
+        "seg:AL",
+        "seg:D",
+        "seg:DC",
+        "seg:DF",
+        "seg:DG",
+        "seg:ED",
+        "seg:F",
+        "seg:FG",
+        "seg:G",
+        "seg:HA",
+        "seg:HB",
+        "seg:K",
+        "seg:KH"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:BAK",
+        "tri:BAL",
+        "tri:EDC",
+        "tri:EDF",
+        "tri:FDC"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.11",
+        "I.23",
+        "XI.12",
+        "Def.XI.3",
+        "I.4",
+        "I.8"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.9–13 (rovnoběžnostěny a hranoly)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  },
+  {
+    "number": 27,
+    "title_cs": "Sestrojení rovnoběžnostěnu podobného a podobně položeného s daným rovnoběžnostěnem na dané úsečce",
+    "footnotes": [
+      "Věta je přímým prostorovým zobecněním rovinné konstrukce VI.18 (sestrojení podobného mnohoúhelníku na dané úsečce). Pomocí věty XI.26 se přenese prostorový úhel při vrcholu C a pomocí čtvrté úměrné (VI.12) a pravidla ex aequali (V.22) se zajistí úměrnost všech tří hran vybíhajících z vrcholu A.",
+      "Závěr důkazu se opírá o definici podobných mnohostěnů (Def.XI.9: tělesa omezená týmž počtem podobných rovinných stěn) ve spojení s větou XI.24, podle níž jsou protější stěny každého rovnoběžnostěnu shodné, a tedy i podobné."
+    ],
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἀπὸ τῆς δοθείσης εὐθείας τῷ δοθέντι στερεῷ παραλληλεπιπέδῳ ὅμοιόν τε καὶ ὁμοίως κείμενον στερεὸν παραλληλεπίπεδον ἀναγράψαι.",
+        "en": "On a given straight line to describe a parallelepipedal solid similar and similarly situated to a given parallelepipedal solid.",
+        "cs": "Na dané přímce narýsuj rovnoběžnostěn danému rovnoběžnostěnu podobný a podobně položený.",
+        "cs_mod": "Na dané úsečce sestrojit rovnoběžnostěn podobný a podobně položený s daným rovnoběžnostěnem.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.27)",
+        "grc_lat": "apo tēs dotheisēs eutheias tōi dothenti stereōi parallēlepipedōi homoion te kai homoiōs keimenon stereon parallēlepipedon anagrapsai.",
+        "claim": "Na dané úsečce sestrojit rovnoběžnostěn podobný a podobně položený s daným rovnoběžnostěnem.",
+        "focus": [
+          "seg:A",
+          "seg:AB",
+          "seg:AH"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἔστω ἡ μὲν δοθεῖσα εὐθεῖα ἡ ΑΒ, τὸ δὲ δοθὲν στερεὸν παραλληλεπίπεδον τὸ ΓΔ·",
+        "en": "Let AB be the given straight line and CD the given parallelepipedal solid;",
+        "cs": "Danou přímkou budiž AB, daným pak rovnoběžnostěnem CD;",
+        "cs_mod": "Nechť je AB daná úsečka a CD daný rovnoběžnostěn;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō hē men dotheisa eutheia hē AB, to de dothen stereon parallēlepipedon to GD;",
+        "claim": "Nechť je AB daná úsečka a CD daný rovnoběžnostěn;",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "δεῖ δὴ ἀπὸ τῆς δοθείσης εὐθείας τῆς ΑΒ τῷ δοθέντι στερεῷ παραλληλεπιπέδῳ τῷ ΓΔ ὅμοιόν τε καὶ ὁμοίως κείμενον στερεὸν παραλληλεπίπεδον ἀναγράψαι.",
+        "en": "thus it is required to describe on the given straight line AB a parallelepipedal solid similar and similarly situated to the given parallelepipedal solid CD.",
+        "cs": "má se tedy na dané přímce AB narýsovati rovnoběžnostěn danému rovnoběžnostěnu CD podobný a podobně položený.",
+        "cs_mod": "je třeba na dané úsečce AB sestrojit rovnoběžnostěn podobný a podobně položený s daným rovnoběžnostěnem CD.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "dei dē apo tēs dotheisēs eutheias tēs AB tōi dothenti stereōi parallēlepipedōi tōi GD homoion te kai homoiōs keimenon stereon parallēlepipedon anagrapsai.",
+        "claim": "je třeba na dané úsečce AB sestrojit rovnoběžnostěn podobný a podobně položený s daným…",
+        "focus": [
+          "seg:AB",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "solidAngle",
+          "fourthProp"
+        ],
+        "grc": "συνεστάτω γὰρ πρὸς τῇ ΑΒ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Α τῇ πρὸς τῷ Γ στερεᾷ γωνίᾳ ἴση ἡ περιεχομένη ὑπὸ τῶν ΒΑΘ, ΘΑΚ, ΚΑΒ, ὥστε ἴσην εἶναι τὴν μὲν ὑπὸ ΒΑΘ γωνίαν τῇ ὑπὸ ΕΓΖ, τὴν δὲ ὑπὸ ΒΑΚ τῇ ὑπὸ ΕΓΗ, τὴν δὲ ὑπὸ ΚΑΘ τῇ ὑπὸ ΗΓΖ· καὶ γεγονέτω ὡς μὲν ἡ ΕΓ πρὸς τὴν ΓΗ, οὕτως ἡ ΒΑ πρὸς τὴν ΑΚ, ὡς δὲ ἡ ΗΓ πρὸς τὴν ΓΖ, οὕτως ἡ ΚΑ πρὸς τὴν ΑΘ.",
+        "en": "For on the straight line AB and at the point A on it let the solid angle, contained by the angles BAH, HAK, KAB, be constructed equal to the solid angle at C, so that the angle BAH is equal to the angle ECF, the angle BAK equal to the angle ECG, and the angle KAH to the angle GCF; and let it be contrived that, as EC is to CG, so is BA to AK, and, as GC is to CF, so is KA to AH. [VI. 12]",
+        "cs": "Nuže sestavme na přímce AB při bodě na ní A tělesový úhel stejný s C, sevřený úhly BAH, HAK, KAB, tak aby ∠ BAH byl stejný s ECF, BAK s ECG a KAH s GCF (XI. xxvi.); i učiňmež EC : CG = BA : AK a GC : CF = KA : AH.",
+        "cs_mod": "Sestrojme na úsečce AB v bodě A prostorový úhel omezený úhly BAH, HAK, KAB shodný s prostorovým úhlem při vrcholu C (XI.26), takže ∠BAH = ∠ECF, ∠BAK = ∠ECG a ∠KAH = ∠GCF; a zařiďme, aby platilo EC : CG = BA : AK a GC : CF = KA : AH (VI.12).",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XI.27#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "synestatō gar pros tēi AB eutheiai kai tōi pros autēi sēmeiōi tōi A tēi pros tōi G stereai gōniai isē hē periechomenē hypo tōn BATH, THAK, KAB, hōste isēn einai tēn men hypo BATH gōnian tēi hypo EGZ, tēn de hypo BAK tēi hypo EGĒ, tēn de hypo KATH tēi hypo ĒGZ; kai gegonetō hōs men hē EG pros tēn GĒ, houtōs hē BA pros tēn AK, hōs de hē ĒG pros tēn GZ, houtōs hē KA pros tēn ATH.",
+        "claim": "Sestrojme na úsečce AB v bodě A prostorový úhel omezený úhly BAH, HAK, KAB shodný s prostorovým úhlem…",
+        "focus": [
+          "tri:BAH",
+          "tri:BAK",
+          "tri:ECF",
+          "tri:HAK",
+          "tri:KAB",
+          "seg:A"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "exAequali",
+          "parallelepiped"
+        ],
+        "grc": "καὶ διʼ ἴσου ἄρα ἐστὶν ὡς ἡ ΕΓ πρὸς τὴν ΓΖ, οὕτως ἡ ΒΑ πρὸς τὴν ΑΘ. καὶ συμπεπληρώσθω τὸ ΘΒ παραλληλόγραμμον καὶ τὸ ΑΛ στερεόν.",
+        "en": "Therefore also, ex aequali, as EC is to CF, so is BA to AH. [V. 22] Let the parallelogram HB and the solid AL be completed.",
+        "cs": "Tedy také stejnořadně EC : CF = BA : AH. A doplňme rovnoběžník HB i těleso AL.",
+        "cs_mod": "Tedy podle pravidla ex aequali platí také EC : CF = BA : AH (V.22). Doplňme rovnoběžník HB a těleso AL.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.27#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "kai di' isou ara estin hōs hē EG pros tēn GZ, houtōs hē BA pros tēn ATH. kai sympeplērōsthō to THB parallēlogrammon kai to AL stereon.",
+        "claim": "Tedy podle pravidla ex aequali platí také EC : CF = BA : AH (V.22). Doplňme rovnoběžník HB a těleso AL.",
+        "focus": [
+          "seg:AB",
+          "seg:AH",
+          "seg:AL",
+          "seg:CF",
+          "seg:EC",
+          "seg:HB"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simPoly",
+          "parallelepiped"
+        ],
+        "grc": "καὶ ἐπεί ἐστιν ὡς ἡ ΕΓ πρὸς τὴν ΓΗ, οὕτως ἡ ΒΑ πρὸς τὴν ΑΚ, καὶ περὶ ἴσας γωνίας τὰς ὑπὸ ΕΓΗ, ΒΑΚ αἱ πλευραὶ ἀνάλογόν εἰσιν, ὅμοιον ἄρα ἐστὶ τὸ ΗΕ παραλληλόγραμμον τῷ ΚΒ παραλληλογράμμῳ.",
+        "en": "Now since, as EC is to CG, so is BA to AK, and the sides about the equal angles ECG, BAK are thus proportional, therefore the parallelogram GE is similar to the parallelogram KB.",
+        "cs": "A ježto EC : CG = BA : AK a strany při stejných ∠ ECG, BAK jsou úměrné, tedy rovnoběžník GE ∽ KB.",
+        "cs_mod": "Protože platí EC : CG = BA : AK a strany při shodných úhlech ECG a BAK jsou tak úměrné, je rovnoběžník GE podobný rovnoběžníku KB.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.27#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 3,
+        "op_label": "Důkaz (a · 1/3)",
+        "grc_lat": "kai epei estin hōs hē EG pros tēn GĒ, houtōs hē BA pros tēn AK, kai peri isas gōnias tas hypo EGĒ, BAK hai pleurai analogon eisin, homoion ara esti to ĒE parallēlogrammon tōi KB parallēlogrammōi.",
+        "claim": "Protože platí EC : CG = BA : AK a strany při shodných úhlech ECG a BAK jsou tak úměrné, je…",
+        "focus": [
+          "tri:BAK",
+          "seg:AB",
+          "seg:AK",
+          "seg:CG",
+          "seg:EC",
+          "seg:GE"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "simPoly",
+          "parallelepiped"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ τὸ μὲν ΚΘ παραλληλόγραμμον τῷ ΗΖ παραλληλογράμμῳ ὅμοιόν ἐστι καὶ ἔτι τὸ ΖΕ τῷ ΘΒ· τρία ἄρα παραλληλόγραμμα τοῦ ΓΔ στερεοῦ τρισὶ παραλληλογράμμοις τοῦ ΑΛ στερεοῦ ὅμοιά ἐστιν.",
+        "en": "For the same reason the parallelogram KH is also similar to the parallelogram GF, and further FE to HB; therefore three parallelograms of the solid CD are similar to three parallelograms of the solid AL.",
+        "cs": "Z téže příčiny ovšem i rovnoběžník KH ∽ GF a rovněž FE ∽ HB; tři tedy rovnoběžníky tělesa CD podobny jsou třem rovnoběžníkům tělesa AL.",
+        "cs_mod": "Ze stejného důvodu je i rovnoběžník KH podobný rovnoběžníku GF a dále FE podobný HB; tři stěny tělesa CD jsou tedy podobné třem stěnám tělesa AL.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.27#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 3,
+        "op_label": "Důkaz (b · 2/3)",
+        "grc_lat": "dia ta auta dē kai to men KTH parallēlogrammon tōi ĒZ parallēlogrammōi homoion esti kai eti to ZE tōi THB; tria ara parallēlogramma tou GD stereou trisi parallēlogrammois tou AL stereou homoia estin.",
+        "claim": "Ze stejného důvodu je i rovnoběžník KH podobný rovnoběžníku GF a dále FE podobný HB; tři stěny tělesa…",
+        "focus": [
+          "seg:AL",
+          "seg:CD",
+          "seg:FE",
+          "seg:GF",
+          "seg:HB",
+          "seg:KH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "parallelepiped",
+          "simPoly"
+        ],
+        "grc": "ἀλλὰ τὰ μὲν τρία τρισὶ τοῖς ἀπεναντίον ἴσα τέ ἐστι καὶ ὅμοια, τὰ δὲ τρία τρισὶ τοῖς ἀπεναντίον ἴσα τέ ἐστι καὶ ὅμοια· ὅλον ἄρα τὸ ΓΔ στερεὸν ὅλῳ τῷ ΑΛ στερεῷ ὅμοιόν ἐστιν.",
+        "en": "But the former three are both equal and similar to the three opposite parallelograms, and the latter three are both equal and similar to the three opposite parallelograms; therefore the whole solid CD is similar to the whole solid AL. [XI. Def. 9]",
+        "cs": "Avšak jedna trojice jest rovna i podobna třem rovinám protějším i druhá trojice jest rovna i podobna třem rovinám protějším; pročež celé těleso CD ∽ AL.",
+        "cs_mod": "První trojice stěn je však shodná a podobná třem protějším rovnoběžníkům a rovněž druhá trojice je shodná a podobná třem protějším rovnoběžníkům; celé těleso CD je tedy podobné celému tělesu AL (Def.XI.9).",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.27#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 3,
+        "op_label": "Důkaz (c · 3/3)",
+        "grc_lat": "alla ta men tria trisi tois apenantion isa te esti kai homoia, ta de tria trisi tois apenantion isa te esti kai homoia; holon ara to GD stereon holōi tōi AL stereōi homoion estin.",
+        "claim": "První trojice stěn je však shodná a podobná třem protějším rovnoběžníkům a rovněž druhá trojice je…",
+        "focus": [
+          "seg:AL",
+          "seg:CD"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "parallelepiped"
+        ],
+        "grc": "ἀπὸ τῆς δοθείσης ἄρα εὐθείας τῆς ΑΒ τῷ δοθέντι στερεῷ παραλληλεπιπέδῳ τῷ ΓΔ ὅμοιόν τε καὶ ὁμοίως κείμενον ἀναγέγραπται τὸ ΑΛ· ὅπερ ἔδει ποιῆσαι.",
+        "en": "Therefore on the given straight line AB there has been described AL similar and similarly situated to the given parallelepipedal solid CD. Q. E. F.",
+        "cs": "Tedy na dané přímce AB jest narýsován rovnoběžnostěn AL, danému rovnoběžnostěnu CD podobný a podobně položený; což právě bylo vykonati.",
+        "cs_mod": "Na dané úsečce AB byl tedy sestrojen rovnoběžnostěn AL podobný a podobně položený s daným rovnoběžnostěnem CD, což bylo třeba sestrojit.",
+        "step": 8,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.27)",
+        "grc_lat": "apo tēs dotheisēs ara eutheias tēs AB tōi dothenti stereōi parallēlepipedōi tōi GD homoion te kai homoiōs keimenon anagegraptai to AL; hoper edei poiēsai.",
+        "claim": "Na dané úsečce AB byl tedy sestrojen rovnoběžnostěn AL podobný a podobně položený s daným…",
+        "focus": [
+          "seg:AB",
+          "seg:AL",
+          "seg:CD"
+        ]
+      }
+    ],
+    "id": "XI.27",
+    "book": 11,
+    "roman": "XXVII",
+    "title_en": "On a given straight line to describe a parallelepipedal solid similar and similarly situated to a given parallelepipedal solid.",
+    "kind": "construction",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L"
+      ],
+      "segments": [
+        "seg:A",
+        "seg:AB",
+        "seg:AH",
+        "seg:AK",
+        "seg:AL",
+        "seg:C",
+        "seg:CD",
+        "seg:CF",
+        "seg:CG",
+        "seg:EC",
+        "seg:FE",
+        "seg:GE",
+        "seg:GF",
+        "seg:HB",
+        "seg:KB",
+        "seg:KH"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:BAH",
+        "tri:BAK",
+        "tri:ECF",
+        "tri:HAK",
+        "tri:KAB"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "VI.12",
+        "V.22",
+        "Def.XI.9"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.9–13 (rovnoběžnostěny a hranoly)"
+      ]
+    },
+    "negative_conditions": [
+      "Přímky a roviny nesmí splynout v degenerovaný případ (totožné roviny či nulová výška tělesa)."
+    ]
+  }
+]

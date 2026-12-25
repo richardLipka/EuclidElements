@@ -1,0 +1,1376 @@
+[
+  {
+    "number": 21,
+    "title_cs": "Každý prostorový úhel je omezen rovinnými úhly, jejichž součet je menší než čtyři pravé úhly.",
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἅπασα στερεὰ γωνία ὑπὸ ἐλασσόνων ἢ τεσσάρων ὀρθῶν γωνιῶν ἐπιπέδων περιέχεται.",
+        "en": "Any solid angle is contained by plane angles less than four right angles.",
+        "cs": "Každý tělesový úhel svírají úhly rovinné menší než čtyři pravé.",
+        "cs_mod": "Každý prostorový úhel je omezen rovinnými úhly, jejichž součet je menší než čtyři pravé úhly.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.21)",
+        "grc_lat": "hapasa sterea gōnia hypo elassonōn ē tessarōn orthōn gōniōn epipedōn periechetai.",
+        "claim": "Každý prostorový úhel je omezen rovinnými úhly, jejichž součet je menší než čtyři pravé úhly.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἔστω στερεὰ γωνία ἡ πρὸς τῷ Α περιεχομένη ὑπὸ ἐπιπέδων γωνιῶν τῶν ὑπὸ ΒΑΓ, ΓΑΔ, ΔΑΒ·",
+        "en": "Let the angle at A be a solid angle contained by the plane angles BAC, CAD, DAB;",
+        "cs": "Tělesový úhel A svírejtež úhly rovinné BAC, CAD, DAB;",
+        "cs_mod": "Nechť je dán prostorový úhel při vrcholu A omezený rovinnými úhly BAC, CAD, DAB;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estō sterea gōnia hē pros tōi A periechomenē hypo epipedōn gōniōn tōn hypo BAG, GAD, DAB;",
+        "claim": "Nechť je dán prostorový úhel při vrcholu A omezený rovinnými úhly BAC, CAD, DAB;",
+        "focus": [
+          "tri:BAC",
+          "tri:CAD",
+          "tri:DAB"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "λέγω, ὅτι αἱ ὑπὸ ΒΑΓ, ΓΑΔ, ΔΑΒ τεσσάρων ὀρθῶν ἐλάσσονές εἰσιν.",
+        "en": "I say that the angles BAC, CAD, DAB are less than four right angles.",
+        "cs": "pravím, že součet ∠ BAC + CAD + DAB jest menší než čtyři pravé.",
+        "cs_mod": "tvrdím, že součet úhlů BAC, CAD, DAB je menší než čtyři pravé úhly.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti hai hypo BAG, GAD, DAB tessarōn orthōn elassones eisin.",
+        "claim": "tvrdím, že součet úhlů BAC, CAD, DAB je menší než čtyři pravé úhly.",
+        "focus": [
+          "tri:BAC",
+          "tri:CAD",
+          "tri:DAB"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "εἰλήφθω γὰρ ἐφʼ ἑκάστης τῶν ΑΒ, ΑΓ, ΑΔ τυχόντα σημεῖα τὰ Β, Γ, Δ, καὶ ἐπεζεύχθωσαν αἱ ΒΓ, ΓΔ, ΔΒ.",
+        "en": "For let points B, C, D be taken at random on the straight lines AB, AC, AD respectively, and let BC, CD, DB be joined.",
+        "cs": "Nuže vytkněme na přímkách AB, AC, AD nahodilé body B, C, D a veďme spojnice BC, CD, DB.",
+        "cs_mod": "Zvolme totiž na přímkách AB, AC, AD libovolné body B, C, D a sestrojme spojnice BC, CD, DB.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "eilēphthō gar eph' hekastēs tōn AB, AG, AD tychonta sēmeia ta B, G, D, kai epezeuchthōsan hai BG, GD, DB.",
+        "claim": "Zvolme totiž na přímkách AB, AC, AD libovolné body B, C, D a sestrojme spojnice BC, CD, DB.",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:AD",
+          "seg:B",
+          "seg:BC",
+          "seg:C"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "καὶ ἐπεὶ στερεὰ γωνία ἡ πρὸς τῷ Β ὑπὸ τριῶν γωνιῶν ἐπιπέδων περιέχεται τῶν ὑπὸ ΓΒΑ, ΑΒΔ, ΓΒΔ, δύο ὁποιαιοῦν τῆς λοιπῆς μείζονές εἰσιν· αἱ ἄρα ὑπὸ ΓΒΑ, ΑΒΔ τῆς ὑπὸ ΓΒΔ μείζονές εἰσιν.",
+        "en": "Now, since the solid angle at B is contained by the three plane angles CBA, ABD, CBD, any two are greater than the remaining one; [XI. 20] therefore the angles CBA, ABD are greater than the angle CBD.",
+        "cs": "A ježto tělesový úhel B objímají tři úhly rovinné CBA, ABD, CBD, dva kterékoli jsou větší než zbývající (XI. XX.); pročež (∠ CBA + ABD) > CBD.",
+        "cs_mod": "Protože prostorový úhel při vrcholu B je omezen třemi rovinnými úhly CBA, ABD, CBD, je součet libovolných dvou z nich větší než zbývající úhel (XI.20); proto je součet úhlů CBA a ABD větší než úhel CBD.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.21#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "op_label": "Důkaz (a · 1/5)",
+        "grc_lat": "kai epei sterea gōnia hē pros tōi B hypo triōn gōniōn epipedōn periechetai tōn hypo GBA, ABD, GBD, dyo hopoiaioun tēs loipēs meizones eisin; hai ara hypo GBA, ABD tēs hypo GBD meizones eisin.",
+        "claim": "Protože prostorový úhel při vrcholu B je omezen třemi rovinnými úhly CBA, ABD, CBD, je součet…",
+        "focus": [
+          "tri:ABD",
+          "tri:CBA",
+          "seg:B"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ αἱ μὲν ὑπὸ ΒΓΑ, ΑΓΔ τῆς ὑπὸ ΒΓΔ μείζονές εἰσιν, αἱ δὲ ὑπὸ ΓΔΑ, ΑΔΒ τῆς ὑπὸ ΓΔΒ μείζονές εἰσιν· αἱ ἓξ ἄρα γωνίαι αἱ ὑπὸ ΓΒΑ, ΑΒΔ, ΒΓΑ, ΑΓΔ, ΓΔΑ, ΑΔΒ τριῶν τῶν ὑπὸ ΓΒΔ, ΒΓΔ, ΓΔΒ μείζονές εἰσιν.",
+        "en": "For the same reason the angles BCA, ACD are also greater than the angle BCD, and the angles CDA, ADB are greater than the angle CDB; therefore the six angles CBA, ABD, BCA, ACD, CDA, ADB are greater than the three angles CBD, BCD, CDB.",
+        "cs": "Z téže příčiny ovšem i (∠ BCA + ACD) > BCD a (∠ CDA + ADB) > CDB; tedy šest úhlů (CBA + ABD + BCA + ACD + CDA + ADB) > (CBD + BCD + CDB).",
+        "cs_mod": "Ze stejného důvodu je také součet úhlů BCA a ACD větší než úhel BCD a součet úhlů CDA a ADB větší než úhel CDB; tedy součet šesti úhlů CBA, ABD, BCA, ACD, CDA, ADB je větší než součet tří úhlů CBD, BCD, CDB.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.21#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "op_label": "Důkaz (b · 2/5)",
+        "grc_lat": "dia ta auta dē kai hai men hypo BGA, AGD tēs hypo BGD meizones eisin, hai de hypo GDA, ADB tēs hypo GDB meizones eisin; hai hex ara gōniai hai hypo GBA, ABD, BGA, AGD, GDA, ADB triōn tōn hypo GBD, BGD, GDB meizones eisin.",
+        "claim": "Ze stejného důvodu je také součet úhlů BCA a ACD větší než úhel BCD a součet úhlů CDA a ADB větší než…",
+        "focus": [
+          "tri:ABD",
+          "tri:CBA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum",
+          "solidAngle"
+        ],
+        "grc": "ἀλλὰ αἱ τρεῖς αἱ ὑπὸ ΓΒΔ, ΒΔΓ, ΒΓΔ δυσὶν ὀρθαῖς ἴσαι εἰσίν· αἱ ἓξ ἄρα αἱ ὑπὸ ΓΒΑ, ΑΒΔ, ΒΓΑ, ΑΓΔ, ΓΔΑ, ΑΔΒ δύο ὀρθῶν μείζονές εἰσιν.",
+        "en": "But the three angles CBD, BDC, BCD are equal to two right angles; [I. 32] therefore the six angles CBA, ABD, BCA, ACD, CDA, ADB are greater than two right angles.",
+        "cs": "Avšak ∠ CBD + BCD + BDC = 2 R (I. XXXII.); pročež oněch šest (CBA + ABD + BCA + ACD + CDA + ADB) > 2 R.",
+        "cs_mod": "Tři vnitřní úhly CBD, BDC, BCD trojúhelníku BCD se však v součtu rovnají dvěma pravým úhlům (I.32); proto je součet šesti úhlů CBA, ABD, BCA, ACD, CDA, ADB větší než dva pravé úhly.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.21#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "op_label": "Důkaz (c · 3/5)",
+        "grc_lat": "alla hai treis hai hypo GBD, BDG, BGD dysin orthais isai eisin; hai hex ara hai hypo GBA, ABD, BGA, AGD, GDA, ADB dyo orthōn meizones eisin.",
+        "claim": "Tři vnitřní úhly CBD, BDC, BCD trojúhelníku BCD se však v součtu rovnají dvěma pravým úhlům (I.32);…",
+        "focus": [
+          "tri:ABD",
+          "tri:CBA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum"
+        ],
+        "grc": "καὶ ἐπεὶ ἑκάστου τῶν ΑΒΓ, ΑΓΔ, ΑΔΒ τριγώνων αἱ τρεῖς γωνίαι δυσὶν ὀρθαῖς ἴσαι εἰσίν, αἱ ἄρα τῶν τριῶν τριγώνων ἐννέα γωνίαι αἱ ὑπὸ ΓΒΑ, ΑΓΒ, ΒΑΓ, ΑΓΔ, ΓΔΑ, ΓΑΔ, ΑΔΒ, ΔΒΑ, ΒΑΔ ἓξ ὀρθαῖς ἴσαι εἰσίν,",
+        "en": "And, since the three angles of each of the triangles ABC, ACD, ADB are equal to two right angles, therefore the nine angles of the three triangles, the angles CBA, ACB, BAC, ACD, CDA, CAD, ADB, DBA, BAD are equal to six right angles;",
+        "cs": "A ježto v každém z trojúhelníkův ABC, ACD, ADB tři úhly (vnitřní) rovnají se dvěma pravým, tedy v těch třech trojúhelnících devět úhlů CBA + ACB + BAC + ACD + CDA + CAD + ADB + DBA + BAD = 6 R,",
+        "cs_mod": "A protože v každém z trojúhelníků ABC, ACD, ADB se součet tří vnitřních úhlů rovná dvěma pravým úhlům (I.32), rovná se součet všech devíti úhlů těchto tří trojúhelníků — totiž CBA, ACB, BAC, ACD, CDA, CAD, ADB, DBA, BAD — šesti pravým úhlům;",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.21#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "op_label": "Důkaz (d · 4/5)",
+        "grc_lat": "kai epei hekastou tōn ABG, AGD, ADB trigōnōn hai treis gōniai dysin orthais isai eisin, hai ara tōn triōn trigōnōn ennea gōniai hai hypo GBA, AGB, BAG, AGD, GDA, GAD, ADB, DBA, BAD hex orthais isai eisin,",
+        "claim": "A protože v každém z trojúhelníků ABC, ACD, ADB se součet tří vnitřních úhlů rovná dvěma pravým úhlům…",
+        "focus": [
+          "tri:BAC",
+          "tri:CAD",
+          "tri:CBA"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum",
+          "solidAngle"
+        ],
+        "grc": "ὧν αἱ ὑπὸ ΑΒΓ, ΒΓΑ, ΑΓΔ, ΓΔΑ, ΑΔΒ, ΔΒΑ ἓξ γωνίαι δύο ὀρθῶν εἰσι μείζονες· λοιπαὶ ἄρα αἱ ὑπὸ ΒΑΓ, ΓΑΔ, ΔΑΒ τρεῖς γωνίαι περιέχουσαι τὴν στερεὰν γωνίαν τεσσάρων ὀρθῶν ἐλάσσονές εἰσιν.",
+        "en": "and of them the six angles ABC, BCA, ACD, CDA, ADB, DBA are greater than two right angles; therefore the remaining three angles BAC, CAD, DAB containing the solid angle are less than four right angles.",
+        "cs": "z nichžto šest (ABC + BCA + ACD + CDA + ADB + DBA) > 2 R; pročež tři zbývající BAC + CAD + DAB, jež svírají úhel tělesový, jsou menší než čtyři pravé.",
+        "cs_mod": "z nichž šest úhlů ABC, BCA, ACD, CDA, ADB, DBA má součet větší než dva pravé úhly; proto je součet zbývajících tří úhlů BAC, CAD, DAB, které omezují prostorový úhel, menší než čtyři pravé úhly.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.21#proof@4",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "op_label": "Důkaz (e · 5/5)",
+        "grc_lat": "hōn hai hypo ABG, BGA, AGD, GDA, ADB, DBA hex gōniai dyo orthōn eisi meizones; loipai ara hai hypo BAG, GAD, DAB treis gōniai periechousai tēn sterean gōnian tessarōn orthōn elassones eisin.",
+        "claim": "z nichž šest úhlů ABC, BCA, ACD, CDA, ADB, DBA má součet větší než dva pravé úhly; proto je součet…",
+        "focus": [
+          "tri:BAC",
+          "tri:CAD",
+          "tri:DAB"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἅπασα ἄρα στερεὰ γωνία ὑπὸ ἐλασσόνων ἢ τεσσάρων ὀρθῶν γωνιῶν ἐπιπέδων περιέχεται· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore etc. Q. E. D.",
+        "cs": "Každý tedy tělesový úhel svírají úhly rovinné menší než čtyři pravé; což bylo dokázati.",
+        "cs_mod": "Každý prostorový úhel je tedy omezen rovinnými úhly, jejichž součet je menší než čtyři pravé úhly; což bylo dokázat.",
+        "step": 9,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.21)",
+        "grc_lat": "hapasa ara sterea gōnia hypo elassonōn ē tessarōn orthōn gōniōn epipedōn periechetai; hoper edei deixai.",
+        "claim": "Každý prostorový úhel je tedy omezen rovinnými úhly, jejichž součet je menší než čtyři pravé úhly;…",
+        "focus": [
+          "seg:D"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Význam věty XI.21 pro teorii platónských těles",
+        "text": "Věta XI.21 stanoví horní mez (< 4R, tj. < 360°) pro součet stěnových úhlů prostorového úhlu. V knize XIII (poznámka za XIII.18) tvoří klíčový argument důkazu, že existuje nejvýše pět pravidelných (platónských) mnohostěnů: např. šest rovnostranných trojúhelníků (6 × 60° = 360°) ani čtyři čtverce (4 × 90° = 360°) již prostorový úhel neuzavřou."
+      },
+      {
+        "step": 1,
+        "source": "Obecnost důkazu pro n-boké konvexní prostorové úhly",
+        "text": "Ačkoli znění hovoří o „každém prostorovém úhlu“, Eukleidés provádí důkaz výslovně pro trojboký úhel. Stejná metoda (řez konvexním n-úhelníkem o součtu vnitřních úhlů (2n − 4)R a n bočními trojúhelníky o součtu 2nR) však platí pro libovolný konvexní n-boký prostorový úhel; u nekonvexních (vhloubených) prostorových úhlů může součet stěnových úhlů 360° přesáhnout."
+      }
+    ],
+    "id": "XI.21",
+    "book": 11,
+    "roman": "XXI",
+    "title_en": "Any solid angle is contained by plane angles less than four right angles.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:AD",
+        "seg:B",
+        "seg:BC",
+        "seg:C",
+        "seg:CD",
+        "seg:D",
+        "seg:DB"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABD",
+        "tri:BAC",
+        "tri:CAD",
+        "tri:CBA",
+        "tri:DAB"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.20",
+        "I.32"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.11 (prostorový úhel)"
+      ]
+    },
+    "negative_conditions": [
+      "Prostorové úhly v XI.20–23 musí splňovat trojúhelníkovou nerovnost a součet stěnových úhlů < 360°."
+    ]
+  },
+  {
+    "number": 22,
+    "title_cs": "Jsou-li dány tři rovinné úhly o stejných ramenech, jejichž libovolné dva mají součet větší než zbývající, lze ze spojnic konců ramen sestrojit trojúhelník.",
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἐὰν ὦσι τρεῖς γωνίαι ἐπίπεδοι, ὧν αἱ δύο τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι, περιέχωσι δὲ αὐτὰς ἴσαι εὐθεῖαι, δυνατόν ἐστιν ἐκ τῶν ἐπιζευγνυουσῶν τὰς ἴσας εὐθείας τρίγωνον συστήσασθαι.",
+        "en": "If there be three plane angles of which two, taken together in any manner, are greater than the remaining one, and they are contained by equal straight lines, it is possible to construct a triangle out of the straight lines joining the extremities of the equal straight lines.",
+        "cs": "Když jsou tři úhly rovinné, z nichžto dva jakkoli střídány jsouce jsou větší než zbývající, a svírají je ramena stejná, ze spojnic těch stejných ramen jest možno sestaviti trojúhelník.",
+        "cs_mod": "Jsou-li dány tři rovinné úhly, z nichž libovolné dva mají dohromady součet větší než zbývající úhel, a jsou-li sevřeny stejnými rameny, pak lze z úseček spojujících koncové body těchto stejných ramen sestrojit trojúhelník.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.22)",
+        "grc_lat": "ean ōsi treis gōniai epipedoi, hōn hai dyo tēs loipēs meizones eisi pantēi metalambanomenai, periechōsi de autas isai eutheiai, dynaton estin ek tōn epizeugnyousōn tas isas eutheias trigōnon systēsasthai.",
+        "claim": "Jsou-li dány tři rovinné úhly, z nichž libovolné dva mají dohromady součet větší než zbývající úhel,…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:B"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "ruler",
+          "transferSeg"
+        ],
+        "grc": "ἔστωσαν τρεῖς γωνίαι ἐπίπεδοι αἱ ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ, ὧν αἱ δύο τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι, αἱ μὲν ὑπὸ ΑΒΓ, ΔΕΖ τῆς ὑπὸ ΗΘΚ, αἱ δὲ ὑπὸ ΔΕΖ, ΗΘΚ τῆς ὑπὸ ΑΒΓ, καὶ ἔτι αἱ ὑπὸ ΗΘΚ, ΑΒΓ τῆς ὑπὸ ΔΕΖ, καὶ ἔστωσαν ἴσαι αἱ ΑΒ, ΒΓ, ΔΕ, ΕΖ, ΗΘ, ΘΚ εὐθεῖαι, καὶ ἐπεζεύχθωσαν αἱ ΑΓ, ΔΖ, ΗΚ·",
+        "en": "Let there be three plane angles ABC, DEF, GHK, of which two, taken together in any manner, are greater than the remaining one, namely the angles ABC, DEF greater than the angle GHK, the angles DEF, GHK greater than the angle ABC, and, further, the angles GHK, ABC greater than the angle DEF; let the straight lines AB, BC, DE, EF, GH, HK be equal, and let AC, DF, GK be joined;",
+        "cs": "Třemi úhly rovinnými buďtež ABC, DEF, GHK, z nichžto dva, jakkoli střídány jsouce, jsou větší než zbývající, totiž (∠ ABC + DEF) > GHK, (∠ DEF + GHK) > ABC a též (∠ GHK + ABC) > DEF, a ramena AB, BC, DE, EF, GH, HK buďte stejná, i veďme spojnice AC, DF, GK;",
+        "cs_mod": "Nechť jsou dány tři rovinné úhly ABC, DEF, GHK takové, že součet libovolných dvou z nich je větší než zbývající úhel — totiž součet úhlů ABC a DEF je větší než úhel GHK, součet DEF a GHK větší než ABC a součet GHK a ABC větší než DEF; nechť jsou úsečky AB, BC, DE, EF, GH, HK všechny stejné a nechť jsou sestrojeny spojnice AC, DF, GK;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan treis gōniai epipedoi hai hypo ABG, DEZ, ĒTHK, hōn hai dyo tēs loipēs meizones eisi pantēi metalambanomenai, hai men hypo ABG, DEZ tēs hypo ĒTHK, hai de hypo DEZ, ĒTHK tēs hypo ABG, kai eti hai hypo ĒTHK, ABG tēs hypo DEZ, kai estōsan isai hai AB, BG, DE, EZ, ĒTH, THK eutheiai, kai epezeuchthōsan hai AG, DZ, ĒK;",
+        "claim": "Nechť jsou dány tři rovinné úhly ABC, DEF, GHK takové, že součet libovolných dvou z nich je větší než…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "seg:AB",
+          "seg:AC",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "λέγω, ὅτι δυνατόν ἐστιν ἐκ τῶν ἴσων ταῖς ΑΓ, ΔΖ, ΗΚ τρίγωνον συστήσασθαι, τουτέστιν ὅτι τῶν ΑΓ, ΔΖ, ΗΚ δύο ὁποιαιοῦν τῆς λοιπῆς μείζονές εἰσιν.",
+        "en": "I say that it is possible to construct a triangle out of straight lines equal to AC, DF, GK, that is, that any two of the straight lines AC, DF, GK are greater than the remaining one.",
+        "cs": "pravím, že možno je z přímek stejných s AC, DF, GK sestaviti trojúhelník, t. j. že dvě kterékoli z přímek AC, DF, GK jsou delší než zbývající.",
+        "cs_mod": "tvrdím, že z úseček rovných AC, DF, GK lze sestrojit trojúhelník, to znamená, že součet libovolných dvou z úseček AC, DF, GK je větší než zbývající úsečka.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "legō, hoti dynaton estin ek tōn isōn tais AG, DZ, ĒK trigōnon systēsasthai, toutestin hoti tōn AG, DZ, ĒK dyo hopoiaioun tēs loipēs meizones eisin.",
+        "claim": "tvrdím, že z úseček rovných AC, DF, GK lze sestrojit trojúhelník, to znamená, že součet libovolných…",
+        "focus": [
+          "seg:AC",
+          "seg:DF",
+          "seg:GK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS",
+          "equilateral"
+        ],
+        "grc": "εἰ μὲν οὖν αἱ ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ γωνίαι ἴσαι ἀλλήλαις εἰσίν, φανερόν, ὅτι καὶ τῶν ΑΓ, ΔΖ, ΗΚ ἴσων γινομένων δυνατόν ἐστιν ἐκ τῶν ἴσων ταῖς ΑΓ, ΔΖ, ΗΚ τρίγωνον συστήσασθαι.",
+        "en": "Now, if the angles ABC, DEF, GHK are equal to one another, it is manifest that, AC, DF, GK being equal also, it is possible to construct a triangle out of straight lines equal to AC, DF, GK.",
+        "cs": "Jsou-li ovšem ∠ ABC, DEF, GHK stejné, patrno, že též AC, DF, GK jsou stejné a že ze stejných AC, DF, GK možno jest sestaviti trojúhelník.",
+        "cs_mod": "Jsou-li totiž úhly ABC, DEF, GHK navzájem rovné, je zřejmé, že i úsečky AC, DF, GK jsou navzájem rovné, a tedy z úseček rovných AC, DF, GK lze sestrojit rovnostranný trojúhelník.",
+        "step": 3,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "ei men oun hai hypo ABG, DEZ, ĒTHK gōniai isai allēlais eisin, phaneron, hoti kai tōn AG, DZ, ĒK isōn ginomenōn dynaton estin ek tōn isōn tais AG, DZ, ĒK trigōnon systēsasthai.",
+        "claim": "Jsou-li totiž úhly ABC, DEF, GHK navzájem rovné, je zřejmé, že i úsečky AC, DF, GK jsou navzájem…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "seg:AC",
+          "seg:DF",
+          "seg:GK"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "copyAngle",
+          "transferSeg"
+        ],
+        "grc": "εἰ δὲ οὔ, ἔστωσαν ἄνισοι, καὶ συνεστάτω πρὸς τῇ ΘΚ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Θ τῇ ὑπὸ ΑΒΓ γωνίᾳ ἴση ἡ ὑπὸ ΚΘΛ· καὶ κείσθω μιᾷ τῶν ΑΒ, ΒΓ, ΔΕ, ΕΖ, ΗΘ, ΘΚ ἴση ἡ ΘΛ, καὶ ἐπεζεύχθωσαν αἱ ΚΛ, ΗΛ.",
+        "en": "But, if not, let them be unequal, and on the straight line HK, and at the point H on it, let the angle KHL be constructed equal to the angle ABC; let HL be made equal to one of the straight lines AB, BC, DE, EF, GH, HK, and let KL, GL be joined.",
+        "cs": "Pak-li ne, buďtež nestejné, a zřiďme na přímce HK při bodě na ní H ∠ KHL stejný s ABC, a budiž HL rovna některému z ramen AB, BC, DE, EF, GH, HK a veďme spojnice KL, GL.",
+        "cs_mod": "Nejsou-li však rovné, nechť jsou nestejné; sestrojme při přímce HK v jejím bodě H úhel KHL rovný úhlu ABC (I.23), nanesme úsečku HL rovnou jednomu ze stejných ramen AB, BC, DE, EF, GH, HK a spojme body K, L a G, L úsečkami KL, GL.",
+        "step": 4,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "ei de ou, estōsan anisoi, kai synestatō pros tēi THK eutheiai kai tōi pros autēi sēmeiōi tōi TH tēi hypo ABG gōniai isē hē hypo KTHL; kai keisthō miai tōn AB, BG, DE, EZ, ĒTH, THK isē hē THL, kai epezeuchthōsan hai KL, ĒL.",
+        "claim": "Nejsou-li však rovné, nechť jsou nestejné; sestrojme při přímce HK v jejím bodě H úhel KHL rovný úhlu…",
+        "focus": [
+          "tri:ABC",
+          "tri:KHL",
+          "seg:AB",
+          "seg:BC",
+          "seg:DE",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΑΒ, ΒΓ δυσὶ ταῖς ΚΘ, ΘΛ ἴσαι εἰσίν, καὶ γωνία ἡ πρὸς τῷ Β γωνίᾳ τῇ ὑπὸ ΚΘΛ ἴση, βάσις ἄρα ἡ ΑΓ βάσει τῇ ΚΛ ἴση.",
+        "en": "Now, since the two sides AB, BC are equal to the two sides KH, HL, and the angle at B is equal to the angle KHL, therefore the base AC is equal to the base KL. [I. 4]",
+        "cs": "A ježto dvě strany AB, BC jsou s KH, HL stejné a ∠ B = KHL, tedy základna AC = KL.",
+        "cs_mod": "Protože dvě strany AB, BC se rovnají dvěma stranám KH, HL a úhel při vrcholu B se rovná úhlu KHL, rovná se základna AC základně KL (I.4).",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.22#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 6,
+        "op_label": "Důkaz (a · 1/6)",
+        "grc_lat": "kai epei dyo hai AB, BG dysi tais KTH, THL isai eisin, kai gōnia hē pros tōi B gōniai tēi hypo KTHL isē, basis ara hē AG basei tēi KL isē.",
+        "claim": "Protože dvě strany AB, BC se rovnají dvěma stranám KH, HL a úhel při vrcholu B se rovná úhlu KHL,…",
+        "focus": [
+          "tri:KHL",
+          "seg:AB",
+          "seg:AC",
+          "seg:B",
+          "seg:BC",
+          "seg:HK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "copyAngle"
+        ],
+        "grc": "καὶ ἐπεὶ αἱ ὑπὸ ΑΒΓ, ΗΘΚ τῆς ὑπὸ ΔΕΖ μείζονές εἰσιν, ἴση δὲ ἡ ὑπὸ ΑΒΓ τῇ ὑπὸ ΚΘΛ, ἡ ἄρα ὑπὸ ΗΘΛ τῆς ὑπὸ ΔΕΖ μείζων ἐστίν.",
+        "en": "And, since the angles ABC, GHK are greater than the angle DEF, while the angle ABC is equal to the angle KHL, therefore the angle GHL is greater than the angle DEF.",
+        "cs": "A ježto (∠ ABC + GHK) > DEF a ∠ ABC = KHL, tedy ∠ GHL > DEF.",
+        "cs_mod": "A protože součet úhlů ABC a GHK je větší než úhel DEF, přičemž úhel ABC se rovná úhlu KHL, je celý úhel GHL větší než úhel DEF.",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.22#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 6,
+        "op_label": "Důkaz (b · 2/6)",
+        "grc_lat": "kai epei hai hypo ABG, ĒTHK tēs hypo DEZ meizones eisin, isē de hē hypo ABG tēi hypo KTHL, hē ara hypo ĒTHL tēs hypo DEZ meizōn estin.",
+        "claim": "A protože součet úhlů ABC a GHK je větší než úhel DEF, přičemž úhel ABC se rovná úhlu KHL, je celý…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "tri:GHL",
+          "tri:KHL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΗΘ, ΘΛ δύο ταῖς ΔΕ, ΕΖ ἴσαι εἰσίν, καὶ γωνία ἡ ὑπὸ ΗΘΛ γωνίας τῆς ὑπὸ ΔΕΖ μείζων, βάσις ἄρα ἡ ΗΛ βάσεως τῆς ΔΖ μείζων ἐστίν.",
+        "en": "And, since the two sides GH, HL are equal to the two sides DE, EF, and the angle GHL is greater than the angle DEF, therefore the base GL is greater than the base DF. [I. 24]",
+        "cs": "A ježto dvě strany GH, HL se dvěma DE, EF jsou stejné a ∠ GHL > DEF, proto základna GL > DF.",
+        "cs_mod": "A protože dvě strany GH, HL se rovnají dvěma stranám DE, EF a úhel GHL je větší než úhel DEF, je základna GL větší než základna DF (I.24).",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.22#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 6,
+        "op_label": "Důkaz (c · 3/6)",
+        "grc_lat": "kai epei dyo hai ĒTH, THL dyo tais DE, EZ isai eisin, kai gōnia hē hypo ĒTHL gōnias tēs hypo DEZ meizōn, basis ara hē ĒL baseōs tēs DZ meizōn estin.",
+        "claim": "A protože dvě strany GH, HL se rovnají dvěma stranám DE, EF a úhel GHL je větší než úhel DEF, je…",
+        "focus": [
+          "tri:DEF",
+          "tri:GHL",
+          "seg:DE",
+          "seg:DF",
+          "seg:EF",
+          "seg:GH"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "ruler"
+        ],
+        "grc": "ἀλλὰ αἱ ΗΚ, ΚΛ τῆς ΗΛ μείζονές εἰσιν. πολλῷ ἄρα αἱ ΗΚ, ΚΛ τῆς ΔΖ μείζονές εἰσιν.",
+        "en": "But GK, KL are greater than GL. Therefore GK, KL are much greater than DF.",
+        "cs": "Avšak (GK + KL) > GL; tedy GK + KL jest mnohem větší než DF.",
+        "cs_mod": "Součet stran GK a KL trojúhelníku GKL je však větší než strana GL (I.20); tím spíše je tedy součet GK a KL větší než DF.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.22#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 6,
+        "op_label": "Důkaz (d · 4/6)",
+        "grc_lat": "alla hai ĒK, KL tēs ĒL meizones eisin. pollōi ara hai ĒK, KL tēs DZ meizones eisin.",
+        "claim": "Součet stran GK a KL trojúhelníku GKL je však větší než strana GL (I.20); tím spíše je tedy součet GK…",
+        "focus": [
+          "seg:DF",
+          "seg:GK",
+          "seg:GL",
+          "seg:KL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "transferSeg"
+        ],
+        "grc": "ἴση δὲ ἡ ΚΛ τῇ ΑΓ· αἱ ΑΓ, ΗΚ ἄρα τῆς λοιπῆς τῆς ΔΖ μείζονές εἰσιν.",
+        "en": "But KL is equal to AC; therefore AC, GK are greater than the remaining straight line DF.",
+        "cs": "KL však je stejná s AC; pročež AC + GK jest větší než zbývající DF.",
+        "cs_mod": "Úsečka KL se však rovná AC; proto je součet úseček AC a GK větší než zbývající úsečka DF.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.22#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 6,
+        "op_label": "Důkaz (e · 5/6)",
+        "grc_lat": "isē de hē KL tēi AG; hai AG, ĒK ara tēs loipēs tēs DZ meizones eisin.",
+        "claim": "Úsečka KL se však rovná AC; proto je součet úseček AC a GK větší než zbývající úsečka DF.",
+        "focus": [
+          "seg:AC",
+          "seg:DF",
+          "seg:GK",
+          "seg:KL"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ὁμοίως δὴ δείξομεν, ὅτι καὶ αἱ μὲν ΑΓ, ΔΖ τῆς ΗΚ μείζονές εἰσιν, καὶ ἔτι αἱ ΔΖ, ΗΚ τῆς ΑΓ μείζονές εἰσιν.",
+        "en": "Similarly we can prove that AC, DF are greater than GK, and further DF, GK are greater than AC.",
+        "cs": "Podobně ovšem dokážeme, že také (AC + DF) > GK a rovněž (DF + GK) > AC.",
+        "cs_mod": "Obdobně dokážeme, že také součet úseček AC a DF je větší než GK a rovněž součet DF a GK je větší než AC.",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XI.22#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 6,
+        "op_label": "Důkaz (f · 6/6)",
+        "grc_lat": "homoiōs dē deixomen, hoti kai hai men AG, DZ tēs ĒK meizones eisin, kai eti hai DZ, ĒK tēs AG meizones eisin.",
+        "claim": "Obdobně dokážeme, že také součet úseček AC a DF je větší než GK a rovněž součet DF a GK je větší než AC.",
+        "focus": [
+          "seg:AC",
+          "seg:DF",
+          "seg:GK"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "δυνατὸν ἄρα ἐστὶν ἐκ τῶν ἴσων ταῖς ΑΓ, ΔΖ, ΗΚ τρίγωνον συστήσασθαι· ὅπερ ἔδει δεῖξαι.",
+        "en": "Therefore it is possible to construct a triangle out of straight lines equal to AC, DF, GK. Q. E. D.",
+        "cs": "Tedy jest možno z přímek stejných s AC, DF, GK sestaviti trojúhelník; což právě bylo dokázati.",
+        "cs_mod": "Z úseček rovných AC, DF, GK tedy lze sestrojit trojúhelník (I.22); což bylo dokázat.",
+        "step": 11,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.22)",
+        "grc_lat": "dynaton ara estin ek tōn isōn tais AG, DZ, ĒK trigōnon systēsasthai; hoper edei deixai.",
+        "claim": "Z úseček rovných AC, DF, GK tedy lze sestrojit trojúhelník (I.22); což bylo dokázat.",
+        "focus": [
+          "seg:AC",
+          "seg:DF",
+          "seg:GK"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Úloha věty XI.22 a upřesnění pro součet dvou úhlů ≥ 2R",
+        "text": "Věta XI.22 slouží jako pomocná věta pro konstrukci prostorového úhlu v XI.23, kde zaručuje sestrojitelnost podstavného trojúhelníku LMN. Jak upozorňují Simson a Heath, Eukleidovo užití věty I.24 na úhel GHL mlčky předpokládá ∠ GHK + ∠ ABC < 2R; v případě ∠ GHK + ∠ ABC ≥ 2R však nerovnost (GK + AC) > DF platí rovněž (stačí pro největší z daných úhlů ověřit zbývající nerovnost nebo uvažovat doplňkový případ)."
+      },
+      {
+        "step": 4,
+        "source": "Poznámka Františka Servíta (1907) k obrázku u Heiberga",
+        "text": "František Servít v poznámce č. 12 k tomuto kroku upozorňuje, že druhý doprovodný obrázek byl v Heibergově kritickém vydání Řeckého textu chybně vykreslen a ve svém českém vydání jej opravil."
+      }
+    ],
+    "id": "XI.22",
+    "book": 11,
+    "roman": "XXII",
+    "title_en": "If there be three plane angles of which two, taken together in any manner, are greater than the remaining one, and they are contained by equal straight lines, it is possible to construct a triangle out of the straight lines joining the extremities of the equal straight lines.",
+    "kind": "theorem",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:B",
+        "seg:BC",
+        "seg:DE",
+        "seg:DF",
+        "seg:EF",
+        "seg:GH",
+        "seg:GK",
+        "seg:GL",
+        "seg:H",
+        "seg:HK",
+        "seg:HL",
+        "seg:KL"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:DEF",
+        "tri:GHK",
+        "tri:GHL",
+        "tri:KHL"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "I.4",
+        "I.24"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.11 (prostorový úhel)"
+      ]
+    },
+    "negative_conditions": [
+      "Prostorové úhly v XI.20–23 musí splňovat trojúhelníkovou nerovnost a součet stěnových úhlů < 360°."
+    ]
+  },
+  {
+    "number": 23,
+    "title_cs": "Ze tří rovinných úhlů, jejichž libovolné dva mají součet větší než zbývající a všechny tři dohromady menší než čtyři pravé, sestrojit prostorový úhel.",
+    "segments": [
+      {
+        "part": "enunciation",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἐκ τριῶν γωνιῶν ἐπιπέδων, ὧν αἱ δύο τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι, στερεὰν γωνίαν συστήσασθαι· δεῖ δὴ τὰς τρεῖς τεσσάρων ὀρθῶν ἐλάσσονας εἶναι.",
+        "en": "To construct a solid angle out of three plane angles two of which, taken together in any manner, are greater than the remaining one: thus the three angles must be less than four right angles.",
+        "cs": "Ze tří rovinných úhlů, z nichžto dva jakkoli střídány jsouce jsou větší než zbývající, sestav úhel tělesový; nutno jest ovšem, aby ty tři byly čtyř pravých menší.",
+        "cs_mod": "Ze tří rovinných úhlů, z nichž libovolné dva mají součet větší než zbývající úhel, sestrojit prostorový úhel; přitom musí být součet všech tří úhlů menší než čtyři pravé úhly.",
+        "step": 0,
+        "geom_step": 0,
+        "op_label": "Znění věty (XI.23)",
+        "grc_lat": "ek triōn gōniōn epipedōn, hōn hai dyo tēs loipēs meizones eisi pantēi metalambanomenai, sterean gōnian systēsasthai; dei dē tas treis tessarōn orthōn elassonas einai.",
+        "claim": "Ze tří rovinných úhlů, z nichž libovolné dva mají součet větší než zbývající úhel, sestrojit…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "setting_out",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἔστωσαν αἱ δοθεῖσαι τρεῖς γωνίαι ἐπίπεδοι αἱ ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ, ὧν αἱ δύο τῆς λοιπῆς μείζονες ἔστωσαν πάντῃ μεταλαμβανόμεναι, ἔτι δὲ αἱ τρεῖς τεσσάρων ὀρθῶν ἐλάσσονες·",
+        "en": "Let the angles ABC, DEF, GHK be the three given plane angles, and let two of these, taken together in any manner, be greater than the remaining one, while, further, the three are less than four right angles;",
+        "cs": "Danými třemi úhly rovinnými buďtež ABC, DEF, GHK, z nichžto dva jakkoli střídány jsouce jsou větší než zbývající a mimo to ty tři čtyř pravých menší;",
+        "cs_mod": "Nechť jsou dány tři rovinné úhly ABC, DEF, GHK, z nichž součet libovolných dvou je větší než zbývající úhel a součet všech tří je menší než čtyři pravé úhly;",
+        "step": 1,
+        "geom_step": 1,
+        "op_label": "Zadání",
+        "grc_lat": "estōsan hai dotheisai treis gōniai epipedoi hai hypo ABG, DEZ, ĒTHK, hōn hai dyo tēs loipēs meizones estōsan pantēi metalambanomenai, eti de hai treis tessarōn orthōn elassones;",
+        "claim": "Nechť jsou dány tři rovinné úhly ABC, DEF, GHK, z nichž součet libovolných dvou je větší než…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK"
+        ]
+      },
+      {
+        "part": "specification",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "δεῖ δὴ ἐκ τῶν ἴσων ταῖς ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ στερεὰν γωνίαν συστήσασθαι.",
+        "en": "thus it is required to construct a solid angle out of angles equal to the angles ABC, DEF, GHK.",
+        "cs": "má se tedy z úhlů stejných s ABC, DEF, GHK sestaviti úhel tělesový.",
+        "cs_mod": "úkolem je tedy z úhlů rovných úhlům ABC, DEF, GHK sestrojit prostorový úhel.",
+        "step": 2,
+        "geom_step": 1,
+        "op_label": "Vymezení tvrzení",
+        "grc_lat": "dei dē ek tōn isōn tais hypo ABG, DEZ, ĒTHK sterean gōnian systēsasthai.",
+        "claim": "úkolem je tedy z úhlů rovných úhlům ABC, DEF, GHK sestrojit prostorový úhel.",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "transferSeg",
+          "ruler"
+        ],
+        "grc": "Ἀπειλήφθωσαν ἴσαι αἱ ΑΒ, ΒΓ, ΔΕ, ΕΖ, ΗΘ, ΘΚ, καὶ ἐπεζεύχθωσαν αἱ ΑΓ, ΔΖ, ΗΚ· δυνατὸν ἄρα ἐστὶν ἐκ τῶν ἴσων ταῖς ΑΓ, ΔΖ, ΗΚ τρίγωνον συστήσασθαι.",
+        "en": "Let AB, BC, DE, EF, GH, HK be cut off equal to one another, and let AC, DF, GK be joined; it is therefore possible to construct a triangle out of straight lines equal to AC, DF, GK. [XI. 22]",
+        "cs": "Odřízněme ramena stejná AB, BC, DE, EF, GH, HK a veďme spojnice AC, DF, GK; tedy jest možno z přímek stejných s AC, DF, GK sestaviti trojúhelník (XI. XXII.).",
+        "cs_mod": "Odtínáme na ramenech stejné úsečky AB, BC, DE, EF, GH, HK a sestrojíme spojnice AC, DF, GK; podle předchozí věty lze tedy z úseček rovných AC, DF, GK sestrojit trojúhelník (XI.22).",
+        "step": 3,
+        "geom_step": 2,
+        "orig_group": "XI.23#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 1,
+        "substep_total": 2,
+        "op_label": "Konstrukce (a · 1/2)",
+        "grc_lat": "Apeilēphthōsan isai hai AB, BG, DE, EZ, ĒTH, THK, kai epezeuchthōsan hai AG, DZ, ĒK; dynaton ara estin ek tōn isōn tais AG, DZ, ĒK trigōnon systēsasthai.",
+        "claim": "Odtínáme na ramenech stejné úsečky AB, BC, DE, EF, GH, HK a sestrojíme spojnice AC, DF, GK; podle…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:DE",
+          "seg:DF",
+          "seg:EF"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "circumcircle",
+          "findCenter"
+        ],
+        "grc": "συνεστάτω τὸ ΛΜΝ, ὥστε ἴσην εἶναι τὴν μὲν ΑΓ τῇ ΛΜ, τὴν δὲ ΔΖ τῇ ΜΝ, καὶ ἔτι τὴν ΗΚ τῇ ΝΛ, καὶ περιγεγράφθω περὶ τὸ ΛΜΝ τρίγωνον κύκλος ὁ ΛΜΝ καὶ εἰλήφθω αὐτοῦ τὸ κέντρον καὶ ἔστω τὸ Ξ, καὶ ἐπεζεύχθωσαν αἱ ΛΞ, ΜΞ, ΝΞ· λέγω, ὅτι ἡ ΑΒ μείζων ἐστὶ τῆς ΛΞ.",
+        "en": "Let LMN be so constructed that AC is equal to LM, DF to MN, and further GK to NL, let the circle LMN be described about the triangle LMN, let its centre be taken, and let it be O; let LO, MO, NO be joined; I say that AB is greater than LO.",
+        "cs": "Sestavmež LMN tak, aby byla AC = LM, DF = MN a též GK = NL, a opišme kolem △ LMN kruh LMN a vytkněme střed jeho a budiž to O a veďme spojnice LO, MO, NO; pravím, že AB > LO.",
+        "cs_mod": "Sestrojme trojúhelník LMN tak, aby platilo AC = LM, DF = MN a GK = NL (I.22), opišme kolem trojúhelníku LMN kružnici LMN (IV.5), najděme její střed O (III.1) a sestrojme poloměry LO, MO, NO; tvrdím, že úsečka AB je větší než poloměr LO.",
+        "step": 4,
+        "geom_step": 2,
+        "orig_group": "XI.23#construction@3",
+        "orig_section": "construction",
+        "orig_label": "Konstrukce",
+        "substep_index": 2,
+        "substep_total": 2,
+        "op_label": "Konstrukce (b · 2/2)",
+        "grc_lat": "synestatō to LMN, hōste isēn einai tēn men AG tēi LM, tēn de DZ tēi MN, kai eti tēn ĒK tēi NL, kai perigegraphthō peri to LMN trigōnon kyklos ho LMN kai eilēphthō autou to kentron kai estō to X, kai epezeuchthōsan hai LX, MX, NX; legō, hoti hē AB meizōn esti tēs LX.",
+        "claim": "Sestrojme trojúhelník LMN tak, aby platilo AC = LM, DF = MN a GK = NL (I.22), opišme kolem…",
+        "focus": [
+          "tri:LMN",
+          "seg:AB",
+          "seg:AC",
+          "seg:DF",
+          "seg:GK",
+          "seg:LM"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "εἰ γὰρ μή, ἤτοι ἴση ἐστὶν ἡ ΑΒ τῇ ΛΞ ἢ ἐλάττων. ἔστω πρότερον ἴση.",
+        "en": "For, if not, AB is either equal to LO, or less. First, let it be equal.",
+        "cs": "Neboť, není-li, jest AB buď stejná s LO nebo jest menší. Budiž nejprve stejná.",
+        "cs_mod": "Kdyby tomu tak nebylo, byla by úsečka AB buď rovna LO, nebo menší než LO. Předpokládejme nejprve, že je jí rovna.",
+        "step": 5,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 10,
+        "op_label": "Důkaz (a · 1/10)",
+        "grc_lat": "ei gar mē, ētoi isē estin hē AB tēi LX ē elattōn. estō proteron isē.",
+        "claim": "Kdyby tomu tak nebylo, byla by úsečka AB buď rovna LO, nebo menší než LO. Předpokládejme nejprve, že…",
+        "focus": [
+          "seg:AB",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΛΞ, ἀλλὰ ἡ μὲν ΑΒ τῇ ΒΓ ἐστιν ἴση, ἡ δὲ ΞΛ τῇ ΞΜ, δύο δὴ αἱ ΑΒ, ΒΓ δύο ταῖς ΛΞ, ΞΜ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ· καὶ βάσις ἡ ΑΓ βάσει τῇ ΛΜ ὑπόκειται ἴση· γωνία ἄρα ἡ ὑπὸ ΑΒΓ γωνίᾳ τῇ ὑπὸ ΛΞΜ ἐστιν ἴση.",
+        "en": "Then, since AB is equal to LO, while AB is equal to BC, and OL to OM, the two sides AB, BC are equal to the two sides LO, OM respectively; and, by hypothesis, the base AC is equal to the base LM; therefore the angle ABC is equal to the angle LOM. [I. 8]",
+        "cs": "A ježto AB = LO, avšak AB = BC a OL = OM; dvě tedy AB, BC jsou se dvěma LO, OM stejné i základna AC položena za stejnou s LM; pročež ∠ ABC = LOM.",
+        "cs_mod": "Protože pak AB = LO a současně AB = BC a OL = OM, rovnají se dvě strany AB, BC po řadě dvěma stranám LO, OM; a podle konstrukce se základna AC rovná základně LM; proto se úhel ABC rovná úhlu LOM (I.8).",
+        "step": 6,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 10,
+        "op_label": "Důkaz (b · 2/10)",
+        "grc_lat": "kai epei isē estin hē AB tēi LX, alla hē men AB tēi BG estin isē, hē de XL tēi XM, dyo dē hai AB, BG dyo tais LX, XM isai eisin hekatera hekaterai; kai basis hē AG basei tēi LM hypokeitai isē; gōnia ara hē hypo ABG gōniai tēi hypo LXM estin isē.",
+        "claim": "Protože pak AB = LO a současně AB = BC a OL = OM, rovnají se dvě strany AB, BC po řadě dvěma stranám…",
+        "focus": [
+          "tri:ABC",
+          "tri:LOM",
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:LM"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "διὰ τὰ αὐτὰ δὴ καὶ ἡ μὲν ὑπὸ ΔΕΖ τῇ ὑπὸ ΜΞΝ ἐστιν ἴση, καὶ ἔτι ἡ ὑπὸ ΗΘΚ τῇ ὑπὸ ΝΞΛ· αἱ ἄρα τρεῖς αἱ ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ γωνίαι τρισὶ ταῖς ὑπὸ ΛΞΜ, ΜΞΝ, ΝΞΛ εἰσιν ἴσαι.",
+        "en": "For the same reason the angle DEF is also equal to the angle MON, and further the angle GHK to the angle NOL; therefore the three angles ABC, DEF, GHK are equal to the three angles LOM, MON, NOL.",
+        "cs": "Z téže příčiny ovšem i ∠ DEF = MON a rovněž ∠ GHK = NOL; tedy tři úhly ABC, DEF, GHK jsou jednotlivě stejné s LOM, MON, NOL.",
+        "cs_mod": "Ze stejného důvodu se také úhel DEF rovná úhlu MON a úhel GHK úhlu NOL; proto se tři úhly ABC, DEF, GHK rovnají třem úhlům LOM, MON, NOL.",
+        "step": 7,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 10,
+        "op_label": "Důkaz (c · 3/10)",
+        "grc_lat": "dia ta auta dē kai hē men hypo DEZ tēi hypo MXN estin isē, kai eti hē hypo ĒTHK tēi hypo NXL; hai ara treis hai hypo ABG, DEZ, ĒTHK gōniai trisi tais hypo LXM, MXN, NXL eisin isai.",
+        "claim": "Ze stejného důvodu se také úhel DEF rovná úhlu MON a úhel GHK úhlu NOL; proto se tři úhly ABC, DEF,…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "tri:LOM"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum"
+        ],
+        "grc": "ἀλλὰ αἱ τρεῖς αἱ ὑπὸ ΛΞΜ, ΜΞΝ, ΝΞΛ τέτταρσιν ὀρθαῖς εἰσιν ἴσαι· καὶ αἱ τρεῖς ἄρα αἱ ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ τέτταρσιν ὀρθαῖς ἴσαι εἰσίν. ὑπόκεινται δὲ καὶ τεσσάρων ὀρθῶν ἐλάσσονες· ὅπερ ἄτοπον. οὐκ ἄρα ἡ ΑΒ τῇ ΛΞ ἴση ἐστίν.",
+        "en": "But the three angles LOM, MON, NOL are equal to four right angles; therefore the angles ABC, DEF, GHK are equal to four right angles. But they are also, by hypothesis, less than four right angles: which is absurd. Therefore AB is not equal to LO.",
+        "cs": "Avšak tři ∠ LOM + MON + NOL = 4 R, pročež i tři ∠ ABC + DEF + GHK = 4 R. Podmínkou však, že jsou také menší než čtyři pravé; což právě nesrovnalé. Tedy není AB = LO.",
+        "cs_mod": "Tři středové úhly LOM, MON, NOL se však v součtu rovnají čtyřem pravým úhlům; proto se i součet úhlů ABC, DEF, GHK rovná čtyřem pravým úhlům. Podle předpokladu je však menší než čtyři pravé úhly, což je spor. Proto AB není rovno LO.",
+        "step": 8,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 10,
+        "op_label": "Důkaz (d · 4/10)",
+        "grc_lat": "alla hai treis hai hypo LXM, MXN, NXL tettarsin orthais eisin isai; kai hai treis ara hai hypo ABG, DEZ, ĒTHK tettarsin orthais isai eisin. hypokeintai de kai tessarōn orthōn elassones; hoper atopon. ouk ara hē AB tēi LX isē estin.",
+        "claim": "Tři středové úhly LOM, MON, NOL se však v součtu rovnají čtyřem pravým úhlům; proto se i součet úhlů…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "tri:LOM",
+          "seg:AB",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "transferSeg",
+          "ruler"
+        ],
+        "grc": "λέγω δή, ὅτι οὐδὲ ἐλάττων ἐστὶν ἡ ΑΒ τῆς ΛΞ. εἰ γὰρ δυνατόν, ἔστω· καὶ κείσθω τῇ μὲν ΑΒ ἴση ἡ ΞΟ, τῇ δὲ ΒΓ ἴση ἡ ΞΠ, καὶ ἐπεζεύχθω ἡ ΟΠ.",
+        "en": "I say next that neither is AB less than LO. For, if possible, let it be so, and let OP be made equal to AB, and OQ equal to BC, and let PQ be joined.",
+        "cs": "Pravím již, že AB není ani menší než LO. Nuže, možno-li, budiž, a vezměmež OP za stejnou s AB a OQ za stejnou s BC a veďme spojnici PQ.",
+        "cs_mod": "Dále tvrdím, že úsečka AB není ani menší než LO. Kdyby to bylo možné, nechť je menší; nanesme na poloměry OL, OM úsečky OP = AB a OQ = BC a spojme body P, Q úsečkou PQ.",
+        "step": 9,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 10,
+        "op_label": "Důkaz (e · 5/10)",
+        "grc_lat": "legō dē, hoti oude elattōn estin hē AB tēs LX. ei gar dynaton, estō; kai keisthō tēi men AB isē hē XO, tēi de BG isē hē XP, kai epezeuchthō hē OP.",
+        "claim": "Dále tvrdím, že úsečka AB není ani menší než LO. Kdyby to bylo možné, nechť je menší; nanesme na…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:LO",
+          "seg:MO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "thalesParallel",
+          "simAA"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΑΒ τῇ ΒΓ, ἴση ἐστὶ καὶ ἡ ΞΟ τῇ ΞΠ· ὥστε καὶ λοιπὴ ἡ ΛΟ τῇ ΠΜ ἐστιν ἴση. παράλληλος ἄρα ἐστὶν ἡ ΛΜ τῇ ΟΠ, καὶ ἰσογώνιον τὸ ΛΜΞ τῷ ΟΠΞ· ἔστιν ἄρα ὡς ἡ ΞΛ πρὸς ΛΜ, οὕτως ἡ ΞΟ πρὸς ΟΠ· ἐναλλὰξ ὡς ἡ ΛΞ πρὸς ΞΟ, οὕτως ἡ ΛΜ πρὸς ΟΠ.",
+        "en": "Then, since AB is equal to BC, OP is also equal to OQ, so that the remainder LP is equal to QM. Therefore LM is parallel to PQ, [VI. 2] and LMO is equiangular with PQO; [I. 29] therefore, as OL is to LM, so is OP to PQ; [VI. 4] and alternately, as LO is to OP, so is LM to PQ. [V. 16]",
+        "cs": "A ježto AB = BC, také OP = OQ, a tak i zbývající LP = QM. Pročež LM ∥ PQ a △ LMO s PQO stejnoúhlý (I. XXIX.); tedy OL : LM = OP : PQ; střídavě LO : OP = LM : PQ.",
+        "cs_mod": "Protože AB = BC, platí také OP = OQ, a tedy i zbývající úsečky LP a QM jsou si rovny. Proto je LM rovnoběžná s PQ (VI.2) a trojúhelník LMO je stejnoúhlý s trojúhelníkem PQO (I.29); tedy OL : LM = OP : PQ (VI.4) a záměnou členů LO : OP = LM : PQ (V.16).",
+        "step": 10,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 6,
+        "substep_total": 10,
+        "op_label": "Důkaz (f · 6/10)",
+        "grc_lat": "kai epei isē estin hē AB tēi BG, isē esti kai hē XO tēi XP; hōste kai loipē hē LO tēi PM estin isē. parallēlos ara estin hē LM tēi OP, kai isogōnion to LMX tōi OPX; estin ara hōs hē XL pros LM, houtōs hē XO pros OP; enallax hōs hē LX pros XO, houtōs hē LM pros OP.",
+        "claim": "Protože AB = BC, platí také OP = OQ, a tedy i zbývající úsečky LP a QM jsou si rovny. Proto je LM…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:LM",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "alternando",
+          "ratioDef5"
+        ],
+        "grc": "μείζων δὲ ἡ ΛΞ τῆς ΞΟ· μείζων ἄρα καὶ ἡ ΛΜ τῆς ΟΠ. ἀλλὰ ἡ ΛΜ κεῖται τῇ ΑΓ ἴση· καὶ ἡ ΑΓ ἄρα τῆς ΟΠ μείζων ἐστίν.",
+        "en": "But LO is greater than OP; therefore LM is also greater than PQ. But LM was made equal to AC; therefore AC is also greater than PQ.",
+        "cs": "Avšak LO > OP, pročež i LM > PQ. Avšak LM vzata za stejnou s AC, tedy AC > PQ.",
+        "cs_mod": "Úsečka LO je však větší než OP; proto je i LM větší než PQ. Protože pak LM byla sestrojena rovna AC, je také AC větší než PQ.",
+        "step": 11,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 7,
+        "substep_total": 10,
+        "op_label": "Důkaz (g · 7/10)",
+        "grc_lat": "meizōn de hē LX tēs XO; meizōn ara kai hē LM tēs OP. alla hē LM keitai tēi AG isē; kai hē AG ara tēs OP meizōn estin.",
+        "claim": "Úsečka LO je však větší než OP; proto je i LM větší než PQ. Protože pak LM byla sestrojena rovna AC,…",
+        "focus": [
+          "seg:AC",
+          "seg:LM",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "ἐπεὶ οὖν δύο αἱ ΑΒ, ΒΓ δυσὶ ταῖς ΟΞ, ΞΠ ἴσαι εἰσίν, καὶ βάσις ἡ ΑΓ βάσεως τῆς ΟΠ μείζων ἐστίν, γωνία ἄρα ἡ ὑπὸ ΑΒΓ γωνίας τῆς ὑπὸ ΟΞΠ μείζων ἐστίν.",
+        "en": "Since, then, the two sides AB, BC are equal to the two sides PO, OQ, and the base AC is greater than the base PQ, therefore the angle ABC is greater than the angle POQ. [I. 25]",
+        "cs": "Ježto tedy dvě AB, BC se dvěma PO, OQ jsou stejné a základna AC > PQ, proto ∠ ABC > POQ.",
+        "cs_mod": "Protože tedy dvě strany AB, BC se rovnají dvěma stranám PO, OQ a základna AC je větší než základna PQ, je úhel ABC větší než úhel POQ (I.25).",
+        "step": 12,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 8,
+        "substep_total": 10,
+        "op_label": "Důkaz (h · 8/10)",
+        "grc_lat": "epei oun dyo hai AB, BG dysi tais OX, XP isai eisin, kai basis hē AG baseōs tēs OP meizōn estin, gōnia ara hē hypo ABG gōnias tēs hypo OXP meizōn estin.",
+        "claim": "Protože tedy dvě strany AB, BC se rovnají dvěma stranám PO, OQ a základna AC je větší než základna…",
+        "focus": [
+          "tri:ABC",
+          "seg:AB",
+          "seg:AC",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "ὁμοίως δὴ δείξομεν, ὅτι καὶ ἡ μὲν ὑπὸ ΔΕΖ τῆς ὑπὸ ΜΞΝ μείζων ἐστίν, ἡ δὲ ὑπὸ ΗΘΚ τῆς ὑπὸ ΝΞΛ. αἱ ἄρα τρεῖς γωνίαι αἱ ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ τριῶν τῶν ὑπὸ ΛΞΜ, ΜΞΝ, ΝΞΛ μείζονές εἰσιν.",
+        "en": "Similarly we can prove that the angle DEF is also greater than the angle MON, and the angle GHK greater than the angle NOL. Therefore the three angles ABC, DEF, GHK are greater than the three angles LOM, MON, NOL.",
+        "cs": "Podobně ovšem dokážeme, že i ∠ DEF > MON a ∠ GHK > NOL. Tedy tři (∠ ABC + DEF + GHK) > (∠ LOM + MON + NOL).",
+        "cs_mod": "Obdobně dokážeme, že také úhel DEF je větší než úhel MON a úhel GHK větší než úhel NOL. Proto je součet tří úhlů ABC, DEF, GHK větší než součet tří úhlů LOM, MON, NOL.",
+        "step": 13,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 9,
+        "substep_total": 10,
+        "op_label": "Důkaz (i · 9/10)",
+        "grc_lat": "homoiōs dē deixomen, hoti kai hē men hypo DEZ tēs hypo MXN meizōn estin, hē de hypo ĒTHK tēs hypo NXL. hai ara treis gōniai hai hypo ABG, DEZ, ĒTHK triōn tōn hypo LXM, MXN, NXL meizones eisin.",
+        "claim": "Obdobně dokážeme, že také úhel DEF je větší než úhel MON a úhel GHK větší než úhel NOL. Proto je…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "tri:LOM"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "angleSum"
+        ],
+        "grc": "ἀλλὰ αἱ ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ τεσσάρων ὀρθῶν ἐλάσσονες ὑπόκεινται· πολλῷ ἄρα αἱ ὑπὸ ΛΞΜ, ΜΞΝ, ΝΞΛ τεσσάρων ὀρθῶν ἐλάσσονές εἰσιν. ἀλλὰ καὶ ἴσαι· ὅπερ ἐστὶν ἄτοπον. οὐκ ἄρα ἡ ΑΒ ἐλάσσων ἐστὶ τῆς ΛΞ. ἐδείχθη δέ, ὅτι οὐδὲ ἴση· μείζων ἄρα ἡ ΑΒ τῆς ΛΞ.",
+        "en": "But, by hypothesis, the angles ABC, DEF, GHK are less than four right angles; therefore the angles LOM, MON, NOL are much less than four right angles. But they are also equal to four right angles: which is absurd. Therefore AB is not less than LO. And it was proved that neither is it equal; therefore AB is greater than LO.",
+        "cs": "Avšak podmínkou jest, že (ABC + DEF + GHK) < 4 R; pročež součet ∠ LOM + MON + NOL jest o mnoho menší nežli 4 R. Avšak též stejný; což právě nesmyslné! Tedy není AB < LO. Bylo pak dokázáno, že ani stejná; pročež AB > LO.",
+        "cs_mod": "Podle předpokladu je však součet úhlů ABC, DEF, GHK menší než čtyři pravé úhly; tím spíše by byl součet úhlů LOM, MON, NOL menší než čtyři pravé úhly. Zároveň se jim však rovná, což je spor. Proto AB není menší než LO; a již bylo dokázáno, že se jí ani nerovná; úsečka AB je tedy větší než LO.",
+        "step": 14,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@5",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 10,
+        "substep_total": 10,
+        "op_label": "Důkaz (j · 10/10)",
+        "grc_lat": "alla hai hypo ABG, DEZ, ĒTHK tessarōn orthōn elassones hypokeintai; pollōi ara hai hypo LXM, MXN, NXL tessarōn orthōn elassones eisin. alla kai isai; hoper estin atopon. ouk ara hē AB elassōn esti tēs LX. edeichthē de, hoti oude isē; meizōn ara hē AB tēs LX.",
+        "claim": "Podle předpokladu je však součet úhlů ABC, DEF, GHK menší než čtyři pravé úhly; tím spíše by byl…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "tri:LOM",
+          "seg:AB",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "planePerp",
+          "pythagoras"
+        ],
+        "grc": "ἀνεστάτω δὴ ἀπὸ τοῦ Ξ σημείου τῷ τοῦ ΛΜΝ κύκλου ἐπιπέδῳ πρὸς ὀρθὰς ἡ ΞΡ, καὶ ᾧ μεῖζόν ἐστι τὸ ἀπὸ τῆς ΑΒ τετράγωνον τοῦ ἀπὸ τῆς ΛΞ, ἐκείνῳ ἴσον ἔστω τὸ ἀπὸ τῆς ΞΡ, καὶ ἐπεζεύχθωσαν αἱ ΡΛ, ΡΜ, ΡΝ.",
+        "en": "Let then OR be set up from the point O at right angles to the plane of the circle LMN, [XI. 12] and let the square on OR be equal to that area by which the square on AB is greater than the square on LO; [Lemma] let RL, RM, RN be joined.",
+        "cs": "Vztyčme tedy v bodě O v rovině kruhové LMN kolmici OR, a budiž AB² − LO² = OR², a veďme spojnice RL, RM, RN.",
+        "cs_mod": "Vztyčme tedy z bodu O kolmici OR k rovině kružnice LMN (XI.12) tak, aby čtverec nad OR se rovnal rozdílu čtverce nad AB a čtverce nad LO (podle níže uvedeného lemmatu), a spojme bod R s vrcholy L, M, N úsečkami RL, RM, RN.",
+        "step": 15,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "anestatō dē apo tou X sēmeiou tōi tou LMN kyklou epipedōi pros orthas hē XR, kai hōi meizon esti to apo tēs AB tetragōnon tou apo tēs LX, ekeinōi ison estō to apo tēs XR, kai epezeuchthōsan hai RL, RM, RN.",
+        "claim": "Vztyčme tedy z bodu O kolmici OR k rovině kružnice LMN (XI.12) tak, aby čtverec nad OR se rovnal…",
+        "focus": [
+          "tri:LMN",
+          "seg:AB",
+          "seg:LO",
+          "seg:O"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "planePerp"
+        ],
+        "grc": "καὶ ἐπεὶ ἡ ΡΞ ὀρθή ἐστι πρὸς τὸ τοῦ ΛΜΝ κύκλου ἐπίπεδον, καὶ πρὸς ἑκάστην ἄρα τῶν ΛΞ, ΜΞ, ΝΞ ὀρθή ἐστιν ἡ ΡΞ.",
+        "en": "Then, since RO is at right angles to the plane of the circle LMN, therefore RO is also at right angles to each of the straight lines LO, MO, NO.",
+        "cs": "A ježto RO jest kolmo na rovině kruhové LMN, tedy též na každé z přímek LO, MO, NO jest RO kolmo.",
+        "cs_mod": "Protože přímka RO je kolmá k rovině kružnice LMN, je kolmá ke každému z poloměrů LO, MO, NO.",
+        "step": 16,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 1,
+        "substep_total": 5,
+        "op_label": "Důkaz (a · 1/5)",
+        "grc_lat": "kai epei hē RX orthē esti pros to tou LMN kyklou epipedon, kai pros hekastēn ara tōn LX, MX, NX orthē estin hē RX.",
+        "claim": "Protože přímka RO je kolmá k rovině kružnice LMN, je kolmá ke každému z poloměrů LO, MO, NO.",
+        "focus": [
+          "tri:LMN",
+          "seg:LO",
+          "seg:MO",
+          "seg:NO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSAS"
+        ],
+        "grc": "καὶ ἐπεὶ ἴση ἐστὶν ἡ ΛΞ τῇ ΞΜ, κοινὴ δὲ καὶ πρὸς ὀρθὰς ἡ ΞΡ, βάσις ἄρα ἡ ΡΛ βάσει τῇ ΡΜ ἐστιν ἴση. διὰ τὰ αὐτὰ δὴ καὶ ἡ ΡΝ ἑκατέρᾳ τῶν ΡΛ, ΡΜ ἐστιν ἴση· αἱ τρεῖς ἄρα αἱ ΡΛ, ΡΜ, ΡΝ ἴσαι ἀλλήλαις εἰσίν.",
+        "en": "And, since LO is equal to OM, while OR is common and at right angles, therefore the base RL is equal to the base RM. [I. 4] For the same reason RN is also equal to each of the straight lines RL, RM; therefore the three straight lines RL, RM, RN are equal to one another.",
+        "cs": "A ježto LO = OM, společnou pak jest kolmice OR, proto základna RL = RM. Z téže příčiny ovšem také RN = RL = RM; tedy tři RL, RM, RN jsou navzájem stejné.",
+        "cs_mod": "A protože LO = OM a kolmice OR je společná, rovná se přepona RL přeponě RM (I.4). Ze stejného důvodu se také RN rovná jak RL, tak RM; všechny tři úsečky RL, RM, RN jsou tedy navzájem rovné.",
+        "step": 17,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 2,
+        "substep_total": 5,
+        "op_label": "Důkaz (b · 2/5)",
+        "grc_lat": "kai epei isē estin hē LX tēi XM, koinē de kai pros orthas hē XR, basis ara hē RL basei tēi RM estin isē. dia ta auta dē kai hē RN hekaterai tōn RL, RM estin isē; hai treis ara hai RL, RM, RN isai allēlais eisin.",
+        "claim": "A protože LO = OM a kolmice OR je společná, rovná se přepona RL přeponě RM (I.4). Ze stejného důvodu…",
+        "focus": [
+          "seg:LO",
+          "seg:MO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "pythagoras"
+        ],
+        "grc": "καὶ ἐπεὶ ᾧ μεῖζόν ἐστι τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΛΞ, ἐκείνῳ ἴσον ὑπόκειται τὸ ἀπὸ τῆς ΞΡ, τὸ ἄρα ἀπὸ τῆς ΑΒ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΛΞ, ΞΡ. τοῖς δὲ ἀπὸ τῶν ΛΞ, ΞΡ ἴσον ἐστὶ τὸ ἀπὸ τῆς ΛΡ· ὀρθὴ γὰρ ἡ ὑπὸ ΛΞΡ· τὸ ἄρα ἀπὸ τῆς ΑΒ ἴσον ἐστὶ τῷ ἀπὸ τῆς ΡΛ· ἴση ἄρα ἡ ΑΒ τῇ ΡΛ.",
+        "en": "Next, since by hypothesis the square on OR is equal to that area by which the square on AB is greater than the square on LO, therefore the square on AB is equal to the squares on LO, OR. But the square on LR is equal to the squares on LO, OR, for the angle LOR is right; [I. 47] therefore the square on AB is equal to the square on RL; therefore AB is equal to RL.",
+        "cs": "A ježto AB² − LO² = OR², tedy AB² = LO² + OR². Součet pak LO² + OR² = LR², neboť ∠ LOR = R; pročež AB² = LR²; tedy AB = RL.",
+        "cs_mod": "Dále, protože podle konstrukce se čtverec nad OR rovná rozdílu čtverce nad AB a čtverce nad LO, rovná se čtverec nad AB součtu čtverců nad LO a OR. Součtu čtverců nad LO a OR se však rovná čtverec nad LR, neboť úhel LOR je pravý (I.47); proto se čtverec nad AB rovná čtverci nad RL, a tedy AB = RL.",
+        "step": 18,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 3,
+        "substep_total": 5,
+        "op_label": "Důkaz (c · 3/5)",
+        "grc_lat": "kai epei hōi meizon esti to apo tēs AB tou apo tēs LX, ekeinōi ison hypokeitai to apo tēs XR, to ara apo tēs AB ison esti tois apo tōn LX, XR. tois de apo tōn LX, XR ison esti to apo tēs LR; orthē gar hē hypo LXR; to ara apo tēs AB ison esti tōi apo tēs RL; isē ara hē AB tēi RL.",
+        "claim": "Dále, protože podle konstrukce se čtverec nad OR rovná rozdílu čtverce nad AB a čtverce nad LO, rovná…",
+        "focus": [
+          "seg:AB",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "transferSeg"
+        ],
+        "grc": "ἀλλὰ τῇ μὲν ΑΒ ἴση ἐστὶν ἑκάστη τῶν ΒΓ, ΔΕ, ΕΖ, ΗΘ, ΘΚ, τῇ δὲ ΡΛ ἴση ἑκατέρα τῶν ΡΜ, ΡΝ· ἑκάστη ἄρα τῶν ΑΒ, ΒΓ, ΔΕ, ΕΖ, ΗΘ, ΘΚ ἑκάστῃ τῶν ΡΛ, ΡΜ, ΡΝ ἴση ἐστίν.",
+        "en": "But each of the straight lines BC, DE, EF, GH, HK is equal to AB, while each of the straight lines RM, RN is equal to RL; therefore each of the straight lines AB, BC, DE, EF, GH, HK is equal to each of the straight lines RL, RM, RN.",
+        "cs": "Avšak AB = BC = DE = EF = GH = HK a RL = RM = RN; a tak AB, BC, DE, EF, GH, HK, RL, RM, RN jsou stejné.",
+        "cs_mod": "Každá z úseček BC, DE, EF, GH, HK se však rovná AB a každá z úseček RM, RN se rovná RL; proto se každá z úseček AB, BC, DE, EF, GH, HK rovná každé z úseček RL, RM, RN.",
+        "step": 19,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 4,
+        "substep_total": 5,
+        "op_label": "Důkaz (d · 4/5)",
+        "grc_lat": "alla tēi men AB isē estin hekastē tōn BG, DE, EZ, ĒTH, THK, tēi de RL isē hekatera tōn RM, RN; hekastē ara tōn AB, BG, DE, EZ, ĒTH, THK hekastēi tōn RL, RM, RN isē estin.",
+        "claim": "Každá z úseček BC, DE, EF, GH, HK se však rovná AB a každá z úseček RM, RN se rovná RL; proto se…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:DE",
+          "seg:EF",
+          "seg:GH",
+          "seg:HK"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "congrSSS"
+        ],
+        "grc": "καὶ ἐπεὶ δύο αἱ ΛΡ, ΡΜ δυσὶ ταῖς ΑΒ, ΒΓ ἴσαι εἰσίν, καὶ βάσις ἡ ΛΜ βάσει τῇ ΑΓ ὑπόκειται ἴση, γωνία ἄρα ἡ ὑπὸ ΛΡΜ γωνίᾳ τῇ ὑπὸ ΑΒΓ ἐστιν ἴση. διὰ τὰ αὐτὰ δὴ καὶ ἡ μὲν ὑπὸ ΜΡΝ τῇ ὑπὸ ΔΕΖ ἐστιν ἴση, ἡ δὲ ὑπὸ ΛΡΝ τῇ ὑπὸ ΗΘΚ.",
+        "en": "And, since the two sides LR, RM are equal to the two sides AB, BC, and the base LM is by hypothesis equal to the base AC, therefore the angle LRM is equal to the angle ABC. [I. 8] For the same reason the angle MRN is also equal to the angle DEF, and the angle LRN to the angle GHK.",
+        "cs": "A ježto dvě LR, RM jsou stejné se dvěma AB, BC a podmínkou jest, že základna LM = AC, tedy ∠ LRM = ABC. Z téže příčiny ovšem i ∠ MRN = DEF a LRN = GHK.",
+        "cs_mod": "A protože dvě strany LR, RM se rovnají dvěma stranám AB, BC a podle konstrukce se základna LM rovná základně AC, rovná se úhel LRM úhlu ABC (I.8). Ze stejného důvodu se také úhel MRN rovná úhlu DEF a úhel LRN úhlu GHK.",
+        "step": 20,
+        "geom_step": 2,
+        "orig_group": "XI.23#proof@16",
+        "orig_section": "proof",
+        "orig_label": "Důkaz",
+        "substep_index": 5,
+        "substep_total": 5,
+        "op_label": "Důkaz (e · 5/5)",
+        "grc_lat": "kai epei dyo hai LR, RM dysi tais AB, BG isai eisin, kai basis hē LM basei tēi AG hypokeitai isē, gōnia ara hē hypo LRM gōniai tēi hypo ABG estin isē. dia ta auta dē kai hē men hypo MRN tēi hypo DEZ estin isē, hē de hypo LRN tēi hypo ĒTHK.",
+        "claim": "A protože dvě strany LR, RM se rovnají dvěma stranám AB, BC a podle konstrukce se základna LM rovná…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK",
+          "seg:AB",
+          "seg:AC",
+          "seg:BC"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "solidAngle"
+        ],
+        "grc": "ἐκ τριῶν ἄρα γωνιῶν ἐπιπέδων τῶν ὑπὸ ΛΡΜ, ΜΡΝ, ΛΡΝ, αἵ εἰσιν ἴσαι τρισὶ ταῖς δοθείσαις ταῖς ὑπὸ ΑΒΓ, ΔΕΖ, ΗΘΚ, στερεὰ γωνία συνέσταται ἡ πρὸς τῷ Ρ περιεχομένη ὑπὸ τῶν ΛΡΜ, ΜΡΝ, ΛΡΝ γωνιῶν· ὅπερ ἔδει ποιῆσαι.",
+        "en": "Therefore, out of the three plane angles LRM, MRN, LRN, which are equal to the three given angles ABC, DEF, GHK, the solid angle at R has been constructed, which is contained by the angles LRM, MRN, LRN. Q. E. F.",
+        "cs": "Ze tří tedy úhlů rovinných LRM, MRN, LRN, jež jsou stejné se třemi danými ∠ ABC, DEF, GHK, sestaven jest úhel tělesový R, jejž svírají úhly LRM, MRN, LRN; což právě bylo vykonati.",
+        "cs_mod": "Ze tří rovinných úhlů LRM, MRN, LRN rovných třem daným úhlům ABC, DEF, GHK byl tedy sestrojen prostorový úhel při vrcholu R, omezený úhly LRM, MRN, LRN; což bylo sestrojit.",
+        "step": 21,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.23)",
+        "grc_lat": "ek triōn ara gōniōn epipedōn tōn hypo LRM, MRN, LRN, hai eisin isai trisi tais dotheisais tais hypo ABG, DEZ, ĒTHK, sterea gōnia synestatai hē pros tōi R periechomenē hypo tōn LRM, MRN, LRN gōniōn; hoper edei poiēsai.",
+        "claim": "Ze tří rovinných úhlů LRM, MRN, LRN rovných třem daným úhlům ABC, DEF, GHK byl tedy sestrojen…",
+        "focus": [
+          "tri:ABC",
+          "tri:DEF",
+          "tri:GHK"
+        ]
+      },
+      {
+        "part": "construction",
+        "tools": [
+          "compass",
+          "fitChord"
+        ],
+        "grc": "λῆμμα ὃν δὲ τρόπον, ᾧ μεῖζόν ἐστι τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΛΞ, ἐκείνῳ ἴσον λαβεῖν ἔστι τὸ ἀπὸ τῆς ΞΡ, δείξομεν οὕτως. ἐκκείσθωσαν αἱ ΑΒ, ΛΞ εὐθεῖαι, καὶ ἔστω μείζων ἡ ΑΒ, καὶ γεγράφθω ἐπʼ αὐτῆς ἡμικύκλιον τὸ ΑΒΓ, καὶ εἰς τὸ ΑΒΓ ἡμικύκλιον ἐνηρμόσθω τῇ ΛΞ εὐθείᾳ μὴ μείζονι οὔσῃ τῆς ΑΒ διαμέτρου ἴση ἡ ΑΓ, καὶ ἐπεζεύχθω ἡ ΓΒ.",
+        "en": "Lemma. But how it is possible to take the square on OR equal to that area by which the square on AB is greater than the square on LO, we can show as follows. Let the straight lines AB, LO be set out, and let AB be the greater; let the semicircle ABC be described on AB, and into the semicircle ABC let AC be fitted equal to the straight line LO, not being greater than the diameter AB; [IV. 1] let CB be joined",
+        "cs": "Výtěžek. Jakým však způsobem AB² − LO² možno vzíti za stejné s OR², dokážeme takto: Mějme přímky AB, LO a budiž AB větší a zřiďme na ní polokruh ABC a v polokruh ABC zapusťmež AC stejnou s LO, jež není větší než průměr AB, a veďme spojnici CB.",
+        "cs_mod": "Lemma. Jak lze sestrojit úsečku OR tak, aby čtverec nad OR se rovnal rozdílu čtverce nad AB a čtverce nad LO, ukážeme takto: nechť jsou dány úsečky AB, LO, kde AB je větší; sestrojme nad AB půlkružnici ABC, vložme do ní tětivu AC rovnou úsečce LO, která není větší než průměr AB (IV.1), a spojme body C, B úsečkou CB.",
+        "step": 22,
+        "geom_step": 2,
+        "op_label": "Konstrukce",
+        "grc_lat": "lēmma hon de tropon, hōi meizon esti to apo tēs AB tou apo tēs LX, ekeinōi ison labein esti to apo tēs XR, deixomen houtōs. ekkeisthōsan hai AB, LX eutheiai, kai estō meizōn hē AB, kai gegraphthō ep' autēs hēmikyklion to ABG, kai eis to ABG hēmikyklion enērmosthō tēi LX eutheiai mē meizoni ousēi tēs AB diametrou isē hē AG, kai epezeuchthō hē GB.",
+        "claim": "Lemma. Jak lze sestrojit úsečku OR tak, aby čtverec nad OR se rovnal rozdílu čtverce nad AB a čtverce…",
+        "focus": [
+          "tri:ABC",
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "proof",
+        "tools": [
+          "thales",
+          "pythagoras"
+        ],
+        "grc": "ἐπεὶ οὖν ἐν ἡμικυκλίῳ τῷ ΑΓΒ γωνία ἐστὶν ἡ ὑπὸ ΑΓΒ, ὀρθὴ ἄρα ἐστὶν ἡ ὑπὸ ΑΓΒ. τὸ ἄρα ἀπὸ τῆς ΑΒ ἴσον ἐστὶ τοῖς ἀπὸ τῶν ΑΓ, ΓΒ. ὥστε τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΑΓ μεῖζόν ἐστι τῷ ἀπὸ τῆς ΓΒ. ἴση δὲ ἡ ΑΓ τῇ ΛΞ. τὸ ἄρα ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΛΞ μεῖζόν ἐστι τῷ ἀπὸ τῆς ΓΒ.",
+        "en": "Since then the angle ACB is an angle in the semicircle ACB, therefore the angle ACB is right. [III. 31] Therefore the square on AB is equal to the squares on AC, CB. [I. 47] Hence the square on AB is greater than the square on AC by the square on CB. But AC is equal to LO. Therefore the square on AB is greater than the square on LO by the square on CB.",
+        "cs": "Ježto tedy ∠ ACB je v polokruží ACB, tedy ∠ ACB = R (III. XXXI.). Pročež AB² = AC² + CB². A tak AB² − AC² = CB². Avšak AC = LO; tedy AB² − LO² = CB².",
+        "cs_mod": "Protože pak úhel ACB je obvodovým úhlem nad průměrem půlkružnice ACB, je úhel ACB pravý (III.31). Podle Pythagorovy věty se tedy čtverec nad AB rovná součtu čtverců nad AC a CB (I.47), takže čtverec nad AB převyšuje čtverec nad AC o čtverec nad CB. Protože AC = LO, převyšuje čtverec nad AB čtverec nad LO o čtverec nad CB.",
+        "step": 23,
+        "geom_step": 2,
+        "op_label": "Důkaz",
+        "grc_lat": "epei oun en hēmikykliōi tōi AGB gōnia estin hē hypo AGB, orthē ara estin hē hypo AGB. to ara apo tēs AB ison esti tois apo tōn AG, GB. hōste to apo tēs AB tou apo tēs AG meizon esti tōi apo tēs GB. isē de hē AG tēi LX. to ara apo tēs AB tou apo tēs LX meizon esti tōi apo tēs GB.",
+        "claim": "Protože pak úhel ACB je obvodovým úhlem nad průměrem půlkružnice ACB, je úhel ACB pravý (III.31).…",
+        "focus": [
+          "seg:AB",
+          "seg:AC",
+          "seg:BC",
+          "seg:LO"
+        ]
+      },
+      {
+        "part": "conclusion",
+        "tools": [
+          "transferSeg",
+          "pythagoras"
+        ],
+        "grc": "ἐὰν οὖν τῇ ΒΓ ἴσην τὴν ΞΡ ἀπολάβωμεν, ἔσται τὸ ἀπὸ τῆς ΑΒ τοῦ ἀπὸ τῆς ΛΞ μεῖζον τῷ ἀπὸ τῆς ΞΡ· ὅπερ προέκειτο ποιῆσαι.",
+        "en": "If then we cut off OR equal to BC, the square on AB will be greater than the square on LO by the square on OR. Q. E. F.",
+        "cs": "Vezmeme-li tedy OR za stejnou s BC, bude AB² − LO² = OR²; což se mělo vykonati.",
+        "cs_mod": "Odtínáme-li tedy úsečku OR rovnou BC, bude čtverec nad AB převyšovat čtverec nad LO o čtverec nad OR; což bylo sestrojit.",
+        "step": 24,
+        "geom_step": 2,
+        "op_label": "Závěr (XI.23)",
+        "grc_lat": "ean oun tēi BG isēn tēn XR apolabōmen, estai to apo tēs AB tou apo tēs LX meizon tōi apo tēs XR; hoper proekeito poiēsai.",
+        "claim": "Odtínáme-li tedy úsečku OR rovnou BC, bude čtverec nad AB převyšovat čtverec nad LO o čtverec nad OR;…",
+        "focus": [
+          "seg:AB",
+          "seg:BC",
+          "seg:LO"
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "step": 0,
+        "source": "Nutná a postačující podmínka existence trojbokého prostorového úhlu",
+        "text": "Věta XI.23 završuje čtveřici XI.20–23 jako obrácení vět XI.20 a XI.21: ze tří rovinných úhlů α, β, γ lze sestrojit trojboký prostorový úhel právě tehdy, když každé dva dávají součet větší než třetí (α + β > γ atd.) a součet všech tří je menší než čtyři pravé úhly (α + β + γ < 4R)."
+      },
+      {
+        "step": 5,
+        "source": "Poloha středu opsané kružnice O (tři případy)",
+        "text": "Eukleidés dokazuje nerovnost AB > LO za předpokladu, že střed opsané kružnice O leží uvnitř trojúhelníku LMN (ostroúhlý případ, v němž ∠ LOM + ∠ MON + ∠ NOL = 4R). Jak doplňují již Simson a Heath, u pravoúhlého a tupoúhlého trojúhelníku LMN leží střed O na nejdelší straně, resp. vně trojúhelníku, a důkaz sporem se tehdy opírá o rovnost jednoho středového úhlu součtu dvou zbývajících (resp. o přímý úhel 2R)."
+      },
+      {
+        "step": 22,
+        "source": "Konstrukce výšky OR (Výtěžek / Lemma)",
+        "text": "Závěrečné lemma (u Servíta „Výtěžek“) podává klasickou pravítko-kružítkovou konstrukci odvěsny OR = √(AB² − LO²) pomocí Thaletovy půlkružnice nad průměrem AB (III.31) a vložení tětivy AC = LO (IV.1, na niž odkazuje i Servítova poznámka č. 13)."
+      }
+    ],
+    "id": "XI.23",
+    "book": 11,
+    "roman": "XXIII",
+    "title_en": "To construct a solid angle out of three plane angles two of which, taken together in any manner, are greater than the remaining one: thus the three angles must be less than four right angles.",
+    "kind": "construction",
+    "entities": {
+      "points": [
+        "pt:A",
+        "pt:B",
+        "pt:C",
+        "pt:D",
+        "pt:E",
+        "pt:F",
+        "pt:G",
+        "pt:H",
+        "pt:K",
+        "pt:L",
+        "pt:M",
+        "pt:N",
+        "pt:O",
+        "pt:P",
+        "pt:Q",
+        "pt:R"
+      ],
+      "segments": [
+        "seg:AB",
+        "seg:AC",
+        "seg:BC",
+        "seg:DE",
+        "seg:DF",
+        "seg:EF",
+        "seg:GH",
+        "seg:GK",
+        "seg:HK",
+        "seg:LM",
+        "seg:LO",
+        "seg:MN",
+        "seg:MO",
+        "seg:NL",
+        "seg:NO",
+        "seg:O"
+      ],
+      "circles": [],
+      "angles": [],
+      "polygons": [
+        "tri:ABC",
+        "tri:DEF",
+        "tri:GHK",
+        "tri:LMN",
+        "tri:LOM"
+      ]
+    },
+    "dependencies": {
+      "explicit": [
+        "XI.22",
+        "I.8",
+        "VI.2",
+        "I.29",
+        "VI.4",
+        "V.16",
+        "I.25",
+        "XI.12",
+        "I.4",
+        "I.47",
+        "IV.1",
+        "III.31"
+      ],
+      "hidden_or_axiomatic": [
+        "Def.XI.11 (prostorový úhel)"
+      ]
+    },
+    "negative_conditions": [
+      "Prostorové úhly v XI.20–23 musí splňovat trojúhelníkovou nerovnost a součet stěnových úhlů < 360°."
+    ]
+  }
+]

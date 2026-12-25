@@ -1,0 +1,260 @@
+{
+  "file": "data/book11_aligned.json",
+  "propositions_checked": 39,
+  "errors": [],
+  "warnings": [
+    "[XI.6#step8(proof)] cs_mod je podezřele dlouhé oproti cs (128/53 znaků, poměr 2.42).",
+    "[XI.10#step10(conclusion)] cs_mod je podezřele dlouhé oproti cs (134/46 znaků, poměr 2.91).",
+    "[XI.17#step7(proof)] cs_mod je podezřele dlouhé oproti cs (119/51 znaků, poměr 2.33).",
+    "[XI.23#step18(proof)] Servítův cs důkaz je podezřele krátký oproti EN (123/364 znaků, poměr 0.34) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XI.23#step18(proof)] cs_mod je podezřele dlouhé oproti cs (298/123 znaků, poměr 2.42).",
+    "[XI.23#step23(proof)] Servítův cs důkaz je podezřele krátký oproti EN (149/354 znaků, poměr 0.42) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XI.29#step5(proof)] cs_mod je podezřele dlouhé oproti cs (104/42 znaků, poměr 2.48).",
+    "[XI.29#step9(conclusion)] cs_mod je podezřele dlouhé oproti cs (153/54 znaků, poměr 2.83).",
+    "[XI.30#step7(conclusion)] cs_mod je podezřele dlouhé oproti cs (155/54 znaků, poměr 2.87).",
+    "[XI.34#step14(proof)] Servítův cs důkaz je podezřele krátký oproti EN (154/374 znaků, poměr 0.41) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XI.35#step5(proof)] Servítův cs důkaz je podezřele krátký oproti EN (179/410 znaků, poměr 0.44) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XI.35#step11(proof)] Servítův cs důkaz je podezřele krátký oproti EN (197/491 znaků, poměr 0.40) — zkontrolujte uříznutí OCR/Gemma!",
+    "[XI.38#step7(conclusion)] cs_mod je podezřele dlouhé oproti cs (109/41 znaků, poměr 2.66).",
+    "[XI.39] GRC↔CS_MOD nesoulad písmen: řečtina+EN používají body ['B', 'C', 'D', 'E', 'L', 'M', 'N'], které chybí v cs_mod."
+  ],
+  "stats": {
+    "XI.1": {
+      "segments": 5,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.2": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.3": {
+      "segments": 7,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.4": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.5": {
+      "segments": 8,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.6": {
+      "segments": 10,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XI.7": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.8": {
+      "segments": 12,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.9": {
+      "segments": 9,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.10": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XI.11": {
+      "segments": 14,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.12": {
+      "segments": 6,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.13": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.14": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.15": {
+      "segments": 12,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.16": {
+      "segments": 13,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.17": {
+      "segments": 10,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XI.18": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.19": {
+      "segments": 9,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.20": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.21": {
+      "segments": 10,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.22": {
+      "segments": 12,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.23": {
+      "segments": 25,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 3
+    },
+    "XI.24": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.25": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.26": {
+      "segments": 11,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.27": {
+      "segments": 9,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.28": {
+      "segments": 6,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.29": {
+      "segments": 10,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 2
+    },
+    "XI.30": {
+      "segments": 8,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XI.31": {
+      "segments": 23,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.32": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.33": {
+      "segments": 16,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.34": {
+      "segments": 24,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XI.35": {
+      "segments": 14,
+      "footnotes": 3,
+      "errors": 0,
+      "warnings": 2
+    },
+    "XI.36": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.37": {
+      "segments": 7,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 0
+    },
+    "XI.38": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    },
+    "XI.39": {
+      "segments": 8,
+      "footnotes": 2,
+      "errors": 0,
+      "warnings": 1
+    }
+  },
+  "total_segments": 421,
+  "total_footnotes": 87,
+  "total_foundations": 28
+}

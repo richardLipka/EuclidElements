@@ -1,0 +1,94 @@
+{
+  "13": {
+    "number": 13,
+    "id": "XI.13",
+    "grc_paragraphs": [
+      "ἀπὸ τοῦ αὐτοῦ σημείου τῷ αὐτῷ ἐπιπέδῳ δύο εὐθεῖαι πρὸς ὀρθὰς οὐκ ἀναστήσονται ἐπὶ τὰ αὐτὰ μέρη.",
+      "εἰ γὰρ δυνατόν, ἀπὸ τοῦ αὐτοῦ σημείου τοῦ Α τῷ ὑποκειμένῳ ἐπιπέδῳ δύο εὐθεῖαι αἱ ΑΒ, ΑΓ πρὸς ὀρθὰς ἀνεστάτωσαν ἐπὶ τὰ αὐτὰ μέρη, καὶ διήχθω τὸ διὰ τῶν ΒΑ, ΑΓ ἐπίπεδον· τομὴν δὴ ποιήσει διὰ τοῦ Α ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ εὐθεῖαν. ποιείτω τὴν ΔΑΕ· αἱ ἄρα ΑΒ, ΑΓ, ΔΑΕ εὐθεῖαι ἐν ἑνί εἰσιν ἐπιπέδῳ. καὶ ἐπεὶ ἡ ΓΑ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας. ἅπτεται δὲ αὐτῆς ἡ ΔΑΕ οὖσα ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ· ἡ ἄρα ὑπὸ ΓΑΕ γωνία ὀρθή ἐστιν. διὰ τὰ αὐτὰ δὴ καὶ ἡ ὑπὸ ΒΑΕ ὀρθή ἐστιν· ἴση ἄρα ἡ ὑπὸ ΓΑΕ τῇ ὑπὸ ΒΑΕ. καί εἰσιν ἐν ἑνὶ ἐπιπέδῳ· ὅπερ ἐστὶν ἀδύνατον.",
+      "οὐκ ἄρα ἀπὸ τοῦ αὐτοῦ σημείου τῷ αὐτῷ ἐπιπέδῳ δύο εὐθεῖαι πρὸς ὀρθὰς ἀνασταθήσονται ἐπὶ τὰ αὐτὰ μέρη· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "From the same point two straight lines cannot be set up at right angles to the same plane on the same side.",
+      "For, if possible, from the same point A let the two straight lines AB, AC be set up at right angles to the plane of reference and on the same side, and let a plane be drawn through BA, AC; it will then make, as section through A in the plane of reference, a straight line. [XI. 3]",
+      "Let it make DAE; therefore the straight lines AB, AC, DAE are in one plane.",
+      "And, since CA is at right angles to the plane of reference, it will also make right angles with all the straight lines which meet it and are in the plane of reference. [XI. Def. 3]",
+      "But DAE meets it and is in the plane of reference; therefore the angle CAE is right.",
+      "For the same reason the angle BAE is also right; therefore the angle CAE is equal to the angle BAE.",
+      "And they are in one plane: which is impossible.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "V témž bodě na téže rovině nepostavíš dvou přímek kolmo na téže straně.\n\nNuže, možno-li, buďte v témž bodě Bc A na položené rovině postaveny na téže straně přímky dvě AB, AC a proložme přímkami AB, AC rovinu; průsekem zajisté bodem A v položené rovině činiti bude přímku. Buď jí DAE; tedy AB, AC, DAZ jsou v jediné rovině. A ježto CA jest na položené rovině kolmo, tedy též A se všemi přímkami s ní se stýkajícími a jsoucími v položené rovině bude činiti pravé úhly. Stýká pak se s ní DAE, jsouc v položené rovině; proto XCA4FE=R. Z téže příčiny ovšem\n\nboj\n\n6) Bod B jsem položil nahoru, C dolů (u Heiberga opačně) ; neboť B bod zvýšený,\n\ni AX BAB= R; pročež AXCAE=— BAE. A jsou v téže rovině; což právě jest nemožné. Tedy v témž bodě na téže rovině — —"
+  },
+  "14": {
+    "number": 14,
+    "id": "XI.14",
+    "grc_paragraphs": [
+      "πρὸς ἃ ἐπίπεδα ἡ αὐτὴ εὐθεῖα ὀρθή ἐστιν, παράλληλα ἔσται τὰ ἐπίπεδα.",
+      "εὐθεῖα γάρ τις ἡ ΑΒ πρὸς ἑκάτερον τῶν ΓΔ, ΕΖ ἐπιπέδων πρὸς ὀρθὰς ἔστω· λέγω, ὅτι παράλληλά ἐστι τὰ ἐπίπεδα.",
+      "εἰ γὰρ μή, ἐκβαλλόμενα συμπεσοῦνται. συμπιπτέτωσαν· ποιήσουσι δὴ κοινὴν τομὴν εὐθεῖαν. ποιείτωσαν τὴν ΗΘ, καὶ εἰλήφθω ἐπὶ τῆς ΗΘ τυχὸν σημεῖον τὸ Κ, καὶ ἐπεζεύχθωσαν αἱ ΑΚ, ΒΚ. καὶ ἐπεὶ ἡ ΑΒ ὀρθή ἐστι πρὸς τὸ ΕΖ ἐπίπεδον, καὶ πρὸς τὴν ΒΚ ἄρα εὐθεῖαν οὖσαν ἐν τῷ ΕΖ ἐκβληθέντι ἐπιπέδῳ ὀρθή ἐστιν ἡ ΑΒ· ἡ ἄρα ὑπὸ ΑΒΚ γωνία ὀρθή ἐστιν. διὰ τὰ αὐτὰ δὴ καὶ ἡ ὑπὸ ΒΑΚ ὀρθή ἐστιν. τριγώνου δὴ τοῦ ΑΒΚ αἱ δύο γωνίαι αἱ ὑπὸ ΑΒΚ, ΒΑΚ δυσὶν ὀρθαῖς εἰσιν ἴσαι· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα τὰ ΓΔ, ΕΖ ἐπίπεδα ἐκβαλλόμενα συμπεσοῦνται· παράλληλα ἄρα ἐστὶ τὰ ΓΔ, ΕΖ ἐπίπεδα.",
+      "πρὸς ἃ ἐπίπεδα ἄρα ἡ αὐτὴ εὐθεῖα ὀρθή ἐστιν, παράλληλά ἐστι τὰ ἐπίπεδα· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "Planes to which the same straight line is at right angles will be parallel.",
+      "For let any straight line AB be at right angles to each of the planes CD, EF; I say that the planes are parallel.",
+      "For, if not, they will meet when produced.",
+      "Let them meet; they will then make, as common section, a straight line. [XI. 3]",
+      "Let them make GH; let a point K be taken at random on GH, and let AK, BK be joined.",
+      "Now, since AB is at right angles to the plane EF, therefore AB is also at right angles to BK which is a straight line in the plane EF produced; [XI. Def. 3] therefore the angle ABK is right.",
+      "For the same reason the angle BAK is also right.",
+      "Thus, in the triangle ABK, the two angles ABK, BAK are equal to two right angles: which is impossible. [I. 17]",
+      "Therefore the planes CD, EF will not meet when produced; therefore the planes CD, EF are parallel. [XI. Def. 8]",
+      "Therefore planes to which the same straight line is at right angles are parallel. Q. E. D."
+    ],
+    "servit_raw_ocr": "Na kterých rovinách táž přímka jest kolmo, ty rovíny budou rovnoběžné.\n\nNuže buď nějaká přímka AB kolmo na rovinách CD i ZF;\n\npravím, že jsou ty roviny rovnoG běžné.\n\nNeboť, nejsou-li, prodlužovány jsouce setkají se. Stýkejte se; budou zajisté společným průsekem činiti přímku. Budiž to GH; a vytkněme na GH nahodilý bod K« a veďme spojnice AK, BK. A ježto AB jest kolmo na rovině EF, tedy také na přímce BK. která jest v prodloužené rooj H vině EF, jest 4B kolmo; pročež\n\nA 4ABK= R Ztéže příčiny ovšem i AX BAK= R. Tedy v A 4BX součet dvou úhlů ABK-- BAK jest roven dvěma pravým; což právě jest nemožné. Pročež roviny CD, EP prodlužovány jsouce se nesetkají ; jsou tedy roviny CD, EF rovnoběžné.\n\nNa kterých tedy rovinách — —"
+  },
+  "15": {
+    "number": 15,
+    "id": "XI.15",
+    "grc_paragraphs": [
+      "ἐὰν δύο εὐθεῖαι ἁπτόμεναι ἀλλήλων παρὰ δύο εὐθείας ἁπτομένας ἀλλήλων ὦσι μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ οὖσαι, παράλληλά ἐστι τὰ διʼ αὐτῶν ἐπίπεδα.",
+      "δύο γὰρ εὐθεῖαι ἁπτόμεναι ἀλλήλων αἱ ΑΒ, ΒΓ παρὰ δύο εὐθείας ἁπτομένας ἀλλήλων τὰς ΔΕ, ΕΖ ἔστωσαν μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ οὖσαι· λέγω, ὅτι ἐκβαλλόμενα τὰ διὰ τῶν ΑΒ, ΒΓ, ΔΕ, ΕΖ ἐπίπεδα οὐ συμπεσεῖται ἀλλήλοις.",
+      "ἤχθω γὰρ ἀπὸ τοῦ Β σημείου ἐπὶ τὸ διὰ τῶν ΔΕ, ΕΖ ἐπίπεδον κάθετος ἡ ΒΗ καὶ συμβαλλέτω τῷ ἐπιπέδῳ κατὰ τὸ Η σημεῖον, καὶ διὰ τοῦ Η τῇ μὲν ΕΔ παράλληλος ἤχθω ἡ ΗΘ, τῇ δὲ ΕΖ ἡ ΗΚ. καὶ ἐπεὶ ἡ ΒΗ ὀρθή ἐστι πρὸς τὸ διὰ τῶν ΔΕ, ΕΖ ἐπίπεδον, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ διὰ τῶν ΔΕ, ΕΖ ἐπιπέδῳ ὀρθὰς ποιήσει γωνίας. ἅπτεται δὲ αὐτῆς ἑκατέρα τῶν ΗΘ, ΗΚ οὖσα ἐν τῷ διὰ τῶν ΔΕ, ΕΖ ἐπιπέδῳ· ὀρθὴ ἄρα ἐστὶν ἑκατέρα τῶν ὑπὸ ΒΗΘ, ΒΗΚ γωνιῶν. καὶ ἐπεὶ παράλληλός ἐστιν ἡ ΒΑ τῇ ΗΘ, αἱ ἄρα ὑπὸ ΗΒΑ, ΒΗΘ γωνίαι δυσὶν ὀρθαῖς ἴσαι εἰσίν. ὀρθὴ δὲ ἡ ὑπὸ ΒΗΘ· ὀρθὴ ἄρα καὶ ἡ ὑπὸ ΗΒΑ· ἡ ΗΒ ἄρα τῇ ΒΑ πρὸς ὀρθάς ἐστιν. διὰ τὰ αὐτὰ δὴ ἡ ΗΒ καὶ τῇ ΒΓ ἐστι πρὸς ὀρθάς. ἐπεὶ οὖν εὐθεῖα ἡ ΗΒ δυσὶν εὐθείαις ταῖς ΒΑ, ΒΓ τεμνούσαις ἀλλήλας πρὸς ὀρθὰς ἐφέστηκεν, ἡ ΗΒ ἄρα καὶ τῷ διὰ τῶν ΒΑ, ΒΓ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. διὰ τὰ αὐτὰ δὴ ἡ ΒΗ καὶ τῷ διὰ τῶν ΗΘ, ΗΚ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. τὸ δὲ διὰ τῶν ΗΘ, ΗΚ ἐπίπεδόν ἐστι τὸ διὰ τῶν ΔΕ, ΕΖ· ἡ ΒΗ ἄρα τῷ διὰ τῶν ΔΕ, ΕΖ ἐπιπέδῳ ἐστὶ πρὸς ὀρθάς. ἐδείχθη δὲ ἡ ΗΒ καὶ τῷ διὰ τῶν ΑΒ, ΒΓ ἐπιπέδῳ πρὸς ὀρθάς. πρὸς ἃ δὲ ἐπίπεδα ἡ αὐτὴ εὐθεῖα ὀρθή ἐστιν, παράλληλά ἐστι τὰ ἐπίπεδα· παράλληλον ἄρα ἐστὶ τὸ διὰ τῶν ΑΒ, ΒΓ ἐπίπεδον τῷ διὰ τῶν ΔΕ, ΕΖ.",
+      "ἐὰν ἄρα δύο εὐθεῖαι ἁπτόμεναι ἀλλήλων παρὰ δύο εὐθείας ἁπτομένας ἀλλήλων ὦσι μὴ ἐν τῷ αὐτῷ ἐπιπέδῳ, παράλληλά ἐστι τὰ διʼ αὐτῶν ἐπίπεδα· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two straight lines meeting one another be parallel to two straight lines meeting one another, not being in the same plane, the planes through them are parallel.",
+      "For let the two straight lines AB, BC meeting one another be parallel to the two straight lines DE, EF meeting one another, not being in the same plane; I say that the planes produced through AB, BC and DE, EF will not meet one another.",
+      "For let BG be drawn from the point B perpendicular to the plane through DE, EF [XI. 11], and let it meet the plane at the point G; through G let GH be drawn parallel to ED, and GK parallel to EF. [I. 31]",
+      "Now, since BG is at right angles to the plane through DE, EF, therefore it will also make right angles with all the straight lines which meet it and are in the plane through DE, EF. [XI. Def. 3]",
+      "But each of the straight lines GH, GK meets it and is in the plane through DE, EF; therefore each of the angles BGH, BGK is right.",
+      "And, since BA is parallel to GH, [XI. 9] therefore the angles GBA, BGH are equal to two right angles. [I. 29]",
+      "But the angle BGH is right; therefore the angle GBA is also right; therefore GB is at right angles to BA.",
+      "For the same reason GB is also at right angles to BC.",
+      "Since then the straight line GB is set up at right angles to the two straight lines BA, BC which cut one another, therefore GB is also at right angles to the plane through BA, BC. [XI. 4]",
+      "But planes to which the same straight line is at right angles are parallel; [XI. 14] therefore the plane through AB, BC is parallel to the plane through DE, EF.",
+      "Therefore, if two straight lines meeting one another be parallel to two straight lines meeting one another, not in the same plane, the planes through them are parallel. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když jsou dvě přímky navzájem se stýkající se dvěma přímkami navzájem se stýkajícími rovnoběžné, nejsouce s nimi v téže rovině, roviny jejich jsou rovnoběžné.?7) .\n\nNuže buďie dvě přímky navzájem se stýkající AB, BC rovnoběžné se dvěma přímkami navzájem se stýkajícími DZ, EF, nejsouce s nimi v téže rovině; pravím, že roviny přímek AB, BC a DE, EF prodlužovány. jsouce navzájem se nesetkají. 9)\n\nNuže veďme z bodu B na rovinu přímek DE, EF kolmici BG a ta dopadej na rovinu v bodě G a z G veďme GH ED a GK ZPF. A ježto BG jest kolmo na rovině přímek DE, EF, tedy také se všemi přímkami s ní se stýkajícími a jsoucími v rovině přímek DE, EF bude činiti úhly pravé. Stýkají se pak s ní GH i GK, jsouce v rovině přímek DE, EF; pročež Z BAH=BGK= R.\n\n7) Totiž roviny obou dvojic, Měný 8) Nesmí ovšem úhel přímkami sevřený býti 2X ani 4 R.\n\nldd\n\nA ježto ABR GH (X1. 1x), tedy AX (GBA -p BGH = 2 R. Avšak A BGH = R, tedy též A (žBA= Ii; pročež GB L. BA. Z téže příčin,\n\novšem GB LBC. Ježto tedy přímka GB na dvou přímkách 54, B\n\nvzájemně se stýkajících stojí kolmo, proto GB jest i na rovině přímek BA, BC kolmo.?) Na kterých však rovinách táž přímka jest kolmo ty roviny jsou rovnoběžné (XI. xrv.); pročež rovina přímek AA, BC je s rovinou přímek DZ, EF rovnoběžná.\n\nKdyž jsou tedy dvě přímky navzájem — —\n\n' XVI."
+  },
+  "16": {
+    "number": 16,
+    "id": "XI.16",
+    "grc_paragraphs": [
+      "ἐὰν δύο ἐπίπεδα παράλληλα ὑπὸ ἐπιπέδου τινὸς τέμνηται, αἱ κοιναὶ αὐτῶν τομαὶ παράλληλοί εἰσιν.",
+      "δύο γὰρ ἐπίπεδα παράλληλα τὰ ΑΒ, ΓΔ ὑπὸ ἐπιπέδου τοῦ ΕΖΗΘ τεμνέσθω, κοιναὶ δὲ αὐτῶν τομαὶ ἔστωσαν αἱ ΕΖ, ΗΘ· λέγω, ὅτι παράλληλός ἐστιν ἡ ΕΖ τῇ ΗΘ.",
+      "εἰ γὰρ μή, ἐκβαλλόμεναι αἱ ΕΖ, ΗΘ ἤτοι ἐπὶ τὰ Ζ, Θ μέρη ἢ ἐπὶ τὰ Ε, Η συμπεσοῦνται. ἐκβεβλήσθωσαν ὡς ἐπὶ τὰ Ζ, Θ μέρη καὶ συμπιπτέτωσαν πρότερον κατὰ τὸ Κ. καὶ ἐπεὶ ἡ ΕΖΚ ἐν τῷ ΑΒ ἐστιν ἐπιπέδῳ, καὶ πάντα ἄρα τὰ ἐπὶ τῆς ΕΖΚ σημεῖα ἐν τῷ ΑΒ ἐστιν ἐπιπέδῳ. ἓν δὲ τῶν ἐπὶ τῆς ΕΖΚ εὐθείας σημείων ἐστὶ τὸ Κ· τὸ Κ ἄρα ἐν τῷ ΑΒ ἐστιν ἐπιπέδῳ. διὰ τὰ αὐτὰ δὴ τὸ Κ καὶ ἐν τῷ ΓΔ ἐστιν ἐπιπέδῳ· τὰ ΑΒ, ΓΔ ἄρα ἐπίπεδα ἐκβαλλόμενα συμπεσοῦνται. οὐ συμπίπτουσι δὲ διὰ τὸ παράλληλα ὑποκεῖσθαι· οὐκ ἄρα αἱ ΕΖ, ΗΘ εὐθεῖαι ἐκβαλλόμεναι ἐπὶ τὰ Ζ, Θ μέρη συμπεσοῦνται. ὁμοίως δὴ δείξομεν, ὅτι αἱ ΕΖ, ΗΘ εὐθεῖαι οὐδὲ ἐπὶ τὰ Ε, Η μέρη ἐκβαλλόμεναι συμπεσοῦνται. αἱ δὲ ἐπὶ μηδέτερα τὰ μέρη συμπίπτουσαι παράλληλοί εἰσιν. παράλληλος ἄρα ἐστὶν ἡ ΕΖ τῇ ΗΘ.",
+      "ἐὰν ἄρα δύο ἐπίπεδα παράλληλα ὑπὸ ἐπιπέδου τινὸς τέμνηται, αἱ κοιναὶ αὐτῶν τομαὶ παράλληλοί εἰσιν· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two parallel planes be cut by any plane, their common sections are parallel.",
+      "For let the two parallel planes AB, CD be cut by the plane EFGH, and let EF, GH be their common sections; I say that EF is parallel to GH.",
+      "For, if not, EF, GH will, when produced, meet either in the direction of F, H or of E, G.",
+      "Let them be produced, as in the direction of F, H, and let them, first, meet at K.",
+      "Now, since EFK is in the plane AB, therefore all the points on EFK are also in the plane AB. [XI. 1]",
+      "But K is one of the points on the straight line EFK; therefore K is in the plane AB.",
+      "For the same reason K is also in the plane CD; therefore the planes AB, CD will meet when produced.",
+      "But they do not meet, because they are, by hypothesis, parallel; therefore the straight lines EF, GH will not meet when produced in the direction of F, H.",
+      "Similarly we can prove that neither will the straight lines EF, GH meet when produced in the direction of E, G.",
+      "But straight lines which do not meet in either direction are parallel. [I. Def. 23]",
+      "Therefore EF is parallel to GH.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když dvě roviny rovnoběžné protíná nějaká rovina, společné jejich průseky jsou rovnoběžné.\n\nNuže protínei dvě rovnoběžné roviny AB, CD rovina ZRAH a společnými jejich průseky buďtež EF, GH; pravím, že EF GH.\n\nNuže, není-li tomu tak, EF, GH jsouce prodlužovány setkají se buď na straně F, H buď na straně £, G. Prodlouženy buďte na straně F, H a stýkejte se nejprve v K. A ježto EWFK jest v rovině AB, proto i všechny body na EFK jsou v rovině AB. A jedním z bodů na přímce E/'K jest K; tedy K jest v rovině AB. Z téže příčiny ovšem jest Ki v rovině CD; pročež roviny 4B, CD jsouce prodlužovány setkají se. Nestýkají se však, jelikož dáno jest, že jsou rovnoběžné; tedy přímky EF, GH jsouce prodlužovány na straně F, HA se nesetkají. Podobně ovšem dokážeme, žepřímky EF, GH jsouce prodlužovány nesetkají se ani na straně E, G. Přímky pak na žádné straně se nestýkající jsou rovnoběžné ; pročež EF HO.\n\nKdyž tedy dvě rovnoběžné roviny — —"
+  }
+}

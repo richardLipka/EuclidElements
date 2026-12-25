@@ -1,0 +1,91 @@
+{
+  "17": {
+    "number": 17,
+    "id": "XI.17",
+    "grc_paragraphs": [
+      "ἐὰν δύο εὐθεῖαι ὑπὸ παραλλήλων ἐπιπέδων τέμνωνται εἰς τοὺς αὐτοὺς λόγους τμηθήσονται.",
+      "δύο γὰρ εὐθεῖαι αἱ ΑΒ, ΓΔ ὑπὸ παραλλήλων ἐπιπέδων τῶν ΗΘ, ΚΛ, ΜΝ τεμνέσθωσαν κατὰ τὰ Α, Ε, Β, Γ, Ζ, Δ σημεῖα· λέγω, ὅτι ἐστὶν ὡς ἡ ΑΕ εὐθεῖα πρὸς τὴν ΕΒ, οὕτως ἡ ΓΖ πρὸς τὴν ΖΔ.",
+      "ἐπεζεύχθωσαν γὰρ αἱ ΑΓ, ΒΔ, ΑΔ, καὶ συμβαλλέτω ἡ ΑΔ τῷ ΚΛ ἐπιπέδῳ κατὰ τὸ Ξ σημεῖον, καὶ ἐπεζεύχθωσαν αἱ ΕΞ, ΞΖ. καὶ ἐπεὶ δύο ἐπίπεδα παράλληλα τὰ ΚΛ, ΜΝ ὑπὸ ἐπιπέδου τοῦ ΕΒΔΞ τέμνεται, αἱ κοιναὶ αὐτῶν τομαὶ αἱ ΕΞ, ΒΔ παράλληλοί εἰσιν. διὰ τὰ αὐτὰ δὴ ἐπεὶ δύο ἐπίπεδα παράλληλα τὰ ΗΘ, ΚΛ ὑπὸ ἐπιπέδου τοῦ ΑΞΖΓ τέμνεται, αἱ κοιναὶ αὐτῶν τομαὶ αἱ ΑΓ, ΞΖ παράλληλοί εἰσιν. καὶ ἐπεὶ τριγώνου τοῦ ΑΒΔ παρὰ μίαν τῶν πλευρῶν τὴν ΒΔ εὐθεῖα ἦκται ἡ ΕΞ, ἀνάλογον ἄρα ἐστὶν ὡς ἡ ΑΕ πρὸς ΕΒ, οὕτως ἡ ΑΞ πρὸς ΞΔ. πάλιν ἐπεὶ τριγώνου τοῦ ΑΔΓ παρὰ μίαν τῶν πλευρῶν τὴν ΑΓ εὐθεῖα ἦκται ἡ ΞΖ, ἀνάλογόν ἐστιν ὡς ἡ ΑΞ πρὸς ΞΔ, οὕτως ἡ ΓΖ πρὸς ΖΔ. ἐδείχθη δὲ καὶ ὡς ἡ ΑΞ πρὸς ΞΔ, οὕτως ἡ ΑΕ πρὸς ΕΒ· καὶ ὡς ἄρα ἡ ΑΕ πρὸς ΕΒ, οὕτως ἡ ΓΖ πρὸς ΖΔ.",
+      "ἐὰν ἄρα δύο εὐθεῖαι ὑπὸ παραλλήλων ἐπιπέδων τέμνωνται, εἰς τοὺς αὐτοὺς λόγους τμηθήσονται· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two straight lines be cut by parallel planes, they will be cut in the same ratios.",
+      "For let the two straight lines AB, CD be cut by the parallel planes GH, KL, MN at the points A, E, B and C, F, D; I say that, as the straight line AE is to EB, so is CF to FD.",
+      "For let AC, BD, AD be joined, let AD meet the plane KL at the point O, and let EO, OF be joined.",
+      "Now, since the two parallel planes KL, MN are cut by the plane EBDO, their common sections EO, BD are parallel. [XI. 16]",
+      "For the same reason, since the two parallel planes GH, KL are cut by the plane AOFC, their common sections AC, OF are parallel. [id.]",
+      "And, since the straight line EO has been drawn parallel to BD, one of the sides of the triangle ABD, therefore, proportionally, as AE is to EB, so is AO to OD. [VI. 2]",
+      "Again, since the straight line OF has been drawn parallel to AC, one of the sides of the triangle ADC, proportionally, as AO is to OD, so is CF to FD. [id.]",
+      "But it was also proved that, as AO is to OD, so is AE to EB; therefore also, as AE is to EB, so is CF to FD. [V. 11]",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když jsou dvě přímky protínányrovnoběžnýmirovinami, budou protínány v týchž poměrech\n\nNuže buďte přímky AB, CD protínány rovnoběžnými rovinami GH, KL, MN v bodech A, E, B), C, F, D; pravím, že AE:EB = CF: FD\n\nNuže veďme spojnice AC, BD, AD a protínej AD rovinu KL v bodě 0 a veďme spojnice EO, OF. A ježto dvě ro9) Následuje několik řádků zbytečných, nepochybně cizích.\n\nviny rovnoběžné KL, MN protíná rovina EBDO, společné jejich průseky EO, BD jsou rovnoběžné (X. xvr.). Z téže příčiny ovšem, ježto dvě roviny rovnoběžné GH, KL protíná rovina 40FC, společné jejich průseky AC, OF jsou rovnoběžné. A ježto v A ABD jest EO BD), tedy AF: EB= A0:0D (VI. m1). Ježto dále v A 4DC jest OF 4C, A40:0D=CF:FD. Bylo však dokázáno, že též 40:0D— AE:EB; pročež také AE: EB= CF: FD. Když jsou tedy dvě přímky protínány — —"
+  },
+  "18": {
+    "number": 18,
+    "id": "XI.18",
+    "grc_paragraphs": [
+      "ἐὰν εὐθεῖα ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ πάντα τὰ διʼ αὐτῆς ἐπίπεδα τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται.",
+      "εὐθεῖα γάρ τις ἡ ΑΒ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς ἔστω· λέγω, ὅτι καὶ πάντα τὰ διὰ τῆς ΑΒ ἐπίπεδα τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+      "Ἐκβεβλήσθω γὰρ διὰ τῆς ΑΒ ἐπίπεδον τὸ ΔΕ, καὶ ἔστω κοινὴ τομὴ τοῦ ΔΕ ἐπιπέδου καὶ τοῦ ὑποκειμένου ἡ ΓΕ, καὶ εἰλήφθω ἐπὶ τῆς ΓΕ τυχὸν σημεῖον τὸ Ζ, καὶ ἀπὸ τοῦ Ζ τῇ ΓΕ πρὸς ὀρθὰς ἤχθω ἐν τῷ ΔΕ ἐπιπέδῳ ἡ ΖΗ. καὶ ἐπεὶ ἡ ΑΒ πρὸς τὸ ὑποκείμενον ἐπίπεδον ὀρθή ἐστιν, καὶ πρὸς πάσας ἄρα τὰς ἁπτομένας αὐτῆς εὐθείας καὶ οὔσας ἐν τῷ ὑποκειμένῳ ἐπιπέδῳ ὀρθή ἐστιν ἡ ΑΒ· ὥστε καὶ πρὸς τὴν ΓΕ ὀρθή ἐστιν· ἡ ἄρα ὑπὸ ΑΒΖ γωνία ὀρθή ἐστιν. ἔστι δὲ καὶ ἡ ὑπὸ ΗΖΒ ὀρθή· παράλληλος ἄρα ἐστὶν ἡ ΑΒ τῇ ΖΗ. ἡ δὲ ΑΒ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν· καὶ ἡ ΖΗ ἄρα τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν. καὶ ἐπίπεδον πρὸς ἐπίπεδον ὀρθόν ἐστιν, ὅταν αἱ τῇ κοινῇ τομῇ τῶν ἐπιπέδων πρὸς ὀρθὰς ἀγόμεναι εὐθεῖαι ἐν ἑνὶ τῶν ἐπιπέδων τῷ λοιπῷ ἐπιπέδῳ πρὸς ὀρθὰς ὦσιν. καὶ τῇ κοινῇ τομῇ τῶν ἐπιπέδων τῇ ΓΕ ἐν ἑνὶ τῶν ἐπιπέδων τῷ ΔΕ πρὸς ὀρθὰς ἀχθεῖσα ἡ ΖΗ ἐδείχθη τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς· τὸ ἄρα ΔΕ ἐπίπεδον ὀρθόν ἐστι πρὸς τὸ ὑποκείμενον. ὁμοίως δὴ δειχθήσεται καὶ πάντα τὰ διὰ τῆς ΑΒ ἐπίπεδα ὀρθὰ τυγχάνοντα πρὸς τὸ ὑποκείμενον ἐπίπεδον.",
+      "ἐὰν ἄρα εὐθεῖα ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ πάντα τὰ διʼ αὐτῆς ἐπίπεδα τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a straight line be at right angles to any plane, all the planes through it will also be at right angles to the same plane.",
+      "For let any straight line AB be at right angles to the plane of reference; I say that all the planes through AB are also at right angles to the plane of reference.",
+      "For let the plane DE be drawn through AB, let CE be the common section of the plane DE and the plane of reference, let a point F be taken at random on CE, and from F let FG be drawn in the plane DE at right angles to CE. [I. 11]",
+      "Now, since AB is at right angles to the plane of reference, AB is also at right angles to all the straight lines which meet it and are in the plane of reference; [XI. Def. 3] so that it is also at right angles to CE; therefore the angle ABF is right.",
+      "But the angle GFB is also right; therefore AB is parallel to FG. [I. 28]",
+      "But AB is at right angles to the plane of reference; therefore FG is also at right angles to the plane of reference. [XI. 8]",
+      "Now a plane is at right angles to a plane, when the straight lines drawn, in one of the planes, at right angles to the common section of the planes are at right angles to the remaining plane. [XI. Def. 4]",
+      "And FG, drawn in one of the planes DE at right angles to CE, the common section of the planes, was proved to be at right angles to the plane of reference; therefore the plane DE is at right angles to the plane of reference.",
+      "Similarly also it can be proved that all the planes through AB are at right angles to the plane of reference.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když je přímka na nějaké rovině kolmo, také všecky roviny jí proložené budou na téže rovině kolmo.\n\nNuže buď nějaká přímka AB na položené rovině kolmo; pravím, že také všecky roviny přímkou AB proložené jsou na položené rovině kolmo.\n\nNuže proložme přímkou AB rovinu DF a společným průsekem roviny DE a roviny položené budiž CZ, a vytkněme na CE nahodilý bod F a z F vztyčme na CE v rovině DE kolmici FG. A ježto AB jest na položené rovině kolmo, proto i na všech přímkách s ní se stýkajících a jsoucích v položené rovině jest 48 kolmo (vým. 3.), a tak i na CE jest kolmo; tedy AX A4BF= R. Avšak i JYGFB= R; pročež A4B FG. AB však jest kolmo na rovině položené; tedy též Fc jest kolmo na rovině položené (XI. v111.). I jest rovina na'rovině kolmo, když přímky v jedné rovině vedené kolmo na společný průsek rovin jsou na rovině druhé kolmo (vým. 4.). A dokázáno bylo, že FG v jedné z rovin, t. v DE, na společném průseku jejich CE vztýčena byvši kolmo, jest kolmo na rovině položené; pročež rovina DE jest na položené kolmo. Podobně zajisté se dokáže, že také všecky roviny přímkou AB proložené jsou na rovině položené kolmo.\n\nKdyž je tedy přímka na nějaké rovině — —"
+  },
+  "19": {
+    "number": 19,
+    "id": "XI.19",
+    "grc_paragraphs": [
+      "ἐὰν δύο ἐπίπεδα τέμνοντα ἄλληλα ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ ἡ κοινὴ αὐτῶν τομὴ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται.",
+      "δύο γὰρ ἐπίπεδα τὰ ΑΒ, ΒΓ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθὰς ἔστω, κοινὴ δὲ αὐτῶν τομὴ ἔστω ἡ ΒΔ· λέγω, ὅτι ἡ ΒΔ τῷ ὑποκειμένῳ ἐπιπέδῳ πρὸς ὀρθάς ἐστιν.",
+      "μὴ γάρ, καὶ ἤχθωσαν ἀπὸ τοῦ Δ σημείου ἐν μὲν τῷ ΑΒ ἐπιπέδῳ τῇ ΑΔ εὐθείᾳ πρὸς ὀρθὰς ἡ ΔΕ, ἐν δὲ τῷ ΒΓ ἐπιπέδῳ τῇ ΓΔ πρὸς ὀρθὰς ἡ ΔΖ. καὶ ἐπεὶ τὸ ΑΒ ἐπίπεδον ὀρθόν ἐστι πρὸς τὸ ὑποκείμενον, καὶ τῇ κοινῇ αὐτῶν τομῇ τῇ ΑΔ πρὸς ὀρθὰς ἐν τῷ ΑΒ ἐπιπέδῳ ἦκται ἡ ΔΕ, ἡ ΔΕ ἄρα ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον. ὁμοίως δὴ δείξομεν, ὅτι καὶ ἡ ΔΖ ὀρθή ἐστι πρὸς τὸ ὑποκείμενον ἐπίπεδον. ἀπὸ τοῦ αὐτοῦ ἄρα σημείου τοῦ Δ τῷ ὑποκειμένῳ ἐπιπέδῳ δύο εὐθεῖαι πρὸς ὀρθὰς ἀνεσταμέναι εἰσὶν ἐπὶ τὰ αὐτὰ μέρη· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα τῷ ὑποκειμένῳ ἐπιπέδῳ ἀπὸ τοῦ Δ σημείου ἀνασταθήσεται πρὸς ὀρθὰς πλὴν τῆς ΔΒ κοινῆς τομῆς τῶν ΑΒ, ΒΓ ἐπιπέδων.",
+      "ἐὰν ἄρα δύο ἐπίπεδα τέμνοντα ἄλληλα ἐπιπέδῳ τινὶ πρὸς ὀρθὰς ᾖ, καὶ ἡ κοινὴ αὐτῶν τομὴ τῷ αὐτῷ ἐπιπέδῳ πρὸς ὀρθὰς ἔσται· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If two planes which cut one another be at right angles to any plane, their common section will also be at right angles to the same plane.",
+      "For let the two planes AB, BC be at right angles to the plane of reference, and let BD be their common section; I say that BD is at right angles to the plane of reference.",
+      "For suppose it is not, and from the point D let DE be drawn in the plane AB at right angles to the straight line AD, and DF in the plane BC at right angles to CD.",
+      "Now, since the plane AB is at right angles to the plane of reference, and DE has been drawn in the plane AB at right angles to AD, their common section, therefore DE is at right angles to the plane of reference. [XI. Def. 4]",
+      "Similarly we can prove that DF is also at right angles to the plane of reference.",
+      "Therefore from the same point D two straight lines have been set up at right angles to the plane of reference on the same side: which is impossible. [XI. 13]",
+      "Therefore no straight line except the common section DB of the planes AB, BC can be set up from the point D at right angles to the plane of reference.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když jsou dvě roviny navzájem se protínající na nějaké rovině kolmo, také společný jejich průsek na téže rovině bude kolmo.\n\nNuže buďte dvě roviny AB, BC kolmo na rovině položené, společným pak jejich průsekem BD; pravím, že BD\n\njest kolmo na rovině položené. Nuže nebuď tak a z bodu DD vztyčme v rovině AB na přímce AD kolmici DE,\n\nA [a v rovině pak BC na CD kolmici DP.\n\nA ježto rovina AB jest na položené kolmo a na společném průseku jejich 4D vztýčena v rovině AB kolmice DZ, tedy DE jest kolmo na rovině položené (vým. 4.). Podobně ovšem dokážeme, že i DPF Jest na položené rovině kolmo. Pročež jsou z téhož bodu ZD na rovině položené dvě přímky vztýčeny kolmo na téže straně; což právě jest nemožné (XI. xm1.). Proto na položené rovině z bodu JD nevztýčíš kolmice kromě DB, společného to průseku rovin AB, BC. Když jsou tedy dvě roviny navzájem se protínající — —"
+  },
+  "20": {
+    "number": 20,
+    "id": "XI.20",
+    "grc_paragraphs": [
+      "ἐὰν στερεὰ γωνία ὑπὸ τριῶν γωνιῶν ἐπιπέδων περιέχηται, δύο ὁποιαιοῦν τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι.",
+      "στερεὰ γὰρ γωνία ἡ πρὸς τῷ Α ὑπὸ τριῶν γωνιῶν ἐπιπέδων τῶν ὑπὸ ΒΑΓ, ΓΑΔ, ΔΑΒ περιεχέσθω· λέγω, ὅτι τῶν ὑπὸ ΒΑΓ, ΓΑΔ, ΔΑΒ γωνιῶν δύο ὁποιαιοῦν τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι.",
+      "εἰ μὲν οὖν αἱ ὑπὸ ΒΑΓ, ΓΑΔ, ΔΑΒ γωνίαι ἴσαι ἀλλήλαις εἰσίν, φανερόν, ὅτι δύο ὁποιαιοῦν τῆς λοιπῆς μείζονές εἰσιν. εἰ δὲ οὔ, ἔστω μείζων ἡ ὑπὸ ΒΑΓ, καὶ συνεστάτω πρὸς τῇ ΑΒ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Α τῇ ὑπὸ ΔΑΒ γωνίᾳ ἐν τῷ διὰ τῶν ΒΑΓ ἐπιπέδῳ ἴση ἡ ὑπὸ ΒΑΕ, καὶ κείσθω τῇ ΑΔ ἴση ἡ ΑΕ, καὶ διὰ τοῦ Ε σημείου διαχθεῖσα ἡ ΒΕΓ τεμνέτω τὰς ΑΒ, ΑΓ εὐθείας κατὰ τὰ Β, Γ σημεῖα, καὶ ἐπεζεύχθωσαν αἱ ΔΒ, ΔΓ. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΔΑ τῇ ΑΕ, κοινὴ δὲ ἡ ΑΒ, δύο δυσὶν ἴσαι· καὶ γωνία ἡ ὑπὸ ΔΑΒ γωνίᾳ τῇ ὑπὸ ΒΑΕ ἴση· βάσις ἄρα ἡ ΔΒ βάσει τῇ ΒΕ ἐστιν ἴση. καὶ ἐπεὶ δύο αἱ ΒΔ, ΔΓ τῆς ΒΓ μείζονές εἰσιν, ὧν ἡ ΔΒ τῇ ΒΕ ἐδείχθη ἴση, λοιπὴ ἄρα ἡ ΔΓ λοιπῆς τῆς ΕΓ μείζων ἐστίν. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΔΑ τῇ ΑΕ, κοινὴ δὲ ἡ ΑΓ, καὶ βάσις ἡ ΔΓ βάσεως τῆς ΕΓ μείζων ἐστίν, γωνία ἄρα ἡ ὑπὸ ΔΑΓ γωνίας τῆς ὑπὸ ΕΑΓ μείζων ἐστίν. ἐδείχθη δὲ καὶ ἡ ὑπὸ ΔΑΒ τῇ ὑπὸ ΒΑΕ ἴση· αἱ ἄρα ὑπὸ ΔΑΒ, ΔΑΓ τῆς ὑπὸ ΒΑΓ μείζονές εἰσιν. ὁμοίως δὴ δείξομεν, ὅτι καὶ αἱ λοιπαὶ σύνδυο λαμβανόμεναι τῆς λοιπῆς μείζονές εἰσιν.",
+      "ἐὰν ἄρα στερεὰ γωνία ὑπὸ τριῶν γωνιῶν ἐπιπέδων περιέχηται, δύο ὁποιαιοῦν τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι· ὅπερ ἔδει δεῖξαι."
+    ],
+    "en_paragraphs": [
+      "If a solid angle be contained by three plane angles, any two, taken together in any manner, are greater than the remaining one.",
+      "For let the solid angle at A be contained by the three plane angles BAC, CAD, DAB; I say that any two of the angles BAC, CAD, DAB, taken together in any manner, are greater than the remaining one.",
+      "If now the angles BAC, CAD, DAB are equal to one another, it is manifest that any two are greater than the remaining one.",
+      "But, if not, let BAC be greater, and on the straight line AB, and at the point A on it, let the angle BAE be constructed, in the plane through BA, AC, equal to the angle DAB; let AE be made equal to AD, and let BEC, drawn across through the point E, cut the straight lines AB, AC at the points B, C; let DB, DC be joined.",
+      "Now, since DA is equal to AE, and AB is common, two sides are equal to two sides; and the angle DAB is equal to the angle BAE; therefore the base DB is equal to the base BE. [I. 4]",
+      "And, since the two sides BD, DC are greater than BC, [I. 20] and of these DB was proved equal to BE, therefore the remainder DC is greater than the remainder EC.",
+      "Now, since DA is equal to AE, and AC is common, and the base DC is greater than the base EC, therefore the angle DAC is greater than the angle EAC. [I. 25]",
+      "But the angle DAB was also proved equal to the angle BAE; therefore the angles DAB, DAC are greater than the angle BAC.",
+      "Similarly we can prove that the remaining angles also, taken together two and two, are greater than the remaining one.",
+      "Therefore etc. Q. E. D."
+    ],
+    "servit_raw_ocr": "Když úhel tělesový svírají tři úhly rovinné, dva kterékoli, jakkoli střídány jsouce, jsou větší než zbývající.\n\nNuže svírejtež úhel tělesový A tři úhly rovinné BAC, CAD, DAB; pravím, že z úhlův BAC, CAD, DAB dva kterékoli, jakkoli střídány jsouce, jsou větší než zbývající.\n\nJsou-li ovšem úhly BAC, CAD, DAB navzájem stejné, patrno, že dva kterékoli jsou větší než zbývající. Pakli ne, větší buď B4C\"), a zřiďme na přímce AZ z bodu na ní A v rovině 54C BAE stejný s DAB a budiž 4E— AD, a bodem E prodloužena D jsouc BEC protínej přímky AB, AC v bodech B, (C, a veďme spojnice DB, DC. A ježto D4=— AZ, společnou pak AB, dvě střídavě dvěma rovné, i Z DAB = BAE; tedy základna DB=— BE. A ježto (8D DC)>> BC, z nichžto, jak dokázáno, DB— BE, proto zbývající DC>> KC. A ježto DA= AF a společnou AC a základna DC>> EC, tedy A DAC>> FAC (I. xxv.)) Bylo pak dokázáno, že též A DAB= BAE; pročež (JZDAB+ DAC)> BAC). Podobně zajisté dokážeme, že též ostatní po dvou brány jsouce jsou větší než zbývající.\n\nKdyž tedy úhel tělesový — —"
+  }
+}
